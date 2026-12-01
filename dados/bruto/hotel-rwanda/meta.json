@@ -1,0 +1,73 @@
+{
+  "slug": "hotel-rwanda",
+  "coletado_em": "2026-11-27",
+  "versao_coletor": "importacao_manual",
+  "ordenacao_usada": "importacao_manual",
+  "histograma_bruto": {
+    "0.5": 221,
+    "1.0": 492,
+    "1.5": 523,
+    "2.0": 2633,
+    "2.5": 4874,
+    "3.0": 24599,
+    "3.5": 37749,
+    "4.0": 59598,
+    "4.5": 15036,
+    "5.0": 13894
+  },
+  "total_notas": 159619,
+  "contagem_bruta_por_nivel": {
+    "0.5": 27,
+    "1.0": 36,
+    "1.5": 36,
+    "2.0": 36,
+    "2.5": 36,
+    "3.0": 36,
+    "3.5": 36,
+    "4.0": 36,
+    "4.5": 36,
+    "5.0": 36
+  },
+  "ano_lancamento": 2004,
+  "ano_fonte": "importacao_manual",
+  "identidade_letterboxd": {
+    "slug": "hotel-rwanda",
+    "titulo": "Hotel Rwanda",
+    "ano": 2004,
+    "tmdb_id_letterboxd": 205,
+    "fonte": "importacao_manual"
+  },
+  "importacao_manual": {
+    "origem": "importacao_manual",
+    "importado_em": "2026-11-29T06:24:05+00:00",
+    "arquivos": {
+      "meta": {
+        "nome": "meta.json",
+        "sha256": "50f79f5e34768936151c9ec4534261b0b51577a8118428864bb6c62d85d9b41a"
+      },
+      "reviews": {
+        "nome": "reviews.jsonl",
+        "sha256": "1a427ce9b6879700a73949c7145f6e950aa767e426227097c75a59ac007682ed"
+      }
+    },
+    "n_linhas_arquivo": 351,
+    "n_duplicadas_no_arquivo": 0,
+    "n_ja_existentes_por_id": 0,
+    "n_ja_existentes_por_url": 0,
+    "n_novas": 351,
+    "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+    "reviews_sem_data": 9,
+    "janela_temporal": "nao_calculada (depende de data)",
+    "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+    "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+    "texto": "integral declarado pelo exportador (truncada=false)",
+    "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+    "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+  },
+  "paises_tmdb": [
+    "US",
+    "GB",
+    "IT",
+    "ZA"
+  ]
+}

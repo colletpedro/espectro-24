@@ -3,7 +3,7 @@
  "passada": 1,
  "eixo": "impacto_emocional",
  "fonte": "resultado/votacao-3/consenso.jsonl",
- "fonte_n_linhas": 21507,
+ "fonte_n_linhas": 21829,
  "n_candidatas": 11825,
  "n_verificadas": 11798,
  "n_falharam": 37,
@@ -452,6 +452,41 @@
     "consenso_verificado": "execucoes/regeneracao-r2-2026-11-26/primetime-2026/classificacao/consenso_verificado.jsonl",
     "consenso_verificado_sha256": "1912d9e5275838786118f0cbf09cbc3accd99f6ae46c248f8b9c9c5c54d589f2",
     "n_linhas": 94,
+    "n_removidas": 0
+   }
+  ]
+ },
+ "incorporacao_importacao_lote-2026-11-29": {
+  "descricao": "Filmes importados à mão (lote-2026-11-29), classificados por filme com DeepSeek-V4.1-Flash-1017 via Featherless (3 passadas + verificador); linhas ACRESCENTADAS aos dois consensos.",
+  "filmes": [
+   {
+    "origem": "importacao_manual",
+    "slug": "hotel-rwanda",
+    "consenso": "execucoes/lote-2026-11-29/hotel-rwanda/classificacao/consenso.jsonl",
+    "consenso_sha256": "0e43cc861030256ab343e714b84e61af0aa90c8a9095dce0fbd2705d2aca4bd7",
+    "consenso_verificado": "execucoes/lote-2026-11-29/hotel-rwanda/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "77354df83b28cf2c44445045bc1071612e9ce8d01ae04e1cc9bf3f43de6b8bfb",
+    "n_linhas": 106,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "platoon",
+    "consenso": "execucoes/lote-2026-11-29/platoon/classificacao/consenso.jsonl",
+    "consenso_sha256": "9140df94d9265b90d64f80d93d66bd3c34b768d0191352c7859bbca227cc3532",
+    "consenso_verificado": "execucoes/lote-2026-11-29/platoon/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "808745b445a37a0e841da50f1ce2838158fdc83049dd5e6d2b3f3454b2ded583",
+    "n_linhas": 106,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "the-seventh-seal",
+    "consenso": "execucoes/lote-2026-11-29/the-seventh-seal/classificacao/consenso.jsonl",
+    "consenso_sha256": "df7f7d3af4266ee1a0ce7a40b1ace614e9cd93002e81713393e224da2f35a64d",
+    "consenso_verificado": "execucoes/lote-2026-11-29/the-seventh-seal/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "8ad82b8ed3fb9176648a5ed67cd7e8b68ff7a2e52a0448dffa2a6c86b62f0a26",
+    "n_linhas": 110,
     "n_removidas": 0
    }
   ]

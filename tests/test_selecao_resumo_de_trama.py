@@ -133,14 +133,15 @@ def test_clebcinestats_era_selecionada_e_agora_e_excluida_por_resumo_de_trama():
     assert any(r.n_chars > 7000 and r.id in _ids(depois) for r in rs)
 
 
-def test_os_onze_resumos_do_corpus_abrem_com_h3_e_nenhum_ensaio_cai():
-    """Trava a medição: a regra tira exatamente os resumos conhecidos."""
+def test_os_resumos_conhecidos_do_corpus_abrem_com_h3_e_nenhum_ensaio_cai():
+    """Trava a medição: a regra tira exatamente os resumos conhecidos (11 em 193 brutos em 2026-11-26;
+    12 em 2026-11-29, com o do `platoon` do lote 2026: o mesmo autor e o mesmo formato, 19.898 caracteres)."""
     achados = []
     for d in sorted(BRUTO.iterdir()):
         if (d / "reviews.jsonl").exists():
             _, rs = carregar(d.name, raiz=BRUTO)
             achados += [(d.name, r.n_chars) for r in rs if S.e_resumo_de_trama(r.texto)]
-    assert len(achados) == 11
+    assert len(achados) == 12
     assert all(n >= 13000 for _, n in achados)
     assert {s for s, _ in achados} >= {"boogie-nights", "casablanca", "its-a-wonderful-life",
-                                       "modern-times", "seven-samurai", "rear-window"}
+                                       "modern-times", "seven-samurai", "rear-window", "platoon"}
