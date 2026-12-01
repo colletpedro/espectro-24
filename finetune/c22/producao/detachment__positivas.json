@@ -1,0 +1,91 @@
+{
+ "slug": "detachment",
+ "bucket": "positivas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Roteiro e abordagem complexa",
+    "mencoes_aproximadas": 35,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews positivas destacam que o roteiro explora camadas profundas da realidade, misturando questões de educação, solidão, geração e trauma, sem simplificar os problemas apresentados.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Adrien Brody",
+    "mencoes_aproximadas": 28,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A atuação de Adrien Brody é citada como um ponto alto, com espectadores descrevendo seu desempenho como emocionalmente carregado e capaz de transmitir nuances internas sem recorrer a excessos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A atuação de Adrien Brody é frequentemente citada como um ponto alto, com muitos espectadores descrevendo seu desempenho como emocionalmente carregado e capaz de transmitir nuances internas sem recorrer a excessos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Impacto emocional e experiência de assistir",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews positivas apontam que o filme é um choque emocional, deixando um forte impacto psicológico e provocando reflexões duradouras sobre a vida e as relações humanas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews positivas apontam que o filme é um choque emocional, deixando um forte impacto psicológico e provocando reflexões duradouras sobre a vida e as relações humanas.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tratamento do tema da solidão e da distância",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O filme é visto como um retrato poderoso da solidão e da necessidade de se afastar emocionalmente como forma de sobreviver, com espectadores identificando-se com essa dualidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O filme é visto como um retrato poderoso da solidão e da necessidade de se afastar emocionalmente como forma de sobreviver, com muitos espectadores identificando-se com essa dualidade.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Crítica à educação e à sociedade",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews positivas ressaltam que o filme oferece uma crítica severa ao sistema educacional e à sociedade, mostrando as falhas e a pressão sobre professores e alunos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As reviews positivas frequentemente ressaltam que o filme oferece uma crítica severa ao sistema educacional e à sociedade, mostrando as falhas e a pressão sobre professores e alunos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e estilo visual",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia e o estilo visual são mencionados como contribuições que ajudam a transmitir a atmosfera melancólica e introspectiva do filme, com ângulos e luz que reforçam o sentimento de isolamento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a profundidade do roteiro e o impacto emocional do filme, com elogios à atuação de Adrien Brody e à abordagem complexa da solidão e da educação. Este grupo enxerga o filme como uma obra que provoca reflexão sobre a vida e as relações humanas.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "a6f2b6331917311ed3cd49748e5643ddb4415efd80ce643b8f78c9fc3f05c36a"
+}

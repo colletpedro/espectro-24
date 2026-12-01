@@ -1,0 +1,91 @@
+{
+ "slug": "perfect-blue",
+ "bucket": "positivas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Mente confusa e distorção da realidade",
+    "mencoes_aproximadas": 26,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews descrevem a experiência de se perder na trama, com cenas que alternam entre realidade e fantasia de forma tão eficaz que confunde o espectador, deixando uma sensação de paranoia e desorientação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews descrevem a experiência de se perder na trama, com cenas que alternam entre realidade e fantasia de forma tão eficaz que confunde o espectador, deixando uma sensação de paranoia e desorientação.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro complexo e reviravoltas",
+    "mencoes_aproximadas": 23,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores comentam que o roteiro é cheio de giraques e camadas narrativas que exigem atenção e reparações para se entenderem, com reviravoltas que surpreendem e complicam a história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos comentam que o roteiro é cheio de giraques e camadas narrativas que exigem atenção e reparações para se entenderem, com reviravoltas que surpreendem e complicam a história.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tema da identidade e da obsessão",
+    "mencoes_aproximadas": 20,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O filme aborda de forma intensa a luta da protagonista contra a percepção que os outros têm dela, assim como a obsessão do fã que se torna uma ameaça real, explorando a psicologia de personagens e o preço da fama.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Animação e visual impressionantes",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A animação é elogiada por sua originalidade, com planos bem compostos, uso de reflexos e efeitos visuais que contribuem para a atmosfera de sonho e terror que o filme transmite.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Experiência intensa e marcante",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews mencionam que o filme é um verdadeiro desafio emocional, deixando uma impressão duradoura e uma sensação de que a mente nunca voltará ao estado anterior.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As reviews frequentemente mencionam que o filme é um verdadeiro desafio emocional, deixando uma impressão duradoura e uma sensação de que a mente nunca voltará ao estado anterior.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Crítica à indústria e à internet",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Há comentários que interpretam a obra como uma crítica à exploração de celebridades e ao papel da internet na construção de uma imagem pública, mostrando como a indústria pode degradar e manipular a identidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a complexidade e a intensidade do filme, elogiando a abordagem da mente confusa e da identidade. Este grupo também valoriza a animação e a construção de uma experiência marcante, embora reconheça que o roteiro exige atenção e reparações.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "b46e8c419da8fdb311a6a184a48e3aa745c9f9b0ad5f6ba0da2715a511636e67"
+}

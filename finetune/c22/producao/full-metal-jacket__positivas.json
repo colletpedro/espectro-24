@@ -1,0 +1,91 @@
+{
+ "slug": "full-metal-jacket",
+ "bucket": "positivas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Crítica à guerra e à brutalidade do sistema militar",
+    "mencoes_aproximadas": 20,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews positivas destacam a crítica à guerra e à forma como o sistema militar desumaniza os soldados, transformando-os em máquinas de matar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews positivas destacam a crítica à guerra e à forma como o sistema militar desumaniza os soldados, transformando-os em máquinas de matar.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Estrutura em duas partes e transição do treinamento para o conflito",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Comentários elogiam a divisão do filme em duas partes, mostrando como o treinamento molda a mente dos soldados e as consequências disso no campo de batalha.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Vários comentários elogiam a divisão do filme em duas partes, mostrando como o treinamento molda a mente dos soldados e as consequências disso no campo de batalha.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e personagens marcantes",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As atuações e os personagens, especialmente o de Joker e Pyle, são citados como pontos fortes que contribuem para a imersão e o impacto emocional.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As atuações e os personagens, especialmente o de Joker e Pyle, são frequentemente citados como pontos fortes que contribuem para a imersão e o impacto emocional.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Direção e fotografia impressionantes",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A direção de Kubrick e a fotografia são elogiadas por criar uma atmosfera intensa e visualmente deslumbrante, com momentos de alta tensão e direção de cena impressionante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e uso de música",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A trilha sonora e a escolha de músicas são mencionadas como elementos que intensificam a experiência, com uma música marcante que lembra outros momentos do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e tensão",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O ritmo e a tensão constante são apontados como qualidades que mantêm o interesse, com seqüências que envolvem o espectador de início a fim.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a crítica à guerra e à brutalidade do sistema militar, a estrutura em duas partes e as atuações marcantes. A direção e a fotografia são amplamente elogiadas, além da trilha sonora e da tensão constante que caracterizam a experiência.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "45b75f1ed1db4e2717298dd0647458d336ee84fef8fa972a8ddda0d5cd983c0c"
+}

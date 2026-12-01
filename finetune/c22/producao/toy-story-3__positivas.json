@@ -1,0 +1,91 @@
+{
+ "slug": "toy-story-3",
+ "bucket": "positivas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Fim emocionante e impactante",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews destacam que o final do filme é um dos pontos mais marcantes da trama, com cenas que fazem pessoas chorarem, especialmente ao verem Andy despedir-se dos brinquedos e passar a brinquedos para Bonnie.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews destacam que o final do filme é um dos pontos mais marcantes da trama, com cenas que fazem muitas pessoas chorarem, especialmente ao verem Andy despedir-se dos brinquedos e passar a brinquedos para Bonnie.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Vilão bem construído",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O vilão é elogiado como um dos melhores da franquia, com um arc de personagem bem desenvolvido e uma vilania que deixa muita impressão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O vilão é frequentemente elogiado como um dos melhores da franquia, com um arc de personagem bem desenvolvido e uma vilania que deixa muita impressão.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e trama de fuga",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A trama da fuga do presídio é um dos pontos mais elogiados, sendo comparada a uma sequência de ação clássica e bem executada, com certos momentos de tensão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A trama da fuga do presídio é um dos pontos mais elogiados, sendo comparada a uma sequência de ação clássica e bem executada, com muitos momentos de tensão.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Amadurecimento da trama e dos personagens",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A trama é vista como mais madura do que os filmes anteriores, abordando temas de crescimento e despedida de forma sensível e bem construída, com personagens que evoluem de forma satisfatória.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Animação e estilo",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A animação é elogiada, com detalhes realistas e uma estética que se destaca em relação aos outros filmes da franquia, especialmente em cenas de sujeira e destruição.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A animação é frequentemente elogiada, com detalhes realistas e uma estética que se destaca em relação aos outros filmes da franquia, especialmente em cenas de sujeira e destruição.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e dublagem",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As atuações e a dublagem são mencionadas como um aspecto positivo, com elogios à voz de certos personagens e à química entre os atores.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As atuações e a dublagem são mencionadas como um aspecto positivo, com elogios à voz de alguns personagens e à química entre os atores.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam que o filme é uma conclusão emocionante e bem-sucedida da trilogia, com um final que emociona e uma trama de fuga bem executada. O vilão é amplamente elogiado, e a animação é frequentemente mencionada como um ponto alto.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "9684e64db9e71201cc3d59e4ac309ba0d14624c1305561db14d1bcc102bf859c"
+}

@@ -1,0 +1,91 @@
+{
+ "slug": "kill-bill-vol-2",
+ "bucket": "positivas",
+ "ok": true,
+ "origem": "c22_fallback_recusado_sem_ganho",
+ "quantidade_fallback": "recusado_sem_ganho",
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo mais lento e desenvolvimento de personagens",
+    "mencoes_aproximadas": 20,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews positivas apontam que este volume é mais calmo e se concentra no desenvolvimento dos personagens, especialmente da protagonista e de Bill, trazendo profundidade e emoção que aprofunda a história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Qualidade da ação e lutas",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews destacam as lutas como um dos pontos fortes do filme, considerando-as criativas, brutais e bem executadas, embora reviews apontem que são um pouco menos épicas do que no primeiro volume.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews destacam as lutas como um dos pontos fortes do filme, considerando-as criativas, brutais e bem executadas, embora algumas apontem que são um pouco menos épicas do que no primeiro volume.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Uma Thurman",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A atuação de Uma Thurman é elogiada como um dos pilares do filme, com reviews destacando a intensidade e a carisma da protagonista.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A atuação de Uma Thurman é frequentemente elogiada como um dos pilares do filme, com muitas reviews destacando a intensidade e a carisma da protagonista.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Final e resolução da trama",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores comentam que o desfecho é satisfatório, enquanto outros sentem que poderia ter sido mais emocionante ou que deixa certas possibilidades em aberto, mas a maioria considera o final bem executado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Alguns espectadores comentam que o desfecho é satisfatório, enquanto outros sentem que poderia ter sido mais emocionante ou que deixa algumas possibilidades em aberto, mas a maioria considera o final bem executado.",
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Estética e trilha sonora",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A estética marcante e a trilha sonora são mencionadas como qualidades que elevam a experiência cinematográfica, com comparações com o primeiro volume.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A estética marcante e a trilha sonora são frequentemente mencionadas como qualidades que elevam a experiência cinematográfica, com comparações com o primeiro volume.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação com o primeiro volume",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews comparam este filme com o primeiro volume, reviews dizendo que é inferior em ritmo e ação, mas outras considerando-o uma continuação bem-sucedida que aprofunda a história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews comparam este filme com o primeiro volume, algumas dizendo que é inferior em ritmo e ação, mas outras considerando-o uma continuação bem-sucedida que aprofunda a história.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas deste grupo destacam o desenvolvimento de personagens, a qualidade da ação e a atuação de Uma Thurman como pontos altos. Embora alguns sintam que o ritmo é mais lento, a maioria considera o filme uma continuação bem-sucedida que mantém a essência do primeiro volume.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 1,
+ "pendentes_depois": 1,
+ "sintese_c22_sha256": "a1e604e60ec463473cb73b798466b19e408e27ccaccb8f3d4614d71a2681d14c"
+}

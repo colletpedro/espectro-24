@@ -1,0 +1,91 @@
+{
+ "slug": "green-book",
+ "bucket": "positivas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuações e química entre os protagonistas",
+    "mencoes_aproximadas": 27,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews destacam as performances de Mahershala Ali e Viggo Mortensen, descrevendo a química entre os dois como genuína e capaz de criar uma amizade que move a história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Amizade entre personagens de origens diferentes",
+    "mencoes_aproximadas": 25,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews valorizam a amizade que se desenvolve entre o pianista negro e o motorista branco, mostrando como ela supera preconceitos e constrói conexão humana.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews valorizam a amizade que se desenvolve entre o pianista negro e o motorista branco, mostrando como ela supera preconceitos e constrói conexão humana.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e divertimento",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews elogiam o ritmo suave e agradável do filme, que mantém o interesse sem ser arrastado, com momentos cômicos que equilibram a narrativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews elogiam o ritmo suave e agradável do filme, que mantém o interesse sem ser arrastado, com momentos cômicos que equilibram a narrativa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e desenvolvimento de personagens",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O roteiro é apontado como eficiente, com um desenvolvimento de personagens que mostra mudanças internas, especialmente na forma como o motorista começa a questionar seus próprios preconceitos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Música e atmosfera",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A música é mencionada como um dos pontos altos, contribuindo para uma atmosfera aconchegante e musical que enriquece a experiência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A música é frequentemente mencionada como um dos pontos altos, contribuindo para uma atmosfera aconchegante e musical que enriquece a experiência.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Crítica ao racismo e preconceito",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A abordagem do racismo e das injustiças sociais é elogiada por espectadores, que veem a obra como um exemplo de como a humanidade pode superar barreiras de cor.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A abordagem do racismo e das injustiças sociais é elogiada por muitos, que veem a obra como um exemplo de como a humanidade pode superar barreiras de cor.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a química entre os protagonistas, a amizade que supera diferenças, o ritmo envolvente e a atuação marcante. A obra é vista como um exemplo de como a humanidade pode romper preconceitos, com um roteiro que equilibra crítica social e momentos de comédia.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "542635baac87fa326e19b712b416538379e2e1e48ee016ec66e8bfad49f57923"
+}

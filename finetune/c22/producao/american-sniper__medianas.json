@@ -1,0 +1,91 @@
+{
+ "slug": "american-sniper",
+ "bucket": "medianas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Crítica à propaganda e ao patriotismo",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas apontam que o filme parece glorificar a guerra e o patriotismo americano, funcionando como propaganda que alimenta o poder de soft do país. Reviews consideram a abordagem simplista e que o filme não critica as ações militares de forma abrangente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas apontam que o filme parece glorificar a guerra e o patriotismo americano, funcionando como propaganda que alimenta o poder de soft do país. Algumas consideram a abordagem simplista e que o filme não critica as ações militares de forma abrangente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trauma e PTSD",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca a forma como o filme aborda o trauma pós-combatimento e os efeitos psicológicos no retorno à vida civil. Reviews medianas elogiam a atenção dada a esse aspecto, enquanto outras criticam a falta de profundidade no tema.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo destaca a forma como o filme aborda o trauma pós-combatimento e os efeitos psicológicos no retorno à vida civil. Algumas reviews medianas elogiam a atenção dada a esse aspecto, enquanto outras criticam a falta de profundidade no tema.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e desenvolvimento da história",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas apontam que o roteiro é bom, mas poderia ter mais nuance, especialmente no que diz respeito à guerra e às ações militares. A narrativa também é criticada por ser um tanto repetitiva e não explorar o conflito pessoal do protagonista de forma suficiente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas apontam que o roteiro é bom, mas poderia ter mais nuance, especialmente no que diz respeito à guerra e às ações militares. A narrativa também é criticada por ser um tanto repetitiva e não explorar o conflito pessoal do protagonista de forma suficiente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e direção",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A atuação de Bradley Cooper é mencionada como um dos pontos altos do filme, e a direção de Clint Eastwood também recebe elogios por sua habilidade em retratar a guerra. Porém, espectadores comentam que a abordagem é excessivamente heroica e que o filme soa como propaganda.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A atuação de Bradley Cooper é frequentemente mencionada como um dos pontos altos do filme, e a direção de Clint Eastwood também recebe elogios por sua habilidade em retratar a guerra. Porém, alguns comentam que a abordagem é excessivamente heroica e que o filme soa como propaganda.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Efeitos visuais e trilha sonora",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A qualidade dos efeitos visuais e da trilha sonora é mencionada de forma variável. Reviews medianas destacam a tensão criada pelas cenas de ação, enquanto outras apontam que a trilha sonora poderia ter mais impacto emocional.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A qualidade dos efeitos visuais e da trilha sonora é mencionada de forma variável. Algumas reviews medianas destacam a tensão criada pelas cenas de ação, enquanto outras apontam que a trilha sonora poderia ter mais impacto emocional.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de profundidade e crítica",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo aponta que o filme é interessante, mas não chega a nada em termos de crítica ao conflito e às ações militares. Reviews medianas consideram que a abordagem é unidimensional e que o filme poderia ter explorado mais as consequências do conflito.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo aponta que o filme é interessante, mas não chega a nada em termos de crítica ao conflito e às ações militares. Algumas reviews medianas consideram que a abordagem é unidimensional e que o filme poderia ter explorado mais as consequências do conflito.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam que o filme é um bom filme de ação e que aborda o trauma pós-combatimento de forma realista, mas criticam a propaganda americana e a falta de crítica ao conflito. Este grupo destaca que a abordagem é simplista e que o roteiro poderia ter mais profundidade.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "4f0572dfb49349eddf575ea80685e1a83709ce785062f7ed15ae8f9bae1e1f81"
+}

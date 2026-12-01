@@ -1,0 +1,91 @@
+{
+ "slug": "a-fistful-of-dollars",
+ "bucket": "negativas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Dublagem e sincronização de áudio",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews destacam que a dublagem e o sincronismo de áudio são problemáticos, com fala deslocada e dubladores que não combinam com a atuação, tornando a experiência desconfortável e difícil de acompanhar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews destacam que a dublagem e o sincronismo de áudio são problemáticos, com fala deslocada e dubladores que não combinam com a atuação, tornando a experiência desconfortável e difícil de acompanhar.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento e duração excessiva",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores comentam que o filme é arrastado, com longos períodos em que nada acontece, e que a duração de 100 minutos parece ainda maior, especialmente para quem já está cansado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos comentam que o filme é arrastado, com longos períodos em que nada acontece, e que a duração de 100 minutos parece ainda maior, especialmente para quem já está cansado.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações fracas e falta de desenvolvimento dos personagens",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As atuações são criticadas como sem expressão, e os personagens são vistos como rasos e sem profundidade, dificultando o engajamento emocional com a história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e estilo visual",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Embora espectadores reconheçam que a fotografia e o estilo visual (como os planos de close e a utilização de luz) são bonitos, outros consideram que o filme se parece com um documentário ou com filmes de kung-fu, e que o estilo se tornou obsoleto com o tempo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Embora alguns reconheçam que a fotografia e o estilo visual (como os planos de close e a utilização de luz) são bonitos, outros consideram que o filme se parece com um documentário ou com filmes de kung-fu, e que o estilo se tornou obsoleto com o tempo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro fraco e execução da história",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O roteiro é descrito como simples, confuso e sem desenvolvimento, com uma trama que não sustenta a duração e que parece repetitiva, especialmente para quem já conhece a história de Yojimbo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Uso de dublagem como crítica de plagio",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que o filme é uma cópia desastrosa de Yojimbo, e que a dublagem e a falta de originalidade são um sinal disso, com uma execução que soa como uma recriação mal feita.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews apontam que o filme é uma cópia desastrosa de Yojimbo, e que a dublagem e a falta de originalidade são um sinal disso, com uma execução que soa como uma recriação mal feita.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas apontam que o filme tem problemas de dublagem, ritmo lento, atuações fracas e roteiro fraco, além de uma fotografia e estilo visual que não impressionam. Este grupo destaca que, embora reconheçam a importância histórica e o impacto do filme, a experiência é desagradável e não sustenta o interesse.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "47b545db4c6044907b3112ed2ca114a02c81b614d51ef1c2c8b48c9a6a86f8ad"
+}

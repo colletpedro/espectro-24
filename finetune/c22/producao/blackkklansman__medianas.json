@@ -1,0 +1,91 @@
+{
+ "slug": "blackkklansman",
+ "bucket": "medianas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo e duração",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas apontam que o filme tem problemas de ritmo, com trechos que parecem arrastados ou quebram a tensão, tornando a experiência menos envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas apontam que o filme tem problemas de ritmo, com trechos que parecem arrastados ou quebram a tensão, tornando a experiência menos envolvente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e elenco",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas elogiam a atuação de Adam Driver, mas criticam a falta de profundidade do personagem de John David Washington e a ausência de química entre ele e Laura Harrier.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e paralelismos",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas consideram que o roteiro tenta equilibrar o racismo da polícia e o movimento negro de forma pouco convincente, com paralelismos que soam superficiais ou forçados.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas consideram que o roteiro tenta equilibrar o racismo da polícia e o movimento negro de forma pouco convincente, com paralelismos que soam superficiais ou forçados.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mensagem e crítica ao racismo",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas reconhecem a força da mensagem contra o racismo, mas apontam que a abordagem pode soar simplista ou falta de sutileza em sua entrega.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Final e conclusão",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas criticam o desfecho do filme, achando-o abrupto ou pouco satisfatório, e questionam a coerência da resolução apresentada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews medianas criticam o desfecho do filme, achando-o abrupto ou pouco satisfatório, e questionam a coerência da resolução apresentada.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor e desconforto",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas mencionam que o humor do filme, embora divertido, pode gerar desconforto, especialmente quando aborda assuntos sensíveis como o racismo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas mencionam que o humor do filme, embora divertido, pode gerar desconforto, especialmente quando aborda assuntos sensíveis como o racismo.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas destacam um grupo de espectadores que reconhecem a importância do tema e a mensagem do filme, mas criticam aspectos como ritmo, desenvolvimento de personagens e final, considerando a obra boa, porém não excepcional.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "f204ad07c4a7d2c2df95ef5cdba8fb0847ec7546f880f5d395d195574f37b2ba"
+}

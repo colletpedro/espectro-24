@@ -1,0 +1,91 @@
+{
+ "slug": "how-to-train-your-dragon",
+ "bucket": "positivas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Mensagem de aceitação e superação",
+    "mencoes_aproximadas": 20,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews positivas destacam como o filme ensina que não precisamos ser quem os outros esperam, mas sim sermos autênticos, e que a empatia e a curiosidade podem transformar o medo em compreensão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Animação e banda sonora",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews elogiam a qualidade da animação, comparando-a à de filmes da mesma época e à de outras produções, além de destacarem a música como parte essencial da experiência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews elogiam a qualidade da animação, comparando-a à de filmes da mesma época e à de outras produções, além de destacarem a música como parte essencial da experiência.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Amizade entre Hiccup e Toothless",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A relação de amizade entre o protagonista e o dragão é citada como um dos pontos mais carinhosos e inspiradores do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A relação de amizade entre o protagonista e o dragão é frequentemente citada como um dos pontos mais carinhosos e inspiradores do filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Nostalgia e reencontro com a infância",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews mencionam que o filme evoca saudade da infância, lembrando momentos de lazer e diversão com animações clássicas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews mencionam que o filme evoca saudade da infância, lembrando momentos de lazer e diversão com animações clássicas.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens secundários e desenvolvimento",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores comentam sobre a importância dos personagens de apoio e como a trama deixa espaço para que eles se desenvolvam.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Alguns comentam sobre a importância dos personagens de apoio e como a trama deixa espaço para que eles se desenvolvam.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação com versões posteriores e adaptações",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews mencionam que o filme se destaca em relação a versões mais recentes, como a adaptação ao vivo, por manter uma narrativa original e eficaz.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews mencionam que o filme se destaca em relação a versões mais recentes, como a adaptação ao vivo, por manter uma narrativa original e eficaz.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas deste grupo destacam principalmente a mensagem de aceitação, a animação e a banda sonora como pontos fortes, além de valorizarem a amizade entre Hiccup e Toothless e a nostalgia que o filme evoca. Este grupo tende a elogiar a simplicidade e a eficácia da trama.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "7593656e750058d70f21ffa75884ea25bd595aa5d25de9b3a8c33dee4a6bd632"
+}

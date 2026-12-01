@@ -1,0 +1,91 @@
+{
+ "slug": "moneyball",
+ "bucket": "medianas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Falta de conexão emocional",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas apontam que o filme não gerou uma forte conexão emocional com o público, deixando a experiência sem o impacto esperado de um drama esportivo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas apontam que o filme não gerou uma forte conexão emocional com o público, deixando a experiência sem o impacto esperado de um drama esportivo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e desempenho dos atores",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A atuação de Brad Pitt recebeu críticas mistas, com espectadores considerando-a excelente e outros achando-a pouco envolvente, enquanto Jonah Hill foi elogiado por sua química com Pitt.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A atuação de Brad Pitt recebeu críticas mistas, com alguns considerando-a excelente e outros achando-a pouco envolvente, enquanto Jonah Hill foi elogiado por sua química com Pitt.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e duração",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores medianos reclamam que o filme é lento ou se estende demais, com cenas que poderiam ser encurtadas para melhorar o ritmo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Alguns espectadores medianos reclamam que o filme é lento ou se estende demais, com cenas que poderiam ser encurtadas para melhorar o ritmo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e aspectos técnicos",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A trilha sonora e a fotografia foram citadas como pontos positivos, com espectadores medianos apreciando a atmosfera e a utilização de cenas reais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A trilha sonora e a fotografia foram citadas como pontos positivos, com alguns espectadores medianos apreciando a atmosfera e a utilização de cenas reais.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e desenvolvimento de personagens",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O roteiro e o desenvolvimento dos personagens foram criticados por serem superficiais ou por não explorar o potencial de certos personagens, como o de Philip Seymour Hoffman.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Interesse no esporte e empreendedorismo",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores medianos mencionam que o filme não despertou o interesse pelo beisebol, embora outros apreciem a abordagem do empreendedorismo e da utilização de números.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Alguns espectadores medianos mencionam que o filme não despertou o interesse pelo beisebol, embora outros apreciem a abordagem do empreendedorismo e da utilização de números.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas destacam uma experiência mista: apesar de reconhecerem qualidades técnicas e a atuação de Brad Pitt, muitos sentem falta de conexão emocional e desenvolvimento de personagens, o que faz com que o filme não se destaque como uma obra marcante.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "109d5fe13cce99cc378d90669aa859893a7751c4c7f26d69b13b5af7e74bf4ce"
+}

@@ -1,0 +1,91 @@
+{
+ "slug": "for-a-few-dollars-more",
+ "bucket": "positivas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Fotografia e direção de Sergio Leone",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews destacam a direção de Sergio Leone como um dos pontos altos do filme, com elogios à fotografia, ao uso de grandes ângulos e à construção de atmosfera de faroeste. Espectadores comentam que a direção é mais madura e refinada em comparação com o primeiro filme da trilogia.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As reviews destacam a direção de Sergio Leone como um dos pontos altos do filme, com elogios à fotografia, ao uso de grandes ângulos e à construção de atmosfera de faroeste. Muitos comentam que a direção é mais madura e refinada em comparação com o primeiro filme da trilogia.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Música e trilha sonora de Ennio Morricone",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A trilha sonora, particularmente a música da montre de relógio, é citada como um dos elementos mais marcantes e memoráveis do filme. A música é descrita como essencial para a narrativa, criando uma atmosfera única e contribuindo para o ritmo e a tensão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A trilha sonora, particularmente a música da montre de relógio, é frequentemente citada como um dos elementos mais marcantes e memoráveis do filme. A música é descrita como essencial para a narrativa, criando uma atmosfera única e contribuindo para o ritmo e a tensão.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e duração",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Há reviews que apontam que o ritmo é lento e pode soar repetitivo, mas outras defendem que essa lentidão é intencional e permite uma construção de tensão e desenvolvimento dos personagens. A duração de quase duas horas é mencionada como um ponto que pode ser um desafio para espectadores.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Há reviews que apontam que o ritmo é lento e pode soar repetitivo, mas outras defendem que essa lentidão é intencional e permite uma construção de tensão e desenvolvimento dos personagens. A duração de quase duas horas é mencionada como um ponto que pode ser um desafio para alguns.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e atuações",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As atuações de Clint Eastwood, Lee Van Cleef e Gian Maria Volonté são elogiadas, com destaque para a presença marcante de Van Cleef e a intensidade de Volonté. A dupla de protagonistas é descrita como complementar e envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As atuações de Clint Eastwood, Lee Van Cleef e Gian Maria Volonté são frequentemente elogiadas, com destaque para a presença marcante de Van Cleef e a intensidade de Volonté. A dupla de protagonistas é descrita como complementar e envolvente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e complexidade da trama",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O roteiro é considerado mais complexo e envolvente em comparação com o primeiro filme, com uma trama mais elaborada e desenvolvimento de personagens. Reviews mencionam que a história é mais interessante e tem um desfecho satisfatório, embora certos pontos ainda possam soar confusos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O roteiro é considerado mais complexo e envolvente em comparação com o primeiro filme, com uma trama mais elaborada e desenvolvimento de personagens. Algumas reviews mencionam que a história é mais interessante e tem um desfecho satisfatório, embora alguns pontos ainda possam soar confusos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Duo protagonista e dinâmica",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A dinâmica entre os dois protagonistas é elogiada, com personagens que têm personalidades diferentes e se complementam. A interação entre eles é vista como um dos pontos mais fortes do filme, com momentos icônicos que elevam a trama.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A dinâmica entre os dois protagonistas é frequentemente elogiada, com personagens que têm personalidades diferentes e se complementam. A interação entre eles é vista como um dos pontos mais fortes do filme, com momentos icônicos que elevam a trama.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a trilha sonora marcante de Ennio Morricone, a direção de Sergio Leone e a complexidade do roteiro como os principais pontos de elogio. A atuação da dupla protagonista também é frequentemente mencionada como um dos aspectos mais fortes do filme, com muitos considerando esta a melhor obra da trilogia.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "169287872bb795b50c7a4c786f0bc25fe9c7d67711b280373e1a6be74a003af8"
+}

@@ -1,0 +1,91 @@
+{
+ "slug": "ford-v-ferrari",
+ "bucket": "medianas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo e duração excessiva",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas apontam que o filme é longo demais, com uma duração de quase três horas que soa cansativa e que poderia ser encurtada sem perder a essência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas apontam que o filme é longo demais, com uma duração de quase três horas que soa cansativa e que poderia ser encurtada sem perder a essência.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações principais",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A atuação de Christian Bale e Matt Damon é elogiada como o ponto alto do filme, mas críticos medianos consideram que a performance de Damon é mais fraca ou que a voz de Bale com sotaque britânico soa artificial.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A atuação de Christian Bale e Matt Damon é frequentemente elogiada como o ponto alto do filme, mas alguns críticos medianos consideram que a performance de Damon é mais fraca ou que a voz de Bale com sotaque britânico soa artificial.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e previsibilidade",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O roteiro é descrito como previsível e com diálogos exagerados, com fãs medianos achando que a trama poderia ter mais desenvolvimento e que a falta de profundidade na história de Ken Miles é um ponto fraco.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O roteiro é descrito como previsível e com diálogos exagerados, com alguns fãs medianos achando que a trama poderia ter mais desenvolvimento e que a falta de profundidade na história de Ken Miles é um ponto fraco.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e direção",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia e a direção de James Mangold são elogiadas por críticos medianos, com destaque para a forma como as corridas são filmadas e para a qualidade técnica do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A fotografia e a direção de James Mangold são elogiadas por vários críticos medianos, com destaque para a forma como as corridas são filmadas e para a qualidade técnica do filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elogio à trilha sonora",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A trilha sonora é mencionada como um dos pontos positivos do filme, com espectadores medianos apreciando a música de época que acompanha as cenas de corrida.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A trilha sonora é frequentemente mencionada como um dos pontos positivos do filme, com muitos espectadores medianos apreciando a música de época que acompanha as cenas de corrida.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Final anticlimático",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticos medianos consideram o desfecho do filme anticlimático e decepcionante, sentindo que a narrativa perde força nas últimas cenas e que o resultado não corresponde ao que se espera de uma história baseada em fatos reais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Alguns críticos medianos consideram o desfecho do filme anticlimático e decepcionante, sentindo que a narrativa perde força nas últimas cenas e que o resultado não corresponde ao que se espera de uma história baseada em fatos reais.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam que o filme é bem executado tecnicamente, com atuações fortes e fotografia impressionante, mas sofre com ritmo lento, roteiro previsível e final que não atende às expectativas. Este grupo destaca que o filme é divertido e envolvente, mas não consegue despertar todo o interesse necessário para ser considerado um grande clássico.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "d3d83371c5038ba310cb107fcad4d056dbb34675d80509741948faedbf9ef0fc"
+}

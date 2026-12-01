@@ -1,0 +1,91 @@
+{
+ "slug": "dallas-buyers-club",
+ "bucket": "positivas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuações dos protagonistas",
+    "mencoes_aproximadas": 32,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews destacam que as atuações de Matthew McConaughey e Jared Leto elevam o filme, sendo consideradas incríveis e carregadas de intensidade emocional.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Crítica ao sistema sanitário e à FDA",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores mencionam que o filme critica duramente o sistema sanitário e a FDA, expondo como essa instituição prioriza interesses econômicos em detrimento da saúde pública.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos espectadores mencionam que o filme critica duramente o sistema sanitário e a FDA, expondo como essa instituição prioriza interesses econômicos em detrimento da saúde pública.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Arco de personagem e desenvolvimento emocional",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews elogiam a jornada de Ron Woodroof, destacando como ele se transforma e aprofunda sua empatia, o que torna a história inspiradora e tocante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Realismo e adaptação da história",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores comentam que a história é baseada em fatos reais, mas reconhecem que o filme tomou certas licenças para criar um roteiro mais dramático, o que não afasta a respeitabilidade da obra.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Alguns comentam que a história é baseada em fatos reais, mas reconhecem que o filme tomou certas licenças para criar um roteiro mais dramático, o que não afasta a respeitabilidade da obra.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Impacto emocional e mensagem",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews mencionam que o filme é emocionante e chega a provocar lágrimas, transmitindo uma mensagem poderosa sobre a AIDS e a importância de se engajar em causas humanitárias.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews mencionam que o filme é emocionante e chega a provocar lágrimas, transmitindo uma mensagem poderosa sobre a AIDS e a importância de se engajar em causas humanitárias.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e duração",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que o filme tem um ritmo irregular, com uma parte que se arrasta, mas ainda assim é considerado valioso e entretenido.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews apontam que o filme tem um ritmo irregular, com uma parte que se arrasta, mas ainda assim é considerado valioso e entretenido.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam as atuações de McConaughey e Leto como o ponto alto da obra, além da crítica ao sistema sanitário e à FDA. Este grupo também valoriza o desenvolvimento emocional do protagonista e o impacto da história, mesmo reconhecendo algumas licenças narrativas.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "8aa481ac3f3559f6685ed31f9d5fdbafe161abd2271f987022372808618c4dea"
+}

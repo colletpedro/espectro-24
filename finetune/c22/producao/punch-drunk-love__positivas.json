@@ -1,0 +1,91 @@
+{
+ "slug": "punch-drunk-love",
+ "bucket": "positivas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuação de Adam Sandler",
+    "mencoes_aproximadas": 24,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A atuação de Adam Sandler é destacada como um ponto alto, especialmente por sua capacidade de transformar o personagem em algo crítico e autêntico, longe dos papéis cómicos habituais. Espectadores elogiam sua interpretação como uma das melhores de sua carreira, com destaque para sua expressão de ansiedade e nervosismo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A atuação de Adam Sandler é frequentemente destacada como um ponto alto, especialmente por sua capacidade de transformar o personagem em algo crítico e autêntico, longe dos papéis cómicos habituais. Muitos elogiam sua interpretação como uma das melhores de sua carreira, com destaque para sua expressão de ansiedade e nervosismo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Música e trilha sonora",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A trilha sonora e a música são citadas como elementos que intensificam a experiência, criando uma atmosfera de ansiedade e tensão que acompanha o protagonista. A coluna sonora é descrita como uma força motriz que envolve o espectador, contribuindo para a imersão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e direção de arte",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia e a direção de arte são elogiadas por sua vivacidade, uso de cores e composição de planos que transmitem a soledade e o deslocamento do protagonista. A paleta de cores e a iluminação são mencionadas como elementos que reforçam a atmosfera do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A fotografia e a direção de arte são elogiadas por sua vivacidade, uso de cores e composição de planos que transmitem a soledade e o deslocamento do protagonista. A paleta de cores e a iluminação são frequentemente mencionadas como elementos que reforçam a atmosfera do filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e estrutura narrativa",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O ritmo e a estrutura narrativa são descritos como rápidos e desorientadores, com espectadores sentindo que a trama é confusa, mas isso é visto como parte da experiência única e imersiva do filme. Outros apreciam a forma como a narrativa é conduzida, com momentos que geram tensão e imersão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O ritmo e a estrutura narrativa são descritos como rápidos e desorientadores, com alguns espectadores sentindo que a trama é confusa, mas isso é visto como parte da experiência única e imersiva do filme. Outros apreciam a forma como a narrativa é conduzida, com momentos que geram tensão e imersão.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Romance e desenvolvimento de personagens",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O romance e o desenvolvimento do personagem principal são destacados como centrais para a mensagem do filme, com o amor sendo visto como uma força que liberta e transforma o protagonista. A jornada de Barry é descrita como um caminho de autoconhecimento e aceitação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação com outras obras de PTA",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews comparam o filme a outras obras de Paul Thomas Anderson, como ",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews comparam o filme a outras obras de Paul Thomas Anderson, como ",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a atuação de Adam Sandler, a música e a fotografia como pontos altos, além de elogiarem o romance e o desenvolvimento do personagem. Este grupo enxerga o filme como uma experiência única e imersiva, apesar de alguns momentos serem descritos como confusos ou desorientadores.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "9c54fb1e5dfc3cc9c455fda6796b8dea9529e922f42f83eadd879d95914908b3"
+}

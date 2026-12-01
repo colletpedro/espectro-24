@@ -1,0 +1,91 @@
+{
+ "slug": "how-to-train-your-dragon",
+ "bucket": "negativas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Roteiro fraco e previsível",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews criticam o roteiro por parecer uma história já vista, sem surpresas ou desenvolvimento significativo, deixando a narrativa arrastada e sem engajamento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews criticam o roteiro por parecer uma história já vista muitas vezes, sem surpresas ou desenvolvimento significativo, deixando a narrativa arrastada e sem engajamento.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens irritantes e desenvolvimento limitado",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores comentam que o protagonista é irritante, faz escolhas bobas e que o relacionamento entre ele e o dragão, apesar de bonito, não é suficiente para compensar o fato de que os personagens não se desenvolvem de forma convincente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos comentam que o protagonista é irritante, faz escolhas bobas e que o relacionamento entre ele e o dragão, apesar de bonito, não é suficiente para compensar o fato de que os personagens não se desenvolvem de forma convincente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de humor ou tom infantil excessivo",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores acham o filme sem graça ou que o humor é muito infantil, o que não agradaria a um público adulto, tornando a experiência tediosa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Alguns espectadores acham o filme sem graça ou que o humor é muito infantil, o que não agradaria a um público adulto, tornando a experiência tediosa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro descrente da originalidade",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Há críticas que dizem que o filme não é fiel à obra literária e que todas as ideias são recicladas, sem trazer nada novo ou surpreendente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de ritmo e tédio",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Certos relatos mencionam que o filme perde o ritmo, especialmente em comparação com outros desenhos animados, resultando em uma experiência arrastada e pouco envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Alguns relatos mencionam que o filme perde o ritmo, especialmente em comparação com outros desenhos animados, resultando em uma experiência arrastada e pouco envolvente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Animação e estilo considerados ruins",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas criticam a animação por ser bonita apenas em certos momentos, e o estilo de desenho parece desagradável ou pouco refinado, especialmente para um público adulto.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas pessoas criticam a animação por ser bonita apenas em certos momentos, e o estilo de desenho parece desagradável ou pouco refinado, especialmente para um público adulto.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam principalmente problemas de roteiro, personagens irritantes e falta de originalidade, além de considerarem o filme tedioso e sem humor adequado para adultos. Este grupo parece estar em desacordo com a recepção geral do filme, que muitas vezes o elogia.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "cd4de0e04a497f3e9e9ba3244dc85930b8fe41eee2831cabc03bd9bc7aef3353"
+}

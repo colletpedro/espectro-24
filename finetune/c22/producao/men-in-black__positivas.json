@@ -1,0 +1,91 @@
+{
+ "slug": "men-in-black",
+ "bucket": "positivas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Charmo e nostalgia",
+    "mencoes_aproximadas": 25,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Fãs descrevem a obra como um clássico dos anos 90 que ainda ressoa com a mesma graça, lembrando momentos da infância e fazendo a experiência de assistir parecer mágica.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos fãs descrevem a obra como um clássico dos anos 90 que ainda ressoa com a mesma graça, lembrando momentos da infância e fazendo a experiência de assistir parecer mágica.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor e entretenimento",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A crítica positiva destaca o humor leve e as piadas que ainda são eficazes, com brincadeiras e situações absurdas que mantêm o filme divertido sem jamais se tomar serio.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Dinâmica entre Will Smith e Tommy Lee Jones",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A química entre os dois protagonistas é citada como um dos pontos altos, com a energia de Will Smith contrastando com a seriedade e o sarcasmo de Tommy Lee Jones.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A química entre os dois protagonistas é frequentemente citada como um dos pontos altos, com a energia de Will Smith contrastando com a seriedade e o sarcasmo de Tommy Lee Jones.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Efeitos práticos e design de criaturas",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews elogiam os efeitos práticos e o design de criaturas, mesmo que reconheçam que a tecnologia deixa um pouco a desejar em comparação com filmes modernos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews elogiam os efeitos práticos e o design de criaturas, mesmo que reconheçam que a tecnologia deixa um pouco a desejar em comparação com filmes modernos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e premissa",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A premissa de uma agência secreta que cuida dos alienígenas entre nós é destacada como original e envolvente, mesmo que espectadores a considerem simples.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A premissa de uma agência secreta que cuida dos alienígenas entre nós é frequentemente destacada como original e envolvente, mesmo que alguns a considerem simples.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação com a trilogia e sequências posteriores",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews mencionam que o filme seria mais memorável sem os sequenciadores, ou que a premissa é tão boa que sequências posteriores parecem redundantes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews mencionam que o filme seria mais memorável sem os sequenciadores, ou que a premissa é tão boa que sequências posteriores parecem redundantes.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam o charme e a nostalgia da obra, o humor leve e a química entre os protagonistas. Muitos elogiam os efeitos práticos e a premissa envolvente, embora alguns reconheçam que o filme soa mais simples do que alguns de seus sequenciadores.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "c95bdbbaa471272717020f9e02a38db3aeb731b3565a6137e93b168d1a1bdf00"
+}

@@ -1,0 +1,91 @@
+{
+ "slug": "a-fistful-of-dollars",
+ "bucket": "medianas",
+ "ok": true,
+ "origem": "c22_fallback_aceito",
+ "quantidade_fallback": "aceito",
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e duração excessiva",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores sentiram que o filme é arrastado e demora a engrenar, com uma trama que parece não avançar de forma fluida. Mesmo com momentos divertidos, o ritmo não sustenta a atenção por todo o tempo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Vários espectadores sentiram que o filme é arrastado e demora a engrenar, com uma trama que parece não avançar de forma fluida. Mesmo com momentos divertidos, o ritmo não sustenta a atenção por todo o tempo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro fraco e trama confusa",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores comentaram que a história é simples e pouco envolvente, com personagens secundários que não contribuem para a narrativa de forma significativa. A construção da trama soa convolvida e sem muito desenvolvimento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Alguns comentaram que a história é simples e pouco envolvente, com personagens secundários que não contribuem para a narrativa de forma significativa. A construção da trama soa convolvida e sem muito desenvolvimento.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e direção de Sergio Leone",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A direção de Sergio Leone é elogiada por sua linguagem visual marcante, com planos de rosto e composição de cenas que influenciaram a fotografia de filmes posteriores. No entanto, espectadores acham que o estilo ainda se sente um pouco rígido.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A direção de Sergio Leone é elogiada por sua linguagem visual marcante, com planos de rosto e composição de cenas que influenciaram a fotografia de muitos filmes posteriores. No entanto, alguns acham que o estilo ainda se sente um pouco rígido.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e score de Ennio Morricone",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A trilha sonora, especialmente a composição de Ennio Morricone, é destacada como um dos pontos altos do filme, sendo descrita como iconica e que eleva a experiência cinematográfica.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A trilha sonora, especialmente a composição de Ennio Morricone, é frequentemente destacada como um dos pontos altos do filme, sendo descrita como iconica e que eleva a experiência cinematográfica.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Clint Eastwood",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A atuação de Clint Eastwood é mencionada como um dos pilares do filme, com seu charme e expressão facial contribuindo para a personagem de forma marcante, mesmo que espectadores achem que o personagem ainda não tenha o mesmo impacto que em filmes posteriores.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A atuação de Clint Eastwood é mencionada como um dos pilares do filme, com seu charme e expressão facial contribuindo para a personagem de forma marcante, mesmo que alguns achem que o personagem ainda não tenha o mesmo impacto que em filmes posteriores.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação com outras obras da trilogia e com Yojimbo",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este filme é comparado ao Yojimbo de Kurosawa e ao Good, the Bad and the Ugly, sendo considerado o menos favorito da trilogia. Espectadores apontam que ele se parece muito com Yojimbo, mas não deixa a mesma impressão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este filme é frequentemente comparado ao Yojimbo de Kurosawa e ao Good, the Bad and the Ugly, sendo considerado o menos favorito da trilogia. Alguns apontam que ele se parece muito com Yojimbo, mas não deixa a mesma impressão.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas destacam que o filme é um clássico de cinema, com uma trilha sonora marcante e uma direção visual influente. No entanto, muitos apontam que o ritmo é lento e a trama pouco envolvente, o que contribui para uma experiência que é apenas razoavelmente divertida.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 1,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "aaf965ac7893bd4de7940ab542d4a1725cb4c7c1c6cfaa016b27220b77b24587"
+}

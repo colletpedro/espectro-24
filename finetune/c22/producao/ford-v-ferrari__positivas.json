@@ -1,0 +1,91 @@
+{
+ "slug": "ford-v-ferrari",
+ "bucket": "positivas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuações de Christian Bale e Matt Damon",
+    "mencoes_aproximadas": 30,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews destacam que as atuações de Christian Bale e Matt Damon são excepcionais, com Bale carregando o papel de forma intensa e Damon complementando bem, criando uma química que faz o espectador se envolver com os personagens.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e tensão das corridas",
+    "mencoes_aproximadas": 25,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticas elogiam o ritmo sustentado e a tensão construída nas sequências de corrida, que são descritas como emocionantes, intensas e bem filmadas, contribuindo para a imersão do espectador.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas críticas elogiam o ritmo sustentado e a tensão construída nas sequências de corrida, que são descritas como emocionantes, intensas e bem filmadas, contribuindo para a imersão do espectador.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e trilha sonora",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia e a trilha sonora são mencionadas como pontos fortes, com destaque para a captura dos detalhes dos carros e o som imersivo que intensifica a experiência de pilotagem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A fotografia e a trilha sonora são frequentemente mencionadas como pontos fortes, com destaque para a captura dos detalhes dos carros e o som imersivo que intensifica a experiência de pilotagem.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Relação entre os personagens",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A amizade entre os protagonistas é citada como um elemento que humaniza a trama, gerando empatia e fazendo o público torcer por eles, mesmo em meio ao desafio técnico da corrida.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A amizade entre os protagonistas é frequentemente citada como um elemento que humaniza a trama, gerando empatia e fazendo o público torcer por eles, mesmo em meio ao desafio técnico da corrida.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elogio à trilha sonora e som",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A trilha sonora e o design de som são destacados como elementos que elevam a experiência, com os sons dos motores e os efeitos de som criando uma atmosfera envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Impacto emocional e final",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews mencionam que o filme é emocionante e que o final, embora tenha gerado algum descontentamento, é poderoso e capaz de provocar sentimentos fortes, como lágrimas e reflexão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews mencionam que o filme é emocionante e que o final, embora tenha gerado algum descontentamento, é poderoso e capaz de provocar sentimentos fortes, como lágrimas e reflexão.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam principalmente as atuações de Christian Bale e Matt Damon, o ritmo e a tensão das corridas, a fotografia e a trilha sonora. Muitos elogiam a química entre os protagonistas e o impacto emocional do filme, apesar de alguns comentários levemente críticos ao final.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "1642702f2c414e300031302840d3bc3292c7940a8d842179b9440d90d5657ecf"
+}

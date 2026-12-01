@@ -1,0 +1,91 @@
+{
+ "slug": "the-pursuit-of-happyness",
+ "bucket": "positivas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Relação pai-filho e empatia",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews destacam como a conexão entre Will Smith e Jaden Smith é genuína e emocionante, tornando a história muito envolvente e capaz de provocar sentimentos intensos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews destacam como a conexão entre Will Smith e Jaden Smith é genuína e emocionante, tornando a história muito envolvente e capaz de provocar sentimentos intensos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e elenco",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As atuações são elogiadas, com destaque para Will Smith e Jaden Smith, que são descritos como capazes de transmitir emoções reais e criar uma química marcante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As atuações são frequentemente elogiadas, com destaque para Will Smith e Jaden Smith, que são descritos como capazes de transmitir emoções reais e criar uma química marcante.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mensagem de superação e motivação",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo de reviews valoriza a mensagem de persistência e superação, com espectadores considerando o filme inspirador e capaz de ensinar lições importantes para a vida.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo de reviews valoriza a mensagem de persistência e superação, com muitos considerando o filme inspirador e capaz de ensinar lições importantes para a vida.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e trilha sonora",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia e a trilha sonora são mencionadas como qualidades que contribuem para a atmosfera e a imersão na história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A fotografia e a trilha sonora são frequentemente mencionadas como qualidades que contribuem para a atmosfera e a imersão na história.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Emoção intensa e impacto emocional",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews descrevem o filme como extremamente emocionante, capaz de provocar lágrimas e deixar uma impressão duradoura.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews descrevem o filme como extremamente emocionante, capaz de provocar lágrimas e deixar uma impressão duradoura.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e desenvolvimento da trama",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews comentam sobre o ritmo da trama, apontando que, embora certos momentos sejam lentos, o desenvolvimento é coerente e a narrativa é envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews comentam sobre o ritmo da trama, apontando que, embora alguns momentos sejam lentos, o desenvolvimento é coerente e a narrativa é envolvente.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a relação pai-filho, as atuações e a mensagem de superação como pontos fortes, além de elogiar a fotografia e a trilha sonora. Muitas reviews também mencionam o impacto emocional intenso e a capacidade do filme de ensinar lições importantes.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "615544547eab7fd4bb48d4b7e64ad99175e4cb80b3fbc5e2d92e0738268ae598"
+}

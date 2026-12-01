@@ -1,0 +1,91 @@
+{
+ "slug": "vertigo",
+ "bucket": "negativas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e arrastado",
+    "mencoes_aproximadas": 25,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que o filme se arrasta demais, com longos trechos em que quase nada acontece, deixando a experiência entediante e difícil de manter o interesse.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que o filme se arrasta demais, com longos trechos em que quase nada acontece, deixando a experiência entediante e difícil de manter o interesse.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro fraco e desenvolvimento insuficiente",
+    "mencoes_aproximadas": 20,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticas reclamam que a trama não é bem desenvolvida, com reviravoltas previsíveis e uma história que parece ter sido construída em cima de um esquema pouco convincente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas críticas reclamam que a trama não é bem desenvolvida, com reviravoltas previsíveis e uma história que parece ter sido construída em cima de um esquema pouco convincente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens pouco cativantes",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca que os personagens não são interessantes ou comoventes, e que a falta de empatia com a trama torna a experiência menos envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Final insatisfatório",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O desfecho é criticado como abrupto e sem sentido, com uma resolução que deixa a impressão de ser mal executada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O desfecho é frequentemente criticado como abrupto e sem sentido, com uma resolução que deixa a impressão de ser mal executada.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagem do protagonista desagradável",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores comentam que o protagonista é um cara irritante e abusivo, o que prejudica a conexão com a história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Alguns comentam que o protagonista é um cara irritante e abusivo, o que prejudica a conexão com a história.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mensagem sobre gênero e misoginia",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que o filme retrata mulheres de forma desumanizante e que a abordagem de gênero é problemática.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews apontam que o filme retrata mulheres de forma desumanizante e que a abordagem de gênero é problemática.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas destacam principalmente o ritmo lento e a falta de desenvolvimento do roteiro, além de personagens pouco cativantes e um final insatisfatório. Este grupo também critica a abordagem de gênero e a construção da trama como insuficientes.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "cee6c132a9a96102dd93cc63fbdd06bfc9a0f37aa9c73485718553d4508bc8e6"
+}

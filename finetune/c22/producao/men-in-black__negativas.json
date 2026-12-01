@@ -1,0 +1,91 @@
+{
+ "slug": "men-in-black",
+ "bucket": "negativas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuações e química dos atores",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews criticam o desempenho de Will Smith, considerando-o pouco convincente ou exagerado, e apontam que a química entre ele e Tommy Lee Jones é boa, mas não impressionante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews criticam o desempenho de Will Smith, considerando-o pouco convincente ou exagerado, e apontam que a química entre ele e Tommy Lee Jones é boa, mas não impressionante.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e trama",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O roteiro é descrito como raso, com uma história que segue um padrão esperado e falta desenvolvimento, além de ter gags e reviravoltas pouco convincentes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O roteiro é frequentemente descrito como raso, com uma história que segue um padrão esperado e falta desenvolvimento, além de ter gags e reviravoltas pouco convincentes.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Efeitos visuais e tecnologia",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews apontam que os efeitos visuais são datados, com uso excessivo de CGI e green screen, e que a tecnologia parece inferior ao que se espera para uma produção da época.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e duração",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores reclamam que o filme é arrastado ou que a trama não se desenvolve de forma satisfatória, especialmente no segundo ato.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Alguns espectadores reclamam que o filme é arrastado ou que a trama não se desenvolve de forma satisfatória, especialmente no segundo ato.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor e tom",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O humor é criticado como previsível, infantil ou pouco engraçado, e o tom geral é considerado sem graça ou sem profundidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparações e nostalgia",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews mencionam que o filme é um clássico de 90, mas que a experiência é diferente do que se espera, e que a nostalgia não compensa as qualidades questionáveis.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews mencionam que o filme é um clássico de 90, mas que a experiência é diferente do que se espera, e que a nostalgia não compensa as qualidades questionáveis.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas destacam principalmente a qualidade inferior dos efeitos visuais e do roteiro, além de críticas à atuação de Will Smith e à falta de profundidade na trama. Este grupo também aponta que o humor e o ritmo não atendem às expectativas, resultando em uma experiência que, embora divertida de forma leve, deixa a desejar.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "4dd8625a464c7a8c511dcd26f066538c65433e897b3e676e67b328cf452e8360"
+}

@@ -1,0 +1,91 @@
+{
+ "slug": "poor-things-2023",
+ "bucket": "positivas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuação de Emma Stone",
+    "mencoes_aproximadas": 25,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews positivas destacam a atuação de Emma Stone como um dos pontos mais fortes do filme, com espectadores considerando-a uma das melhores da carreira e responsável por dar vida à personagem Bella, que se desenvolve de forma autêntica e marcante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As reviews positivas destacam a atuação de Emma Stone como um dos pontos mais fortes do filme, com muitos considerando-a uma das melhores da carreira e responsável por dar vida à personagem Bella, que se desenvolve de forma autêntica e marcante.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Estética e fotografia",
+    "mencoes_aproximadas": 20,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A estética visual e a fotografia são amplamente elogiadas, com críticas positivas descrevendo os cenários, a direção de arte, a produção e o uso de cores como elementos que criam uma atmosfera única e envolvente, contribuindo para a experiência surreal do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagem e desenvolvimento",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O desenvolvimento da personagem Bella e sua jornada de descoberta são citados como aspectos que geram fascínio e admiração, com espectadores apontando que a evolução da personagem é interessante e que sua curiosidade e autonomia são pontos fortes da narrativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O desenvolvimento da personagem Bella e sua jornada de descoberta são frequentemente citados como aspectos que geram fascínio e admiração, com muitos apontando que a evolução da personagem é interessante e que sua curiosidade e autonomia são pontos fortes da narrativa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e estrutura",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews positivas mencionam que o ritmo do filme é irregular, com momentos em que a narrativa perde a atenção, especialmente na segunda metade, mas que a obra ainda é considerada entretentimento e bem executada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews positivas mencionam que o ritmo do filme é irregular, com momentos em que a narrativa perde a atenção, especialmente na segunda metade, mas que a obra ainda é considerada entretentimento e bem executada.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Controvérsia e crítica social",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A abordagem do filme em relação a temas como liberdade feminina, sexualidade e crítica social gera uma reação polarizada, com certos apoiadores elogiando a ousadia e outros questionando a representação e o foco na sexualidade, mesmo que reconhecendo a complexidade do roteiro.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A abordagem do filme em relação a temas como liberdade feminina, sexualidade e crítica social gera uma reação polarizada, com alguns apoiadores elogiando a ousadia e outros questionando a representação e o foco na sexualidade, mesmo que reconhecendo a complexidade do roteiro.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Finais e conclusão",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A conclusão do filme é mencionada como um ponto que pode ser longa ou que traz uma sensação de tédio, mas ainda assim é vista como satisfatória, contribuindo para a mensagem final da história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas analisadas destacam a atuação de Emma Stone, a estética visual impressionante e o desenvolvimento da personagem como os pontos mais elogiados. Mesmo com críticas pontuais ao ritmo e à abordagem de certos temas, este grupo ainda considera o filme uma obra ambiciosa e original.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "a10ef553e33e680108f31b6d33fb584acf2d4d2f65196adc34bd937f23c92e83"
+}

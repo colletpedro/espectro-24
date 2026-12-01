@@ -1,0 +1,91 @@
+{
+ "slug": "vertigo",
+ "bucket": "medianas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e falta de sustentação",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas reclamam que o filme se arrasta em certos momentos e perde o fôlego, especialmente na segunda metade, sem recuperar a energia perdida.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas reclamam que o filme se arrasta em certos momentos e perde o fôlego, especialmente na segunda metade, sem recuperar a energia perdida.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Final abrupto e insatisfatório",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas deste grupo criticam o desfecho como sendo abrupto e fraco, deixando a história sem um encerramento satisfatório.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas pessoas deste grupo criticam o desfecho como sendo abrupto e fraco, deixando a história sem um encerramento satisfatório.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Cinematografia e técnica impressionantes",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo reconhece a qualidade técnica do filme, destacando a fotografia, a montagem e os efeitos visuais que antecipam a era do cinema moderno.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Romance forçado e relações desequilibradas",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticos medianos consideram o romance entre os personagens artificial e forçado, com um equilíbrio de poder prejudicando a credibilidade da trama.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Alguns críticos medianos consideram o romance entre os personagens artificial e forçado, com um equilíbrio de poder prejudicando a credibilidade da trama.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Desenvolvimento de personagens fraco",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que os personagens são pouco desenvolvidos, tornando difícil se importar com suas ações e decisões.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews apontam que os personagens são pouco desenvolvidos, tornando difícil se importar com suas ações e decisões.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Expectativa superada ou comparação com obras anteriores",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo menciona que as expectativas criadas por obras anteriores de Hitchcock foram superadas, resultando em uma experiência menos marcante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas destacam a técnica impressionante e a cinematografia do filme, porém apontam problemas de ritmo lento, final abrupto e desenvolvimento de personagens fraco. Este grupo também critica o romance forçado e a relação desequilibrada entre os personagens.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "9b242b844fd7d7e545c1c6d5c9d754e7d125d0ee464740194ac25a4a66eacb83"
+}

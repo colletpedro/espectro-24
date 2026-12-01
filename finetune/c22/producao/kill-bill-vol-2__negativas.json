@@ -1,0 +1,91 @@
+{
+ "slug": "kill-bill-vol-2",
+ "bucket": "negativas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e duração excessiva",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews deste grupo reclamam que o filme é muito mais lento que o primeiro, com longos diálogos e cenas que parecem se arrastar, tornando a experiência cansativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews deste grupo reclamam que o filme é muito mais lento que o primeiro, com longos diálogos e cenas que parecem se arrastar, tornando a experiência cansativa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Diálogos arrastados e falta de ação",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticos negativos consideram que o roteiro é excessivamente dialogado, com longos monólogos que não acrescentam à narrativa, e que o filme carece de ação em comparação com o primeiro volume.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos críticos negativos consideram que o roteiro é excessivamente dialogado, com longos monólogos que não acrescentam à narrativa, e que o filme carece de ação em comparação com o primeiro volume.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Misinogia e tratamento desrespeitoso da personagem feminina",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca que o filme traz uma abordagem misógina e desrespeitosa para a personagem feminina, com cenas em que ela é humilhada e tratada de forma condescendente por personagens masculinos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro fraco e falta de profundidade",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Comentários apontam que o roteiro é confuso e superficial, com desenvolvimento de personagens limitado e uma trama que não se sustenta em pé de igualdade com o primeiro filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Alguns comentários apontam que o roteiro é confuso e superficial, com desenvolvimento de personagens limitado e uma trama que não se sustenta em pé de igualdade com o primeiro filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Final fraco e decepção em relação ao primeiro volume",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores esperavam um desfecho mais impactante e satisfeito, mas consideram o final deste filme morno e inferior ao que foi oferecido no primeiro volume.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos espectadores esperavam um desfecho mais impactante e satisfeito, mas consideram o final deste filme morno e inferior ao que foi oferecido no primeiro volume.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens secundários e cenas de treinamento pouco interessantes",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews criticam a falta de profundidade dos personagens secundários e a parte do treinamento com o mestre chinês, que é vista como arrastada e pouco envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews criticam a falta de profundidade dos personagens secundários e a parte do treinamento com o mestre chinês, que é vista como arrastada e pouco envolvente.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas destacam principalmente o ritmo lento, os diálogos arrastados e a falta de ação em relação ao primeiro volume, além de apontarem uma abordagem misógina e um roteiro fraco. Este grupo também expressa decepção em relação ao desfecho e à profundidade dos personagens.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "20028ba82876d59cdac1c6bd0452efdab75e87c545379bd6e06cbe5b8fb9480b"
+}

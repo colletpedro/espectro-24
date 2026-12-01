@@ -1,0 +1,91 @@
+{
+ "slug": "for-a-few-dollars-more",
+ "bucket": "medianas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Roteiro e desenvolvimento da trama",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas criticam o roteiro por ser mais complexo e menos envolvente do que a primeira parte da trilogia, com subtramas e traições que parecem ser introduzidas apenas para prolongar a história, resultando em uma narrativa confusa e pouco satisfatória no desfecho.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas criticam o roteiro por ser mais complexo e menos envolvente do que a primeira parte da trilogia, com subtramas e traições que parecem ser introduzidas apenas para prolongar a história, resultando em uma narrativa confusa e pouco satisfatória no desfecho.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e duração",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca que o filme é mais longo e lento do que a prequela, com longos períodos de tédio e uma sensação de que a trama se arrasta, especialmente no segundo ato, o que prejudica o engajamento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e atuações",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas apontam que os personagens são mais unidimensionais e pouco carismáticos, com uma falta de desenvolvimento que torna difícil se interessar por eles, embora a atuação de Clint Eastwood e Lee Van Cleef seja elogiada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas apontam que os personagens são mais unidimensionais e pouco carismáticos, com uma falta de desenvolvimento que torna difícil se interessar por eles, embora a atuação de Clint Eastwood e Lee Van Cleef seja elogiada.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Música e som",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A música de Ennio Morricone é mencionada como um ponto alto, com a temática da pulseira de relógio e a trilha sonora contribuindo para a atmosfera e a tensão, mesmo que espectadores apontem que o som e os efeitos de som possam arrastarem a atenção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A música de Ennio Morricone é frequentemente mencionada como um ponto alto, com a temática da pulseira de relógio e a trilha sonora contribuindo para a atmosfera e a tensão, mesmo que alguns apontem que o som e os efeitos de som possam arrastarem a atenção.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Estilo e direção",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O estilo único de Sergio Leone, com os enquadramentos e a montagem, é elogiado, mas reviews medianas dizem que ele se perde em estilo e deixou a sustentação da trama em segundo plano.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O estilo único de Sergio Leone, com os enquadramentos e a montagem, é elogiado, mas algumas reviews medianas dizem que ele se perde em estilo e deixou a sustentação da trama em segundo plano.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação com a primeira parte da trilogia",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas comparam o filme à prequela, considerando-o menos impactante e mais fraco, embora ainda reconheçam a qualidade e o valor histórico da obra.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews medianas comparam o filme à prequela, considerando-o menos impactante e mais fraco, embora ainda reconheçam a qualidade e o valor histórico da obra.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam que o filme é bom, mas não chega ao mesmo nível da primeira parte da trilogia, com críticas recorrentes ao ritmo lento, ao roteiro mais complexo e aos personagens pouco desenvolvidos, mesmo que a música e o estilo sejam destacados.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "5d8d96ea64175ac898ab6cec087aa8fa028ed783b47d9860071b3b97d9707272"
+}

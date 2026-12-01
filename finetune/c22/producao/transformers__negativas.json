@@ -1,0 +1,91 @@
+{
+ "slug": "transformers",
+ "bucket": "negativas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Roteiro confuso e sem sentido",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas apontam que o roteiro é excessivamente complexo e sem lógica, com subtramas que se entrelaçam de forma desorganizada, tornando difícil acompanhar a história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Diálogos pastelão e sem graça",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticas reclamam que os diálogos soam antiquados e sem naturalidade, com piadas forçadas e uma linguagem que soa como saída de uma casa de festas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas críticas reclamam que os diálogos soam antiquados e sem naturalidade, com piadas forçadas e uma linguagem que soa como saída de uma casa de festas.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações insuficientes e personagens sem carisma",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo considera que as atuações não sustentam a obra, com personagens que carecem de desenvolvimento e que a falta de carisma deixa a experiência tediosa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro de propaganda militar e misoginia",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que o filme inclui uma propaganda militar excessiva e que trata as mulheres de forma objectificante, focando na sexualização de Megan Fox.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews apontam que o filme inclui uma propaganda militar excessiva e que trata as mulheres de forma objectificante, focando na sexualização de Megan Fox.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Duração longa e ritmo arrastado",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticas consideram que o filme se arrasta e que a duração de quase três horas faz com que o espectador perca o interesse, com longos períodos sem ação dos Transformers.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias críticas consideram que o filme se arrasta e que a duração de quase três horas faz com que o espectador perca o interesse, com longos períodos sem ação dos Transformers.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de ação dos Transformers",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca que os Transformers não estão presentes suficientemente, sendo substituídos por cenas humanas que parecem ter sido incluídas apenas para enriquecer o roteiro.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo destaca que os Transformers não estão presentes suficientemente, sendo frequentemente substituídos por cenas humanas que parecem ter sido incluídas apenas para enriquecer o roteiro.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo criticam principalmente o roteiro confuso e sem sentido, os diálogos pastelão e a falta de ação dos Transformers. Muitos também apontam a propaganda militar e a misoginia como fatores que prejudicam a experiência.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "540d6c638ef3928294607f587135318922de4e4002ba340bf3e62c002ea5698c"
+}

@@ -1,0 +1,91 @@
+{
+ "slug": "moneyball",
+ "bucket": "positivas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuação de Brad Pitt",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A atuação de Brad Pitt é elogiada como um dos destaques do filme, carregando a carisma e a gravidade do personagem com naturalidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A atuação de Brad Pitt é frequentemente elogiada como um dos destaques do filme, carregando a carisma e a gravidade do personagem com naturalidade.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e diálogos inteligentes",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O roteiro é descrito como afiado e envolvente, com diálogos que desafiam o pensamento convencional e apresentam uma abordagem estratégica interessante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e diálogos inteligentes",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O roteiro é descrito como afiado e envolvente, com diálogos que desafiam o pensamento convencional e apresentam uma abordagem estratégica interessante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mensagem sobre análise de dados e mudanças no esporte",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O filme é visto como um retrato da revolução analítica no esporte, mostrando como a análise de dados pode desafiar práticas tradicionais e inspirar mudanças em outros esportes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e ritmo",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia é elogiada por sua beleza e a abordagem do ritmo do filme é considerada envolvente, com momentos de tensão que sustentam a narrativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagem de Billy Beane e sua motivação",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A complexidade do personagem de Billy Beane, sua ambição e a luta contra a resistência interna são pontos que geram identificação e admiração.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a atuação de Brad Pitt, o roteiro inteligente e a mensagem sobre a revolução analítica no esporte. Este grupo valoriza a abordagem estratégica e a capacidade do filme de transformar algo aparentemente técnico em uma experiência emocionante.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "1a0e9fc9b9e74c0f44b312229fd3eb75640182375358a8487722e49672db86d6"
+}

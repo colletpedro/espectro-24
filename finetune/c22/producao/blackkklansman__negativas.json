@@ -1,0 +1,91 @@
+{
+ "slug": "blackkklansman",
+ "bucket": "negativas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo e duração excessiva",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews reclamam que o filme é lento e longo demais, com cenas que parecem se estender por horas, mesmo que a duração oficial seja de duas horas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews reclamam que o filme é lento e longo demais, com cenas que parecem se estender por horas, mesmo que a duração oficial seja de duas horas.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mensagem confusa e falta de nuance",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores acham que o filme se perde em sua mensagem, alternando entre comédia e drama sem conseguir manter um tom consistente, e que a crítica ao racismo é superficial e não aborda a complexidade do problema.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos espectadores acham que o filme se perde em sua mensagem, alternando entre comédia e drama sem conseguir manter um tom consistente, e que a crítica ao racismo é superficial e não aborda a complexidade do problema.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de profundidade na crítica ao racismo e à polícia",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas criticam o filme por não explorar adequadamente a relação entre a polícia e o racismo, reduzindo a questão a um conflito de indivíduos em vez de abordar o sistema estrutural de opressão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro fraco e confusão narrativa",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores comentam que o roteiro é confuso, com diálogos que não contribuem para a história e uma trama que parece deslocada, deixando a narrativa sem direção clara.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos comentam que o roteiro é confuso, com diálogos que não contribuem para a história e uma trama que parece deslocada, deixando a narrativa sem direção clara.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Uso inadequado de humor e comédia",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews afirmam que o filme tenta ser humorístico, mas o humor é artificial e não enriquece a crítica, tornando a experiência desconfortável.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews afirmam que o filme tenta ser humorístico, mas o humor é artificial e não enriquece a crítica, tornando a experiência desconfortável.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de originalidade e comparações desfavoráveis",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews comparam o filme a outras obras de Tarantino ou comédias, criticando a falta de originalidade e a execução menos eficaz do que filmes similares.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Certas reviews comparam o filme a outras obras de Tarantino ou comédias, criticando a falta de originalidade e a execução menos eficaz do que filmes similares.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas apontam para uma experiência desapontadora, marcada por ritmo lento, mensagem confusa e falta de profundidade na crítica ao racismo e à polícia. Este grupo destaca que o filme não entrega no potencial esperado e que sua abordagem é superficial e inadequada para o tema abordado.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "8a2049c47ce1ac85eff36af18fc52e97ea0321c823b24221267d781413da5723"
+}

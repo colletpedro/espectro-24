@@ -1,0 +1,91 @@
+{
+ "slug": "saving-private-ryan",
+ "bucket": "positivas",
+ "ok": true,
+ "origem": "c22_fallback_aceito",
+ "quantidade_fallback": "aceito",
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Fotografia e direção de Spielberg",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A direção de Spielberg é destacada como um trabalho de maestría, com cenas de combate realistas e uma abordagem que transporta o espectador para o meio da guerra.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A direção de Spielberg é frequentemente destacada como um trabalho de maestría, com cenas de combate realistas e uma abordagem que transporta o espectador para o meio da guerra.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Abordagem brutal e realista da guerra",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O filme retrata a guerra de forma intensa e brutal, mostrando os horrores e a humanidade que sobra nesse contexto, deixando uma impressão duradoura.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações (Tom Hanks e Matt Damon)",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As atuações de Tom Hanks e Matt Damon são elogiadas, com destaque para a complexidade e a intensidade que ambos trazem aos seus personagens.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As atuações de Tom Hanks e Matt Damon são frequentemente elogiadas, com destaque para a complexidade e a intensidade que ambos trazem aos seus personagens.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Abertura e cena do Dia D",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A abertura do filme, com a cena do desembarque em Normandia, é descrita como uma das mais impactantes e realistas já filmadas, com uma sequência de ação que mantém o espectador no limite.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Epicidade e escala do filme",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O filme é visto como um épico em todos os sentidos, com uma narrativa que abarca uma missão maior e que consegue equilibrar ação em grande escala com momentos íntimos e pessoais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Duração e ritmo",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews mencionam que o filme é longo e que parte da duração poderia ser mais curta, mas a maioria concorda que a construção do ritmo é eficiente e envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews mencionam que o filme é longo e que parte da duração poderia ser mais curta, mas a maioria concorda que a construção do ritmo é eficiente e envolvente.",
+    "quantidade_pendente": true
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a direção de Spielberg, a abordagem brutal e realista da guerra, as atuações de Tom Hanks e Matt Damon, e a impactante abertura. Este grupo também elogia a epicidade e a escala do filme, embora alguns comentem sobre a duração e o ritmo.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 2,
+ "pendentes_depois": 1,
+ "sintese_c22_sha256": "f5758303d5cd2a2a39411dcd06af50703ac6c2985eb1dfda8adec84692d472c8"
+}

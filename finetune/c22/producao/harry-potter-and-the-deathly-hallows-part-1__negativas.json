@@ -1,0 +1,91 @@
+{
+ "slug": "harry-potter-and-the-deathly-hallows-part-1",
+ "bucket": "negativas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e arrastado",
+    "mencoes_aproximadas": 30,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews criticam a demora e a monotonia da trama, com longos períodos de caminhada pela floresta e pouca ação, fazendo com que o filme pareça se estender desnecessariamente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews criticam a demora e a monotonia da trama, com longos períodos de caminhada pela floresta e pouca ação, fazendo com que o filme pareça se estender desnecessariamente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro fraco e falta de plot",
+    "mencoes_aproximadas": 25,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo aponta que a história parece se perder em detalhes secundários, com uma trama pouco envolvente e momentos em que a narrativa se interrompe ou muda de direção de forma abrupta.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e atuações criticadas",
+    "mencoes_aproximadas": 20,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews mencionam que a atuação é desinteressante, com personagens que parecem entediados e diálogos banais, e que certos personagens, como Ron, tornam-se irritantes ao longo da saga.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews mencionam que a atuação é desinteressante, com personagens que parecem entediados e diálogos banais, e que certos personagens, como Ron, tornam-se irritantes ao longo da saga.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mundo mágico e magia pouco inspiradores",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores comentam que o filme perde o encanto da magia, fazendo a magia parecer sem graça, com combates que se assemelham a tiroteios e uma falta de visualização criativa da magia.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Alguns comentam que o filme perde o encanto da magia, fazendo a magia parecer sem graça, com combates que se assemelham a tiroteios e uma falta de visualização criativa da magia.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Divisão em duas partes e dinheiro fácil",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo critica a divisão do filme em duas partes como um golpe de marketing, considerando que poderia ter sido adaptado em um único longa-metragem, e que isso resulta em um filme que não justifica a duração.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Sentimento de desgosto e frustração",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews expressam frustração e desgosto, dizendo que o filme é um desperdício de tempo e que, por mais que tenha momentos bons, a experiência geral é arrastada e sem interesse.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews expressam frustração e desgosto, dizendo que o filme é um desperdício de tempo e que, por mais que tenha momentos bons, a experiência geral é arrastada e sem interesse.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam principalmente o ritmo lento, o roteiro fraco e a falta de ação, com muitos reclamando que o filme se estende demais e não oferece uma experiência envolvente. Além disso, a divisão em duas partes é criticada como um artifício para ganhar dinheiro, e a magia parece perder o encanto que era esperado da saga.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "af5ce1ec2c6957f777f9c9b8d615867bbc6f993d724f00f159cf458b61cb18b6"
+}

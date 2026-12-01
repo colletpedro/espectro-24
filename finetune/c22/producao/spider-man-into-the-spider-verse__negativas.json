@@ -1,0 +1,91 @@
+{
+ "slug": "spider-man-into-the-spider-verse",
+ "bucket": "negativas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Animação bonita, mas não suficiente para sustentar a história",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A animação é elogiada por espectadores, mas este grupo considera que ela não é suficiente para tornar o filme bom, com comentários sobre a narrativa ser confusa e os desenhos não contribuírem para a trama.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A animação é elogiada por muitos, mas este grupo considera que ela não é suficiente para tornar o filme bom, com comentários sobre a narrativa ser confusa e os desenhos não contribuírem para a trama.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro previsível e narrativa mal estruturada",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Comentários criticam o roteiro por ser previsível e a história por ser mal organizada, com vilões e uma trama que não se desenvolve de forma satisfatória.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Vários comentários criticam o roteiro por ser previsível e a história por ser mal organizada, com vários vilões e uma trama que não se desenvolve de forma satisfatória.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens mal desenvolvidos e vilões fracos",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Há reclamações de que os personagens não são bem desenvolvidos e que os vilões, especialmente o líder, são superficiais e não têm motivações interessantes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Música e som irritantes",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores mencionam que a música é irritante, com o som sendo um fator negativo que torna a experiência menos agradável.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Alguns espectadores mencionam que a música é irritante, com o som sendo um fator negativo que torna a experiência menos agradável.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e personagens que não engajam",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores dizem que não se envolveram com a história, achando que os personagens são pouco interessantes e a trama pouco envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos espectadores dizem que não se envolveram com a história, achando que os personagens são pouco interessantes e a trama pouco envolvente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Expectativa alta e frustração com o resultado",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Comentários apontam que o filme não correspondeu às altas expectativas, deixando uma sensação de decepção e de que a animação não foi o suficiente para justificar o hype.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Alguns comentários apontam que o filme não correspondeu às altas expectativas, deixando uma sensação de decepção e de que a animação não foi o suficiente para justificar o hype.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam que a animação, embora bonita, não sustenta a história, que o roteiro é previsível e mal estruturado, e que os personagens e vilões são mal desenvolvidos. A música também é citada como irritante, contribuindo para uma experiência que não engaja.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "e0d50a3a1acaa85def4724886d942ef68de51b12ba2824a0368106b36da0146e"
+}

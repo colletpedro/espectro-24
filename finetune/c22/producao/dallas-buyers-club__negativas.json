@@ -1,0 +1,91 @@
+{
+ "slug": "dallas-buyers-club",
+ "bucket": "negativas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Tomada de poder e narrativa do resgatador branco",
+    "mencoes_aproximadas": 25,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews criticam a abordagem que mostra um homem branco, heterossexual e homofóbico como protagonista para contar a história da crise do AIDS, transformando-o em um resgatador que salva a comunidade LGBTQ+, o que é visto como uma forma de heroização e um tom de santo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de profundidade e roteiro fraco",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que a história é pouco envolvente, com uma trama que se repete, falta de desenvolvimento orgânico e uma narrativa artificial que não entrega uma experiência realmente impactante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews apontam que a história é pouco envolvente, com uma trama que se repete, falta de desenvolvimento orgânico e uma narrativa artificial que não entrega uma experiência realmente impactante.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Representação e retrato da comunidade LGBTQ+",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Há críticas à falta de representação da comunidade LGBTQ+, especialmente à falta de um ator trans no papel de Rayon, e à forma como a personagem trans é retratada de maneira reducionista e que reforça estereótipos negativos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e elenco",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Apesar de elogios às atuações de Matthew McConaughey e Jared Leto, espectadores comentam que a química entre eles e o desempenho de Leto são pontos positivos, mas não bastam para compensar as falhas do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Apesar de elogios às atuações de Matthew McConaughey e Jared Leto, alguns comentam que a química entre eles e o desempenho de Leto são pontos positivos, mas não bastam para compensar as falhas do filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falso retrato da realidade e falta de veracidade",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que a história é distorcida, com personagens que não existem na realidade e uma abordagem que simplifica a complexidade da crise do AIDS, gerando retratos falsos e prejudiciais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews apontam que a história é distorcida, com personagens que não existem na realidade e uma abordagem que simplifica a complexidade da crise do AIDS, gerando retratos falsos e prejudiciais.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento e falta de envolvimento",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews mencionam que o filme é arrastado, sem muita emoção e que o espectador fica entediado, sem se conectar com os personagens ou a trama.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews mencionam que o filme é arrastado, sem muita emoção e que o espectador fica entediado, sem se conectar com os personagens ou a trama.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas destacam principalmente a narrativa do resgatador branco, a falta de profundidade e o roteiro fraco, além da representação inadequada da comunidade LGBTQ+. Embora reconheçam boas atuações, este grupo critica a abordagem como superficial e desconectada da realidade da crise do AIDS.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "e618036ede5dcea54ba3a483b5a5960f10bb7abd1c3fb0e775922ee967e85cb1"
+}

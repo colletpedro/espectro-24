@@ -1,0 +1,91 @@
+{
+ "slug": "the-big-lebowski",
+ "bucket": "negativas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e tédio",
+    "mencoes_aproximadas": 20,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews reclamam que o filme é cansativo e demorado, com longos períodos em que a ação se repete sem ganho de interesse. Espectadores descrevem a experiência como uma tentativa de fazer o espectador se divertir que acaba resultando em tédio.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews reclamam que o filme é cansativo e demorado, com longos períodos em que a ação se repete sem ganho de interesse. Alguns descrevem a experiência como uma tentativa de fazer o espectador se divertir que acaba resultando em tédio.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor absurdo e falta de risadas",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores dizem não ter se divertido com o humor do filme, que eles consideram absurdo e sem graça. Reviews mencionam que as piadas parecem forçadas ou que o filme não é engraçado, apesar de ter certas sequências que geram risadas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos espectadores dizem não ter se divertido com o humor do filme, que eles consideram absurdo e sem graça. Algumas reviews mencionam que as piadas parecem forçadas ou que o filme não é engraçado, apesar de ter algumas sequências que geram risadas.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro confuso e sem sentido",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca que a trama é difícil de acompanhar, com mudanças constantes de direção e uma narrativa que parece arrastada. Espectadores apontam que a falta de uma estrutura clara prejudica a experiência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo destaca que a trama é difícil de acompanhar, com mudanças constantes de direção e uma narrativa que parece arrastada. Alguns apontam que a falta de uma estrutura clara prejudica a experiência.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens sem carisma",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews criticam a ausência de carisma dos personagens, considerando-os antipáticos ou pouco interessantes. Espectadores afirmam que não conseguiram se importar com os personagens, o que prejudicou a conexão emocional.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews criticam a ausência de carisma dos personagens, considerando-os antipáticos ou pouco interessantes. Alguns espectadores afirmam que não conseguiram se importar com os personagens, o que prejudicou a conexão emocional.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de ritmo e cenas que não se encaixam",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que o filme não tem um ritmo coerente e que certas cenas parecem forçadas ou fora de lugar, contribuindo para a sensação de que a história não tem um propósito claro.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews apontam que o filme não tem um ritmo coerente e que certas cenas parecem forçadas ou fora de lugar, contribuindo para a sensação de que a história não tem um propósito claro.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações boas mas sem compensar",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo reconhece que as atuações são competentes, mas afirma que elas não foram suficientes para salvar o filme. Reviews mencionam que a qualidade do elenco não foi capaz de transformar o filme em algo divertido.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo reconhece que as atuações são competentes, mas afirma que elas não foram suficientes para salvar o filme. Algumas reviews mencionam que a qualidade do elenco não foi capaz de transformar o filme em algo divertido.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas destacam principalmente o ritmo lento, o humor absurdo e a falta de graça, além de um roteiro confuso e personagens sem carisma. Este grupo não conseguiu se engajar com o filme, apesar de reconhecer alguns aspectos técnicos como a fotografia ou a direção.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "bb73cc2119f96c28a7ca8ca77008168ab3ed32b0d8442a036903443d84ad1cde"
+}

@@ -1,0 +1,91 @@
+{
+ "slug": "the-good-the-bad-and-the-ugly",
+ "bucket": "positivas",
+ "ok": true,
+ "origem": "c22_fallback_aceito",
+ "quantidade_fallback": "aceito",
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Duração e ritmo",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores comentam que o filme tem quase três horas e que o ritmo é irregular, com momentos que parecem arrastados, mas que ainda assim consideram a experiência valiosa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Vários espectadores comentam que o filme tem quase três horas e que o ritmo é irregular, com momentos que parecem arrastados, mas que ainda assim consideram a experiência valiosa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e música",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A trilha sonora, especialmente a música de Ennio Morricone, é elogiada como sendo um dos pontos altos, com espectadores descrevendo-a como icônica e capaz de elevar as cenas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A trilha sonora, especialmente a música de Ennio Morricone, é frequentemente elogiada como sendo um dos pontos altos, com muitos descrevendo-a como icônica e capaz de elevar as cenas.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e personagens",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As atuações dos três protagonistas são destacadas, com espectadores considerando que cada um carrega sua própria personalidade e que a relação entre eles é um dos aspectos mais interessantes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As atuações dos três protagonistas são frequentemente destacadas, com alguns considerando que cada um carrega sua própria personalidade e que a relação entre eles é um dos aspectos mais interessantes.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e direção de arte",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia, a direção de arte e os cenários são mencionados como impressionantes, com espectadores elogiando a forma como a imagem e o ambiente contribuem para a atmosfera do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A fotografia, a direção de arte e os cenários são mencionados como impressionantes, com muitos elogiando a forma como a imagem e o ambiente contribuem para a atmosfera do filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Impacto cultural e legado",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores reconhecem o filme como um clássico e um marco para o gênero western, influenciando outros trabalhos e sendo considerado uma referência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos espectadores reconhecem o filme como um clássico e um marco para o gênero western, influenciando outros trabalhos e sendo considerado uma referência.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Uso de silêncio e tensão",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O uso de silêncio e a construção de tensão são apontados como técnicas eficazes que aumentam a imersão e a profundidade da experiência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a trilha sonora, as atuações e a fotografia como pontos fortes, além de reconhecerem o filme como um clássico do gênero western. Apesar de alguns comentarem que a duração e o ritmo podem ser desafiadores, a maioria ainda considera a experiência valiosa e impactante.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 1,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "87f316d540fd58aee7b6c1ceca70c445674c2324c2175d20fda83f7b43db2574"
+}

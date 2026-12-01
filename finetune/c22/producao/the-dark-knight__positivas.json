@@ -1,0 +1,91 @@
+{
+ "slug": "the-dark-knight",
+ "bucket": "positivas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuação de Heath Ledger como Joker",
+    "mencoes_aproximadas": 28,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews positivas destacam a atuação de Heath Ledger como o Joker como uma das melhores da história do cinema, com uma performance que redefine vilões no cinema. Espectadores descrevem sua interpretação como mágica e carismática, capaz de transmitir a essência do personagem de forma tão convincente que quase parece real.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As reviews positivas destacam a atuação de Heath Ledger como o Joker como uma das melhores da história do cinema, com uma performance que redefine vilões no cinema. Muitos descrevem sua interpretação como mágica e carismática, capaz de transmitir a essência do personagem de forma tão convincente que quase parece real.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e direção de Christopher Nolan",
+    "mencoes_aproximadas": 25,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O roteiro e a direção de Christopher Nolan são elogiados por sua complexidade, profundidade e habilidade em equilibrar ação, drama e reflexão filosófica. Reviews mencionam que a trama é bem construída e que a direção demonstra uma maturidade técnica impressionante, com uma narrativa que se desenvolve de forma envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O roteiro e a direção de Christopher Nolan são frequentemente elogiados por sua complexidade, profundidade e habilidade em equilibrar ação, drama e reflexão filosófica. Várias reviews mencionam que a trama é bem construída e que a direção demonstra uma maturidade técnica impressionante, com uma narrativa que se desenvolve de forma envolvente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elogio à trilha sonora e à fotografia",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A trilha sonora e a fotografia são elogiadas por criar uma atmosfera intensa e sombria que complementa o ritmo acelerado e as cenas de ação. Reviews mencionam que a fotografia contribui para o impacto visual, com um estilo que se destaca pela sua capacidade de transmitir tensão e drama.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A trilha sonora e a fotografia são elogiadas por criar uma atmosfera intensa e sombria que complementa o ritmo acelerado e as cenas de ação. Algumas reviews mencionam que a fotografia contribui para o impacto visual, com um estilo que se destaca pela sua capacidade de transmitir tensão e drama.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Christian Bale como Batman",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A atuação de Christian Bale como Batman recebe elogios por sua consistência e por carregar o peso da trama de forma sólida. Apesar de críticos mencionarem que a versão de Bale não é tão boa quanto a de Matt Reeves, espectadores reconhecem sua contribuição para a construção do personagem e a autenticidade da trama.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A atuação de Christian Bale como Batman recebe elogios por sua consistência e por carregar o peso da trama de forma sólida. Apesar de alguns críticos mencionarem que a versão de Bale não é tão boa quanto a de Matt Reeves, muitos reconhecem sua contribuição para a construção do personagem e a autenticidade da trama.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ação e cenas de perseguição",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As cenas de ação e perseguição são citadas como um dos pontos altos do filme, com momentos que impressionam pela sua execução e pela intensidade. Reviews mencionam que a ação é bem planejada e que as cenas de perseguição são dinâmicas e bem executadas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As cenas de ação e perseguição são frequentemente citadas como um dos pontos altos do filme, com momentos que impressionam pela sua execução e pela intensidade. Algumas reviews mencionam que a ação é bem planejada e que as cenas de perseguição são dinâmicas e bem executadas.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elogio ao impacto emocional e à mensagem do filme",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O impacto emocional e a mensagem do filme são destacados por reviews, com espectadores descrevendo a trama como uma obra que provoca reflexão sobre moral, esperança e responsabilidade. A mensagem de que a esperança pode ser um fator de esperança em tempos difíceis é mencionada como um dos aspectos mais fortes do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O impacto emocional e a mensagem do filme são destacados por várias reviews, com muitos descrevendo a trama como uma obra que provoca reflexão sobre moral, esperança e responsabilidade. A mensagem de que a esperança pode ser um fator de esperança em tempos difíceis é frequentemente mencionada como um dos aspectos mais fortes do filme.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas deste grupo apontam que o filme é um dos melhores de super-herói, com uma atuação marcante de Heath Ledger e uma direção que eleva o gênero. O elogio à atuação de Christian Bale e à construção do roteiro também é recorrente, destacando a capacidade do filme de misturar ação, drama e reflexão filosófica de forma envolvente.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "5347a9649cdeb8173dc5b13d1aafb6471e902cb8415b665a1fae031d44c91338"
+}

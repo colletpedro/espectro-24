@@ -1,0 +1,91 @@
+{
+ "slug": "spider-man-into-the-spider-verse",
+ "bucket": "positivas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Animação e estilo visual",
+    "mencoes_aproximadas": 32,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews positivas destacam a qualidade impressionante da animação e o estilo visual inovador, descrevendo a arte como um marco da história da animação e uma experiência única.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews positivas destacam a qualidade impressionante da animação e o estilo visual inovador, descrevendo a arte como um marco da história da animação e uma experiência única.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e música",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A trilha sonora é elogiada, com críticas que a consideram essencial à experiência, capazes de criar emoção intensa e tornar cada cena memorável.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A trilha sonora é frequentemente elogiada, com críticas que a consideram essencial à experiência, capazes de criar emoção intensa e tornar cada cena memorável.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e desenvolvimento de personagens",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O roteiro é visto como bem construído, com personagens que se desenvolvem de forma convincente, especialmente a relação entre Miles e sua família, e uma narrativa que equilibra drama e ação sem ser confusa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Miles Morales como protagonista",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews positivas celebram o protagonismo de Miles Morales, considerando sua representação como uma abordagem fresca e inspiradora para a franquia.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews positivas celebram o protagonismo de Miles Morales, considerando sua representação como uma abordagem fresca e inspiradora para a franquia.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação com outras produções",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo compara o filme a outras produções, o elogiando como superior em animação e roteiro, e o considerando um dos melhores da década.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo compara o filme a outras produções, muitas vezes o elogiando como superior em animação e roteiro, e o considerando um dos melhores da década.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Experiência de reexibição e impacto duradouro",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews mencionam que o filme se torna um clássico com reexibições, e que continua a inspirar e a ser revisitado anos depois.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews mencionam que o filme se torna um clássico com reexibições, e que continua a inspirar e a ser revisitado anos depois.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas deste grupo destacam a animação como um dos pontos mais elogiados, além da trilha sonora e do desenvolvimento de personagens. A maioria considera o filme um marco da animação e uma obra-prima da franquia, mesmo que alguns apontem pequenas imperfeições no ritmo ou na profundidade da trama.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "8cc09b979417409956f341ccf4d79bd2afaa53b21f391b878ca50dac689d7ee4"
+}

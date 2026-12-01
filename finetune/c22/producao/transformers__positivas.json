@@ -1,0 +1,91 @@
+{
+ "slug": "transformers",
+ "bucket": "positivas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo e duração",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores mencionam que o filme tem um ritmo inicial animado e envolvente, mas que a duração ou o desenvolvimento se arrastam no meio e no final, tornando a experiência menos fluida.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Vários espectadores mencionam que o filme tem um ritmo inicial animado e envolvente, mas que a duração ou o desenvolvimento se arrastam no meio e no final, tornando a experiência menos fluida.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e duração",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores mencionam que o filme tem um ritmo inicial animado e envolvente, mas que a duração ou o desenvolvimento se arrastam no meio e no final, tornando a experiência menos fluida.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Vários espectadores mencionam que o filme tem um ritmo inicial animado e envolvente, mas que a duração ou o desenvolvimento se arrastam no meio e no final, tornando a experiência menos fluida.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e duração",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores mencionam que o filme tem um ritmo inicial animado e envolvente, mas que a duração ou o desenvolvimento se arrastam no meio e no final, tornando a experiência menos fluida.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Vários espectadores mencionam que o filme tem um ritmo inicial animado e envolvente, mas que a duração ou o desenvolvimento se arrastam no meio e no final, tornando a experiência menos fluida.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Efeitos visuais e CGI",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores elogiam os efeitos visuais, considerando-os impressionantes e representativos do que era possível fazer na época, embora espectadores apontem que a qualidade do CGI não se iguala aos filmes posteriores da franquia.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos elogiam os efeitos visuais, considerando-os impressionantes e representativos do que era possível fazer na época, embora alguns apontem que a qualidade do CGI não se iguala aos filmes posteriores da franquia.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Efeitos visuais e CGI",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores elogiam os efeitos visuais, considerando-os impressionantes e representativos do que era possível fazer na época, embora espectadores apontem que a qualidade do CGI não se iguala aos filmes posteriores da franquia.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos elogiam os efeitos visuais, considerando-os impressionantes e representativos do que era possível fazer na época, embora alguns apontem que a qualidade do CGI não se iguala aos filmes posteriores da franquia.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e personagens",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A atuação de Shia LaBeouf como Sam é destacada, sendo vista como natural e engraçada, enquanto o grupo de personagens Transformers é elogiado por sua carisma e personalidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A atuação de Shia LaBeouf como Sam é frequentemente destacada, sendo vista como natural e engraçada, enquanto o grupo de personagens Transformers é elogiado por sua carisma e personalidade.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a alegria e o entusiasmo que o filme desperta, especialmente em quem o assistiu na infância, e elogiam os efeitos visuais, o ritmo inicial e a atuação de Shia LaBeouf. No entanto, alguns apontam que a duração e o desenvolvimento da trama poderiam ser melhorados.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "7c76dcbf122121e05d017c0b631f77e821657cd1b3e69b3d2b300f38b3b94429"
+}

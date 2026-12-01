@@ -1,0 +1,91 @@
+{
+ "slug": "punch-drunk-love",
+ "bucket": "negativas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Romance artificial e falta de química",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews negativas apontam que o romance entre os protagonistas é insuficiente e não gera conexão real, com sentimentos de que a relação é artificial e a química entre eles é ausente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews negativas apontam que o romance entre os protagonistas é insuficiente e não gera conexão real, com sentimentos de que a relação é artificial e a química entre eles é ausente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagem principal caricato e difícil de gostar",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca que o personagem de Adam Sandler é excessivamente estranho e que sua violência e instabilidade não são bem exploradas, tornando-o pouco interessante e até caricato.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro confuso e falta de sentido",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticas negativas mencionam que a trama é confusa, com eventos que não se encaixam em uma narrativa coerente, deixando a história sem direção clara.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias críticas negativas mencionam que a trama é confusa, com eventos que não se encaixam em uma narrativa coerente, deixando a história sem direção clara.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Música e som irritantes",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A música constante e dominante é apontada como irritante e prejudica a experiência, tornando a trilha sonora um ponto negativo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo arrastado e tédio",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews negativas reclamam que o filme é lento e tedioso, com cenas que se estendem demais sem oferecer recompensa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews negativas reclamam que o filme é lento e tedioso, com cenas que se estendem demais sem oferecer recompensa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens secundários caricatos e exagerados",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo critica que os personagens secundários, especialmente as irmãs de Barry, são exagerados e que suas atitudes parecem forçadas e sem profundidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas analisadas destacam principalmente a falta de química no romance, a personagem principal difícil de gostar, um roteiro confuso e uma música irritante. Este grupo também menciona ritmo arrastado e personagens secundários caricatos, contribuindo para uma experiência desagradável.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "5efbb7c1097c80208d2a5a2de68622fe156ad06b1068057ad5fb9a4bf42c787a"
+}

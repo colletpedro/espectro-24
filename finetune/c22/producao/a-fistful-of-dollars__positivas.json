@@ -1,0 +1,91 @@
+{
+ "slug": "a-fistful-of-dollars",
+ "bucket": "positivas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Impacto e influência na cultura pop e no cinema",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca que o filme é um dos mais influentes da história do cinema, inspirando uma série de filmes posteriores e sendo citado como um marco dos westerns.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo destaca que o filme é um dos mais influentes da história do cinema, inspirando uma série de filmes posteriores e sendo frequentemente citado como um marco dos westerns.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Clint Eastwood e carisma do protagonista",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews positivas elogiam a presença de Clint Eastwood, destacando seu carisma, expressão facial e a aura que ele transmite, considerados fundamentais para o sucesso do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e música de Ennio Morricone",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A música de Ennio Morricone é mencionada como um dos pontos altos do filme, com destaque para a trilha sonora marcante e a composição que se tornou icônica para o gênero.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A música de Ennio Morricone é frequentemente mencionada como um dos pontos altos do filme, com destaque para a trilha sonora marcante e a composição que se tornou icônica para o gênero.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Direção e estilo de Sergio Leone",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A direção de Sergio Leone é elogiada por sua habilidade em criar tensão e atmosfera, além de desenvolver uma estética visual que influenciou profundamente o cinema de ação e western.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação com Yojimbo de Kurosawa",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews comparam este filme ao clássico Yojimbo de Kurosawa, reconhecendo que é uma adaptação que, embora similar, traz seu próprio estilo e contribui para a trilogia.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews comparam este filme ao clássico Yojimbo de Kurosawa, reconhecendo que é uma adaptação que, embora similar, traz seu próprio estilo e contribui para a trilogia.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia, trilha sonora e direção de arte",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia e a direção de arte são destacadas como impressionantes, com elogios à paisagem de Espanha, ao design de figurinos e à atmosfera do período da Wild West.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam o impacto cultural e artístico do filme, elogiando a atuação de Clint Eastwood, a trilha sonora de Morricone e a direção de Leone. Este grupo também compara o filme ao clássico Yojimbo de Kurosawa, reconhecendo sua influência e contribuição para a trilogia.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "2ae89f1456631f2ee623758478603cb60b44636379e145e13e77eeb6e8419e61"
+}

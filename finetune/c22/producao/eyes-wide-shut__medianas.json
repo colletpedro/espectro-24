@@ -1,0 +1,91 @@
+{
+ "slug": "eyes-wide-shut",
+ "bucket": "medianas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e duração excessiva",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas reclamam que o filme é arrastado e que a duração de mais de duas horas é um problema, com pausas longas e diálogos lentos que prejudicam o envolvimento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas reclamam que o filme é arrastado e que a duração de mais de duas horas é um problema, com pausas longas e diálogos lentos que prejudicam o envolvimento.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e estilo visual impressionantes",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca que a fotografia e o estilo visual de Kubrick são visualmente deslumbrantes, com imagens em tons de azul e um tratamento da luz que cria uma atmosfera única.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e desempenho dos protagonistas",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas elogiam as atuações de Tom Cruise e Nicole Kidman, considerando-as competentes, embora outras sintam que as cenas se arrastam e a química entre eles não é suficiente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas elogiam as atuações de Tom Cruise e Nicole Kidman, considerando-as competentes, embora outras sintam que as cenas se arrastam e a química entre eles não é suficiente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro confuso e mensagem ambígua",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo aponta que o roteiro é confuso e que a mensagem não fica clara, com um desenvolvimento que parece deslocado e que deixa perguntas sem respostas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo aponta que o roteiro é confuso e que a mensagem não fica clara, com um desenvolvimento que parece deslocado e que deixa muitas perguntas sem respostas.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Sexualidade e representação de gênero",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas abordam como o filme trata a sexualidade e a representação de gênero, criticando a visão masculina e a falta de profundidade na construção das personagens femininas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas abordam como o filme trata a sexualidade e a representação de gênero, criticando a visão masculina e a falta de profundidade na construção das personagens femininas.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e música",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A trilha sonora e a música são mencionadas de forma variável, com comentários positivos sobre o uso da música em momentos tensos, enquanto outros consideram a trilha sonora estranha e desconfortável.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A trilha sonora e a música são mencionadas de forma variável, com alguns comentários positivos sobre o uso da música em momentos tensos, enquanto outros consideram a trilha sonora estranha e desconfortável.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam que o filme é visualmente impressionante, mas possui um ritmo lento e um roteiro confuso que deixa muitas questões sem respostas. Este grupo destaca tanto as qualidades do trabalho de Kubrick quanto os problemas de execução e de envolvimento.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "4e56c1661beb9edd9ce7edd1419c6cc25cc17a89332124f1212820542d98fde0"
+}

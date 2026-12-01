@@ -1,0 +1,91 @@
+{
+ "slug": "ford-v-ferrari",
+ "bucket": "negativas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Roteiro fraco e narrativa previsível",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews negativas criticam o roteiro por ser clichê, sem profundidade e com uma trama que se presta a ser previsível, parecendo um roteiro de fórmula.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews negativas criticam o roteiro por ser clichê, sem profundidade e com uma trama que se presta a ser previsível, parecendo um roteiro de fórmula.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento e duração excessiva",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores sentiram que o filme se arrasta, com uma duração que poderia ser reduzida, tornando a experiência cansativa em vez de envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos espectadores sentiram que o filme se arrasta, com uma duração que poderia ser reduzida, tornando a experiência cansativa em vez de envolvente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e personagens caricatos",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticas apontam que as atuações, especialmente a de Christian Bale, soam forçadas e que os personagens se tornam exagerados e sem nuances.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas críticas apontam que as atuações, especialmente a de Christian Bale, soam forçadas e que os personagens se tornam exagerados e sem nuances.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de originalidade e crítica à indústria automotiva",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca a ausência de inovação no filme e a crítica à representação da indústria automotiva, com espectadores achando que o filme apoia de forma equivocada uma empresa americana.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo destaca a ausência de inovação no filme e a crítica à representação da indústria automotiva, com alguns achando que o filme apoia de forma equivocada uma empresa americana.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Feminilidade e personagens femininas mal retratados",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews criticam a falta de profundidade nas personagens femininas, descrevendo-as como estereótipo e sem desenvolvimento emocional.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews criticam a falta de profundidade nas personagens femininas, descrevendo-as como estereótipo e sem desenvolvimento emocional.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Final decepcionante e reviravoltas forçadas",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que o desfecho é fraco, sem sentido e que as reviravoltas são forçadas, prejudicando a narrativa e a experiência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que o desfecho é fraco, sem sentido e que as reviravoltas são forçadas, prejudicando a narrativa e a experiência.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas destacam principalmente problemas de roteiro, ritmo lento e personagens caricatos, além de críticas à representação da indústria automotiva e à falta de originalidade. Este grupo também reclama da falta de profundidade nas personagens femininas e do desfecho arrastado.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "4ea55bd8d218f325d2affecabb386f10724fde90d0a23866fc0d43fd1e5ed421"
+}

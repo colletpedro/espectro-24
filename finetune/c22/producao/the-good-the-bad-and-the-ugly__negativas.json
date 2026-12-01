@@ -1,0 +1,91 @@
+{
+ "slug": "the-good-the-bad-and-the-ugly",
+ "bucket": "negativas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Duração excessiva e ritmo lento",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews negativas apontam que o filme é excessivamente longo, com longos períodos de espera e ritmo arrastado que tornam a experiência cansativa, especialmente quando comparado a outras produções do gênero.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews negativas apontam que o filme é excessivamente longo, com longos períodos de espera e ritmo arrastado que tornam a experiência cansativa, especialmente quando comparado a outras produções do gênero.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro fraco e falta de tensão",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca que o roteiro é previsível, com desenvolvimento de personagens fraco e momentos que não geram tensão suficiente, deixando a trama sem impacto e pouco envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e personagens pouco cativantes",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews criticam as atuações como insuficientes ou os personagens como difíceis de se importar, o que contribui para a falta de conexão emocional com a história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews criticam as atuações como insuficientes ou os personagens como difíceis de se importar, o que contribui para a falta de conexão emocional com a história.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Música e estilo estilizado",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A música é elogiada, mas o estilo estilizado e o ritmo lento tornam o filme parecer uma animação, o que não agrada a este grupo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A música é frequentemente elogiada, mas o estilo estilizado e o ritmo lento tornam o filme parecer uma animação, o que não agrada a este grupo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Expectativa versus realidade",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews mencionam que a expectativa era alta, mas a realidade não correspondeu, levando a sentimentos de decepção e frustração com o que consideram um filme superestimado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews mencionam que a expectativa era alta, mas a realidade não correspondeu, levando a sentimentos de decepção e frustração com o que consideram um filme superestimado.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Dificuldade de acompanhar a trama",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews afirmam que a trama é complexa e difícil de acompanhar, com subtramas que se entrelaçam de forma confusa, tornando a experiência ainda mais arrastada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews afirmam que a trama é complexa e difícil de acompanhar, com subtramas que se entrelaçam de forma confusa, tornando a experiência ainda mais arrastada.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas apontam que o filme é excessivamente longo, com ritmo lento e roteiro fraco que não sustenta a duração, resultando em uma experiência cansativa e pouco envolvente para este grupo específico.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "3d8bc7dbd210e0f82e3cbd890886d6968a50b4646f072ffbd8e3bbb82c4a08aa"
+}

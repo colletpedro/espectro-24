@@ -1,0 +1,91 @@
+{
+ "slug": "project-x-2012",
+ "bucket": "negativas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Falta de humor e roteiro fraco",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews negativas criticam a ausência de piadas eficazes e a premissa que soa artificial e sem criatividade, com roteiro que parece copiar sem sucesso a obra Superbad.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews negativas criticam a ausência de piadas eficazes e a premissa que soa artificial e sem criatividade, com roteiro que parece copiar sem sucesso a obra Superbad.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo arrastado e duração excessiva",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Comentários apontam que o filme se estende demais, com um ritmo lento que desgasta e faz a experiência se tornar tediosa em vez de divertida.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Vários comentários apontam que o filme se estende demais, com um ritmo lento que desgasta e faz a experiência se tornar tediosa em vez de divertida.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tratamento desrespeitoso das mulheres",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews negativas destacam que o filme sexualiza e abusa da privacidade e dos limites das personagens femininas, com cenas que parecem reforçar uma visão regredida e objetificadora.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews negativas destacam que o filme sexualiza e abusa da privacidade e dos limites das personagens femininas, com cenas que parecem reforçar uma visão regredida e objetificadora.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e estilo de filmagem problemáticos",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Há críticas à qualidade da filmagem, que soa desengajada e não contribui para a experiência, além de mencionarem que o estilo de ripiar parece improvisado demais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação negativa com Superbad",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores consideram que o filme é uma versão mal executada de Superbad, que se saiu melhor em termos de roteiro, personagens e desenvolvimento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos espectadores consideram que o filme é uma versão mal executada de Superbad, que se saiu melhor em termos de roteiro, personagens e desenvolvimento.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Nostalgia e expectativa frustrada",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews mencionam que, apesar de nostálgicas, a experiência não corresponde à expectativa criada por seu lançamento, e o filme soa antiquado mesmo para a época em que foi feito.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews mencionam que, apesar de nostálgicas, a experiência não corresponde à expectativa criada por seu lançamento, e o filme soa antiquado mesmo para a época em que foi feito.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo criticam principalmente a falta de humor, o ritmo lento e o tratamento desrespeitoso das mulheres, além de compararem o filme de forma desfavorável com Superbad. Este grupo destaca que a premissa soa artificial e o roteiro sem criatividade contribuem para a experiência ser tediosa e pouco divertida.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "cade3da79b8b9b1257394f63f0a7165776f2b112d234a08cce7943263a47c18e"
+}

@@ -1749,6 +1749,55 @@ Registro de fatos que já estavam nos commits e não neste arquivo. Nada foi ree
 - Pendência de desenho: o `resultado/<slug>.json` dos filmes C22 não pode ser montado pelo CLI sem as páginas do
   Letterboxd (offline falha por falta de cache); proposta de um montador offline no documento acima.
 
+## Fallback rodado e saída de produção do C22 (2026-11-30; NADA publicado)
+
+- **Fallback (MEDIDO, rodado pelo dono no Windows, `9dc47f8`):** dos 16 buckets com `quantidade_pendente`, 13 foram
+  aceitos (11 zeraram; `detachment/medianas` e `saving-private-ryan/positivas` ficaram com 1 pendente cada) e 3 foram
+  recusados sem ganho (`harry-potter-and-the-deathly-hallows-part-1/medianas`, `kill-bill-vol-2/positivas`,
+  `the-simpsons-movie/positivas`). A nova geração de `harry-potter-and-the-deathly-hallows-part-1/positivas` (reprovada
+  no C4) passou nos validadores e na guarda: o filme volta para os lotes.
+- **`c22_fallback.py aplicar` (MEDIDO, Mac):** 105 buckets, todos `ok`: 88 `c22_sem_fallback`, 13 `c22_fallback_aceito`,
+  3 `c22_fallback_recusado_sem_ganho`, 1 `c22_regerado`; **5 bullets seguem com `quantidade_pendente`** (manifesto em
+  `finetune/c22/producao/manifesto.json`).
+- **Os 5 bullets residuais (decisão do dono, 2026-11-30: NÃO bloqueiam a publicação):** vão para a leitura do dono com a
+  palavra de quantidade destacada, e ele decide caso a caso. Se reprovar o bullet, o filme não publica nesta rodada;
+  **nenhuma edição manual do texto**.
+
+  | Filme | Bucket | Tema | Palavra que ficou |
+  |---|---|---|---|
+  | detachment | medianas | Crítica à educação e à sociedade | recorrente |
+  | harry-potter-and-the-deathly-hallows-part-1 | medianas | Falta de ação e avanço na trama | muitos |
+  | kill-bill-vol-2 | positivas | Final e resolução da trama | maioria |
+  | saving-private-ryan | positivas | Duração e ritmo | maioria |
+  | the-simpsons-movie | positivas | Ritmo e duração | maioria |
+
+- **C6:** `american-sniper/positivas` foi trocado pelo fallback (aceito), então entra na re-leitura (o dono aprovou o
+  texto antigo). `the-simpsons-movie/positivas` não mudou e não precisa de re-leitura; o bullet residual dele vai
+  destacado no documento mesmo assim.
+- **Montagem dos 35 (MEDIDO):** `scripts/montar_resultado_c22.py` (montador offline validado em 29/29, síntese injetada
+  da produção; nenhuma chamada ao modelo local). As guardas passam nos 35; a amostra que o montador seleciona é IGUAL,
+  por `viewing_id` e em ordem, à `finetune/c22/entrada` que o modelo viu nos 105 buckets (a R2 da seleção não mudou
+  nenhuma amostra do C22).
+- **Custo real (MEDIDO; teto desta rodada US$ 0,50 NO TOTAL, livro-caixa novo):** rotulagem US$ 0,0330 (105 chamadas,
+  nenhuma retentativa) + condições US$ 0,0516 (130 chamadas) = **US$ 0,0846**; o débito do saldo da conta (18,6187 →
+  18,5341) bate com o livro-caixa (US$ 0,084601). ESTIMADO antes: US$ 0,0845 pela média dos 29 de 08/11 (rotulagem +
+  condições), pior caso US$ 0,103; o filme-piloto (1917) custou 0,0033. Síntese, TMDB e fallback: US$ 0.
+- **Validadores de publicação (MEDIDO):** 35/35 passam (síntese por bucket, identidade TMDB × Letterboxd, `paises`,
+  eixos com verificador, condições pela trava de `publicar_condicoes`, R13). R13 retirou 2 condições
+  (full-metal-jacket, project-x-2012); 2 filmes têm `sem_condicao_publicavel` (kill-bill-vol-2, men-in-black).
+  `resultado/*.json` e `dados/publicados.json` inalterados (sha256 conferido). Os documentos de leitura do dono (bullets +
+  condições, sem prosa) estão em `docs/arquivo-de-estudos/finetune-c22/leitura_publicacao_c22_*` (ramo `finetune`; o gerador é
+  `scripts/leitura_publicacao_c22.py`, no repositório principal).
+- **Decisões do dono (2026-11-30):** (1) a leitura passa a cobrir também a TRAMA: o topo de cada documento traz o critério do
+  `LEITURA_TRAMA.md` (⚑ TRAMA reprova; ◐ borda é decisão do dono; juízo sobre o final não conta) e a pergunta é "publico? S/N
+  (S = bom E sem spoiler de trama)"; as condições dos 5 do C6 ficam no documento deles. (2) **`SPEC_VERSION` NÃO sobe (fica
+  1.9.51):** `quantidade_fallback` já existe sob a 1.9.51 (`casablanca`, `platoon`, `rear-window` e `seven-samurai` já o
+  carregam), então a publicação do C22 não introduz chave nem mudança de contrato; os documentos montados já saem com
+  `spec_version` 1.9.51. (3) O commit de publicação só sai com a suíte completa verde, ou com cada falha restante explicada,
+  sem afrouxar asserção.
+- **Não medido / pendente:** a leitura do dono (nada foi lido por ele); a leitura de trama (agora do dono, junto do S/N).
+  Nenhuma leitura de trama foi feita por mim nos 35.
+
 ## O que NÃO foi medido
 
 - O que foi ENVIADO ao DeepSeek e o que ele devolveu (não gravado); quantos

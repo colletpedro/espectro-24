@@ -1,0 +1,91 @@
+{
+ "slug": "spider-man-into-the-spider-verse",
+ "bucket": "medianas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Animação e estilo visual",
+    "mencoes_aproximadas": 24,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "Comentários destacam que a animação é linda, com um estilo único e inovador que lembra desenhos, e que a combinação de cores e efeitos visuais é impressionante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos comentários destacam que a animação é linda, com um estilo único e inovador que lembra desenhos, e que a combinação de cores e efeitos visuais é impressionante.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e duração",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "Espectadores acharam o filme arrastado no início, com longos períodos em que a ação pausa para cenas de drama, e que a história se arrasta no meio da duração, mas melhora no segundo ato.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Alguns espectadores acharam o filme arrastado no início, com longos períodos em que a ação pausa para cenas de drama, e que a história se arrasta no meio da duração, mas melhora no segundo ato.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e desenvolvimento de personagens",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "Há críticas que consideram o roteiro simples e pouco original, com personagens secundários pouco desenvolvidos e uma trama que parece ter sido criada apenas para aproveitar a franquia, sem profundidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e música",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "A música de fundo e a trilha sonora são elogiadas, com espectadores comentando que a música da cena final é marcante e que a trilha contribui muito para o clima do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A música de fundo e a trilha sonora são frequentemente elogiadas, com muitos comentando que a música da cena final é marcante e que a trilha contribui muito para o clima do filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Expectativas e hype",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "Pessoas mencionam que as expectativas criadas pelo hype foram superiores à experiência real, e que o filme não correspondeu às expectativas elevadas criadas pela divulgação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias pessoas mencionam que as expectativas criadas pelo hype foram superiores à experiência real, e que o filme não correspondeu às expectativas elevadas criadas pela divulgação.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fãs da franquia e comparações",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "Espectadores que já seguem a franquia de super-heróis expressam que o filme não é tão bom quanto as outras produções da série, e que a história parece repetitiva em relação a outros filmes da mesma categoria.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Alguns espectadores que já seguem a franquia de super-heróis expressam que o filme não é tão bom quanto as outras produções da série, e que a história parece repetitiva em relação a outros filmes da mesma categoria.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam que a animação é um dos pontos mais elogiados, sendo descrita como linda e inovadora, mas muitos consideram o roteiro simples e o ritmo irregular. A trilha sonora também recebe críticas positivas, embora o hype tenha criado expectativas que o filme não correspondeu.",
+  "n_validas": 39,
+  "n_analisadas": 39,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "a307dea31391ced6bdacf1d82279ae1109116d1cc870b0084662b31e661702e9"
+}

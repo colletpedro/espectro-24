@@ -1,0 +1,91 @@
+{
+ "slug": "for-a-few-dollars-more",
+ "bucket": "negativas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e duração excessiva",
+    "mencoes_aproximadas": 17,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews criticam que o filme demora a engrenar, com longos períodos em que nada parece acontecer, tornando a experiência arrastada e entediante, especialmente para quem já assistiu outros westerns da trilogia.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews criticam que o filme demora a engrenar, com longos períodos em que nada parece acontecer, tornando a experiência arrastada e entediante, especialmente para quem já assistiu outros westerns da trilogia.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro fraco e personagens pouco interessantes",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo aponta que a trama é rasa, com personagens que carecem de motivações claras e desenvolvimento, deixando de engajar o espectador e gerando uma sensação de que o filme não leva a lugar algum.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e dublagem criticados",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews mencionam que a dublagem é ruim, com diálogos desincronizados com os lábios, e que as atuações, embora boas, não compensam os problemas de ritmo e roteiro.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews mencionam que a dublagem é ruim, com diálogos desincronizados com os lábios, e que as atuações, embora boas, não compensam os problemas de ritmo e roteiro.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de tensão e emoção",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores dizem que o filme não transmite a tensão esperada, com momentos de ação que soam vazios e sem impacto emocional, mesmo no clímax.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Há quem diga que o filme não transmite a tensão esperada, com momentos de ação que soam vazios e sem impacto emocional, mesmo no clímax.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Excesso de clichês e estereótipos",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews criticam a presença de personagens femininas que recaem em estereótipos, como damas em perigo ou prostitutas, e a falta de profundidade em personagens masculinos que parecem repetitivos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Certas reviews criticam a presença de personagens femininas que recaem em estereótipos, como damas em perigo ou prostitutas, e a falta de profundidade em personagens masculinos que parecem repetitivos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparações desfavoráveis com a trilogia",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews comparam este filme desfavoravelmente com seus antecessores, considerando-o inferior em termos de execução e ritmo, e sugerindo que a trilogia só atinge seu apogeu no terceiro filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews comparam este filme desfavoravelmente com seus antecessores, considerando-o inferior em termos de execução e ritmo, e sugerindo que a trilogia só atinge seu apogeu no terceiro filme.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas destacam principalmente o ritmo lento e a duração excessiva, além de um roteiro fraco e personagens pouco interessantes. Este grupo também critica a dublagem e a falta de tensão emocional, com algumas reviews comparando o filme desfavoravelmente à trilogia.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "fe66cca2c6aac127ba5799fc95c544232e69cb3665737f30d5e9f675cc02c797"
+}

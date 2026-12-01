@@ -1,0 +1,91 @@
+{
+ "slug": "the-big-lebowski",
+ "bucket": "positivas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo e estrutura",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews destacam que o filme se estende por mais de duas horas e, embora o ritmo se mantenha leve, reviews acham que a duração poderia ser encurtada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews destacam que o filme se estende por mais de duas horas e, embora o ritmo se mantenha leve, algumas acham que a duração poderia ser encurtada.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor e piadas",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticos elogiam o humor absurdo e as piadas de forma natural, com destaque para as tiradas e os diálogos memoráveis que tornam o filme divertido.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos críticos elogiam o humor absurdo e as piadas de forma natural, com destaque para as tiradas e os diálogos memoráveis que tornam o filme divertido.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As atuações, especialmente a de Jeff Bridges como The Dude e John Goodman como Walter, são citadas como pontos altos da experiência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As atuações, especialmente a de Jeff Bridges como The Dude e John Goodman como Walter, são frequentemente citadas como pontos altos da experiência.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e trilha sonora",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia e a trilha sonora são elogiadas por criar uma atmosfera única, contribuindo para o charme e o humor do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagem de The Dude",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O personagem de The Dude é visto como um dos melhores da trama, sendo descrito como zen, descontraído e um exemplo de como viver uma vida simples.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e crítica social",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que o roteiro critica ideologias e a busca por dinheiro, sexo e violência, destacando a ironia e a sátira de como as pessoas se contradizem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews apontam que o roteiro critica ideologias e a busca por dinheiro, sexo e violência, destacando a ironia e a sátira de como as pessoas se contradizem.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas deste grupo destacam o humor absurdo, as atuações marcantes e o estilo único do filme. Muitos apreciam o ritmo leve e a trilha sonora, enquanto outros veem a estrutura longa como um ponto a melhorar.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "cbe07c0c087111b617ec7d2eccb11a2fabace2ddee1936336ffc071d184f15fe"
+}

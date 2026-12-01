@@ -1,0 +1,91 @@
+{
+ "slug": "full-metal-jacket",
+ "bucket": "medianas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e duração excessiva",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas reclamam que a segunda parte do filme perde o fôlego e se torna arrastada, com uma narrativa que parece sem rumo, deixando a experiência enfadonha.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas reclamam que a segunda parte do filme perde o fôlego e se torna arrastada, com uma narrativa que parece sem rumo, deixando a experiência enfadonha.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação com outros filmes de guerra",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo compara o filme com outras produções de guerra, como Apocalypse Now e Full Metal Jacket, considerando-o inferior ou menos complexo, apesar de reconhecer sua importância histórica.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": true,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo frequentemente compara o filme com outras produções de guerra, como Apocalypse Now e Full Metal Jacket, considerando-o inferior ou menos complexo, apesar de reconhecer sua importância histórica.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Crítica à violência e ao comportamento dos soldados",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas destacam a crítica ao comportamento brutal e à violência dos soldados, descrevendo isso como um aspecto que não agradou ou que parece exagerado, especialmente em comparação com outras obras do gênero.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas destacam a crítica ao comportamento brutal e à violência dos soldados, descrevendo isso como um aspecto que não agradou ou que parece exagerado, especialmente em comparação com outras obras do gênero.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Através da primeira metade",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas elogiam a primeira metade do filme, que retrata a formação dos soldados e é considerada mais envolvente e memorável, contrastando com a segunda parte que deixa a desejar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews medianas elogiam a primeira metade do filme, que retrata a formação dos soldados e é considerada mais envolvente e memorável, contrastando com a segunda parte que deixa a desejar.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e falta de história",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticas medianas apontam que o roteiro carece de uma trama clara e de um desenvolvimento de personagens, resultando em uma narrativa fragmentada e pouco cativante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas críticas medianas apontam que o roteiro carece de uma trama clara e de um desenvolvimento de personagens, resultando em uma narrativa fragmentada e pouco cativante.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e direção",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A direção e a fotografia são mencionadas como qualidades técnicas do filme, mas espectadores comentam que a abordagem cinematográfica não compensa a falta de tensão e a narrativa arrastada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A direção e a fotografia são mencionadas como qualidades técnicas do filme, mas alguns comentam que a abordagem cinematográfica não compensa a falta de tensão e a narrativa arrastada.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam que este grupo é dividido entre quem aprecia a primeira metade e considera a segunda parte arrastada, além de críticas à violência e ao roteiro. A maioria destaca uma experiência que, embora técnica, não se sustenta de forma interessante ao longo de toda a duração.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "a8882a42a6515ad01a8ad6b866be489027d141ec152ce9381d451e732359b9e9"
+}

@@ -1,0 +1,91 @@
+{
+ "slug": "project-x-2012",
+ "bucket": "medianas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Estilo de documentário falso e câmera de mão",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "Reviews medianas destacam que a escolha de usar um estilo de documentário falso e câmera de mão cria uma sensação imersiva, mas que isso pode ser um pouco irregular ou que a técnica não é tão bem executada quanto poderia ser.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas destacam que a escolha de usar um estilo de documentário falso e câmera de mão cria uma sensação imersiva, mas que isso pode ser um pouco irregular ou que a técnica não é tão bem executada quanto poderia ser.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e humor absurdo",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "Este grupo considera o filme divertido e engraçado, com situações ridículas e um humor exagerado, que, apesar de não ser para todos, é apreciado por espectadores como parte da experiência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo considera o filme divertido e engraçado, com situações ridículas e um humor exagerado, que, apesar de não ser para todos, é apreciado por muitos como parte da experiência.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparações com Superbad e outras comédias",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "Reviews medianas mencionam que o filme lembra muito Superbad, e que essa comparação pode ser positiva ou negativa, dependendo do ponto de vista.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas mencionam que o filme lembra muito Superbad, e que essa comparação pode ser positiva ou negativa, dependendo do ponto de vista.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo acelerado e falta de história",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "Este grupo aponta que o filme é divertido, mas que não tem uma trama muito desenvolvida, e que a falta de profundidade é um ponto fraco.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Festa como crítica à juventude e ao consumo excessivo",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "Reviews medianas veem na festa uma crítica aos excessos da juventude e à busca por aceitação, com uma visão que pode ser vista como exagerada ou problemática.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas veem na festa uma crítica aos excessos da juventude e à busca por aceitação, com uma visão que pode ser vista como exagerada ou problemática.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de profundidade e roteiro simples",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "Reviews medianas comentam que o filme é simples e não leva a lugar algum, e que o roteiro não tem muita profundidade, mas que isso não impede que seja divertido.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas comentam que o filme é simples e não leva a lugar algum, e que o roteiro não tem muita profundidade, mas que isso não impede que seja divertido.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam que o filme é divertido e engraçado, com um humor absurdo e um estilo de documentário falso que gera imersão, mas que não tem profundidade e que o ritmo acelerado e a falta de história são pontos fracos. Este grupo destaca que o filme é uma comédia de fãs e que, embora não seja um filme excelente, é entretentimento eficaz.",
+  "n_validas": 30,
+  "n_analisadas": 30,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "66756816117a6caa267d971f7a02244cc72a01c19dca989576b5773110d7fdd5"
+}

@@ -1,0 +1,91 @@
+{
+ "slug": "saving-private-ryan",
+ "bucket": "negativas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Propaganda e patriotismo excessivo",
+    "mencoes_aproximadas": 24,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews criticam o filme por ser visto como uma propaganda americana que glorifica o exército e apresenta a guerra como uma missão nobre, em vez de retratá-la de forma antiheroica.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews criticam o filme por ser visto como uma propaganda americana que glorifica o exército e apresenta a guerra como uma missão nobre, em vez de retratá-la de forma antiheroica.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e missão questionável",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticos apontam que a missão de resgatar Ryan é artificial e questionam a lógica por trás da ação, considerando-a uma fábula pouco realista e deslocada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Alguns críticos apontam que a missão de resgatar Ryan é artificial e questionam a lógica por trás da ação, considerando-a uma fábula pouco realista e deslocada.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Duração e ritmo arrastados",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews reclamam que o filme é longo demais e que o ritmo se arrasta, especialmente na parte do meio, fazendo com que a experiência se torne cansativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews reclamam que o filme é longo demais e que o ritmo se arrasta, especialmente na parte do meio, fazendo com que a experiência se torne cansativa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e elenco",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas criticam as atuações, especialmente a de Tom Hanks, ou acham que o elenco não consegue sustentar o peso da narrativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas pessoas criticam as atuações, especialmente a de Tom Hanks, ou acham que o elenco não consegue sustentar o peso da narrativa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Violência e retrato da guerra",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que a violência é mostrada de forma excessiva e que o filme não consegue retratar de forma eficaz os horrores da guerra, reduzindo a mensagem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Certas reviews apontam que a violência é mostrada de forma excessiva e que o filme não consegue retratar de forma eficaz os horrores da guerra, reduzindo a mensagem.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de nuance e moralidade",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticas questionam a falta de profundidade moral e a simplificação de personagens, especialmente em relação ao uso da violência e à justiça.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas críticas questionam a falta de profundidade moral e a simplificação de personagens, especialmente em relação ao uso da violência e à justiça.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam principalmente o que consideram propaganda excessiva e patriotismo americano, além de criticarem a duração e a missão central como pouco convincentes. Muitas também apontam falhas na atuação e na construção do roteiro.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "88b9b352f5de343ed8c3be9a162eef44c16e92cb1ae93a819dcc68b55b091cab"
+}

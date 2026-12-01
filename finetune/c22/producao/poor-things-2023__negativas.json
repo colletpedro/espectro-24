@@ -1,0 +1,91 @@
+{
+ "slug": "poor-things-2023",
+ "bucket": "negativas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Feminismo mal interpretado ou superficial",
+    "mencoes_aproximadas": 24,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews negativas criticam a suposta abordagem feminista do filme como sendo vazia, superficial ou até reacionária, com espectadores considerando que o roteiro apenas mascarata uma exploração sexual e que a libertação feminina é retratada apenas através de uma visão masculina e imatura.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews negativas criticam a suposta abordagem feminista do filme como sendo vazia, superficial ou até reacionária, com muitos considerando que o roteiro apenas mascarata uma exploração sexual e que a libertação feminina é retratada apenas através de uma visão masculina e imatura.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Sexualização excessiva e desnecessária",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A sexualização de personagens, especialmente da protagonista, é um dos pontos mais criticados. Espectadores sentem que as cenas de sexo são exageradas, desnecessárias e que o filme normaliza um comportamento que deveria ser condenado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A sexualização de personagens, especialmente da protagonista, é um dos pontos mais criticados. Muitos espectadores sentem que as cenas de sexo são exageradas, desnecessárias e que o filme normaliza um comportamento que deveria ser condenado.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Retrato infantil e imaturo de uma mulher adulta",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Há uma crítica à ideia de que a protagonista, uma mulher adulta, tenha a mente de uma criança. Para espectadores, isso é incoerente e retrata uma situação que é tanto perturbadora quanto absurda.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Há uma crítica recorrente à ideia de que a protagonista, uma mulher adulta, tenha a mente de uma criança. Para muitos, isso é incoerente e retrata uma situação que é tanto perturbadora quanto absurda.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Estrutura desconfortável e ritmo lento",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que a experiência é desconfortável, com um ritmo que pode se tornar tedioso e que a narrativa se alonga demais, tornando a visualização um desafio para espectadores.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews apontam que a experiência é desconfortável, com um ritmo que pode se tornar tedioso e que a narrativa se alonga demais, tornando a visualização um desafio para muitos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Suposta intenção masculina e misógina",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticos negativos acreditam que o filme foi escrito por um homem e que isso se reflete em uma visão misógina e em um olhar masculino que objectifica e sexualiza as personagens femininas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos críticos negativos acreditam que o filme foi escrito por um homem e que isso se reflete em uma visão misógina e em um olhar masculino que objectifica e sexualiza as personagens femininas.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Visuais e produção elogiados, mas não compensam o conteúdo",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Apesar de reconhecerem a beleza dos figurinos, da fotografia e da direção de arte, espectadores afirmam que esses aspectos não salvam o filme de uma trama e um roteiro que consideram problemáticos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Apesar de reconhecerem a beleza dos figurinos, da fotografia e da direção de arte, muitos espectadores afirmam que esses aspectos não salvam o filme de uma trama e um roteiro que consideram problemáticos.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam principalmente a sexualização excessiva e a crítica à abordagem feminista, considerando que o filme normaliza uma situação que deveria ser condenada. Mesmo quando os aspectos visuais e de produção são elogiados, o conteúdo é visto como desconfortável e problemático.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "20ef5a9ca9d91055702c4d69c0cc5f5199544bf9076507a3f12ebb3415c0abb9"
+}

@@ -1,0 +1,91 @@
+{
+ "slug": "the-dark-knight",
+ "bucket": "negativas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuações e personagens",
+    "mencoes_aproximadas": 30,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que a atuação de Christian Bale como Batman é rígida e pouco carismática, enquanto o personagem da Rachel é considerado frágil e mal desenvolvido. Apesar da performance de Heath Ledger como Joker ser elogiada, espectadores criticam que o roteiro não oferece profundidade suficiente para o vilão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que a atuação de Christian Bale como Batman é rígida e pouco carismática, enquanto o personagem da Rachel é considerado frágil e mal desenvolvido. Apesar da performance de Heath Ledger como Joker ser elogiada, muitos criticam que o roteiro não oferece profundidade suficiente para o vilão.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e construção da trama",
+    "mencoes_aproximadas": 25,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O roteiro é criticado por ser arrastado, com uma trama que soa pouco original e que não consegue sustentar o longo tempo de duração. Reviews mencionam que as ideias filosóficas são apresentadas de forma vazia e que a história parece mais um exercício de fôlego do que uma narrativa envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O roteiro é frequentemente criticado por ser arrastado, com uma trama que soa pouco original e que não consegue sustentar o longo tempo de duração. Algumas reviews mencionam que as ideias filosóficas são apresentadas de forma vazia e que a história parece mais um exercício de fôlego do que uma narrativa envolvente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e duração",
+    "mencoes_aproximadas": 20,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores reclamam que o filme é lento e que a duração é excessiva, com a sensação de que a trama se arrasta e que há certos momentos de ação sem impacto. Reviews afirmam que o filme poderia ser mais conciso e que certos trechos parecem se estender desnecessariamente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos espectadores reclamam que o filme é lento e que a duração é excessiva, com a sensação de que a trama se arrasta e que há muitos momentos de ação sem impacto. Algumas reviews afirmam que o filme poderia ser mais conciso e que certos trechos parecem se estender desnecessariamente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e direção",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia e a direção de Christopher Nolan são criticadas por serem muito sombrias e opressivas, com um visual que deixa a cidade de Gotham sem personalidade e o Batman parecendo ridículo em comparação. Reviews mencionam que a edição e o uso de aspectos diferentes contribuem para uma experiência visual confusa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A fotografia e a direção de Christopher Nolan são criticadas por serem muito sombrias e opressivas, com um visual que deixa a cidade de Gotham sem personalidade e o Batman parecendo ridículo em comparação. Algumas reviews mencionam que a edição e o uso de aspectos diferentes contribuem para uma experiência visual confusa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Feminismo e representação de gênero",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas destacam que a representação feminina no filme é problemática, com personagens femininas sendo reduzidas e mal desenvolvidas. Reviews criticam a falta de profundidade e o tratamento misógino da trama, afirmando que a falta de mulheres fortes e bem construídas é um ponto fraco.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As reviews negativas destacam que a representação feminina no filme é problemática, com personagens femininas sendo reduzidas e mal desenvolvidas. Algumas reviews criticam a falta de profundidade e o tratamento misógino da trama, afirmando que a falta de mulheres fortes e bem construídas é um ponto fraco.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação com outras obras e expectativa",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews mencionam que o filme não corresponde às expectativas criadas por sua fama, especialmente em comparação com o primeiro filme da trilogia. Pessoas sentem que o filme se perde na tentativa de ser mais sério e que o personagem do Joker não é tão interessante quanto o esperado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews mencionam que o filme não corresponde às expectativas criadas por sua fama, especialmente em comparação com o primeiro filme da trilogia. Algumas pessoas sentem que o filme se perde na tentativa de ser mais sério e que o personagem do Joker não é tão interessante quanto o esperado.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam principalmente problemas com a atuação e os personagens, o roteiro e a construção da trama, o ritmo e a duração excessiva, além de críticas à representação de gênero e à direção. Este grupo de espectadores geralmente considera a obra decepcionante em comparação com outras obras do gênero e com as expectativas criadas pela fama do filme.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "70574b25ce2b5a95647993e715b36c937c8e97ad821afa5595fd8913bdd252b6"
+}

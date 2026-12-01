@@ -1,0 +1,91 @@
+{
+ "slug": "blackkklansman",
+ "bucket": "positivas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Racismo e crítica social",
+    "mencoes_aproximadas": 32,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews positivas destacam o filme como uma denúncia incisiva do racismo nos Estados Unidos, abordando a história real de infiltração da KKK e mostrando como os preconceitos ainda persistem na sociedade atual.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor e sátira",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticas elogiam a habilidade de Spike Lee em misturar humor e crítica social, caricaturando membros da KKK de forma engraçada e ao mesmo tempo ridicularizando suas crenças racistas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias críticas elogiam a habilidade de Spike Lee em misturar humor e crítica social, caricaturando membros da KKK de forma engraçada e ao mesmo tempo ridicularizando suas crenças racistas.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e elenco",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A atuação de John David Washington, Adam Driver e Laura Harrier é citada como um dos pontos altos do filme, com destaque para a química entre os protagonistas e a credibilidade que as performances conferem à trama.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A atuação de John David Washington, Adam Driver e Laura Harrier é frequentemente citada como um dos pontos altos do filme, com destaque para a química entre os protagonistas e a credibilidade que as performances conferem à trama.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e direção",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A direção de Spike Lee é elogiada por sua visão visual marcante e a composição cinematográfica, com elogios à fotografia, à cor e à música que contribuem para a atmosfera do longa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Relevância política e atualidade",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews positivas apontam que o filme é extremamente atual, refletindo os desafios políticos e sociais do presente e servindo como um espelho para os problemas raciais que ainda não foram resolvidos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews positivas apontam que o filme é extremamente atual, refletindo os desafios políticos e sociais do presente e servindo como um espelho para os problemas raciais que ainda não foram resolvidos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Final e impacto emocional",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O desfecho do filme é mencionado como um momento poderoso e impactante, que deixa uma impressão duradoura e demonstra que a luta contra o racismo não termina, apenas se transforma.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam o filme como uma obra de grande impacto, que aborda de forma incisiva e humorística o racismo e a política dos EUA, com atuações elogiadas e direção visual marcante.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "57cf876ac1194c3c7ef5b95964a753b642ca5f426d20b93e49cc5e9a7d73a66f"
+}

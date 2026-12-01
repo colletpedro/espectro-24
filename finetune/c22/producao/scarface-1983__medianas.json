@@ -1,0 +1,91 @@
+{
+ "slug": "scarface-1983",
+ "bucket": "medianas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e duração excessiva",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas reclamam que o filme demora a engrenar e se estende por três horas, tornando a experiência cansativa e pouco divertida, mesmo quando chega ao clímax.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas reclamam que o filme demora a engrenar e se estende por três horas, tornando a experiência cansativa e pouco divertida, mesmo quando chega ao clímax.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagem de Tony Montana pouco atraente",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores medianos consideram Tony uma figura insuportável, irritante e sem profundidade, tornando difícil torcer por ele e gerando frustração com seu comportamento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos espectadores medianos consideram Tony uma figura insuportável, irritante e sem profundidade, tornando difícil torcer por ele e gerando frustração com seu comportamento.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e direção",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A atuação de Al Pacino é elogiada, mas espectadores acham seu estilo exagerado e pouco crível, enquanto a direção de Brian De Palma é vista como um ponto de destaque ou como um fator de desequilíbrio.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A atuação de Al Pacino é elogiada, mas alguns acham seu estilo exagerado e pouco crível, enquanto a direção de Brian De Palma é vista como um ponto de destaque ou como um fator de desequilíbrio.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Crítica ao gênero e à glorificação do crime",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas apontam que o filme idealiza o mundo do crime e o comportamento de criminosos, algo que não gera empatia e soa desagradável para espectadores.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas apontam que o filme idealiza o mundo do crime e o comportamento de criminosos, algo que não gera empatia e soa desagradável para alguns.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de subtítulo e dublagem",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas mencionam que os diálogos em espanhol sem legendas ou dublagem dificultam a compreensão da trama, gerando desconforto e distração.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews medianas mencionam que os diálogos em espanhol sem legendas ou dublagem dificultam a compreensão da trama, gerando desconforto e distração.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elogio à estética e à trilha sonora",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Apesar das críticas, espectadores medianos reconhecem que a estética do filme e a trilha sonora são fortes pontos, contribuindo para a imersão e o visual marcante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Apesar das críticas, muitos espectadores medianos reconhecem que a estética do filme e a trilha sonora são fortes pontos, contribuindo para a imersão e o visual marcante.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam que, embora o filme tenha qualidade técnica e seja icônico, a experiência é arrastada e o protagonista é pouco atraente, o que afeta o engajamento. Este grupo também destaca a crítica ao gênero e à representação do crime, mas reconhece aspectos positivos como a estética e a trilha sonora.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "8fa8df771ab43772566283e2721a8fe0082cd5d343dd1ad6a1bcd976e301b94e"
+}

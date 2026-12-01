@@ -1,0 +1,91 @@
+{
+ "slug": "the-big-lebowski",
+ "bucket": "medianas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Humor aleatório e falta de risadas",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas criticam o humor do filme, considerando-o aleatório e sem causar risadas, apesar de certos momentos serem divertidos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas criticam o humor do filme, considerando-o aleatório e sem causar risadas, apesar de alguns momentos serem divertidos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagem de Walter Goodman é irritante",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O personagem de John Goodman é descrito como irritante e exagerado, contribuindo para uma experiência menos agradável.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O personagem de John Goodman é frequentemente descrito como irritante e exagerado, contribuindo para uma experiência menos agradável.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trama confusa e sem sentido",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A trama é vista como confusa e sem um sentido claro, com eventos que parecem não se conectar ou ter uma conclusão satisfatória.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e personagens memoráveis",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As atuações e os personagens são elogiados, com destaque para John Goodman e David Thewlis, que dão vida à comédia.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Duração e ritmo desgastantes",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O filme é criticado por sua longa duração e ritmo que se tornam cansativos, especialmente no segundo ato.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e trilha sonora",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia e a trilha sonora são mencionadas de forma positiva, embora não sejam o ponto mais alto do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam que o filme é divertido para alguns, mas o humor não acerta com todos, e a trama confusa e a duração são pontos críticos. Apesar disso, muitos elogiam as atuações e os personagens.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "1cc05112d753e69f8c60cfea9b2d5892be6728c3ba2eafe65ecf0c8688eea5ea"
+}

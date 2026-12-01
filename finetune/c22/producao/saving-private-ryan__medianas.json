@@ -1,0 +1,91 @@
+{
+ "slug": "saving-private-ryan",
+ "bucket": "medianas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Duração e ritmo lentos",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas reclamam que o filme se arrasta demais, com longos períodos sem ação ou desenvolvimento, tornando a experiência cansativa e difícil de manter o engajamento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas reclamam que o filme se arrasta demais, com longos períodos sem ação ou desenvolvimento, tornando a experiência cansativa e difícil de manter o engajamento.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mensagem propagandística e nacionalismo",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo critica o filme por misturar horror da guerra com propaganda patriótica, parecendo glorificar o conflito em vez de criticá-lo, e por simplificar as nuances do bem e do mal.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro fraco e falta de profundidade",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas apontam que a história é previsível, com um desfecho que soa artificial e que não desenvolve as personagens ou suas motivações de forma satisfatória.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews medianas apontam que a história é previsível, com um desfecho que soa artificial e que não desenvolve as personagens ou suas motivações de forma satisfatória.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e personagens pouco cativantes",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas relatam dificuldade em se envolver emocionalmente com os personagens, achando que as atuações, embora boas, não criam laços fortes, e que a trama não é tão envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas relatam dificuldade em se envolver emocionalmente com os personagens, achando que as atuações, embora boas, não criam laços fortes, e que a trama não é tão envolvente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e som impressionantes",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Apesar das críticas, reviews medianas reconhecem que a abertura e as cenas de batalha são visualmente impactantes, com som e direção de arte que elevam a experiência cinematográfica.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Apesar das críticas, várias reviews medianas reconhecem que a abertura e as cenas de batalha são visualmente impactantes, com som e direção de arte que elevam a experiência cinematográfica.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Final sensível e clichês emocionais",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas criticam o desfecho por soar excessivamente sentimental e artificial, com diálogos que soam forçados e que não sustentam a mensagem do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas criticam o desfecho por soar excessivamente sentimental e artificial, com diálogos que soam forçados e que não sustentam a mensagem do filme.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas destacam um grupo que reconhece a técnica impressionante do filme, especialmente a abertura e a fotografia, mas critica a duração, o ritmo lento e a mensagem propagandística, considerando o roteiro fraco e a falta de profundidade nas personagens e na trama.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "081bae39398eb4c7aa24c3ef0d4fb1e34b8e6f476b7fe936ec07bf7290e3df49"
+}

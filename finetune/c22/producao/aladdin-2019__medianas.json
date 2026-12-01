@@ -1,0 +1,91 @@
+{
+ "slug": "aladdin-2019",
+ "bucket": "medianas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuação de Will Smith como Genio",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A atuação de Will Smith como Genio é mencionada, com críticas que variam entre elogios à sua energia e carisma e comparações desfavoráveis com a performance de Robin Williams.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A atuação de Will Smith como Genio é frequentemente mencionada, com críticas que variam entre elogios à sua energia e carisma e comparações desfavoráveis com a performance de Robin Williams.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e desenvolvimento dos personagens",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Comentários apontam que o roteiro não chega à profundidade da animação original e que certos personagens, como Jasmine e Jafar, sofrem com falta de desenvolvimento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Vários comentários apontam que o roteiro não chega à profundidade da animação original e que alguns personagens, como Jasmine e Jafar, sofrem com falta de desenvolvimento.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Músicas e números musicais",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As músicas e os números musicais são um ponto de destaque, com elogios à sua execução e à coreografia, embora espectadores considerem que não atingem o mesmo nível épico da animação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As músicas e os números musicais são um ponto de destaque, com elogios à sua execução e à coreografia, embora alguns considerem que não atingem o mesmo nível épico da animação.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação com a versão animada",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medias comparam o filme à animação original, geralmente considerando-o inferior, mas ainda divertido e envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews medias comparam o filme à animação original, geralmente considerando-o inferior, mas ainda divertido e envolvente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Efeitos visuais e produção",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Os efeitos visuais e a produção são elogiados, especialmente os cenários coloridos e a grandiosidade dos números musicais, embora espectadores apontem falhas técnicas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Os efeitos visuais e a produção são frequentemente elogiados, especialmente os cenários coloridos e a grandiosidade dos números musicais, embora alguns apontem falhas técnicas.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Naomi Scott como Jasmine",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A atuação de Naomi Scott como Jasmine é destacada, com elogios à sua carisma e à forma como equilibra a personagem entre a rebelião e a vulnerabilidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A atuação de Naomi Scott como Jasmine é frequentemente destacada, com elogios à sua carisma e à forma como equilibra a personagem entre a rebelião e a vulnerabilidade.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam que o filme é divertido e visualmente bonito, mas não atinge a magia da animação original. A atuação de Will Smith como Genio é um dos pontos mais elogiados, enquanto o roteiro e o desenvolvimento dos personagens são criticados por falta de profundidade.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "4303904cb910ce08a315182a7a1d62932f03faf26c270743d1e67fc86fb6f272"
+}

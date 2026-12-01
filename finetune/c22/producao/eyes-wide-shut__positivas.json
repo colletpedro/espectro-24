@@ -1,0 +1,91 @@
+{
+ "slug": "eyes-wide-shut",
+ "bucket": "positivas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo e duração",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews positivas mencionam que o ritmo inicial é lento, mas o filme ganha força conforme a trama se desenvolve, tornando-se mais envolvente em seus momentos mais tensos e misteriosos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews positivas mencionam que o ritmo inicial é lento, mas o filme ganha força conforme a trama se desenvolve, tornando-se mais envolvente em seus momentos mais tensos e misteriosos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações de Nicole Kidman e Tom Cruise",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As atuações de Nicole Kidman e Tom Cruise são elogiadas por sua intensidade e profundidade, com destaque para a capacidade de Kidman de transmitir complexidade emocional e Cruise em sua dualidade de médico e personagem deslocado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As atuações de Nicole Kidman e Tom Cruise são frequentemente elogiadas por sua intensidade e profundidade, com destaque para a capacidade de Kidman de transmitir complexidade emocional e Cruise em sua dualidade de médico e personagem deslocado.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e atmosfera",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia e a atmosfera criada pelo filme são descritas como hipnóticas e perturbadoras, com destaque para o uso de luz, cor e sombra que contribuem para um ambiente de tensão constante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Nudidade e erotismo",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A presença de nudidade e o tratamento do erotismo no filme geram reações mistas, sendo vista por espectadores como excessiva e desagradável, enquanto outros enxergam sua função narrativa e simbólica.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A presença de nudidade e o tratamento do erotismo no filme geram reações mistas, sendo vista por alguns como excessiva e desagradável, enquanto outros enxergam sua função narrativa e simbólica.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e interpretação de desejos",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores analisam o roteiro como uma reflexão sobre desejos, identidade e poder, com destaque para a forma como o filme explora a complexidade dos desejos humanos e suas consequências.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos espectadores analisam o roteiro como uma reflexão sobre desejos, identidade e poder, com destaque para a forma como o filme explora a complexidade dos desejos humanos e suas consequências.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e piano",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A trilha sonora, especialmente o uso do piano, é citada como um elemento essencial que intensifica o clima de suspense e desconforto ao longo do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A trilha sonora, especialmente o uso do piano, é frequentemente citada como um elemento essencial que intensifica o clima de suspense e desconforto ao longo do filme.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a atmosfera de tensão, a fotografia marcante e as atuações de Nicole Kidman e Tom Cruise como pontos fortes, além de reconhecerem a complexidade do roteiro e o papel do erotismo na narrativa. Apesar de alguns críticos mencionarem o ritmo lento e a nudez como pontos de discussão, a maioria ainda considera o filme uma obra-prima do cinema.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "56de424f3870c3ecdf013ca74ce7a16263e4574a50a9381a4cbe1d7b7e6f9c5d"
+}

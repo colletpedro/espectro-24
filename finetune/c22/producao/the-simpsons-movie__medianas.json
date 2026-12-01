@@ -1,0 +1,91 @@
+{
+ "slug": "the-simpsons-movie",
+ "bucket": "medianas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Comparações com a série em sua fase de ouro",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews deste grupo apontam que o filme não atinge o nível de humor e inteligência das primeiras temporadas da série, e que soa mais como um episódio estendido que um filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews deste grupo apontam que o filme não atinge o nível de humor e inteligência das primeiras temporadas da série, e que soa mais como um episódio estendido que um filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor e piadas",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo menciona que o filme é divertido e tem boas piadas, embora reviews considerem o humor menos engraçado do que esperavam, especialmente em comparação aos anos de ouro da série.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo menciona que o filme é divertido e tem boas piadas, embora algumas considerem o humor menos engraçado do que esperavam, especialmente em comparação aos anos de ouro da série.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e desenvolvimento da trama",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews criticam a trama por parecer confusa, com subtramas que não se resolvem bem, e por depender demais de um conflito romântico que soa clichê.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews criticam a trama por parecer confusa, com subtramas que não se resolvem bem, e por depender demais de um conflito romântico que soa clichê.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de ambição e ritmo",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Comentários indicam que o filme poderia ter sido mais ambicioso e que o ritmo se torna arrastado, com piadas que se sucedem sem um fio condutor claro.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Vários comentários indicam que o filme poderia ter sido mais ambicioso e que o ritmo se torna arrastado, com piadas que se sucedem sem um fio condutor claro.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e dublagem",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews destacam a voz de Marge como um ponto alto, mas criticam a falta de profundidade no personagem de Homer e a substituição de certos dubladores originais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews destacam a voz de Marge como um ponto alto, mas criticam a falta de profundidade no personagem de Homer e a substituição de alguns dubladores originais.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Nostalgia e valor sentimental",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo menciona que o filme é uma experiência nostálgica, lembrando a infância, e que, embora não seja tão bom quanto lembram, ainda é divertido para quem gosta da série.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam que o filme é entretenimento suficiente, com boas piadas e uma animação bonita, mas não atinge o nível de humor e inteligência das primeiras temporadas da série. Este grupo destaca que o roteiro soa mais como um episódio longo do que um filme, e que a falta de ambição e um ritmo irregular são pontos que prejudicam a experiência.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "9602fa0019b927a6af92fd64bce3c48e2d76f53633d80193355d833b1e637ac3"
+}

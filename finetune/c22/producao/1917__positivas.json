@@ -1,0 +1,91 @@
+{
+ "slug": "1917",
+ "bucket": "positivas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Cinematografia e fotografia",
+    "mencoes_aproximadas": 30,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia é elogiada por sua beleza, com planos sequência e a ilusão de um único take impressionando a todos. A direção de Roger Deakins é descrita como um trabalho de arte, com cada cena sendo um mestre-obra.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A fotografia é frequentemente elogiada por sua beleza, com planos sequência e a ilusão de um único take impressionando a todos. A direção de Roger Deakins é descrita como um trabalho de arte, com cada cena sendo um mestre-obra.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e tensão",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O ritmo é visto como intenso e imersivo, criando uma sensação de urgência e tensão constante. A ausência de corte e o acompanhamento da equipe em tempo real aumentam a experiência de estar no meio da ação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As atuações de George MacKay e Dean Charles Chapman são destacadas por sua intensidade e capacidade de transmitir medo, resiliência e humanidade em meio ao caos da guerra.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e som",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A trilha sonora e o design de som são mencionados como fundamentais para criar uma experiência imersiva, com detalhes sonoros que intensificam a realidade do cenário de guerra.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Duração e segunda metade",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que a segunda metade do filme é tão boa quanto a primeira, mas outras mencionam que o ritmo pode se tornar arrastado em certos momentos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews apontam que a segunda metade do filme é tão boa quanto a primeira, mas outras mencionam que o ritmo pode se tornar arrastado em certos momentos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Impacto emocional e mensagem",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O filme é elogiado por transmitir o horror da guerra de forma realista e emocionante, deixando uma impressão duradoura e levando a reflexões sobre a dignidade humana e a guerra.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam principalmente a cinematografia e a técnica de planos sequência como pontos altos, além da atuação e da imersão na experiência de guerra. Este grupo também elogia a tensão constante e o impacto emocional, embora alguns mencionem que a segunda metade pode ser mais lenta.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "87900103516dd5fdeff2906e156ed783e74387951bc264e9e41010642138847f"
+}

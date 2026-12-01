@@ -1,0 +1,91 @@
+{
+ "slug": "detachment",
+ "bucket": "medianas",
+ "ok": true,
+ "origem": "c22_fallback_aceito",
+ "quantidade_fallback": "aceito",
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Depressão e melancolia como elementos centrais",
+    "mencoes_aproximadas": 28,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas descrevem o filme como um retrato sombrio e melancólico, com uma atmosfera que gera depressão e uma sensação constante de tristeza, sem oferecer esperança ou resolução.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas descrevem o filme como um retrato sombrio e melancólico, com uma atmosfera que gera depressão e uma sensação constante de tristeza, sem oferecer esperança ou resolução.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Adrien Brody",
+    "mencoes_aproximadas": 20,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A atuação de Adrien Brody é elogiada como um ponto alto do filme, com espectadores considerando que ele entrega uma interpretação intensa e marcante, mesmo em meio a críticas ao roteiro ou à direção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A atuação de Adrien Brody é frequentemente elogiada como um ponto alto do filme, com muitos espectadores considerando que ele entrega uma interpretação intensa e marcante, mesmo em meio a críticas ao roteiro ou à direção.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e direção: excesso de mensagens e falta de profundidade",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo critica o roteiro por tentar abordar temas de uma só vez, resultando em uma narrativa confusa e pouco desenvolvida, com mensagens que parecem forçadas e sem um desenvolvimento aprofundado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo critica o roteiro por tentar abordar diversos temas de uma só vez, resultando em uma narrativa confusa e pouco desenvolvida, com mensagens que parecem forçadas e sem um desenvolvimento aprofundado.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Estilo visual e edição",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O estilo visual e a edição são mencionados como pontos de discordância, com reviews considerando o uso de câmera irregular e cenas que parecem arrancadas de forma abrupta, tornando a experiência desconfortável.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O estilo visual e a edição são mencionados como pontos de discordância, com algumas reviews considerando o uso de câmera irregular e cenas que parecem arrancadas de forma abrupta, tornando a experiência desconfortável.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Crítica à educação e à sociedade",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A crítica à educação e à sociedade é um tema recorrente, com espectadores reconhecendo a relevância dos problemas apresentados, mas espectadores acham que a abordagem é exagerada ou que a mensagem é demais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A crítica à educação e à sociedade é um tema recorrente, com muitos espectadores reconhecendo a relevância dos problemas apresentados, mas alguns acham que a abordagem é exagerada ou que a mensagem é demais.",
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Falta de expectativa ou desapontamento",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas expressam um desapontamento com o filme, esperando que ele fosse mais profundo ou que a narrativa tivesse uma conclusão mais satisfatória, resultando em uma experiência que não atendeu às expectativas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas expressam um desapontamento com o filme, esperando que ele fosse mais profundo ou que a narrativa tivesse uma conclusão mais satisfatória, resultando em uma experiência que não atendeu às expectativas.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas destacam a depressão e a melancolia como elementos centrais, elogiam a atuação de Adrien Brody e criticam o roteiro por tentar abordar vários temas de forma confusa. Este grupo também menciona o estilo visual e a edição como pontos de discordância, além de reconhecer a crítica à educação e à sociedade como um aspecto positivo do filme.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 2,
+ "pendentes_depois": 1,
+ "sintese_c22_sha256": "89bd2002c24433db62a639f0a97666ae27183ded570c44d7874be9fa20738f31"
+}

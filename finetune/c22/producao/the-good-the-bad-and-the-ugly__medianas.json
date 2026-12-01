@@ -1,0 +1,91 @@
+{
+ "slug": "the-good-the-bad-and-the-ugly",
+ "bucket": "medianas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e duração excessiva",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas reclamam que o filme se arrasta, com longos trechos que parecem não progredir, e que a duração de mais de três horas é desnecessária, embora a trilha sonora e certos momentos sejam elogiados.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas reclamam que o filme se arrasta, com longos trechos que parecem não progredir, e que a duração de mais de três horas é desnecessária, embora a trilha sonora e alguns momentos sejam elogiados.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e música marcantes",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A trilha sonora é citada como um dos pontos altos, com uma música icônica que espectadores dizem causar arrepios e dar um toque épico à experiência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A trilha sonora é frequentemente citada como um dos pontos altos, com uma música icônica que muitos dizem causar arrepios e dar um toque épico à experiência.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e desenvolvimento de grupo",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas elogiam a construção dos três protagonistas e a dinâmica entre eles, considerando a trama de busca por dinheiro interessante, mas outras acham que o grupo não se conecta tão bem quanto em outras obras da trilogia.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas elogiam a construção dos três protagonistas e a dinâmica entre eles, considerando a trama de busca por dinheiro interessante, mas outras acham que o grupo não se conecta tão bem quanto em outras obras da trilogia.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagem do 'Ugly' e sua carisma",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O personagem mais odioso do trio é apontado como o mais marcante, com uma carisma que atrai mesmo diante de suas qualidades negativas, sendo um dos pontos mais lembrados.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparações com outras obras da trilogia",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo compara o filme com os outros dois da trilogia e o considera inferior, com espectadores dizendo que o segundo filme da série é mais envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo compara o filme com os outros dois da trilogia e frequentemente o considera inferior, com alguns dizendo que o segundo filme da série é mais envolvente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e desenvolvimento da trama",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas criticam o roteiro por parecer mal executado ou sem um desenvolvimento claro, com uma história que demora a engrenar, mas outras reconhecem a trama como interessante e bem construída.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas criticam o roteiro por parecer mal executado ou sem um desenvolvimento claro, com uma história que demora a engrenar, mas outras reconhecem a trama como interessante e bem construída.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam um grupo misto de opiniões: enquanto reconhecem a trilha sonora e alguns momentos marcantes, muitos reclamam do ritmo lento e da duração excessiva. Este grupo também compara o filme com os outros dois da trilogia e frequentemente o considera inferior, apesar de reconhecer o valor de um clássico.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "2210e0c8ad4c1e4b4de6a31689287704225e22bff12f429d46b0ecaf9de4ec7a"
+}

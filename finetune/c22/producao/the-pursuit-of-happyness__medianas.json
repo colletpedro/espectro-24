@@ -1,0 +1,91 @@
+{
+ "slug": "the-pursuit-of-happyness",
+ "bucket": "medianas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Crítica ao individualismo e ao capitalismo",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas apontam que o filme glorifica um sistema capitalista e uma visão individualista da felicidade, promovendo a ideia de que a perseverança e o trabalho duro são suficientes para superar qualquer adversidade, o que é considerado uma mensagem simplista e problemática.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas apontam que o filme glorifica um sistema capitalista e uma visão individualista da felicidade, promovendo a ideia de que a perseverança e o trabalho duro são suficientes para superar qualquer adversidade, o que é considerado uma mensagem simplista e problemática.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Will Smith",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A atuação de Will Smith é elogiada como um dos pontos altos do filme, com reviews medianas destacando sua capacidade de transmitir emoção e aprofundar o personagem, mesmo em meio a críticas à mensagem do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A atuação de Will Smith é frequentemente elogiada como um dos pontos altos do filme, com muitas reviews medianas destacando sua capacidade de transmitir emoção e aprofundar o personagem, mesmo em meio a críticas à mensagem do filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento e repetitivo",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas reclamam que o filme se torna monótono e que o ritmo é lento, com uma sequência de dificuldades que pode cansar, tornando a experiência menos envolvente do que esperado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas reclamam que o filme se torna monótono e que o ritmo é lento, com uma sequência de dificuldades que pode cansar, tornando a experiência menos envolvente do que esperado.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de desenvolvimento emocional e críticas ao sistema",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Há críticas medianas apontando que o filme não desenvolve profundamente os personagens, especialmente em relação às consequências emocionais da pobreza e à crítica ao sistema capitalista, que é considerado superficial e apoiador de uma visão de mundo individualista.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mensagem idealizada e apelativa",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas criticam a mensagem do filme por ser idealizada e apelativa, sugerindo que ela não é realista e que a busca pela felicidade através do sucesso profissional é uma visão simplista e insatisfatória.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas criticam a mensagem do filme por ser idealizada e apelativa, sugerindo que ela não é realista e que a busca pela felicidade através do sucesso profissional é uma visão simplista e insatisfatória.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e música",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia e a música são mencionadas como pontos positivos em reviews medianas, contribuindo para a atmosfera e a imersão na história, embora não sejam consideradas suficientes para superar as críticas ao roteiro e à mensagem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A fotografia e a música são mencionadas como pontos positivos em algumas reviews medianas, contribuindo para a atmosfera e a imersão na história, embora não sejam consideradas suficientes para superar as críticas ao roteiro e à mensagem.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas destacam um grupo de espectadores que valorizam a atuação de Will Smith e a mensagem de superação, mas criticam o filme por ser idealista, repetitivo e superficial, especialmente em relação à crítica ao sistema capitalista. Este grupo enxerga o filme como um clássico da indústria cinematográfica, mas não o considera totalmente satisfatório.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "a7fde6d6a3efdb5c804512756c998f31b5d514eabf760e7c66ff6520f96bd388"
+}

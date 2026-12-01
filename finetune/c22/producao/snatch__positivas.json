@@ -1,0 +1,91 @@
+{
+ "slug": "snatch",
+ "bucket": "positivas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Direção e estilo visual marcantes",
+    "mencoes_aproximadas": 30,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews destacam a direção estilizada e o ritmo frenético de Guy Ritchie, descrevendo a montagem dinâmica, os efeitos de câmera e o visual como pontos altos da experiência cinematográfica.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews destacam a direção estilizada e o ritmo frenético de Guy Ritchie, descrevendo a montagem dinâmica, os efeitos de câmera e o visual como pontos altos da experiência cinematográfica.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e enredo complexo",
+    "mencoes_aproximadas": 25,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O enredo é descrito como caótico e cheio de reviravoltas, mas as reviews positivas apontam que a complexidade se torna parte da diversão, com cenas que se conectam de forma surpreendente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O enredo é frequentemente descrito como caótico e cheio de reviravoltas, mas as reviews positivas apontam que a complexidade se torna parte da diversão, com cenas que se conectam de forma surpreendente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações do elenco",
+    "mencoes_aproximadas": 20,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As atuações são elogiadas, especialmente a de Brad Pitt, que é vista como uma das maiores forças do filme, além de outros membros do elenco que contribuem com carisma e humor.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A trilha sonora é citada como um dos maiores atrativos do filme, com músicas memoráveis que se encaixam bem na trama e intensificam a atmosfera.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A trilha sonora é frequentemente citada como um dos maiores atrativos do filme, com músicas memoráveis que se encaixam bem na trama e intensificam a atmosfera.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e humor",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O ritmo é descrito como rápido e envolvente, e o humor britânico, embora às vezes não caia bem para espectadores, é considerado uma parte essencial da experiência divertida.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O ritmo é descrito como rápido e envolvente, e o humor britânico, embora às vezes não caia bem para alguns, é considerado uma parte essencial da experiência divertida.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e enredo interligado",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O elenco é elogiado por sua diversidade e desenvolvimento, e a trama envolvendo personagens é vista como um dos aspectos que tornam o filme único e imprevisível.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O elenco é elogiado por sua diversidade e desenvolvimento, e a trama envolvendo vários personagens é vista como um dos aspectos que tornam o filme único e imprevisível.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam o estilo visual marcante, a direção envolvente e a trilha sonora como pontos fortes, além de elogiarem as atuações e a complexidade do enredo. Este grupo aprecia o humor e o ritmo acelerado do filme, considerando-o um clássico divertido e bem construído.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "0c95b8674d015c5ca17a07b09cb4bed530e74deb96a879b8f2f88ee34111ac42"
+}

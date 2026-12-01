@@ -1,0 +1,91 @@
+{
+ "slug": "rango",
+ "bucket": "medianas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Roteiro e história",
+    "mencoes_aproximadas": 25,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas criticam o roteiro por ser previsível, confuso ou lento, com reviews considerando a história infantil demais ou pouco envolvente para um adulto.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas criticam o roteiro por ser previsível, confuso ou lento, com algumas considerando a história infantil demais ou pouco envolvente para um adulto.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Animação e design de personagens",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A animação e o design de personagens são elogiados, sendo descritos como impressionantes, originais e detalhados, embora espectadores apontem que a animação pode parecer lenta ou estranha.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A animação e o design de personagens são frequentemente elogiados, sendo descritos como impressionantes, originais e detalhados, embora alguns apontem que a animação pode parecer lenta ou estranha.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e duração",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas mencionam que o filme tem ritmo irregular, com partes que se arrastam, enquanto outras apontam que a duração poderia ser mais curta.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas mencionam que o filme tem ritmo irregular, com partes que se arrastam, enquanto outras apontam que a duração poderia ser mais curta.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e voz",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A atuação de Johnny Depp e o elenco são citados de forma positiva, com destaque para sua capacidade de transmitir o charme e a falsa bravura do protagonista.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor e tom",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O humor é uma das principais qualidades do filme, mas não é universalmente bem recebido, com reviews medianas achando que as piadas são infantis ou fracassam.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O humor é uma das principais qualidades do filme, mas não é universalmente bem recebido, com algumas reviews medianas achando que as piadas são infantis ou fracassam.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e desenvolvimento",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A falta de conexão com o protagonista e a percepção de que ele é um mentiroso e um egoísta são pontos citados negativamente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A falta de conexão com o protagonista e a percepção de que ele é um mentiroso e um egoísta são pontos frequentemente citados negativamente.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas destacam uma mistura de elogios à animação e ao design de personagens, mas criticam o roteiro por ser previsível e o ritmo irregular. Este grupo também aponta que o humor e o desenvolvimento dos personagens não atendem às expectativas, tornando a experiência entediante em alguns momentos.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "71407ab6632a20244c14028bd1686e5734f7900fb8bf18188e8bb2a632d9aefe"
+}

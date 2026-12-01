@@ -1,0 +1,91 @@
+{
+ "slug": "green-book",
+ "bucket": "medianas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Roteiro e mensagem",
+    "mencoes_aproximadas": 35,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas criticam o roteiro por ser previsível, com uma mensagem superficial sobre o racismo e a reconciliação racial, considerando a abordagem pouco profunda e o filme ser um retrato simplista das questões abordadas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas criticam o roteiro por ser previsível, com uma mensagem superficial sobre o racismo e a reconciliação racial, considerando a abordagem pouco profunda e o filme ser um retrato simplista das questões abordadas.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações",
+    "mencoes_aproximadas": 30,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A atuação dos protagonistas é destacada como um dos pontos fortes do filme, com destaque para a carisma de Mahershala Ali e a habilidade de Viggo Mortensen em transmitir humor e carisma.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A atuação dos protagonistas é frequentemente destacada como um dos pontos fortes do filme, com destaque para a carisma de Mahershala Ali e a habilidade de Viggo Mortensen em transmitir humor e carisma.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e duração",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas mencionam que o filme tem um ritmo lento e que poderia ser mais curto, com momentos que se estendem demais e tornam a experiência cansativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas mencionam que o filme tem um ritmo lento e que poderia ser mais curto, com momentos que se estendem demais e tornam a experiência cansativa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e estética",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia é elogiada por retratar com elegância a era retrô e pela estética de prestígio, com quadros bem calculados e iluminação perfeita que contribuem para o visual do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e previsibilidade",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas apontam que o roteiro é bastante previsível e que as reviravoltas não surpreendem, fazendo o filme parecer mais um clássico de comédia de viagem do que uma obra séria.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews medianas apontam que o roteiro é bastante previsível e que as reviravoltas não surpreendem, fazendo o filme parecer mais um clássico de comédia de viagem do que uma obra séria.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Abordagem do racismo e crítica social",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas criticam a forma como o racismo é abordado, considerando que o filme não consegue transmitir a complexidade das questões raciais e que a mensagem é pouco convincente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas criticam a forma como o racismo é abordado, considerando que o filme não consegue transmitir a complexidade das questões raciais e que a mensagem é pouco convincente.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas destacam que o filme é divertido e bem executado, mas que o roteiro é previsível e a mensagem é considerada superficial. A atuação dos protagonistas é amplamente elogiada como um dos principais pontos positivos.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "ddc8826932b269008e6ccb64910e9a63502507fabccfe02940882e064ba8fd6a"
+}

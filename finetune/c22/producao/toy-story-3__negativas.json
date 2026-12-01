@@ -1,0 +1,91 @@
+{
+ "slug": "toy-story-3",
+ "bucket": "negativas",
+ "ok": true,
+ "origem": "c22_fallback_aceito",
+ "quantidade_fallback": "aceito",
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Roteiro e desenvolvimento de personagens",
+    "mencoes_aproximadas": 20,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews criticam o roteiro por parecer uma cópia desgastada das tramas anteriores, com personagens que não evoluem de forma significativa e diálogos que não dão risadas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews criticam o roteiro por parecer uma cópia desgastada das tramas anteriores, com personagens que não evoluem de forma significativa e diálogos que não dão risadas.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e humor",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas reclamam que o humor é menos engraçado do que nos filmes anteriores e que as atuações soam rígidas, especialmente em relação ao novo elenco de personagens.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas pessoas reclamam que o humor é menos engraçado do que nos filmes anteriores e que as atuações soam rígidas, especialmente em relação ao novo elenco de personagens.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e animação",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que a animação perde o charme dos primeiros filmes, com movimentos mais caricatos e uma falta de atenção aos detalhes que prejudicou a experiência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews apontam que a animação perde o charme dos primeiros filmes, com movimentos mais caricatos e uma falta de atenção aos detalhes que prejudicou a experiência.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tom e mensagem",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Há críticas ao tom mais sombrio e à abordagem que se afasta da alegria infantil, com uma mensagem que pode soar exagerada e forçada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e duração",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas consideram o filme lento em certos momentos e que o ritmo não sustenta a atenção ao longo da duração.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas pessoas consideram o filme lento em certos momentos e que o ritmo não sustenta a atenção ao longo da duração.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Final e resolução",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews mencionam que a conclusão, embora emocionante, parece ter sido forçada e que a resolução dos arcos dos personagens não é satisfatória.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews mencionam que a conclusão, embora emocionante, parece ter sido forçada e que a resolução dos arcos dos personagens não é satisfatória.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas destacam uma percepção de que o roteiro é repetitivo e que o humor não alcança o nível dos primeiros filmes, além de críticas ao tom mais sombrio e à falta de ritmo em alguns momentos.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 1,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "35cb71d95080343f62d5e5391f89e636531ba56f58e8876249c190f8a9d4db92"
+}

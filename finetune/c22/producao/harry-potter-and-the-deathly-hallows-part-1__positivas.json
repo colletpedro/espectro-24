@@ -1,0 +1,91 @@
+{
+ "slug": "harry-potter-and-the-deathly-hallows-part-1",
+ "bucket": "positivas",
+ "ok": true,
+ "origem": "c22_regerado",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Dobby e as mortes trágicas",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews destacam o impacto emocional das mortes dos personagens, especialmente a de Dobby, que gera luto e tristeza, e outras mortes que intensificam a atmosfera sombria da trama.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews destacam o impacto emocional das mortes dos personagens, especialmente a de Dobby, que gera luto e tristeza, e outras mortes que intensificam a atmosfera sombria da trama.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento e construção de tensão",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo considera que a parte inicial é lenta, mas que a tensão se constrói bem, preparando o terreno para uma conclusão marcante e intensa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Animação e cenas visuais",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A animação é elogiada, especialmente a sequência do conto dos três irmãos, que é descrita como um pequeno filme dentro da trama e visualmente impressionante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A animação é frequentemente elogiada, especialmente a sequência do conto dos três irmãos, que é descrita como um pequeno filme dentro da trama e visualmente impressionante.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e desenvolvimento dos personagens",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As atuações são um ponto alto, com destaque para a performance de Alan Rickman e a evolução dos três protagonistas em momentos que carregam mais peso narrativo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e trilha sonora",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia e a trilha sonora são mencionadas como elementos que contribuem para a atmosfera sombria e o impacto emocional da experiência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparações com outras partes da saga",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews comparam esta parte com outras películas da série, destacando que ela é a mais sombria e que a decisão de dividir o filme em duas partes foi benéfica para a narrativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews comparam esta parte com outras películas da série, destacando que ela é a mais sombria e que a decisão de dividir o filme em duas partes foi benéfica para a narrativa.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a construção de tensão e a atmosfera sombria como pontos fortes, além de elogios à animação e às atuações. Este grupo também valoriza a evolução dos personagens e o impacto emocional das mortes, considerando a parte inicial lenta, mas que se compensa com uma conclusão intensa.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "534a60e167cba81257ecc93ce900b767827f83660b12c7eb03ba58297bfbfebf"
+}

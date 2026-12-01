@@ -1,0 +1,91 @@
+{
+ "slug": "project-x-2012",
+ "bucket": "positivas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo e humor",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 29,
+    "exemplo_parafraseado": "Comentários destacam o ritmo rápido e o humor assertivo, que mantêm o espectador envolvido de início a fim.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos comentários destacam o ritmo rápido e o humor assertivo, que mantêm o espectador envolvido de início a fim.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Experiência imersiva e estilo found footage",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 29,
+    "exemplo_parafraseado": "A abordagem de câmera de ação e o estilo de documentário imergem o público na festa, criando uma sensação intensa de estar no meio do caos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Nostalgia e impacto cultural",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 29,
+    "exemplo_parafraseado": "Reviews mencionam que o filme evoca uma forte nostalgia da cultura dos anos 2010 e influenciou a forma como as festas eram vistas naquela época.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews mencionam que o filme evoca uma forte nostalgia da cultura dos anos 2010 e influenciou a forma como as festas eram vistas naquela época.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Festa como experiência em si",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 29,
+    "exemplo_parafraseado": "Críticas consideram que o filme não é algo a ser analisado, mas sim uma experiência que se vive, deixando o espectador sem controle e completamente imerso.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas críticas consideram que o filme não é algo a ser analisado, mas sim uma experiência que se vive, deixando o espectador sem controle e completamente imerso.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Música e trilha sonora",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 29,
+    "exemplo_parafraseado": "A escolha da música é citada como um ponto alto, contribuindo para a atmosfera e a vibe da festa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A escolha da música é frequentemente citada como um ponto alto, contribuindo para a atmosfera e a vibe da festa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor absurdo e caos",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 29,
+    "exemplo_parafraseado": "O humor é descrito como absurdo e exagerado, com cenas que levam a um caos descontrolado, que espectadores acham hilariante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O humor é descrito como absurdo e exagerado, com cenas que levam a um caos descontrolado, que muitos acham hilariante.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam o ritmo acelerado, o humor absurdo e a experiência imersiva do estilo found footage. Muitos também apontam a nostalgia e o impacto cultural do filme, considerando-o um clássico da era 2010s.",
+  "n_validas": 29,
+  "n_analisadas": 29,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "064f1a8e52432d3e5f7220549900cc3f41dd1a2d3435dbfde7b3d3560f253e5c"
+}

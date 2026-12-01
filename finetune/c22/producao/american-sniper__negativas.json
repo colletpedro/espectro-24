@@ -1,0 +1,91 @@
+{
+ "slug": "american-sniper",
+ "bucket": "negativas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Propaganda nacionalista e patriotismo excessivo",
+    "mencoes_aproximadas": 28,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca que o filme é uma propaganda do patriotismo e da participação dos EUA na Guerra do Iraque, glorificando o militarismo sem questionar a legitimidade da invasão ou os conflitos internos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Crítica à personagem e à narrativa do protagonista",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas criticam a falta de nuances na construção do personagem, que é apresentado de forma simplista e heroica, sem explorar a complexidade moral ou as consequências de suas ações.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e direção",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores comentam que a atuação de Bradley Cooper é boa, mas a direção de Clint Eastwood é considerada ruim, com direção de ação e ritmo considerados lentos e pouco envolventes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Alguns comentam que a atuação de Bradley Cooper é boa, mas a direção de Clint Eastwood é considerada ruim, com direção de ação e ritmo considerados lentos e pouco envolventes.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia, efeitos visuais e CGI",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Há críticas ao uso de CGI e aos efeitos visuais, com espectadores achando que os efeitos são ruins e que a fotografia não é tão boa quanto esperado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Há críticas ao uso de CGI e aos efeitos visuais, com alguns achando que os efeitos são ruins e que a fotografia não é tão boa quanto esperado.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e desenvolvimento de personagens",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O roteiro é criticado por ser fraco, sem desenvolvimento de personagens e com uma narrativa que parece ser mais um filme de propaganda do que uma obra séria.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Final abrupto e insatisfatório",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores reclamam que o desfecho é abrupto e pouco satisfatório, deixando a impressão de que a história não se encerra de forma emocionante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Alguns espectadores reclamam que o desfecho é abrupto e pouco satisfatório, deixando a impressão de que a história não se encerra de forma emocionante.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas apontam que o filme é uma propaganda excessiva e simplista do patriotismo e da guerra, com personagens pouco desenvolvidos e uma narrativa que carece de profundidade e crítica.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "68a5cf859029716e2fff674788d7f7c48dce82e9899688ed6634dd7d7278e1f4"
+}

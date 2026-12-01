@@ -1,0 +1,91 @@
+{
+ "slug": "eyes-wide-shut",
+ "bucket": "negativas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e duração excessiva",
+    "mencoes_aproximadas": 20,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews deste grupo reclamam que o filme se arrasta, com longos trechos que parecem durar mais do que deveriam, tornando a experiência entediante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews deste grupo reclamam que o filme se arrasta, com longos trechos que parecem durar mais do que deveriam, tornando a experiência entediante.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro confuso e falta de profundidade",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca que o roteiro parece perdido, com subtramas que não se encaixam e um desenvolvimento que não se sustenta, deixando a narrativa sem sentido.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Diálogos fracos e falta de envolvimento",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews criticam o diálogo, que soa artificial e sem propósito, fazendo com que os personagens sejam difíceis de se importar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews criticam o diálogo, que soa artificial e sem propósito, fazendo com que os personagens sejam difíceis de se importar.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de significado e mensagem ambígua",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo afirma que a mensagem do filme não é clara e que o que parece um comentário sobre poder e elite não acaba se concretizando, deixando a obra sem impacto.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações criticadas",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que as atuações de Tom Cruise e Nicole Kidman são fracas, com Tom Cruise sendo criticado por sua atuação pouco convincente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews apontam que as atuações de Tom Cruise e Nicole Kidman são fracas, com Tom Cruise sendo criticado por sua atuação pouco convincente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Excesso de nudez e sexualidade",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo menciona que a presença de nudez e a abordagem da sexualidade são desconfortáveis e não contribuem para a trama.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo criticam principalmente o ritmo lento, o roteiro confuso e a falta de envolvimento, com muitos espectadores desapontados com a duração e a mensagem ambígua.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "4d8f87420f2db2a7f1bc884fa273bfc89c298c6b30a5ee9d554a087c6840d061"
+}

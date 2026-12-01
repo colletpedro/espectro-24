@@ -1,0 +1,91 @@
+{
+ "slug": "kill-bill-vol-2",
+ "bucket": "medianas",
+ "ok": true,
+ "origem": "c22_fallback_aceito",
+ "quantidade_fallback": "aceito",
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e duração excessiva",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que o ritmo se torna arrastado em certos trechos, com longos diálogos que quebram a dinâmica e fazem a experiência arrastar, especialmente no início da segunda parte.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que o ritmo se torna arrastado em certos trechos, com longos diálogos que quebram a dinâmica e fazem a experiência arrastar, especialmente no início da segunda parte.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de ação e combates menos espetaculares",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas esperavam uma sequência com mais ação e sequências de luta mais intensas, mas a segunda parte se concentra mais em diálogos e flashback, deixando a impressão de que a ação é menos frenética do que no primeiro filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas pessoas esperavam uma sequência com mais ação e sequências de luta mais intensas, mas a segunda parte se concentra mais em diálogos e flashback, deixando a impressão de que a ação é menos frenética do que no primeiro filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e desenvolvimento de arco",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Há críticas que consideram a construção dos personagens insuficiente e que o desenvolvimento da história de Beatrix não é completo, deixando certas questões sem resposta e fazendo com que o roteiro pareça menos envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Há críticas que consideram a construção dos personagens insuficiente e que o desenvolvimento da história de Beatrix não é completo, deixando algumas questões sem resposta e fazendo com que o roteiro pareça menos envolvente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e trama considerados lineares e previsíveis",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews mencionam que a trama parece mais previsível e sem a mesma energia de reviravoltas que o primeiro volume, e que a narrativa é mais didática e menos envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews mencionam que a trama parece mais previsível e sem a mesma energia de reviravoltas que o primeiro volume, e que a narrativa é mais didática e menos envolvente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação negativa com a primeira parte",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores consideram que a segunda parte é um desvio em relação ao primeiro filme, com uma sensação de que a qualidade cai, e que a experiência não é tão intensa quanto o que se espera.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos espectadores consideram que a segunda parte é um desvio em relação ao primeiro filme, com uma sensação de que a qualidade cai, e que a experiência não é tão intensa quanto o que se espera.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e trama considerados melhore do que o primeiro",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Apesar das críticas, reviews reconhecem que a segunda parte é melhor do que o primeiro volume, com um roteiro mais bem construído e uma narrativa que se fecham melhor, embora ainda não atinja a mesma intensidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Apesar das críticas, algumas reviews reconhecem que a segunda parte é melhor do que o primeiro volume, com um roteiro mais bem construído e uma narrativa que se fecham melhor, embora ainda não atinja a mesma intensidade.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas destacam que a segunda parte é um pouco inferior ao primeiro volume em termos de ritmo e ação, mas ainda assim é considerada uma boa conclusão da história. Algumas críticas apontam para a falta de desenvolvimento dos personagens e da trama, enquanto outras reconhecem melhorias no roteiro e na direção.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 1,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "5265521c956506694b38025299a9690a47ea5c4da8e52dd68e3a19ba10534874"
+}

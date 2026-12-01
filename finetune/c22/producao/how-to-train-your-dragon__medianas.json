@@ -1,0 +1,91 @@
+{
+ "slug": "how-to-train-your-dragon",
+ "bucket": "medianas",
+ "ok": true,
+ "origem": "c22_fallback_aceito",
+ "quantidade_fallback": "aceito",
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ameaça e amizade com o dragão",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "Comentários destacam a conexão afetiva entre Hiccup e o dragão, que é considerada o ponto forte da história, criando um sentimento de amizade genuína que sustenta o filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos comentários destacam a conexão afetiva entre Hiccup e o dragão, que é considerada o ponto forte da história, criando um sentimento de amizade genuína que sustenta o filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e desenvolvimento de personagens",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "Reviews medianas mencionam que a trama segue um modelo previsível, com uma jornada do herói que não traz surpresas, e que certos personagens não recebem desenvolvimento suficiente, como o pai de Hiccup e Astrid.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas mencionam que a trama segue um modelo previsível, com uma jornada do herói que não traz muitas surpresas, e que alguns personagens não recebem desenvolvimento suficiente, como o pai de Hiccup e Astrid.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Animação e estilo visual",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "A animação é elogiada por sua estética nostálgica e charmosa, mas reviews apontam que ela pode parecer simples ou datada, especialmente em comparação com filmes mais modernos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A animação é frequentemente elogiada por sua estética nostálgica e charmosa, mas algumas reviews apontam que ela pode parecer simples ou datada, especialmente em comparação com filmes mais modernos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e duração",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "O ritmo é um ponto de destaque, sendo descrito como dinâmico e envolvente, mas espectadores mencionam que a montagem pode ser arrastada em certas cenas e que a duração parece curta demais para a quantidade de conteúdo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O ritmo é um ponto de destaque, sendo descrito como dinâmico e envolvente, mas alguns espectadores mencionam que a montagem pode ser arrastada em certas cenas e que a duração parece curta demais para a quantidade de conteúdo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Som e trilha sonora",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "A trilha sonora é elogiada por sua capacidade de gerar emoção, com momentos que provocam lágrimas, mas espectadores a consideram genérica ou com uma música que soa artificial.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A trilha sonora é elogiada por sua capacidade de gerar emoção, com momentos que provocam lágrimas, mas alguns a consideram genérica ou com uma música que soa artificial.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Nostalgia e impacto emocional",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "A nostalgia é um fator importante para espectadores, especialmente para quem assistiu na infância, e o filme é visto como um divertimento que traz um calor interno e uma conexão emocional, embora não surpreenda.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A nostalgia é um fator importante para muitos, especialmente para quem assistiu na infância, e o filme é visto como um divertimento que traz um calor interno e uma conexão emocional, embora não surpreenda.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas destacam a amizade entre Hiccup e o dragão como o ponto alto do filme, porém apontam que o roteiro segue um modelo previsível e que a animação pode parecer simples ou datada. O ritmo é considerado dinâmico, mas a montagem e a duração são criticadas por alguns. A nostalgia e o impacto emocional são frequentemente mencionados, mas o filme não é visto como original ou revolucionário.",
+  "n_validas": 30,
+  "n_analisadas": 30,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 2,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "5882a33f445d6699baff0723d0ccfa39847af04bcd0717d42a94391bbe01dc8d"
+}

@@ -1,0 +1,91 @@
+{
+ "slug": "rango",
+ "bucket": "negativas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Animação visualmente desagradável",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews descrevem a animação como repulsiva, com personagens grotescos, rostos pequenos e dentes minúsculos que causam desconforto visual.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews descrevem a animação como repulsiva, com personagens grotescos, rostos pequenos e dentes minúsculos que causam desconforto visual.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro previsível e sem originalidade",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticos reclamam que a história se parece com todos os filmes de faroeste e que a premissa não se desenvolve de forma surpreendente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos críticos reclamam que a história se parece com todos os filmes de faroeste e que a premissa não se desenvolve de forma surpreendente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor fracassado e falta de graça",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O humor é considerado sem graça, com piadas que não funcionam e roteiro que não consegue manter o riso, tornando a experiência arrastada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens irritantes e sem carisma",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O protagonista é visto como irritante, sem carisma, e os demais personagens são considerados genéricos, sem desenvolvimento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Duração e ritmo arrastados",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O filme é descrito como longo e entediante, com momentos que poderiam ser cortados sem prejudicar a narrativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de envolvimento emocional",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews apontam que o filme não consegue gerar empatia, com personagens que são difíceis de torcer e uma história que não envolve.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas destacam principalmente a animação visualmente desagradável, o roteiro previsível e o humor fracassado, além de personagens irritantes e uma experiência arrastada que não gera envolvimento emocional.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "3ea855045bd10132306334e35a7c188d7b609b9ce95a83cf45c2e550d0c91cb7"
+}

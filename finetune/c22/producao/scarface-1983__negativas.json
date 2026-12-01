@@ -1,0 +1,91 @@
+{
+ "slug": "scarface-1983",
+ "bucket": "negativas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Duração excessiva e tédio",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews negativas reclamam que o filme é longo demais, com momentos que parecem se arrastar, tornando a experiência entediante e difícil de terminar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews negativas reclamam que o filme é longo demais, com momentos que parecem se arrastar, tornando a experiência entediante e difícil de terminar.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Al Pacino e acento",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticas se concentram na atuação de Al Pacino, especialmente no seu acento cubano, que é descrito como artificial, desagradável e prejudicando a imersão na história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas críticas se concentram na atuação de Al Pacino, especialmente no seu acento cubano, que é descrito como artificial, desagradável e prejudicando a imersão na história.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagem antiético e misoginia",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca que o protagonista é um personagem repulsivo, descontrolado e misógino, e que a trama trata as mulheres como objetos em vez de personagens com profundidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo destaca que o protagonista é um personagem repulsivo, descontrolado e misógino, e que a trama frequentemente trata as mulheres como objetos em vez de personagens com profundidade.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro fraco e previsibilidade",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews negativas apontam que o roteiro é fraco, com uma trama previsível e sem profundidade, que se encaixa no clichê do narcotraficante e da ascensão e queda de um protagonista.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews negativas apontam que o roteiro é fraco, com uma trama previsível e sem profundidade, que se encaixa no clichê do narcotraficante e da ascensão e queda de um protagonista.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elogio à fotografia e visual",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Apesar das críticas, reviews negativas reconhecem a fotografia e a direção de arte, que dão ao filme um visual impressionante, embora isso não compense a experiência arrastada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Apesar das críticas, algumas reviews negativas reconhecem a fotografia e a direção de arte, que dão ao filme um visual impressionante, embora isso não compense a experiência arrastada.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mensagem de ódio e falta de enredo",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews negativas criticam a falta de uma mensagem significativa ou de um enredo que justifique o longo tempo, considerando o filme apenas uma sequência de violência e ganância sem propósito.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews negativas criticam a falta de uma mensagem significativa ou de um enredo que justifique o longo tempo, considerando o filme apenas uma sequência de violência e ganância sem propósito.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas destacam principalmente a duração excessiva, a atuação de Al Pacino e o acento cubano, além da misoginia e da trama previsível e antiética. Mesmo entre as críticas, alguns reconhecem qualidades visuais, mas consideram que isso não salva o filme de ser entediante e mal executado.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "48565c8f7181a27bb354f15b6824a2d00d2cb6d9d2ec0caa0149f401140e9cd4"
+}

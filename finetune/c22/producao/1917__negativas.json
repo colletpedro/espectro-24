@@ -1,0 +1,91 @@
+{
+ "slug": "1917",
+ "bucket": "negativas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e duração excessiva",
+    "mencoes_aproximadas": 24,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews deste grupo reclamam que o filme demora a terminar, com uma sensação de que a trama não avança de forma satisfatória. Pessoas relatam que a experiência é arrastada e que a longa duração torna a filmagem cansativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews deste grupo reclamam que o filme demora a terminar, com uma sensação de que a trama não avança de forma satisfatória. Algumas pessoas relatam que a experiência é arrastada e que a longa duração torna a filmagem cansativa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro fraco e falta de desenvolvimento",
+    "mencoes_aproximadas": 20,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticas apontam que a história é rasteira e pouco envolvente, com personagens que não despertam empatia. Reviews mencionam que o roteiro depende de coincidências improbáveis e que a trama soa vazia.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas críticas apontam que a história é rasteira e pouco envolvente, com personagens que não despertam empatia. Algumas reviews mencionam que o roteiro depende de coincidências improbáveis e que a trama soa vazia.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Gimmick do plano-sequência",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas criticam a abordagem de um único plano, que, para espectadores, se torna um artifício técnico que não complementa a narrativa. Outros afirmam que o estilo faz com que o filme se assemelhe a um jogo eletrônico.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A maioria das reviews negativas critica a abordagem de um único plano, que, para alguns, se torna um artifício técnico que não complementa a narrativa. Outros afirmam que o estilo faz com que o filme se assemelhe a um jogo eletrônico.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de envolvimento emocional",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca que o filme não consegue gerar conexão com os personagens, resultando em uma experiência emocional vazia. Reviews mencionam que a trama não gera empatia ou que os momentos dramáticos soam manipulativos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo destaca que o filme não consegue gerar conexão com os personagens, resultando em uma experiência emocional vazia. Algumas reviews mencionam que a trama não gera empatia ou que os momentos dramáticos soam manipulativos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e personagens",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews comentam que o elenco não é capaz de transmitir carisma ou que as personagens são pouco desenvolvidas, o que prejudica o envolvimento do espectador.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews comentam que o elenco não é capaz de transmitir carisma ou que as personagens são pouco desenvolvidas, o que prejudica o envolvimento do espectador.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de intensidade e realismo",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo critica que a guerra não é retratada com a brutalidade esperada, com cenas que parecem mais como um espetáculo do que uma representação realista. Reviews afirmam que a experiência não é imersiva o suficiente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo critica que a guerra não é retratada com a brutalidade esperada, com cenas que parecem mais como um espetáculo do que uma representação realista. Algumas reviews afirmam que a experiência não é imersiva o suficiente.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas apontam principalmente para problemas de ritmo, roteiro fraco e falta de envolvimento emocional. A abordagem de um único plano é vista por muitos como um artifício técnico que não complementa a narrativa.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "86bb7415fe434b18b8e1b4af15df34d88362d5da61baba27362d8f4dc8022716"
+}

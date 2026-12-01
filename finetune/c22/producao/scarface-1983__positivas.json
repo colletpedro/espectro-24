@@ -1,0 +1,91 @@
+{
+ "slug": "scarface-1983",
+ "bucket": "positivas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuação de Al Pacino",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews destacam que a atuação de Al Pacino é um dos pontos mais fortes do filme, com espectadores elogiando seu desempenho como um dos melhores da carreira do ator e que ele é o centro de atenção da obra.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As reviews destacam que a atuação de Al Pacino é um dos pontos mais fortes do filme, com muitos elogiando seu desempenho como um dos melhores da carreira do ator e que ele é o centro de atenção da obra.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Estrutura de ascensão e queda",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Comentários elogiam a narrativa de subida e declínio do protagonista, considerando-a um dos elementos mais marcantes e que carrega um forte impacto emocional.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos comentários elogiam a narrativa de subida e declínio do protagonista, considerando-a um dos elementos mais marcantes e que carrega um forte impacto emocional.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e estilo visual",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia, a trilha sonora e o visual do filme são mencionados como pontos de destaque, com espectadores descrevendo o estilo como vibrante e imersivo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A fotografia, a trilha sonora e o visual do filme são frequentemente mencionados como pontos de destaque, com muitos descrevendo o estilo como vibrante e imersivo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e desenvolvimento da trama",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores consideram o roteiro eficiente e bem estruturado, embora espectadores apontem que certas partes da trama poderiam ser mais impactantes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Alguns espectadores consideram o roteiro eficiente e bem estruturado, embora alguns apontem que certas partes da trama poderiam ser mais impactantes.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Música e trilha sonora",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A trilha sonora é destacada como um dos aspectos mais marcantes, com espectadores elogiando a música e sua contribuição para a atmosfera do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A trilha sonora é destacada como um dos aspectos mais marcantes, com muitos elogiando a música e sua contribuição para a atmosfera do filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e duração",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O ritmo e a duração do filme são mencionados de forma variada, com espectadores achando que o filme é longo demais, enquanto outros consideram que o tempo passa rápido devido à intensidade da narrativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O ritmo e a duração do filme são mencionados de forma variada, com alguns achando que o filme é longo demais, enquanto outros consideram que o tempo passa rápido devido à intensidade da narrativa.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam principalmente a atuação de Al Pacino, a estrutura de ascensão e queda do protagonista e o estilo visual vibrante do filme. Muitos elogiam a fotografia, a trilha sonora e a trama bem desenvolvida, embora alguns apontem que a duração poderia ser ajustada.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "eca6e449339699bd9c863f04f058ac26ab5cb6195111059e125102beca4e8fe3"
+}

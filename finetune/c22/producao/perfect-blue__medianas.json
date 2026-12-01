@@ -1,0 +1,91 @@
+{
+ "slug": "perfect-blue",
+ "bucket": "medianas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Distúrbio e desconforto",
+    "mencoes_aproximadas": 28,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas descrevem o filme como perturbador, assustador e desconfortável, com cenas que geram repulsa e desconforto. Espectadores relatam que o material é tão perturbador que quase desistem de assistir.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas descrevem o filme como perturbador, assustador e desconfortável, com cenas que geram repulsa e desconforto. Alguns espectadores relatam que o material é tão perturbador que quase desistem de assistir.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mistério e confusão",
+    "mencoes_aproximadas": 20,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas mencionam que a trama é confusa, difícil de acompanhar e que a estrutura narrativa não se mantém coerente ao longo da história, deixando o espectador perdido.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews medianas mencionam que a trama é confusa, difícil de acompanhar e que a estrutura narrativa não se mantém coerente ao longo da história, deixando o espectador perdido.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e construção",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas criticam a construção do roteiro, considerando que a segunda metade do filme perde a intensidade e que o desfecho é fraco ou desapontador.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas criticam a construção do roteiro, considerando que a segunda metade do filme perde a intensidade e que o desfecho é fraco ou desapontador.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e animação",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A animação e a fotografia são elogiadas como impressionantes e visuais, sendo um dos pontos positivos destacados por reviews.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A animação e a fotografia são frequentemente elogiadas como impressionantes e visuais, sendo um dos pontos positivos destacados por algumas reviews.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e personagens",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas mencionam que as atuações são competentes e que os personagens são bem desenvolvidos, especialmente a protagonista.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas mencionam que as atuações são competentes e que os personagens são bem desenvolvidos, especialmente a protagonista.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tema da fama e controle da indústria",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas interpretam o filme como uma crítica à indústria da música e ao tratamento das celebridades, abordando o controle patriarcal sobre as mulheres.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews medianas interpretam o filme como uma crítica à indústria da música e ao tratamento das celebridades, abordando o controle patriarcal sobre as mulheres.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas destacam que o filme é perturbador e confuso, gerando desconforto em muitos espectadores, mas também reconhecem sua qualidade técnica e a abordagem do tema da fama e controle da indústria. Este grupo destaca que, apesar de alguns pontos positivos, a experiência não se encaixa perfeitamente para todos.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "4d8bf3b6bbea476088079aac5a6ea0cef4d689cf397b7bf646b970d024372536"
+}

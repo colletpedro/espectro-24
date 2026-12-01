@@ -1,0 +1,91 @@
+{
+ "slug": "rango",
+ "bucket": "positivas",
+ "ok": true,
+ "origem": "c22_fallback_aceito",
+ "quantidade_fallback": "aceito",
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Animação e estilo visual",
+    "mencoes_aproximadas": 28,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews positivas elogiam a animação por sua originalidade e qualidade técnica, destacando a textura irregular e a aparência desgastada dos personagens, que dão um toque realista à história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e desenvolvimento de personagens",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores positivos mencionam que o roteiro tem uma estrutura clássica de heroísmo e que a jornada de Rango é bem desenvolvida, com uma transformação convincente e uma narrativa que consegue equilibrar humor e profundidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos espectadores positivos mencionam que o roteiro tem uma estrutura clássica de heroísmo e que a jornada de Rango é bem desenvolvida, com uma transformação convincente e uma narrativa que consegue equilibrar humor e profundidade.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor e roteiro",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A comédia é citada como um dos pontos fortes, com piadas bem distribuídas e uma abordagem divertida e descolada que agradam tanto crianças quanto adultos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A comédia é frequentemente citada como um dos pontos fortes, com piadas bem distribuídas e uma abordagem divertida e descolada que agradam tanto crianças quanto adultos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e direção",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia e a direção são elogiadas por criar uma atmosfera visualmente marcante, com cenas de acção bem planeadas e uma abordagem do deserto que é deserta e imensa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tema do oeste e homenagem ao gênero",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A referência ao oeste e a homenagem ao gênero são apreciadas por espectadores, que veem a obra como uma paródia e uma homenagem ao cinema de ação clássico.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A referência ao oeste e a homenagem ao gênero são apreciadas por vários espectadores, que veem a obra como uma paródia e uma homenagem ao cinema de ação clássico.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Nostalgia e revisitação",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas que assistiram ao filme quando crianças o relembram com carinho, e a experiência de rever a obra em idade adulta é vista como uma recompensa que revela novos significados.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas pessoas que assistiram ao filme quando crianças o relembram com carinho, e a experiência de rever a obra em idade adulta é vista como uma recompensa que revela novos significados.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a animação original, o roteiro bem estruturado e o humor como pontos fortes, além de elogios à fotografia e à abordagem do oeste. A nostalgia também é frequentemente mencionada, com muitos espectadores positivos revisitando a obra com satisfação.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 1,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "0b3c15f9902ab340b3518a5a61478b06b3755a91981583493ce2ab36a53952c7"
+}

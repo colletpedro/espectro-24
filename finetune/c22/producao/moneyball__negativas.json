@@ -1,0 +1,91 @@
+{
+ "slug": "moneyball",
+ "bucket": "negativas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e tédio",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews reclamam que o filme é muito lento, arrastado e entediante, com longos períodos sem ação real, deixando a experiência maçante e difícil de manter o interesse.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews reclamam que o filme é muito lento, arrastado e entediante, com longos períodos sem ação real, deixando a experiência maçante e difícil de manter o interesse.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de emoção e conexão com os personagens",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores sentiram que o filme não gerou empatia, que os personagens são unidimensionais e que a história não desperta interesse emocional.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos espectadores sentiram que o filme não gerou empatia, que os personagens são unidimensionais e que a história não desperta interesse emocional.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Brad Pitt e personagem principal",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A atuação de Brad Pitt é criticada como fraca, e o personagem principal é descrito como irritante, sem carisma ou profundidade, o que prejudica a narrativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Excesso de foco em estatísticas e falta de ação",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que o filme se concentra excessivamente em cálculos e dados, em vez de mostrar a ação do esporte, tornando a história pouco envolvente para quem não entende bem o beisebol.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews apontam que o filme se concentra excessivamente em cálculos e dados, em vez de mostrar a ação do esporte, tornando a história pouco envolvente para quem não entende bem o beisebol.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e construção da trama",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Há críticas à trama, que é considerada fraca, sem tensão e com reviravoltas pouco convincentes, além de uma estrutura que não agrega bem as partes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de interesse pelo esporte",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores, que não têm afinidade pelo beisebol, acham que o filme não consegue transmitir a magia do esporte e que a história se perderia na complexidade do esporte.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Alguns espectadores, que não têm afinidade pelo beisebol, acham que o filme não consegue transmitir a magia do esporte e que a história se perderia na complexidade do esporte.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas destacam principalmente o ritmo arrastado e a falta de emoção como os principais defeitos, além de críticas à atuação de Brad Pitt e à construção da trama. Este grupo também aponta que o filme se concentra demais em estatísticas, sem ação esportiva, e que o roteiro não desperta interesse.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "6e903b4eb6b1208453af8b7c2b6a1bd3e83f3f747ce0ac541057780d1d20cd0e"
+}

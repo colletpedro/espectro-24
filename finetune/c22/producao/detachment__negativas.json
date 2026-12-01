@@ -1,0 +1,91 @@
+{
+ "slug": "detachment",
+ "bucket": "negativas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Tédio e ritmo lento",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews reclamam que o filme se arrasta e é chato, com uma duração que parece prolongada demais, tornando a experiência arrastada e pouco envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews reclamam que o filme se arrasta e é chato, com uma duração que parece prolongada demais, tornando a experiência arrastada e pouco envolvente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro fraco e falta de foco",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores criticam o roteiro como confuso e amador, com uma narrativa que aborda temas sem dar tempo suficiente para cada um, resultando em uma falta de coesão e mensagem clara.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos espectadores criticam o roteiro como confuso e amador, com uma narrativa que aborda muitos temas sem dar tempo suficiente para cada um, resultando em uma falta de coesão e mensagem clara.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Depressão e tristeza excessivas",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca que o filme se torna um retrato da depressão e da tristeza, com uma atmosfera opressiva e uma abordagem que parece forçar o drama em vez de transmitir emoção naturalmente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e edição problemáticas",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que a fotografia e a edição são desagradáveis, com cenas que dão tontura e uma montagem que parece caótica e pouco fluida, prejudicando a experiência visual.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews apontam que a fotografia e a edição são desagradáveis, com cenas que dão tontura e uma montagem que parece caótica e pouco fluida, prejudicando a experiência visual.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações insuficientes ou atuações forçadas",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews mencionam que as atuações são fracas ou que a performance do protagonista soa artificial, dificultando a conexão emocional com a história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte das reviews menciona que as atuações são fracas ou que a performance do protagonista soa artificial, dificultando a conexão emocional com a história.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mensagem pretensiosa e falta de profundidade",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores consideram o filme pretensioso e sem substância, com uma abordagem que parece tentar ser mais profunda do que realmente é, resultando em uma mensagem pouco convincente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Alguns espectadores consideram o filme pretensioso e sem substância, com uma abordagem que parece tentar ser mais profunda do que realmente é, resultando em uma mensagem pouco convincente.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas apontam que o filme é tedioso, com um ritmo lento e um roteiro fraco e confuso, que aborda depressão de forma excessiva e sem profundidade. A fotografia e a edição também são criticadas, e as atuações não convencem.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "590f2199776c891f58935632f0041a2ccc853bb0eac64a45f44f480d0b059d4f"
+}

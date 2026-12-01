@@ -1,0 +1,91 @@
+{
+ "slug": "snatch",
+ "bucket": "negativas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo e duração arrastados",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews negativas criticam o ritmo lento e a duração excessiva do filme, descrevendo-o como uma experiência cansativa e difícil de acompanhar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews negativas criticam o ritmo lento e a duração excessiva do filme, descrevendo-o como uma experiência cansativa e difícil de acompanhar.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro confuso e sem sentido",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo aponta que a trama é intrincada e confusa, com subtramas que se entrelaçam de forma difícil de seguir.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo aponta que a trama é intrincada e confusa, com diversos subtramas que se entrelaçam de forma difícil de seguir.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e elenco criticados",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews mencionam que as atuações são insatisfatórias, com destaque para a voz em off de Jason Statham e o sotaque de Brad Pitt.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews mencionam que as atuações são insatisfatórias, com destaque para a voz em off de Jason Statham e o sotaque de Brad Pitt.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor sem graça e piadas fracassadas",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores consideram o humor do filme sem graça, com piadas que não geram risadas e tédio.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos espectadores consideram o humor do filme sem graça, com piadas que não geram risadas e tédio.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e edição problemáticas",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A edição e a fotografia são criticadas por serem arrastadas, confusas e com cortes que não contribuem para a narrativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A edição e a fotografia são frequentemente criticadas por serem arrastadas, confusas e com cortes que não contribuem para a narrativa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Racismo e estereótipos",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que o filme retrata de forma problemática comunidades rom e judias, com preconceitos e estereótipos ofensivos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews apontam que o filme retrata de forma problemática comunidades rom e judias, com preconceitos e estereótipos ofensivos.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam principalmente o ritmo lento, a trama confusa e o humor sem graça. Além disso, há críticas à fotografia e à edição, e alguns comentários sobre a falta de racionalidade na construção da história.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "0d23fd6a12c856f6b1ed64bb4757aade40295c78f31adf24e33ce5a8e2cc09b7"
+}

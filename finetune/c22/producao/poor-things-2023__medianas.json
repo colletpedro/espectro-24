@@ -1,0 +1,91 @@
+{
+ "slug": "poor-things-2023",
+ "bucket": "medianas",
+ "ok": true,
+ "origem": "c22_fallback_aceito",
+ "quantidade_fallback": "aceito",
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Experiência visual e produção",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A produção e a estética visual são citadas como pontos fortes, com espectadores comentando que o design de cenário, os figurinos e a fotografia são impressionantes e criativos, mas pessoas acham que o aspecto e a composição são estranhos ou deslocados para o seu estilo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A produção e a estética visual são frequentemente citadas como pontos fortes, com muitos comentando que o design de cenário, os figurinos e a fotografia são impressionantes e criativos, mas algumas pessoas acham que o aspecto e a composição são estranhos ou deslocados para o seu estilo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e duração",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O ritmo e a duração são mencionados como problemas, com espectadores dizendo que o filme arrasta, que a trama parece mais longa do que realmente é e que certas partes se tornam repetitivas ou cansativas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O ritmo e a duração são mencionados como problemas, com alguns espectadores dizendo que o filme arrasta, que a trama parece mais longa do que realmente é e que certas partes se tornam repetitivas ou cansativas.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e desenvolvimento da trama",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O roteiro e a forma como a trama se desenvolve são criticados, com pessoas achando que a história se perde em subtramas, que a trama sexual é forçada ou que o desenvolvimento da personagem não é satisfatório.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O roteiro e a forma como a trama se desenvolve são criticados, com algumas pessoas achando que a história se perde em subtramas, que a trama sexual é forçada ou que o desenvolvimento da personagem não é satisfatório.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As atuações são elogiadas, especialmente a de Emma Stone, que é destacada como brilhante e natural, mas espectadores apontam que as atuações do elenco secundário ou certos momentos não contribuem para a experiência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As atuações são elogiadas, especialmente a de Emma Stone, que é frequentemente destacada como brilhante e natural, mas alguns apontam que as atuações do elenco secundário ou certos momentos não contribuem para a experiência.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Sexo e sexualidade",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A abordagem do sexo e da sexualidade é um ponto de discussão, com espectadores achando que as cenas são excessivas, forçadas ou desconfortáveis, enquanto outros as veem como parte da crítica social que o filme pretende fazer.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A abordagem do sexo e da sexualidade é um ponto de discussão, com alguns achando que as cenas são excessivas, forçadas ou desconfortáveis, enquanto outros as veem como parte da crítica social que o filme pretende fazer.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mensagem feminista e crítica social",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A mensagem feminista e a crítica social são debatidas, com pessoas questionando se o filme realmente entrega uma mensagem feminista ou se a abordagem é escrita e direcionada por homens, enquanto outras elogiam a forma como o filme aborda questões de autonomia e liberdade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A mensagem feminista e a crítica social são debatidas, com algumas pessoas questionando se o filme realmente entrega uma mensagem feminista ou se a abordagem é escrita e direcionada por homens, enquanto outras elogiam a forma como o filme aborda questões de autonomia e liberdade.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas destacam uma experiência visual e técnica impressionante, mas muitos espectadores acham o ritmo arrastado e a trama sexual forçada, levando a uma recepção mista dentro da faixa de notas.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 1,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "ac5b5551431174dad097acd2ec8e0147a0886f36047b4cd10ad38be9416a53bf"
+}

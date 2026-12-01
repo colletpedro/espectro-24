@@ -1,0 +1,91 @@
+{
+ "slug": "vertigo",
+ "bucket": "positivas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Cinematografia e cores",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews destacam que a fotografia e a escolha de cores são deslumbrantes, com planos altamente memoráveis e uma paleta de tons que contribuem para a atmosfera misteriosa e visualmente marcante da obra.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e reviravoltas",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O roteiro é elogiado por sua complexidade e pela surpresa dos ganchos, que mantêm o espectador em suspense até o final.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O roteiro é frequentemente elogiado por sua complexidade e pela surpresa dos ganchos, que mantêm o espectador em suspense até o final.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e química",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As atuações são consideradas excepcionais, com destaque para o desempenho de James Stewart e Kim Novak, além da química entre os personagens.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Obsessão e psicologia",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A obra é interpretada como um retrato profundo da obsessão e da psicologia humana, explorando os limites do desejo e o desespero de um homem que se entrega a um amor irreal.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e duração",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Comentários mencionam que o ritmo é lento no início, mas que a história se desenvolve de forma envolvente, com momentos que compensam a lentidão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Alguns comentários mencionam que o ritmo é lento no início, mas que a história se desenvolve de forma envolvente, com momentos que compensam a lentidão.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Estrutura e desenvolvimento",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A construção da trama é elogiada por sua cuidadosa progressão e pela forma como cada cena contribui para a narrativa complexa e envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas deste grupo destacam principalmente a cinematografia marcante, o roteiro cheio de reviravoltas e as atuações de qualidade. Muitos espectadores reconhecem o impacto emocional e a profundidade psicológica da obra, mesmo que alguns apontem que o ritmo é lento em certos momentos.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "9f1959b41295ffceda0fe308ca5214327ed8a89c3827e3b5a362d10e8db1094f"
+}

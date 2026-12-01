@@ -1,0 +1,91 @@
+{
+ "slug": "perfect-blue",
+ "bucket": "negativas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Exploitação e visão masculina",
+    "mencoes_aproximadas": 25,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas criticam a obra por retratar abusos sexuais de forma explícita, acusando-a de se beneficiar do olhar masculino e de ser uma representação que perpetua o que ela tenta criticar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro confuso e falta de conclusão",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews reclamam que a trama é confusa, que a história não se desenvolve de forma clara e que a revelação final soa artificial e insatisfatória.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews reclamam que a trama é confusa, que a história não se desenvolve de forma clara e que a revelação final soa artificial e insatisfatória.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento e cenas longas",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas consideram o filme lento, com cenas que se arrastam demais, especialmente as que envolvem violência e sofrimento, tornando a experiência tediosa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas pessoas consideram o filme lento, com cenas que se arrastam demais, especialmente as que envolvem violência e sofrimento, tornando a experiência tediosa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Violência gratuita e cenas de abuso",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas apontam que a quantidade e a duração de cenas de violência sexual são desnecessárias e gratuitas, contribuindo para um clima de desconforto e repulsa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de empatia e personagens vazios",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticas mencionam que os personagens são unidimensionais e que a falta de profundidade nos relacionamentos dificulta a conexão emocional.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas críticas mencionam que os personagens são unidimensionais e que a falta de profundidade nos relacionamentos dificulta a conexão emocional.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Excesso de violência e desconforto",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A obra é descrita como perturbadora e incômoda, com uma carga de violência que excede o que seria necessário para explorar seus temas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam principalmente a crítica à forma como a violência e a exploração sexual são retratadas, acusando a obra de se beneficiar do olhar masculino e de ser gratuita. Além disso, muitos comentam que o roteiro é confuso e o ritmo lento, tornando a experiência tediosa e desconfortável.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "0c3dc227be478f5242568562d88c463d84311a02b90840304f378cc4837d2a42"
+}

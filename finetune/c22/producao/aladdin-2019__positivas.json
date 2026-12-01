@@ -1,0 +1,91 @@
+{
+ "slug": "aladdin-2019",
+ "bucket": "positivas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Roteiro e adaptação",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca que o roteiro da versão de ação real consegue manter a essência da animação original, com mudanças que dão espaço para uma narrativa mais moderna e desenvolvida, incluindo uma música solo para Jasmine que aprofunda seu personagem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e elenco",
+    "mencoes_aproximadas": 17,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A atuação de Will Smith como Genio é amplamente elogiada, sendo considerada hilária e carismática, enquanto a escolha de Naomi Scott para o papel de Jasmine é vista como perfeita, trazendo mais emoção e desenvolvimento para a personagem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Músicas e coreografias",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As músicas e coreografias são apontadas como um dos pontos mais elogiados, com destaque para a canção A Whole New World que causa euforia e é mencionada como um dos momentos mais marcantes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": true,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As músicas e coreografias são apontadas como um dos pontos mais elogiados, com destaque para a canção A Whole New World que causa euforia e é frequentemente mencionada como um dos momentos mais marcantes.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Direção e fotografia",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A direção de Guy Ritchie e a fotografia são elogiadas por criar um visual opulento e vibrante, com cenários grandiosos que contribuem para a atmosfera mágica e encantadora do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Nostalgia e impacto emocional",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews positivas mencionam que o filme evoca nostalgia, especialmente para quem cresceu com a animação original, e que é um divisor de águas emocional, sendo considerado um filme de conforto que acalma e aquece o coração.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews positivas mencionam que o filme evoca nostalgia, especialmente para quem cresceu com a animação original, e que é um divisor de águas emocional, sendo considerado um filme de conforto que acalma e aquece o coração.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e desenvolvimento",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que o filme tem um ritmo leve e divertido, embora espectadores considerem a segunda metade um pouco lenta, com perda de momentum, o que não impede que seja considerado uma experiência agradável.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews apontam que o filme tem um ritmo leve e divertido, embora alguns considerem a segunda metade um pouco lenta, com perda de momentum, o que não impede que seja considerado uma experiência agradável.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a qualidade de adaptação do filme, com roteiro modernizado, atuações elogiadas e música marcante, além de um visual opulento que recria a magia da animação original. Este grupo também valoriza o desenvolvimento de Jasmine e a nostalgia associada à história.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "8fcb1c5c179c41393ef2a7dda18609f1d8265272ea7ea83e73552d54ad991de5"
+}

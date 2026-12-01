@@ -1,0 +1,91 @@
+{
+ "slug": "snatch",
+ "bucket": "medianas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo e duração",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas mencionam que o filme tem um ritmo arrastado ou que a duração parece maior do que a realidade, dificultando a atenção do espectador.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas mencionam que o filme tem um ritmo arrastado ou que a duração parece maior do que a realidade, dificultando a atenção do espectador.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro confuso e com muitos personagens",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca que a trama é complexa demais, com excesso de personagens e subtramas que não se conectam, tornando a narrativa difícil de acompanhar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e elenco",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A atuação de Brad Pitt e Jason Statham é citada, com elogios à performance de Pitt e críticas à monotonia de Statham.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A atuação de Brad Pitt e Jason Statham é frequentemente citada, com elogios à performance de Pitt e críticas à monotonia de Statham.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e estilo",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia e o estilo visual do filme são apreciados por espectadores, sendo descritos como estilizados e cheios de detalhes, mas também criticados por serem confusos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A fotografia e o estilo visual do filme são apreciados por alguns, sendo descritos como estilizados e cheios de detalhes, mas também criticados por serem confusos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor e mizéria britânica",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O humor é mencionado como um ponto forte, mas espectadores acham que ele é datado ou que a mizéria britânica é irritante, com críticas à falta de profundidade e ao ceticismo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O humor é mencionado como um ponto forte, mas muitos acham que ele é datado ou que a mizéria britânica é irritante, com críticas à falta de profundidade e ao ceticismo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Dificuldade em conectar-se com a história",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que não conseguiram se envolver com a trama, achando que a história é interessante apenas em partes ou que não há um desfecho claro.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews apontam que não conseguiram se envolver com a trama, achando que a história é interessante apenas em partes ou que não há um desfecho claro.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas destacam uma experiência mista, com elogios à direção e ao elenco, mas críticas ao ritmo lento, ao roteiro confuso e à falta de conexão emocional. Este grupo enxerga o filme como divertido, porém desgastante e difícil de acompanhar.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "e3e2b436385a0c118363f7b99716ef5ae1e692a7dffbef26a6ab9457941d9a2b"
+}

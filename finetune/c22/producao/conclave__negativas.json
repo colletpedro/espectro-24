@@ -1,0 +1,91 @@
+{
+ "slug": "conclave",
+ "bucket": "negativas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e tédio",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews descrevem o filme como cansativo e que se arrasta, com longos períodos sem atração, fazendo o espectador perder o interesse.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews descrevem o filme como cansativo e que se arrasta, com longos períodos sem atração, fazendo o espectador perder o interesse.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro fraco e falta de tensão",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo reclama que a trama é confusa, sem desenvolvimento e que as reviravoltas são previsíveis, tornando a experiência pouco envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e elenco",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews elogiam a atuação de Ralph Fiennes, mas criticam o desempenho geral do elenco, que consideram comatose ou sem carisma.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews elogiam a atuação de Ralph Fiennes, mas criticam o desempenho geral do elenco, que consideram comatose ou sem carisma.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e estilo visuais",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia e a direção de arte são citadas como pontos fortes, com belos contrastes e uma ambientação que contribuem para a atmosfera, mesmo que o ritmo não justifique isso.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A fotografia e a direção de arte são frequentemente citadas como pontos fortes, com belos contrastes e uma ambientação que contribuem para a atmosfera, mesmo que o ritmo não justifique isso.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tratamento político e ideológico",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticas apontam que o filme tenta abordar questões políticas e ideológicas de forma caricata e que a abordagem do Vaticano é vista como propaganda liberal ou reacionária.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de envolvimento e personagens pouco carismáticos",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores relatam dificuldade em se conectar com os personagens, que parecem sem motivação ou profundidade, tornando a história difícil de acompanhar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos espectadores relatam dificuldade em se conectar com os personagens, que parecem sem motivação ou profundidade, tornando a história difícil de acompanhar.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam principalmente o ritmo lento e a falta de tensão como os principais problemas, além de críticas ao roteiro e à abordagem política. A fotografia e a direção de arte são frequentemente mencionadas como pontos positivos, mas não são suficientes para compensar a experiência tediante.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "7b5b02934b22ee6013de79e05b24f77dada6b3cac291c95b9bedf5f3a3daa1dd"
+}

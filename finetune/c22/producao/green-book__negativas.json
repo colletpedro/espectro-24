@@ -1,0 +1,91 @@
+{
+ "slug": "green-book",
+ "bucket": "negativas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Stereótipo do resgatador branco",
+    "mencoes_aproximadas": 20,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas apontam que o filme se parece mais com uma fábula de resgate branco do que uma obra que retrate de forma justa e complexa a luta contra o racismo, com o personagem branco sendo retratado como o herói que acaba com suas próprias preconceitos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Racismo reduzido a uma questão individual",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticas negativas criticam a abordagem do racismo como um problema individual e não estrutural, simplificando a realidade de um sistema racista e deixando de lado a complexidade e as raízes históricas do racismo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas críticas negativas criticam a abordagem do racismo como um problema individual e não estrutural, simplificando a realidade de um sistema racista e deixando de lado a complexidade e as raízes históricas do racismo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de profundidade e de respeito à história real",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca que o filme não honra a história real do pianista Don Shirley, reduzindo sua trajetória e o que ele representou para um papel secundário, e que a produção ignorou ou distorceu fatos importantes da vida do personagem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro fraco e clichês sentimentais",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas mencionam que o roteiro é clichê e sentimentalista, com diálogos fracos e uma abordagem que parece tentar ser inspiradora, mas acaba parecendo artificial e pouco envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação doator branco é caricatura",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticas negativas apontam que a atuação de Viggo Mortensen, que interpreta o motorista branco, é uma caricatura e que ele se parece excessivamente com um personagem de comédia de ação, o que contribui para o desconforto com a abordagem do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas críticas negativas apontam que a atuação de Viggo Mortensen, que interpreta o motorista branco, é uma caricatura e que ele se parece excessivamente com um personagem de comédia de ação, o que contribui para o desconforto com a abordagem do filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Vitória do Oscar considerada injusta",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews negativas criticam a vitória do filme no Oscar de Melhor Filme, considerando-a um erro de julgamento da Academia e um exemplo de como o Oscar ainda premia filmes que não merecem tal honra.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews negativas criticam a vitória do filme no Oscar de Melhor Filme, considerando-a um erro de julgamento da Academia e um exemplo de como o Oscar ainda premia filmes que não merecem tal honra.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas criticam principalmente a abordagem do racismo como uma questão individual e o estereótipo do resgatador branco, além de destacarem a falta de profundidade e respeito à história real do pianista Don Shirley. Este grupo também aponta que o roteiro é clichê e sentimentalista, e que a atuação doator branco é caricatura.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "f29e1872c8b14cfbbe9ad27d696c55b0af62d2cb645775a98437346d010d0910"
+}

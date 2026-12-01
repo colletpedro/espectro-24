@@ -1,0 +1,91 @@
+{
+ "slug": "aladdin-2019",
+ "bucket": "negativas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Falta de magia e energia em relação ao original",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews deste grupo reclamam que o filme é insipido e sem a mesma mágica da animação, parecendo mais um comercial ou uma novela bíblica do que um remake.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews deste grupo reclamam que o filme é insipido e sem a mesma mágica da animação, parecendo mais um comercial ou uma novela bíblica do que um remake.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações fracassadas e falta de química",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A atuação é criticada como irregular, com Will Smith sendo visto como uma boa escolha, mas sem atingir a grandiosidade de Robin Williams, e outras atuações também recebendo elogios limitados.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A atuação é frequentemente criticada como irregular, com Will Smith sendo visto como uma boa escolha, mas sem atingir a grandiosidade de Robin Williams, e outras atuações também recebendo elogios limitados.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e direção questionáveis",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O roteiro é apontado como fraco, com excesso de longos discursos e cenas que parecem arrastadas, e a direção de Guy Ritchie é criticada por falta de criatividade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Problemas de ritmo e duração",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores reclamam que o filme é lento, se estende desnecessariamente e que a narrativa se arrasta, tornando a experiência arrastada e entediante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos espectadores reclamam que o filme é lento, se estende desnecessariamente e que a narrativa se arrasta, tornando a experiência arrastada e entediante.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Crítica à falta de respeito cultural e representação",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que o filme não representa a cultura árabe de forma adequada, misturando elementos indígenos e caindo em estereótipos, o que gera desconforto.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews apontam que o filme não representa a cultura árabe de forma adequada, misturando elementos indígenos e caindo em estereótipos, o que gera desconforto.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de originalidade e superprodução",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca que o filme parece uma adaptação de musical e que, embora certos elementos sejam bons, a produção é vista como desnecessária e superproduzida.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo destaca que o filme parece uma adaptação de musical e que, embora alguns elementos sejam bons, a produção é vista como desnecessária e superproduzida.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas criticam a falta de magia e energia em relação ao original, atuações fracassadas, roteiro e direção questionáveis, ritmo lento e problemas de representação cultural. Este grupo também considera o filme desnecessário e insipido, mesmo quando reconhecem alguns aspectos positivos.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "d694109335fb546a39b1bfb651dc5fb70fa8c33814146dae8ba204065907c317"
+}

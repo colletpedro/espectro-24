@@ -1,0 +1,91 @@
+{
+ "slug": "conclave",
+ "bucket": "medianas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Fotografia e estética",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia é elogiada, destacando-se pela composição simétrica, cores vibrantes e uma atmosfera opulenta que envolve a história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A fotografia é frequentemente elogiada, destacando-se pela composição simétrica, cores vibrantes e uma atmosfera opulenta que envolve a história.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações do elenco",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O elenco é bem avaliado, com destaque para Ralph Fiennes, cujo desempenho é considerado sólido e capaz de suportar críticas à trama.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e duração",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O ritmo é apontado como lento ou monótono, com espectadores reclamando que a duração de duas horas se arrasta.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O ritmo é apontado como lento ou monótono, com alguns espectadores reclamando que a duração de duas horas se arrasta.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Final e reviravoltas",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O desfecho é criticado por ser previsível, fraco ou forçado, comprometendo o impacto da trama.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e desenvolvimento",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O roteiro é considerado repetitivo ou pouco complexo, com certas reviravoltas que não surpreendem como deveriam.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O roteiro é considerado repetitivo ou pouco complexo, com algumas reviravoltas que não surpreendem como deveriam.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Expectativa vs. realidade",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que o filme não corresponde às altas expectativas geradas pela premissa intrigante e pela ambientação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que o filme não corresponde às altas expectativas geradas pela premissa intrigante e pela ambientação.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas reconhecem qualidades como a fotografia e as atuações, mas criticam o ritmo lento e o desenvolvimento fraco da trama, especialmente o desfecho, que muitos consideram decepcionante.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "ad9daaa91369bbcd491e5259755e32f977f069849e01434687d55e2b3d98d9c4"
+}

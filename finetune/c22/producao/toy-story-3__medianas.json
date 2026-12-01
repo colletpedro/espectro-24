@@ -1,0 +1,91 @@
+{
+ "slug": "toy-story-3",
+ "bucket": "medianas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Fim emocionante e conclusivo",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas destacam que o desfecho é muito marcante e proporciona um encerramento satisfatório para a trama, sendo uma das partes mais elogiadas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas destacam que o desfecho é muito marcante e proporciona um encerramento satisfatório para a trama, sendo uma das partes mais elogiadas.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e duração problemáticos",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas criticam o ritmo, considerando-o lento ou repetitivo, e mencionam que a duração poderia ser menor, especialmente em certas sequências.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas criticam o ritmo, considerando-o lento ou repetitivo, e mencionam que a duração poderia ser menor, especialmente em certas sequências.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação com os primeiros filmes",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas comparam este filme aos primeiros da franquia, dizendo que não chega ao mesmo nível de qualidade ou emoção, mas ainda assim é bom.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews medianas comparam este filme aos primeiros da franquia, dizendo que não chega ao mesmo nível de qualidade ou emoção, mas ainda assim é bom.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagem Lotso",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O personagem Lotso é mencionado como sendo um dos pontos mais divisiveis, com reviews medianas o desejando morto ou considerando-o irritante, enquanto outras o apreciam como um antagonista bem desenvolvido.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O personagem Lotso é mencionado como sendo um dos pontos mais divisiveis, com algumas reviews medianas o desejando morto ou considerando-o irritante, enquanto outras o apreciam como um antagonista bem desenvolvido.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tom e sensação de nostalgia",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas comentam que o filme tem um tom mais sombrio e um senso de nostalgia que pode incomodar, especialmente para quem viu os primeiros filmes como crianças.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas comentam que o filme tem um tom mais sombrio e um senso de nostalgia que pode incomodar, especialmente para quem viu os primeiros filmes como crianças.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e design",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Há comentários medianas sobre a fotografia e o design, com espectadores considerando a produção bonita e outros achando que a qualidade visual não corresponde ao padrão Pixar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Há comentários medianas sobre a fotografia e o design, com alguns considerando a produção bonita e outros achando que a qualidade visual não corresponde ao padrão Pixar.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam que este filme é bem executado, mas não atinge o mesmo nível emocional e de qualidade dos primeiros da franquia. Este grupo destaca o desfecho como um dos pontos fortes, enquanto critica o ritmo e a repetição de fórmulas anteriores.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "e69035eb3b55361f2037a2b27015a4ebb24fc252081dcf8a81c7296de0ef53f2"
+}

@@ -1,0 +1,91 @@
+{
+ "slug": "the-simpsons-movie",
+ "bucket": "negativas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Humor e piadas fracassadas",
+    "mencoes_aproximadas": 24,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews negativas reclamam que o filme é raso e que as piadas não caem bem, com espectadores considerando que a comédia é artificial e que o humor soa antiquado ou sem graça para o público adulto.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews negativas reclamam que o filme é raso e que as piadas não caem bem, com alguns considerando que a comédia é artificial e que o humor soa antiquado ou sem graça para o público adulto.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens deslocados e sem identidade",
+    "mencoes_aproximadas": 19,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As críticas negativas apontam que os personagens parecem desconectados da versão da série, com Homer sendo retratado de forma menos engraçado e mais irritante, e a caracterização geral soando forçada ou sem consistência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As críticas negativas frequentemente apontam que os personagens parecem desconectados da versão da série, com Homer sendo retratado de forma menos engraçado e mais irritante, e a caracterização geral soando forçada ou sem consistência.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento e roteiro confuso",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews negativas mencionam que o filme tem um ritmo arrastado e que o roteiro é desorganizado, com cenas que se estendem demais e uma narrativa que não se desenvolve de forma fluida, tornando a experiência tediosa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews negativas mencionam que o filme tem um ritmo arrastado e que o roteiro é desorganizado, com cenas que se estendem demais e uma narrativa que não se desenvolve de forma fluida, tornando a experiência tediosa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de originalidade e crítica social",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews criticam o filme por não trazer nada de novo e por parecer uma versão estendida de um episódio da série, com uma mensagem de crítica social pouco convincente ou que não se sustenta em comparação com a série.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews criticam o filme por não trazer nada de novo e por parecer uma versão estendida de um episódio da série, com uma mensagem de crítica social pouco convincente ou que não se sustenta em comparação com a série.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Animação e qualidade de imagem",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que a animação é ruim, com uma qualidade de imagem inferior à da série, e que a integração de elementos 3D com o estilo 2D da série não funciona bem, resultando em uma aparência desagradável.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Certas reviews apontam que a animação é ruim, com uma qualidade de imagem inferior à da série, e que a integração de elementos 3D com o estilo 2D da série não funciona bem, resultando em uma aparência desagradável.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de emoção e desinteresse",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews negativas mencionam que o filme não consegue gerar emoção e que a experiência é vazia, com uma falta de momentos que se conectem com o público adulto de forma significativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews negativas mencionam que o filme não consegue gerar emoção e que a experiência é vazia, com uma falta de momentos que se conectem com o público adulto de forma significativa.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas destacam que o filme não mantém o humor e a qualidade da série, com piadas fracassadas, personagens sem identidade e um roteiro confuso. Além disso, muitos espectadores consideram a animação inferior e a experiência arrastada, resultando em uma obra que não se sustenta como um filme.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "54c2566a4d51a5632b58934d126527c278bf97fc15ecc4657837396648f4075f"
+}

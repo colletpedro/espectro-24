@@ -1,0 +1,91 @@
+{
+ "slug": "american-sniper",
+ "bucket": "positivas",
+ "ok": true,
+ "origem": "c22_fallback_aceito",
+ "quantidade_fallback": "aceito",
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Roteiro e narrativa",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews destacam que o roteiro se concentra na psicologia do personagem e nas consequências da guerra, mostrando como o trauma e a responsabilidade militar afetam sua vida pessoal. Espectadores apontam que a história é bem contada e que o filme aborda questões que raramente são discutidas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As reviews destacam que o roteiro se concentra na psicologia do personagem e nas consequências da guerra, mostrando como o trauma e a responsabilidade militar afetam sua vida pessoal. Alguns apontam que a história é bem contada e que o filme aborda questões que raramente são discutidas.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e elenco",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A atuação de Bradley Cooper é elogiada, com espectadores considerando que ele retrata de forma convincente o personagem principal. A direção de Clint Eastwood também é mencionada como um fator que contribui para a qualidade da reprodução do personagem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A atuação de Bradley Cooper é frequentemente elogiada, com muitos considerando que ele retrata de forma convincente o personagem principal. A direção de Clint Eastwood também é mencionada como um fator que contribui para a qualidade da reprodução do personagem.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e sequências de ação",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia e as cenas de ação são descritas como intensas e imersivas, com espectadores apontando que a direção de Eastwood consegue transmitir a tensão e o realismo de uma missão de fuzilamento. Através da perspectiva de uma mira de fuzil, a experiência é ampliada para o espectador.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A fotografia e as cenas de ação são descritas como intensas e imersivas, com muitos apontando que a direção de Eastwood consegue transmitir a tensão e o realismo de uma missão de fuzilamento. Através da perspectiva de uma mira de fuzil, a experiência é ampliada para o espectador.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Estrutura e ritmo",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores comentam que o filme tem um ritmo bom e mantém o interesse durante toda a duração, embora outros apontem que a primeira parte é mais lenta e que o ritmo poderia ser mais fluido em certos momentos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Alguns comentam que o filme tem um ritmo bom e mantém o interesse durante toda a duração, embora outros apontem que a primeira parte é mais lenta e que o ritmo poderia ser mais fluido em certos momentos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tratamento de PTSD e traumas",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O tratamento da psicose pós-traumática e dos efeitos duradouros da guerra é citado como um dos pontos fortes do filme, com espectadores elogiando a abordagem sensível e realista de como a experiência de guerra afeta o personagem após o serviço.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O tratamento da psicose pós-traumática e dos efeitos duradouros da guerra é frequentemente citado como um dos pontos fortes do filme, com muitos elogiando a abordagem sensível e realista de como a experiência de guerra afeta o personagem após o serviço.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fim e impacto emocional",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O desfecho é mencionado como um dos aspectos que mais marcam a experiência, gerando reações fortes e um impacto emocional duradouro. Espectadores destacam que a conclusão é surpreendente e capaz de fazer o público refletir profundamente sobre o que foi vivido.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O desfecho é mencionado como um dos aspectos que mais marcam a experiência, gerando reações fortes e um impacto emocional duradouro. Muitos destacam que a conclusão é surpreendente e capaz de fazer o público refletir profundamente sobre o que foi vivido.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas deste grupo elogiam a forma como o filme aborda a psicologia do soldado e os efeitos duradouros da guerra, destacando a atuação de Bradley Cooper e a intensidade das cenas de ação. Embora alguns apontem pequenas falhas de ritmo e de produção, a maioria considera a experiência envolvente e emocionalmente marcante.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 1,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "e1fb9ce7192bde4c87c75daa054548f1283bc8e2d5f1db0acbff5432c7b98c6d"
+}

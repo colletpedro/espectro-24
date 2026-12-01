@@ -1,0 +1,91 @@
+{
+ "slug": "dallas-buyers-club",
+ "bucket": "medianas",
+ "ok": true,
+ "origem": "c22_sem_fallback",
+ "quantidade_fallback": null,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuação de Matthew McConaughey",
+    "mencoes_aproximadas": 24,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A atuação de Matthew McConaughey é citada como um dos pontos mais elogiados, com espectadores destacando seu carisma, a transformação física e a entrega emocional, considerando-a fundamental para a qualidade do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A atuação de Matthew McConaughey é frequentemente citada como um dos pontos mais elogiados, com muitos destacando seu carisma, a transformação física e a entrega emocional, considerando-a fundamental para a qualidade do filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tom e ritmo do filme",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas apontam que o ritmo é lento ou que o filme arrasta, especialmente na segunda metade, o que pode tornar a experiência tediosa ou cansativa para espectadores.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews medianas apontam que o ritmo é lento ou que o filme arrasta, especialmente na segunda metade, o que pode tornar a experiência tediosa ou cansativa para alguns espectadores.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e adaptação da história",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews criticam o roteiro por ser genérico, tomar licenças com a verdade ou não explorar o tema da AIDS de forma suficiente, resultando em uma história que soa vazia ou pouco envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews criticam o roteiro por ser genérico, tomar muitas licenças com a verdade ou não explorar o tema da AIDS de forma suficiente, resultando em uma história que soa vazia ou pouco envolvente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Jared Leto e sua escolha para o papel",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A atuação de Jared Leto e a decisão de ele interpretar uma mulher travesti geram críticas e opiniões mistas, com espectadores considerando a escolha problemática ou estranha, enquanto outros elogiam seu desempenho.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A atuação de Jared Leto e a decisão de ele interpretar uma mulher travesti geram críticas e opiniões mistas, com alguns considerando a escolha problemática ou estranha, enquanto outros elogiam seu desempenho.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e direção",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia e a direção são mencionadas de forma menos freqüente, com comentários que destacam a realidade e o estilo documental, mas também apontam que a direção poderia ter sido mais inventiva.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tema da AIDS e preconceito",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O filme é visto como uma tentativa interessante de retratar o preconceito e o impacto da AIDS, mas espectadores acham que o tema não é abordado de forma profunda o suficiente ou que a abordagem é superficial.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O filme é visto como uma tentativa interessante de retratar o preconceito e o impacto da AIDS, mas alguns acham que o tema não é abordado de forma profunda o suficiente ou que a abordagem é superficial.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas destacam a atuação de Matthew McConaughey como um dos pontos mais elogiados, mas apontam críticas recorrentes ao ritmo lento e ao roteiro que parece genérico ou pouco envolvente. A escolha de Jared Leto para interpretar uma travesti também gera comentários mistos, com opiniões que variam entre crítica e elogio.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "pendentes_antes": 0,
+ "pendentes_depois": 0,
+ "sintese_c22_sha256": "4ac0de1ea3d51d75d2f84cc383a3531f28878e90120ed47d832f047fb6950851"
+}
