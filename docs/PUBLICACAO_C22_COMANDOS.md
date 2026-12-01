@@ -4,6 +4,18 @@ Atualizado em 2026-11-24. Etiquetas: **MEDIDO**, **ESTIMADO**, **PROPOSTO**. O p
 Política: validadores mecânicos + guarda de quantidade em código + leitura do dono (decisão de 2026-11-23). O veredito
 do C22 (`finetune/RESULTADO_C22.md`: C1–C4 e C6 passam) é registro de portfólio e não é degrau do gate.
 
+## Atualização de 2026-11-30 (fallback aplicado, 35 montados, nada publicado)
+- **Passos 1–5 e 7–8 feitos (MEDIDO):** `c22_fallback.py aplicar` (13 fallbacks aceitos, 3 recusados, Harry Potter regerado, 5 bullets
+  com `quantidade_pendente`, que NÃO bloqueiam: o dono lê com a palavra destacada e decide caso a caso, sem edição de texto);
+  `scripts/montar_resultado_c22.py` (`seco`, `preparar`, `rodar`, `validar`, `relatorio`); rotulagem e condições no Featherless
+  (DeepSeek V4.1) por **US$ 0,0846** dos US$ 0,50 (rotulagem 0,0330; condições 0,0516); validadores de publicação 35/35.
+  Saída em `execucoes/c22-publicacao-2026-11-30/` (fora do git): `final/<slug>.json`, `manifesto_resultado.json`, `custo.json`.
+  `resultado/*.json` não foi tocado: a cópia para `resultado/` é o passo 9, depois do S do dono.
+- **Passo 6 (leitura do dono):** `scripts/leitura_publicacao_c22.py` → `docs/arquivo-de-estudos/finetune-c22/leitura_publicacao_c22_{c6,lote_1,lote_2,lote_3}.md`
+  e `leitura_publicacao_c22_respostas.csv` (no ramo `finetune`; a pergunta cobre também a trama: "S = bom E sem spoiler de trama"). **⏸ PARE** até as respostas.
+- **Passo 9:** `SPEC_VERSION` já é 1.9.51 (`config.py`, CHANGELOG): `casablanca`, `platoon`, `rear-window` e `seven-samurai` já carregam
+  `quantidade_fallback`; o primeiro commit da publicação do C22 NÃO sobe a constante (decisão do dono, 2026-11-30: a chave já existe sob a 1.9.51).
+
 ## Decisões do dono desta rodada
 - Montador offline: SIM, validado primeiro nos 29 (feito, abaixo). **Rotulagem por LLM autorizada dentro do MESMO teto
   de US$ 0,50 no total** (rotulagem + condições + qualquer estágio pago); custo real por estágio registrado.
