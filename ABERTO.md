@@ -1023,6 +1023,8 @@ aberto, os 300 não devem ser disparados.
       - (a) Os 2 no ar SAEM: foram publicados por lista incompleta, não por
         decisão.
       - (b) Tema sem eixo BLOQUEIA o filme (`CondicaoInvalida`), não passa.
+        **Substituída em 2026-12-01** (ver a seção de 2026-12-01 no fim):
+        condição cujo tema ficou no eixo `livre` é RETIRADA.
       - (c) A lista literal some depois de validada.
     - **Implementação.** `publicar_condicoes.retidas_pela_r13` retém a
       condição cujo tema está em `EIXO_RETIDO_R13 = "expectativa"`, lido do
@@ -2943,3 +2945,37 @@ e 2ª regeneração ("recompensar personagens sem consequências"). Pelo mesmo m
 **palavras coladas** ("filmepara" em `casablanca`), que nenhum validador pega. **O que decidir:** o formato da checagem
 (léxica, segundo modelo como juiz, ou as duas) e o que ela faz ao reprovar (bloqueia a publicação, ou marca para leitura).
 Antes de implementar: medir contra um rótulo manual (matriz de acerto) sobre os 128 publicados + os 7 desta leva.
+
+## 2026-12-01 — condição cujo tema ficou no eixo `livre` é RETIRADA (decisão do dono, FECHADA)
+
+**Decisão.** Condição cujo tema de origem a rotulagem [D3] pôs no eixo `livre` é **retirada**, com o mesmo tratamento
+das retiradas pela R13: sai do bloco publicável e o filme segue com as condições restantes. Substitui a decisão (b) de
+2026-09-15 (tema sem eixo bloqueava o filme).
+
+**Por que "sem eixo" = `livre` (MEDIDO no código):** o bloco `eixos` traz sempre as 10 linhas da taxonomia; tema que
+não aparece em nenhuma é o que a rotulagem rotulou `livre`: rótulo explícito, tema esquecido pelo modelo ou rótulo fora da
+taxonomia (`rotulagem._valido` converte em `livre`; foi o caso de `crítica_social` com acento em `im-still-here-2024`).
+
+**Implementação.** `scripts/publicar_condicoes.py`: `motivos_de_retirada` (`r13_expectativa` | `eixo_livre`),
+`aplicar_retiradas` retira os dois, `condicoes_retiradas` dá lado/texto/motivo (gravado em `estado.json` por
+`montar_resultado_c22.rodar_filme`). **Continuam bloqueando:** tema fora do índice; tema sem eixo num bloco `eixos` sem
+as 10 linhas (aí "sem eixo" não prova `livre`); coluna vazia depois das retiradas (a retirada nunca preenche nada).
+Testes em `tests/test_publicar_condicoes.py` (os 2 casos reais agora têm a condição retirada e nenhuma coluna esvazia;
+retirar tudo bloqueia; bloco incompleto e tema fora do índice bloqueiam).
+
+**Efeito (MEDIDO):**
+- C22 pela API (`execucoes/c22-api-2026-12-01/`): `moneyball` POS-C, `scarface-1983` POS-C e `the-dark-knight` POS-B
+  retiradas, uma condição por filme; os 3 passam nos validadores de publicação (23 de 23 na rodada) e vão para a leitura
+  do dono em `leitura_api_c22_lote_4.md` (ramo `finetune`), com a condição retirada à vista. Custo da reaplicação: US$ 0.
+- No ar: `im-still-here-2024` POS-E e `mother-2017` POS-A, que continuam publicados desde a decisão de 2026-09-15 de
+  "deixar como está". **NÃO foram republicados**; se as condições deles forem republicadas, as duas saem (antes, o filme
+  bloqueava). Nenhum `resultado/*.json` mudou.
+
+**Medição de grafia (aprovada pelo dono em 2026-12-01; MEDIDO, resultado NEGATIVO).** Escopo: a rodada da API e os 35
+filmes do C22 (rodada local), lendo a resposta crua gravada da rotulagem (`<slug>/chamadas/*.json`). Normalização
+testada: acento, caixa e separador (espaço, hífen, underscore). API: 414 rótulos, 4 `livre` explícitos, **0** fora da
+taxonomia, **0** por grafia. C22 local: 630 rótulos, 4 `livre` explícitos, **0** fora da taxonomia, **0** por grafia. Os
+temas sem eixo nos documentos (4 em cada rodada) batem um a um com os `livre` explícitos; a telemetria
+`fora_da_taxonomia` é vazia nos 58 documentos. **Decisão que segue do dado:** o casamento normalizado do nome do eixo NÃO
+foi implementado (sem caso a corrigir); nenhuma condição volta. Os 2 casos antigos (`im-still-here-2024`, `crítica_social`
+com acento) ficam fora deste escopo; medir o catálogo inteiro continua proposto, não aprovado.
