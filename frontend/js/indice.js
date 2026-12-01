@@ -3878,6 +3878,55 @@ window.ESPECTRO_INDICE = {
    "titulo_difere_do_logo": true
   },
   {
+   "slug": "men-in-black",
+   "titulo": "MIB - Homens de Preto",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Men in Black",
+   "chave_slug": "men in black",
+   "ano": 1997,
+   "diretor": "Barry Sonnenfeld",
+   "generos": [
+    "Ação",
+    "Aventura",
+    "Comédia",
+    "Ficção científica"
+   ],
+   "imagens": {
+    "backdrop_path": "/aJMhYOP80cVBtq5ku3uyqASF3Ol.jpg",
+    "backdrop_largura": 1280,
+    "backdrop_altura": 720
+   },
+   "stills": [
+    "/kMHtwjPa9bFqqbTL1HFEt8kdlnL.jpg",
+    "/wM1aNIXSqB8GSeQY38LOUHYMYIw.jpg",
+    "/flTAXL1mI3QOZA8VvxJhYMv35yl.jpg",
+    "/v0nKQxKwnU5gvuQnTE83phETvGl.jpg",
+    "/1T4jFhoq5MddPVX4sHUWsptosQm.jpg",
+    "/5TpswjhHJkkPAhQ4g7vU8VMVxHk.jpg",
+    "/9TIv0EPDOTz7hEstTG3hi0XRhjG.jpg",
+    "/bdNwSpJqfW4c84gvoFLlquK2xg6.jpg",
+    "/gOJvCRZLpoDViFVHPNpfAcPJYIW.jpg",
+    "/i8fXn1SpBxQWKFoJiPlSnevAQri.jpg",
+    "/nWzDfsi1rNYn8fx3doo5GO4NY5G.jpg",
+    "/vTNss9eHYLsI0tk3ckWco7OnZqv.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 4,
+    "medianas": 24,
+    "positivas": 73
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "tom_atmosfera",
+   "estreia": "1997-07-02",
+   "entrada": "2026-12-01",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
    "slug": "modern-times",
    "titulo": "Tempos Modernos",
    "titulo_nativo": null,

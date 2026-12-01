@@ -39,7 +39,7 @@ def _data_js() -> dict:
 
 def test_lista_versionada_sem_repeticao(bd):
     slugs = bd.ler_publicados()
-    assert len(slugs) == len(set(slugs)) == 143
+    assert len(slugs) == len(set(slugs)) == 144  # 2026-12-01: + men-in-black (C22 pela API)
     assert slugs == sorted(slugs)
 
 

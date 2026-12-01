@@ -3002,6 +3002,47 @@
    "titulo_difere_do_logo": false,
    "tmdb_id": 11423
   },
+  "men-in-black": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 308,
+    "file_path": "/mTevhilEOa7dqILrE9YQnNhkIQ7.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 577,
+    "medida_w500": {
+     "altura_medida": 267,
+     "contraste_wcag": 7.737,
+     "croma_medio": 0.1254,
+     "fracao_escura": 0.1892,
+     "fracao_opaca": 0.4596,
+     "largura_medida": 500,
+     "luminancia_media": 0.5604,
+     "luminancia_relativa_media": 0.3802,
+     "pixels_opacos": 61351,
+     "saturacao_media": 0.2458,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Men in Black",
+    "vote_average": 1.75,
+    "vote_count": 2
+   },
+   "logos_disponiveis": {
+    "en": 12,
+    "outros_ignorados": 0,
+    "sem_idioma": 1
+   },
+   "logos_total": 13,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 607
+  },
   "modern-times": {
    "classe": "claro",
    "classe_medida": "claro",
