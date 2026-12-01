@@ -1798,6 +1798,13 @@ Registro de fatos que já estavam nos commits e não neste arquivo. Nada foi ree
 - **Não medido / pendente:** a leitura do dono (nada foi lido por ele); a leitura de trama (agora do dono, junto do S/N).
   Nenhuma leitura de trama foi feita por mim nos 35.
 
+- **Leitura do dono dos 5 do C6 (2026-11-30/12-01, critério de trama incluído):** `full-metal-jacket` S, `american-sniper` S
+  (re-leitura de positivas incluída), `the-simpsons-movie` S (o bullet residual "Ritmo e duração" foi lido destacado e aprovado),
+  `eyes-wide-shut` S, `perfect-blue` **N** (sem motivo dado; sem edição de texto; fica fora desta rodada). Respostas em
+  `docs/arquivo-de-estudos/finetune-c22/leitura_publicacao_c22_respostas.csv`.
+- **Publicado (commit `834e8b6` no repositório principal, 136 filmes):** os 4 com S. `SPEC_VERSION` não subiu (1.9.51).
+  Suíte completa: 3121 passaram, 3 puladas. Os 30 filmes dos 3 lotes aguardam a leitura do dono.
+
 ## O que NÃO foi medido
 
 - O que foi ENVIADO ao DeepSeek e o que ele devolveu (não gravado); quantos
