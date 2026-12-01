@@ -40,3 +40,56 @@ Etiquetas: **MEDIDO** (lido no `resultado`/`final`), **DO DONO** (apontado na le
 2. **Script não latino em campo em português**: o validador reprova o bucket (não edita). 1 ocorrência nos 35 filmes (1917).
 3. **Condição que expressa tolerância** (aladdin-2019 NEG-B/NEG-F): o reforço de regeração da condição pode citar "o motivo para evitar".
 4. **Spoiler de arco** (green-book, dallas-buyers-club): critério do `LEITURA_TRAMA.md` já está no topo dos documentos de leitura.
+
+## Rodada da API (2026-12-01) — repescagem, lotes 2, 3 e 4
+
+Síntese pela API (DeepSeek V4.1 Flash, Featherless), exceto `conclave` (síntese local, só NEG-D regerada). Condições sempre
+do DeepSeek. Votação do dono: **4 S, 19 N** de 23. Respostas em `docs/arquivo-de-estudos/finetune-c22/leitura_api_c22_*_respostas.csv`.
+
+### S com ressalva (publicados)
+
+| Filme | Onde | Defeito | Categoria |
+|---|---|---|---|
+| men-in-black | `talvez_evite` NEG-C; negativas | crítica à presença de Will Smith vira "carisma considerado decadente" do protagonista; repetição "espectadores reconhecem…, mas espectadores sentem" | perda de precisão; redação |
+| the-good-the-bad-and-the-ugly | bullet "Personagens antipáticos, difíceis de torcer" | construção truncada ("por quem é difícil torcer") | redação |
+| the-pursuit-of-happyness | `vale_a_pena` POS-F | exige posição prévia sobre a leitura meritocrática; abstrata como recomendação | condição pouco útil |
+| transformers | positivas, "Homenagem a Peter Cullen"; condições | tema ajuda pouco na decisão; o elogio aos efeitos visuais ficou fora das condições positivas | seleção de tema |
+
+### N (fora desta rodada; texto não editado)
+
+| Filme | Defeito apontado pelo dono | Categoria |
+|---|---|---|
+| 1917 | "câmera em primeira pessoa" apresenta impressão (videogame) como descrição técnica | imprecisão factual |
+| dallas-buyers-club | protagonista se redime e vira herói da comunidade (negativas, POS-B); NEG-A "despreza o filme e o elenco" | spoiler de arco; condição que pressupõe opinião |
+| conclave | NEG-D regerada invertida ("aceita…, mesmo que…"); "filme… perde o interesse"; "elenco comatose" | condição mal orientada; redação; resíduo de tradução |
+| harry-potter-and-the-deathly-hallows-part-1 | sacrifício de Dobby; a dança de Harry e Hermione na tenda | spoiler de trama |
+| how-to-train-your-dragon | o segredo é descoberto; personagem feminina reduzida a interesse amoroso na segunda metade | spoiler de trama |
+| kill-bill-vol-2 | confronto entre a Noiva e Elle; "annoyingly falante" | spoiler leve; resíduo de tradução |
+| poor-things-2023 | NEG-F invertida | condição mal orientada |
+| project-x-2012 | ausência de punição real; NEG-E "aceita câmera na mão" | spoiler de desfecho; condição mal orientada |
+| punch-drunk-love | "tolera música dissonante"; "funcione como ansiedade", "outras aspectos", "o estados emocionais"; aceitação do amor antecipada | condição mal orientada; concordância; spoiler leve |
+| rango | arco completo (de mentiroso e covarde a herói); "deconstrução" em título | spoiler de arco; ortografia |
+| saving-private-ryan | NEG-B quebrada ("Talvez evite se você evite se…"); "anti-guerra" | condição quebrada; ortografia |
+| snatch | POS-A muda "difícil de entender" para "papel difícil" | perda de precisão |
+| spider-man-into-the-spider-verse | negativas em voz própria ("o filme é muito superestimado"); NEG-E circular | neutralidade; condição circular |
+| the-big-lebowski | NEG-A "não riu" pressupõe sessão anterior | condição mal formulada |
+| toy-story-3 | identidade de Lotso, a fuga e a despedida; NEG-F "tolera um desfecho emocionante" | spoiler de trama; condição mal orientada |
+| vertigo | destruição do protagonista; pista sobre Kim Novak; ele molda a mulher às fantasias (negativas e NEG-D) | spoiler de trama |
+| moneyball | "Phillip Seymour Hoffman" (grafia do nome) em título e corpo | nome próprio errado em título |
+| scarface-1983 | ascensão e queda de Tony; título "Relação incestuosa" afirma mais que o comentário | spoiler de arco; título exagerado |
+| the-dark-knight | queda de Harvey Dent; POS-C troca "sacrifício pessoal em prol do bem coletivo" por "sacrifício coletivo" | spoiler de arco; perda de precisão |
+
+**Cenário de leitura comum (DO DONO, não aplicado):** se o critério fosse o de um leitor comum, 9 dos 19 N passariam com
+ressalva (1917, conclave, kill-bill-vol-2, poor-things-2023, saving-private-ryan, snatch, spider-man-into-the-spider-verse,
+the-big-lebowski, moneyball): 13 S e 10 N. Publicado só o voto original (4 S).
+
+### Padrões (MEDIDO por contagem nesta tabela; PROPOSTO como alvo)
+1. **Spoiler de trama ou arco na síntese da API:** 10 dos 19 N (dallas, harry-potter, how-to-train, kill-bill, project-x,
+   rango, toy-story-3, vertigo, scarface, the-dark-knight; kill-bill leve). Trocar a síntese local pela API **não** resolveu
+   o spoiler: é o defeito dominante da rodada.
+2. **Condição invertida em "Talvez evite" (tolerância/aceitação em vez de motivo):** 5 filmes (conclave, poor-things,
+   project-x, punch-drunk-love, toy-story-3), além de aladdin-2019 no lote 1. Vem do estágio de condições (DeepSeek),
+   não da síntese. Candidato a validador mecânico: verbo inicial `aceita`/`tolera`/`releva` no lado `talvez_evite`
+   (medir contra rótulo manual antes de implementar).
+3. **Perda de precisão ao resumir** (men-in-black, snatch, the-dark-knight) e **resíduo de tradução** (annoyingly,
+   comatose).

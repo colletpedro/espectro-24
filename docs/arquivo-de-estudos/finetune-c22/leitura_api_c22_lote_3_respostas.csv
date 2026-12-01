@@ -1,9 +1,9 @@
 filme,publico,ressalva
-snatch,,
-spider-man-into-the-spider-verse,,
-the-big-lebowski,,
-the-good-the-bad-and-the-ugly,,
-the-pursuit-of-happyness,,
-toy-story-3,,
-transformers,,
-vertigo,,
+snatch,N,POS-A transforma 'difícil de entender' em 'papel difícil' (muda o elogio); 'parte do público' residual não pesou. [leitura comum: passaria]
+spider-man-into-the-spider-verse,N,"negativas em voz própria ('o filme é muito superestimado', 'entediante'); NEG-E circular. [leitura comum: passaria]"
+the-big-lebowski,N,NEG-A 'não riu' pressupõe sessão anterior. [leitura comum: passaria; o N mais revisável]
+the-good-the-bad-and-the-ugly,S,"'Personagens antipáticos, difíceis de torcer' soa truncado"
+the-pursuit-of-happyness,S,POS-F exige posição prévia sobre a leitura meritocrática; abstrata como recomendação
+toy-story-3,N,"spoiler: identificação de Lotso, a fuga e a despedida; NEG-F 'tolera um desfecho emocionante' em Talvez evite; residual 'parte deste grupo' secundário"
+transformers,S,tema da homenagem a Peter Cullen ajuda pouco na decisão; elogio aos efeitos visuais ficou fora das condições positivas
+vertigo,N,spoiler: destruição do protagonista e pista sobre Kim Novak; negativas e NEG-D contam que ele molda a mulher às suas fantasias

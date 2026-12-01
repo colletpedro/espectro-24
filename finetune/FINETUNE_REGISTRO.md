@@ -1855,6 +1855,16 @@ Registro de fatos que já estavam nos commits e não neste arquivo. Nada foi ree
     local 630 rótulos, **0** fora da taxonomia e **0** que a normalização (acento, caixa, separador) casaria com um eixo; os
     4 temas sem eixo de cada rodada são `livre` explícito do modelo. Casamento normalizado NÃO implementado; nenhuma
     condição volta (detalhe no `ABERTO.md`, 2026-12-01). Suíte completa: 3157 coletados = 3154 passaram + 3 pulados.
+  - **Leitura do dono (2026-12-01): 4 S, 19 N de 23.** S: men-in-black (lote 2); the-good-the-bad-and-the-ugly,
+    the-pursuit-of-happyness, transformers (lote 3). N: os 3 da repescagem, 8 do lote 2, 5 do lote 3 e os 3 do lote 4.
+    Motivos e ressalvas em `RESSALVAS_LEITURA.md`; respostas nos `leitura_api_c22_*_respostas.csv`. O dono registrou que,
+    pelo critério de um leitor comum, 9 dos 19 N passariam (13 S): NÃO aplicado.
+  - **Publicado (repositório principal):** `f3362e1` lote 2 (144 filmes) e `afad59b` lote 3 (147 filmes); repescagem e lote 4
+    sem S, sem commit. Suíte completa verde antes de cada push (3154 + 3 pulados). Verificado no site ao vivo:
+    `/data/<slug>.json` 200 nos 4 e `indice.js` com 147. Manifesto de `resultado/*.json`: mudaram só os 4 publicados e
+    `dados/publicados.json`.
+  - **Achado:** a troca da síntese local pela API NÃO resolveu o spoiler de trama (10 dos 19 N); condição invertida em
+    "Talvez evite" apareceu em 5 filmes (estágio de condições). Ver os padrões em `RESSALVAS_LEITURA.md`.
 
 ## O que NÃO foi medido
 
