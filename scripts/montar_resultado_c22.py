@@ -66,6 +66,9 @@ DS = "deepseek-ai/DeepSeek-V4.1-Flash-1017"
 TETO_USD = "0.50"
 BUCKETS = ("negativas", "medianas", "positivas")
 MODELO_SINTESE = "espectro-qwen3-8b-treinado"
+# Proveniência da síntese esperada por filme no `validar` (padrão: o modelo local). `c22_api.py` registra aqui os
+# filmes cuja síntese passou para a API (decisão do dono, 2026-12-01).
+SINTESE_ESPERADA: dict[str, tuple[str, str]] = {}
 
 
 # ----------------------------------------------------------------------------------------------- utilitários
@@ -338,7 +341,8 @@ def rodar_filme(slug: str) -> None:
     pdest = p / "condicoes" / "condicoes_publicaveis.json"
     try:
         bloco, n_ret = PC.aplicar_retiradas(slug, ler(cdest), doc)
-        estado["condicoes_retiradas_r13"] = n_ret
+        estado["condicoes_retiradas_r13"] = n_ret          # nome histórico: conta R13 E eixo `livre`
+        estado["condicoes_retiradas"] = PC.condicoes_retiradas(slug, ler(cdest), doc)
         estado["condicoes_validar_bloco"] = {"avisos": PC.validar_bloco(slug, bloco, C.indexar(doc))}
         salvar(pdest, bloco)
     except Exception as e:  # noqa: BLE001 — a trava reprova: o filme fica fora, sem edição manual do texto
@@ -478,8 +482,9 @@ def validar_um(slug: str) -> tuple[dict, dict | None]:
     if (doc["eixos"].get("rotulagem") or {}).get("falharam"):
         r["problemas"].append(f"rotulagem falhou em {doc['eixos']['rotulagem']['falharam']}")
     ps = (doc.get("proveniencia_llm") or {}).get("sintese") or {}
-    if ps.get("provider") != "local" or ps.get("modelo") != MODELO_SINTESE:
-        r["problemas"].append("proveniência da síntese não é a do modelo local")
+    prov_esperada = SINTESE_ESPERADA.get(slug, ("local", MODELO_SINTESE))
+    if (ps.get("provider"), ps.get("modelo")) != prov_esperada:
+        r["problemas"].append(f"proveniência da síntese não é a esperada {prov_esperada}")
     from espectro24 import validacao_escrita as VE
     pc = p / "condicoes" / "condicoes_publicaveis.json"
     cb = est.get("condicoes_validar_bloco") or {}
@@ -520,7 +525,9 @@ def cmd_validar(a) -> None:
         if final is not None:
             salvar(OUT / "final" / f"{s}.json", final)
             filmes[s] = {"sha256": sha(OUT / "final" / f"{s}.json"),
-                         "origem_buckets": {b["bucket"]: (final["proveniencia_llm"]["sintese"]["buckets"][b["bucket"]])
+                         "origem_buckets": {b["bucket"]: (final["proveniencia_llm"]["sintese"].get("buckets") or {}).get(
+                             b["bucket"], {"origem": final["proveniencia_llm"]["sintese"].get("origem"),
+                                           "quantidade_fallback": b.get("quantidade_fallback")})
                                             for b in final["buckets"]}}
         elif (OUT / "final" / f"{s}.json").exists():
             (OUT / "final" / f"{s}.json").unlink()

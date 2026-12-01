@@ -45,8 +45,15 @@ classificou mal — ausência, nunca publicação indevida. Validada antes de a
 lista sair: reproduz os 8, e retém mais 2 que estavam no ar
 (`talk-to-me-2022` NEG-C, `spider-man-across-the-spider-verse` POS-E).
 
-**Tema sem eixo BLOQUEIA o filme.** Sem eixo a regra não sabe se o tema é
-`expectativa`; passar seria falhar aberta.
+**Tema no eixo `livre` tem a condição RETIRADA** (decisão do dono,
+2026-12-01, `ABERTO.md`; antes, desde 2026-09-15, bloqueava o filme). O bloco
+`eixos` traz as 10 linhas da taxonomia sempre; tema que não aparece em
+nenhuma delas é o que a rotulagem [D3] pôs em `livre` (rótulo explícito,
+tema esquecido ou rótulo fora da taxonomia, que `rotulagem._valido` converte
+em `livre`). Mesmo tratamento das retiradas pela R13: a condição sai, o
+filme segue com as restantes, e coluna vazia continua BLOQUEIO. Continua
+BLOQUEANDO: tema fora do índice e bloco `eixos` sem as linhas da taxonomia
+inteira (aí "sem eixo" não prova `livre`).
 
 Uso:
     python scripts/publicar_condicoes.py --de /tmp/cond --todos --dry-run
@@ -77,30 +84,55 @@ class CondicaoInvalida(Exception):
     nada na página dissesse isso."""
 
 
-def retidas_pela_r13(slug: str, bloco: dict, doc: dict) -> set[str]:
-    """Os `tema_origem` das condições do bloco que a R13 retém: o tema está
-    em `EIXO_RETIDO_R13` no bloco `eixos` publicado do filme. Tema sem eixo
-    (ou fora do índice) levanta `CondicaoInvalida` — bloqueia o filme."""
+MOTIVO_R13 = "r13_expectativa"
+MOTIVO_LIVRE = "eixo_livre"
+
+
+def motivos_de_retirada(slug: str, bloco: dict, doc: dict) -> dict[str, str]:
+    """`{tema_origem: motivo}` das condições do bloco que NÃO são publicadas:
+    `r13_expectativa` (tema em `EIXO_RETIDO_R13`) ou `eixo_livre` (tema em
+    nenhuma linha do bloco `eixos`, decisão do dono de 2026-12-01). Tema fora
+    do índice, ou sem eixo num bloco `eixos` incompleto, levanta
+    `CondicaoInvalida` — bloqueia o filme."""
+    from espectro24.taxonomia import EIXOS
     idx = C.indexar(doc)
-    retidas = set()
+    linhas = {l.get("eixo") for l in (doc.get("eixos") or {}).get("linhas") or []}
+    completo = set(EIXOS) <= linhas
+    motivos: dict[str, str] = {}
     for lado in C.LADOS:
         for c in bloco.get(lado) or []:
             tid = c.get("tema_origem")
             t = idx.get(tid)
-            eixos = C.eixos_do_tema(doc, t["bucket"], t["tema"]) if t else []
+            if t is None:
+                raise CondicaoInvalida(f"{slug} [{tid}]: tema fora do índice do documento. BLOQUEIO do filme.")
+            eixos = C.eixos_do_tema(doc, t["bucket"], t["tema"])
             if not eixos:
-                raise CondicaoInvalida(
-                    f"{slug} [{tid}]: tema sem eixo no bloco `eixos` — a R13 "
-                    "não tem como saber se é `expectativa`. BLOQUEIO do filme "
-                    "(regra que falha aberta não protege); decisão humana.")
-            if EIXO_RETIDO_R13 in eixos:
-                retidas.add(tid)
-    return retidas
+                if not completo:
+                    raise CondicaoInvalida(
+                        f"{slug} [{tid}]: tema sem eixo e bloco `eixos` sem as linhas da taxonomia inteira — "
+                        "não dá para saber se é `livre` ou `expectativa`. BLOQUEIO do filme; decisão humana.")
+                motivos[tid] = MOTIVO_LIVRE
+            elif EIXO_RETIDO_R13 in eixos:
+                motivos[tid] = MOTIVO_R13
+    return motivos
+
+
+def retidas_pela_r13(slug: str, bloco: dict, doc: dict) -> set[str]:
+    """Os `tema_origem` das condições do bloco que a R13 retém (eixo `expectativa`)."""
+    return {t for t, m in motivos_de_retirada(slug, bloco, doc).items() if m == MOTIVO_R13}
+
+
+def condicoes_retiradas(slug: str, bloco: dict, doc: dict) -> list[dict]:
+    """O que `aplicar_retiradas` tira, com lado, texto e motivo (para o registro e o documento de leitura)."""
+    motivos = motivos_de_retirada(slug, bloco, doc)
+    return [{"lado": lado, "tema_origem": c.get("tema_origem"), "texto": c.get("texto"),
+             "motivo": motivos[c.get("tema_origem")]}
+            for lado in C.LADOS for c in bloco.get(lado) or [] if c.get("tema_origem") in motivos]
 
 
 def aplicar_retiradas(slug: str, bloco: dict, doc: dict) -> tuple[dict, int]:
-    """Tira do bloco as condições retidas pela R13, sem tocar em mais nada."""
-    retidas = retidas_pela_r13(slug, bloco, doc)
+    """Tira do bloco as condições retidas (R13 e eixo `livre`), sem tocar em mais nada."""
+    retidas = set(motivos_de_retirada(slug, bloco, doc))
     bloco = json.loads(json.dumps(bloco))          # cópia, não muta a origem
     n = 0
     for lado in C.LADOS:

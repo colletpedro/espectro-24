@@ -400,27 +400,50 @@ def test_os_dois_expectativa_que_estavam_no_ar_nao_publicam(
 
 @pytest.mark.parametrize("slug,tema", [("im-still-here-2024", "POS-E"),
                                        ("mother-2017", "POS-A")])
-def test_tema_sem_eixo_BLOQUEIA_o_filme(tmp_path, monkeypatch, slug, tema):
-    """Decisão (b) do dono: sem eixo a regra não sabe se é `expectativa`, e
-    regra que falha aberta não protege. Os dois casos reais do catálogo."""
+def test_tema_no_eixo_livre_tem_a_condicao_RETIRADA(tmp_path, monkeypatch, slug, tema):
+    """Decisão do dono (2026-12-01; antes, decisão (b) de 2026-09-15, bloqueava o
+    filme): tema no eixo `livre` tem a condição retirada, como na R13, e o filme
+    segue com as restantes. Os dois casos reais do catálogo (no ar; NÃO
+    republicados): o tema sai e nenhuma coluna esvazia."""
     res = _sandbox_de(tmp_path, monkeypatch, slug)
     doc = json.loads((res / f"{slug}.json").read_text(encoding="utf-8"))
     assert tema in {c["tema_origem"] for l in C.LADOS
                     for c in doc["condicoes"][l]}
-    with pytest.raises(_pc().CondicaoInvalida) as e:
-        _pc().publicar_um(slug, _origem_com(tmp_path, slug, doc["condicoes"]),
-                          dry_run=True)
-    assert f"[{tema}]" in str(e.value) and "sem eixo" in str(e.value)
+    assert _pc().motivos_de_retirada(slug, doc["condicoes"], doc)[tema] == "eixo_livre"
+    out = _pc().publicar_um(slug, _origem_com(tmp_path, slug, doc["condicoes"]), dry_run=True)
+    assert out["retiradas"] >= 1
+    bloco, _ = _pc().aplicar_retiradas(slug, doc["condicoes"], doc)
+    assert tema not in {c["tema_origem"] for l in C.LADOS for c in bloco[l]}
+    assert all(bloco[l] for l in C.LADOS)
 
 
-def test_tema_sem_eixo_bloqueia_mesmo_sem_nenhum_expectativa(sandbox, origem,
-                                                             monkeypatch):
-    """A trava não depende de o filme ter tema `expectativa`: basta o bloco
-    `eixos` não conhecer o tema de uma condição."""
+def test_tema_sem_eixo_em_TODAS_as_condicoes_retira_tudo_e_BLOQUEIA(sandbox, origem,
+                                                                   monkeypatch):
+    """A retirada não preenche nada: se todo tema cai em `livre`, o bloco fica
+    sem condição e a trava de coluna vazia bloqueia o filme."""
     monkeypatch.setattr(C, "eixos_do_tema", lambda doc, b, t: [])
     with pytest.raises(_pc().CondicaoInvalida) as e:
         _pc().publicar_um(SLUG, origem, dry_run=True)
-    assert "sem eixo" in str(e.value)
+    assert "sem nenhuma condição" in str(e.value) or "coluna" in str(e.value)
+
+
+def test_sem_eixo_com_bloco_eixos_incompleto_continua_BLOQUEANDO():
+    """Sem as 10 linhas da taxonomia, "sem eixo" não prova `livre` (pode ser a
+    linha `expectativa` faltando): falhar aberta não protege."""
+    doc = {"slug": "x", "buckets": [{"bucket": "positivas", "temas": [
+        {"tema": "T", "exemplo_parafraseado": "e", "mencoes_aproximadas": 3, "n_reviews_analisadas": 10}]}],
+        "eixos": {"linhas": [{"eixo": "ritmo", "por_bucket": {}}]}}
+    tid = next(iter(C.indexar(doc)))
+    bloco = {"vale_a_pena": [{"texto": "t", "tema_origem": tid}], "talvez_evite": []}
+    with pytest.raises(_pc().CondicaoInvalida) as e:
+        _pc().motivos_de_retirada("x", bloco, doc)
+    assert "taxonomia inteira" in str(e.value)
+
+
+def test_tema_fora_do_indice_continua_BLOQUEANDO():
+    doc = {"slug": "x", "buckets": [], "eixos": {"linhas": []}}
+    with pytest.raises(_pc().CondicaoInvalida, match="fora do índice"):
+        _pc().motivos_de_retirada("x", {"vale_a_pena": [{"texto": "t", "tema_origem": "POS-Z"}]}, doc)
 
 
 # ===========================================================================
