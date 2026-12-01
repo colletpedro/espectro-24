@@ -95,8 +95,13 @@
    primeiro dessa seleção.
 
    RECÉM-CHEGADOS (`recemChegados`): os filmes da data de entrada mais
-   recente do registro (`entrada`); se essa leva tiver menos que o piso,
-   entram as levas anteriores até alcançá-lo. Em ordem alfabética, inteira.
+   recente do registro (`entrada`); se essa leva tiver menos que
+   PISO_RECEM (8 = LIMITE_RECEM + LIMITE_COLECAO + 1, a menor leva que deixa
+   3 filmes de fora de uma página de 5), entram as levas anteriores até
+   alcançá-lo [2026-11-30; era o PISO_PRATELEIRA (3): com platoon e
+   the-seventh-seal a leva real passou a ter exatamente 3 e a home repetia
+   filme em 18 de 365 dias]. Sem filme de entrada suficiente para o
+   PISO_PRATELEIRA, não há prateleira. Em ordem alfabética, inteira.
    A HOME mostra LIMITE_RECEM (3) por dia (`recemDoDia`): janela circular
    de 3 sobre a leva, começando em (d mod tamanho), em ordem alfabética.
    Antes da janela saem os filmes que já estão na página (manchete e
@@ -134,6 +139,9 @@
   // recém-chegados
   var LIMITE_COLECAO = 4;
   var LIMITE_RECEM = 3;
+  // Tamanho mínimo da leva de recém-chegados: com ele, a página (manchete + coleção
+  // de até LIMITE_COLECAO) nunca deixa a prateleira com menos de LIMITE_RECEM.
+  var PISO_RECEM = LIMITE_RECEM + LIMITE_COLECAO + 1;
 
   // A taxonomia fechada, na ordem de `eixos.linhas`.
   var ORDEM_EIXOS = [
@@ -445,7 +453,7 @@
   }
 
   function recemChegados(filmes, piso) {
-    piso = piso || PISO_PRATELEIRA;
+    piso = piso || PISO_RECEM;
     var lista = elegiveis(filmes).filter(function (f) { return !!f.entrada; });
     var datas = lista.map(function (f) { return f.entrada; })
       .filter(function (d, i, a) { return a.indexOf(d) === i; })
@@ -458,7 +466,7 @@
         return f.entrada === datas[i];
       }));
     }
-    if (escolhidos.length < piso) return null;
+    if (escolhidos.length < Math.min(piso, PISO_PRATELEIRA)) return null;
     return { desde: ultima, ate: datas[0], total: escolhidos.length,
              filmes: B.ordenarAlfabetico(escolhidos) };
   }
@@ -477,7 +485,7 @@
 
   var api = {
     SEMENTE: SEMENTE, EPOCA: EPOCA, FUSO: FUSO, EXCLUIDOS: EXCLUIDOS,
-    PISO_PRATELEIRA: PISO_PRATELEIRA, LIMITE_RECEM: LIMITE_RECEM,
+    PISO_PRATELEIRA: PISO_PRATELEIRA, LIMITE_RECEM: LIMITE_RECEM, PISO_RECEM: PISO_RECEM,
     LIMITE_COLECAO: LIMITE_COLECAO,
     ORDEM_EIXOS: ORDEM_EIXOS, PREFIXO_VALORATIVA: PREFIXO_VALORATIVA,
     diaEmSaoPaulo: diaEmSaoPaulo, diasDesdeEpoca: diasDesdeEpoca,

@@ -407,11 +407,13 @@ def test_recem_chegados_reais_e_link_para_filmes_filtrado():
 def test_recem_chegados_estende_leva_pequena_ate_o_piso():
     filmes = [_filme("n1", "N1", entrada="2026-09-30"),
               _filme("m1", "M1", entrada="2026-09-20"),
+    """[2026-11-30] O piso da leva é PISO_RECEM (8), não mais PISO_PRATELEIRA (3): com 3 filmes a prateleira
+    (3 por dia) não tinha como evitar a página e a home repetia filme. Abaixo do PISO_PRATELEIRA não há leva."""
               _filme("m2", "M2", entrada="2026-09-20"),
               _filme("v1", "V1", entrada="2026-08-01")]
     out = _node("console.log(JSON.stringify(S.recemChegados(D)));", filmes)
-    assert [f["slug"] for f in out["filmes"]] == ["m1", "m2", "n1"]
-    assert (out["desde"], out["ate"]) == ("2026-09-20", "2026-09-30")
+    assert [f["slug"] for f in out["filmes"]] == ["m1", "m2", "n1", "v1"]   # 4 < PISO_RECEM: a leva anterior entra
+    assert (out["desde"], out["ate"]) == ("2026-08-01", "2026-09-30")
 
 
 # ===========================================================================
