@@ -1854,6 +1854,47 @@
    "titulo_difere_do_logo": false,
    "tmdb_id": 493922
   },
+  "hotel-rwanda": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 500,
+    "file_path": "/jUBOqBRMGmDJ4MCZ1e2Lday7sTx.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 830,
+    "medida_w500": {
+     "altura_medida": 301,
+     "contraste_wcag": 13.673,
+     "croma_medio": 0.0559,
+     "fracao_escura": 0.0397,
+     "fracao_opaca": 0.5647,
+     "largura_medida": 500,
+     "luminancia_media": 0.8138,
+     "luminancia_relativa_media": 0.7103,
+     "pixels_opacos": 84982,
+     "saturacao_media": 0.1002,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Hotel Rwanda",
+    "vote_average": 3.334,
+    "vote_count": 1
+   },
+   "logos_disponiveis": {
+    "en": 4,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 4,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 205
+  },
   "im-still-here-2024": {
    "classe": "claro",
    "classe_medida": "claro",

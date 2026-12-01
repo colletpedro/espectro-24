@@ -49,6 +49,7 @@ window.ESPECTRO_DATA = {
     "harakiri",
     "hard-to-be-a-god",
     "hereditary",
+    "hotel-rwanda",
     "im-still-here-2024",
     "incendies",
     "inception",
@@ -72704,6 +72705,1349 @@ window.ESPECTRO_DATA = {
         },
         "latencia_s": 24.96,
         "spec_version": "1.9.25"
+      }
+    },
+    "hotel-rwanda": {
+      "slug": "hotel-rwanda",
+      "data_coleta": "2026-11-27",
+      "spec_version": "1.9.51",
+      "total_reviews_observadas": 159619,
+      "reviews_url": "https://letterboxd.com/film/hotel-rwanda/reviews/",
+      "ficha": {
+        "titulo": "Hotel Ruanda",
+        "sinopse_oficial": "O conflito ruandês entre tutsis e hutus marcou um dos capítulos mais sangrentos da história africana recente. Em meio à horrenda violência e caos surgiu Paul Rusesabagina, um homem que ofereceu abrigo a mais de mil refugiados tutsis em seu hotel, apesar do perigo para si mesmo e sua família.",
+        "sinopse_fallback_en": false,
+        "generos": [
+          "Drama",
+          "História",
+          "Guerra"
+        ],
+        "duracao_min": 122,
+        "diretor": "Terry George",
+        "diretor_transliterado": false,
+        "ano": 2004,
+        "data_estreia": "2004-12-22",
+        "fonte": "tmdb",
+        "tmdb_id": 205,
+        "tmdb_fetched_at": "2026-11-29T06:22:54+00:00",
+        "poster_path": "/2cjQBLgHJuuwKwoXDRxHmb24Hbi.jpg",
+        "poster_largura": 1000,
+        "poster_altura": 1500,
+        "backdrop_paths": [
+          "/jkvvXaN7FPVKGlk8oj9PL0FHNtj.jpg",
+          "/iR056j8L1kU2ls65YTmmlMtcUbS.jpg",
+          "/ljEdpkceJ9b3TEcTVQISS0Goft0.jpg",
+          "/kjpq4JhPAsrRiMLjF2ygTB4nevV.jpg",
+          "/hsJWULspe8NiZ20fVDB6G5YJ7b6.jpg",
+          "/o7RpMn48y9a1gf0Tl2CQ2Ap6jTP.jpg",
+          "/cZBwAJiA8O6SKYzT2Vq4c8qJoHP.jpg",
+          "/fkpi6IF3fR21GG0PChxFfX0YwNt.jpg",
+          "/1mO2SArdG9PJioVCk87gZYdjfev.jpg",
+          "/cbnlQieCvytkUjGMxrBhkLj7PQM.jpg"
+        ],
+        "backdrop_path": "/jkvvXaN7FPVKGlk8oj9PL0FHNtj.jpg",
+        "backdrop_largura": 3840,
+        "backdrop_altura": 2160,
+        "poster_sem_texto_path": "/r0fIoq2aw4IJEN5hA9jOqeztX4M.jpg",
+        "poster_sem_texto_largura": 2000,
+        "poster_sem_texto_altura": 3000,
+        "galeria_stills": [
+          {
+            "still_path": "/jkvvXaN7FPVKGlk8oj9PL0FHNtj.jpg",
+            "still_largura": 3840,
+            "still_altura": 2160
+          },
+          {
+            "still_path": "/hsJWULspe8NiZ20fVDB6G5YJ7b6.jpg",
+            "still_largura": 3840,
+            "still_altura": 2160
+          },
+          {
+            "still_path": "/iR056j8L1kU2ls65YTmmlMtcUbS.jpg",
+            "still_largura": 1920,
+            "still_altura": 1080
+          },
+          {
+            "still_path": "/ljEdpkceJ9b3TEcTVQISS0Goft0.jpg",
+            "still_largura": 1920,
+            "still_altura": 1080
+          },
+          {
+            "still_path": "/o7RpMn48y9a1gf0Tl2CQ2Ap6jTP.jpg",
+            "still_largura": 3840,
+            "still_altura": 2160
+          },
+          {
+            "still_path": "/1mO2SArdG9PJioVCk87gZYdjfev.jpg",
+            "still_largura": 1920,
+            "still_altura": 1080
+          },
+          {
+            "still_path": "/7UooGRjRSUwh8rvkMyINRW68p8p.jpg",
+            "still_largura": 1442,
+            "still_altura": 811
+          },
+          {
+            "still_path": "/cZBwAJiA8O6SKYzT2Vq4c8qJoHP.jpg",
+            "still_largura": 1280,
+            "still_altura": 720
+          },
+          {
+            "still_path": "/cbnlQieCvytkUjGMxrBhkLj7PQM.jpg",
+            "still_largura": 2560,
+            "still_altura": 1440
+          },
+          {
+            "still_path": "/fkpi6IF3fR21GG0PChxFfX0YwNt.jpg",
+            "still_largura": 1280,
+            "still_altura": 720
+          }
+        ],
+        "ano_fonte": null,
+        "identidade": {
+          "versao": 1,
+          "status": "validada",
+          "slug": "hotel-rwanda",
+          "titulo_letterboxd": "Hotel Rwanda",
+          "ano_letterboxd": 2004,
+          "tmdb_id_letterboxd": 205,
+          "tmdb_id_escolhido": 205,
+          "fonte_id": "letterboxd",
+          "titulo_tmdb_campo": "original_title",
+          "titulo_tmdb_correspondente": "Hotel Rwanda",
+          "ano_tmdb": 2004,
+          "ano_divergente": false
+        },
+        "paises": [
+          "US",
+          "GB",
+          "IT",
+          "ZA"
+        ],
+        "logo": null,
+        "titulo_difere_do_logo": false
+      },
+      "distribuicao": {
+        "n_notas_total": 159619,
+        "por_nivel": {
+          "0.5": 221,
+          "1.0": 492,
+          "1.5": 523,
+          "2.0": 2633,
+          "2.5": 4874,
+          "3.0": 24599,
+          "3.5": 37749,
+          "4.0": 59598,
+          "4.5": 15036,
+          "5.0": 13894
+        },
+        "por_bucket": {
+          "negativas": 2,
+          "medianas": 18,
+          "positivas": 79
+        },
+        "fonte": "letterboxd_histograma"
+      },
+      "coleta": {
+        "slug": "hotel-rwanda",
+        "coletado_em": "2026-11-27",
+        "versao_coletor": "importacao_manual",
+        "ordenacao_usada": "importacao_manual",
+        "histograma_bruto": {
+          "0.5": 221,
+          "1.0": 492,
+          "1.5": 523,
+          "2.0": 2633,
+          "2.5": 4874,
+          "3.0": 24599,
+          "3.5": 37749,
+          "4.0": 59598,
+          "4.5": 15036,
+          "5.0": 13894
+        },
+        "total_notas": 159619,
+        "contagem_bruta_por_nivel": {
+          "0.5": 27,
+          "1.0": 36,
+          "1.5": 36,
+          "2.0": 36,
+          "2.5": 36,
+          "3.0": 36,
+          "3.5": 36,
+          "4.0": 36,
+          "4.5": 36,
+          "5.0": 36
+        },
+        "ano_lancamento": 2004,
+        "ano_fonte": "importacao_manual",
+        "identidade_letterboxd": {
+          "slug": "hotel-rwanda",
+          "titulo": "Hotel Rwanda",
+          "ano": 2004,
+          "tmdb_id_letterboxd": 205,
+          "fonte": "importacao_manual"
+        },
+        "importacao_manual": {
+          "origem": "importacao_manual",
+          "importado_em": "2026-11-29T06:24:05+00:00",
+          "arquivos": {
+            "meta": {
+              "nome": "meta.json",
+              "sha256": "50f79f5e34768936151c9ec4534261b0b51577a8118428864bb6c62d85d9b41a"
+            },
+            "reviews": {
+              "nome": "reviews.jsonl",
+              "sha256": "1a427ce9b6879700a73949c7145f6e950aa767e426227097c75a59ac007682ed"
+            }
+          },
+          "n_linhas_arquivo": 351,
+          "n_duplicadas_no_arquivo": 0,
+          "n_ja_existentes_por_id": 0,
+          "n_ja_existentes_por_url": 0,
+          "n_novas": 351,
+          "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+          "reviews_sem_data": 9,
+          "janela_temporal": "nao_calculada (depende de data)",
+          "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+          "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+          "texto": "integral declarado pelo exportador (truncada=false)",
+          "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+          "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+        },
+        "paises_tmdb": [
+          "US",
+          "GB",
+          "IT",
+          "ZA"
+        ]
+      },
+      "buckets": [
+        {
+          "bucket": "negativas",
+          "alvo": 40,
+          "modo": "completo",
+          "estado_piso": "completa",
+          "n_validas": 40,
+          "composicao_alvo": {
+            "0.5": 2,
+            "1.0": 5,
+            "1.5": 6,
+            "2.0": 27
+          },
+          "composicao_atingida": {
+            "0.5": 3,
+            "1.0": 9,
+            "1.5": 13,
+            "2.0": 15
+          },
+          "cascata_por_degrau": {
+            "150": 40
+          },
+          "deficit_redistribuido": 12,
+          "distribuicao_pagina_origem": {
+            "n": 40,
+            "min": 1,
+            "max": 1,
+            "p5": 1,
+            "p50": 1,
+            "p95": 1,
+            "fracao_profunda": null
+          },
+          "janela_amostra": {
+            "n": 40,
+            "min": "2021-12-17",
+            "max": "2026-11-20",
+            "p5": "2025-01-10",
+            "p50": "2026-06-29",
+            "p95": "2026-11-07"
+          },
+          "niveis": [
+            {
+              "nivel": 0.5,
+              "n_validas": 3,
+              "n_alvo": 2,
+              "n_brutas": 27,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 0,
+              "n_descartadas_curtas": 20,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 0,
+                "abaixo_min_chars": 20,
+                "excedente_cota": 4,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            },
+            {
+              "nivel": 1.0,
+              "n_validas": 9,
+              "n_alvo": 5,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 0,
+              "n_descartadas_curtas": 23,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 0,
+                "abaixo_min_chars": 23,
+                "excedente_cota": 4,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            },
+            {
+              "nivel": 1.5,
+              "n_validas": 13,
+              "n_alvo": 6,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 0,
+              "n_descartadas_curtas": 20,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 0,
+                "abaixo_min_chars": 20,
+                "excedente_cota": 3,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            },
+            {
+              "nivel": 2.0,
+              "n_validas": 15,
+              "n_alvo": 27,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 1,
+              "n_descartadas_curtas": 20,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 1,
+                "abaixo_min_chars": 20,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            }
+          ],
+          "temas": [
+            {
+              "tema": "Precisão histórica e simplificação",
+              "mencoes_aproximadas": 18,
+              "n_reviews_analisadas": 40,
+              "exemplo_parafraseado": "Reviews criticam o filme por distorcer os fatos, simplificar o conflito e omitir o papel de potências ocidentais e de outros grupos, tratando o genocídio de forma superficial.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "Muitas reviews criticam o filme por distorcer os fatos, simplificar o conflito e omitir o papel de potências ocidentais e de outros grupos, tratando o genocídio de forma superficial."
+            },
+            {
+              "tema": "Narrativa hollywoodiana e maniqueísta",
+              "mencoes_aproximadas": 15,
+              "n_reviews_analisadas": 40,
+              "exemplo_parafraseado": "O estilo hollywoodiano, com foco em um herói individual e uma visão maniqueísta, é apontado como inadequado para a complexidade do tema.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Romantização e heroísmo exagerado",
+              "mencoes_aproximadas": 12,
+              "n_reviews_analisadas": 40,
+              "exemplo_parafraseado": "O protagonista é retratado como um herói improvável, e o filme romantiza a história, ignorando controvérsias sobre suas ações reais.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Ritmo e roteiro fracos",
+              "mencoes_aproximadas": 9,
+              "n_reviews_analisadas": 40,
+              "exemplo_parafraseado": "O ritmo é considerado lento e entediante, e o roteiro é criticado por ser previsível, melodramático e pouco envolvente.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Falta de profundidade emocional",
+              "mencoes_aproximadas": 8,
+              "n_reviews_analisadas": 40,
+              "exemplo_parafraseado": "O filme falha em transmitir a emoção e o horror do genocídio, soando artificial e sem impacto emocional duradouro.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Elenco e atuações",
+              "mencoes_aproximadas": 7,
+              "n_reviews_analisadas": 40,
+              "exemplo_parafraseado": "As atuações são criticadas por falta de naturalidade, e o elenco não é composto por atores ruandeses, o que compromete a autenticidade.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            }
+          ],
+          "observacao_geral": "As reviews negativas apontam que o filme falha em retratar o genocídio com precisão e profundidade, recorrendo a uma narrativa hollywoodiana simplista e emocionalmente manipuladora. Este grupo destaca a romantização do protagonista e a ausência de contexto histórico como os principais defeitos.",
+          "idioma_invalido": false,
+          "escopo_suspeito": false,
+          "share_real": 2
+        },
+        {
+          "bucket": "medianas",
+          "alvo": 40,
+          "modo": "reduzido",
+          "estado_piso": "completa",
+          "n_validas": 26,
+          "composicao_alvo": {
+            "2.5": 7,
+            "3.0": 33
+          },
+          "composicao_atingida": {
+            "2.5": 16,
+            "3.0": 10
+          },
+          "cascata_por_degrau": {
+            "150": 26
+          },
+          "deficit_redistribuido": 9,
+          "distribuicao_pagina_origem": {
+            "n": 26,
+            "min": 1,
+            "max": 1,
+            "p5": 1,
+            "p50": 1,
+            "p95": 1,
+            "fracao_profunda": null
+          },
+          "janela_amostra": {
+            "n": 26,
+            "min": "2005-06-23",
+            "max": "2026-11-26",
+            "p5": "2026-03-12",
+            "p50": "2026-10-30",
+            "p95": "2026-11-25"
+          },
+          "niveis": [
+            {
+              "nivel": 2.5,
+              "n_validas": 16,
+              "n_alvo": 7,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 2,
+              "n_descartadas_curtas": 18,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 2,
+                "abaixo_min_chars": 18,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            },
+            {
+              "nivel": 3.0,
+              "n_validas": 10,
+              "n_alvo": 33,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 0,
+              "n_descartadas_curtas": 26,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 0,
+                "abaixo_min_chars": 26,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            }
+          ],
+          "temas": [
+            {
+              "tema": "Perspectiva ocidental e complexo do salvador branco",
+              "mencoes_aproximadas": 11,
+              "n_reviews_analisadas": 26,
+              "exemplo_parafraseado": "Reviews medianas criticam o foco excessivo em um herói ocidental que salva os vulneráveis, em vez de abordar o contexto histórico e político do genocídio, o que reforça uma visão individualista e ameniza as responsabilidades coloniais.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "Várias reviews medianas criticam o foco excessivo em um herói ocidental que salva os vulneráveis, em vez de abordar o contexto histórico e político do genocídio, o que reforça uma visão individualista e ameniza as responsabilidades coloniais."
+            },
+            {
+              "tema": "Falta de contexto histórico e político",
+              "mencoes_aproximadas": 9,
+              "n_reviews_analisadas": 26,
+              "exemplo_parafraseado": "Este grupo aponta que o filme não explora as raízes do conflito, como o papel do colonialismo belga e a construção histórica das tensões étnicas, deixando a narrativa simplificada e sem explicar por que o genocídio ocorreu.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Ritmo e roteiro repetitivos",
+              "mencoes_aproximadas": 5,
+              "n_reviews_analisadas": 26,
+              "exemplo_parafraseado": "Reviews medianas consideram que a narrativa fica presa a um ciclo de situações semelhantes, alternando entre esconder-se, negociar e pagar por proteção, o que torna o roteiro repetitivo e pouco desenvolvido em outras frentes; outras apontam que a direção força tensão em cenas que deveriam construir suspense de forma natural, e há ainda quem descreva o conjunto como lento apesar da duração enxuta.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "Algumas reviews medianas consideram o roteiro fraco e repetitivo, com a trama girando em torno das mesmas situações de fuga, negociação e esconderijo, sem desenvolver outros aspectos da história."
+            },
+            {
+              "tema": "Atuações e personagens",
+              "mencoes_aproximadas": 5,
+              "n_reviews_analisadas": 26,
+              "exemplo_parafraseado": "Há elogios à atuação de Don Cheadle e Sophie Okonedo, mas também críticas à falta de profundidade dos personagens coadjuvantes e à construção unidimensional de certos papéis.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "Há elogios à atuação de Don Cheadle e Sophie Okonedo, mas também críticas à falta de profundidade dos personagens coadjuvantes e à construção unidimensional de alguns papéis."
+            },
+            {
+              "tema": "Abordagem segura e higienizada do genocídio",
+              "mencoes_aproximadas": 4,
+              "n_reviews_analisadas": 26,
+              "exemplo_parafraseado": "Reviews medianas sentem que o filme trata o genocídio de forma excessivamente cautelosa e diluída, sem transmitir a escala real do sofrimento ou a brutalidade dos acontecimentos.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "Certas reviews medianas sentem que o filme trata o genocídio de forma excessivamente cautelosa e diluída, sem transmitir a escala real do sofrimento ou a brutalidade dos acontecimentos."
+            },
+            {
+              "tema": "Comparações com A Lista de Schindler",
+              "mencoes_aproximadas": 3,
+              "n_reviews_analisadas": 26,
+              "exemplo_parafraseado": "Reviews medianas comparam a obra a A Lista de Schindler, considerando que, apesar da temática semelhante, não alcança a mesma força emocional ou qualidade cinematográfica.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "Algumas reviews medianas comparam a obra a A Lista de Schindler, considerando que, apesar da temática semelhante, não alcança a mesma força emocional ou qualidade cinematográfica."
+            }
+          ],
+          "observacao_geral": "As reviews medianas destacam principalmente a abordagem ocidentalizada e a falta de contexto histórico, além de apontarem problemas de ritmo e desenvolvimento de personagens. Este grupo reconhece a importância do tema, mas critica a forma simplificada e segura com que o genocídio é retratado.",
+          "idioma_invalido": false,
+          "escopo_suspeito": false,
+          "share_real": 18
+        },
+        {
+          "bucket": "positivas",
+          "alvo": 40,
+          "modo": "completo",
+          "estado_piso": "completa",
+          "n_validas": 40,
+          "composicao_alvo": {
+            "3.5": 12,
+            "4.0": 19,
+            "4.5": 5,
+            "5.0": 4
+          },
+          "composicao_atingida": {
+            "3.5": 8,
+            "4.0": 9,
+            "4.5": 9,
+            "5.0": 14
+          },
+          "cascata_por_degrau": {
+            "150": 40
+          },
+          "deficit_redistribuido": 14,
+          "distribuicao_pagina_origem": {
+            "n": 40,
+            "min": 1,
+            "max": 1,
+            "p5": 1,
+            "p50": 1,
+            "p95": 1,
+            "fracao_profunda": null
+          },
+          "janela_amostra": {
+            "n": 37,
+            "min": "2026-11-07",
+            "max": "2026-11-25",
+            "p5": "2026-11-10",
+            "p50": "2026-11-18",
+            "p95": "2026-11-25"
+          },
+          "niveis": [
+            {
+              "nivel": 3.5,
+              "n_validas": 8,
+              "n_alvo": 12,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 2,
+              "n_descartadas_curtas": 26,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 2,
+                "abaixo_min_chars": 26,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            },
+            {
+              "nivel": 4.0,
+              "n_validas": 9,
+              "n_alvo": 19,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 2,
+              "n_descartadas_curtas": 25,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 2,
+                "abaixo_min_chars": 25,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            },
+            {
+              "nivel": 4.5,
+              "n_validas": 9,
+              "n_alvo": 5,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 1,
+              "n_descartadas_curtas": 24,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 1,
+                "abaixo_min_chars": 24,
+                "excedente_cota": 2,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            },
+            {
+              "nivel": 5.0,
+              "n_validas": 14,
+              "n_alvo": 4,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 2,
+              "n_descartadas_curtas": 19,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 2,
+                "abaixo_min_chars": 19,
+                "excedente_cota": 1,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            }
+          ],
+          "temas": [
+            {
+              "tema": "Atuação de Don Cheadle",
+              "mencoes_aproximadas": 18,
+              "n_reviews_analisadas": 40,
+              "exemplo_parafraseado": "Reviews positivas elogiam a performance de Don Cheadle como protagonista, destacando sua capacidade de transmitir medo, angústia e determinação, e considerando este um de seus melhores papéis.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "Várias reviews positivas elogiam a performance de Don Cheadle como protagonista, destacando sua capacidade de transmitir medo, angústia e determinação, e considerando este um de seus melhores papéis."
+            },
+            {
+              "tema": "Impacto emocional e tristeza",
+              "mencoes_aproximadas": 16,
+              "n_reviews_analisadas": 40,
+              "exemplo_parafraseado": "Este grupo descreve o filme como extremamente comovente e perturbador, com relatos de choro e de como a história permanece na memória.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Importância histórica e educação",
+              "mencoes_aproximadas": 14,
+              "n_reviews_analisadas": 40,
+              "exemplo_parafraseado": "As reviews positivas enfatizam que o filme é necessário para conscientizar sobre o genocídio e evitar que a história se repita, sendo exibido em escolas.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "As reviews positivas enfatizam que o filme é necessário para conscientizar sobre o genocídio e evitar que a história se repita, sendo frequentemente exibido em escolas."
+            },
+            {
+              "tema": "Crítica ao colonialismo e à indiferença internacional",
+              "mencoes_aproximadas": 12,
+              "n_reviews_analisadas": 40,
+              "exemplo_parafraseado": "Reviews destacam a responsabilidade das potências coloniais e a omissão da ONU e do Ocidente durante a crise, apontando a hipocrisia e a falta de ação.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "Muitas reviews destacam a responsabilidade das potências coloniais e a omissão da ONU e do Ocidente durante a crise, apontando a hipocrisia e a falta de ação."
+            },
+            {
+              "tema": "Ritmo, direção e fotografia",
+              "mencoes_aproximadas": 10,
+              "n_reviews_analisadas": 40,
+              "exemplo_parafraseado": "Reviews elogiam a direção, a fotografia e a construção da tensão, embora outras critiquem o ritmo e a estrutura previsível.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "Algumas reviews elogiam a direção, a fotografia e a construção da tensão, embora outras critiquem o ritmo e a estrutura previsível."
+            },
+            {
+              "tema": "Comparação com outros filmes e dramatização",
+              "mencoes_aproximadas": 9,
+              "n_reviews_analisadas": 40,
+              "exemplo_parafraseado": "Este grupo faz paralelos com filmes como A Lista de Schindler e Diamante de Sangue, e espectadores mencionam que a história foi dramatizada para Hollywood, o que gera ressalvas.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "Este grupo faz paralelos com filmes como A Lista de Schindler e Diamante de Sangue, e alguns mencionam que a história foi dramatizada para Hollywood, o que gera ressalvas."
+            }
+          ],
+          "observacao_geral": "As reviews positivas destacam a atuação de Don Cheadle, o impacto emocional e a importância histórica do filme, além de criticarem o colonialismo e a indiferença internacional. Este grupo também menciona a eficácia da direção e da tensão, embora alguns apontem ressalvas quanto à dramatização e ao ritmo.",
+          "idioma_invalido": false,
+          "escopo_suspeito": false,
+          "share_real": 79
+        }
+      ],
+      "eixos": {
+        "taxonomia_id": "ebab2667de74",
+        "margem": {
+          "lei": "lift^2 * n >= 2085136/1000000",
+          "constante_quadrada": [
+            2085136,
+            1000000
+          ],
+          "n": 26,
+          "limiar_pp": 28.32
+        },
+        "margem_lift_pp": 28.32,
+        "linhas": [
+          {
+            "eixo": "ritmo",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 2,
+                "de_n": 40,
+                "freq_pct": 5.0,
+                "lift_pp": 0.0,
+                "acima_da_margem": false,
+                "tema": "Ritmo e roteiro fracos",
+                "exemplo_parafraseado": "O ritmo é considerado lento e entediante, e o roteiro é criticado por ser previsível, melodramático e pouco envolvente.",
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 1,
+                "de_n": 26,
+                "freq_pct": 3.8,
+                "lift_pp": -1.2,
+                "acima_da_margem": false,
+                "tema": "Ritmo e roteiro repetitivos",
+                "exemplo_parafraseado": "Reviews medianas consideram que a narrativa fica presa a um ciclo de situações semelhantes, alternando entre esconder-se, negociar e pagar por proteção, o que torna o roteiro repetitivo e pouco desenvolvido em outras frentes; outras apontam que a direção força tensão em cenas que deveriam construir suspense de forma natural, e há ainda quem descreva o conjunto como lento apesar da duração enxuta.",
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 2,
+                "de_n": 40,
+                "freq_pct": 5.0,
+                "lift_pp": 0.0,
+                "acima_da_margem": false,
+                "tema": "Ritmo, direção e fotografia",
+                "exemplo_parafraseado": "Reviews elogiam a direção, a fotografia e a construção da tensão, embora outras critiquem o ritmo e a estrutura previsível.",
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": null,
+              "medianas": null,
+              "positivas": null
+            }
+          },
+          {
+            "eixo": "atuacao",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 9,
+                "de_n": 40,
+                "freq_pct": 22.5,
+                "lift_pp": -12.1,
+                "acima_da_margem": false,
+                "tema": "Elenco e atuações",
+                "exemplo_parafraseado": "As atuações são criticadas por falta de naturalidade, e o elenco não é composto por atores ruandeses, o que compromete a autenticidade.",
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 9,
+                "de_n": 26,
+                "freq_pct": 34.6,
+                "lift_pp": 4.6,
+                "acima_da_margem": false,
+                "tema": "Atuações e personagens",
+                "exemplo_parafraseado": "Há elogios à atuação de Don Cheadle e Sophie Okonedo, mas também críticas à falta de profundidade dos personagens coadjuvantes e à construção unidimensional de certos papéis.",
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 12,
+                "de_n": 40,
+                "freq_pct": 30.0,
+                "lift_pp": -4.6,
+                "acima_da_margem": false,
+                "tema": "Atuação de Don Cheadle",
+                "exemplo_parafraseado": "Reviews positivas elogiam a performance de Don Cheadle como protagonista, destacando sua capacidade de transmitir medo, angústia e determinação, e considerando este um de seus melhores papéis.",
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": null,
+              "medianas": null,
+              "positivas": null
+            }
+          },
+          {
+            "eixo": "direcao_imagem",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 5,
+                "de_n": 40,
+                "freq_pct": 12.5,
+                "lift_pp": 5.0,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 1,
+                "de_n": 26,
+                "freq_pct": 3.8,
+                "lift_pp": -8.7,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 3,
+                "de_n": 40,
+                "freq_pct": 7.5,
+                "lift_pp": -5.0,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": null,
+              "medianas": null,
+              "positivas": null
+            }
+          },
+          {
+            "eixo": "roteiro_estrutura",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 32,
+                "de_n": 40,
+                "freq_pct": 80.0,
+                "lift_pp": -8.5,
+                "acima_da_margem": false,
+                "tema": "Narrativa hollywoodiana e maniqueísta",
+                "exemplo_parafraseado": "O estilo hollywoodiano, com foco em um herói individual e uma visão maniqueísta, é apontado como inadequado para a complexidade do tema.",
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 23,
+                "de_n": 26,
+                "freq_pct": 88.5,
+                "lift_pp": 8.5,
+                "acima_da_margem": false,
+                "tema": "Falta de contexto histórico e político",
+                "exemplo_parafraseado": "Este grupo aponta que o filme não explora as raízes do conflito, como o papel do colonialismo belga e a construção histórica das tensões étnicas, deixando a narrativa simplificada e sem explicar por que o genocídio ocorreu.",
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 28,
+                "de_n": 40,
+                "freq_pct": 70.0,
+                "lift_pp": -18.5,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": "frequencia",
+              "medianas": "frequencia",
+              "positivas": "frequencia"
+            }
+          },
+          {
+            "eixo": "som_trilha",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 4,
+                "de_n": 40,
+                "freq_pct": 10.0,
+                "lift_pp": 2.5,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 1,
+                "de_n": 26,
+                "freq_pct": 3.8,
+                "lift_pp": -6.2,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 3,
+                "de_n": 40,
+                "freq_pct": 7.5,
+                "lift_pp": -2.5,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": null,
+              "medianas": null,
+              "positivas": null
+            }
+          },
+          {
+            "eixo": "tom_atmosfera",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 6,
+                "de_n": 40,
+                "freq_pct": 15.0,
+                "lift_pp": -2.5,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 4,
+                "de_n": 26,
+                "freq_pct": 15.4,
+                "lift_pp": -2.1,
+                "acima_da_margem": false,
+                "tema": "Abordagem segura e higienizada do genocídio",
+                "exemplo_parafraseado": "Reviews medianas sentem que o filme trata o genocídio de forma excessivamente cautelosa e diluída, sem transmitir a escala real do sofrimento ou a brutalidade dos acontecimentos.",
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 7,
+                "de_n": 40,
+                "freq_pct": 17.5,
+                "lift_pp": 2.1,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": null,
+              "medianas": null,
+              "positivas": null
+            }
+          },
+          {
+            "eixo": "impacto_emocional",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 10,
+                "de_n": 40,
+                "freq_pct": 25.0,
+                "lift_pp": -27.5,
+                "acima_da_margem": false,
+                "tema": "Falta de profundidade emocional",
+                "exemplo_parafraseado": "O filme falha em transmitir a emoção e o horror do genocídio, soando artificial e sem impacto emocional duradouro.",
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 7,
+                "de_n": 26,
+                "freq_pct": 26.9,
+                "lift_pp": -25.6,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 21,
+                "de_n": 40,
+                "freq_pct": 52.5,
+                "lift_pp": 25.6,
+                "acima_da_margem": false,
+                "tema": "Impacto emocional e tristeza",
+                "exemplo_parafraseado": "Este grupo descreve o filme como extremamente comovente e perturbador, com relatos de choro e de como a história permanece na memória.",
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": null,
+              "medianas": null,
+              "positivas": null
+            }
+          },
+          {
+            "eixo": "comparacoes",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 17,
+                "de_n": 40,
+                "freq_pct": 42.5,
+                "lift_pp": 7.9,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 9,
+                "de_n": 26,
+                "freq_pct": 34.6,
+                "lift_pp": -7.9,
+                "acima_da_margem": false,
+                "tema": "Comparações com A Lista de Schindler",
+                "exemplo_parafraseado": "Reviews medianas comparam a obra a A Lista de Schindler, considerando que, apesar da temática semelhante, não alcança a mesma força emocional ou qualidade cinematográfica.",
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 9,
+                "de_n": 40,
+                "freq_pct": 22.5,
+                "lift_pp": -20.0,
+                "acima_da_margem": false,
+                "tema": "Comparação com outros filmes e dramatização",
+                "exemplo_parafraseado": "Este grupo faz paralelos com filmes como A Lista de Schindler e Diamante de Sangue, e espectadores mencionam que a história foi dramatizada para Hollywood, o que gera ressalvas.",
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": null,
+              "medianas": null,
+              "positivas": null
+            }
+          },
+          {
+            "eixo": "expectativa",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 10,
+                "de_n": 40,
+                "freq_pct": 25.0,
+                "lift_pp": 5.0,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 5,
+                "de_n": 26,
+                "freq_pct": 19.2,
+                "lift_pp": -5.8,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 8,
+                "de_n": 40,
+                "freq_pct": 20.0,
+                "lift_pp": -5.0,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": null,
+              "medianas": null,
+              "positivas": null
+            }
+          },
+          {
+            "eixo": "critica_social",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 30,
+                "de_n": 40,
+                "freq_pct": 75.0,
+                "lift_pp": 0.0,
+                "acima_da_margem": false,
+                "tema": "Precisão histórica e simplificação",
+                "exemplo_parafraseado": "Reviews criticam o filme por distorcer os fatos, simplificar o conflito e omitir o papel de potências ocidentais e de outros grupos, tratando o genocídio de forma superficial.",
+                "temas_no_mesmo_eixo": [
+                  "Romantização e heroísmo exagerado"
+                ]
+              },
+              "medianas": {
+                "mencoes": 18,
+                "de_n": 26,
+                "freq_pct": 69.2,
+                "lift_pp": -5.8,
+                "acima_da_margem": false,
+                "tema": "Perspectiva ocidental e complexo do salvador branco",
+                "exemplo_parafraseado": "Reviews medianas criticam o foco excessivo em um herói ocidental que salva os vulneráveis, em vez de abordar o contexto histórico e político do genocídio, o que reforça uma visão individualista e ameniza as responsabilidades coloniais.",
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 30,
+                "de_n": 40,
+                "freq_pct": 75.0,
+                "lift_pp": 0.0,
+                "acima_da_margem": false,
+                "tema": "Importância histórica e educação",
+                "exemplo_parafraseado": "As reviews positivas enfatizam que o filme é necessário para conscientizar sobre o genocídio e evitar que a história se repita, sendo exibido em escolas.",
+                "temas_no_mesmo_eixo": [
+                  "Crítica ao colonialismo e à indiferença internacional"
+                ]
+              }
+            },
+            "bullet_de": {
+              "negativas": "frequencia",
+              "medianas": "frequencia",
+              "positivas": "frequencia"
+            }
+          }
+        ],
+        "contraste": "valorativo",
+        "rotulagem": {
+          "n_chamadas": 3,
+          "falharam": [],
+          "fora_da_taxonomia": {},
+          "houve_retentativa": []
+        },
+        "spec_version": "1.9.51",
+        "verificador": {
+          "aplicado": true,
+          "fonte": "execucoes/lote-2026-11-29/hotel-rwanda/classificacao/consenso_verificado.jsonl",
+          "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+        }
+      },
+      "condicoes": {
+        "vale_a_pena": [
+          {
+            "texto": "aprecia uma atuação de protagonista que transmite medo, angústia e determinação",
+            "tema_origem": "POS-A",
+            "bucket_origem": "positivas",
+            "tema_texto": "Atuação de Don Cheadle",
+            "rotulo_forca": "muitos"
+          },
+          {
+            "texto": "busca uma história comovente e perturbadora que permaneça na memória",
+            "tema_origem": "POS-B",
+            "bucket_origem": "positivas",
+            "tema_texto": "Impacto emocional e tristeza",
+            "rotulo_forca": "muitos"
+          },
+          {
+            "texto": "valoriza um filme que conscientize sobre o genocídio e sua repetição histórica",
+            "tema_origem": "POS-C",
+            "bucket_origem": "positivas",
+            "tema_texto": "Importância histórica e educação",
+            "rotulo_forca": "muitos"
+          },
+          {
+            "texto": "procura uma obra que aponte a responsabilidade colonial e a omissão internacional",
+            "tema_origem": "POS-D",
+            "bucket_origem": "positivas",
+            "tema_texto": "Crítica ao colonialismo e à indiferença internacional",
+            "rotulo_forca": "muitos"
+          }
+        ],
+        "talvez_evite": [
+          {
+            "texto": "se incomoda com distorções dos fatos e simplificação do conflito histórico",
+            "tema_origem": "NEG-A",
+            "bucket_origem": "negativas",
+            "tema_texto": "Precisão histórica e simplificação",
+            "rotulo_forca": "muitos"
+          },
+          {
+            "texto": "dispensa o foco em um protagonista heroico e uma leitura maniqueísta do conflito",
+            "tema_origem": "NEG-B",
+            "bucket_origem": "negativas",
+            "tema_texto": "Narrativa hollywoodiana e maniqueísta",
+            "rotulo_forca": "muitos"
+          },
+          {
+            "texto": "evita a romantização de um herói improvável e o apagamento de controvérsias reais",
+            "tema_origem": "NEG-C",
+            "bucket_origem": "negativas",
+            "tema_texto": "Romantização e heroísmo exagerado",
+            "rotulo_forca": "muitos"
+          },
+          {
+            "texto": "espera emoção e horror genuínos, e não um filme artificial e sem impacto",
+            "tema_origem": "NEG-E",
+            "bucket_origem": "negativas",
+            "tema_texto": "Falta de profundidade emocional",
+            "rotulo_forca": "alguns"
+          }
+        ],
+        "ordem_colunas": [
+          "vale_a_pena",
+          "talvez_evite"
+        ],
+        "peso": {
+          "vale_a_pena": {
+            "peso_pct": 79,
+            "peso_texto": "~79% das notas",
+            "nota_de_amostra": null
+          },
+          "talvez_evite": {
+            "peso_pct": 2,
+            "peso_texto": "~2% das notas",
+            "nota_de_amostra": null
+          }
+        },
+        "peso_meio": null,
+        "origem": "llm",
+        "temas_pedidos": {
+          "vale_a_pena": [
+            "POS-A",
+            "POS-B",
+            "POS-C",
+            "POS-D"
+          ],
+          "talvez_evite": [
+            "NEG-A",
+            "NEG-B",
+            "NEG-C",
+            "NEG-E"
+          ]
+        },
+        "temas_saltados": {
+          "vale_a_pena": [],
+          "talvez_evite": []
+        },
+        "descartadas": [],
+        "sem_condicao_publicavel": [],
+        "par_desfeito": [],
+        "recusas_invalidas": [],
+        "retry": {
+          "n_reprovadas": 1,
+          "n_aplicadas": 1,
+          "n_saltadas_pelo_modelo": 0,
+          "n_descartadas": 0,
+          "n_recusadas_pelo_modelo": 0
+        },
+        "provider": "featherless",
+        "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "n_candidatos": 3,
+        "n_chamadas": 4,
+        "indice_escolhido": 2,
+        "candidatos": [
+          {
+            "indice": 0,
+            "n_condicoes": 8,
+            "n_flags": 3,
+            "flags": [
+              "comprimento",
+              "exemplo_verbatim"
+            ],
+            "n_temas_cobertos": 8,
+            "n_temas_recusados": 0,
+            "n_temas_resolvidos": 8
+          },
+          {
+            "indice": 1,
+            "n_condicoes": 8,
+            "n_flags": 5,
+            "flags": [
+              "comprimento",
+              "exemplo_verbatim"
+            ],
+            "n_temas_cobertos": 8,
+            "n_temas_recusados": 0,
+            "n_temas_resolvidos": 8
+          },
+          {
+            "indice": 2,
+            "n_condicoes": 8,
+            "n_flags": 1,
+            "flags": [
+              "exemplo_verbatim"
+            ],
+            "n_temas_cobertos": 8,
+            "n_temas_recusados": 0,
+            "n_temas_resolvidos": 8
+          }
+        ],
+        "uso": {
+          "prompt_tokens": 16215,
+          "completion_tokens": 1038,
+          "cache_hit_tokens": 11385,
+          "cache_miss_tokens": 4830
+        },
+        "latencia_s": 17.94,
+        "spec_version": "1.9.51",
+        "variante": "experimento-briefing"
       }
     },
     "im-still-here-2024": {

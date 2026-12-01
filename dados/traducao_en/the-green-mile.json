@@ -24,7 +24,6 @@
   "Emoção artificial e apelo lacrimoso": "Artificial emotion and tearjerking appeal",
   "As reviews medianas descrevem o filme como melodramático e manipulado para arrancar lágrimas, com uma dramatização excessiva que soa forçada em vez de genuína.": "The middling reviews describe the film as melodramatic and manipulated to draw tears, with an excessive dramatization that feels forced rather than genuine.",
   "Espectadores esperavam mais devido à fama do filme, mas sentiram que não correspondeu ao hype, considerando-o superestimado e sem os elementos excepcionais prometidos.": "Viewers expected more because of the film's fame, but felt it did not live up to the hype, considering it overrated and lacking the exceptional elements promised.",
-  "Impacto emocional e tristeza": "Emotional impact and sadness",
   "As reviews descrevem a obra como profundamente comovente, capaz de levar às lágrimas e deixar uma marca duradoura, sendo frequente a menção a um choro sentido durante ou após a exibição.": "The reviews describe the work as deeply moving, able to bring viewers to tears and leave a lasting mark, with frequent mention of heartfelt crying during or after the screening.",
   "Este grupo elogia as interpretações do elenco, com destaque para a dupla principal e para o intérprete do personagem central, considerados convincentes e essenciais para o impacto da história.": "This group praises the cast's performances, especially the main duo and the actor playing the central character, considered convincing and essential to the story's impact.",
   "Apesar das mais de três horas, reviews afirmam que o tempo passa rápido, graças ao bom ritmo e ao envolvimento com os personagens, embora haja quem considere a duração excessiva.": "Despite the more than three hours, reviews state that the time passes quickly, thanks to the good pacing and involvement with the characters, although some consider the running time excessive.",
@@ -39,5 +38,7 @@
   "rejeita a figura submissa e infantilizada do personagem negro a serviço dos brancos": "reject the submissive, infantilized figure of the Black character in service of white people",
   "evita emotividade fabricada que tenta arrancar lágrimas e soa piegas": "steer clear of manufactured emotion that tries to draw tears and comes across as mawkish"
  },
- "_orfaos": {}
+ "_orfaos": {
+  "Impacto emocional e tristeza": "Emotional impact and sadness"
+ }
 }

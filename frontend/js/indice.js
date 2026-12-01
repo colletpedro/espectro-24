@@ -2054,7 +2054,7 @@ window.ESPECTRO_INDICE = {
    },
    "contraste": "valorativo",
    "eixos_acima": [],
-   "assunto_comum": "critica_social",
+   "assunto_comum": "roteiro_estrutura",
    "estreia": "2017-02-24",
    "entrada": "2026-09-14",
    "paises": [
@@ -2432,6 +2432,55 @@ window.ESPECTRO_INDICE = {
     "classe": "claro",
     "titulo": "Hereditário"
    },
+   "titulo_difere_do_logo": false
+  },
+  {
+   "slug": "hotel-rwanda",
+   "titulo": "Hotel Ruanda",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Hotel Rwanda",
+   "chave_slug": "hotel rwanda",
+   "ano": 2004,
+   "diretor": "Terry George",
+   "generos": [
+    "Drama",
+    "História",
+    "Guerra"
+   ],
+   "imagens": {
+    "backdrop_path": "/jkvvXaN7FPVKGlk8oj9PL0FHNtj.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/jkvvXaN7FPVKGlk8oj9PL0FHNtj.jpg",
+    "/hsJWULspe8NiZ20fVDB6G5YJ7b6.jpg",
+    "/iR056j8L1kU2ls65YTmmlMtcUbS.jpg",
+    "/ljEdpkceJ9b3TEcTVQISS0Goft0.jpg",
+    "/o7RpMn48y9a1gf0Tl2CQ2Ap6jTP.jpg",
+    "/1mO2SArdG9PJioVCk87gZYdjfev.jpg",
+    "/7UooGRjRSUwh8rvkMyINRW68p8p.jpg",
+    "/cZBwAJiA8O6SKYzT2Vq4c8qJoHP.jpg",
+    "/cbnlQieCvytkUjGMxrBhkLj7PQM.jpg",
+    "/fkpi6IF3fR21GG0PChxFfX0YwNt.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 2,
+    "medianas": 18,
+    "positivas": 79
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "critica_social",
+   "estreia": "2004-12-22",
+   "entrada": "2026-11-30",
+   "paises": [
+    "US",
+    "GB",
+    "IT",
+    "ZA"
+   ],
+   "logo": null,
    "titulo_difere_do_logo": false
   },
   {
