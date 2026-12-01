@@ -1,0 +1,1590 @@
+{
+  "slug": "full-metal-jacket",
+  "data_coleta": "2026-09-18T06:14:28.416487+00:00",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 1161399,
+  "reviews_url": "https://letterboxd.com/film/full-metal-jacket/reviews/",
+  "ficha": {
+    "titulo": "Nascido Para Matar",
+    "sinopse_oficial": "Um sargento treina de forma fanática e sádica os recrutas em uma base de treinamentos, na intenção de transformá-los em máquinas de guerra para combater na Guerra do Vietnã. Após serem transformados em fuzileiros navais, eles são enviados para a guerra e quando lá chegam se deparam com seus horrores.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Drama",
+      "Guerra"
+    ],
+    "duracao_min": 117,
+    "diretor": "Stanley Kubrick",
+    "diretor_transliterado": false,
+    "ano": 1987,
+    "data_estreia": "1987-06-26",
+    "fonte": "tmdb",
+    "tmdb_id": 600,
+    "tmdb_fetched_at": "2026-11-24T04:55:30+00:00",
+    "poster_path": "/qHm54HjL1F6CFVyYOz6Q2HAPTfS.jpg",
+    "poster_largura": 892,
+    "poster_altura": 1337,
+    "backdrop_paths": [
+      "/3k2TRmqMjgt7tcwkYwZQdctnty3.jpg",
+      "/yYderAvjtKnYLBxKujVpmKTVlOM.jpg",
+      "/jqfCHNmjJVo5nJnLPM3ww7yqfNm.jpg",
+      "/yozBWKbyeXtPGN75PlHurOaVvEz.jpg",
+      "/7GbaT2GGyQrJtZVLCmzVG2iqMow.jpg",
+      "/gE0hPfimBVA227VvfxDuHGhnyQZ.jpg",
+      "/oHDTOpVLn6qb950LY0z25xQkPs5.jpg",
+      "/mRhwriJCGeTOtlMo5jaqNZQ2tyl.jpg",
+      "/7GdKMuiypkhQqOOGtlj9l6NFD0N.jpg",
+      "/sC8FgrQODaYRWACJIXXAhSDJdZO.jpg"
+    ],
+    "backdrop_path": "/3k2TRmqMjgt7tcwkYwZQdctnty3.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160,
+    "poster_sem_texto_path": "/b2sjJUZXWxfVHujBaFpNuspIcXB.jpg",
+    "poster_sem_texto_largura": 2000,
+    "poster_sem_texto_altura": 3000,
+    "galeria_stills": [
+      {
+        "still_path": "/3k2TRmqMjgt7tcwkYwZQdctnty3.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/yYderAvjtKnYLBxKujVpmKTVlOM.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/2lxknMn7EMpDuhFX9Dj2k6lHmEA.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/2cq8DTaRjOOJMQR6DIiKmesPFq8.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/rozrhgoPFiGM9i0569JJiQ2r15r.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/8sGveSeOboM5h43zOfV46yzT7nl.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/e9Oiv7nokIhOoCNfxL0XDzfnu3v.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/hEfbYVLVtVRrtFfC2rDzayItuA2.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/k2aqyjY18YCIhYOgzszQIsgZNn5.jpg",
+        "still_largura": 1280,
+        "still_altura": 720
+      },
+      {
+        "still_path": "/mtl2aSxFWetR20etNkB11BikuI4.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/q8yNLT8BpHRQ5R6xRuQluWxRXsT.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/tU0eHryoKAAibxWfMjscKLHT7cr.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      }
+    ],
+    "ano_fonte": "letterboxd",
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "full-metal-jacket",
+      "titulo_letterboxd": "Full Metal Jacket",
+      "ano_letterboxd": 1987,
+      "tmdb_id_letterboxd": 600,
+      "tmdb_id_escolhido": 600,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "original_title",
+      "titulo_tmdb_correspondente": "Full Metal Jacket",
+      "ano_tmdb": 1987,
+      "ano_divergente": false
+    },
+    "paises": [
+      "GB",
+      "US"
+    ],
+    "logo": null,
+    "titulo_difere_do_logo": false
+  },
+  "distribuicao": {
+    "n_notas_total": 1161399,
+    "por_nivel": {
+      "0.5": 956,
+      "1.0": 2534,
+      "1.5": 2015,
+      "2.0": 11506,
+      "2.5": 16440,
+      "3.0": 86668,
+      "3.5": 149457,
+      "4.0": 416158,
+      "4.5": 242940,
+      "5.0": 232725
+    },
+    "por_bucket": {
+      "negativas": 1,
+      "medianas": 9,
+      "positivas": 90
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "full-metal-jacket",
+    "coletado_em": "2026-09-18T06:14:28.416487+00:00",
+    "versao_coletor": "1.9.6",
+    "ordenacao_usada": "by/added",
+    "histograma_bruto": {
+      "0.5": 956,
+      "1.0": 2534,
+      "1.5": 2015,
+      "2.0": 11506,
+      "2.5": 16440,
+      "3.0": 86668,
+      "3.5": 149457,
+      "4.0": 416158,
+      "4.5": 242940,
+      "5.0": 232725
+    },
+    "orcamento_paginas_por_nivel": {
+      "0.5": 2,
+      "1.0": 2,
+      "1.5": 2,
+      "2.0": 10,
+      "2.5": 6,
+      "3.0": 10,
+      "3.5": 2,
+      "4.0": 6,
+      "4.5": 4,
+      "5.0": 4
+    },
+    "paginas_gastas_por_nivel": {
+      "0.5": 2,
+      "1.0": 2,
+      "1.5": 2,
+      "2.0": 8,
+      "2.5": 6,
+      "3.0": 11,
+      "3.5": 2,
+      "4.0": 6,
+      "4.5": 4,
+      "5.0": 4
+    },
+    "paradas_por_limite": [
+      "0.5",
+      "1.0",
+      "1.5",
+      "2.0",
+      "2.5",
+      "3.0",
+      "3.5",
+      "4.0",
+      "4.5",
+      "5.0"
+    ],
+    "contagem_bruta_por_nivel": {
+      "0.5": 24,
+      "1.0": 24,
+      "1.5": 24,
+      "2.0": 96,
+      "2.5": 72,
+      "3.0": 132,
+      "3.5": 24,
+      "4.0": 72,
+      "4.5": 48,
+      "5.0": 48
+    },
+    "contagem_estimada_valida_por_nivel": {
+      "0.5": 6,
+      "1.0": 8,
+      "1.5": 9,
+      "2.0": 30,
+      "2.5": 22,
+      "3.0": 30,
+      "3.5": 9,
+      "4.0": 20,
+      "4.5": 11,
+      "5.0": 15
+    },
+    "motivo_parada_por_nivel": {
+      "0.5": "orcamento_esgotado",
+      "1.0": "orcamento_esgotado",
+      "1.5": "orcamento_esgotado",
+      "2.0": "orcamento_esgotado",
+      "2.5": "orcamento_esgotado",
+      "3.0": "orcamento_esgotado",
+      "3.5": "orcamento_esgotado",
+      "4.0": "orcamento_esgotado",
+      "4.5": "orcamento_esgotado",
+      "5.0": "orcamento_esgotado"
+    },
+    "paginas_base_por_nivel": {
+      "0.5": 2,
+      "1.0": 2,
+      "1.5": 2,
+      "2.0": 8,
+      "2.5": 6,
+      "3.0": 10,
+      "3.5": 2,
+      "4.0": 6,
+      "4.5": 4,
+      "5.0": 4
+    },
+    "paginas_extensao_por_nivel": {
+      "0.5": 0,
+      "1.0": 0,
+      "1.5": 0,
+      "2.0": 0,
+      "2.5": 0,
+      "3.0": 1,
+      "3.5": 0,
+      "4.0": 0,
+      "4.5": 0,
+      "5.0": 0
+    },
+    "extensao_por_bucket": {
+      "negativas": {
+        "paginas_base": 14,
+        "paginas_extensao": 0,
+        "extras_por_nivel": {},
+        "motivo_parada": "meta_atingida",
+        "n_validas_pos_base": 53,
+        "n_validas_pos_extensao": 53,
+        "meta": 50
+      },
+      "medianas": {
+        "paginas_base": 16,
+        "paginas_extensao": 1,
+        "extras_por_nivel": {
+          "3.0": 1
+        },
+        "motivo_parada": "meta_atingida",
+        "n_validas_pos_base": 47,
+        "n_validas_pos_extensao": 50,
+        "meta": 50
+      },
+      "positivas": {
+        "paginas_base": 16,
+        "paginas_extensao": 0,
+        "extras_por_nivel": {},
+        "motivo_parada": "meta_atingida",
+        "n_validas_pos_base": 55,
+        "n_validas_pos_extensao": 55,
+        "meta": 50
+      }
+    },
+    "profundidade_sondagem": {
+      "nivel_sondado": 4.0,
+      "profundidade": 256,
+      "exata": false,
+      "requisicoes": 4,
+      "motivo": "teto_plataforma"
+    },
+    "profundidade_estimada_por_nivel": {
+      "0.5": 1,
+      "1.0": 2,
+      "1.5": 1,
+      "2.0": 7,
+      "2.5": 10,
+      "3.0": 53,
+      "3.5": 92,
+      "4.0": 256,
+      "4.5": 149,
+      "5.0": 143
+    },
+    "janela_temporal": {
+      "total": {
+        "n": 564,
+        "min": "2020-10-19",
+        "max": "2026-09-18",
+        "p5": "2026-08-01",
+        "p50": "2026-09-11",
+        "p95": "2026-09-17"
+      },
+      "por_bucket": {
+        "negativas": {
+          "n": 168,
+          "min": "2024-04-11",
+          "max": "2026-09-17",
+          "p5": "2026-07-02",
+          "p50": "2026-08-20",
+          "p95": "2026-09-12"
+        },
+        "medianas": {
+          "n": 204,
+          "min": "2026-07-15",
+          "max": "2026-09-18",
+          "p5": "2026-08-25",
+          "p50": "2026-09-12",
+          "p95": "2026-09-17"
+        },
+        "positivas": {
+          "n": 192,
+          "min": "2020-10-19",
+          "max": "2026-09-18",
+          "p5": "2026-08-28",
+          "p50": "2026-09-17",
+          "p95": "2026-09-17"
+        }
+      }
+    },
+    "dias_por_100_paginas": {
+      "n_paginas": 15,
+      "pagina_min": 1,
+      "pagina_max": 128,
+      "dias": 20,
+      "dias_por_100_paginas": 15.748031496062993,
+      "paginas_para_1_ano": 2318
+    },
+    "dias_por_100_paginas_por_nivel": {
+      "0.5": {
+        "n_paginas": 2,
+        "pagina_min": 1,
+        "pagina_max": 2,
+        "dias": 37,
+        "dias_por_100_paginas": 3700.0,
+        "paginas_para_1_ano": 10
+      },
+      "1.0": {
+        "n_paginas": 2,
+        "pagina_min": 1,
+        "pagina_max": 2,
+        "dias": 22,
+        "dias_por_100_paginas": 2200.0,
+        "paginas_para_1_ano": 17
+      },
+      "1.5": {
+        "n_paginas": 2,
+        "pagina_min": 1,
+        "pagina_max": 2,
+        "dias": 15,
+        "dias_por_100_paginas": 1500.0,
+        "paginas_para_1_ano": 24
+      },
+      "2.0": {
+        "n_paginas": 8,
+        "pagina_min": 1,
+        "pagina_max": 8,
+        "dias": 39,
+        "dias_por_100_paginas": 557.1428571428571,
+        "paginas_para_1_ano": 66
+      },
+      "2.5": {
+        "n_paginas": 6,
+        "pagina_min": 1,
+        "pagina_max": 8,
+        "dias": 17,
+        "dias_por_100_paginas": 242.85714285714286,
+        "paginas_para_1_ano": 150
+      },
+      "3.0": {
+        "n_paginas": 11,
+        "pagina_min": 1,
+        "pagina_max": 26,
+        "dias": 23,
+        "dias_por_100_paginas": 92.0,
+        "paginas_para_1_ano": 397
+      },
+      "3.5": {
+        "n_paginas": 2,
+        "pagina_min": 1,
+        "pagina_max": 2,
+        "dias": 0,
+        "dias_por_100_paginas": 0.0,
+        "paginas_para_1_ano": null
+      },
+      "4.0": {
+        "n_paginas": 6,
+        "pagina_min": 1,
+        "pagina_max": 128,
+        "dias": 20,
+        "dias_por_100_paginas": 15.748031496062993,
+        "paginas_para_1_ano": 2318
+      },
+      "4.5": {
+        "n_paginas": 4,
+        "pagina_min": 1,
+        "pagina_max": 37,
+        "dias": 7,
+        "dias_por_100_paginas": 19.444444444444443,
+        "paginas_para_1_ano": 1877
+      },
+      "5.0": {
+        "n_paginas": 4,
+        "pagina_min": 1,
+        "pagina_max": 36,
+        "dias": 7,
+        "dias_por_100_paginas": 20.0,
+        "paginas_para_1_ano": 1825
+      }
+    },
+    "ano_lancamento": 1987,
+    "ano_fonte": "letterboxd",
+    "identidade_letterboxd": {
+      "slug": "full-metal-jacket",
+      "titulo": "Full Metal Jacket",
+      "ano": 1987,
+      "tmdb_id_letterboxd": 600,
+      "fonte": "pagina_letterboxd"
+    }
+  },
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "0.5": 2,
+        "1.0": 6,
+        "1.5": 5,
+        "2.0": 27
+      },
+      "composicao_atingida": {
+        "0.5": 2,
+        "1.0": 6,
+        "1.5": 5,
+        "2.0": 27
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 0,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 8,
+        "p5": 1,
+        "p50": 3,
+        "p95": 8,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2025-10-04",
+        "max": "2026-09-16",
+        "p5": "2026-07-18",
+        "p50": "2026-08-19",
+        "p95": "2026-09-12"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 2,
+          "n_alvo": 2,
+          "n_brutas": 24,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 18,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 18,
+            "excedente_cota": 3,
+            "duplicata": 0,
+            "outros": 0,
+            "recusada_conteudo": 1
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 6,
+          "n_alvo": 6,
+          "n_brutas": 24,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 16,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 16,
+            "excedente_cota": 2,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 5,
+          "n_alvo": 5,
+          "n_brutas": 24,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 15,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 15,
+            "excedente_cota": 4,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 27,
+          "n_alvo": 27,
+          "n_brutas": 96,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 3,
+          "n_descartadas_curtas": 62,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 1,
+          "motivos_descarte": {
+            "truncada_sem_texto": 1,
+            "spoiler": 3,
+            "abaixo_min_chars": 62,
+            "excedente_cota": 2,
+            "duplicata": 0,
+            "outros": 0,
+            "recusada_conteudo": 1
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Ritmo e duração",
+          "mencoes_aproximadas": 18,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews criticam o ritmo lento e a longa duração, com espectadores relatando que a parte final parece ser um filme completamente diferente da primeira metade, resultando em tédio e falta de conexão.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias reviews criticam o ritmo lento e a longa duração, com alguns espectadores relatando que a parte final parece ser um filme completamente diferente da primeira metade, resultando em tédio e falta de conexão."
+        },
+        {
+          "tema": "Roteiro e estrutura",
+          "mencoes_aproximadas": 15,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews apontam que o roteiro é fraco e que a estrutura em duas partes não se conecta bem, com a segunda metade sendo vista como um desvio da trama, deixando a narrativa confusa e sem sentido.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitas reviews apontam que o roteiro é fraco e que a estrutura em duas partes não se conecta bem, com a segunda metade sendo vista como um desvio da trama, deixando a narrativa confusa e sem sentido."
+        },
+        {
+          "tema": "Personagens e atuações",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Críticas mencionam que os personagens são típicos e pouco desenvolvidos, e que as atuações não são convincentes, especialmente na parte final, onde a falta de empatia torna a experiência insuportável.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas críticas mencionam que os personagens são típicos e pouco desenvolvidos, e que as atuações não são convincentes, especialmente na parte final, onde a falta de empatia torna a experiência insuportável."
+        },
+        {
+          "tema": "Fotografia e técnicas",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Embora espectadores reconheçam a qualidade técnica da fotografia e os planos magníficos, outras reviews criticam o som e a música, considerando-os ruins e capazes de prejudicar a experiência.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Embora alguns reconheçam a qualidade técnica da fotografia e os planos magníficos, outras reviews criticam o som e a música, considerando-os ruins e capazes de prejudicar a experiência."
+        },
+        {
+          "tema": "Crítica à guerra e retrato de personagens",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews criticam a abordagem da guerra como sendo anti-guerra de forma superficial, com personagens que não transmitem empatia e retratos que são vistos como racistas e misóginos, especialmente em relação à população vietnamita.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias reviews criticam a abordagem da guerra como sendo anti-guerra de forma superficial, com personagens que não transmitem empatia e retratos que são vistos como racistas e misóginos, especialmente em relação à população vietnamita."
+        },
+        {
+          "tema": "Expectativa vs. realidade",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Certas espectadoras esperavam um filme mais envolvente e emocionante, mas sentiram-se decepcionadas, considerando a obra técnica impressionante, mas emocionalmente vazia e sem profundidade.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas espectadoras esperavam um filme mais envolvente e emocionante, mas sentiram-se decepcionadas, considerando a obra técnica impressionante, mas emocionalmente vazia e sem profundidade."
+        }
+      ],
+      "observacao_geral": "As reviews negativas destacam principalmente o ritmo lento, a estrutura fraca e a falta de empatia, com muitos espectadores achando o roteiro confuso e a trama sem sentido. Embora alguns reconheçam a qualidade técnica, a maioria considera o filme tédio e insuportável, especialmente na segunda metade.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 1
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "2.5": 6,
+        "3.0": 34
+      },
+      "composicao_atingida": {
+        "2.5": 10,
+        "3.0": 30
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 4,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 26,
+        "p5": 1,
+        "p50": 6,
+        "p95": 26,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2026-08-23",
+        "max": "2026-09-18",
+        "p5": "2026-08-25",
+        "p50": "2026-09-12",
+        "p95": "2026-09-17"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 10,
+          "n_alvo": 6,
+          "n_brutas": 72,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 48,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 3,
+          "motivos_descarte": {
+            "truncada_sem_texto": 3,
+            "spoiler": 1,
+            "abaixo_min_chars": 48,
+            "excedente_cota": 10,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 30,
+          "n_alvo": 34,
+          "n_brutas": 132,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 6,
+          "n_descartadas_curtas": 95,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 1,
+          "motivos_descarte": {
+            "truncada_sem_texto": 1,
+            "spoiler": 6,
+            "abaixo_min_chars": 95,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Ritmo lento e duração excessiva",
+          "mencoes_aproximadas": 16,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews medianas reclamam que a segunda parte do filme perde o fôlego e se torna arrastada, com uma narrativa que parece sem rumo, deixando a experiência enfadonha.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias reviews medianas reclamam que a segunda parte do filme perde o fôlego e se torna arrastada, com uma narrativa que parece sem rumo, deixando a experiência enfadonha."
+        },
+        {
+          "tema": "Comparação com outros filmes de guerra",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Este grupo compara o filme com outras produções de guerra, como Apocalypse Now e Full Metal Jacket, considerando-o inferior ou menos complexo, apesar de reconhecer sua importância histórica.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": true,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Este grupo frequentemente compara o filme com outras produções de guerra, como Apocalypse Now e Full Metal Jacket, considerando-o inferior ou menos complexo, apesar de reconhecer sua importância histórica."
+        },
+        {
+          "tema": "Crítica à violência e ao comportamento dos soldados",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews medianas destacam a crítica ao comportamento brutal e à violência dos soldados, descrevendo isso como um aspecto que não agradou ou que parece exagerado, especialmente em comparação com outras obras do gênero.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews medianas destacam a crítica ao comportamento brutal e à violência dos soldados, descrevendo isso como um aspecto que não agradou ou que parece exagerado, especialmente em comparação com outras obras do gênero."
+        },
+        {
+          "tema": "Através da primeira metade",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews medianas elogiam a primeira metade do filme, que retrata a formação dos soldados e é considerada mais envolvente e memorável, contrastando com a segunda parte que deixa a desejar.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitas reviews medianas elogiam a primeira metade do filme, que retrata a formação dos soldados e é considerada mais envolvente e memorável, contrastando com a segunda parte que deixa a desejar."
+        },
+        {
+          "tema": "Roteiro e falta de história",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Críticas medianas apontam que o roteiro carece de uma trama clara e de um desenvolvimento de personagens, resultando em uma narrativa fragmentada e pouco cativante.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas críticas medianas apontam que o roteiro carece de uma trama clara e de um desenvolvimento de personagens, resultando em uma narrativa fragmentada e pouco cativante."
+        },
+        {
+          "tema": "Fotografia e direção",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A direção e a fotografia são mencionadas como qualidades técnicas do filme, mas espectadores comentam que a abordagem cinematográfica não compensa a falta de tensão e a narrativa arrastada.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A direção e a fotografia são mencionadas como qualidades técnicas do filme, mas alguns comentam que a abordagem cinematográfica não compensa a falta de tensão e a narrativa arrastada."
+        }
+      ],
+      "observacao_geral": "As reviews medianas apontam que este grupo é dividido entre quem aprecia a primeira metade e considera a segunda parte arrastada, além de críticas à violência e ao roteiro. A maioria destaca uma experiência que, embora técnica, não se sustenta de forma interessante ao longo de toda a duração.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 9
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "3.5": 6,
+        "4.0": 16,
+        "4.5": 9,
+        "5.0": 9
+      },
+      "composicao_atingida": {
+        "3.5": 6,
+        "4.0": 16,
+        "4.5": 9,
+        "5.0": 9
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 0,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 128,
+        "p5": 1,
+        "p50": 3,
+        "p95": 64,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2025-05-15",
+        "max": "2026-09-18",
+        "p5": "2026-08-16",
+        "p50": "2026-09-17",
+        "p95": "2026-09-17"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 6,
+          "n_alvo": 6,
+          "n_brutas": 24,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 15,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 15,
+            "excedente_cota": 3,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 16,
+          "n_alvo": 16,
+          "n_brutas": 72,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 49,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 1,
+          "motivos_descarte": {
+            "truncada_sem_texto": 1,
+            "spoiler": 2,
+            "abaixo_min_chars": 49,
+            "excedente_cota": 4,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 9,
+          "n_alvo": 9,
+          "n_brutas": 48,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 37,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 37,
+            "excedente_cota": 2,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 9,
+          "n_alvo": 9,
+          "n_brutas": 48,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 30,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 1,
+          "motivos_descarte": {
+            "truncada_sem_texto": 1,
+            "spoiler": 2,
+            "abaixo_min_chars": 30,
+            "excedente_cota": 6,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Crítica à guerra e à brutalidade do sistema militar",
+          "mencoes_aproximadas": 20,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews positivas destacam a crítica à guerra e à forma como o sistema militar desumaniza os soldados, transformando-os em máquinas de matar.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitas reviews positivas destacam a crítica à guerra e à forma como o sistema militar desumaniza os soldados, transformando-os em máquinas de matar."
+        },
+        {
+          "tema": "Estrutura em duas partes e transição do treinamento para o conflito",
+          "mencoes_aproximadas": 15,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Comentários elogiam a divisão do filme em duas partes, mostrando como o treinamento molda a mente dos soldados e as consequências disso no campo de batalha.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Vários comentários elogiam a divisão do filme em duas partes, mostrando como o treinamento molda a mente dos soldados e as consequências disso no campo de batalha."
+        },
+        {
+          "tema": "Atuações e personagens marcantes",
+          "mencoes_aproximadas": 14,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As atuações e os personagens, especialmente o de Joker e Pyle, são citados como pontos fortes que contribuem para a imersão e o impacto emocional.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "As atuações e os personagens, especialmente o de Joker e Pyle, são frequentemente citados como pontos fortes que contribuem para a imersão e o impacto emocional."
+        },
+        {
+          "tema": "Direção e fotografia impressionantes",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A direção de Kubrick e a fotografia são elogiadas por criar uma atmosfera intensa e visualmente deslumbrante, com momentos de alta tensão e direção de cena impressionante.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Trilha sonora e uso de música",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A trilha sonora e a escolha de músicas são mencionadas como elementos que intensificam a experiência, com uma música marcante que lembra outros momentos do filme.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Ritmo e tensão",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O ritmo e a tensão constante são apontados como qualidades que mantêm o interesse, com seqüências que envolvem o espectador de início a fim.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews positivas destacam a crítica à guerra e à brutalidade do sistema militar, a estrutura em duas partes e as atuações marcantes. A direção e a fotografia são amplamente elogiadas, além da trilha sonora e da tensão constante que caracterizam a experiência.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 90
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 40,
+      "limiar_pp": 22.83
+    },
+    "margem_lift_pp": 22.83,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 11,
+            "de_n": 40,
+            "freq_pct": 27.5,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": "Ritmo e duração",
+            "exemplo_parafraseado": "Reviews criticam o ritmo lento e a longa duração, com espectadores relatando que a parte final parece ser um filme completamente diferente da primeira metade, resultando em tédio e falta de conexão.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 12,
+            "de_n": 40,
+            "freq_pct": 30.0,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": "Ritmo lento e duração excessiva",
+            "exemplo_parafraseado": "Reviews medianas reclamam que a segunda parte do filme perde o fôlego e se torna arrastada, com uma narrativa que parece sem rumo, deixando a experiência enfadonha.",
+            "temas_no_mesmo_eixo": [
+              "Através da primeira metade"
+            ]
+          },
+          "positivas": {
+            "mencoes": 5,
+            "de_n": 40,
+            "freq_pct": 12.5,
+            "lift_pp": -17.5,
+            "acima_da_margem": false,
+            "tema": "Ritmo e tensão",
+            "exemplo_parafraseado": "O ritmo e a tensão constante são apontados como qualidades que mantêm o interesse, com seqüências que envolvem o espectador de início a fim.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 7,
+            "de_n": 40,
+            "freq_pct": 17.5,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": "Personagens e atuações",
+            "exemplo_parafraseado": "Críticas mencionam que os personagens são típicos e pouco desenvolvidos, e que as atuações não são convincentes, especialmente na parte final, onde a falta de empatia torna a experiência insuportável.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 6,
+            "de_n": 40,
+            "freq_pct": 15.0,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 3,
+            "de_n": 40,
+            "freq_pct": 7.5,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": "Atuações e personagens marcantes",
+            "exemplo_parafraseado": "As atuações e os personagens, especialmente o de Joker e Pyle, são citados como pontos fortes que contribuem para a imersão e o impacto emocional.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 12,
+            "de_n": 40,
+            "freq_pct": 30.0,
+            "lift_pp": 12.5,
+            "acima_da_margem": false,
+            "tema": "Fotografia e técnicas",
+            "exemplo_parafraseado": "Embora espectadores reconheçam a qualidade técnica da fotografia e os planos magníficos, outras reviews criticam o som e a música, considerando-os ruins e capazes de prejudicar a experiência.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 6,
+            "de_n": 40,
+            "freq_pct": 15.0,
+            "lift_pp": -15.0,
+            "acima_da_margem": false,
+            "tema": "Fotografia e direção",
+            "exemplo_parafraseado": "A direção e a fotografia são mencionadas como qualidades técnicas do filme, mas espectadores comentam que a abordagem cinematográfica não compensa a falta de tensão e a narrativa arrastada.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 7,
+            "de_n": 40,
+            "freq_pct": 17.5,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": "Direção e fotografia impressionantes",
+            "exemplo_parafraseado": "A direção de Kubrick e a fotografia são elogiadas por criar uma atmosfera intensa e visualmente deslumbrante, com momentos de alta tensão e direção de cena impressionante.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 26,
+            "de_n": 40,
+            "freq_pct": 65.0,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": "Roteiro e estrutura",
+            "exemplo_parafraseado": "Reviews apontam que o roteiro é fraco e que a estrutura em duas partes não se conecta bem, com a segunda metade sendo vista como um desvio da trama, deixando a narrativa confusa e sem sentido.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 31,
+            "de_n": 40,
+            "freq_pct": 77.5,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": "Roteiro e falta de história",
+            "exemplo_parafraseado": "Críticas medianas apontam que o roteiro carece de uma trama clara e de um desenvolvimento de personagens, resultando em uma narrativa fragmentada e pouco cativante.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 31,
+            "de_n": 40,
+            "freq_pct": 77.5,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": "Estrutura em duas partes e transição do treinamento para o conflito",
+            "exemplo_parafraseado": "Comentários elogiam a divisão do filme em duas partes, mostrando como o treinamento molda a mente dos soldados e as consequências disso no campo de batalha.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 4,
+            "de_n": 40,
+            "freq_pct": 10.0,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 2,
+            "de_n": 40,
+            "freq_pct": 5.0,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 6,
+            "de_n": 40,
+            "freq_pct": 15.0,
+            "lift_pp": 5.0,
+            "acima_da_margem": false,
+            "tema": "Trilha sonora e uso de música",
+            "exemplo_parafraseado": "A trilha sonora e a escolha de músicas são mencionadas como elementos que intensificam a experiência, com uma música marcante que lembra outros momentos do filme.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 6,
+            "de_n": 40,
+            "freq_pct": 15.0,
+            "lift_pp": -20.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 9,
+            "de_n": 40,
+            "freq_pct": 22.5,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 14,
+            "de_n": 40,
+            "freq_pct": 35.0,
+            "lift_pp": 12.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 12,
+            "de_n": 40,
+            "freq_pct": 30.0,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 13,
+            "de_n": 40,
+            "freq_pct": 32.5,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 9,
+            "de_n": 40,
+            "freq_pct": 22.5,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 14,
+            "de_n": 40,
+            "freq_pct": 35.0,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 14,
+            "de_n": 40,
+            "freq_pct": 35.0,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": "Comparação com outros filmes de guerra",
+            "exemplo_parafraseado": "Este grupo compara o filme com outras produções de guerra, como Apocalypse Now e Full Metal Jacket, considerando-o inferior ou menos complexo, apesar de reconhecer sua importância histórica.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 14,
+            "de_n": 40,
+            "freq_pct": 35.0,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": "frequencia",
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 15,
+            "de_n": 40,
+            "freq_pct": 37.5,
+            "lift_pp": 10.0,
+            "acima_da_margem": false,
+            "tema": "Expectativa vs. realidade",
+            "exemplo_parafraseado": "Certas espectadoras esperavam um filme mais envolvente e emocionante, mas sentiram-se decepcionadas, considerando a obra técnica impressionante, mas emocionalmente vazia e sem profundidade.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 11,
+            "de_n": 40,
+            "freq_pct": 27.5,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 1,
+            "de_n": 40,
+            "freq_pct": 2.5,
+            "lift_pp": -35.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 19,
+            "de_n": 40,
+            "freq_pct": 47.5,
+            "lift_pp": 10.0,
+            "acima_da_margem": false,
+            "tema": "Crítica à guerra e retrato de personagens",
+            "exemplo_parafraseado": "Reviews criticam a abordagem da guerra como sendo anti-guerra de forma superficial, com personagens que não transmitem empatia e retratos que são vistos como racistas e misóginos, especialmente em relação à população vietnamita.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 13,
+            "de_n": 40,
+            "freq_pct": 32.5,
+            "lift_pp": -15.0,
+            "acima_da_margem": false,
+            "tema": "Crítica à violência e ao comportamento dos soldados",
+            "exemplo_parafraseado": "Reviews medianas destacam a crítica ao comportamento brutal e à violência dos soldados, descrevendo isso como um aspecto que não agradou ou que parece exagerado, especialmente em comparação com outras obras do gênero.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 15,
+            "de_n": 40,
+            "freq_pct": 37.5,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": "Crítica à guerra e à brutalidade do sistema militar",
+            "exemplo_parafraseado": "Reviews positivas destacam a crítica à guerra e à forma como o sistema militar desumaniza os soldados, transformando-os em máquinas de matar.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": null,
+          "positivas": "frequencia"
+        }
+      }
+    ],
+    "contraste": "valorativo",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "resultado/votacao-3/consenso_verificado.jsonl",
+      "classificacao": "existente"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "procura uma crítica à guerra e à desumanização dos soldados pelo sistema militar",
+        "tema_origem": "POS-A",
+        "bucket_origem": "positivas",
+        "tema_texto": "Crítica à guerra e à brutalidade do sistema militar",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "se interessa pela divisão em duas partes entre treinamento e conflito",
+        "tema_origem": "POS-B",
+        "bucket_origem": "positivas",
+        "tema_texto": "Estrutura em duas partes e transição do treinamento para o conflito",
+        "rotulo_forca": "muitos"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "se incomoda com personagens pouco desenvolvidos e atuações não convincentes",
+        "tema_origem": "NEG-C",
+        "bucket_origem": "negativas",
+        "tema_texto": "Personagens e atuações",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "se incomoda com figuras sem empatia e retratos étnicos e de gênero problemáticos",
+        "tema_origem": "NEG-E",
+        "bucket_origem": "negativas",
+        "tema_texto": "Crítica à guerra e retrato de personagens",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 90,
+        "peso_texto": "~90% das notas",
+        "nota_de_amostra": null
+      },
+      "talvez_evite": {
+        "peso_pct": 1,
+        "peso_texto": "~1% das notas",
+        "nota_de_amostra": null
+      }
+    },
+    "peso_meio": null,
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C",
+        "NEG-E",
+        "NEG-F"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [
+        "POS-C"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B"
+      ]
+    },
+    "descartadas": [
+      {
+        "texto": "valoriza atuações e personagens marcantes que sustentam a imersão",
+        "tema_origem": "POS-C",
+        "lado": "vale_a_pena",
+        "flags": [
+          "tema_verbatim"
+        ]
+      },
+      {
+        "texto": "se incomoda com ritmo lento e longa duração que levam ao tédio",
+        "tema_origem": "NEG-A",
+        "lado": "talvez_evite",
+        "flags": [
+          "exemplo_verbatim"
+        ]
+      },
+      {
+        "texto": "evita roteiro fraco com estrutura em duas partes desconexa e confusa",
+        "tema_origem": "NEG-B",
+        "lado": "talvez_evite",
+        "flags": [
+          "exemplo_verbatim"
+        ]
+      }
+    ],
+    "sem_condicao_publicavel": [],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": {
+      "n_reprovadas": 4,
+      "n_aplicadas": 1,
+      "n_saltadas_pelo_modelo": 0,
+      "n_descartadas": 3,
+      "n_recusadas_pelo_modelo": 0
+    },
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 4,
+    "indice_escolhido": 2,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 8,
+        "n_flags": 8,
+        "flags": [
+          "comprimento",
+          "exemplo_verbatim",
+          "tema_verbatim"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 8,
+        "n_flags": 6,
+        "flags": [
+          "comprimento",
+          "exemplo_verbatim",
+          "quantidade_escrita",
+          "tema_verbatim"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 8,
+        "n_flags": 4,
+        "flags": [
+          "exemplo_verbatim",
+          "tema_verbatim"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 17806,
+      "completion_tokens": 1208,
+      "cache_hit_tokens": 15441,
+      "cache_miss_tokens": 2365
+    },
+    "latencia_s": 15.79,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

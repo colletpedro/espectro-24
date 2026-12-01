@@ -1,0 +1,1557 @@
+{
+  "slug": "eyes-wide-shut",
+  "data_coleta": "2026-09-18T05:35:18.672123+00:00",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 1544780,
+  "reviews_url": "https://letterboxd.com/film/eyes-wide-shut/reviews/",
+  "ficha": {
+    "titulo": "De Olhos Bem Fechados",
+    "sinopse_oficial": "Alice, uma curadora de arte, é casada com o doutor Bill Harford. Juntos formam um casal perfeito, porém depois de participarem de uma festa, Alice confessa ter tido atração e fantasias sexuais com outro homem, que também estava na festa. Os dois começam a discutir e Bill passa a se perguntar o porquê disto estar acontecendo com ele, então ele vai procurar seu amigo Nick Nightingale, que irá lhe mostrar um mundo de fantasias e jogos sexuais.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Drama",
+      "Thriller",
+      "Mistério"
+    ],
+    "duracao_min": 159,
+    "diretor": "Stanley Kubrick",
+    "diretor_transliterado": false,
+    "ano": 1999,
+    "data_estreia": "1999-07-16",
+    "fonte": "tmdb",
+    "tmdb_id": 345,
+    "tmdb_fetched_at": "2026-11-24T04:52:29+00:00",
+    "poster_path": "/pmU8WQ2fOdxLuYaNe1kHE2L8SlI.jpg",
+    "poster_largura": 800,
+    "poster_altura": 1200,
+    "backdrop_paths": [
+      "/aC6wW62V6b0csr5iUnbOjYAqfhg.jpg",
+      "/cAZ87S5bONxKMMAlPxK8LZvdOcm.jpg",
+      "/i8AqvGMRnWDwvBao6ATcXIvMlbc.jpg",
+      "/gAkbd1mRgK6OvteyX9BwolFoczW.jpg",
+      "/gCCaVhcsNh8Ni4ne0k6nNcr5PHZ.jpg",
+      "/r86LEaT1DSvuy9ngdCyXeRRWg68.jpg",
+      "/9BCKtndgyhcFk4omuLWqZ2P4fKu.jpg",
+      "/fn6KYqHGfqDtgUppOShnvBDQj5s.jpg",
+      "/nIytsYeL1wvUYz13fMH83qBvkI2.jpg",
+      "/d0A76lLOqu1qJPBqQaWGvTk6zxk.jpg"
+    ],
+    "backdrop_path": "/aC6wW62V6b0csr5iUnbOjYAqfhg.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160,
+    "poster_sem_texto_path": "/18wsbKjWJSWdFuidP49L3njQPuL.jpg",
+    "poster_sem_texto_largura": 2000,
+    "poster_sem_texto_altura": 3000,
+    "galeria_stills": [
+      {
+        "still_path": "/aC6wW62V6b0csr5iUnbOjYAqfhg.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/AmYxFCiZRhEzB091pF93XYdAE6.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/pNlRpt8Ts8D13cONG6voSu1jAyl.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/1IMuVheTIChtdE977iMdfOaAv4Q.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/62HTXxAx9NLzOdfrPOzWDTdLzLS.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/5btOj6T6UvjlvTpZ9uP7mRrEBS9.jpg",
+        "still_largura": 1828,
+        "still_altura": 1028
+      },
+      {
+        "still_path": "/8bzCH2lKoegNR6v8RNXgFncfpeU.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/cpOML3PFPgupGoZIIIjZuSbLBJh.jpg",
+        "still_largura": 2894,
+        "still_altura": 1627
+      },
+      {
+        "still_path": "/gRoHRfz87Hc3I62XtycJbPf0oho.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/n35CFQVTY0X1Wyz3dzChGr5TXGx.jpg",
+        "still_largura": 1536,
+        "still_altura": 864
+      },
+      {
+        "still_path": "/rSa6MwZ17FMQZkk6VERVspcDsNN.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/tw1USASUI6oaSYNQqgB2qsRHsB9.jpg",
+        "still_largura": 1280,
+        "still_altura": 720
+      }
+    ],
+    "ano_fonte": "letterboxd",
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "eyes-wide-shut",
+      "titulo_letterboxd": "Eyes Wide Shut",
+      "ano_letterboxd": 1999,
+      "tmdb_id_letterboxd": 345,
+      "tmdb_id_escolhido": 345,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "original_title",
+      "titulo_tmdb_correspondente": "Eyes Wide Shut",
+      "ano_tmdb": 1999,
+      "ano_divergente": false
+    },
+    "paises": [
+      "GB",
+      "US"
+    ],
+    "logo": null,
+    "titulo_difere_do_logo": false
+  },
+  "distribuicao": {
+    "n_notas_total": 1544780,
+    "por_nivel": {
+      "0.5": 6238,
+      "1.0": 14788,
+      "1.5": 9824,
+      "2.0": 46184,
+      "2.5": 46115,
+      "3.0": 168792,
+      "3.5": 210303,
+      "4.0": 469874,
+      "4.5": 252717,
+      "5.0": 319945
+    },
+    "por_bucket": {
+      "negativas": 5,
+      "medianas": 14,
+      "positivas": 81
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "eyes-wide-shut",
+    "coletado_em": "2026-09-18T05:35:18.672123+00:00",
+    "versao_coletor": "1.9.6",
+    "ordenacao_usada": "by/added",
+    "histograma_bruto": {
+      "0.5": 6238,
+      "1.0": 14788,
+      "1.5": 9824,
+      "2.0": 46184,
+      "2.5": 46115,
+      "3.0": 168792,
+      "3.5": 210303,
+      "4.0": 469874,
+      "4.5": 252717,
+      "5.0": 319945
+    },
+    "orcamento_paginas_por_nivel": {
+      "0.5": 1,
+      "1.0": 3,
+      "1.5": 2,
+      "2.0": 10,
+      "2.5": 6,
+      "3.0": 10,
+      "3.5": 3,
+      "4.0": 6,
+      "4.5": 3,
+      "5.0": 4
+    },
+    "paginas_gastas_por_nivel": {
+      "0.5": 1,
+      "1.0": 3,
+      "1.5": 2,
+      "2.0": 10,
+      "2.5": 6,
+      "3.0": 14,
+      "3.5": 3,
+      "4.0": 6,
+      "4.5": 4,
+      "5.0": 4
+    },
+    "paradas_por_limite": [
+      "0.5",
+      "1.0",
+      "1.5",
+      "2.0",
+      "2.5",
+      "3.0",
+      "3.5",
+      "4.0",
+      "4.5",
+      "5.0"
+    ],
+    "contagem_bruta_por_nivel": {
+      "0.5": 12,
+      "1.0": 36,
+      "1.5": 24,
+      "2.0": 120,
+      "2.5": 71,
+      "3.0": 168,
+      "3.5": 36,
+      "4.0": 72,
+      "4.5": 48,
+      "5.0": 48
+    },
+    "contagem_estimada_valida_por_nivel": {
+      "0.5": 4,
+      "1.0": 6,
+      "1.5": 7,
+      "2.0": 33,
+      "2.5": 9,
+      "3.0": 42,
+      "3.5": 10,
+      "4.0": 17,
+      "4.5": 9,
+      "5.0": 14
+    },
+    "motivo_parada_por_nivel": {
+      "0.5": "orcamento_esgotado",
+      "1.0": "orcamento_esgotado",
+      "1.5": "orcamento_esgotado",
+      "2.0": "orcamento_esgotado",
+      "2.5": "orcamento_esgotado",
+      "3.0": "orcamento_esgotado",
+      "3.5": "orcamento_esgotado",
+      "4.0": "orcamento_esgotado",
+      "4.5": "orcamento_esgotado",
+      "5.0": "orcamento_esgotado"
+    },
+    "paginas_base_por_nivel": {
+      "0.5": 1,
+      "1.0": 3,
+      "1.5": 2,
+      "2.0": 10,
+      "2.5": 6,
+      "3.0": 10,
+      "3.5": 3,
+      "4.0": 6,
+      "4.5": 3,
+      "5.0": 4
+    },
+    "paginas_extensao_por_nivel": {
+      "0.5": 0,
+      "1.0": 0,
+      "1.5": 0,
+      "2.0": 0,
+      "2.5": 0,
+      "3.0": 4,
+      "3.5": 0,
+      "4.0": 0,
+      "4.5": 1,
+      "5.0": 0
+    },
+    "extensao_por_bucket": {
+      "negativas": {
+        "paginas_base": 16,
+        "paginas_extensao": 0,
+        "extras_por_nivel": {},
+        "motivo_parada": "meta_atingida",
+        "n_validas_pos_base": 50,
+        "n_validas_pos_extensao": 50,
+        "meta": 50
+      },
+      "medianas": {
+        "paginas_base": 16,
+        "paginas_extensao": 4,
+        "extras_por_nivel": {
+          "3.0": 4
+        },
+        "motivo_parada": "meta_atingida",
+        "n_validas_pos_base": 35,
+        "n_validas_pos_extensao": 51,
+        "meta": 50
+      },
+      "positivas": {
+        "paginas_base": 16,
+        "paginas_extensao": 1,
+        "extras_por_nivel": {
+          "4.5": 1
+        },
+        "motivo_parada": "meta_atingida",
+        "n_validas_pos_base": 47,
+        "n_validas_pos_extensao": 50,
+        "meta": 50
+      }
+    },
+    "profundidade_sondagem": {
+      "nivel_sondado": 4.0,
+      "profundidade": 256,
+      "exata": false,
+      "requisicoes": 4,
+      "motivo": "teto_plataforma"
+    },
+    "profundidade_estimada_por_nivel": {
+      "0.5": 3,
+      "1.0": 8,
+      "1.5": 5,
+      "2.0": 25,
+      "2.5": 25,
+      "3.0": 92,
+      "3.5": 115,
+      "4.0": 256,
+      "4.5": 138,
+      "5.0": 174
+    },
+    "janela_temporal": {
+      "total": {
+        "n": 635,
+        "min": "2012-02-01",
+        "max": "2026-09-18",
+        "p5": "2026-09-11",
+        "p50": "2026-09-16",
+        "p95": "2026-09-18"
+      },
+      "por_bucket": {
+        "negativas": {
+          "n": 192,
+          "min": "2012-02-01",
+          "max": "2026-09-18",
+          "p5": "2026-09-12",
+          "p50": "2026-09-15",
+          "p95": "2026-09-17"
+        },
+        "medianas": {
+          "n": 239,
+          "min": "2016-05-08",
+          "max": "2026-09-18",
+          "p5": "2026-09-11",
+          "p50": "2026-09-16",
+          "p95": "2026-09-17"
+        },
+        "positivas": {
+          "n": 204,
+          "min": "2026-08-23",
+          "max": "2026-09-18",
+          "p5": "2026-09-10",
+          "p50": "2026-09-17",
+          "p95": "2026-09-18"
+        }
+      }
+    },
+    "dias_por_100_paginas": {
+      "n_paginas": 19,
+      "pagina_min": 1,
+      "pagina_max": 128,
+      "dias": 8,
+      "dias_por_100_paginas": 6.299212598425197,
+      "paginas_para_1_ano": 5794
+    },
+    "dias_por_100_paginas_por_nivel": {
+      "1.0": {
+        "n_paginas": 3,
+        "pagina_min": 1,
+        "pagina_max": 3,
+        "dias": 2,
+        "dias_por_100_paginas": 100.0,
+        "paginas_para_1_ano": 365
+      },
+      "1.5": {
+        "n_paginas": 2,
+        "pagina_min": 1,
+        "pagina_max": 2,
+        "dias": 3,
+        "dias_por_100_paginas": 300.0,
+        "paginas_para_1_ano": 122
+      },
+      "2.0": {
+        "n_paginas": 10,
+        "pagina_min": 1,
+        "pagina_max": 12,
+        "dias": 5,
+        "dias_por_100_paginas": 45.45454545454545,
+        "paginas_para_1_ano": 803
+      },
+      "2.5": {
+        "n_paginas": 6,
+        "pagina_min": 1,
+        "pagina_max": 12,
+        "dias": 5,
+        "dias_por_100_paginas": 45.45454545454545,
+        "paginas_para_1_ano": 803
+      },
+      "3.0": {
+        "n_paginas": 14,
+        "pagina_min": 1,
+        "pagina_max": 46,
+        "dias": 6,
+        "dias_por_100_paginas": 13.333333333333334,
+        "paginas_para_1_ano": 2738
+      },
+      "3.5": {
+        "n_paginas": 3,
+        "pagina_min": 1,
+        "pagina_max": 29,
+        "dias": 4,
+        "dias_por_100_paginas": 14.285714285714286,
+        "paginas_para_1_ano": 2555
+      },
+      "4.0": {
+        "n_paginas": 6,
+        "pagina_min": 1,
+        "pagina_max": 128,
+        "dias": 8,
+        "dias_por_100_paginas": 6.299212598425197,
+        "paginas_para_1_ano": 5794
+      },
+      "4.5": {
+        "n_paginas": 4,
+        "pagina_min": 1,
+        "pagina_max": 34,
+        "dias": 4,
+        "dias_por_100_paginas": 12.121212121212121,
+        "paginas_para_1_ano": 3011
+      },
+      "5.0": {
+        "n_paginas": 4,
+        "pagina_min": 1,
+        "pagina_max": 44,
+        "dias": 4,
+        "dias_por_100_paginas": 9.30232558139535,
+        "paginas_para_1_ano": 3924
+      }
+    },
+    "ano_lancamento": 1999,
+    "ano_fonte": "letterboxd",
+    "identidade_letterboxd": {
+      "slug": "eyes-wide-shut",
+      "titulo": "Eyes Wide Shut",
+      "ano": 1999,
+      "tmdb_id_letterboxd": 345,
+      "fonte": "pagina_letterboxd"
+    }
+  },
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "0.5": 3,
+        "1.0": 8,
+        "1.5": 5,
+        "2.0": 24
+      },
+      "composicao_atingida": {
+        "0.5": 3,
+        "1.0": 6,
+        "1.5": 5,
+        "2.0": 26
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 2,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 12,
+        "p5": 1,
+        "p50": 3,
+        "p95": 12,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2012-02-01",
+        "max": "2026-09-18",
+        "p5": "2026-09-12",
+        "p50": "2026-09-15",
+        "p95": "2026-09-17"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 3,
+          "n_alvo": 3,
+          "n_brutas": 12,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 8,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 8,
+            "excedente_cota": 1,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 6,
+          "n_alvo": 8,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 30,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 30,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 5,
+          "n_alvo": 5,
+          "n_brutas": 24,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 17,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 17,
+            "excedente_cota": 2,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 26,
+          "n_alvo": 24,
+          "n_brutas": 120,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 84,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 1,
+          "motivos_descarte": {
+            "truncada_sem_texto": 1,
+            "spoiler": 2,
+            "abaixo_min_chars": 84,
+            "excedente_cota": 7,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Ritmo lento e duração excessiva",
+          "mencoes_aproximadas": 20,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews deste grupo reclamam que o filme se arrasta, com longos trechos que parecem durar mais do que deveriam, tornando a experiência entediante.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias reviews deste grupo reclamam que o filme se arrasta, com longos trechos que parecem durar mais do que deveriam, tornando a experiência entediante."
+        },
+        {
+          "tema": "Roteiro confuso e falta de profundidade",
+          "mencoes_aproximadas": 15,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Este grupo destaca que o roteiro parece perdido, com subtramas que não se encaixam e um desenvolvimento que não se sustenta, deixando a narrativa sem sentido.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Diálogos fracos e falta de envolvimento",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews criticam o diálogo, que soa artificial e sem propósito, fazendo com que os personagens sejam difíceis de se importar.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitas reviews criticam o diálogo, que soa artificial e sem propósito, fazendo com que os personagens sejam difíceis de se importar."
+        },
+        {
+          "tema": "Falta de significado e mensagem ambígua",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Este grupo afirma que a mensagem do filme não é clara e que o que parece um comentário sobre poder e elite não acaba se concretizando, deixando a obra sem impacto.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Atuações criticadas",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews apontam que as atuações de Tom Cruise e Nicole Kidman são fracas, com Tom Cruise sendo criticado por sua atuação pouco convincente.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews apontam que as atuações de Tom Cruise e Nicole Kidman são fracas, com Tom Cruise sendo criticado por sua atuação pouco convincente."
+        },
+        {
+          "tema": "Excesso de nudez e sexualidade",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Este grupo menciona que a presença de nudez e a abordagem da sexualidade são desconfortáveis e não contribuem para a trama.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews negativas deste grupo criticam principalmente o ritmo lento, o roteiro confuso e a falta de envolvimento, com muitos espectadores desapontados com a duração e a mensagem ambígua.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 5
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "2.5": 9,
+        "3.0": 31
+      },
+      "composicao_atingida": {
+        "2.5": 9,
+        "3.0": 31
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 0,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 12,
+        "p5": 2,
+        "p50": 7,
+        "p95": 12,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2026-09-12",
+        "max": "2026-09-17",
+        "p5": "2026-09-15",
+        "p50": "2026-09-16",
+        "p95": "2026-09-17"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 9,
+          "n_alvo": 9,
+          "n_brutas": 71,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 6,
+          "n_descartadas_curtas": 56,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 6,
+            "abaixo_min_chars": 56,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 31,
+          "n_alvo": 31,
+          "n_brutas": 168,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 5,
+          "n_descartadas_curtas": 117,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 4,
+          "motivos_descarte": {
+            "truncada_sem_texto": 4,
+            "spoiler": 5,
+            "abaixo_min_chars": 117,
+            "excedente_cota": 10,
+            "duplicata": 0,
+            "outros": 0,
+            "recusada_conteudo": 1
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Ritmo lento e duração excessiva",
+          "mencoes_aproximadas": 16,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews medianas reclamam que o filme é arrastado e que a duração de mais de duas horas é um problema, com pausas longas e diálogos lentos que prejudicam o envolvimento.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias reviews medianas reclamam que o filme é arrastado e que a duração de mais de duas horas é um problema, com pausas longas e diálogos lentos que prejudicam o envolvimento."
+        },
+        {
+          "tema": "Fotografia e estilo visual impressionantes",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Este grupo destaca que a fotografia e o estilo visual de Kubrick são visualmente deslumbrantes, com imagens em tons de azul e um tratamento da luz que cria uma atmosfera única.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Atuações e desempenho dos protagonistas",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews medianas elogiam as atuações de Tom Cruise e Nicole Kidman, considerando-as competentes, embora outras sintam que as cenas se arrastam e a química entre eles não é suficiente.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews medianas elogiam as atuações de Tom Cruise e Nicole Kidman, considerando-as competentes, embora outras sintam que as cenas se arrastam e a química entre eles não é suficiente."
+        },
+        {
+          "tema": "Roteiro confuso e mensagem ambígua",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Este grupo aponta que o roteiro é confuso e que a mensagem não fica clara, com um desenvolvimento que parece deslocado e que deixa perguntas sem respostas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Este grupo aponta que o roteiro é confuso e que a mensagem não fica clara, com um desenvolvimento que parece deslocado e que deixa muitas perguntas sem respostas."
+        },
+        {
+          "tema": "Sexualidade e representação de gênero",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews medianas abordam como o filme trata a sexualidade e a representação de gênero, criticando a visão masculina e a falta de profundidade na construção das personagens femininas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews medianas abordam como o filme trata a sexualidade e a representação de gênero, criticando a visão masculina e a falta de profundidade na construção das personagens femininas."
+        },
+        {
+          "tema": "Trilha sonora e música",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A trilha sonora e a música são mencionadas de forma variável, com comentários positivos sobre o uso da música em momentos tensos, enquanto outros consideram a trilha sonora estranha e desconfortável.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A trilha sonora e a música são mencionadas de forma variável, com alguns comentários positivos sobre o uso da música em momentos tensos, enquanto outros consideram a trilha sonora estranha e desconfortável."
+        }
+      ],
+      "observacao_geral": "As reviews medianas apontam que o filme é visualmente impressionante, mas possui um ritmo lento e um roteiro confuso que deixa muitas questões sem respostas. Este grupo destaca tanto as qualidades do trabalho de Kubrick quanto os problemas de execução e de envolvimento.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 14
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "3.5": 7,
+        "4.0": 15,
+        "4.5": 8,
+        "5.0": 10
+      },
+      "composicao_atingida": {
+        "3.5": 7,
+        "4.0": 15,
+        "4.5": 8,
+        "5.0": 10
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 0,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 128,
+        "p5": 1,
+        "p50": 3,
+        "p95": 128,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2026-08-23",
+        "max": "2026-09-18",
+        "p5": "2026-09-10",
+        "p50": "2026-09-17",
+        "p95": "2026-09-18"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 7,
+          "n_alvo": 7,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 26,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 26,
+            "excedente_cota": 2,
+            "duplicata": 0,
+            "outros": 0,
+            "recusada_conteudo": 1
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 15,
+          "n_alvo": 15,
+          "n_brutas": 72,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 3,
+          "n_descartadas_curtas": 52,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 3,
+            "abaixo_min_chars": 52,
+            "excedente_cota": 2,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 8,
+          "n_alvo": 8,
+          "n_brutas": 48,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 4,
+          "n_descartadas_curtas": 34,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 1,
+          "motivos_descarte": {
+            "truncada_sem_texto": 1,
+            "spoiler": 4,
+            "abaixo_min_chars": 34,
+            "excedente_cota": 1,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 10,
+          "n_alvo": 10,
+          "n_brutas": 48,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 4,
+          "n_descartadas_curtas": 30,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 4,
+            "abaixo_min_chars": 30,
+            "excedente_cota": 4,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Ritmo e duração",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews positivas mencionam que o ritmo inicial é lento, mas o filme ganha força conforme a trama se desenvolve, tornando-se mais envolvente em seus momentos mais tensos e misteriosos.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias reviews positivas mencionam que o ritmo inicial é lento, mas o filme ganha força conforme a trama se desenvolve, tornando-se mais envolvente em seus momentos mais tensos e misteriosos."
+        },
+        {
+          "tema": "Atuações de Nicole Kidman e Tom Cruise",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As atuações de Nicole Kidman e Tom Cruise são elogiadas por sua intensidade e profundidade, com destaque para a capacidade de Kidman de transmitir complexidade emocional e Cruise em sua dualidade de médico e personagem deslocado.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "As atuações de Nicole Kidman e Tom Cruise são frequentemente elogiadas por sua intensidade e profundidade, com destaque para a capacidade de Kidman de transmitir complexidade emocional e Cruise em sua dualidade de médico e personagem deslocado."
+        },
+        {
+          "tema": "Fotografia e atmosfera",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A fotografia e a atmosfera criada pelo filme são descritas como hipnóticas e perturbadoras, com destaque para o uso de luz, cor e sombra que contribuem para um ambiente de tensão constante.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Nudidade e erotismo",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A presença de nudidade e o tratamento do erotismo no filme geram reações mistas, sendo vista por espectadores como excessiva e desagradável, enquanto outros enxergam sua função narrativa e simbólica.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A presença de nudidade e o tratamento do erotismo no filme geram reações mistas, sendo vista por alguns como excessiva e desagradável, enquanto outros enxergam sua função narrativa e simbólica."
+        },
+        {
+          "tema": "Roteiro e interpretação de desejos",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Espectadores analisam o roteiro como uma reflexão sobre desejos, identidade e poder, com destaque para a forma como o filme explora a complexidade dos desejos humanos e suas consequências.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitos espectadores analisam o roteiro como uma reflexão sobre desejos, identidade e poder, com destaque para a forma como o filme explora a complexidade dos desejos humanos e suas consequências."
+        },
+        {
+          "tema": "Trilha sonora e piano",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A trilha sonora, especialmente o uso do piano, é citada como um elemento essencial que intensifica o clima de suspense e desconforto ao longo do filme.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A trilha sonora, especialmente o uso do piano, é frequentemente citada como um elemento essencial que intensifica o clima de suspense e desconforto ao longo do filme."
+        }
+      ],
+      "observacao_geral": "As reviews positivas destacam a atmosfera de tensão, a fotografia marcante e as atuações de Nicole Kidman e Tom Cruise como pontos fortes, além de reconhecerem a complexidade do roteiro e o papel do erotismo na narrativa. Apesar de alguns críticos mencionarem o ritmo lento e a nudez como pontos de discussão, a maioria ainda considera o filme uma obra-prima do cinema.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 81
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 40,
+      "limiar_pp": 22.83
+    },
+    "margem_lift_pp": 22.83,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 20,
+            "de_n": 40,
+            "freq_pct": 50.0,
+            "lift_pp": 5.0,
+            "acima_da_margem": false,
+            "tema": "Ritmo lento e duração excessiva",
+            "exemplo_parafraseado": "Reviews deste grupo reclamam que o filme se arrasta, com longos trechos que parecem durar mais do que deveriam, tornando a experiência entediante.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 18,
+            "de_n": 40,
+            "freq_pct": 45.0,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": "Ritmo lento e duração excessiva",
+            "exemplo_parafraseado": "Reviews medianas reclamam que o filme é arrastado e que a duração de mais de duas horas é um problema, com pausas longas e diálogos lentos que prejudicam o envolvimento.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 13,
+            "de_n": 40,
+            "freq_pct": 32.5,
+            "lift_pp": -17.5,
+            "acima_da_margem": false,
+            "tema": "Ritmo e duração",
+            "exemplo_parafraseado": "Reviews positivas mencionam que o ritmo inicial é lento, mas o filme ganha força conforme a trama se desenvolve, tornando-se mais envolvente em seus momentos mais tensos e misteriosos.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 14,
+            "de_n": 40,
+            "freq_pct": 35.0,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": "Atuações criticadas",
+            "exemplo_parafraseado": "Reviews apontam que as atuações de Tom Cruise e Nicole Kidman são fracas, com Tom Cruise sendo criticado por sua atuação pouco convincente.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 12,
+            "de_n": 40,
+            "freq_pct": 30.0,
+            "lift_pp": -15.0,
+            "acima_da_margem": false,
+            "tema": "Atuações e desempenho dos protagonistas",
+            "exemplo_parafraseado": "Reviews medianas elogiam as atuações de Tom Cruise e Nicole Kidman, considerando-as competentes, embora outras sintam que as cenas se arrastam e a química entre eles não é suficiente.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 18,
+            "de_n": 40,
+            "freq_pct": 45.0,
+            "lift_pp": 10.0,
+            "acima_da_margem": false,
+            "tema": "Atuações de Nicole Kidman e Tom Cruise",
+            "exemplo_parafraseado": "As atuações de Nicole Kidman e Tom Cruise são elogiadas por sua intensidade e profundidade, com destaque para a capacidade de Kidman de transmitir complexidade emocional e Cruise em sua dualidade de médico e personagem deslocado.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 9,
+            "de_n": 40,
+            "freq_pct": 22.5,
+            "lift_pp": -15.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 9,
+            "de_n": 40,
+            "freq_pct": 22.5,
+            "lift_pp": -15.0,
+            "acima_da_margem": false,
+            "tema": "Fotografia e estilo visual impressionantes",
+            "exemplo_parafraseado": "Este grupo destaca que a fotografia e o estilo visual de Kubrick são visualmente deslumbrantes, com imagens em tons de azul e um tratamento da luz que cria uma atmosfera única.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 15,
+            "de_n": 40,
+            "freq_pct": 37.5,
+            "lift_pp": 15.0,
+            "acima_da_margem": false,
+            "tema": "Fotografia e atmosfera",
+            "exemplo_parafraseado": "A fotografia e a atmosfera criada pelo filme são descritas como hipnóticas e perturbadoras, com destaque para o uso de luz, cor e sombra que contribuem para um ambiente de tensão constante.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 30,
+            "de_n": 40,
+            "freq_pct": 75.0,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": "Roteiro confuso e falta de profundidade",
+            "exemplo_parafraseado": "Este grupo destaca que o roteiro parece perdido, com subtramas que não se encaixam e um desenvolvimento que não se sustenta, deixando a narrativa sem sentido.",
+            "temas_no_mesmo_eixo": [
+              "Diálogos fracos e falta de envolvimento"
+            ]
+          },
+          "medianas": {
+            "mencoes": 33,
+            "de_n": 40,
+            "freq_pct": 82.5,
+            "lift_pp": 7.5,
+            "acima_da_margem": false,
+            "tema": "Roteiro confuso e mensagem ambígua",
+            "exemplo_parafraseado": "Este grupo aponta que o roteiro é confuso e que a mensagem não fica clara, com um desenvolvimento que parece deslocado e que deixa perguntas sem respostas.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 27,
+            "de_n": 40,
+            "freq_pct": 67.5,
+            "lift_pp": -15.0,
+            "acima_da_margem": false,
+            "tema": "Roteiro e interpretação de desejos",
+            "exemplo_parafraseado": "Espectadores analisam o roteiro como uma reflexão sobre desejos, identidade e poder, com destaque para a forma como o filme explora a complexidade dos desejos humanos e suas consequências.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 6,
+            "de_n": 40,
+            "freq_pct": 15.0,
+            "lift_pp": -15.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 3,
+            "de_n": 40,
+            "freq_pct": 7.5,
+            "lift_pp": -22.5,
+            "acima_da_margem": false,
+            "tema": "Trilha sonora e música",
+            "exemplo_parafraseado": "A trilha sonora e a música são mencionadas de forma variável, com comentários positivos sobre o uso da música em momentos tensos, enquanto outros consideram a trilha sonora estranha e desconfortável.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 12,
+            "de_n": 40,
+            "freq_pct": 30.0,
+            "lift_pp": 15.0,
+            "acima_da_margem": false,
+            "tema": "Trilha sonora e piano",
+            "exemplo_parafraseado": "A trilha sonora, especialmente o uso do piano, é citada como um elemento essencial que intensifica o clima de suspense e desconforto ao longo do filme.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 13,
+            "de_n": 40,
+            "freq_pct": 32.5,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 13,
+            "de_n": 40,
+            "freq_pct": 32.5,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 18,
+            "de_n": 40,
+            "freq_pct": 45.0,
+            "lift_pp": 12.5,
+            "acima_da_margem": false,
+            "tema": "Nudidade e erotismo",
+            "exemplo_parafraseado": "A presença de nudidade e o tratamento do erotismo no filme geram reações mistas, sendo vista por espectadores como excessiva e desagradável, enquanto outros enxergam sua função narrativa e simbólica.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 15,
+            "de_n": 40,
+            "freq_pct": 37.5,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 11,
+            "de_n": 40,
+            "freq_pct": 27.5,
+            "lift_pp": -17.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 18,
+            "de_n": 40,
+            "freq_pct": 45.0,
+            "lift_pp": 7.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 10,
+            "de_n": 40,
+            "freq_pct": 25.0,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 12,
+            "de_n": 40,
+            "freq_pct": 30.0,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 11,
+            "de_n": 40,
+            "freq_pct": 27.5,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 17,
+            "de_n": 40,
+            "freq_pct": 42.5,
+            "lift_pp": 17.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 10,
+            "de_n": 40,
+            "freq_pct": 25.0,
+            "lift_pp": -17.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 8,
+            "de_n": 40,
+            "freq_pct": 20.0,
+            "lift_pp": -22.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 14,
+            "de_n": 40,
+            "freq_pct": 35.0,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": "Falta de significado e mensagem ambígua",
+            "exemplo_parafraseado": "Este grupo afirma que a mensagem do filme não é clara e que o que parece um comentário sobre poder e elite não acaba se concretizando, deixando a obra sem impacto.",
+            "temas_no_mesmo_eixo": [
+              "Excesso de nudez e sexualidade"
+            ]
+          },
+          "medianas": {
+            "mencoes": 11,
+            "de_n": 40,
+            "freq_pct": 27.5,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": "Sexualidade e representação de gênero",
+            "exemplo_parafraseado": "Reviews medianas abordam como o filme trata a sexualidade e a representação de gênero, criticando a visão masculina e a falta de profundidade na construção das personagens femininas.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 16,
+            "de_n": 40,
+            "freq_pct": 40.0,
+            "lift_pp": 5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      }
+    ],
+    "contraste": "valorativo",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "resultado/votacao-3/consenso_verificado.jsonl",
+      "classificacao": "existente"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "aceita um começo vagaroso que ganha força em momentos tensos e misteriosos",
+        "tema_origem": "POS-A",
+        "bucket_origem": "positivas",
+        "tema_texto": "Ritmo e duração",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "aprecia atuações intensas e profundas, com complexidade emocional e dualidade do protagonista",
+        "tema_origem": "POS-B",
+        "bucket_origem": "positivas",
+        "tema_texto": "Atuações de Nicole Kidman e Tom Cruise",
+        "rotulo_forca": "alguns"
+      },
+      {
+        "texto": "busca fotografia hipnótica e atmosfera perturbadora de tensão constante",
+        "tema_origem": "POS-C",
+        "bucket_origem": "positivas",
+        "tema_texto": "Fotografia e atmosfera",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "se incomoda com trechos arrastados que tornam a experiência entediante",
+        "tema_origem": "NEG-A",
+        "bucket_origem": "negativas",
+        "tema_texto": "Ritmo lento e duração excessiva",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "se frustra com roteiro perdido, subtramas desconexas e narrativa sem sentido",
+        "tema_origem": "NEG-B",
+        "bucket_origem": "negativas",
+        "tema_texto": "Roteiro confuso e falta de profundidade",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "se irrita com diálogos artificiais e personagens difíceis de se importar",
+        "tema_origem": "NEG-C",
+        "bucket_origem": "negativas",
+        "tema_texto": "Diálogos fracos e falta de envolvimento",
+        "rotulo_forca": "alguns"
+      },
+      {
+        "texto": "evita atuações fracas e pouco convincentes do par protagonista",
+        "tema_origem": "NEG-E",
+        "bucket_origem": "negativas",
+        "tema_texto": "Atuações criticadas",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 81,
+        "peso_texto": "~81% das notas",
+        "nota_de_amostra": null
+      },
+      "talvez_evite": {
+        "peso_pct": 5,
+        "peso_texto": "~5% das notas",
+        "nota_de_amostra": null
+      }
+    },
+    "peso_meio": null,
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C",
+        "NEG-E"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [],
+      "talvez_evite": []
+    },
+    "descartadas": [],
+    "sem_condicao_publicavel": [],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": null,
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 3,
+    "indice_escolhido": 0,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 7,
+        "n_flags": 0,
+        "flags": [],
+        "n_temas_cobertos": 7,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 7
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 7,
+        "n_flags": 1,
+        "flags": [
+          "comprimento"
+        ],
+        "n_temas_cobertos": 7,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 7
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 7,
+        "n_flags": 0,
+        "flags": [],
+        "n_temas_cobertos": 7,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 7
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 12231,
+      "completion_tokens": 875,
+      "cache_hit_tokens": 11545,
+      "cache_miss_tokens": 686
+    },
+    "latencia_s": 12.99,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

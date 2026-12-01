@@ -316,6 +316,11 @@ def test_a_regra_reproduz_as_oito_da_lista_e_so_retem_as_tres_medidas():
     Mesmo diagnóstico dos anteriores, MEDIDO nos 2: o tema foi PEDIDO em
     `temas_pedidos`, a R13 o retém, e NENHUMA condição publicada tem esse
     `tema_origem` (casablanca publica POS-A/NEG-A; seven-samurai, POS-A/NEG-B).
+    Igualdade exata: a regra não mudou uma linha, o catálogo mudou.
+
+    [2026-11-30, publicação do C22] +1 (`full-metal-jacket`/NEG-F, o tema "Expectativa vs. realidade"). Mesmo
+    diagnóstico, MEDIDO: o tema foi PEDIDO em `temas_pedidos`, a R13 o retém (eixo `expectativa`) e NENHUMA condição
+    publicada do filme tem `tema_origem` NEG-F (`publicar_condicoes.aplicar_retiradas` retirou 1 condição).
     Igualdade exata: a regra não mudou uma linha, o catálogo mudou."""
     if not (RAIZ / "resultado" / "votacao-3" / "consenso.jsonl").exists():
         pytest.skip("catálogo ausente neste checkout")
@@ -337,6 +342,8 @@ def test_a_regra_reproduz_as_oito_da_lista_e_so_retem_as_tres_medidas():
         # a regeneração R2 de 26/11 (ver o docstring)
         ("casablanca", "NEG-B"),
         ("seven-samurai", "NEG-E"),
+        # a publicação do C22 (síntese local, 2026-11-30; ver o docstring)
+        ("full-metal-jacket", "NEG-F"),
     }
 
 

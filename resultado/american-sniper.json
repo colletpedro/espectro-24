@@ -1,0 +1,1637 @@
+{
+  "slug": "american-sniper",
+  "data_coleta": "2026-09-18T06:32:56.905504+00:00",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 624569,
+  "reviews_url": "https://letterboxd.com/film/american-sniper/reviews/",
+  "ficha": {
+    "titulo": "Sniper Americano",
+    "sinopse_oficial": "Chris Kyle é um atirador de elite das forças especiais da marinha dos Estados Unidos. Durante a Guerra do Iraque, sua missão é proteger seus companheiros e seu dever faz dele um dos maiores atiradores da história norte-americana. Sua precisão salva inúmeras vidas, mas também o torna um alvo preferencial. Quando Kyle finalmente volta para casa, ele descobre que não tem como deixar a guerra para trás.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Guerra",
+      "Ação"
+    ],
+    "duracao_min": 132,
+    "diretor": "Clint Eastwood",
+    "diretor_transliterado": false,
+    "ano": 2014,
+    "data_estreia": "2014-12-25",
+    "fonte": "tmdb",
+    "tmdb_id": 190859,
+    "tmdb_fetched_at": "2026-11-24T04:50:03+00:00",
+    "poster_path": "/mAXzc2oDTTYcnn6IGHlSXvmXloG.jpg",
+    "poster_largura": 1400,
+    "poster_altura": 2100,
+    "backdrop_paths": [
+      "/rl95VDEP3nsUQmGzE0S1S7y6T0N.jpg",
+      "/nrpivVyJjRQqVDhRTZWVPWqYwQp.jpg",
+      "/h48CBoEpOh4h9ykSfWVxVOQlIs2.jpg",
+      "/dcqI4l0vvGAyLsGGxobNsCVQdNK.jpg",
+      "/p1OUTSc4w7979JaH1mSp4p2FgXQ.jpg",
+      "/smAnf46gZL1jXuP9nZvkM3Uynav.jpg",
+      "/8y8Ey2XssEl8EYCgnaMaV0AQAUJ.jpg",
+      "/kX8MhxjD83ikllgEyMVN0agUHsJ.jpg",
+      "/p4WRCmUTy6i2o31LblJ2f8Bp8VM.jpg",
+      "/mfq6XYwSVDTdZu4qeJ7HYPu7KmA.jpg"
+    ],
+    "backdrop_path": "/rl95VDEP3nsUQmGzE0S1S7y6T0N.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160,
+    "poster_sem_texto_path": "/wvYHTgPv5BiBw2Bl5RFlvRzgKqU.jpg",
+    "poster_sem_texto_largura": 2000,
+    "poster_sem_texto_altura": 3000,
+    "galeria_stills": [
+      {
+        "still_path": "/rl95VDEP3nsUQmGzE0S1S7y6T0N.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/nrpivVyJjRQqVDhRTZWVPWqYwQp.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/dcqI4l0vvGAyLsGGxobNsCVQdNK.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/p1OUTSc4w7979JaH1mSp4p2FgXQ.jpg",
+        "still_largura": 1280,
+        "still_altura": 720
+      },
+      {
+        "still_path": "/1OOp8VKsbv64hStydIxepMxn85d.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/6QUIEg3CJhHP7an10gwAAiKlzk7.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/9MjrNKVMMuZlmHzJkIdgIPdfyUP.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/aVEkkoLLCR7aKZO8gknQegzTUef.jpg",
+        "still_largura": 1600,
+        "still_altura": 900
+      },
+      {
+        "still_path": "/eKyKypA1Lo9bh6kWiBdY7NwZ7ve.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/jnzMSpgArtuKIhmRWhEXaOngtxa.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/tzatSIWeqfGmFVr3ZVwClAchOEo.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/uTqu1vSBjhaB7U94guT2ZYMFMJ5.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      }
+    ],
+    "ano_fonte": "letterboxd",
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "american-sniper",
+      "titulo_letterboxd": "American Sniper",
+      "ano_letterboxd": 2014,
+      "tmdb_id_letterboxd": 190859,
+      "tmdb_id_escolhido": 190859,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "original_title",
+      "titulo_tmdb_correspondente": "American Sniper",
+      "ano_tmdb": 2014,
+      "ano_divergente": false
+    },
+    "paises": [
+      "US"
+    ]
+  },
+  "distribuicao": {
+    "n_notas_total": 624569,
+    "por_nivel": {
+      "0.5": 11159,
+      "1.0": 14147,
+      "1.5": 10997,
+      "2.0": 35952,
+      "2.5": 42791,
+      "3.0": 127719,
+      "3.5": 136158,
+      "4.0": 157593,
+      "4.5": 41212,
+      "5.0": 46841
+    },
+    "por_bucket": {
+      "negativas": 12,
+      "medianas": 27,
+      "positivas": 61
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "american-sniper",
+    "coletado_em": "2026-09-18T06:32:56.905504+00:00",
+    "versao_coletor": "1.9.6",
+    "ordenacao_usada": "by/added",
+    "histograma_bruto": {
+      "0.5": 11159,
+      "1.0": 14147,
+      "1.5": 10997,
+      "2.0": 35952,
+      "2.5": 42791,
+      "3.0": 127719,
+      "3.5": 136158,
+      "4.0": 157593,
+      "4.5": 41212,
+      "5.0": 46841
+    },
+    "orcamento_paginas_por_nivel": {
+      "0.5": 3,
+      "1.0": 3,
+      "1.5": 2,
+      "2.0": 8,
+      "2.5": 6,
+      "3.0": 10,
+      "3.5": 6,
+      "4.0": 6,
+      "4.5": 2,
+      "5.0": 2
+    },
+    "paginas_gastas_por_nivel": {
+      "0.5": 3,
+      "1.0": 3,
+      "1.5": 2,
+      "2.0": 8,
+      "2.5": 6,
+      "3.0": 11,
+      "3.5": 8,
+      "4.0": 7,
+      "4.5": 2,
+      "5.0": 2
+    },
+    "paradas_por_limite": [
+      "0.5",
+      "1.0",
+      "1.5",
+      "2.0",
+      "2.5",
+      "3.0",
+      "3.5",
+      "4.0",
+      "4.5",
+      "5.0"
+    ],
+    "contagem_bruta_por_nivel": {
+      "0.5": 36,
+      "1.0": 36,
+      "1.5": 24,
+      "2.0": 96,
+      "2.5": 72,
+      "3.0": 132,
+      "3.5": 96,
+      "4.0": 84,
+      "4.5": 24,
+      "5.0": 24
+    },
+    "contagem_estimada_valida_por_nivel": {
+      "0.5": 20,
+      "1.0": 15,
+      "1.5": 7,
+      "2.0": 30,
+      "2.5": 21,
+      "3.0": 29,
+      "3.5": 19,
+      "4.0": 21,
+      "4.5": 5,
+      "5.0": 6
+    },
+    "motivo_parada_por_nivel": {
+      "0.5": "orcamento_esgotado",
+      "1.0": "orcamento_esgotado",
+      "1.5": "orcamento_esgotado",
+      "2.0": "orcamento_esgotado",
+      "2.5": "orcamento_esgotado",
+      "3.0": "orcamento_esgotado",
+      "3.5": "orcamento_esgotado",
+      "4.0": "orcamento_esgotado",
+      "4.5": "orcamento_esgotado",
+      "5.0": "orcamento_esgotado"
+    },
+    "paginas_base_por_nivel": {
+      "0.5": 3,
+      "1.0": 3,
+      "1.5": 2,
+      "2.0": 8,
+      "2.5": 6,
+      "3.0": 10,
+      "3.5": 6,
+      "4.0": 6,
+      "4.5": 2,
+      "5.0": 2
+    },
+    "paginas_extensao_por_nivel": {
+      "0.5": 0,
+      "1.0": 0,
+      "1.5": 0,
+      "2.0": 0,
+      "2.5": 0,
+      "3.0": 1,
+      "3.5": 2,
+      "4.0": 1,
+      "4.5": 0,
+      "5.0": 0
+    },
+    "extensao_por_bucket": {
+      "negativas": {
+        "paginas_base": 16,
+        "paginas_extensao": 0,
+        "extras_por_nivel": {},
+        "motivo_parada": "meta_atingida",
+        "n_validas_pos_base": 72,
+        "n_validas_pos_extensao": 72,
+        "meta": 50
+      },
+      "medianas": {
+        "paginas_base": 16,
+        "paginas_extensao": 1,
+        "extras_por_nivel": {
+          "3.0": 1
+        },
+        "motivo_parada": "meta_atingida",
+        "n_validas_pos_base": 47,
+        "n_validas_pos_extensao": 50,
+        "meta": 50
+      },
+      "positivas": {
+        "paginas_base": 16,
+        "paginas_extensao": 3,
+        "extras_por_nivel": {
+          "3.5": 2,
+          "4.0": 1
+        },
+        "motivo_parada": "meta_atingida",
+        "n_validas_pos_base": 44,
+        "n_validas_pos_extensao": 51,
+        "meta": 50
+      }
+    },
+    "profundidade_sondagem": {
+      "nivel_sondado": 4.0,
+      "profundidade": 256,
+      "exata": false,
+      "requisicoes": 4,
+      "motivo": "teto_plataforma"
+    },
+    "profundidade_estimada_por_nivel": {
+      "0.5": 18,
+      "1.0": 23,
+      "1.5": 18,
+      "2.0": 58,
+      "2.5": 70,
+      "3.0": 207,
+      "3.5": 221,
+      "4.0": 256,
+      "4.5": 67,
+      "5.0": 76
+    },
+    "janela_temporal": {
+      "total": {
+        "n": 624,
+        "min": "2014-08-09",
+        "max": "2026-09-18",
+        "p5": "2026-03-29",
+        "p50": "2026-09-09",
+        "p95": "2026-09-16"
+      },
+      "por_bucket": {
+        "negativas": {
+          "n": 192,
+          "min": "2014-08-26",
+          "max": "2026-09-17",
+          "p5": "2026-05-11",
+          "p50": "2026-08-31",
+          "p95": "2026-09-15"
+        },
+        "medianas": {
+          "n": 204,
+          "min": "2014-08-09",
+          "max": "2026-09-18",
+          "p5": "2026-03-17",
+          "p50": "2026-09-07",
+          "p95": "2026-09-16"
+        },
+        "positivas": {
+          "n": 228,
+          "min": "2015-05-30",
+          "max": "2026-09-18",
+          "p5": "2026-03-31",
+          "p50": "2026-09-13",
+          "p95": "2026-09-17"
+        }
+      }
+    },
+    "dias_por_100_paginas": {
+      "n_paginas": 19,
+      "pagina_min": 1,
+      "pagina_max": 128,
+      "dias": 128,
+      "dias_por_100_paginas": 100.78740157480316,
+      "paginas_para_1_ano": 362
+    },
+    "dias_por_100_paginas_por_nivel": {
+      "0.5": {
+        "n_paginas": 3,
+        "pagina_min": 1,
+        "pagina_max": 4,
+        "dias": 18,
+        "dias_por_100_paginas": 600.0,
+        "paginas_para_1_ano": 61
+      },
+      "1.0": {
+        "n_paginas": 3,
+        "pagina_min": 1,
+        "pagina_max": 6,
+        "dias": 27,
+        "dias_por_100_paginas": 540.0,
+        "paginas_para_1_ano": 68
+      },
+      "1.5": {
+        "n_paginas": 2,
+        "pagina_min": 1,
+        "pagina_max": 2,
+        "dias": 7,
+        "dias_por_100_paginas": 700.0,
+        "paginas_para_1_ano": 52
+      },
+      "2.0": {
+        "n_paginas": 8,
+        "pagina_min": 1,
+        "pagina_max": 29,
+        "dias": 125,
+        "dias_por_100_paginas": 446.42857142857144,
+        "paginas_para_1_ano": 82
+      },
+      "2.5": {
+        "n_paginas": 6,
+        "pagina_min": 1,
+        "pagina_max": 35,
+        "dias": 135,
+        "dias_por_100_paginas": 397.05882352941177,
+        "paginas_para_1_ano": 92
+      },
+      "3.0": {
+        "n_paginas": 11,
+        "pagina_min": 1,
+        "pagina_max": 104,
+        "dias": 184,
+        "dias_por_100_paginas": 178.64077669902912,
+        "paginas_para_1_ano": 204
+      },
+      "3.5": {
+        "n_paginas": 8,
+        "pagina_min": 1,
+        "pagina_max": 110,
+        "dias": 169,
+        "dias_por_100_paginas": 155.045871559633,
+        "paginas_para_1_ano": 235
+      },
+      "4.0": {
+        "n_paginas": 7,
+        "pagina_min": 1,
+        "pagina_max": 128,
+        "dias": 130,
+        "dias_por_100_paginas": 102.36220472440945,
+        "paginas_para_1_ano": 357
+      },
+      "4.5": {
+        "n_paginas": 2,
+        "pagina_min": 1,
+        "pagina_max": 2,
+        "dias": 1,
+        "dias_por_100_paginas": 100.0,
+        "paginas_para_1_ano": 365
+      },
+      "5.0": {
+        "n_paginas": 2,
+        "pagina_min": 1,
+        "pagina_max": 2,
+        "dias": 2,
+        "dias_por_100_paginas": 200.0,
+        "paginas_para_1_ano": 182
+      }
+    },
+    "ano_lancamento": 2014,
+    "ano_fonte": "letterboxd",
+    "identidade_letterboxd": {
+      "slug": "american-sniper",
+      "titulo": "American Sniper",
+      "ano": 2014,
+      "tmdb_id_letterboxd": 190859,
+      "fonte": "pagina_letterboxd"
+    }
+  },
+  "origem_paginas": {},
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "0.5": 6,
+        "1.0": 8,
+        "1.5": 6,
+        "2.0": 20
+      },
+      "composicao_atingida": {
+        "0.5": 6,
+        "1.0": 8,
+        "1.5": 6,
+        "2.0": 20
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 0,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 29,
+        "p5": 1,
+        "p50": 2,
+        "p95": 29,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2019-03-22",
+        "max": "2026-09-17",
+        "p5": "2026-05-10",
+        "p50": "2026-08-31",
+        "p95": "2026-09-15"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 6,
+          "n_alvo": 6,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 15,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 15,
+            "excedente_cota": 14,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 8,
+          "n_alvo": 8,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 21,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 21,
+            "excedente_cota": 7,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 6,
+          "n_alvo": 6,
+          "n_brutas": 24,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 17,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 17,
+            "excedente_cota": 1,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 20,
+          "n_alvo": 20,
+          "n_brutas": 96,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 63,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 2,
+          "motivos_descarte": {
+            "truncada_sem_texto": 2,
+            "spoiler": 1,
+            "abaixo_min_chars": 63,
+            "excedente_cota": 10,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Propaganda nacionalista e patriotismo excessivo",
+          "mencoes_aproximadas": 28,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Este grupo destaca que o filme é uma propaganda do patriotismo e da participação dos EUA na Guerra do Iraque, glorificando o militarismo sem questionar a legitimidade da invasão ou os conflitos internos.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Crítica à personagem e à narrativa do protagonista",
+          "mencoes_aproximadas": 22,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As reviews negativas criticam a falta de nuances na construção do personagem, que é apresentado de forma simplista e heroica, sem explorar a complexidade moral ou as consequências de suas ações.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Atuações e direção",
+          "mencoes_aproximadas": 16,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Espectadores comentam que a atuação de Bradley Cooper é boa, mas a direção de Clint Eastwood é considerada ruim, com direção de ação e ritmo considerados lentos e pouco envolventes.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Alguns comentam que a atuação de Bradley Cooper é boa, mas a direção de Clint Eastwood é considerada ruim, com direção de ação e ritmo considerados lentos e pouco envolventes."
+        },
+        {
+          "tema": "Fotografia, efeitos visuais e CGI",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Há críticas ao uso de CGI e aos efeitos visuais, com espectadores achando que os efeitos são ruins e que a fotografia não é tão boa quanto esperado.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Há críticas ao uso de CGI e aos efeitos visuais, com alguns achando que os efeitos são ruins e que a fotografia não é tão boa quanto esperado."
+        },
+        {
+          "tema": "Roteiro e desenvolvimento de personagens",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O roteiro é criticado por ser fraco, sem desenvolvimento de personagens e com uma narrativa que parece ser mais um filme de propaganda do que uma obra séria.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Final abrupto e insatisfatório",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Espectadores reclamam que o desfecho é abrupto e pouco satisfatório, deixando a impressão de que a história não se encerra de forma emocionante.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Alguns espectadores reclamam que o desfecho é abrupto e pouco satisfatório, deixando a impressão de que a história não se encerra de forma emocionante."
+        }
+      ],
+      "observacao_geral": "As reviews negativas apontam que o filme é uma propaganda excessiva e simplista do patriotismo e da guerra, com personagens pouco desenvolvidos e uma narrativa que carece de profundidade e crítica.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 12
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "2.5": 10,
+        "3.0": 30
+      },
+      "composicao_atingida": {
+        "2.5": 11,
+        "3.0": 29
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 1,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 104,
+        "p5": 1,
+        "p50": 4,
+        "p95": 104,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2014-08-09",
+        "max": "2026-09-17",
+        "p5": "2026-03-16",
+        "p50": "2026-09-08",
+        "p95": "2026-09-16"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 11,
+          "n_alvo": 10,
+          "n_brutas": 72,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 3,
+          "n_descartadas_curtas": 48,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 3,
+            "abaixo_min_chars": 48,
+            "excedente_cota": 10,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 29,
+          "n_alvo": 30,
+          "n_brutas": 132,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 100,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 1,
+          "motivos_descarte": {
+            "truncada_sem_texto": 1,
+            "spoiler": 2,
+            "abaixo_min_chars": 100,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Crítica à propaganda e ao patriotismo",
+          "mencoes_aproximadas": 18,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews medianas apontam que o filme parece glorificar a guerra e o patriotismo americano, funcionando como propaganda que alimenta o poder de soft do país. Reviews consideram a abordagem simplista e que o filme não critica as ações militares de forma abrangente.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias reviews medianas apontam que o filme parece glorificar a guerra e o patriotismo americano, funcionando como propaganda que alimenta o poder de soft do país. Algumas consideram a abordagem simplista e que o filme não critica as ações militares de forma abrangente."
+        },
+        {
+          "tema": "Trauma e PTSD",
+          "mencoes_aproximadas": 14,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Este grupo destaca a forma como o filme aborda o trauma pós-combatimento e os efeitos psicológicos no retorno à vida civil. Reviews medianas elogiam a atenção dada a esse aspecto, enquanto outras criticam a falta de profundidade no tema.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Este grupo destaca a forma como o filme aborda o trauma pós-combatimento e os efeitos psicológicos no retorno à vida civil. Algumas reviews medianas elogiam a atenção dada a esse aspecto, enquanto outras criticam a falta de profundidade no tema."
+        },
+        {
+          "tema": "Roteiro e desenvolvimento da história",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews medianas apontam que o roteiro é bom, mas poderia ter mais nuance, especialmente no que diz respeito à guerra e às ações militares. A narrativa também é criticada por ser um tanto repetitiva e não explorar o conflito pessoal do protagonista de forma suficiente.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews medianas apontam que o roteiro é bom, mas poderia ter mais nuance, especialmente no que diz respeito à guerra e às ações militares. A narrativa também é criticada por ser um tanto repetitiva e não explorar o conflito pessoal do protagonista de forma suficiente."
+        },
+        {
+          "tema": "Atuações e direção",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A atuação de Bradley Cooper é mencionada como um dos pontos altos do filme, e a direção de Clint Eastwood também recebe elogios por sua habilidade em retratar a guerra. Porém, espectadores comentam que a abordagem é excessivamente heroica e que o filme soa como propaganda.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A atuação de Bradley Cooper é frequentemente mencionada como um dos pontos altos do filme, e a direção de Clint Eastwood também recebe elogios por sua habilidade em retratar a guerra. Porém, alguns comentam que a abordagem é excessivamente heroica e que o filme soa como propaganda."
+        },
+        {
+          "tema": "Efeitos visuais e trilha sonora",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A qualidade dos efeitos visuais e da trilha sonora é mencionada de forma variável. Reviews medianas destacam a tensão criada pelas cenas de ação, enquanto outras apontam que a trilha sonora poderia ter mais impacto emocional.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A qualidade dos efeitos visuais e da trilha sonora é mencionada de forma variável. Algumas reviews medianas destacam a tensão criada pelas cenas de ação, enquanto outras apontam que a trilha sonora poderia ter mais impacto emocional."
+        },
+        {
+          "tema": "Falta de profundidade e crítica",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Este grupo aponta que o filme é interessante, mas não chega a nada em termos de crítica ao conflito e às ações militares. Reviews medianas consideram que a abordagem é unidimensional e que o filme poderia ter explorado mais as consequências do conflito.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Este grupo aponta que o filme é interessante, mas não chega a nada em termos de crítica ao conflito e às ações militares. Algumas reviews medianas consideram que a abordagem é unidimensional e que o filme poderia ter explorado mais as consequências do conflito."
+        }
+      ],
+      "observacao_geral": "As reviews medianas apontam que o filme é um bom filme de ação e que aborda o trauma pós-combatimento de forma realista, mas criticam a propaganda americana e a falta de crítica ao conflito. Este grupo destaca que a abordagem é simplista e que o roteiro poderia ter mais profundidade.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 27
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "3.5": 14,
+        "4.0": 17,
+        "4.5": 4,
+        "5.0": 5
+      },
+      "composicao_atingida": {
+        "3.5": 14,
+        "4.0": 17,
+        "4.5": 4,
+        "5.0": 5
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 0,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 64,
+        "p5": 1,
+        "p50": 3,
+        "p95": 64,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2017-01-21",
+        "max": "2026-09-17",
+        "p5": "2026-07-27",
+        "p50": "2026-09-13",
+        "p95": "2026-09-17"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 14,
+          "n_alvo": 14,
+          "n_brutas": 96,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 3,
+          "n_descartadas_curtas": 71,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 3,
+          "motivos_descarte": {
+            "truncada_sem_texto": 3,
+            "spoiler": 3,
+            "abaixo_min_chars": 71,
+            "excedente_cota": 5,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 17,
+          "n_alvo": 17,
+          "n_brutas": 84,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 61,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 61,
+            "excedente_cota": 4,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 4,
+          "n_alvo": 4,
+          "n_brutas": 24,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 19,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 19,
+            "excedente_cota": 1,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 5,
+          "n_alvo": 5,
+          "n_brutas": 24,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 18,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 18,
+            "excedente_cota": 1,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Roteiro e narrativa",
+          "mencoes_aproximadas": 15,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As reviews destacam que o roteiro se concentra na psicologia do personagem e nas consequências da guerra, mostrando como o trauma e a responsabilidade militar afetam sua vida pessoal. Espectadores apontam que a história é bem contada e que o filme aborda questões que raramente são discutidas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "As reviews destacam que o roteiro se concentra na psicologia do personagem e nas consequências da guerra, mostrando como o trauma e a responsabilidade militar afetam sua vida pessoal. Alguns apontam que a história é bem contada e que o filme aborda questões que raramente são discutidas."
+        },
+        {
+          "tema": "Atuações e elenco",
+          "mencoes_aproximadas": 14,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A atuação de Bradley Cooper é elogiada, com espectadores considerando que ele retrata de forma convincente o personagem principal. A direção de Clint Eastwood também é mencionada como um fator que contribui para a qualidade da reprodução do personagem.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A atuação de Bradley Cooper é frequentemente elogiada, com muitos considerando que ele retrata de forma convincente o personagem principal. A direção de Clint Eastwood também é mencionada como um fator que contribui para a qualidade da reprodução do personagem."
+        },
+        {
+          "tema": "Fotografia e sequências de ação",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A fotografia e as cenas de ação são descritas como intensas e imersivas, com espectadores apontando que a direção de Eastwood consegue transmitir a tensão e o realismo de uma missão de fuzilamento. Através da perspectiva de uma mira de fuzil, a experiência é ampliada para o espectador.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A fotografia e as cenas de ação são descritas como intensas e imersivas, com muitos apontando que a direção de Eastwood consegue transmitir a tensão e o realismo de uma missão de fuzilamento. Através da perspectiva de uma mira de fuzil, a experiência é ampliada para o espectador."
+        },
+        {
+          "tema": "Estrutura e ritmo",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Espectadores comentam que o filme tem um ritmo bom e mantém o interesse durante toda a duração, embora outros apontem que a primeira parte é mais lenta e que o ritmo poderia ser mais fluido em certos momentos.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Alguns comentam que o filme tem um ritmo bom e mantém o interesse durante toda a duração, embora outros apontem que a primeira parte é mais lenta e que o ritmo poderia ser mais fluido em certos momentos."
+        },
+        {
+          "tema": "Tratamento de PTSD e traumas",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O tratamento da psicose pós-traumática e dos efeitos duradouros da guerra é citado como um dos pontos fortes do filme, com espectadores elogiando a abordagem sensível e realista de como a experiência de guerra afeta o personagem após o serviço.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "O tratamento da psicose pós-traumática e dos efeitos duradouros da guerra é frequentemente citado como um dos pontos fortes do filme, com muitos elogiando a abordagem sensível e realista de como a experiência de guerra afeta o personagem após o serviço."
+        },
+        {
+          "tema": "Fim e impacto emocional",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O desfecho é mencionado como um dos aspectos que mais marcam a experiência, gerando reações fortes e um impacto emocional duradouro. Espectadores destacam que a conclusão é surpreendente e capaz de fazer o público refletir profundamente sobre o que foi vivido.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "O desfecho é mencionado como um dos aspectos que mais marcam a experiência, gerando reações fortes e um impacto emocional duradouro. Muitos destacam que a conclusão é surpreendente e capaz de fazer o público refletir profundamente sobre o que foi vivido."
+        }
+      ],
+      "observacao_geral": "As reviews positivas deste grupo elogiam a forma como o filme aborda a psicologia do soldado e os efeitos duradouros da guerra, destacando a atuação de Bradley Cooper e a intensidade das cenas de ação. Embora alguns apontem pequenas falhas de ritmo e de produção, a maioria considera a experiência envolvente e emocionalmente marcante.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "quantidade_fallback": "aceito",
+      "share_real": 61
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 40,
+      "limiar_pp": 22.83
+    },
+    "margem_lift_pp": 22.83,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 5,
+            "de_n": 40,
+            "freq_pct": 12.5,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 5,
+            "de_n": 40,
+            "freq_pct": 12.5,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 9,
+            "de_n": 40,
+            "freq_pct": 22.5,
+            "lift_pp": 10.0,
+            "acima_da_margem": false,
+            "tema": "Estrutura e ritmo",
+            "exemplo_parafraseado": "Espectadores comentam que o filme tem um ritmo bom e mantém o interesse durante toda a duração, embora outros apontem que a primeira parte é mais lenta e que o ritmo poderia ser mais fluido em certos momentos.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 12,
+            "de_n": 40,
+            "freq_pct": 30.0,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": "Atuações e direção",
+            "exemplo_parafraseado": "Espectadores comentam que a atuação de Bradley Cooper é boa, mas a direção de Clint Eastwood é considerada ruim, com direção de ação e ritmo considerados lentos e pouco envolventes.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 11,
+            "de_n": 40,
+            "freq_pct": 27.5,
+            "lift_pp": -15.0,
+            "acima_da_margem": false,
+            "tema": "Atuações e direção",
+            "exemplo_parafraseado": "A atuação de Bradley Cooper é mencionada como um dos pontos altos do filme, e a direção de Clint Eastwood também recebe elogios por sua habilidade em retratar a guerra. Porém, espectadores comentam que a abordagem é excessivamente heroica e que o filme soa como propaganda.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 17,
+            "de_n": 40,
+            "freq_pct": 42.5,
+            "lift_pp": 12.5,
+            "acima_da_margem": false,
+            "tema": "Atuações e elenco",
+            "exemplo_parafraseado": "A atuação de Bradley Cooper é elogiada, com espectadores considerando que ele retrata de forma convincente o personagem principal. A direção de Clint Eastwood também é mencionada como um fator que contribui para a qualidade da reprodução do personagem.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 13,
+            "de_n": 40,
+            "freq_pct": 32.5,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": "Fotografia, efeitos visuais e CGI",
+            "exemplo_parafraseado": "Há críticas ao uso de CGI e aos efeitos visuais, com espectadores achando que os efeitos são ruins e que a fotografia não é tão boa quanto esperado.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 13,
+            "de_n": 40,
+            "freq_pct": 32.5,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": "Efeitos visuais e trilha sonora",
+            "exemplo_parafraseado": "A qualidade dos efeitos visuais e da trilha sonora é mencionada de forma variável. Reviews medianas destacam a tensão criada pelas cenas de ação, enquanto outras apontam que a trilha sonora poderia ter mais impacto emocional.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 9,
+            "de_n": 40,
+            "freq_pct": 22.5,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": "Fotografia e sequências de ação",
+            "exemplo_parafraseado": "A fotografia e as cenas de ação são descritas como intensas e imersivas, com espectadores apontando que a direção de Eastwood consegue transmitir a tensão e o realismo de uma missão de fuzilamento. Através da perspectiva de uma mira de fuzil, a experiência é ampliada para o espectador.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 32,
+            "de_n": 40,
+            "freq_pct": 80.0,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": "Crítica à personagem e à narrativa do protagonista",
+            "exemplo_parafraseado": "As reviews negativas criticam a falta de nuances na construção do personagem, que é apresentado de forma simplista e heroica, sem explorar a complexidade moral ou as consequências de suas ações.",
+            "temas_no_mesmo_eixo": [
+              "Roteiro e desenvolvimento de personagens",
+              "Final abrupto e insatisfatório"
+            ]
+          },
+          "medianas": {
+            "mencoes": 36,
+            "de_n": 40,
+            "freq_pct": 90.0,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": "Trauma e PTSD",
+            "exemplo_parafraseado": "Este grupo destaca a forma como o filme aborda o trauma pós-combatimento e os efeitos psicológicos no retorno à vida civil. Reviews medianas elogiam a atenção dada a esse aspecto, enquanto outras criticam a falta de profundidade no tema.",
+            "temas_no_mesmo_eixo": [
+              "Roteiro e desenvolvimento da história",
+              "Falta de profundidade e crítica"
+            ]
+          },
+          "positivas": {
+            "mencoes": 35,
+            "de_n": 40,
+            "freq_pct": 87.5,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": "Roteiro e narrativa",
+            "exemplo_parafraseado": "As reviews destacam que o roteiro se concentra na psicologia do personagem e nas consequências da guerra, mostrando como o trauma e a responsabilidade militar afetam sua vida pessoal. Espectadores apontam que a história é bem contada e que o filme aborda questões que raramente são discutidas.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 3,
+            "de_n": 40,
+            "freq_pct": 7.5,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 0,
+            "de_n": 40,
+            "freq_pct": 0.0,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 2,
+            "de_n": 40,
+            "freq_pct": 5.0,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 3,
+            "de_n": 40,
+            "freq_pct": 7.5,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 6,
+            "de_n": 40,
+            "freq_pct": 15.0,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 7,
+            "de_n": 40,
+            "freq_pct": 17.5,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 2,
+            "de_n": 40,
+            "freq_pct": 5.0,
+            "lift_pp": -22.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 10,
+            "de_n": 40,
+            "freq_pct": 25.0,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 11,
+            "de_n": 40,
+            "freq_pct": 27.5,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": "Fim e impacto emocional",
+            "exemplo_parafraseado": "O desfecho é mencionado como um dos aspectos que mais marcam a experiência, gerando reações fortes e um impacto emocional duradouro. Espectadores destacam que a conclusão é surpreendente e capaz de fazer o público refletir profundamente sobre o que foi vivido.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 14,
+            "de_n": 40,
+            "freq_pct": 35.0,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 14,
+            "de_n": 40,
+            "freq_pct": 35.0,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 7,
+            "de_n": 40,
+            "freq_pct": 17.5,
+            "lift_pp": -17.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 2,
+            "de_n": 40,
+            "freq_pct": 5.0,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 3,
+            "de_n": 40,
+            "freq_pct": 7.5,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 4,
+            "de_n": 40,
+            "freq_pct": 10.0,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 31,
+            "de_n": 40,
+            "freq_pct": 77.5,
+            "lift_pp": 15.0,
+            "acima_da_margem": false,
+            "tema": "Propaganda nacionalista e patriotismo excessivo",
+            "exemplo_parafraseado": "Este grupo destaca que o filme é uma propaganda do patriotismo e da participação dos EUA na Guerra do Iraque, glorificando o militarismo sem questionar a legitimidade da invasão ou os conflitos internos.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 25,
+            "de_n": 40,
+            "freq_pct": 62.5,
+            "lift_pp": -15.0,
+            "acima_da_margem": false,
+            "tema": "Crítica à propaganda e ao patriotismo",
+            "exemplo_parafraseado": "Reviews medianas apontam que o filme parece glorificar a guerra e o patriotismo americano, funcionando como propaganda que alimenta o poder de soft do país. Reviews consideram a abordagem simplista e que o filme não critica as ações militares de forma abrangente.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 16,
+            "de_n": 40,
+            "freq_pct": 40.0,
+            "lift_pp": -37.5,
+            "acima_da_margem": false,
+            "tema": "Tratamento de PTSD e traumas",
+            "exemplo_parafraseado": "O tratamento da psicose pós-traumática e dos efeitos duradouros da guerra é citado como um dos pontos fortes do filme, com espectadores elogiando a abordagem sensível e realista de como a experiência de guerra afeta o personagem após o serviço.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": null
+        }
+      }
+    ],
+    "contraste": "valorativo",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "resultado/votacao-3/consenso_verificado.jsonl",
+      "classificacao": "existente"
+    }
+  },
+  "proveniencia_llm": {
+    "sintese": {
+      "provider": "local",
+      "modelo": "espectro-qwen3-8b-treinado",
+      "gguf_sha256": "e488697e7215f12c35c7fdfe9206a5af4438bfe47512a91a8698ad98cdcd6eac",
+      "fonte": "finetune/c22/producao (ramo finetune)",
+      "buckets": {
+        "negativas": {
+          "origem": "c22_sem_fallback",
+          "quantidade_fallback": null,
+          "pendentes_depois": 0,
+          "sha256": "83b37ee66b47261b4a20eefb21f40f071ac7394f57d022f88abf42812c359a5a"
+        },
+        "medianas": {
+          "origem": "c22_sem_fallback",
+          "quantidade_fallback": null,
+          "pendentes_depois": 0,
+          "sha256": "77a253cd2c857771b8bef69d5747e90ff79386bf095c98490c84f48c1e772d56"
+        },
+        "positivas": {
+          "origem": "c22_fallback_aceito",
+          "quantidade_fallback": "aceito",
+          "pendentes_depois": 0,
+          "sha256": "52c101fbc1a51146388a263847633e0c29a494218380291fa45a6738c458c00c"
+        }
+      }
+    },
+    "rotulagem": {
+      "provider": "featherless",
+      "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "classificacao": {
+      "fonte": "resultado/votacao-3/consenso_verificado.jsonl",
+      "sha256": "ff4e1b1f87357f53bdf8a49dd7b6147625ea67cd8ab381c0e6cb8900eb67e6f9"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "aprecia a atuação convincente de Bradley Cooper sob a direção de Clint Eastwood",
+        "tema_origem": "POS-B",
+        "bucket_origem": "positivas",
+        "tema_texto": "Atuações e elenco",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "procura fotografia e ação imersivas, com a tensão de uma missão vista pela mira",
+        "tema_origem": "POS-C",
+        "bucket_origem": "positivas",
+        "tema_texto": "Fotografia e sequências de ação",
+        "rotulo_forca": "muitos"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "evita obras que glorificam o militarismo e o patriotismo sem questionar a invasão",
+        "tema_origem": "NEG-A",
+        "bucket_origem": "negativas",
+        "tema_texto": "Propaganda nacionalista e patriotismo excessivo",
+        "rotulo_forca": "a maioria"
+      },
+      {
+        "texto": "dispensa um protagonista heroico e simplista, sem complexidade moral nem consequências",
+        "tema_origem": "NEG-B",
+        "bucket_origem": "negativas",
+        "tema_texto": "Crítica à personagem e à narrativa do protagonista",
+        "rotulo_forca": "cerca de metade"
+      },
+      {
+        "texto": "gosta de Cooper, mas evita direção lenta e pouco envolvente",
+        "tema_origem": "NEG-C",
+        "bucket_origem": "negativas",
+        "tema_texto": "Atuações e direção",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "evita roteiro fraco, sem desenvolvimento de personagens, mais próximo de propaganda",
+        "tema_origem": "NEG-E",
+        "bucket_origem": "negativas",
+        "tema_texto": "Roteiro e desenvolvimento de personagens",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 61,
+        "peso_texto": "~61% das notas",
+        "nota_de_amostra": null
+      },
+      "talvez_evite": {
+        "peso_pct": 12,
+        "peso_texto": "~12% das notas",
+        "nota_de_amostra": null
+      }
+    },
+    "peso_meio": {
+      "pct": 27,
+      "texto": "~27% das notas ficaram no meio-termo"
+    },
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C",
+        "POS-D"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C",
+        "NEG-E"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-D"
+      ],
+      "talvez_evite": []
+    },
+    "descartadas": [
+      {
+        "texto": "se interessa por roteiro voltado ao psicológico do personagem e às marcas da guerra",
+        "tema_origem": "POS-A",
+        "lado": "vale_a_pena",
+        "flags": [
+          "sem_discriminacao"
+        ]
+      },
+      {
+        "texto": "tolera uma primeira parte mais lenta em troca de um ritmo que mantém o interesse",
+        "tema_origem": "POS-D",
+        "lado": "vale_a_pena",
+        "flags": [
+          "comprimento"
+        ]
+      }
+    ],
+    "sem_condicao_publicavel": [],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": {
+      "n_reprovadas": 3,
+      "n_aplicadas": 2,
+      "n_saltadas_pelo_modelo": 0,
+      "n_descartadas": 1,
+      "n_recusadas_pelo_modelo": 0
+    },
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 4,
+    "indice_escolhido": 1,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 8,
+        "n_flags": 5,
+        "flags": [
+          "comprimento",
+          "exemplo_verbatim",
+          "sem_discriminacao"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 8,
+        "n_flags": 4,
+        "flags": [
+          "comprimento",
+          "exemplo_verbatim",
+          "sem_discriminacao"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 8,
+        "n_flags": 6,
+        "flags": [
+          "comprimento",
+          "exemplo_verbatim",
+          "sem_discriminacao"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 17829,
+      "completion_tokens": 1139,
+      "cache_hit_tokens": 15445,
+      "cache_miss_tokens": 2384
+    },
+    "latencia_s": 16.61,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

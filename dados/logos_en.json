@@ -337,6 +337,47 @@
    "titulo_difere_do_logo": false,
    "tmdb_id": 73
   },
+  "american-sniper": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 362,
+    "file_path": "/6aytdNlbaWgLdJOr0ZV5ye58l9H.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 1278,
+    "medida_w500": {
+     "altura_medida": 142,
+     "contraste_wcag": 18.865,
+     "croma_medio": 0.0,
+     "fracao_escura": 0.0,
+     "fracao_opaca": 0.1655,
+     "largura_medida": 500,
+     "luminancia_media": 0.9996,
+     "luminancia_relativa_media": 0.999,
+     "pixels_opacos": 11749,
+     "saturacao_media": 0.0,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "American Sniper",
+    "vote_average": 3.334,
+    "vote_count": 1
+   },
+   "logos_disponiveis": {
+    "en": 4,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 4,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 190859
+  },
   "anatomy-of-a-fall": {
    "classe": "claro",
    "classe_medida": "claro",
@@ -1403,6 +1444,47 @@
    "titulo_difere_do_logo": false,
    "tmdb_id": 545611
   },
+  "eyes-wide-shut": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 169,
+    "file_path": "/rwUXccna9yw4ajcZChvCOHYB3E0.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 1529,
+    "medida_w500": {
+     "altura_medida": 55,
+     "contraste_wcag": 18.883,
+     "croma_medio": 0.0,
+     "fracao_escura": 0.0,
+     "fracao_opaca": 0.6015,
+     "largura_medida": 500,
+     "luminancia_media": 1.0,
+     "luminancia_relativa_media": 1.0,
+     "pixels_opacos": 16542,
+     "saturacao_media": 0.0,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Eyes Wide Shut",
+    "vote_average": 2.278,
+    "vote_count": 3
+   },
+   "logos_disponiveis": {
+    "en": 4,
+    "outros_ignorados": 0,
+    "sem_idioma": 4
+   },
+   "logos_total": 8,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 345
+  },
   "fight-club": {
    "classe": "claro",
    "classe_medida": "claro",
@@ -1525,6 +1607,47 @@
    "reutiliza_logo_pt": false,
    "titulo_difere_do_logo": false,
    "tmdb_id": 13207
+  },
+  "full-metal-jacket": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 538,
+    "file_path": "/uV88kjcBGZvG24X4QFJlXh0RKCy.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 675,
+    "medida_w500": {
+     "altura_medida": 399,
+     "contraste_wcag": 18.883,
+     "croma_medio": 0.0,
+     "fracao_escura": 0.0,
+     "fracao_opaca": 0.5252,
+     "largura_medida": 500,
+     "luminancia_media": 1.0,
+     "luminancia_relativa_media": 1.0,
+     "pixels_opacos": 104779,
+     "saturacao_media": 0.0,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Full Metal Jacket",
+    "vote_average": 3.334,
+    "vote_count": 1
+   },
+   "logos_disponiveis": {
+    "en": 4,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 4,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 600
   },
   "get-out-2017": {
    "classe": "claro",
@@ -4764,6 +4887,47 @@
    "reutiliza_logo_pt": false,
    "titulo_difere_do_logo": false,
    "tmdb_id": 274
+  },
+  "the-simpsons-movie": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 562,
+    "file_path": "/4WokaO2kyocAEJxAXvt8Wx64Fz5.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 1440,
+    "medida_w500": {
+     "altura_medida": 195,
+     "contraste_wcag": 10.066,
+     "croma_medio": 0.6141,
+     "fracao_escura": 0.1799,
+     "fracao_opaca": 0.555,
+     "largura_medida": 500,
+     "luminancia_media": 0.6243,
+     "luminancia_relativa_media": 0.5097,
+     "pixels_opacos": 54116,
+     "saturacao_media": 0.7016,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "The Simpsons Movie",
+    "vote_average": 2.542,
+    "vote_count": 4
+   },
+   "logos_disponiveis": {
+    "en": 8,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 8,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 35
   },
   "the-spongebob-movie-search-for-squarepants": {
    "classe": "claro",

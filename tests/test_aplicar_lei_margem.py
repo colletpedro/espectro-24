@@ -45,7 +45,13 @@ SLUG_SEM_ESTADO = "fixture-sem-estado"
 
 
 @pytest.fixture
-def alm():
+def alm(monkeypatch):
+    """O harness reconstrói, do disco, a seleção que a síntese leu (`amostra_do_bruto`). O conftest zera o registro
+    de recusas de conteúdo (isolamento), mas a seleção de PRODUÇÃO o lê: filme cuja amostra classificada exclui uma
+    review recusada (full-metal-jacket, american-sniper e eyes-wide-shut, 2026-11-30) só reconstrói a mesma amostra
+    com o registro REAL. Nenhuma asserção mudou."""
+    from espectro24 import recusas
+    monkeypatch.setattr(recusas, "ARQ_RECUSAS", RAIZ / "resultado" / "votacao-3" / "recusas_conteudo.json")
     return _alm()
 
 

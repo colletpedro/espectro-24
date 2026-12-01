@@ -1,0 +1,1596 @@
+{
+  "slug": "the-simpsons-movie",
+  "data_coleta": "2026-09-18T06:36:53.099171+00:00",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 650912,
+  "reviews_url": "https://letterboxd.com/film/the-simpsons-movie/reviews/",
+  "ficha": {
+    "titulo": "Os Simpsons: O Filme",
+    "sinopse_oficial": "Homer deve salvar o mundo de uma catástrofe que ele mesmo criou. Tudo começa com Homer, seu novo porco de estimação, e um silo cheio de excrementos, uma combinação que desencadeia um desastre como Springfield nunca experimentou.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Animação",
+      "Comédia",
+      "Família"
+    ],
+    "duracao_min": 87,
+    "diretor": "David Silverman",
+    "diretor_transliterado": false,
+    "ano": 2007,
+    "data_estreia": "2007-07-25",
+    "fonte": "tmdb",
+    "tmdb_id": 35,
+    "tmdb_fetched_at": "2026-11-24T05:07:11+00:00",
+    "poster_path": "/vTutCMTUTRw8PQAxn21X8hCxVnp.jpg",
+    "poster_largura": 598,
+    "poster_altura": 896,
+    "backdrop_paths": [
+      "/8ln5VUVk7gnNGIb2VNgw8nICDVt.jpg",
+      "/wkYziD3d2hvg8BQXwNJayxaPL3x.jpg",
+      "/aw7NUGTDm0zZNHE50sBpNtvFjqA.jpg",
+      "/pkKUjRqbA34wE2urUrn96ReFGM.jpg",
+      "/iYQ8rWvbJ9cDnmqGaK23TYqZPKn.jpg",
+      "/5T1qQuMM5hGYPfSuBHQpV83GYyb.jpg",
+      "/3rfGBdNJRJTNETuBuqrDp9lqEyv.jpg",
+      "/yajM2akz8QKOx0RdvN6OYaxe3GN.jpg",
+      "/o7XHctO2t4fIdzch8v8ApNaJMcX.jpg",
+      "/7hA2wJh9vfasPSkgurtQh33zLYd.jpg"
+    ],
+    "backdrop_path": "/8ln5VUVk7gnNGIb2VNgw8nICDVt.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160,
+    "poster_sem_texto_path": "/n0NZeWHo7ayA3t3idS0KYNjoRpW.jpg",
+    "poster_sem_texto_largura": 1365,
+    "poster_sem_texto_altura": 2048,
+    "galeria_stills": [
+      {
+        "still_path": "/8ln5VUVk7gnNGIb2VNgw8nICDVt.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/3rfGBdNJRJTNETuBuqrDp9lqEyv.jpg",
+        "still_largura": 2800,
+        "still_altura": 1575
+      },
+      {
+        "still_path": "/pkKUjRqbA34wE2urUrn96ReFGM.jpg",
+        "still_largura": 1280,
+        "still_altura": 720
+      },
+      {
+        "still_path": "/kcZREw61J6AfR4gBmDPNA48NkPu.jpg",
+        "still_largura": 2880,
+        "still_altura": 1620
+      },
+      {
+        "still_path": "/nAkbXZqrg45MhiJ5KAvWNLkrYLN.jpg",
+        "still_largura": 1280,
+        "still_altura": 720
+      },
+      {
+        "still_path": "/r6v679SKimsNbC5PeMbD4OFjE2M.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/7ZMmNFvcw4E6uhZ5LgzbuHpzDfV.jpg",
+        "still_largura": 1280,
+        "still_altura": 720
+      },
+      {
+        "still_path": "/c1qO8ZAegE7htuvKPAveocFr7MO.jpg",
+        "still_largura": 2880,
+        "still_altura": 1620
+      },
+      {
+        "still_path": "/gvBsPoiwvphPDUJU726tJqhz0fM.jpg",
+        "still_largura": 2880,
+        "still_altura": 1620
+      },
+      {
+        "still_path": "/mjsP1Cp0tI0TaQe7Wx0bxrkJSAu.jpg",
+        "still_largura": 2928,
+        "still_altura": 1647
+      },
+      {
+        "still_path": "/rCTcWMCYxx9FOBNu86t01DDQSNh.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/umRfSiGe6YtP37qOa0XRNjFvvVW.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      }
+    ],
+    "ano_fonte": "letterboxd",
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "the-simpsons-movie",
+      "titulo_letterboxd": "The Simpsons Movie",
+      "ano_letterboxd": 2007,
+      "tmdb_id_letterboxd": 35,
+      "tmdb_id_escolhido": 35,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "original_title",
+      "titulo_tmdb_correspondente": "The Simpsons Movie",
+      "ano_tmdb": 2007,
+      "ano_divergente": false
+    },
+    "paises": [
+      "US"
+    ],
+    "logo": null,
+    "titulo_difere_do_logo": false
+  },
+  "distribuicao": {
+    "n_notas_total": 650912,
+    "por_nivel": {
+      "0.5": 1700,
+      "1.0": 5934,
+      "1.5": 6110,
+      "2.0": 32204,
+      "2.5": 44070,
+      "3.0": 167164,
+      "3.5": 150515,
+      "4.0": 155712,
+      "4.5": 30217,
+      "5.0": 57286
+    },
+    "por_bucket": {
+      "negativas": 7,
+      "medianas": 32,
+      "positivas": 60
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "the-simpsons-movie",
+    "coletado_em": "2026-09-18T06:36:53.099171+00:00",
+    "versao_coletor": "1.9.6",
+    "ordenacao_usada": "by/added",
+    "histograma_bruto": {
+      "0.5": 1700,
+      "1.0": 5934,
+      "1.5": 6110,
+      "2.0": 32204,
+      "2.5": 44070,
+      "3.0": 167164,
+      "3.5": 150515,
+      "4.0": 155712,
+      "4.5": 30217,
+      "5.0": 57286
+    },
+    "orcamento_paginas_por_nivel": {
+      "0.5": 2,
+      "1.0": 2,
+      "1.5": 2,
+      "2.0": 10,
+      "2.5": 6,
+      "3.0": 10,
+      "3.5": 6,
+      "4.0": 6,
+      "4.5": 1,
+      "5.0": 3
+    },
+    "paginas_gastas_por_nivel": {
+      "0.5": 2,
+      "1.0": 2,
+      "1.5": 3,
+      "2.0": 12,
+      "2.5": 6,
+      "3.0": 15,
+      "3.5": 8,
+      "4.0": 11,
+      "4.5": 1,
+      "5.0": 4
+    },
+    "paradas_por_limite": [
+      "0.5",
+      "1.0",
+      "1.5",
+      "2.0",
+      "2.5",
+      "3.0",
+      "3.5",
+      "4.0",
+      "4.5",
+      "5.0"
+    ],
+    "contagem_bruta_por_nivel": {
+      "0.5": 24,
+      "1.0": 24,
+      "1.5": 36,
+      "2.0": 144,
+      "2.5": 72,
+      "3.0": 180,
+      "3.5": 96,
+      "4.0": 132,
+      "4.5": 12,
+      "5.0": 48
+    },
+    "contagem_estimada_valida_por_nivel": {
+      "0.5": 4,
+      "1.0": 7,
+      "1.5": 8,
+      "2.0": 34,
+      "2.5": 21,
+      "3.0": 30,
+      "3.5": 20,
+      "4.0": 16,
+      "4.5": 3,
+      "5.0": 7
+    },
+    "motivo_parada_por_nivel": {
+      "0.5": "orcamento_esgotado",
+      "1.0": "orcamento_esgotado",
+      "1.5": "orcamento_esgotado",
+      "2.0": "orcamento_esgotado",
+      "2.5": "orcamento_esgotado",
+      "3.0": "orcamento_esgotado",
+      "3.5": "orcamento_esgotado",
+      "4.0": "orcamento_esgotado",
+      "4.5": "orcamento_esgotado",
+      "5.0": "orcamento_esgotado"
+    },
+    "paginas_base_por_nivel": {
+      "0.5": 2,
+      "1.0": 2,
+      "1.5": 2,
+      "2.0": 10,
+      "2.5": 6,
+      "3.0": 10,
+      "3.5": 6,
+      "4.0": 6,
+      "4.5": 1,
+      "5.0": 3
+    },
+    "paginas_extensao_por_nivel": {
+      "0.5": 0,
+      "1.0": 0,
+      "1.5": 1,
+      "2.0": 2,
+      "2.5": 0,
+      "3.0": 5,
+      "3.5": 2,
+      "4.0": 5,
+      "4.5": 0,
+      "5.0": 1
+    },
+    "extensao_por_bucket": {
+      "negativas": {
+        "paginas_base": 16,
+        "paginas_extensao": 3,
+        "extras_por_nivel": {
+          "1.5": 1,
+          "2.0": 2
+        },
+        "motivo_parada": "meta_atingida",
+        "n_validas_pos_base": 43,
+        "n_validas_pos_extensao": 53,
+        "meta": 50
+      },
+      "medianas": {
+        "paginas_base": 16,
+        "paginas_extensao": 5,
+        "extras_por_nivel": {
+          "3.0": 5
+        },
+        "motivo_parada": "meta_atingida",
+        "n_validas_pos_base": 38,
+        "n_validas_pos_extensao": 51,
+        "meta": 50
+      },
+      "positivas": {
+        "paginas_base": 16,
+        "paginas_extensao": 8,
+        "extras_por_nivel": {
+          "3.5": 2,
+          "4.0": 5,
+          "5.0": 1
+        },
+        "motivo_parada": "teto_extensao",
+        "n_validas_pos_base": 28,
+        "n_validas_pos_extensao": 46,
+        "meta": 50
+      }
+    },
+    "profundidade_sondagem": {
+      "nivel_sondado": 3.0,
+      "profundidade": 256,
+      "exata": false,
+      "requisicoes": 4,
+      "motivo": "teto_plataforma"
+    },
+    "profundidade_estimada_por_nivel": {
+      "0.5": 3,
+      "1.0": 9,
+      "1.5": 9,
+      "2.0": 49,
+      "2.5": 67,
+      "3.0": 256,
+      "3.5": 231,
+      "4.0": 238,
+      "4.5": 46,
+      "5.0": 88
+    },
+    "janela_temporal": {
+      "total": {
+        "n": 768,
+        "min": "2004-08-26",
+        "max": "2026-09-18",
+        "p5": "2026-02-01",
+        "p50": "2026-08-31",
+        "p95": "2026-09-16"
+      },
+      "por_bucket": {
+        "negativas": {
+          "n": 228,
+          "min": "2004-08-26",
+          "max": "2026-09-17",
+          "p5": "2024-06-20",
+          "p50": "2026-07-08",
+          "p95": "2026-09-07"
+        },
+        "medianas": {
+          "n": 252,
+          "min": "2010-02-28",
+          "max": "2026-09-17",
+          "p5": "2026-02-06",
+          "p50": "2026-09-02",
+          "p95": "2026-09-16"
+        },
+        "positivas": {
+          "n": 288,
+          "min": "2017-11-28",
+          "max": "2026-09-18",
+          "p5": "2026-04-29",
+          "p50": "2026-09-13",
+          "p95": "2026-09-17"
+        }
+      }
+    },
+    "dias_por_100_paginas": {
+      "n_paginas": 23,
+      "pagina_min": 1,
+      "pagina_max": 128,
+      "dias": 222,
+      "dias_por_100_paginas": 174.8031496062992,
+      "paginas_para_1_ano": 209
+    },
+    "dias_por_100_paginas_por_nivel": {
+      "0.5": {
+        "n_paginas": 2,
+        "pagina_min": 1,
+        "pagina_max": 2,
+        "dias": 85,
+        "dias_por_100_paginas": 8500.0,
+        "paginas_para_1_ano": 4
+      },
+      "1.0": {
+        "n_paginas": 2,
+        "pagina_min": 1,
+        "pagina_max": 2,
+        "dias": 31,
+        "dias_por_100_paginas": 3100.0,
+        "paginas_para_1_ano": 12
+      },
+      "1.5": {
+        "n_paginas": 3,
+        "pagina_min": 1,
+        "pagina_max": 3,
+        "dias": 58,
+        "dias_por_100_paginas": 2900.0,
+        "paginas_para_1_ano": 13
+      },
+      "2.0": {
+        "n_paginas": 12,
+        "pagina_min": 1,
+        "pagina_max": 24,
+        "dias": 246,
+        "dias_por_100_paginas": 1069.5652173913043,
+        "paginas_para_1_ano": 34
+      },
+      "2.5": {
+        "n_paginas": 6,
+        "pagina_min": 1,
+        "pagina_max": 34,
+        "dias": 220,
+        "dias_por_100_paginas": 666.6666666666666,
+        "paginas_para_1_ano": 55
+      },
+      "3.0": {
+        "n_paginas": 15,
+        "pagina_min": 1,
+        "pagina_max": 128,
+        "dias": 222,
+        "dias_por_100_paginas": 174.8031496062992,
+        "paginas_para_1_ano": 209
+      },
+      "3.5": {
+        "n_paginas": 8,
+        "pagina_min": 1,
+        "pagina_max": 116,
+        "dias": 141,
+        "dias_por_100_paginas": 122.6086956521739,
+        "paginas_para_1_ano": 298
+      },
+      "4.0": {
+        "n_paginas": 11,
+        "pagina_min": 1,
+        "pagina_max": 119,
+        "dias": 82,
+        "dias_por_100_paginas": 69.49152542372882,
+        "paginas_para_1_ano": 525
+      },
+      "5.0": {
+        "n_paginas": 4,
+        "pagina_min": 1,
+        "pagina_max": 22,
+        "dias": 20,
+        "dias_por_100_paginas": 95.23809523809524,
+        "paginas_para_1_ano": 383
+      }
+    },
+    "ano_lancamento": 2007,
+    "ano_fonte": "letterboxd",
+    "identidade_letterboxd": {
+      "slug": "the-simpsons-movie",
+      "titulo": "The Simpsons Movie",
+      "ano": 2007,
+      "tmdb_id_letterboxd": 35,
+      "fonte": "pagina_letterboxd"
+    }
+  },
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "0.5": 2,
+        "1.0": 5,
+        "1.5": 5,
+        "2.0": 28
+      },
+      "composicao_atingida": {
+        "0.5": 2,
+        "1.0": 5,
+        "1.5": 5,
+        "2.0": 28
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 0,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 12,
+        "p5": 1,
+        "p50": 3,
+        "p95": 12,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2004-08-26",
+        "max": "2026-09-17",
+        "p5": "2026-04-30",
+        "p50": "2026-07-08",
+        "p95": "2026-08-19"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 2,
+          "n_alvo": 2,
+          "n_brutas": 24,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 19,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 19,
+            "excedente_cota": 2,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 5,
+          "n_alvo": 5,
+          "n_brutas": 24,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 17,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 17,
+            "excedente_cota": 2,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 5,
+          "n_alvo": 5,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 26,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 2,
+          "motivos_descarte": {
+            "truncada_sem_texto": 2,
+            "spoiler": 0,
+            "abaixo_min_chars": 26,
+            "excedente_cota": 3,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 28,
+          "n_alvo": 28,
+          "n_brutas": 144,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 107,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 1,
+          "motivos_descarte": {
+            "truncada_sem_texto": 1,
+            "spoiler": 2,
+            "abaixo_min_chars": 107,
+            "excedente_cota": 6,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Humor e piadas fracassadas",
+          "mencoes_aproximadas": 24,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews negativas reclamam que o filme é raso e que as piadas não caem bem, com espectadores considerando que a comédia é artificial e que o humor soa antiquado ou sem graça para o público adulto.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitas reviews negativas reclamam que o filme é raso e que as piadas não caem bem, com alguns considerando que a comédia é artificial e que o humor soa antiquado ou sem graça para o público adulto."
+        },
+        {
+          "tema": "Personagens deslocados e sem identidade",
+          "mencoes_aproximadas": 19,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As críticas negativas apontam que os personagens parecem desconectados da versão da série, com Homer sendo retratado de forma menos engraçado e mais irritante, e a caracterização geral soando forçada ou sem consistência.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "As críticas negativas frequentemente apontam que os personagens parecem desconectados da versão da série, com Homer sendo retratado de forma menos engraçado e mais irritante, e a caracterização geral soando forçada ou sem consistência."
+        },
+        {
+          "tema": "Ritmo lento e roteiro confuso",
+          "mencoes_aproximadas": 15,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews negativas mencionam que o filme tem um ritmo arrastado e que o roteiro é desorganizado, com cenas que se estendem demais e uma narrativa que não se desenvolve de forma fluida, tornando a experiência tediosa.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias reviews negativas mencionam que o filme tem um ritmo arrastado e que o roteiro é desorganizado, com cenas que se estendem demais e uma narrativa que não se desenvolve de forma fluida, tornando a experiência tediosa."
+        },
+        {
+          "tema": "Falta de originalidade e crítica social",
+          "mencoes_aproximadas": 13,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews criticam o filme por não trazer nada de novo e por parecer uma versão estendida de um episódio da série, com uma mensagem de crítica social pouco convincente ou que não se sustenta em comparação com a série.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews criticam o filme por não trazer nada de novo e por parecer uma versão estendida de um episódio da série, com uma mensagem de crítica social pouco convincente ou que não se sustenta em comparação com a série."
+        },
+        {
+          "tema": "Animação e qualidade de imagem",
+          "mencoes_aproximadas": 11,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews apontam que a animação é ruim, com uma qualidade de imagem inferior à da série, e que a integração de elementos 3D com o estilo 2D da série não funciona bem, resultando em uma aparência desagradável.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Certas reviews apontam que a animação é ruim, com uma qualidade de imagem inferior à da série, e que a integração de elementos 3D com o estilo 2D da série não funciona bem, resultando em uma aparência desagradável."
+        },
+        {
+          "tema": "Falta de emoção e desinteresse",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews negativas mencionam que o filme não consegue gerar emoção e que a experiência é vazia, com uma falta de momentos que se conectem com o público adulto de forma significativa.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews negativas mencionam que o filme não consegue gerar emoção e que a experiência é vazia, com uma falta de momentos que se conectem com o público adulto de forma significativa."
+        }
+      ],
+      "observacao_geral": "As reviews negativas destacam que o filme não mantém o humor e a qualidade da série, com piadas fracassadas, personagens sem identidade e um roteiro confuso. Além disso, muitos espectadores consideram a animação inferior e a experiência arrastada, resultando em uma obra que não se sustenta como um filme.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 7
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "2.5": 8,
+        "3.0": 32
+      },
+      "composicao_atingida": {
+        "2.5": 10,
+        "3.0": 30
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 2,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 64,
+        "p5": 1,
+        "p50": 9,
+        "p95": 64,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2026-02-08",
+        "max": "2026-09-16",
+        "p5": "2026-06-14",
+        "p50": "2026-09-01",
+        "p95": "2026-09-16"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 10,
+          "n_alvo": 8,
+          "n_brutas": 72,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 51,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 51,
+            "excedente_cota": 11,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 30,
+          "n_alvo": 32,
+          "n_brutas": 180,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 145,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 4,
+          "motivos_descarte": {
+            "truncada_sem_texto": 4,
+            "spoiler": 1,
+            "abaixo_min_chars": 145,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Comparações com a série em sua fase de ouro",
+          "mencoes_aproximadas": 22,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews deste grupo apontam que o filme não atinge o nível de humor e inteligência das primeiras temporadas da série, e que soa mais como um episódio estendido que um filme.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias reviews deste grupo apontam que o filme não atinge o nível de humor e inteligência das primeiras temporadas da série, e que soa mais como um episódio estendido que um filme."
+        },
+        {
+          "tema": "Humor e piadas",
+          "mencoes_aproximadas": 18,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Este grupo menciona que o filme é divertido e tem boas piadas, embora reviews considerem o humor menos engraçado do que esperavam, especialmente em comparação aos anos de ouro da série.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Este grupo menciona que o filme é divertido e tem boas piadas, embora algumas considerem o humor menos engraçado do que esperavam, especialmente em comparação aos anos de ouro da série."
+        },
+        {
+          "tema": "Roteiro e desenvolvimento da trama",
+          "mencoes_aproximadas": 15,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews criticam a trama por parecer confusa, com subtramas que não se resolvem bem, e por depender demais de um conflito romântico que soa clichê.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews criticam a trama por parecer confusa, com subtramas que não se resolvem bem, e por depender demais de um conflito romântico que soa clichê."
+        },
+        {
+          "tema": "Falta de ambição e ritmo",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Comentários indicam que o filme poderia ter sido mais ambicioso e que o ritmo se torna arrastado, com piadas que se sucedem sem um fio condutor claro.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Vários comentários indicam que o filme poderia ter sido mais ambicioso e que o ritmo se torna arrastado, com piadas que se sucedem sem um fio condutor claro."
+        },
+        {
+          "tema": "Atuações e dublagem",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews destacam a voz de Marge como um ponto alto, mas criticam a falta de profundidade no personagem de Homer e a substituição de certos dubladores originais.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews destacam a voz de Marge como um ponto alto, mas criticam a falta de profundidade no personagem de Homer e a substituição de alguns dubladores originais."
+        },
+        {
+          "tema": "Nostalgia e valor sentimental",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Este grupo menciona que o filme é uma experiência nostálgica, lembrando a infância, e que, embora não seja tão bom quanto lembram, ainda é divertido para quem gosta da série.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews medianas apontam que o filme é entretenimento suficiente, com boas piadas e uma animação bonita, mas não atinge o nível de humor e inteligência das primeiras temporadas da série. Este grupo destaca que o roteiro soa mais como um episódio longo do que um filme, e que a falta de ambição e um ritmo irregular são pontos que prejudicam a experiência.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 32
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "3.5": 15,
+        "4.0": 16,
+        "4.5": 3,
+        "5.0": 6
+      },
+      "composicao_atingida": {
+        "3.5": 15,
+        "4.0": 16,
+        "4.5": 3,
+        "5.0": 6
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 0,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 9,
+        "p5": 1,
+        "p50": 3,
+        "p95": 9,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2020-06-21",
+        "max": "2026-09-17",
+        "p5": "2026-08-15",
+        "p50": "2026-09-15",
+        "p95": "2026-09-17"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 15,
+          "n_alvo": 15,
+          "n_brutas": 96,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 3,
+          "n_descartadas_curtas": 72,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 1,
+          "motivos_descarte": {
+            "truncada_sem_texto": 1,
+            "spoiler": 3,
+            "abaixo_min_chars": 72,
+            "excedente_cota": 5,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 16,
+          "n_alvo": 16,
+          "n_brutas": 132,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 114,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 1,
+          "motivos_descarte": {
+            "truncada_sem_texto": 1,
+            "spoiler": 1,
+            "abaixo_min_chars": 114,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 3,
+          "n_alvo": 3,
+          "n_brutas": 12,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 9,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 9,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 6,
+          "n_alvo": 6,
+          "n_brutas": 48,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 40,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 40,
+            "excedente_cota": 1,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Humor e piadas",
+          "mencoes_aproximadas": 25,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As reviews positivas destacam que o filme mantém a comédia que caracteriza a série, com piadas que envelhecem bem e continuam divertindo. Espectadores elogiam a quantidade de momentos engraçados, gags que ainda funcionam e a capacidade de fazer rir em certos momentos.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "As reviews positivas destacam que o filme mantém a comédia que caracteriza a série, com piadas que envelhecem bem e continuam divertindo. Muitos elogiam a quantidade de momentos engraçados, gags que ainda funcionam e a capacidade de fazer rir em diversos momentos."
+        },
+        {
+          "tema": "Fidelidade à série",
+          "mencoes_aproximadas": 18,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Este grupo considera que o filme preserva o espírito e o estilo da série, mantendo a irreverência e a crítica social que são marcas registradas. Os comentários elogiam a fidelidade ao formato de episódios longos, embora espectadores apontem que isso o torna mais parecido com uma longa sequência de episódios do que uma produção cinematográfica.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Este grupo considera que o filme preserva o espírito e o estilo da série, mantendo a irreverência e a crítica social que são marcas registradas. A maioria dos comentários elogia a fidelidade ao formato de episódios longos, embora alguns apontem que isso o torna mais parecido com uma longa sequência de episódios do que uma produção cinematográfica."
+        },
+        {
+          "tema": "Ritmo e duração",
+          "mencoes_aproximadas": 15,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews mencionam que o filme tem um ritmo ágil e dinâmico, mas espectadores apontam que a duração prolongada em relação a um episódio da série pode fazer a experiência se tornar mais cansativa. Apesar disso, a maioria ainda considera que o ritmo é eficaz e mantém o interesse.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias reviews mencionam que o filme tem um ritmo ágil e dinâmico, mas alguns apontam que a duração prolongada em relação a um episódio da série pode fazer a experiência se tornar mais cansativa. Apesar disso, a maioria ainda considera que o ritmo é eficaz e mantém o interesse.",
+          "quantidade_pendente": true
+        },
+        {
+          "tema": "Animação e qualidade visual",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A animação é citada como um ponto positivo, com comentários elogiando a qualidade e o estilo característico dos desenhos da série. Espectadores também destacam a utilização de perspectivas e a movimentação da câmera, que dão um aspecto cinematográfico à produção.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A animação é frequentemente citada como um ponto positivo, com muitos comentários elogiando a qualidade e o estilo característico dos desenhos da série. Alguns também destacam a utilização de perspectivas e a movimentação da câmera, que dão um aspecto cinematográfico à produção."
+        },
+        {
+          "tema": "Atuações e personagens",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As atuações dos personagens são mencionadas como bem-sucedidas, com destaque para a voz de Homer e a química entre a família Simpson. Espectadores elogiam a performance de Ned Flanders e a desenvoltura dos personagens secundários, que, embora não sejam foco principal, contribuem para a trama.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "As atuações dos personagens são mencionadas como bem-sucedidas, com destaque para a voz de Homer e a química entre a família Simpson. Muitos elogiam a performance de Ned Flanders e a desenvoltura dos personagens secundários, que, embora não sejam foco principal, contribuem para a trama."
+        },
+        {
+          "tema": "Elogio à nostalgia",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews positivas apontam que o filme é uma experiência nostálgica, remetendo a momentos da infância ou à série em sua fase mais aclamada. Este sentimento é associado à memória de episódios clássicos e à sensação de estar assistindo algo que nunca perde a graça.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitas reviews positivas apontam que o filme é uma experiência nostálgica, remetendo a momentos da infância ou à série em sua fase mais aclamada. Este sentimento é frequentemente associado à memória de episódios clássicos e à sensação de estar assistindo algo que nunca perde a graça."
+        }
+      ],
+      "observacao_geral": "As reviews positivas destacam que o filme é um retorno bem-sucedido à forma da série, com humor que se mantém fresco e piadas que ainda causam risadas. Apesar de alguns apontarem que a duração pode ser um pouco longa para um episódio, a maioria ainda considera a experiência divertida e emocionante, com momentos icônicos que se tornam memoráveis.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "quantidade_fallback": "recusado_sem_ganho",
+      "share_real": 60
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 40,
+      "limiar_pp": 22.83
+    },
+    "margem_lift_pp": 22.83,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 7,
+            "de_n": 40,
+            "freq_pct": 17.5,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": "Ritmo lento e roteiro confuso",
+            "exemplo_parafraseado": "Reviews negativas mencionam que o filme tem um ritmo arrastado e que o roteiro é desorganizado, com cenas que se estendem demais e uma narrativa que não se desenvolve de forma fluida, tornando a experiência tediosa.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 5,
+            "de_n": 40,
+            "freq_pct": 12.5,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": "Falta de ambição e ritmo",
+            "exemplo_parafraseado": "Comentários indicam que o filme poderia ter sido mais ambicioso e que o ritmo se torna arrastado, com piadas que se sucedem sem um fio condutor claro.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 10,
+            "de_n": 40,
+            "freq_pct": 25.0,
+            "lift_pp": 7.5,
+            "acima_da_margem": false,
+            "tema": "Ritmo e duração",
+            "exemplo_parafraseado": "Reviews mencionam que o filme tem um ritmo ágil e dinâmico, mas espectadores apontam que a duração prolongada em relação a um episódio da série pode fazer a experiência se tornar mais cansativa. Apesar disso, a maioria ainda considera que o ritmo é eficaz e mantém o interesse.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 1,
+            "de_n": 40,
+            "freq_pct": 2.5,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 6,
+            "de_n": 40,
+            "freq_pct": 15.0,
+            "lift_pp": 12.5,
+            "acima_da_margem": false,
+            "tema": "Atuações e dublagem",
+            "exemplo_parafraseado": "Reviews destacam a voz de Marge como um ponto alto, mas criticam a falta de profundidade no personagem de Homer e a substituição de certos dubladores originais.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 1,
+            "de_n": 40,
+            "freq_pct": 2.5,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": "Atuações e personagens",
+            "exemplo_parafraseado": "As atuações dos personagens são mencionadas como bem-sucedidas, com destaque para a voz de Homer e a química entre a família Simpson. Espectadores elogiam a performance de Ned Flanders e a desenvoltura dos personagens secundários, que, embora não sejam foco principal, contribuem para a trama.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 4,
+            "de_n": 40,
+            "freq_pct": 10.0,
+            "lift_pp": -15.0,
+            "acima_da_margem": false,
+            "tema": "Animação e qualidade de imagem",
+            "exemplo_parafraseado": "Reviews apontam que a animação é ruim, com uma qualidade de imagem inferior à da série, e que a integração de elementos 3D com o estilo 2D da série não funciona bem, resultando em uma aparência desagradável.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 10,
+            "de_n": 40,
+            "freq_pct": 25.0,
+            "lift_pp": 10.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 6,
+            "de_n": 40,
+            "freq_pct": 15.0,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": "Animação e qualidade visual",
+            "exemplo_parafraseado": "A animação é citada como um ponto positivo, com comentários elogiando a qualidade e o estilo característico dos desenhos da série. Espectadores também destacam a utilização de perspectivas e a movimentação da câmera, que dão um aspecto cinematográfico à produção.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 23,
+            "de_n": 40,
+            "freq_pct": 57.5,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": "Personagens deslocados e sem identidade",
+            "exemplo_parafraseado": "As críticas negativas apontam que os personagens parecem desconectados da versão da série, com Homer sendo retratado de forma menos engraçado e mais irritante, e a caracterização geral soando forçada ou sem consistência.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 25,
+            "de_n": 40,
+            "freq_pct": 62.5,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": "Roteiro e desenvolvimento da trama",
+            "exemplo_parafraseado": "Reviews criticam a trama por parecer confusa, com subtramas que não se resolvem bem, e por depender demais de um conflito romântico que soa clichê.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 28,
+            "de_n": 40,
+            "freq_pct": 70.0,
+            "lift_pp": 7.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 1,
+            "de_n": 40,
+            "freq_pct": 2.5,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 6,
+            "de_n": 40,
+            "freq_pct": 15.0,
+            "lift_pp": 7.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 3,
+            "de_n": 40,
+            "freq_pct": 7.5,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 19,
+            "de_n": 40,
+            "freq_pct": 47.5,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": "Humor e piadas fracassadas",
+            "exemplo_parafraseado": "Reviews negativas reclamam que o filme é raso e que as piadas não caem bem, com espectadores considerando que a comédia é artificial e que o humor soa antiquado ou sem graça para o público adulto.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 18,
+            "de_n": 40,
+            "freq_pct": 45.0,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": "Humor e piadas",
+            "exemplo_parafraseado": "Este grupo menciona que o filme é divertido e tem boas piadas, embora reviews considerem o humor menos engraçado do que esperavam, especialmente em comparação aos anos de ouro da série.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 20,
+            "de_n": 40,
+            "freq_pct": 50.0,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": "Humor e piadas",
+            "exemplo_parafraseado": "As reviews positivas destacam que o filme mantém a comédia que caracteriza a série, com piadas que envelhecem bem e continuam divertindo. Espectadores elogiam a quantidade de momentos engraçados, gags que ainda funcionam e a capacidade de fazer rir em certos momentos.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 13,
+            "de_n": 40,
+            "freq_pct": 32.5,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": "Falta de emoção e desinteresse",
+            "exemplo_parafraseado": "Reviews negativas mencionam que o filme não consegue gerar emoção e que a experiência é vazia, com uma falta de momentos que se conectem com o público adulto de forma significativa.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 9,
+            "de_n": 40,
+            "freq_pct": 22.5,
+            "lift_pp": -20.0,
+            "acima_da_margem": false,
+            "tema": "Nostalgia e valor sentimental",
+            "exemplo_parafraseado": "Este grupo menciona que o filme é uma experiência nostálgica, lembrando a infância, e que, embora não seja tão bom quanto lembram, ainda é divertido para quem gosta da série.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 17,
+            "de_n": 40,
+            "freq_pct": 42.5,
+            "lift_pp": 10.0,
+            "acima_da_margem": false,
+            "tema": "Elogio à nostalgia",
+            "exemplo_parafraseado": "Reviews positivas apontam que o filme é uma experiência nostálgica, remetendo a momentos da infância ou à série em sua fase mais aclamada. Este sentimento é associado à memória de episódios clássicos e à sensação de estar assistindo algo que nunca perde a graça.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 29,
+            "de_n": 40,
+            "freq_pct": 72.5,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 30,
+            "de_n": 40,
+            "freq_pct": 75.0,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": "Comparações com a série em sua fase de ouro",
+            "exemplo_parafraseado": "Reviews deste grupo apontam que o filme não atinge o nível de humor e inteligência das primeiras temporadas da série, e que soa mais como um episódio estendido que um filme.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 24,
+            "de_n": 40,
+            "freq_pct": 60.0,
+            "lift_pp": -15.0,
+            "acima_da_margem": false,
+            "tema": "Fidelidade à série",
+            "exemplo_parafraseado": "Este grupo considera que o filme preserva o espírito e o estilo da série, mantendo a irreverência e a crítica social que são marcas registradas. Os comentários elogiam a fidelidade ao formato de episódios longos, embora espectadores apontem que isso o torna mais parecido com uma longa sequência de episódios do que uma produção cinematográfica.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 10,
+            "de_n": 40,
+            "freq_pct": 25.0,
+            "lift_pp": 5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 8,
+            "de_n": 40,
+            "freq_pct": 20.0,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 7,
+            "de_n": 40,
+            "freq_pct": 17.5,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 11,
+            "de_n": 40,
+            "freq_pct": 27.5,
+            "lift_pp": 10.0,
+            "acima_da_margem": false,
+            "tema": "Falta de originalidade e crítica social",
+            "exemplo_parafraseado": "Reviews criticam o filme por não trazer nada de novo e por parecer uma versão estendida de um episódio da série, com uma mensagem de crítica social pouco convincente ou que não se sustenta em comparação com a série.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 4,
+            "de_n": 40,
+            "freq_pct": 10.0,
+            "lift_pp": -17.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 7,
+            "de_n": 40,
+            "freq_pct": 17.5,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      }
+    ],
+    "contraste": "valorativo",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "resultado/votacao-3/consenso_verificado.jsonl",
+      "classificacao": "existente"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "procura humor que ainda funciona e gags que continuam divertindo",
+        "tema_origem": "POS-A",
+        "bucket_origem": "positivas",
+        "tema_texto": "Humor e piadas",
+        "rotulo_forca": "a maioria"
+      },
+      {
+        "texto": "aprecia ritmo ágil, embora tolere a duração prolongada que pode cansar",
+        "tema_origem": "POS-C",
+        "bucket_origem": "positivas",
+        "tema_texto": "Ritmo e duração",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "busca animação de qualidade com perspectivas e movimentação de câmera cinematográfica",
+        "tema_origem": "POS-D",
+        "bucket_origem": "positivas",
+        "tema_texto": "Animação e qualidade visual",
+        "rotulo_forca": "muitos"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "se incomoda com piadas que soam artificiais, antiquadas ou sem graça para adultos",
+        "tema_origem": "NEG-A",
+        "bucket_origem": "negativas",
+        "tema_texto": "Humor e piadas fracassadas",
+        "rotulo_forca": "cerca de metade"
+      },
+      {
+        "texto": "se irrita com personagens desconectados da série e caracterização forçada ou inconsistente",
+        "tema_origem": "NEG-B",
+        "bucket_origem": "negativas",
+        "tema_texto": "Personagens deslocados e sem identidade",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "dispensa tramas sem novidade e crítica social que não se sustenta",
+        "tema_origem": "NEG-D",
+        "bucket_origem": "negativas",
+        "tema_texto": "Falta de originalidade e crítica social",
+        "rotulo_forca": "muitos"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 60,
+        "peso_texto": "~60% das notas",
+        "nota_de_amostra": null
+      },
+      "talvez_evite": {
+        "peso_pct": 7,
+        "peso_texto": "~7% das notas",
+        "nota_de_amostra": null
+      }
+    },
+    "peso_meio": {
+      "pct": 32,
+      "texto": "~32% das notas ficaram no meio-termo"
+    },
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C",
+        "POS-D"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C",
+        "NEG-D"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [
+        "POS-B"
+      ],
+      "talvez_evite": [
+        "NEG-C"
+      ]
+    },
+    "descartadas": [
+      {
+        "texto": "valoriza o espírito irreverente e a crítica social da série, embora o formato lembre episódios em sequência",
+        "tema_origem": "POS-B",
+        "lado": "vale_a_pena",
+        "flags": [
+          "comprimento"
+        ]
+      },
+      {
+        "texto": "evita ritmo arrastado e roteiro desorganizado, com cenas longas demais",
+        "tema_origem": "NEG-C",
+        "lado": "talvez_evite",
+        "flags": [
+          "exemplo_verbatim"
+        ]
+      }
+    ],
+    "sem_condicao_publicavel": [],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": {
+      "n_reprovadas": 2,
+      "n_aplicadas": 0,
+      "n_saltadas_pelo_modelo": 0,
+      "n_descartadas": 2,
+      "n_recusadas_pelo_modelo": 0
+    },
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 4,
+    "indice_escolhido": 0,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 8,
+        "n_flags": 2,
+        "flags": [
+          "comprimento",
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 8,
+        "n_flags": 3,
+        "flags": [
+          "comprimento",
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 8,
+        "n_flags": 3,
+        "flags": [
+          "comprimento",
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 18396,
+      "completion_tokens": 1095,
+      "cache_hit_tokens": 15773,
+      "cache_miss_tokens": 2623
+    },
+    "latencia_s": 20.05,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

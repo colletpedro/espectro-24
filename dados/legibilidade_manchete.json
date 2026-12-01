@@ -12,16 +12,16 @@
   "imagem": "backdrop_path em w300",
   "alfa": 0.58,
   "pior_caso": {
-    "slug": "catch-me-if-you-can-2002",
-    "largura": 1440,
-    "contraste": 5.518,
-    "luminancia_sem_veu": 0.7831,
-    "contraste_sem_veu": 1.106
+    "slug": "full-metal-jacket",
+    "largura": 700,
+    "contraste": 5.294,
+    "luminancia_sem_veu": 0.8375,
+    "contraste_sem_veu": 1.038
   },
   "fundo_mais_claro": {
-    "slug": "catch-me-if-you-can-2002",
-    "largura": 1440,
-    "luminancia_sem_veu": 0.7831
+    "slug": "full-metal-jacket",
+    "largura": 700,
+    "luminancia_sem_veu": 0.8375
   },
   "filmes": {
     "the-invite-2026": {
@@ -5427,10 +5427,178 @@
         "1920": 6.835
       },
       "caixas_metodo": "limite conservador: imagem inteira; garantia adicional contra branco puro para qualquer caixa"
+    },
+    "full-metal-jacket": {
+      "backdrop_path": "/3k2TRmqMjgt7tcwkYwZQdctnty3.jpg",
+      "caixas": {
+        "700": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1024": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1440": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1920": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "luminancia_sem_veu": {
+        "700": 0.8375,
+        "1024": 0.8375,
+        "1440": 0.8375,
+        "1920": 0.8375
+      },
+      "contraste_com_veu": {
+        "700": 5.294,
+        "1024": 5.294,
+        "1440": 5.294,
+        "1920": 5.294
+      },
+      "caixas_metodo": "limite conservador: imagem inteira; garantia adicional contra branco puro para qualquer caixa"
+    },
+    "american-sniper": {
+      "backdrop_path": "/rl95VDEP3nsUQmGzE0S1S7y6T0N.jpg",
+      "caixas": {
+        "700": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1024": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1440": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1920": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "luminancia_sem_veu": {
+        "700": 0.5296,
+        "1024": 0.5296,
+        "1440": 0.5296,
+        "1920": 0.5296
+      },
+      "contraste_com_veu": {
+        "700": 7.049,
+        "1024": 7.049,
+        "1440": 7.049,
+        "1920": 7.049
+      },
+      "caixas_metodo": "limite conservador: imagem inteira; garantia adicional contra branco puro para qualquer caixa"
+    },
+    "the-simpsons-movie": {
+      "backdrop_path": "/8ln5VUVk7gnNGIb2VNgw8nICDVt.jpg",
+      "caixas": {
+        "700": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1024": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1440": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1920": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "luminancia_sem_veu": {
+        "700": 0.4164,
+        "1024": 0.4164,
+        "1440": 0.4164,
+        "1920": 0.4164
+      },
+      "contraste_com_veu": {
+        "700": 8.023,
+        "1024": 8.023,
+        "1440": 8.023,
+        "1920": 8.023
+      },
+      "caixas_metodo": "limite conservador: imagem inteira; garantia adicional contra branco puro para qualquer caixa"
+    },
+    "eyes-wide-shut": {
+      "backdrop_path": "/aC6wW62V6b0csr5iUnbOjYAqfhg.jpg",
+      "caixas": {
+        "700": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1024": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1440": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1920": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "luminancia_sem_veu": {
+        "700": 0.0812,
+        "1024": 0.0812,
+        "1440": 0.0812,
+        "1920": 0.0812
+      },
+      "contraste_com_veu": {
+        "700": 14.279,
+        "1024": 14.279,
+        "1440": 14.279,
+        "1920": 14.279
+      },
+      "caixas_metodo": "limite conservador: imagem inteira; garantia adicional contra branco puro para qualquer caixa"
     }
   },
   "garantia_novos": {
-    "filmes": 33,
+    "filmes": 37,
     "metodo": "Contraste >=4,5 contra branco puro; cobre qualquer região de qualquer imagem, sem afirmar medição de caixas no navegador.",
     "contraste": 4.669491298394515
   }

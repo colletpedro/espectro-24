@@ -471,6 +471,53 @@ window.ESPECTRO_INDICE = {
    "titulo_difere_do_logo": false
   },
   {
+   "slug": "american-sniper",
+   "titulo": "Sniper Americano",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "American Sniper",
+   "chave_slug": "american sniper",
+   "ano": 2014,
+   "diretor": "Clint Eastwood",
+   "generos": [
+    "Guerra",
+    "Ação"
+   ],
+   "imagens": {
+    "backdrop_path": "/rl95VDEP3nsUQmGzE0S1S7y6T0N.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/rl95VDEP3nsUQmGzE0S1S7y6T0N.jpg",
+    "/nrpivVyJjRQqVDhRTZWVPWqYwQp.jpg",
+    "/dcqI4l0vvGAyLsGGxobNsCVQdNK.jpg",
+    "/p1OUTSc4w7979JaH1mSp4p2FgXQ.jpg",
+    "/1OOp8VKsbv64hStydIxepMxn85d.jpg",
+    "/6QUIEg3CJhHP7an10gwAAiKlzk7.jpg",
+    "/9MjrNKVMMuZlmHzJkIdgIPdfyUP.jpg",
+    "/aVEkkoLLCR7aKZO8gknQegzTUef.jpg",
+    "/eKyKypA1Lo9bh6kWiBdY7NwZ7ve.jpg",
+    "/jnzMSpgArtuKIhmRWhEXaOngtxa.jpg",
+    "/tzatSIWeqfGmFVr3ZVwClAchOEo.jpg",
+    "/uTqu1vSBjhaB7U94guT2ZYMFMJ5.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 12,
+    "medianas": 27,
+    "positivas": 61
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "critica_social",
+   "estreia": "2014-12-25",
+   "entrada": "2026-11-30",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
    "slug": "anatomy-of-a-fall",
    "titulo": "Anatomia de uma Queda",
    "titulo_nativo": null,
@@ -785,7 +832,7 @@ window.ESPECTRO_INDICE = {
    },
    "contraste": "valorativo",
    "eixos_acima": [],
-   "assunto_comum": "tom_atmosfera",
+   "assunto_comum": "impacto_emocional",
    "estreia": "2022-11-18",
    "entrada": "2026-08-22",
    "paises": [
@@ -1264,7 +1311,7 @@ window.ESPECTRO_INDICE = {
      "lift_pp": 40.0
     }
    ],
-   "assunto_comum": "tom_atmosfera",
+   "assunto_comum": "impacto_emocional",
    "estreia": "1988-11-17",
    "entrada": "2026-11-08",
    "paises": [
@@ -1855,6 +1902,55 @@ window.ESPECTRO_INDICE = {
    "titulo_difere_do_logo": false
   },
   {
+   "slug": "eyes-wide-shut",
+   "titulo": "De Olhos Bem Fechados",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Eyes Wide Shut",
+   "chave_slug": "eyes wide shut",
+   "ano": 1999,
+   "diretor": "Stanley Kubrick",
+   "generos": [
+    "Drama",
+    "Thriller",
+    "Mistério"
+   ],
+   "imagens": {
+    "backdrop_path": "/aC6wW62V6b0csr5iUnbOjYAqfhg.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/aC6wW62V6b0csr5iUnbOjYAqfhg.jpg",
+    "/AmYxFCiZRhEzB091pF93XYdAE6.jpg",
+    "/pNlRpt8Ts8D13cONG6voSu1jAyl.jpg",
+    "/1IMuVheTIChtdE977iMdfOaAv4Q.jpg",
+    "/62HTXxAx9NLzOdfrPOzWDTdLzLS.jpg",
+    "/5btOj6T6UvjlvTpZ9uP7mRrEBS9.jpg",
+    "/8bzCH2lKoegNR6v8RNXgFncfpeU.jpg",
+    "/cpOML3PFPgupGoZIIIjZuSbLBJh.jpg",
+    "/gRoHRfz87Hc3I62XtycJbPf0oho.jpg",
+    "/n35CFQVTY0X1Wyz3dzChGr5TXGx.jpg",
+    "/rSa6MwZ17FMQZkk6VERVspcDsNN.jpg",
+    "/tw1USASUI6oaSYNQqgB2qsRHsB9.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 5,
+    "medianas": 14,
+    "positivas": 81
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "tom_atmosfera",
+   "estreia": "1999-07-16",
+   "entrada": "2026-11-30",
+   "paises": [
+    "GB",
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
    "slug": "fight-club",
    "titulo": "Clube da Luta",
    "titulo_nativo": null,
@@ -2013,6 +2109,54 @@ window.ESPECTRO_INDICE = {
     "classe": "claro",
     "titulo": "Sexta-Feira 13"
    },
+   "titulo_difere_do_logo": false
+  },
+  {
+   "slug": "full-metal-jacket",
+   "titulo": "Nascido Para Matar",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Full Metal Jacket",
+   "chave_slug": "full metal jacket",
+   "ano": 1987,
+   "diretor": "Stanley Kubrick",
+   "generos": [
+    "Drama",
+    "Guerra"
+   ],
+   "imagens": {
+    "backdrop_path": "/3k2TRmqMjgt7tcwkYwZQdctnty3.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/3k2TRmqMjgt7tcwkYwZQdctnty3.jpg",
+    "/yYderAvjtKnYLBxKujVpmKTVlOM.jpg",
+    "/2lxknMn7EMpDuhFX9Dj2k6lHmEA.jpg",
+    "/2cq8DTaRjOOJMQR6DIiKmesPFq8.jpg",
+    "/rozrhgoPFiGM9i0569JJiQ2r15r.jpg",
+    "/8sGveSeOboM5h43zOfV46yzT7nl.jpg",
+    "/e9Oiv7nokIhOoCNfxL0XDzfnu3v.jpg",
+    "/hEfbYVLVtVRrtFfC2rDzayItuA2.jpg",
+    "/k2aqyjY18YCIhYOgzszQIsgZNn5.jpg",
+    "/mtl2aSxFWetR20etNkB11BikuI4.jpg",
+    "/q8yNLT8BpHRQ5R6xRuQluWxRXsT.jpg",
+    "/tU0eHryoKAAibxWfMjscKLHT7cr.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 1,
+    "medianas": 9,
+    "positivas": 90
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "critica_social",
+   "estreia": "1987-06-26",
+   "entrada": "2026-11-30",
+   "paises": [
+    "GB",
+    "US"
+   ],
+   "logo": null,
    "titulo_difere_do_logo": false
   },
   {
@@ -6099,6 +6243,54 @@ window.ESPECTRO_INDICE = {
    "assunto_comum": "atuacao",
    "estreia": "1991-02-14",
    "entrada": "2026-11-08",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
+   "slug": "the-simpsons-movie",
+   "titulo": "Os Simpsons: O Filme",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "The Simpsons Movie",
+   "chave_slug": "the simpsons movie",
+   "ano": 2007,
+   "diretor": "David Silverman",
+   "generos": [
+    "Animação",
+    "Comédia",
+    "Família"
+   ],
+   "imagens": {
+    "backdrop_path": "/8ln5VUVk7gnNGIb2VNgw8nICDVt.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/8ln5VUVk7gnNGIb2VNgw8nICDVt.jpg",
+    "/3rfGBdNJRJTNETuBuqrDp9lqEyv.jpg",
+    "/pkKUjRqbA34wE2urUrn96ReFGM.jpg",
+    "/kcZREw61J6AfR4gBmDPNA48NkPu.jpg",
+    "/nAkbXZqrg45MhiJ5KAvWNLkrYLN.jpg",
+    "/r6v679SKimsNbC5PeMbD4OFjE2M.jpg",
+    "/7ZMmNFvcw4E6uhZ5LgzbuHpzDfV.jpg",
+    "/c1qO8ZAegE7htuvKPAveocFr7MO.jpg",
+    "/gvBsPoiwvphPDUJU726tJqhz0fM.jpg",
+    "/mjsP1Cp0tI0TaQe7Wx0bxrkJSAu.jpg",
+    "/rCTcWMCYxx9FOBNu86t01DDQSNh.jpg",
+    "/umRfSiGe6YtP37qOa0XRNjFvvVW.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 7,
+    "medianas": 32,
+    "positivas": 60
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "comparacoes",
+   "estreia": "2007-07-25",
+   "entrada": "2026-11-30",
    "paises": [
     "US"
    ],
