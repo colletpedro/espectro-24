@@ -173,6 +173,47 @@
    "titulo_difere_do_logo": false,
    "tmdb_id": 15804
   },
+  "a-fistful-of-dollars": {
+   "classe": "escuro_mono",
+   "classe_medida": "escuro_mono",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 1536,
+    "file_path": "/hFItMqrU5KmUdAjFqSDnTvTeIVf.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 3833,
+    "medida_w500": {
+     "altura_medida": 200,
+     "contraste_wcag": 1.103,
+     "croma_medio": 0.0,
+     "fracao_escura": 1.0,
+     "fracao_opaca": 0.5621,
+     "largura_medida": 499,
+     "luminancia_media": 0.0047,
+     "luminancia_relativa_media": 0.0004,
+     "pixels_opacos": 56094,
+     "saturacao_media": 0.0003,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "A Fistful of Dollars",
+    "vote_average": 0.0,
+    "vote_count": 0
+   },
+   "logos_disponiveis": {
+    "en": 5,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 5,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 391
+  },
   "aftersun": {
    "classe": "claro",
    "classe_medida": "claro",

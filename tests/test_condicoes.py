@@ -379,6 +379,64 @@ def _sem_excecao_do_leon(d, b, proibidos):
     return b, C.algarismos_proibidos_no_briefing(b)
 
 
+_EXCECAO_FISTFUL = {"slug": "a-fistful-of-dollars", "item": "NEG-B", "origem": ("buckets", 0, "temas", 1),
+                    "texto": "100 minutos", "algarismos": ["100"]}
+
+
+def _sem_excecao_do_fistful(d, b, proibidos):
+    """[2026-12-01, decisão do dono: exceção estreita de DURAÇÃO em minutos] Só `a-fistful-of-dollars`, só o bullet NEG-B
+    (negativas, "Ritmo lento e duração excessiva": "a duração de 100 minutos", que é a duração do filme), só a string
+    "100 minutos". O texto não foi editado (é o que o dono leu e aprovou); a exceção é do TESTE, como a do leon. Qualquer
+    outro algarismo, ou a exceção obsoleta (bullet mudou, item fora da seleção, algarismo sumiu), faz o teste falhar."""
+    e = _EXCECAO_FISTFUL
+    nó = d
+    for k in e["origem"]:
+        nó = nó[k]
+    assert e["texto"] in nó["exemplo_parafraseado"], "exceção obsoleta: origem"
+    assert e["texto"] in b["idx"][e["item"]]["exemplo"], "exceção obsoleta: idx"
+    sel = [t for ts in b["selecao"].values() for t in ts if t["id"] == e["item"]]
+    assert len(sel) == 1 and e["texto"] in sel[0]["exemplo"], "exceção obsoleta: item na seleção"
+    assert proibidos == e["algarismos"], f"exceção obsoleta ou outro algarismo no filme: {proibidos}"
+    sel[0]["exemplo"] = sel[0]["exemplo"].replace(e["texto"], "XX minutos")
+    return b, C.algarismos_proibidos_no_briefing(b)
+
+
+def _fistful():
+    caminho = RESULTADO / "a-fistful-of-dollars.json"
+    if not caminho.exists():
+        pytest.skip("a-fistful-of-dollars.json indisponível neste checkout")
+    d = json.loads(caminho.read_text(encoding="utf-8"))
+    return d, C.montar_briefing(d)
+
+
+def test_excecao_de_duracao_do_fistful_vale_hoje_e_zera_o_algarismo():
+    import copy
+    d, b = _fistful()
+    proibidos = C.algarismos_proibidos_no_briefing(b)
+    assert proibidos == ["100"]
+    _, depois = _sem_excecao_do_fistful(copy.deepcopy(d), copy.deepcopy(b), proibidos)
+    assert depois == []
+
+
+def test_excecao_de_duracao_do_fistful_obsoleta_ou_alargada_dispara():
+    import copy
+    d, b = _fistful()
+    proibidos = C.algarismos_proibidos_no_briefing(b)
+    d1 = copy.deepcopy(d)
+    d1["buckets"][0]["temas"][1]["exemplo_parafraseado"] = d1["buckets"][0]["temas"][1][
+        "exemplo_parafraseado"].replace("100 minutos", "muito tempo")
+    with pytest.raises(AssertionError, match="origem"):
+        _sem_excecao_do_fistful(d1, copy.deepcopy(b), proibidos)
+    with pytest.raises(AssertionError, match="obsoleta"):
+        _sem_excecao_do_fistful(copy.deepcopy(d), copy.deepcopy(b), [])
+    with pytest.raises(AssertionError, match="obsoleta ou outro algarismo"):
+        _sem_excecao_do_fistful(copy.deepcopy(d), copy.deepcopy(b), ["100", "3"])
+    b2 = copy.deepcopy(b)
+    b2["selecao"]["talvez_evite"] = [t for t in b2["selecao"]["talvez_evite"] if t["id"] != "NEG-B"]
+    with pytest.raises(AssertionError, match="item na seleção"):
+        _sem_excecao_do_fistful(copy.deepcopy(d), b2, proibidos)
+
+
 def _leon():
     caminho = RESULTADO / "leon-the-professional.json"
     if not caminho.exists():
@@ -512,6 +570,8 @@ def test_briefing_nao_tem_algarismo_proibido_em_nenhum_filme():
             b, proibidos = _sem_excecao_do_porco_rosso(d, b, proibidos)
         elif d["slug"] == _EXCECAO_LEON["slug"]:
             b, proibidos = _sem_excecao_do_leon(d, b, proibidos)
+        elif d["slug"] == _EXCECAO_FISTFUL["slug"]:
+            b, proibidos = _sem_excecao_do_fistful(d, b, proibidos)
         assert proibidos == [], d["slug"]
 
 

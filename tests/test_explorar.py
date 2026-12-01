@@ -321,7 +321,7 @@ def test_contagens_da_home_batem_com_filmes_filtrado():
     assert len(out["r"]) > 40
     for k, chave, n_home, n_filmes in out["r"]:
         assert n_home == n_filmes, (k, chave, n_home, n_filmes)
-    assert "obsession-2025" not in out["pagina"] and len(out["pagina"]) == 141  # 136 publicados - obsession-2025 (2026-11-26: + boogie-nights; 2026-11-30: + platoon, the-seventh-seal, hotel-rwanda, full-metal-jacket, american-sniper, the-simpsons-movie, eyes-wide-shut)
+    assert "obsession-2025" not in out["pagina"] and len(out["pagina"]) == 142  # 136 publicados - obsession-2025 (2026-11-26: + boogie-nights; 2026-11-30: + platoon, the-seventh-seal, hotel-rwanda, full-metal-jacket, american-sniper, the-simpsons-movie, eyes-wide-shut)
     opcoes = out["opcoes"]
     t = {i["chave"]: i["n"] for i in opcoes["genero"]}
     assert t["terror"] == 17

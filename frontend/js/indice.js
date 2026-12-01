@@ -273,6 +273,54 @@ window.ESPECTRO_INDICE = {
    "titulo_difere_do_logo": true
   },
   {
+   "slug": "a-fistful-of-dollars",
+   "titulo": "Por um Punhado de Dólares",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "A Fistful of Dollars",
+   "chave_slug": "a fistful of dollars",
+   "ano": 1964,
+   "diretor": "Sergio Leone",
+   "generos": [
+    "Faroeste"
+   ],
+   "imagens": {
+    "backdrop_path": "/9gMkOYzk7P9QXwndhLRAC8cMZcJ.jpg",
+    "backdrop_largura": 1920,
+    "backdrop_altura": 1080
+   },
+   "stills": [
+    "/wqm1UTzfY1YsapQ8HZdDJVlgC8R.jpg",
+    "/rTJRWO9zHcB29JecTXHg0wUa4Xs.jpg",
+    "/5hJY0f2gW9FOAne4SZTMI7z6Tbb.jpg",
+    "/ajSdS9W7gqhYWeoFOZa9ZrbNx3V.jpg",
+    "/pItgaB1HImjn4YqWWIn3NDMdXeH.jpg",
+    "/djzllg8G6AZOgM2zxbPXFBLvOVZ.jpg",
+    "/7Jro9BCW0hixRX6OXZioKJCEEhO.jpg",
+    "/Asm47Ga5ARhhTfPoJlleZBVzDqY.jpg",
+    "/bUwWIJeLU2585SJkq4nX63E8sss.jpg",
+    "/hKGa0O9krVJ5DahzvTpOxY7W5GX.jpg",
+    "/j0ZpxLDoKNpcEGWeC93jBiFF2Im.jpg",
+    "/r3NCPWUiWEsnYPaxTBnQVTtOIyW.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 1,
+    "medianas": 12,
+    "positivas": 87
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "som_trilha",
+   "estreia": "1964-09-12",
+   "entrada": "2026-12-01",
+   "paises": [
+    "DE",
+    "IT",
+    "ES"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
    "slug": "aftersun",
    "titulo": "Aftersun",
    "titulo_nativo": null,

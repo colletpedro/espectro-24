@@ -170,7 +170,8 @@ def test_todos_os_candidatos_aparecem_dentro_do_ciclo():
     assert set(out["vd"][:len(dec)]) == set(dec)
     # gêneros: nenhum repete antes de os N terem aparecido (2 por semana)
     n = len(gen)
-    assert n == 15
+    # [2026-12-01] a-fistful-of-dollars (com for-a-few-dollars-more) leva um gênero ao limiar de candidatos: 15 -> 16
+    assert n == 16
     ciclo = out["vg"][:n]
     assert len(set(ciclo)) == n and set(ciclo) == set(gen)
 

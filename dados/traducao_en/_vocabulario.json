@@ -8,6 +8,7 @@
   "Comédia": "Comedy",
   "Romance": "Romance",
   "Crime": "Crime",
+  "Faroeste": "Western",
   "Fantasia": "Fantasy",
   "Família": "Family",
   "Terror": "Horror",
@@ -16,7 +17,6 @@
   "Thriller": "Thriller",
   "História": "History",
   "Animação": "Animation",
-  "Faroeste": "Western",
   "Música": "Music",
   "Ritmo lento e tédio": "Slow pacing and boredom",
   "Ritmo lento ou arrastado": "Slow or dragging pacing",
@@ -30,6 +30,9 @@
   "Estrutura narrativa não linear": "Nonlinear narrative structure",
   "Duração excessiva e ritmo lento": "Excessive runtime and slow pacing",
   "Qualidade técnica e visual": "Technical and visual quality",
+  "Ritmo lento e duração excessiva": "Slow pacing and excessive runtime",
+  "Fotografia e estilo visual": "Cinematography and visual style",
+  "Fotografia e direção de Sergio Leone": "Sergio Leone's cinematography and direction",
   "Expectativa versus realidade": "Expectation versus reality",
   "Falta de conexão emocional": "Lack of emotional connection",
   "Ritmo lento e falta de dinamismo": "Slow pacing and lack of dynamism",
@@ -45,7 +48,6 @@
   "Som e trilha sonora": "Sound and score",
   "Ritmo arrastado e tédio": "Dragging pacing and boredom",
   "Dificuldade de conexão emocional com os personagens": "Difficulty connecting emotionally with the characters",
-  "Ritmo lento e duração excessiva": "Slow pacing and excessive runtime",
   "Fotografia e aspectos técnicos": "Cinematography and technical aspects",
   "Atuações e personagens": "Performances and characters",
   "Impacto emocional": "Emotional impact",
@@ -94,7 +96,6 @@
   "Atuação infantil irritante": "Irritating child performance",
   "Atmosfera e fotografia elogiadas": "Praised atmosphere and cinematography",
   "Atuação de Adrien Brody": "Adrien Brody's performance",
-  "Fotografia e estilo visual": "Cinematography and visual style",
   "Atuações do elenco principal": "Lead cast performances",
   "Atuações e personagens marcantes": "Memorable performances and characters",
   "Trilha sonora e uso da música": "Soundtrack and use of music",
@@ -174,7 +175,6 @@
  "_orfaos": {
   "Excesso de diálogos e falta de ação": "Too much dialogue and lack of action",
   "ritmo lento e longa duração": "slow pacing and long runtime",
-  "Ritmo lento e falta de tensão": "Slow pacing and lack of tension",
-  "Fotografia e direção de Sergio Leone": "Sergio Leone's cinematography and direction"
+  "Ritmo lento e falta de tensão": "Slow pacing and lack of tension"
  }
 }

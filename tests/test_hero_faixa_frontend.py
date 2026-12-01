@@ -469,8 +469,10 @@ def test_o_primeiro_quadro_da_faixa_e_o_backdrop_publicado_ou_gemeo_dele():
     # [2026-12-01, lote 1 do C22] aladdin-2019, for-a-few-dollars-more e green-book são o 23º, o 24º e o 25º caso,
     # do MESMO padrão (a trava de pHash ≤ 2× o limiar acima passou para os três). Só a lista nomeada cresceu;
     # registrado no relatório do dono.
+    # [2026-12-01] a-fistful-of-dollars (publicado depois do lote 1, com a exceção de duração do dono) é o 26º caso,
+    # do mesmo padrão (a trava de pHash acima passou para ele); só a lista nomeada cresceu.
     assert divergentes == [
-        "12-angry-men", "2001-a-space-odyssey", "aladdin-2019", "alien", "anatomy-of-a-fall",
+        "12-angry-men", "2001-a-space-odyssey", "a-fistful-of-dollars", "aladdin-2019", "alien", "anatomy-of-a-fall",
         "cats-2019", "chinatown", "cinema-paradiso", "django-unchained", "dune-2021",
         "dune-part-two", "everything-everywhere-all-at-once", "for-a-few-dollars-more",
         "friday-the-13th-2009", "goodfellas", "green-book", "guillermo-del-toros-pinocchio",
