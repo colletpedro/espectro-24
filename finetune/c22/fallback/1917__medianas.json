@@ -1,0 +1,201 @@
+{
+ "slug": "1917",
+ "bucket": "medianas",
+ "quantidade_fallback": "aceito",
+ "pendentes_antes": 1,
+ "pendentes_depois": 0,
+ "n_temas_antes": 6,
+ "n_temas_depois": 6,
+ "bucket_final_antes": {
+  "temas": [
+   {
+    "tema": "Fotografia e técnica cinematográfica impressionantes",
+    "mencoes_aproximadas": 25,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas destacam a fotografia de Roger Deakins, a iluminação e a cinematografia de plano sequência, descrevendo a experiência visual como espetacular e técnica impressionante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas destacam a fotografia de Roger Deakins, a iluminação e a cinematografia de plano sequência, descrevendo a experiência visual como espetacular e técnica impressionante.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e tensão da filmagem em plano sequência",
+    "mencoes_aproximadas": 20,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas mencionam que a técnica de plano sequência mantém uma tensão constante e uma sensação de imersão, mas também que, em certos momentos, a experiência se torna cansativa ou repetitiva.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas mencionam que a técnica de plano sequência mantém uma tensão constante e uma sensação de imersão, mas também que, em alguns momentos, a experiência se torna cansativa ou repetitiva.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de conexão emocional com a história",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas apontam que, apesar da qualidade técnica, o filme não conseguiu engajar emocionalmente ou criar um envolvimento com os personagens e a trama.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas apontam que, apesar da qualidade técnica, o filme não conseguiu engajar emocionalmente ou criar um envolvimento com os personagens e a trama.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e história considerados simples ou sem impacto",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca que a história é linear e sem muitos desvios, e que o roteiro não apresenta reviravoltas ou complexidade suficiente para manter o interesse por todo o filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Atuações e desempenho dos atores",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas mencionam que as atuações são competentes, especialmente a do protagonista, mas que a falta de desenvolvimento dos personagens limita o impacto da performance.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas mencionam que as atuações são competentes, especialmente a do protagonista, mas que a falta de desenvolvimento dos personagens limita o impacto da performance.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação com outras obras e expectativas",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas comparam o filme a outras produções do gênero e dizem que, embora tecnicamente bom, não se sobressai de forma significativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas comparam o filme a outras produções do gênero e dizem que, embora tecnicamente bom, não se sobressai de forma significativa.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas destacam a qualidade técnica e a fotografia impressionantes, mas apontam que o filme não conseguiu criar uma conexão emocional ou envolvimento com a história e os personagens, resultando em uma experiência visual espetacular, porém sem impacto emocional significativo.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Fotografia e técnica impressionantes",
+    "mencoes_aproximadas": 25,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas elogiam a fotografia de Roger Deakins, a iluminação, a composição das cenas e o trabalho de direção de arte, descrevendo o filme como visualmente belo e técnico impressionante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews medianas elogiam a fotografia de Roger Deakins, a iluminação, a composição das cenas e o trabalho de direção de arte, descrevendo o filme como visualmente belo e técnico impressionante.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e história pouco impactantes",
+    "mencoes_aproximadas": 20,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca que o roteiro é simples, a história pouco envolvente e a narrativa carece de profundidade, resultando em um filme que impressiona tecnicamente, mas não emociona.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Plano-sequência como atrativo e desafio",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas mencionam que o formato de plano-sequência é um ponto marcante e impressionante, mas que em certos momentos pode parecer mais um artifício do que um recurso que aprofunda a experiência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As reviews medianas mencionam que o formato de plano-sequência é um ponto marcante e impressionante, mas que em alguns momentos pode parecer mais um artifício do que um recurso que aprofunda a experiência.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e desenvolvimento de personagens",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas elogiam as atuações de George MacKay e裘德·洛, mas criticam que o desenvolvimento dos personagens é superficial e que a empatia com os protagonistas é difícil de construir.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas elogiam as atuações de George MacKay e裘德·洛, mas criticam que o desenvolvimento dos personagens é superficial e que a empatia com os protagonistas é difícil de construir.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tensão e ritmo",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Há reviews medianas que apontam que o ritmo é constante e a tensão mantém o espectador em alerta, mas outras consideram que a longa duração e o formato plano-sequência tornam a experiência cansativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Expectativa vs. realidade",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo menciona que, apesar da qualidade técnica, o filme não correspondeu às expectativas criadas pela sua reputação, resultando em uma experiência que impressiona, mas não emociona.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas destacam a impressionante fotografia e a técnica de plano-sequência, mas criticam o roteiro e a história por serem pouco impactantes e superficiais, resultando em um filme que impressiona tecnicamente, mas não envolve emocionalmente.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "parede_s": 162.0,
+ "telemetria": [
+  {
+   "ts": "2026-12-01T01:11:11+00:00",
+   "modelo": "espectro-qwen3-8b-treinado:latest",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado:latest",
+   "gguf_sha256": "e488697e7215f12c35c7fdfe9206a5af4438bfe47512a91a8698ad98cdcd6eac",
+   "sha_conferido": true,
+   "system_sha256": "2228f4659da2c47333f6fa3e33f940770eff5e91bf4eb7c64647d92cd71a1dcc",
+   "num_ctx": 12288,
+   "num_ctx_metodo": "estimado",
+   "amostragem": {
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "min_p": 0.0,
+    "repeat_penalty": 1.0
+   },
+   "seed": 20261019,
+   "think": "false",
+   "finish_reason": "stop",
+   "latencia_s": 162.03,
+   "leitura_prompt_s": 30.956,
+   "geracao_s": 95.474,
+   "carga_s": 33.491,
+   "prompt_eval_count": 6021,
+   "eval_count": 715
+  }
+ ],
+ "ts": "2026-12-01T01:11:11+00:00"
+}

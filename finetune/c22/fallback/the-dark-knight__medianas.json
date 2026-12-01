@@ -1,0 +1,201 @@
+{
+ "slug": "the-dark-knight",
+ "bucket": "medianas",
+ "quantidade_fallback": "aceito",
+ "pendentes_antes": 1,
+ "pendentes_depois": 0,
+ "n_temas_antes": 6,
+ "n_temas_depois": 6,
+ "bucket_final_antes": {
+  "temas": [
+   {
+    "tema": "Atuação de Heath Ledger como Joker",
+    "mencoes_aproximadas": 25,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A atuação de Heath Ledger como Joker é citada como o ponto forte do filme, com espectadores considerando que ele eleva a produção e que seu desempenho é um dos melhores da trilogia. No entanto, espectadores apontam que ele carrega o filme demais e que o personagem carece de profundidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A atuação de Heath Ledger como Joker é frequentemente citada como o ponto forte do filme, com muitos considerando que ele eleva a produção e que seu desempenho é um dos melhores da trilogia. No entanto, alguns apontam que ele carrega o filme demais e que o personagem carece de profundidade.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e desenvolvimento de personagens",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O roteiro é criticado por ser confuso, ter falta de desenvolvimento para os personagens e apresentar conveniências narrativas. Espectadores comentam que o Batman se torna um personagem plano e que a trama exige muita confiança do espectador.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O roteiro é criticado por ser confuso, ter falta de desenvolvimento para os personagens e apresentar conveniências narrativas. Vários comentam que o Batman se torna um personagem plano e que a trama exige muita confiança do espectador.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Duração e ritmo",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A longa duração do filme é um ponto recorrente de reclamação, com espectadores sentindo que a trama se arrasta e que a falta de ritmo compromete a experiência. Reviews mencionam que a segunda metade é mais envolvente do que a primeira.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A longa duração do filme é um ponto recorrente de reclamação, com muitos sentindo que a trama se arrasta e que a falta de ritmo compromete a experiência. Algumas reviews mencionam que a segunda metade é mais envolvente do que a primeira.",
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Falta de desenvolvimento de personagens femininas",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A representação feminina é criticada por ser superficial e não contribuir significativamente para a trama. Espectadores apontam que as mulheres são reduzidas a personagens secundárias e que a trama não dá espaço para que elas sejam desenvolvidas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A representação feminina é frequentemente criticada por ser superficial e não contribuir significativamente para a trama. Muitos apontam que as mulheres são reduzidas a personagens secundárias e que a trama não dá espaço para que elas sejam desenvolvidas.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro de ação e seqüências",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As sequências de ação são elogiadas, especialmente as de abertura, mas reviews mencionam que a falta de ritmo e a duração excessiva tornam parte do filme tediosa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As sequências de ação são elogiadas, especialmente as de abertura, mas algumas reviews mencionam que a falta de ritmo e a duração excessiva tornam parte do filme tediosa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparações com outras produções",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews comparam o filme a outras produções da trilogia e a outras trilogias de super-heróis, apontando que ele não atinge o nível dos predecessores ou que é superestimado em relação à sua qualidade real.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews comparam o filme a outras produções da trilogia e a outras trilogias de super-heróis, muitas vezes apontando que ele não atinge o nível dos predecessores ou que é superestimado em relação à sua qualidade real.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas destacam a atuação de Heath Ledger como Joker como o principal ponto positivo, mas apontam críticas recorrentes ao roteiro e ao desenvolvimento dos personagens, especialmente o Batman e a falta de profundidade feminina. A longa duração também é um ponto negativo comum.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuação de Heath Ledger como Joker",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A atuação de Heath Ledger como Joker é citada como o ponto alto do filme, com espectadores apreciando a capacidade do ator em transmitir a loucura e o caos do personagem, embora espectadores considerem que ele carrega o filme demais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A atuação de Heath Ledger como Joker é frequentemente citada como o ponto alto do filme, com muitos apreciando a capacidade do ator em transmitir a loucura e o caos do personagem, embora alguns considerem que ele carrega o filme demais.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e desenvolvimento dos personagens",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O roteiro e o desenvolvimento dos personagens são apontados como pontos fracos, com críticas a arcos que soam apressados, falta de profundidade em personagens secundários e roteiro que oscila entre seriedade e exagero.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O roteiro e o desenvolvimento dos personagens são frequentemente apontados como pontos fracos, com críticas a arcos que soam apressados, falta de profundidade em personagens secundários e roteiro que oscila entre seriedade e exagero.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Duração e ritmo",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A duração e o ritmo do filme são mencionados como um problema, com espectadores achando que a trama é longa demais, arrastada em certos momentos e que poderia ter sido encurtada para melhorar a experiência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A duração e o ritmo do filme são mencionados como um problema, com muitos achando que a trama é longa demais, arrastada em certos momentos e que poderia ter sido encurtada para melhorar a experiência.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação com outras adaptações",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas comparam este filme com outras adaptações do Batman e da Marvel, dizendo que ele é melhor do que certas versões anteriores, mas que não se sobressai em relação a outras obras do gênero.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews medianas comparam este filme com outras adaptações do Batman e da Marvel, dizendo que ele é melhor do que algumas versões anteriores, mas que não se sobressai em relação a outras obras do gênero.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e efeitos práticos",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia e os efeitos práticos são elogiados por espectadores, especialmente o uso do IMAX, mas outros comentam que os efeitos são práticos, porém a direção de ação e as sequências de ação podem soar repetitivas ou forçadas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A fotografia e os efeitos práticos são elogiados por alguns, especialmente o uso do IMAX, mas outros comentam que os efeitos são práticos, porém a direção de ação e as sequências de ação podem soar repetitivas ou forçadas.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e subtrama de mulheres",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A representação das mulheres e o roteiro são criticados por espectadores, que apontam que as personagens femininas são pouco desenvolvidas, com pouca presença e que a trama não passa pela Bechdel Test.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A representação das mulheres e o roteiro são criticados por vários espectadores, que apontam que as personagens femininas são pouco desenvolvidas, com pouca presença e que a trama não passa pela Bechdel Test.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas destacam a atuação de Heath Ledger como o maior ponto positivo do filme, mas apontam problemas com o roteiro, desenvolvimento dos personagens e ritmo. Este grupo geralmente considera o filme bom, mas não a melhor adaptação do Batman ou uma obra de referência.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "parede_s": 109.2,
+ "telemetria": [
+  {
+   "ts": "2026-12-01T01:35:24+00:00",
+   "modelo": "espectro-qwen3-8b-treinado:latest",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado:latest",
+   "gguf_sha256": "e488697e7215f12c35c7fdfe9206a5af4438bfe47512a91a8698ad98cdcd6eac",
+   "sha_conferido": true,
+   "system_sha256": "2228f4659da2c47333f6fa3e33f940770eff5e91bf4eb7c64647d92cd71a1dcc",
+   "num_ctx": 13312,
+   "num_ctx_metodo": "estimado",
+   "amostragem": {
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "min_p": 0.0,
+    "repeat_penalty": 1.0
+   },
+   "seed": 20261019,
+   "think": "false",
+   "finish_reason": "stop",
+   "latencia_s": 109.17,
+   "leitura_prompt_s": 8.93,
+   "geracao_s": 93.195,
+   "carga_s": 4.984,
+   "prompt_eval_count": 6264,
+   "eval_count": 770
+  }
+ ],
+ "ts": "2026-12-01T01:35:24+00:00"
+}

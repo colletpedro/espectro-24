@@ -1,0 +1,201 @@
+{
+ "slug": "a-fistful-of-dollars",
+ "bucket": "medianas",
+ "quantidade_fallback": "aceito",
+ "pendentes_antes": 1,
+ "pendentes_depois": 0,
+ "n_temas_antes": 6,
+ "n_temas_depois": 6,
+ "bucket_final_antes": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e duração excessiva",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas reclamam que o filme demora a engrenar e se estende demais, tornando a experiência cansativa, embora ainda assim seja divertido para quem gosta do gênero.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas reclamam que o filme demora a engrenar e se estende demais, tornando a experiência cansativa, embora ainda assim seja divertido para quem gosta do gênero.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de envolvimento com a trama",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo aponta que a história é confusa e difícil de acompanhar, com personagens secundários que parecem deslocados e uma narrativa que não sustenta a atenção ao longo da exibição.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e charme de Clint Eastwood",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A atuação de Clint Eastwood é destacada como um ponto forte, com sua presença e expressões faciais contribuindo para o carisma do protagonista.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A atuação de Clint Eastwood é frequentemente destacada como um ponto forte, com sua presença e expressões faciais contribuindo para o carisma do protagonista.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e direção de Sergio Leone",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A direção de Sergio Leone e a fotografia com pós-sonorização são elogiadas, mas espectadores consideram que o estilo se torna repetitivo ou excessivamente chato para o gosto de parte do público.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A direção de Sergio Leone e a fotografia com pós-sonorização são elogiadas, mas alguns consideram que o estilo se torna repetitivo ou excessivamente chato para o gosto de parte do público.",
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Música de Ennio Morricone",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A trilha sonora de Ennio Morricone é amplamente elogiada por sua grandiosidade e capacidade de elevar o filme, sendo descrita como um dos maiores pontos altos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A trilha sonora de Ennio Morricone é amplamente elogiada por sua grandiosidade e capacidade de elevar o filme, sendo frequentemente descrita como um dos maiores pontos altos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação com Yojimbo e outras obras",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas mencionam que o filme se parece demais com Yojimbo e que, embora reconheçam a influência do filme japonês, sentem que a originalidade é limitada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas mencionam que o filme se parece demais com Yojimbo e que, embora reconheçam a influência do filme japonês, sentem que a originalidade é limitada.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas destacam que, apesar de reconhecerem a importância histórica e a qualidade técnica do filme, muitos sentem que o ritmo é lento e a trama não é tão envolvente quanto as outras obras da trilogia, tornando a experiência mais arrastada do que divertida.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e duração excessiva",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores sentiram que o filme é arrastado e demora a engrenar, com uma trama que parece não avançar de forma fluida. Mesmo com momentos divertidos, o ritmo não sustenta a atenção por todo o tempo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Vários espectadores sentiram que o filme é arrastado e demora a engrenar, com uma trama que parece não avançar de forma fluida. Mesmo com momentos divertidos, o ritmo não sustenta a atenção por todo o tempo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro fraco e trama confusa",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores comentaram que a história é simples e pouco envolvente, com personagens secundários que não contribuem para a narrativa de forma significativa. A construção da trama soa convolvida e sem muito desenvolvimento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Alguns comentaram que a história é simples e pouco envolvente, com personagens secundários que não contribuem para a narrativa de forma significativa. A construção da trama soa convolvida e sem muito desenvolvimento.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e direção de Sergio Leone",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A direção de Sergio Leone é elogiada por sua linguagem visual marcante, com planos de rosto e composição de cenas que influenciaram a fotografia de filmes posteriores. No entanto, espectadores acham que o estilo ainda se sente um pouco rígido.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A direção de Sergio Leone é elogiada por sua linguagem visual marcante, com planos de rosto e composição de cenas que influenciaram a fotografia de muitos filmes posteriores. No entanto, alguns acham que o estilo ainda se sente um pouco rígido.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e score de Ennio Morricone",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A trilha sonora, especialmente a composição de Ennio Morricone, é destacada como um dos pontos altos do filme, sendo descrita como iconica e que eleva a experiência cinematográfica.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A trilha sonora, especialmente a composição de Ennio Morricone, é frequentemente destacada como um dos pontos altos do filme, sendo descrita como iconica e que eleva a experiência cinematográfica.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Clint Eastwood",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A atuação de Clint Eastwood é mencionada como um dos pilares do filme, com seu charme e expressão facial contribuindo para a personagem de forma marcante, mesmo que espectadores achem que o personagem ainda não tenha o mesmo impacto que em filmes posteriores.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A atuação de Clint Eastwood é mencionada como um dos pilares do filme, com seu charme e expressão facial contribuindo para a personagem de forma marcante, mesmo que alguns achem que o personagem ainda não tenha o mesmo impacto que em filmes posteriores.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação com outras obras da trilogia e com Yojimbo",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este filme é comparado ao Yojimbo de Kurosawa e ao Good, the Bad and the Ugly, sendo considerado o menos favorito da trilogia. Espectadores apontam que ele se parece muito com Yojimbo, mas não deixa a mesma impressão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este filme é frequentemente comparado ao Yojimbo de Kurosawa e ao Good, the Bad and the Ugly, sendo considerado o menos favorito da trilogia. Alguns apontam que ele se parece muito com Yojimbo, mas não deixa a mesma impressão.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas destacam que o filme é um clássico de cinema, com uma trilha sonora marcante e uma direção visual influente. No entanto, muitos apontam que o ritmo é lento e a trama pouco envolvente, o que contribui para uma experiência que é apenas razoavelmente divertida.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "parede_s": 108.4,
+ "telemetria": [
+  {
+   "ts": "2026-12-01T01:15:38+00:00",
+   "modelo": "espectro-qwen3-8b-treinado:latest",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado:latest",
+   "gguf_sha256": "e488697e7215f12c35c7fdfe9206a5af4438bfe47512a91a8698ad98cdcd6eac",
+   "sha_conferido": true,
+   "system_sha256": "2228f4659da2c47333f6fa3e33f940770eff5e91bf4eb7c64647d92cd71a1dcc",
+   "num_ctx": 12288,
+   "num_ctx_metodo": "estimado",
+   "amostragem": {
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "min_p": 0.0,
+    "repeat_penalty": 1.0
+   },
+   "seed": 20261019,
+   "think": "false",
+   "finish_reason": "stop",
+   "latencia_s": 108.36,
+   "leitura_prompt_s": 7.109,
+   "geracao_s": 98.973,
+   "carga_s": 0.008,
+   "prompt_eval_count": 5670,
+   "eval_count": 790
+  }
+ ],
+ "ts": "2026-12-01T01:15:38+00:00"
+}

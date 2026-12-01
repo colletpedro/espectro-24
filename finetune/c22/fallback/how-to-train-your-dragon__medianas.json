@@ -1,0 +1,201 @@
+{
+ "slug": "how-to-train-your-dragon",
+ "bucket": "medianas",
+ "quantidade_fallback": "aceito",
+ "pendentes_antes": 2,
+ "pendentes_depois": 0,
+ "n_temas_antes": 6,
+ "n_temas_depois": 6,
+ "bucket_final_antes": {
+  "temas": [
+   {
+    "tema": "Amizade entre Hiccup e Toothless",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "Reviews medianas destacam a amizade entre o protagonista e o dragão como um dos pontos mais queridos, criando um vínculo emocionante que sustenta grande parte da narrativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas destacam a amizade entre o protagonista e o dragão como um dos pontos mais queridos, criando um vínculo emocionante que sustenta grande parte da narrativa.",
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Ritmo e duração do filme",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "Este grupo menciona que o ritmo é dinâmico e a duração é curta, contribuindo para uma experiência leve e divertida, embora espectadores considerem a montagem arrastada em certos momentos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo menciona que o ritmo é dinâmico e a duração é curta, contribuindo para uma experiência leve e divertida, embora alguns considerem a montagem arrastada em certos momentos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Animação e estética",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "A animação e a estética são elogiadas, com destaque para a beleza visual e a nostalgia que remetem a animações clássicas, embora espectadores achem que não se encaixam bem em um filme moderno.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A animação e a estética são frequentemente elogiadas, com destaque para a beleza visual e a nostalgia que remetem a animações clássicas, embora alguns achem que não se encaixam bem em um filme moderno.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e desenvolvimento",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "Críticos medianas apontam que o desenvolvimento de personagens, especialmente de Hiccup e do pai, é irregular, e que certos personagens secundários carecem de profundidade e motivação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Alguns críticos medianas apontam que o desenvolvimento de personagens, especialmente de Hiccup e do pai, é irregular, e que certos personagens secundários carecem de profundidade e motivação.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e originalidade",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "Este grupo critica o roteiro por parecer clichê e seguir um caminho previsível, com pessoas sentindo que a história não traz surpresas e que a originalidade é limitada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo critica o roteiro por parecer clichê e seguir um caminho previsível, com algumas pessoas sentindo que a história não traz surpresas e que a originalidade é limitada.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Nostalgia e impacto emocional",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "A nostalgia é um fator importante para críticos medianas, que apreciam a conexão afetiva e os momentos que mexem com o coração, embora alguns não se sintam tão envolvidos ao assistir pela primeira vez.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A nostalgia é um fator importante para muitos críticos medianas, que apreciam a conexão afetiva e os momentos que mexem com o coração, embora alguns não se sintam tão envolvidos ao assistir pela primeira vez.",
+    "quantidade_pendente": true
+   }
+  ],
+  "observacao_geral": "As reviews medianas destacam a amizade entre Hiccup e Toothless como um dos pontos mais queridos, além de elogiar a animação e o ritmo leve. No entanto, há críticas recorrentes ao desenvolvimento de personagens e à falta de originalidade no roteiro.",
+  "n_validas": 30,
+  "n_analisadas": 30,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ameaça e amizade com o dragão",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "Comentários destacam a conexão afetiva entre Hiccup e o dragão, que é considerada o ponto forte da história, criando um sentimento de amizade genuína que sustenta o filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos comentários destacam a conexão afetiva entre Hiccup e o dragão, que é considerada o ponto forte da história, criando um sentimento de amizade genuína que sustenta o filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e desenvolvimento de personagens",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "Reviews medianas mencionam que a trama segue um modelo previsível, com uma jornada do herói que não traz surpresas, e que certos personagens não recebem desenvolvimento suficiente, como o pai de Hiccup e Astrid.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas mencionam que a trama segue um modelo previsível, com uma jornada do herói que não traz muitas surpresas, e que alguns personagens não recebem desenvolvimento suficiente, como o pai de Hiccup e Astrid.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Animação e estilo visual",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "A animação é elogiada por sua estética nostálgica e charmosa, mas reviews apontam que ela pode parecer simples ou datada, especialmente em comparação com filmes mais modernos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A animação é frequentemente elogiada por sua estética nostálgica e charmosa, mas algumas reviews apontam que ela pode parecer simples ou datada, especialmente em comparação com filmes mais modernos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e duração",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "O ritmo é um ponto de destaque, sendo descrito como dinâmico e envolvente, mas espectadores mencionam que a montagem pode ser arrastada em certas cenas e que a duração parece curta demais para a quantidade de conteúdo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O ritmo é um ponto de destaque, sendo descrito como dinâmico e envolvente, mas alguns espectadores mencionam que a montagem pode ser arrastada em certas cenas e que a duração parece curta demais para a quantidade de conteúdo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Som e trilha sonora",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "A trilha sonora é elogiada por sua capacidade de gerar emoção, com momentos que provocam lágrimas, mas espectadores a consideram genérica ou com uma música que soa artificial.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A trilha sonora é elogiada por sua capacidade de gerar emoção, com momentos que provocam lágrimas, mas alguns a consideram genérica ou com uma música que soa artificial.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Nostalgia e impacto emocional",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "A nostalgia é um fator importante para espectadores, especialmente para quem assistiu na infância, e o filme é visto como um divertimento que traz um calor interno e uma conexão emocional, embora não surpreenda.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A nostalgia é um fator importante para muitos, especialmente para quem assistiu na infância, e o filme é visto como um divertimento que traz um calor interno e uma conexão emocional, embora não surpreenda.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas destacam a amizade entre Hiccup e o dragão como o ponto alto do filme, porém apontam que o roteiro segue um modelo previsível e que a animação pode parecer simples ou datada. O ritmo é considerado dinâmico, mas a montagem e a duração são criticadas por alguns. A nostalgia e o impacto emocional são frequentemente mencionados, mas o filme não é visto como original ou revolucionário.",
+  "n_validas": 30,
+  "n_analisadas": 30,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "parede_s": 101.3,
+ "telemetria": [
+  {
+   "ts": "2026-12-01T01:22:57+00:00",
+   "modelo": "espectro-qwen3-8b-treinado:latest",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado:latest",
+   "gguf_sha256": "e488697e7215f12c35c7fdfe9206a5af4438bfe47512a91a8698ad98cdcd6eac",
+   "sha_conferido": true,
+   "system_sha256": "2228f4659da2c47333f6fa3e33f940770eff5e91bf4eb7c64647d92cd71a1dcc",
+   "num_ctx": 10240,
+   "num_ctx_metodo": "estimado",
+   "amostragem": {
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "min_p": 0.0,
+    "repeat_penalty": 1.0
+   },
+   "seed": 20261019,
+   "think": "false",
+   "finish_reason": "stop",
+   "latencia_s": 101.3,
+   "leitura_prompt_s": 5.934,
+   "geracao_s": 88.555,
+   "carga_s": 4.732,
+   "prompt_eval_count": 4373,
+   "eval_count": 778
+  }
+ ],
+ "ts": "2026-12-01T01:22:57+00:00"
+}

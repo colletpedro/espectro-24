@@ -1,0 +1,201 @@
+{
+ "slug": "poor-things-2023",
+ "bucket": "medianas",
+ "quantidade_fallback": "aceito",
+ "pendentes_antes": 1,
+ "pendentes_depois": 0,
+ "n_temas_antes": 6,
+ "n_temas_depois": 6,
+ "bucket_final_antes": {
+  "temas": [
+   {
+    "tema": "Estética visual e produção",
+    "mencoes_aproximadas": 20,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas elogiam a beleza visual do filme, destacando o design de produção, os cenários e a fotografia como pontos altos da experiência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas elogiam a beleza visual do filme, destacando o design de produção, os cenários e a fotografia como pontos altos da experiência.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento e duração excessiva",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo aponta que o filme se arrasta em certos trechos e que a duração de mais de duas horas parece prolongada, especialmente no final, o que prejudica a imersão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e elenco",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As atuações são citadas como um dos pontos fortes, com destaque para Emma Stone e Mark Ruffalo, que são elogiados por sua intensidade e química.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As atuações são frequentemente citadas como um dos pontos fortes, com destaque para Emma Stone e Mark Ruffalo, que são elogiados por sua intensidade e química.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Sexo e pornografia",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores comentam que a quantidade de cenas sexuais e a pornografia são excessivas e desconfortáveis, o que divide o grupo e gera ressalvas à mensagem feminista.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos comentam que a quantidade de cenas sexuais e a pornografia são excessivas e desconfortáveis, o que divide o grupo e gera ressalvas à mensagem feminista.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mensagem e crítica feminista",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas questionam se a abordagem feminista é eficaz ou se o filme insiste em estereótipos, como a infantilização da personagem e a sexualização da liberdade feminina.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas questionam se a abordagem feminista é eficaz ou se o filme insiste em estereótipos, como a infantilização da personagem e a sexualização da liberdade feminina.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Originalidade e estranheza",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A originalidade e a estranheza são mencionadas como qualidades que tornam o filme único, mas também como fatores que podem incomodar ou desagradar parte do público.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   }
+  ],
+  "observacao_geral": "As reviews medianas destacam pontos fortes como a estética visual e as atuações, mas criticam o ritmo lento, a quantidade excessiva de cenas sexuais e a mensagem feminista, que divide o grupo. Este grupo vê o filme como uma experiência estranha e ambígua, que pode ser interessante para alguns e desagradável para outros.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Experiência visual e produção",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A produção e a estética visual são citadas como pontos fortes, com espectadores comentando que o design de cenário, os figurinos e a fotografia são impressionantes e criativos, mas pessoas acham que o aspecto e a composição são estranhos ou deslocados para o seu estilo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A produção e a estética visual são frequentemente citadas como pontos fortes, com muitos comentando que o design de cenário, os figurinos e a fotografia são impressionantes e criativos, mas algumas pessoas acham que o aspecto e a composição são estranhos ou deslocados para o seu estilo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e duração",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O ritmo e a duração são mencionados como problemas, com espectadores dizendo que o filme arrasta, que a trama parece mais longa do que realmente é e que certas partes se tornam repetitivas ou cansativas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O ritmo e a duração são mencionados como problemas, com alguns espectadores dizendo que o filme arrasta, que a trama parece mais longa do que realmente é e que certas partes se tornam repetitivas ou cansativas.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e desenvolvimento da trama",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O roteiro e a forma como a trama se desenvolve são criticados, com pessoas achando que a história se perde em subtramas, que a trama sexual é forçada ou que o desenvolvimento da personagem não é satisfatório.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O roteiro e a forma como a trama se desenvolve são criticados, com algumas pessoas achando que a história se perde em subtramas, que a trama sexual é forçada ou que o desenvolvimento da personagem não é satisfatório.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As atuações são elogiadas, especialmente a de Emma Stone, que é destacada como brilhante e natural, mas espectadores apontam que as atuações do elenco secundário ou certos momentos não contribuem para a experiência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As atuações são elogiadas, especialmente a de Emma Stone, que é frequentemente destacada como brilhante e natural, mas alguns apontam que as atuações do elenco secundário ou certos momentos não contribuem para a experiência.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Sexo e sexualidade",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A abordagem do sexo e da sexualidade é um ponto de discussão, com espectadores achando que as cenas são excessivas, forçadas ou desconfortáveis, enquanto outros as veem como parte da crítica social que o filme pretende fazer.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A abordagem do sexo e da sexualidade é um ponto de discussão, com alguns achando que as cenas são excessivas, forçadas ou desconfortáveis, enquanto outros as veem como parte da crítica social que o filme pretende fazer.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mensagem feminista e crítica social",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A mensagem feminista e a crítica social são debatidas, com pessoas questionando se o filme realmente entrega uma mensagem feminista ou se a abordagem é escrita e direcionada por homens, enquanto outras elogiam a forma como o filme aborda questões de autonomia e liberdade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A mensagem feminista e a crítica social são debatidas, com algumas pessoas questionando se o filme realmente entrega uma mensagem feminista ou se a abordagem é escrita e direcionada por homens, enquanto outras elogiam a forma como o filme aborda questões de autonomia e liberdade.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas destacam uma experiência visual e técnica impressionante, mas muitos espectadores acham o ritmo arrastado e a trama sexual forçada, levando a uma recepção mista dentro da faixa de notas.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "parede_s": 106.3,
+ "telemetria": [
+  {
+   "ts": "2026-12-01T01:30:08+00:00",
+   "modelo": "espectro-qwen3-8b-treinado:latest",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado:latest",
+   "gguf_sha256": "e488697e7215f12c35c7fdfe9206a5af4438bfe47512a91a8698ad98cdcd6eac",
+   "sha_conferido": true,
+   "system_sha256": "2228f4659da2c47333f6fa3e33f940770eff5e91bf4eb7c64647d92cd71a1dcc",
+   "num_ctx": 13312,
+   "num_ctx_metodo": "estimado",
+   "amostragem": {
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "min_p": 0.0,
+    "repeat_penalty": 1.0
+   },
+   "seed": 20261019,
+   "think": "false",
+   "finish_reason": "stop",
+   "latencia_s": 106.31,
+   "leitura_prompt_s": 8.887,
+   "geracao_s": 90.605,
+   "carga_s": 4.74,
+   "prompt_eval_count": 6227,
+   "eval_count": 751
+  }
+ ],
+ "ts": "2026-12-01T01:30:08+00:00"
+}

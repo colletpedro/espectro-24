@@ -1,0 +1,201 @@
+{
+ "slug": "men-in-black",
+ "bucket": "medianas",
+ "quantidade_fallback": "aceito",
+ "pendentes_antes": 1,
+ "pendentes_depois": 0,
+ "n_temas_antes": 6,
+ "n_temas_depois": 6,
+ "bucket_final_antes": {
+  "temas": [
+   {
+    "tema": "Humor e piadas",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas apontam que o filme é engraçado e que as piadas, embora antigos, ainda são divertidas, especialmente para quem assiste com crianças ou amigos. A comédia é um dos pontos mais elogiados, mas espectadores consideram que o humor não atinge o esperado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas apontam que o filme é engraçado e que as piadas, embora antigos, ainda são divertidas, especialmente para quem assiste com crianças ou amigos. A comédia é um dos pontos mais elogiados, mas alguns consideram que o humor não atinge o esperado.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Efeitos visuais e CGI",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A qualidade dos efeitos visuais, especialmente os práticos, é mencionada como um ponto positivo, mas espectadores comentam que o CGI da época não aguenta o tempo e parece artificial. Apesar disso, a combinação de efeitos ainda é vista como eficaz para a época.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A qualidade dos efeitos visuais, especialmente os práticos, é frequentemente mencionada como um ponto positivo, mas muitos comentam que o CGI da época não aguenta o tempo e parece artificial. Apesar disso, a combinação de efeitos ainda é vista como eficaz para a época.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e química entre os protagonistas",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A química entre Will Smith e Tommy Lee Jones é destacada como um dos melhores aspectos do filme, gerando risadas e uma dinâmica de mestre e aprendiz. A atuação de ambos, e especialmente a de Tommy Lee Jones, é mencionada como uma parte essencial do sucesso do longa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A química entre Will Smith e Tommy Lee Jones é frequentemente destacada como um dos melhores aspectos do filme, gerando risadas e uma dinâmica de mestre e aprendiz. A atuação de ambos, e especialmente a de Tommy Lee Jones, é mencionada como uma parte essencial do sucesso do longa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Duração e ritmo",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas comentam que o filme é curto e que o ritmo é rápido, o que pode ser um ponto positivo ou um problema, dependendo do espectador. A duração é vista como adequada para um entretenimento leve, mas espectadores sentem que poderia ser mais profundo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Alguns reviews medianas comentam que o filme é curto e que o ritmo é rápido, o que pode ser um ponto positivo ou um problema, dependendo do espectador. A duração é vista como adequada para um entretenimento leve, mas alguns sentem que poderia ser mais profundo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e desenvolvimento da trama",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O roteiro é criticado por alguns por ser simples e não explorar todo o potencial da ideia de agentes secretos, mas outros apreciam que a história seja direta e funcione como um filme de ação cómica leve. A falta de profundidade é um ponto mencionado por espectadores.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O roteiro é criticado por alguns por ser simples e não explorar todo o potencial da ideia de agentes secretos, mas outros apreciam que a história seja direta e funcione como um filme de ação cómica leve. A falta de profundidade é um ponto mencionado por alguns.",
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Impacto cultural e nostalgia",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas reconhecem a importância cultural e a nostalgia do filme, especialmente para quem cresceu com ele. A nostalgia é citada como um fator que torna a experiência interessante, mesmo que a recepção seja mista.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos reviews medianas reconhecem a importância cultural e a nostalgia do filme, especialmente para quem cresceu com ele. A nostalgia é frequentemente citada como um fator que torna a experiência interessante, mesmo que a recepção seja mista.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam que o filme é divertido e bem entretido, com humor e efeitos visuais que ainda são considerados bons para a época. A química entre os protagonistas é um ponto alto, mas o roteiro e o desenvolvimento da trama são criticados por serem simples. A nostalgia e o impacto cultural são mencionados como fatores que contribuem para a recepção positiva, embora não seja unanimidade.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuação e química do elenco",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas destacam a química entre Will Smith e Tommy Lee Jones, descrevendo-a como um dos pontos mais fortes do filme, com momentos cômicos e dinâmicos que contribuem para a diversão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas destacam a química entre Will Smith e Tommy Lee Jones, descrevendo-a como um dos pontos mais fortes do filme, com momentos cômicos e dinâmicos que contribuem para a diversão.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Efeitos visuais e CGI",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo menciona que os efeitos práticos ainda se mantêm impressionantes, mas o CGI de 1997 soa datado e artificial, resultando em certos momentos que parecem plásticos ou mal integrados.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo menciona que os efeitos práticos ainda se mantêm impressionantes, mas o CGI de 1997 soa datado e artificial, resultando em alguns momentos que parecem plásticos ou mal integrados.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor e ritmo",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas apontam que o humor é leve e divertido, com piadas que soam engraçadas e uma trama que se mantém envolvente, embora outras considerem o ritmo arrastado ou as piadas sem graça.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas apontam que o humor é leve e divertido, com piadas que soam engraçadas e uma trama que se mantém envolvente, embora outras considerem o ritmo arrastado ou as piadas sem graça.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e desenvolvimento da trama",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca que a história é simples e não inspira grande empatia, com personagens que poderiam ter mais profundidade, e que a trama soa apressada ou sem uma linha de desenvolvimento muito clara.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Nostalgia e recepção da época",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas mencionam que o filme é divertido como um clássico dos anos 90, com uma atmosfera nostálgica que lembra o cinema de época, e que pode ser apreciado como uma comédia de ação de um período específico.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas mencionam que o filme é divertido como um clássico dos anos 90, com uma atmosfera nostálgica que lembra o cinema de época, e que pode ser apreciado como uma comédia de ação de um período específico.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Experiência de assistir pela primeira vez",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas mencionam que assistir pela primeira vez é uma experiência interessante, mas que o filme não chega a ser tão impactante quanto era esperado, especialmente para quem já viu os sequências.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas mencionam que assistir pela primeira vez é uma experiência interessante, mas que o filme não chega a ser tão impactante quanto era esperado, especialmente para quem já viu os sequências.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam que o filme é divertido, divertido e envolvente, com uma boa química entre o elenco, mas que o roteiro e o humor soam simples e sem profundidade, e que os efeitos visuais, embora impressionantes para a época, soam datados hoje.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "parede_s": 103.9,
+ "telemetria": [
+  {
+   "ts": "2026-12-01T01:28:21+00:00",
+   "modelo": "espectro-qwen3-8b-treinado:latest",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado:latest",
+   "gguf_sha256": "e488697e7215f12c35c7fdfe9206a5af4438bfe47512a91a8698ad98cdcd6eac",
+   "sha_conferido": true,
+   "system_sha256": "2228f4659da2c47333f6fa3e33f940770eff5e91bf4eb7c64647d92cd71a1dcc",
+   "num_ctx": 12288,
+   "num_ctx_metodo": "estimado",
+   "amostragem": {
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "min_p": 0.0,
+    "repeat_penalty": 1.0
+   },
+   "seed": 20261019,
+   "think": "false",
+   "finish_reason": "stop",
+   "latencia_s": 103.86,
+   "leitura_prompt_s": 7.65,
+   "geracao_s": 89.401,
+   "carga_s": 4.732,
+   "prompt_eval_count": 5500,
+   "eval_count": 753
+  }
+ ],
+ "ts": "2026-12-01T01:28:21+00:00"
+}

@@ -1,0 +1,201 @@
+{
+ "slug": "harry-potter-and-the-deathly-hallows-part-1",
+ "bucket": "medianas",
+ "quantidade_fallback": "recusado_sem_ganho",
+ "pendentes_antes": 1,
+ "pendentes_depois": 1,
+ "n_temas_antes": 6,
+ "n_temas_depois": 6,
+ "bucket_final_antes": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e duração excessiva",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas reclamam que o filme demora a engrenar e se estende por mais de duas horas sem muita ação, tornando-se cansativo e pouco envolvente, apesar de servir como preparação para o desfecho.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas reclamam que o filme demora a engrenar e se estende por mais de duas horas sem muita ação, tornando-se cansativo e pouco envolvente, apesar de servir como preparação para o desfecho.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de ação e avanço na trama",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca que a trama se arrasta e que a investigação dos Horcruxes não avança com o ritmo esperado, fazendo com que a experiência pareça arrastada e sem muitos acontecimentos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Morte de Dobby e impacto emocional",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A morte de Dobby é mencionada como um dos momentos mais marcantes e dolorosos do filme, com espectadores expressando profunda tristeza e até chorando, considerando o personagem carismático e importante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A morte de Dobby é frequentemente mencionada como um dos momentos mais marcantes e dolorosos do filme, com muitos espectadores expressando profunda tristeza e até chorando, considerando o personagem carismático e importante.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Desenvolvimento da relação entre Ron e Hermione",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A evolução do relacionamento entre Ron e Hermione é apontada como um dos pontos positivos do filme, com espectadores comentando que a química entre os dois é quente e natural, contribuindo para a trama.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A evolução do relacionamento entre Ron e Hermione é apontada como um dos pontos positivos do filme, com muitos comentando que a química entre os dois é quente e natural, contribuindo para a trama.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atmosfera sombria e tons de preto",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A direção opta por uma atmosfera muito sombria e escura, com tons de preto que espectadores consideram opressivos e que contribuem para um clima de angústia constante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A direção opta por uma atmosfera muito sombria e escura, com tons de preto que alguns espectadores consideram opressivos e que contribuem para um clima de angústia constante.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e adaptação dos livros",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas criticam a adaptação do roteiro para o cinema, afirmando que ele se afasta do livro e que certos momentos importantes são omitidos, o que gera insatisfação em quem leu a obra original.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas criticam a adaptação do roteiro para o cinema, afirmando que ele se afasta do livro e que certos momentos importantes são omitidos, o que gera insatisfação em quem leu a obra original.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam principalmente para problemas de ritmo lento e duração excessiva, além de uma atmosfera sombria que pode soar opressiva. A morte de Dobby é um dos pontos mais emocionantes e críticos, enquanto o desenvolvimento da relação entre Ron e Hermione é visto como um dos pontos positivos do filme.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e duração excessiva",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas reclamam que o filme demora a engrenar e se estende por mais de duas horas sem muita ação, tornando-se cansativo e pouco envolvente, apesar de servir como preparação para o desfecho.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas reclamam que o filme demora a engrenar e se estende por mais de duas horas sem muita ação, tornando-se cansativo e pouco envolvente, apesar de servir como preparação para o desfecho.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de ação e avanço na trama",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca que a trama se arrasta e que a investigação dos Horcruxes não avança com o ritmo esperado, fazendo com que a experiência pareça arrastada e sem muitos acontecimentos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Morte de Dobby e impacto emocional",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A morte de Dobby é mencionada como um dos momentos mais marcantes e dolorosos do filme, com espectadores expressando profunda tristeza e até chorando, considerando o personagem carismático e importante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A morte de Dobby é frequentemente mencionada como um dos momentos mais marcantes e dolorosos do filme, com muitos espectadores expressando profunda tristeza e até chorando, considerando o personagem carismático e importante.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Desenvolvimento da relação entre Ron e Hermione",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A evolução do relacionamento entre Ron e Hermione é apontada como um dos pontos positivos do filme, com espectadores comentando que a química entre os dois é quente e natural, contribuindo para a trama.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A evolução do relacionamento entre Ron e Hermione é apontada como um dos pontos positivos do filme, com muitos comentando que a química entre os dois é quente e natural, contribuindo para a trama.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atmosfera sombria e tons de preto",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A direção opta por uma atmosfera muito sombria e escura, com tons de preto que espectadores consideram opressivos e que contribuem para um clima de angústia constante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A direção opta por uma atmosfera muito sombria e escura, com tons de preto que alguns espectadores consideram opressivos e que contribuem para um clima de angústia constante.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e adaptação dos livros",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas criticam a adaptação do roteiro para o cinema, afirmando que ele se afasta do livro e que certos momentos importantes são omitidos, o que gera insatisfação em quem leu a obra original.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas criticam a adaptação do roteiro para o cinema, afirmando que ele se afasta do livro e que certos momentos importantes são omitidos, o que gera insatisfação em quem leu a obra original.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam principalmente para problemas de ritmo lento e duração excessiva, além de uma atmosfera sombria que pode soar opressiva. A morte de Dobby é um dos pontos mais emocionantes e críticos, enquanto o desenvolvimento da relação entre Ron e Hermione é visto como um dos pontos positivos do filme.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "parede_s": 100.1,
+ "telemetria": [
+  {
+   "ts": "2026-12-01T01:21:16+00:00",
+   "modelo": "espectro-qwen3-8b-treinado:latest",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado:latest",
+   "gguf_sha256": "e488697e7215f12c35c7fdfe9206a5af4438bfe47512a91a8698ad98cdcd6eac",
+   "sha_conferido": true,
+   "system_sha256": "2228f4659da2c47333f6fa3e33f940770eff5e91bf4eb7c64647d92cd71a1dcc",
+   "num_ctx": 12288,
+   "num_ctx_metodo": "estimado",
+   "amostragem": {
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "min_p": 0.0,
+    "repeat_penalty": 1.0
+   },
+   "seed": 20261019,
+   "think": "false",
+   "finish_reason": "stop",
+   "latencia_s": 100.06,
+   "leitura_prompt_s": 9.058,
+   "geracao_s": 82.9,
+   "carga_s": 6.024,
+   "prompt_eval_count": 6174,
+   "eval_count": 686
+  }
+ ],
+ "ts": "2026-12-01T01:21:16+00:00"
+}

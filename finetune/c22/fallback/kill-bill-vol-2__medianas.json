@@ -1,0 +1,201 @@
+{
+ "slug": "kill-bill-vol-2",
+ "bucket": "medianas",
+ "quantidade_fallback": "aceito",
+ "pendentes_antes": 1,
+ "pendentes_depois": 0,
+ "n_temas_antes": 6,
+ "n_temas_depois": 6,
+ "bucket_final_antes": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e arrastado",
+    "mencoes_aproximadas": 25,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas apontam que o filme se torna lento e arrastado, com cenas que demoram a engrenar e momentos que poderiam ser mais dinâmicos. Reviews mencionam que a lentidão é tediosa e que a energia não atinge o mesmo nível da primeira parte.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas apontam que o filme se torna lento e arrastado, com cenas que demoram a engrenar e momentos que poderiam ser mais dinâmicos. Algumas mencionam que a lentidão é tediosa e que a energia não atinge o mesmo nível da primeira parte.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Diálogos excessivos e digressões",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticas medianas reclamam que o roteiro se perde em diálogos longos e digressões, com informações que poderiam ser contadas de forma mais concisa. Reviews consideram que essas cenas quebram o ritmo e tornam a experiência menos envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas críticas medianas reclamam que o roteiro se perde em diálogos longos e digressões, com informações que poderiam ser contadas de forma mais concisa. Algumas consideram que essas cenas quebram o ritmo e tornam a experiência menos envolvente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de ação em relação à primeira parte",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas apontam que a segunda parte tem menos ação e que as sequências de luta são menos impressionantes do que as da primeira parte. Isso gera um sentimento de que a experiência é menos intensa e que a narrativa perde parte de sua energia.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews medianas apontam que a segunda parte tem menos ação e que as sequências de luta são menos impressionantes do que as da primeira parte. Isso gera um sentimento de que a experiência é menos intensa e que a narrativa perde parte de sua energia.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro com explicações excessivas",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticas medianas dizem que o roteiro se alonga demais em explicações e que a história poderia ser contada de forma mais direta. Isso inclui a necessidade de detalhar mais o passado da protagonista e a falta de uma conclusão satisfatória.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas críticas medianas dizem que o roteiro se alonga demais em explicações e que a história poderia ser contada de forma mais direta. Isso inclui a necessidade de detalhar mais o passado da protagonista e a falta de uma conclusão satisfatória.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens secundários pouco desenvolvidos",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas criticam que os personagens secundários não são tão bem desenvolvidos quanto os da primeira parte, especialmente os da facção de Bill. Isso gera a sensação de que a trama não se sustenta tão bem e que a profundidade é insuficiente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas criticam que os personagens secundários não são tão bem desenvolvidos quanto os da primeira parte, especialmente os da facção de Bill. Isso gera a sensação de que a trama não se sustenta tão bem e que a profundidade é insuficiente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação com a primeira parte",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticas medianas mencionam que este filme é um downshift em relação ao primeiro, com um ritmo e energia diferentes. Apesar disso, alguns ainda o consideram uma boa conclusão da história, embora não atinja o mesmo nível de impacto.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas críticas medianas mencionam que este filme é um downshift em relação ao primeiro, com um ritmo e energia diferentes. Apesar disso, alguns ainda o consideram uma boa conclusão da história, embora não atinja o mesmo nível de impacto.",
+    "quantidade_pendente": true
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam que este filme é um pouco mais lento e arrastado em comparação com a primeira parte, com diálogos excessivos e menos ação. Apesar disso, ainda é considerado uma boa conclusão da história, embora não atenda às expectativas de quem amou o primeiro volume.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e duração excessiva",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que o ritmo se torna arrastado em certos trechos, com longos diálogos que quebram a dinâmica e fazem a experiência arrastar, especialmente no início da segunda parte.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que o ritmo se torna arrastado em certos trechos, com longos diálogos que quebram a dinâmica e fazem a experiência arrastar, especialmente no início da segunda parte.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de ação e combates menos espetaculares",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas esperavam uma sequência com mais ação e sequências de luta mais intensas, mas a segunda parte se concentra mais em diálogos e flashback, deixando a impressão de que a ação é menos frenética do que no primeiro filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas pessoas esperavam uma sequência com mais ação e sequências de luta mais intensas, mas a segunda parte se concentra mais em diálogos e flashback, deixando a impressão de que a ação é menos frenética do que no primeiro filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e desenvolvimento de arco",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Há críticas que consideram a construção dos personagens insuficiente e que o desenvolvimento da história de Beatrix não é completo, deixando certas questões sem resposta e fazendo com que o roteiro pareça menos envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Há críticas que consideram a construção dos personagens insuficiente e que o desenvolvimento da história de Beatrix não é completo, deixando algumas questões sem resposta e fazendo com que o roteiro pareça menos envolvente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e trama considerados lineares e previsíveis",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews mencionam que a trama parece mais previsível e sem a mesma energia de reviravoltas que o primeiro volume, e que a narrativa é mais didática e menos envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews mencionam que a trama parece mais previsível e sem a mesma energia de reviravoltas que o primeiro volume, e que a narrativa é mais didática e menos envolvente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação negativa com a primeira parte",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores consideram que a segunda parte é um desvio em relação ao primeiro filme, com uma sensação de que a qualidade cai, e que a experiência não é tão intensa quanto o que se espera.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos espectadores consideram que a segunda parte é um desvio em relação ao primeiro filme, com uma sensação de que a qualidade cai, e que a experiência não é tão intensa quanto o que se espera.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e trama considerados melhore do que o primeiro",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Apesar das críticas, reviews reconhecem que a segunda parte é melhor do que o primeiro volume, com um roteiro mais bem construído e uma narrativa que se fecham melhor, embora ainda não atinja a mesma intensidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Apesar das críticas, algumas reviews reconhecem que a segunda parte é melhor do que o primeiro volume, com um roteiro mais bem construído e uma narrativa que se fecham melhor, embora ainda não atinja a mesma intensidade.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas destacam que a segunda parte é um pouco inferior ao primeiro volume em termos de ritmo e ação, mas ainda assim é considerada uma boa conclusão da história. Algumas críticas apontam para a falta de desenvolvimento dos personagens e da trama, enquanto outras reconhecem melhorias no roteiro e na direção.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "parede_s": 109.2,
+ "telemetria": [
+  {
+   "ts": "2026-12-01T01:24:47+00:00",
+   "modelo": "espectro-qwen3-8b-treinado:latest",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado:latest",
+   "gguf_sha256": "e488697e7215f12c35c7fdfe9206a5af4438bfe47512a91a8698ad98cdcd6eac",
+   "sha_conferido": true,
+   "system_sha256": "2228f4659da2c47333f6fa3e33f940770eff5e91bf4eb7c64647d92cd71a1dcc",
+   "num_ctx": 13312,
+   "num_ctx_metodo": "estimado",
+   "amostragem": {
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "min_p": 0.0,
+    "repeat_penalty": 1.0
+   },
+   "seed": 20261019,
+   "think": "false",
+   "finish_reason": "stop",
+   "latencia_s": 109.24,
+   "leitura_prompt_s": 9.142,
+   "geracao_s": 93.387,
+   "carga_s": 4.653,
+   "prompt_eval_count": 6493,
+   "eval_count": 770
+  }
+ ],
+ "ts": "2026-12-01T01:24:47+00:00"
+}

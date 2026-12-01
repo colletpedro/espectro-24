@@ -1,0 +1,123 @@
+{
+ "slug": "harry-potter-and-the-deathly-hallows-part-1",
+ "bucket": "positivas",
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Dobby e as mortes trágicas",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews destacam o impacto emocional das mortes dos personagens, especialmente a de Dobby, que gera luto e tristeza, e outras mortes que intensificam a atmosfera sombria da trama.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews destacam o impacto emocional das mortes dos personagens, especialmente a de Dobby, que gera luto e tristeza, e outras mortes que intensificam a atmosfera sombria da trama.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento e construção de tensão",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo considera que a parte inicial é lenta, mas que a tensão se constrói bem, preparando o terreno para uma conclusão marcante e intensa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Animação e cenas visuais",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A animação é elogiada, especialmente a sequência do conto dos três irmãos, que é descrita como um pequeno filme dentro da trama e visualmente impressionante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A animação é frequentemente elogiada, especialmente a sequência do conto dos três irmãos, que é descrita como um pequeno filme dentro da trama e visualmente impressionante.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e desenvolvimento dos personagens",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As atuações são um ponto alto, com destaque para a performance de Alan Rickman e a evolução dos três protagonistas em momentos que carregam mais peso narrativo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e trilha sonora",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia e a trilha sonora são mencionadas como elementos que contribuem para a atmosfera sombria e o impacto emocional da experiência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparações com outras partes da saga",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews comparam esta parte com outras películas da série, destacando que ela é a mais sombria e que a decisão de dividir o filme em duas partes foi benéfica para a narrativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews comparam esta parte com outras películas da série, destacando que ela é a mais sombria e que a decisão de dividir o filme em duas partes foi benéfica para a narrativa.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a construção de tensão e a atmosfera sombria como pontos fortes, além de elogios à animação e às atuações. Este grupo também valoriza a evolução dos personagens e o impacto emocional das mortes, considerando a parte inicial lenta, mas que se compensa com uma conclusão intensa.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "json_parseia": true,
+ "validadores": {
+  "passa_publicado": true,
+  "reprovados": []
+ },
+ "pendentes_depois": 0,
+ "passa": true,
+ "telemetria": [
+  {
+   "ts": "2026-12-01T01:46:36+00:00",
+   "modelo": "espectro-qwen3-8b-treinado:latest",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado:latest",
+   "gguf_sha256": "e488697e7215f12c35c7fdfe9206a5af4438bfe47512a91a8698ad98cdcd6eac",
+   "sha_conferido": true,
+   "system_sha256": "f9a0272fb3d5de1919b0aba926daa31aaa7194e4383247add4ae3f46d34b5e11",
+   "num_ctx": 10240,
+   "num_ctx_metodo": "estimado",
+   "amostragem": {
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "min_p": 0.0,
+    "repeat_penalty": 1.0
+   },
+   "seed": 20261019,
+   "think": "false",
+   "finish_reason": "stop",
+   "latencia_s": 91.59,
+   "leitura_prompt_s": 6.446,
+   "geracao_s": 78.603,
+   "carga_s": 4.489,
+   "prompt_eval_count": 4658,
+   "eval_count": 692
+  }
+ ],
+ "parede_s": 91.6,
+ "ts": "2026-12-01T01:46:36+00:00"
+}

@@ -1,0 +1,201 @@
+{
+ "slug": "kill-bill-vol-2",
+ "bucket": "positivas",
+ "quantidade_fallback": "recusado_sem_ganho",
+ "pendentes_antes": 1,
+ "pendentes_depois": 1,
+ "n_temas_antes": 6,
+ "n_temas_depois": 6,
+ "bucket_final_antes": {
+  "temas": [
+   {
+    "tema": "Ritmo mais lento e desenvolvimento de personagens",
+    "mencoes_aproximadas": 20,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews positivas apontam que este volume é mais calmo e se concentra no desenvolvimento dos personagens, especialmente da protagonista e de Bill, trazendo profundidade e emoção que aprofunda a história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Qualidade da ação e lutas",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews destacam as lutas como um dos pontos fortes do filme, considerando-as criativas, brutais e bem executadas, embora reviews apontem que são um pouco menos épicas do que no primeiro volume.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews destacam as lutas como um dos pontos fortes do filme, considerando-as criativas, brutais e bem executadas, embora algumas apontem que são um pouco menos épicas do que no primeiro volume.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Uma Thurman",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A atuação de Uma Thurman é elogiada como um dos pilares do filme, com reviews destacando a intensidade e a carisma da protagonista.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A atuação de Uma Thurman é frequentemente elogiada como um dos pilares do filme, com muitas reviews destacando a intensidade e a carisma da protagonista.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Final e resolução da trama",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores comentam que o desfecho é satisfatório, enquanto outros sentem que poderia ter sido mais emocionante ou que deixa certas possibilidades em aberto, mas a maioria considera o final bem executado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Alguns espectadores comentam que o desfecho é satisfatório, enquanto outros sentem que poderia ter sido mais emocionante ou que deixa algumas possibilidades em aberto, mas a maioria considera o final bem executado.",
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Estética e trilha sonora",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A estética marcante e a trilha sonora são mencionadas como qualidades que elevam a experiência cinematográfica, com comparações com o primeiro volume.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A estética marcante e a trilha sonora são frequentemente mencionadas como qualidades que elevam a experiência cinematográfica, com comparações com o primeiro volume.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação com o primeiro volume",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews comparam este filme com o primeiro volume, reviews dizendo que é inferior em ritmo e ação, mas outras considerando-o uma continuação bem-sucedida que aprofunda a história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews comparam este filme com o primeiro volume, algumas dizendo que é inferior em ritmo e ação, mas outras considerando-o uma continuação bem-sucedida que aprofunda a história.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas deste grupo destacam o desenvolvimento de personagens, a qualidade da ação e a atuação de Uma Thurman como pontos altos. Embora alguns sintam que o ritmo é mais lento, a maioria considera o filme uma continuação bem-sucedida que mantém a essência do primeiro volume.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo mais lento e desenvolvimento de personagens",
+    "mencoes_aproximadas": 20,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews positivas apontam que este volume é mais calmo e se concentra no desenvolvimento dos personagens, especialmente da protagonista e de Bill, trazendo profundidade e emoção que aprofunda a história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Qualidade da ação e lutas",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews destacam as lutas como um dos pontos fortes do filme, considerando-as criativas, brutais e bem executadas, embora reviews apontem que são um pouco menos épicas do que no primeiro volume.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews destacam as lutas como um dos pontos fortes do filme, considerando-as criativas, brutais e bem executadas, embora algumas apontem que são um pouco menos épicas do que no primeiro volume.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Uma Thurman",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A atuação de Uma Thurman é elogiada como um dos pilares do filme, com reviews destacando a intensidade e a carisma da protagonista.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A atuação de Uma Thurman é frequentemente elogiada como um dos pilares do filme, com muitas reviews destacando a intensidade e a carisma da protagonista.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Final e resolução da trama",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores comentam que o desfecho é satisfatório, enquanto outros sentem que poderia ter sido mais emocionante ou que deixa certas possibilidades em aberto, mas a maioria considera o final bem executado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Alguns espectadores comentam que o desfecho é satisfatório, enquanto outros sentem que poderia ter sido mais emocionante ou que deixa algumas possibilidades em aberto, mas a maioria considera o final bem executado.",
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Estética e trilha sonora",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A estética marcante e a trilha sonora são mencionadas como qualidades que elevam a experiência cinematográfica, com comparações com o primeiro volume.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A estética marcante e a trilha sonora são frequentemente mencionadas como qualidades que elevam a experiência cinematográfica, com comparações com o primeiro volume.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação com o primeiro volume",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews comparam este filme com o primeiro volume, reviews dizendo que é inferior em ritmo e ação, mas outras considerando-o uma continuação bem-sucedida que aprofunda a história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews comparam este filme com o primeiro volume, algumas dizendo que é inferior em ritmo e ação, mas outras considerando-o uma continuação bem-sucedida que aprofunda a história.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas deste grupo destacam o desenvolvimento de personagens, a qualidade da ação e a atuação de Uma Thurman como pontos altos. Embora alguns sintam que o ritmo é mais lento, a maioria considera o filme uma continuação bem-sucedida que mantém a essência do primeiro volume.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "parede_s": 111.0,
+ "telemetria": [
+  {
+   "ts": "2026-12-01T01:26:38+00:00",
+   "modelo": "espectro-qwen3-8b-treinado:latest",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado:latest",
+   "gguf_sha256": "e488697e7215f12c35c7fdfe9206a5af4438bfe47512a91a8698ad98cdcd6eac",
+   "sha_conferido": true,
+   "system_sha256": "517acd5c17eb42b26414181bbd24398877b511a2c0872934793db0b542b17fe1",
+   "num_ctx": 14336,
+   "num_ctx_metodo": "estimado",
+   "amostragem": {
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "min_p": 0.0,
+    "repeat_penalty": 1.0
+   },
+   "seed": 20261019,
+   "think": "false",
+   "finish_reason": "stop",
+   "latencia_s": 110.95,
+   "leitura_prompt_s": 10.742,
+   "geracao_s": 92.861,
+   "carga_s": 5.262,
+   "prompt_eval_count": 7469,
+   "eval_count": 734
+  }
+ ],
+ "ts": "2026-12-01T01:26:38+00:00"
+}

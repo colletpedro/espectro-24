@@ -1,0 +1,201 @@
+{
+ "slug": "detachment",
+ "bucket": "medianas",
+ "quantidade_fallback": "aceito",
+ "pendentes_antes": 2,
+ "pendentes_depois": 1,
+ "n_temas_antes": 6,
+ "n_temas_depois": 6,
+ "bucket_final_antes": {
+  "temas": [
+   {
+    "tema": "Depressão e melancolia",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas descrevem o filme como depressivo e melancólico, com uma atmosfera que pode ser desgastante, mas reconhecem que a intensidade emocional é parte do propósito do trabalho.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews medianas descrevem o filme como depressivo e melancólico, com uma atmosfera que pode ser desgastante, mas reconhecem que a intensidade emocional é parte do propósito do trabalho.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Adrien Brody",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A atuação de Adrien Brody é elogiada como um ponto alto, com espectadores considerando-o a principal força do filme, embora alguns ainda tenham ressalvas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A atuação de Adrien Brody é frequentemente elogiada como um ponto alto, com muitos considerando-o a principal força do filme, embora alguns ainda tenham ressalvas.",
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Roteiro e mensagens",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas mencionam que o roteiro aborda temas importantes, mas que a mensagem pode soar preguicosa ou que a profundidade das ideias não é explorada suficientemente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas mencionam que o roteiro aborda vários temas importantes, mas que a mensagem pode soar preguicosa ou que a profundidade das ideias não é explorada suficientemente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e estilo visual",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas comentam que a fotografia e o estilo visual são interessantes, mas que a edição e a abordagem de câmera podem ser repetitivas ou desconfortáveis.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas comentam que a fotografia e o estilo visual são interessantes, mas que a edição e a abordagem de câmera podem ser repetitivas ou desconfortáveis.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e duração",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Parte das reviews medianas apontam que o filme tem um ritmo lento e duração que poderia ser mais curta, o que afeta a experiência de quem o assiste.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Crítica ao sistema educacional",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas destacam que o filme critica o sistema educacional, mostrando as dificuldades enfrentadas por professores e alunos, mas que a abordagem pode ser vista como pessimista ou sem soluções.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews medianas destacam que o filme critica o sistema educacional, mostrando as dificuldades enfrentadas por professores e alunos, mas que a abordagem pode ser vista como pessimista ou sem soluções.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam que o filme é depressivo e melancólico, mas reconhecem a força da atuação de Adrien Brody. Este grupo destaca que o roteiro aborda diversos temas importantes, embora a mensagem possa soar preguicosa e a profundidade das ideias não seja explorada de forma suficiente.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Depressão e melancolia como elementos centrais",
+    "mencoes_aproximadas": 28,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas descrevem o filme como um retrato sombrio e melancólico, com uma atmosfera que gera depressão e uma sensação constante de tristeza, sem oferecer esperança ou resolução.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas descrevem o filme como um retrato sombrio e melancólico, com uma atmosfera que gera depressão e uma sensação constante de tristeza, sem oferecer esperança ou resolução.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Adrien Brody",
+    "mencoes_aproximadas": 20,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A atuação de Adrien Brody é elogiada como um ponto alto do filme, com espectadores considerando que ele entrega uma interpretação intensa e marcante, mesmo em meio a críticas ao roteiro ou à direção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A atuação de Adrien Brody é frequentemente elogiada como um ponto alto do filme, com muitos espectadores considerando que ele entrega uma interpretação intensa e marcante, mesmo em meio a críticas ao roteiro ou à direção.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e direção: excesso de mensagens e falta de profundidade",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo critica o roteiro por tentar abordar temas de uma só vez, resultando em uma narrativa confusa e pouco desenvolvida, com mensagens que parecem forçadas e sem um desenvolvimento aprofundado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo critica o roteiro por tentar abordar diversos temas de uma só vez, resultando em uma narrativa confusa e pouco desenvolvida, com mensagens que parecem forçadas e sem um desenvolvimento aprofundado.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Estilo visual e edição",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O estilo visual e a edição são mencionados como pontos de discordância, com reviews considerando o uso de câmera irregular e cenas que parecem arrancadas de forma abrupta, tornando a experiência desconfortável.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O estilo visual e a edição são mencionados como pontos de discordância, com algumas reviews considerando o uso de câmera irregular e cenas que parecem arrancadas de forma abrupta, tornando a experiência desconfortável.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Crítica à educação e à sociedade",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A crítica à educação e à sociedade é um tema recorrente, com espectadores reconhecendo a relevância dos problemas apresentados, mas espectadores acham que a abordagem é exagerada ou que a mensagem é demais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A crítica à educação e à sociedade é um tema recorrente, com muitos espectadores reconhecendo a relevância dos problemas apresentados, mas alguns acham que a abordagem é exagerada ou que a mensagem é demais.",
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Falta de expectativa ou desapontamento",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas expressam um desapontamento com o filme, esperando que ele fosse mais profundo ou que a narrativa tivesse uma conclusão mais satisfatória, resultando em uma experiência que não atendeu às expectativas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas expressam um desapontamento com o filme, esperando que ele fosse mais profundo ou que a narrativa tivesse uma conclusão mais satisfatória, resultando em uma experiência que não atendeu às expectativas.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas destacam a depressão e a melancolia como elementos centrais, elogiam a atuação de Adrien Brody e criticam o roteiro por tentar abordar vários temas de forma confusa. Este grupo também menciona o estilo visual e a edição como pontos de discordância, além de reconhecer a crítica à educação e à sociedade como um aspecto positivo do filme.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "parede_s": 123.4,
+ "telemetria": [
+  {
+   "ts": "2026-12-01T01:19:36+00:00",
+   "modelo": "espectro-qwen3-8b-treinado:latest",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado:latest",
+   "gguf_sha256": "e488697e7215f12c35c7fdfe9206a5af4438bfe47512a91a8698ad98cdcd6eac",
+   "sha_conferido": true,
+   "system_sha256": "2228f4659da2c47333f6fa3e33f940770eff5e91bf4eb7c64647d92cd71a1dcc",
+   "num_ctx": 15360,
+   "num_ctx_metodo": "estimado",
+   "amostragem": {
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "min_p": 0.0,
+    "repeat_penalty": 1.0
+   },
+   "seed": 20261019,
+   "think": "false",
+   "finish_reason": "stop",
+   "latencia_s": 123.36,
+   "leitura_prompt_s": 11.487,
+   "geracao_s": 104.747,
+   "carga_s": 5.035,
+   "prompt_eval_count": 7962,
+   "eval_count": 780
+  }
+ ],
+ "ts": "2026-12-01T01:19:36+00:00"
+}

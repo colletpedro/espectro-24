@@ -1,0 +1,201 @@
+{
+ "slug": "american-sniper",
+ "bucket": "positivas",
+ "quantidade_fallback": "aceito",
+ "pendentes_antes": 1,
+ "pendentes_depois": 0,
+ "n_temas_antes": 6,
+ "n_temas_depois": 6,
+ "bucket_final_antes": {
+  "temas": [
+   {
+    "tema": "Roteiro e direção",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O roteiro é bem construído, abordando de forma pessoal a experiência de guerra e mostrando como o trauma afeta a vida do soldado em casa. A direção de Clint Eastwood é elogiada por transmitir tensão e focar na psicologia do personagem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Bradley Cooper entrega uma atuação marcante, transmitindo a força e a vulnerabilidade do personagem. Suas expressões e movimentos ajudam a tornar a história mais envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e som",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A trilha sonora e o som de ação são intensos, contribuindo para a imersão e a sensação de perigo constante durante as sequências de combate.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e duração",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O filme mantém o espectador interessado durante todo o tempo, embora alguns possam considerar o ritmo arrastado em certos trechos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Tensão e imersão",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A tensão é bem trabalhada, fazendo com que o espectador se sinta como se estivesse no meio da ação, com momentos de silêncio que reforçam a pressão psicológica.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e visual",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia e o visual são competentes, com cenas de combate bem filmadas que destacam a intensidade e o perigo da guerra.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam o filme como uma experiência imersiva e emocionalmente envolvente, com elogios à atuação de Bradley Cooper e à abordagem do trauma pós-guerra. Apesar de alguns pontos críticos, como o ritmo e a trilha sonora, o grupo geralmente considera o filme bem executado e capaz de transmitir a complexidade da guerra e de suas consequências.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Roteiro e narrativa",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews destacam que o roteiro se concentra na psicologia do personagem e nas consequências da guerra, mostrando como o trauma e a responsabilidade militar afetam sua vida pessoal. Espectadores apontam que a história é bem contada e que o filme aborda questões que raramente são discutidas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As reviews destacam que o roteiro se concentra na psicologia do personagem e nas consequências da guerra, mostrando como o trauma e a responsabilidade militar afetam sua vida pessoal. Alguns apontam que a história é bem contada e que o filme aborda questões que raramente são discutidas.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e elenco",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A atuação de Bradley Cooper é elogiada, com espectadores considerando que ele retrata de forma convincente o personagem principal. A direção de Clint Eastwood também é mencionada como um fator que contribui para a qualidade da reprodução do personagem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A atuação de Bradley Cooper é frequentemente elogiada, com muitos considerando que ele retrata de forma convincente o personagem principal. A direção de Clint Eastwood também é mencionada como um fator que contribui para a qualidade da reprodução do personagem.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e sequências de ação",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia e as cenas de ação são descritas como intensas e imersivas, com espectadores apontando que a direção de Eastwood consegue transmitir a tensão e o realismo de uma missão de fuzilamento. Através da perspectiva de uma mira de fuzil, a experiência é ampliada para o espectador.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A fotografia e as cenas de ação são descritas como intensas e imersivas, com muitos apontando que a direção de Eastwood consegue transmitir a tensão e o realismo de uma missão de fuzilamento. Através da perspectiva de uma mira de fuzil, a experiência é ampliada para o espectador.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Estrutura e ritmo",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores comentam que o filme tem um ritmo bom e mantém o interesse durante toda a duração, embora outros apontem que a primeira parte é mais lenta e que o ritmo poderia ser mais fluido em certos momentos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Alguns comentam que o filme tem um ritmo bom e mantém o interesse durante toda a duração, embora outros apontem que a primeira parte é mais lenta e que o ritmo poderia ser mais fluido em certos momentos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tratamento de PTSD e traumas",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O tratamento da psicose pós-traumática e dos efeitos duradouros da guerra é citado como um dos pontos fortes do filme, com espectadores elogiando a abordagem sensível e realista de como a experiência de guerra afeta o personagem após o serviço.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O tratamento da psicose pós-traumática e dos efeitos duradouros da guerra é frequentemente citado como um dos pontos fortes do filme, com muitos elogiando a abordagem sensível e realista de como a experiência de guerra afeta o personagem após o serviço.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fim e impacto emocional",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O desfecho é mencionado como um dos aspectos que mais marcam a experiência, gerando reações fortes e um impacto emocional duradouro. Espectadores destacam que a conclusão é surpreendente e capaz de fazer o público refletir profundamente sobre o que foi vivido.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O desfecho é mencionado como um dos aspectos que mais marcam a experiência, gerando reações fortes e um impacto emocional duradouro. Muitos destacam que a conclusão é surpreendente e capaz de fazer o público refletir profundamente sobre o que foi vivido.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas deste grupo elogiam a forma como o filme aborda a psicologia do soldado e os efeitos duradouros da guerra, destacando a atuação de Bradley Cooper e a intensidade das cenas de ação. Embora alguns apontem pequenas falhas de ritmo e de produção, a maioria considera a experiência envolvente e emocionalmente marcante.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "parede_s": 115.0,
+ "telemetria": [
+  {
+   "ts": "2026-12-01T01:17:33+00:00",
+   "modelo": "espectro-qwen3-8b-treinado:latest",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado:latest",
+   "gguf_sha256": "e488697e7215f12c35c7fdfe9206a5af4438bfe47512a91a8698ad98cdcd6eac",
+   "sha_conferido": true,
+   "system_sha256": "517acd5c17eb42b26414181bbd24398877b511a2c0872934793db0b542b17fe1",
+   "num_ctx": 11264,
+   "num_ctx_metodo": "estimado",
+   "amostragem": {
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "min_p": 0.0,
+    "repeat_penalty": 1.0
+   },
+   "seed": 20261019,
+   "think": "false",
+   "finish_reason": "stop",
+   "latencia_s": 114.97,
+   "leitura_prompt_s": 6.895,
+   "geracao_s": 97.33,
+   "carga_s": 8.673,
+   "prompt_eval_count": 5077,
+   "eval_count": 845
+  }
+ ],
+ "ts": "2026-12-01T01:17:33+00:00"
+}

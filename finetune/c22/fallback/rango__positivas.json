@@ -1,0 +1,201 @@
+{
+ "slug": "rango",
+ "bucket": "positivas",
+ "quantidade_fallback": "aceito",
+ "pendentes_antes": 1,
+ "pendentes_depois": 0,
+ "n_temas_antes": 6,
+ "n_temas_depois": 6,
+ "bucket_final_antes": {
+  "temas": [
+   {
+    "tema": "Animação e estilo visual",
+    "mencoes_aproximadas": 25,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A animação é elogiada como desenhos brutais, assimétricos e interessantes, com um estilo que se destaca em meio a outras produções de animação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A animação é frequentemente elogiada como desenhos brutais, assimétricos e interessantes, com um estilo que se destaca em meio a outras produções de animação.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagem de Rango e desenvolvimento",
+    "mencoes_aproximadas": 20,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O desenvolvimento da personagem Rango é visto como realista e envolvente, com uma jornada que vai do medo e da mentira à coragem e à identidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tema do Oeste e referências",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A obra é comparada a clássicos do cinema de western e recebe elogios por sua homenagem ao gênero, com uma mistura de humor e seriedade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A obra é frequentemente comparada a clássicos do cinema de western e recebe elogios por sua homenagem ao gênero, com uma mistura de humor e seriedade.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor e entretenimento",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O humor é um ponto alto, com piadas simples e momentos cômicos que tornam a experiência divertida e memorável.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e duração",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores mencionam que o início é lento, mas o filme se aquece e a duração é considerada curta e agradável.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Alguns espectadores mencionam que o início é lento, mas o filme se aquece e a duração é considerada curta e agradável.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Nostalgia e reexperiência",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Muitos revisitam a obra devido à nostalgia, encontrando significado novo ao longo da vida.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a animação desenhada com estilo único, o desenvolvimento da personagem Rango e a homenagem ao gênero western. O humor e o visual são frequentemente elogiados, enquanto alguns comentam sobre o ritmo e a nostalgia da obra.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Animação e estilo visual",
+    "mencoes_aproximadas": 28,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews positivas elogiam a animação por sua originalidade e qualidade técnica, destacando a textura irregular e a aparência desgastada dos personagens, que dão um toque realista à história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e desenvolvimento de personagens",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores positivos mencionam que o roteiro tem uma estrutura clássica de heroísmo e que a jornada de Rango é bem desenvolvida, com uma transformação convincente e uma narrativa que consegue equilibrar humor e profundidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos espectadores positivos mencionam que o roteiro tem uma estrutura clássica de heroísmo e que a jornada de Rango é bem desenvolvida, com uma transformação convincente e uma narrativa que consegue equilibrar humor e profundidade.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor e roteiro",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A comédia é citada como um dos pontos fortes, com piadas bem distribuídas e uma abordagem divertida e descolada que agradam tanto crianças quanto adultos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A comédia é frequentemente citada como um dos pontos fortes, com piadas bem distribuídas e uma abordagem divertida e descolada que agradam tanto crianças quanto adultos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e direção",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia e a direção são elogiadas por criar uma atmosfera visualmente marcante, com cenas de acção bem planeadas e uma abordagem do deserto que é deserta e imensa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tema do oeste e homenagem ao gênero",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A referência ao oeste e a homenagem ao gênero são apreciadas por espectadores, que veem a obra como uma paródia e uma homenagem ao cinema de ação clássico.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A referência ao oeste e a homenagem ao gênero são apreciadas por vários espectadores, que veem a obra como uma paródia e uma homenagem ao cinema de ação clássico.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Nostalgia e revisitação",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas que assistiram ao filme quando crianças o relembram com carinho, e a experiência de rever a obra em idade adulta é vista como uma recompensa que revela novos significados.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas pessoas que assistiram ao filme quando crianças o relembram com carinho, e a experiência de rever a obra em idade adulta é vista como uma recompensa que revela novos significados.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a animação original, o roteiro bem estruturado e o humor como pontos fortes, além de elogios à fotografia e à abordagem do oeste. A nostalgia também é frequentemente mencionada, com muitos espectadores positivos revisitando a obra com satisfação.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "parede_s": 102.4,
+ "telemetria": [
+  {
+   "ts": "2026-12-01T01:31:50+00:00",
+   "modelo": "espectro-qwen3-8b-treinado:latest",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado:latest",
+   "gguf_sha256": "e488697e7215f12c35c7fdfe9206a5af4438bfe47512a91a8698ad98cdcd6eac",
+   "sha_conferido": true,
+   "system_sha256": "517acd5c17eb42b26414181bbd24398877b511a2c0872934793db0b542b17fe1",
+   "num_ctx": 12288,
+   "num_ctx_metodo": "estimado",
+   "amostragem": {
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "min_p": 0.0,
+    "repeat_penalty": 1.0
+   },
+   "seed": 20261019,
+   "think": "false",
+   "finish_reason": "stop",
+   "latencia_s": 102.42,
+   "leitura_prompt_s": 8.316,
+   "geracao_s": 87.255,
+   "carga_s": 4.754,
+   "prompt_eval_count": 5879,
+   "eval_count": 728
+  }
+ ],
+ "ts": "2026-12-01T01:31:50+00:00"
+}
