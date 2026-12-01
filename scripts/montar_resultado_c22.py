@@ -53,6 +53,7 @@ from espectro24.atomico import escrever_atomico  # noqa: E402
 
 FINETUNE = ROOT.parent / "espectro-24-finetune"
 PRODUCAO = FINETUNE / "finetune" / "c22" / "producao"
+REPESCAGEM = FINETUNE / "finetune" / "c22" / "repescagem"   # bucket regerado com o defeito da leitura citado no reforço
 ESCOPO = FINETUNE / "finetune" / "c22" / "escopo.json"
 OUT = ROOT / "execucoes" / "c22-publicacao-2026-11-30"
 CONSENSO_REL = "resultado/votacao-3/consenso_verificado.jsonl"
@@ -111,6 +112,13 @@ def sintese_do_filme(slug: str) -> dict:
     for b in BUCKETS:
         p = PRODUCAO / f"{slug}__{b}.json"
         r = ler(p)
+        rep = REPESCAGEM / f"{slug}__{b}.json"
+        if rep.exists():                       # repescagem: só vale se PASSOU (validadores, guarda e script latino)
+            rr = ler(rep)
+            if rr.get("passa"):
+                r = {"ok": True, "origem": "c22_repescagem", "quantidade_fallback": rr.get("quantidade_fallback"),
+                     "bucket_final": rr["bucket_final"], "pendentes_depois": rr.get("pendentes_depois", 0)}
+                p = rep
         if not r.get("ok") or not (r.get("bucket_final") or {}).get("temas"):
             raise ValueError(f"{slug}/{b}: sem síntese de produção válida (origem {r.get('origem')})")
         por_bucket[b] = r["bucket_final"]
@@ -243,6 +251,28 @@ def conferir_invariantes() -> None:
         raise SystemExit(f"entradas protegidas alteradas: {quebrados[:5]}")
 
 
+def cmd_reinvariantes(a) -> None:
+    """Depois de uma PUBLICAÇÃO (que muda `resultado/*.json` e `dados/publicados.json` de propósito): regrava os sha256
+    protegidos e registra o motivo. Confere antes que o publicado do C22 é byte a byte o `final/` validado."""
+    slugs = slugs_do_escopo()
+    antigo = ler(OUT / "invariantes.json")
+    novo = _invariantes(slugs)
+    mudou = sorted(k for k in novo if antigo.get(k) != novo[k] and not k.startswith("resultado/"))
+    publicados = ler(ROOT / "dados" / "publicados.json")["slugs"]
+    for s in slugs:
+        if s in publicados:
+            assert sha(ROOT / "resultado" / f"{s}.json") == sha(OUT / "final" / f"{s}.json"), f"{s}: resultado/ != final/"
+    novos_resultados = sorted(k for k in novo if k.startswith("resultado/") and k not in antigo)
+    log_p = OUT / "invariantes_log.json"
+    log = ler(log_p) if log_p.exists() else []
+    log.append({"utc": datetime.now(timezone.utc).isoformat(), "motivo": a.motivo, "alterados_fora_de_resultado": mudou,
+                "resultados_novos": novos_resultados,
+                "publicados_do_c22": sorted(s for s in slugs if s in publicados)})
+    salvar(log_p, log)
+    salvar(OUT / "invariantes.json", novo)
+    print(json.dumps(log[-1], ensure_ascii=False, indent=1))
+
+
 def cmd_preparar(a) -> None:
     import importar_manual as IM
     from espectro24 import featherless as F
@@ -319,6 +349,37 @@ def rodar_filme(slug: str) -> None:
     salvar(p / "estado.json", estado)
     conferir_invariantes()
     print(slug, "gerado", F.sessao_ambiente().resumo(), flush=True)
+
+
+def cmd_repescagem(a) -> None:
+    """Refaz rotulagem e condições de filme cujo bucket foi regerado (`finetune/c22/repescagem/`). Arquiva o estado
+    anterior em `_antes_repescagem/<slug>/` e MANTÉM `chamadas/` (prompt idêntico = resposta gravada, custo zero)."""
+    import shutil
+    for s in a.slugs:
+        p = OUT / s
+        ant = OUT / "_antes_repescagem" / s
+        if (ant / ".repescagem").exists():
+            raise SystemExit(f"{s}: já passou pela repescagem (UMA por filme); estado anterior em {ant}")
+        if not ant.exists():                               # `repescagem_c22.py snapshot` já pode tê-lo feito
+            ant.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copytree(p, ant)
+            if (OUT / "final" / f"{s}.json").exists():
+                shutil.copy(OUT / "final" / f"{s}.json", ant / "final.json")
+        (ant / ".repescagem").write_text(datetime.now(timezone.utc).isoformat(), encoding="utf-8")
+        for rel in ("bullets.json", "estado.json", "condicoes/condicoes.json", "condicoes/condicoes_publicaveis.json"):
+            (p / rel).unlink(missing_ok=True)
+        rodar_filme(s)
+
+
+def cmd_condicao(a) -> None:
+    """Regera UMA condição (`regenerar_item.py condicao`, retry direcionado do estágio) no MESMO livro-caixa de US$ 0,50."""
+    import importacao_ponta_a_ponta as IPP
+    import regenerar_item as RI
+    IPP.TETO_USD = TETO_USD
+    IPP.definir_out(OUT)
+    IPP.conferir_invariantes = conferir_invariantes     # as nossas incluem caminhos da árvore `finetune`
+    slug, tema_id = a.slugs
+    print(json.dumps(RI.regenerar_condicao(OUT, slug, tema_id, a.problema or None), ensure_ascii=False, indent=1)[:3000])
 
 
 def cmd_rodar(a) -> None:
@@ -419,8 +480,13 @@ def validar_um(slug: str) -> tuple[dict, dict | None]:
     ps = (doc.get("proveniencia_llm") or {}).get("sintese") or {}
     if ps.get("provider") != "local" or ps.get("modelo") != MODELO_SINTESE:
         r["problemas"].append("proveniência da síntese não é a do modelo local")
+    from espectro24 import validacao_escrita as VE
     pc = p / "condicoes" / "condicoes_publicaveis.json"
     cb = est.get("condicoes_validar_bloco") or {}
+    ocorrencias = VE.validar_script({**doc, "condicoes": ler(pc) if pc.exists() else {}})
+    r["script_nao_latino"] = ocorrencias
+    for o in ocorrencias:
+        r["problemas"].append(f"script não latino em {o['local']}/{o['campo']}: {o['letras']} ({'/'.join(o['blocos'])})")
     if "REPROVADO" in cb or not pc.exists():
         r["problemas"].append(f"condições: {cb.get('REPROVADO', 'bloco publicável ausente')}")
         return r, None
@@ -473,9 +539,13 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     sub = ap.add_subparsers(dest="cmd", required=True)
     for nome, fn in (("seco", cmd_seco), ("preparar", cmd_preparar), ("rodar", cmd_rodar),
-                     ("validar", cmd_validar), ("relatorio", cmd_relatorio)):
+                     ("validar", cmd_validar), ("relatorio", cmd_relatorio),
+                     ("reinvariantes", cmd_reinvariantes), ("repescagem", cmd_repescagem),
+                     ("condicao", cmd_condicao)):
         s = sub.add_parser(nome)
         s.add_argument("slugs", nargs="*")
+        s.add_argument("--motivo", default="")
+        s.add_argument("--problema", default="")
         s.set_defaults(fn=fn)
     a = ap.parse_args()
     a.fn(a)

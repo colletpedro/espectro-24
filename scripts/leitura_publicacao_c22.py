@@ -17,8 +17,10 @@ Uso:  venv/bin/python scripts/leitura_publicacao_c22.py
 """
 from __future__ import annotations
 
+import argparse
 import csv
 import json
+import re
 import re
 import sys
 from pathlib import Path
@@ -27,6 +29,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(ROOT / "src"), str(ROOT / "scripts")]
 
 from espectro24 import guarda_quantidade as GQ  # noqa: E402
+from espectro24 import validacao_escrita as VE  # noqa: E402
 
 OUT = ROOT / "execucoes" / "c22-publicacao-2026-11-30"
 FINETUNE = ROOT.parent / "espectro-24-finetune"
@@ -43,27 +46,42 @@ def destacar(texto: str) -> str:
     return GQ._PADRAO.sub(lambda m: f"**⟦{m.group(0)}⟧**", texto)
 
 
-def bullets(doc: dict, bucket: str, so_pendentes: bool = False) -> list[str]:
+def marcar_ortografia(texto: str, desconhecidas: set[str], negrito: bool = True) -> str:
+    """Palavra desconhecida pelo dicionário pt-BR, em negrito entre ⟪ ⟫ (marcador DIFERENTE do de quantidade, ⟦ ⟧)."""
+    if not desconhecidas:
+        return texto
+    padrao = re.compile(r"(?<![\w])(" + "|".join(re.escape(p) for p in sorted(desconhecidas, key=len, reverse=True)) + r")(?![\w])")
+    return padrao.sub(lambda m: f"**⟪{m.group(1)}⟫**" if negrito else f"⟪{m.group(1)}⟫", texto)
+
+
+def _desconhecidas(doc: dict, corretor, conhecidas: set[str]) -> set[str]:
+    if corretor is None:
+        return set()
+    return {p for o in VE.validar_ortografia(doc, corretor, conhecidas) for p in o["palavras"]}
+
+
+def bullets(doc: dict, bucket: str, so_pendentes: bool = False, desconhecidas: set[str] = frozenset()) -> list[str]:
     b = next(x for x in doc["buckets"] if x["bucket"] == bucket)
+    m = lambda s: marcar_ortografia(s, set(desconhecidas))  # noqa: E731
     out = []
     for t in b["temas"]:
         if so_pendentes and not t.get("quantidade_pendente"):
             continue
         if t.get("quantidade_pendente"):
-            out.append(f"- ⚠ **{t['tema']}** — {destacar(t['exemplo_parafraseado'])}  \n"
+            out.append(f"- ⚠ **{marcar_ortografia(t['tema'], set(desconhecidas), negrito=False)}** — {destacar(m(t['exemplo_parafraseado']))}  \n"
                        f"  ⚠ **QUANTIDADE RESIDUAL** (a guarda e o fallback não resolveram; reprovar este bullet = o filme não publica)")
         else:
-            out.append(f"- **{t['tema']}** — {t['exemplo_parafraseado']}")
+            out.append(f"- **{marcar_ortografia(t['tema'], set(desconhecidas), negrito=False)}** — {m(t['exemplo_parafraseado'])}")
     return out + [""]
 
 
-def condicoes(doc: dict) -> list[str]:
+def condicoes(doc: dict, desconhecidas: set[str] = frozenset()) -> list[str]:
     c = doc["condicoes"]
     out = []
     for lado, rotulo in LADOS:
         out += [f"**{rotulo}**", ""]
         for x in c.get(lado) or []:
-            out.append(f"- {x['texto']}  `[{x['tema_origem']} · {x.get('rotulo_forca') or '—'}]`")
+            out.append(f"- {marcar_ortografia(x['texto'], set(desconhecidas))}  `[{x['tema_origem']} · {x.get('rotulo_forca') or '—'}]`")
         out.append("")
     if c.get("sem_condicao_publicavel"):
         out.append("Sem condição publicável: " + "; ".join(
@@ -72,11 +90,11 @@ def condicoes(doc: dict) -> list[str]:
     return out
 
 
-def film(doc: dict, titulo: str, so_buckets: tuple[str, ...] = BUCKETS) -> list[str]:
+def film(doc: dict, titulo: str, so_buckets: tuple[str, ...] = BUCKETS, desconhecidas: set[str] = frozenset()) -> list[str]:
     L = [f"## {titulo}  ·  `{doc['slug']}`", ""]
     for b in so_buckets:
-        L += [f"**{ROTULO[b]}**", ""] + bullets(doc, b)
-    L += ["### Condições", ""] + condicoes(doc) + ["---", ""]
+        L += [f"**{ROTULO[b]}**", ""] + bullets(doc, b, desconhecidas=desconhecidas)
+    L += ["### Condições", ""] + condicoes(doc, desconhecidas) + ["---", ""]
     return L
 
 
@@ -90,10 +108,23 @@ def cabecalho(titulo: str) -> list[str]:
             "- **⚑ TRAMA** = o texto descreve um acontecimento do enredo (o que alguém faz ou o que acontece). Reprove.",
             "- **◐ borda** = cita o desfecho, a premissa ou uma cena sem dizer o que acontece, ou repete a mensagem do filme. Sua decisão.",
             "- Juízo sobre o final (\"desfecho emocionante\") não conta.", "",
-            "⚠ marca o bullet com palavra de quantidade residual; a palavra aparece como **⟦assim⟧**.", "", "---", ""]
+            "⚠ marca o bullet com palavra de quantidade residual; a palavra aparece como **⟦assim⟧**.", "",
+            "**⟪assim⟫** = palavra que o dicionário pt-BR não conhece (ortografia; nomes do filme não entram). "
+            "É só um aviso: pode ser anglicismo correto. Defeito de grafia real conta como `N` se você achar que impede.", "",
+            "---", ""]
+
+
+def _bruto(slug: str) -> list[str]:
+    p = ROOT / "dados" / "bruto" / slug / "reviews.jsonl"
+    with open(p, encoding="utf-8") as fh:        # NÃO `splitlines()`: separa em U+2028 dentro da string JSON
+        return [json.loads(l).get("texto", "") for l in fh if l.strip()]
 
 
 def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--docs", nargs="*", default=["lote_2", "lote_3"], help="quais documentos regravar (c6, lote_1..3)")
+    ap.add_argument("--sem-ortografia", action="store_true")
+    a = ap.parse_args()
     DOC_DIR.mkdir(parents=True, exist_ok=True)
     escopo = json.loads((FINETUNE / "finetune/c22/escopo.json").read_text(encoding="utf-8"))
     titulos = {f["slug"]: f"{f['titulo']} ({f['ano']})" for f in escopo["incluidos"]}
@@ -105,48 +136,52 @@ def main() -> None:
     fora = {s: valid[s]["problemas"] for s in titulos if s not in final}
     producao = {(s, b): json.loads((FINETUNE / f"finetune/c22/producao/{s}__{b}.json").read_text())
                 for s in titulos for b in BUCKETS}
+    corretor = None if a.sem_ortografia else VE.corretor_pt_br()
+    desc = {s: _desconhecidas(d, corretor, VE.conhecidas_do_filme(d["ficha"], _bruto(s))) for s, d in final.items()}
 
-    # 1) os 5 do C6: re-leitura do bucket que o fallback trocou + condições dos 5
+    # a composição dos lotes é a JÁ PUBLICADA no fora.json (o lote 1 foi respondido): só se TIRA quem reprovou
+    anterior = json.loads(ARQ_FORA.read_text(encoding="utf-8")) if ARQ_FORA.exists() else None
+    if anterior:
+        lotes = [[s for s in lote if s in final] for lote in anterior["lotes"]]
+        sobra = []
+    else:
+        candidatos = sorted(s for s in titulos if s not in c6 and s in final)
+        lotes = [candidatos[i * 10:(i + 1) * 10] for i in range(3)]
+        sobra = candidatos[30:]
+
     trocados = [(s, b) for s in c6 for b in BUCKETS if producao[(s, b)]["origem"] == "c22_fallback_aceito"]
-    L = cabecalho("os 5 filmes do C6 (primeira publicação)")
-    L += ["## RE-LEITURA — bucket que o fallback trocou depois da sua aprovação do C6", ""]
-    for s, b in trocados:
-        if s in final:
-            L += [f"### {titulos[s]} — {ROTULO[b]}", ""] + bullets(final[s], b)
-    L += ["---", ""]
-    for s in c6:
-        if s in final:
-            L += [f"## {titulos[s]}  ·  `{s}`", "", "### Condições", ""] + condicoes(final[s]) + ["---", ""]
-    pend_c6 = [(s, b["bucket"]) for s in c6 if s in final for b in final[s]["buckets"]
-               if any(t.get("quantidade_pendente") for t in b["temas"])]
-    if pend_c6:
-        L += ["## Bullet com quantidade residual (já lido no C6, repetido aqui destacado)", ""]
-        for s, b in pend_c6:
-            L += [f"### {titulos[s]} — {ROTULO[b]}", ""] + bullets(final[s], b, so_pendentes=True)
-    (DOC_DIR / "leitura_publicacao_c22_c6.md").write_text("\n".join(L) + "\n", encoding="utf-8")
-
-    # 2) os outros 30: 3 lotes de 10 (ordem alfabética)
-    candidatos = sorted(s for s in titulos if s not in c6 and s in final)
-    lotes = [candidatos[i * 10:(i + 1) * 10] for i in range(3)]
-    sobra = candidatos[30:]
+    if "c6" in a.docs:
+        L = cabecalho("os 5 filmes do C6 (primeira publicação)")
+        L += ["## RE-LEITURA — bucket que o fallback trocou depois da sua aprovação do C6", ""]
+        for s, b in trocados:
+            if s in final:
+                L += [f"### {titulos[s]} — {ROTULO[b]}", ""] + bullets(final[s], b, desconhecidas=desc[s])
+        L += ["---", ""]
+        for s in c6:
+            if s in final:
+                L += [f"## {titulos[s]}  ·  `{s}`", "", "### Condições", ""] + condicoes(final[s], desc[s]) + ["---", ""]
+        (DOC_DIR / "leitura_publicacao_c22_c6.md").write_text("\n".join(L) + "\n", encoding="utf-8")
     for n, lote in enumerate(lotes, 1):
-        L = cabecalho(f"lote {n} de 3")
-        for s in lote:
-            L += film(final[s], titulos[s])
-        (DOC_DIR / f"leitura_publicacao_c22_lote_{n}.md").write_text("\n".join(L) + "\n", encoding="utf-8")
+        if f"lote_{n}" in a.docs:
+            L = cabecalho(f"lote {n} de 3")
+            for s in lote:
+                L += film(final[s], titulos[s], desconhecidas=desc[s])
+            (DOC_DIR / f"leitura_publicacao_c22_lote_{n}.md").write_text("\n".join(L) + "\n", encoding="utf-8")
 
-    with open(ARQ_RESPOSTAS, "w", newline="", encoding="utf-8") as fh:
-        w = csv.writer(fh)
-        w.writerow(["filme", "publico"])
-        for s in [x for x in c6 if x in final] + [x for l in lotes for x in l]:
-            w.writerow([s, ""])
+    if not ARQ_RESPOSTAS.exists():          # as respostas do dono nunca são sobrescritas
+        with open(ARQ_RESPOSTAS, "w", newline="", encoding="utf-8") as fh:
+            w = csv.writer(fh)
+            w.writerow(["filme", "publico"])
+            for s in [x for x in c6 if x in final] + [x for l in lotes for x in l]:
+                w.writerow([s, ""])
     residuais = {s: [t["tema"] for b in d["buckets"] for t in b["temas"] if t.get("quantidade_pendente")]
                  for s, d in final.items() if any(t.get("quantidade_pendente") for b in d["buckets"] for t in b["temas"])}
     ARQ_FORA.write_text(json.dumps({"fora": fora, "sobra_sem_lote": sobra, "residuais": residuais,
                                     "c6": c6, "releitura": [f"{s}:{b}" for s, b in trocados],
                                     "lotes": lotes}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    print(json.dumps({"c6": len(c6), "releitura": trocados, "lotes": [len(x) for x in lotes], "fora": fora,
-                      "sobra": sobra, "residuais": residuais}, ensure_ascii=False, indent=1))
+    print(json.dumps({"lotes": [len(x) for x in lotes], "fora": fora, "residuais": residuais,
+                      "ortografia_marcadas": {s: sorted(v) for s, v in desc.items() if v and any(s in l for l in lotes[1:])}},
+                     ensure_ascii=False, indent=1))
 
 
 if __name__ == "__main__":

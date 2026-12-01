@@ -1,0 +1,401 @@
+{
+ "gerado_por": "medicao de 2026-12-01 (rótulos: Claude, não o dono)",
+ "dicionario": {
+  "projeto": "VERO (pt-BR, LibreOffice/dictionaries)",
+  "commit": "5cf23af85b47be6e398add826da1a02175be4238",
+  "data": "2021-11-12",
+  "aff_sha256": "21d8ad2a769a60e17e2b5ea4ef11d4d593a58b9e2a82d642ef82d6a4c5523865",
+  "dic_sha256": "a38bfb26b68ece2834e79fe83e48d5792652970ace12db89d1b9674bf9933183",
+  "licenca": "LGPLv3 / MPL",
+  "leitor": "spylls 0.1.7 (vendorizado, MPL 2.0)"
+ },
+ "amostra": "CENSO: 35 filmes do C22 (35), todos os campos em português",
+ "tokens": 29391,
+ "palavras_distintas_sinalizadas": 45,
+ "ocorrencias_sinalizadas": 56,
+ "falso_positivo": {
+  "distintas": 13,
+  "ocorrencias": 17,
+  "taxa_entre_sinalizadas_distintas": 0.289,
+  "taxa_entre_ocorrencias": 0.304,
+  "taxa_por_token": 0.00058
+ },
+ "criterio_rotulo": "falso_positivo = palavra aceitável em pt-BR de crítica de cinema que o dicionário não tem (anglicismo corrente, derivação válida); defeito_real = grafia errada, acento, palavra inexistente, grafia pré-reforma, língua estrangeira fora de nome",
+ "recall_nos_defeitos_conhecidos": {
+  "pegos": [
+   "Genio",
+   "doator",
+   "Stereótipo",
+   "iconica",
+   "montre"
+  ],
+  "nao_pegos": {
+   "plagio": "palavra válida no dicionário (forma verbal)",
+   "convolvida": "palavra válida no dicionário"
+  }
+ },
+ "palavras": [
+  {
+   "palavra": "Genio",
+   "ocorrencias": 4,
+   "filmes": [
+    "aladdin-2019"
+   ],
+   "rotulo": "defeito_real"
+  },
+  {
+   "palavra": "gags",
+   "ocorrencias": 3,
+   "filmes": [
+    "men-in-black",
+    "the-simpsons-movie"
+   ],
+   "rotulo": "falso_positivo"
+  },
+  {
+   "palavra": "anticlimático",
+   "ocorrencias": 2,
+   "filmes": [
+    "ford-v-ferrari"
+   ],
+   "rotulo": "falso_positivo"
+  },
+  {
+   "palavra": "doator",
+   "ocorrencias": 2,
+   "filmes": [
+    "green-book"
+   ],
+   "rotulo": "defeito_real"
+  },
+  {
+   "palavra": "entretentimento",
+   "ocorrencias": 2,
+   "filmes": [
+    "poor-things-2023",
+    "project-x-2012"
+   ],
+   "rotulo": "defeito_real"
+  },
+  {
+   "palavra": "ripiar",
+   "ocorrencias": 2,
+   "filmes": [
+    "project-x-2012"
+   ],
+   "rotulo": "defeito_real"
+  },
+  {
+   "palavra": "off",
+   "ocorrencias": 2,
+   "filmes": [
+    "snatch"
+   ],
+   "rotulo": "falso_positivo"
+  },
+  {
+   "palavra": "mizéria",
+   "ocorrencias": 2,
+   "filmes": [
+    "snatch"
+   ],
+   "rotulo": "defeito_real"
+  },
+  {
+   "palavra": "close",
+   "ocorrencias": 1,
+   "filmes": [
+    "a-fistful-of-dollars"
+   ],
+   "rotulo": "falso_positivo"
+  },
+  {
+   "palavra": "iconica",
+   "ocorrencias": 1,
+   "filmes": [
+    "a-fistful-of-dollars"
+   ],
+   "rotulo": "defeito_real"
+  },
+  {
+   "palavra": "superproduzida",
+   "ocorrencias": 1,
+   "filmes": [
+    "aladdin-2019"
+   ],
+   "rotulo": "falso_positivo"
+  },
+  {
+   "palavra": "momentum",
+   "ocorrencias": 1,
+   "filmes": [
+    "aladdin-2019"
+   ],
+   "rotulo": "falso_positivo"
+  },
+  {
+   "palavra": "soft",
+   "ocorrencias": 1,
+   "filmes": [
+    "american-sniper"
+   ],
+   "rotulo": "defeito_real"
+  },
+  {
+   "palavra": "tediante",
+   "ocorrencias": 1,
+   "filmes": [
+    "conclave"
+   ],
+   "rotulo": "defeito_real"
+  },
+  {
+   "palavra": "comatose",
+   "ocorrencias": 1,
+   "filmes": [
+    "conclave"
+   ],
+   "rotulo": "defeito_real"
+  },
+  {
+   "palavra": "freqüente",
+   "ocorrencias": 1,
+   "filmes": [
+    "dallas-buyers-club"
+   ],
+   "rotulo": "defeito_real"
+  },
+  {
+   "palavra": "entretenido",
+   "ocorrencias": 1,
+   "filmes": [
+    "dallas-buyers-club"
+   ],
+   "rotulo": "defeito_real"
+  },
+  {
+   "palavra": "Nudidade",
+   "ocorrencias": 1,
+   "filmes": [
+    "eyes-wide-shut"
+   ],
+   "rotulo": "falso_positivo"
+  },
+  {
+   "palavra": "nudidade",
+   "ocorrencias": 1,
+   "filmes": [
+    "eyes-wide-shut"
+   ],
+   "rotulo": "falso_positivo"
+  },
+  {
+   "palavra": "desincronizados",
+   "ocorrencias": 1,
+   "filmes": [
+    "for-a-few-dollars-more"
+   ],
+   "rotulo": "defeito_real"
+  },
+  {
+   "palavra": "montre",
+   "ocorrencias": 1,
+   "filmes": [
+    "for-a-few-dollars-more"
+   ],
+   "rotulo": "defeito_real"
+  },
+  {
+   "palavra": "anti-guerra",
+   "ocorrencias": 1,
+   "filmes": [
+    "full-metal-jacket"
+   ],
+   "rotulo": "falso_positivo"
+  },
+  {
+   "palavra": "seqüências",
+   "ocorrencias": 1,
+   "filmes": [
+    "full-metal-jacket"
+   ],
+   "rotulo": "defeito_real"
+  },
+  {
+   "palavra": "Stereótipo",
+   "ocorrencias": 1,
+   "filmes": [
+    "green-book"
+   ],
+   "rotulo": "defeito_real"
+  },
+  {
+   "palavra": "Misinogia",
+   "ocorrencias": 1,
+   "filmes": [
+    "kill-bill-vol-2"
+   ],
+   "rotulo": "defeito_real"
+  },
+  {
+   "palavra": "flashback",
+   "ocorrencias": 1,
+   "filmes": [
+    "kill-bill-vol-2"
+   ],
+   "rotulo": "falso_positivo"
+  },
+  {
+   "palavra": "screen",
+   "ocorrencias": 1,
+   "filmes": [
+    "men-in-black"
+   ],
+   "rotulo": "falso_positivo"
+  },
+  {
+   "palavra": "Charmo",
+   "ocorrencias": 1,
+   "filmes": [
+    "men-in-black"
+   ],
+   "rotulo": "defeito_real"
+  },
+  {
+   "palavra": "tangible",
+   "ocorrencias": 1,
+   "filmes": [
+    "men-in-black"
+   ],
+   "rotulo": "defeito_real"
+  },
+  {
+   "palavra": "Exploitação",
+   "ocorrencias": 1,
+   "filmes": [
+    "perfect-blue"
+   ],
+   "rotulo": "defeito_real"
+  },
+  {
+   "palavra": "giraques",
+   "ocorrencias": 1,
+   "filmes": [
+    "perfect-blue"
+   ],
+   "rotulo": "defeito_real"
+  },
+  {
+   "palavra": "mascarata",
+   "ocorrencias": 1,
+   "filmes": [
+    "poor-things-2023"
+   ],
+   "rotulo": "defeito_real"
+  },
+  {
+   "palavra": "vibe",
+   "ocorrencias": 1,
+   "filmes": [
+    "project-x-2012"
+   ],
+   "rotulo": "falso_positivo"
+  },
+  {
+   "palavra": "seríos",
+   "ocorrencias": 1,
+   "filmes": [
+    "punch-drunk-love"
+   ],
+   "rotulo": "defeito_real"
+  },
+  {
+   "palavra": "cómicos",
+   "ocorrencias": 1,
+   "filmes": [
+    "punch-drunk-love"
+   ],
+   "rotulo": "defeito_real"
+  },
+  {
+   "palavra": "acção",
+   "ocorrencias": 1,
+   "filmes": [
+    "rango"
+   ],
+   "rotulo": "defeito_real"
+  },
+  {
+   "palavra": "antiheroica",
+   "ocorrencias": 1,
+   "filmes": [
+    "saving-private-ryan"
+   ],
+   "rotulo": "defeito_real"
+  },
+  {
+   "palavra": "epicidade",
+   "ocorrencias": 1,
+   "filmes": [
+    "saving-private-ryan"
+   ],
+   "rotulo": "defeito_real"
+  },
+  {
+   "palavra": "maestría",
+   "ocorrencias": 1,
+   "filmes": [
+    "saving-private-ryan"
+   ],
+   "rotulo": "defeito_real"
+  },
+  {
+   "palavra": "Epicidade",
+   "ocorrencias": 1,
+   "filmes": [
+    "saving-private-ryan"
+   ],
+   "rotulo": "defeito_real"
+  },
+  {
+   "palavra": "sketch",
+   "ocorrencias": 1,
+   "filmes": [
+    "the-pursuit-of-happyness"
+   ],
+   "rotulo": "falso_positivo"
+  },
+  {
+   "palavra": "divisiveis",
+   "ocorrencias": 1,
+   "filmes": [
+    "toy-story-3"
+   ],
+   "rotulo": "defeito_real"
+  },
+  {
+   "palavra": "arc",
+   "ocorrencias": 1,
+   "filmes": [
+    "toy-story-3"
+   ],
+   "rotulo": "defeito_real"
+  },
+  {
+   "palavra": "Gimmick",
+   "ocorrencias": 1,
+   "filmes": [
+    "1917"
+   ],
+   "rotulo": "defeito_real"
+  },
+  {
+   "palavra": "mestre-obra",
+   "ocorrencias": 1,
+   "filmes": [
+    "1917"
+   ],
+   "rotulo": "defeito_real"
+  }
+ ]
+}
