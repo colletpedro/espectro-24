@@ -180,7 +180,13 @@ def validar_meta(meta) -> dict:
     }
 
 
-def _data_valida(d) -> str:
+def _data_valida(d) -> str | None:
+    """`null` é aceito (a chave TEM de existir): a exportação traz `data: null` nas reviews sem data
+    de diário (~2,5% no lote 2026); `ReviewBruta.data` já é opcional, nada na seleção a lê, e o
+    meta registra quantas ficaram sem data (`reviews_sem_data`). Texto que não é AAAA-MM-DD válida
+    continua recusando o arquivo."""
+    if d is None:
+        return None
     if not isinstance(d, str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", d):
         raise ImportacaoRecusada(f"data fora do formato AAAA-MM-DD: {d!r}")
     try:
@@ -193,7 +199,7 @@ def _data_valida(d) -> str:
 def validar_review(linha: dict, n_linha: int, slug: str) -> ReviewBruta:
     if not isinstance(linha, dict):
         raise ImportacaoRecusada(f"linha {n_linha}: não é um objeto")
-    faltando = [c for c in CAMPOS_REVIEW if c not in linha or linha[c] is None]
+    faltando = [c for c in CAMPOS_REVIEW if c not in linha or (linha[c] is None and c != "data")]
     if faltando:
         raise ImportacaoRecusada(f"linha {n_linha}: sem campo obrigatório: {', '.join(faltando)}")
     for c in ("review_id", "url", "usuario", "review"):
@@ -395,6 +401,7 @@ def _meta_do_bruto(meta: dict, brutas: list[ReviewBruta], arquivos: dict,
             "arquivos": arquivos,
             **resumo,
             "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+            "reviews_sem_data": sum(1 for r in brutas if r.data is None),
             "janela_temporal": "nao_calculada (depende de data)",
             "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
             "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",

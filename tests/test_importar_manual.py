@@ -156,6 +156,31 @@ def test_review_sem_campo_obrigatorio_recusa_o_arquivo(campo, tmp_path):
     assert not (tmp_path / "bruto").exists()
 
 
+def test_data_null_e_aceita_e_o_meta_conta_as_reviews_sem_data(tmp_path):
+    """Decisão do dono (2026-11-30): `data: null` (review sem data de diário) é aceita; a chave TEM de
+    existir (teste acima) e texto fora de AAAA-MM-DD continua recusando o arquivo."""
+    rel = _importar(tmp_path, _meta(), [_rev("ana"), _rev("bia", data=None), _rev("cai", data=None)])
+    assert rel["n_novas"] == 3
+    meta, reviews = carregar("filme-x", raiz=tmp_path / "bruto")
+    assert [r.data for r in reviews] == ["2026-11-25", None, None]
+    assert meta["importacao_manual"]["reviews_sem_data"] == 2
+
+
+@pytest.mark.parametrize("ruim", ["", "ontem", "2026-13-01", "2026-02-30", "26-11-25", 20261125, False])
+def test_data_que_nao_e_nem_null_nem_data_valida_continua_recusando(ruim, tmp_path):
+    with pytest.raises(IM.ImportacaoRecusada, match="linha 2"):
+        _importar(tmp_path, _meta(), [_rev("ana"), _rev("bia", data=ruim)])
+    assert not (tmp_path / "bruto").exists()
+
+
+def test_outros_campos_null_continuam_recusando(tmp_path):
+    for campo in ("review_id", "url", "usuario", "nota", "spoiler", "review"):
+        r = _rev("bia")
+        r[campo] = None
+        with pytest.raises(IM.ImportacaoRecusada, match=campo):
+            _importar(tmp_path, _meta(), [_rev("ana"), r])
+
+
 def test_texto_vazio_conta_como_campo_ausente(tmp_path):
     with pytest.raises(IM.ImportacaoRecusada, match="review"):
         _importar(tmp_path, _meta(), [_rev("ana", texto="   ")])
