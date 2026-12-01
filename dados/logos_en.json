@@ -3043,6 +3043,47 @@
    "titulo_difere_do_logo": false,
    "tmdb_id": 532639
   },
+  "platoon": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 238,
+    "file_path": "/104cnXJEg5405iAVQj3m5Id1LZZ.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 788,
+    "medida_w500": {
+     "altura_medida": 151,
+     "contraste_wcag": 11.918,
+     "croma_medio": 0.0,
+     "fracao_escura": 0.0375,
+     "fracao_opaca": 0.5614,
+     "largura_medida": 500,
+     "luminancia_media": 0.7742,
+     "luminancia_relativa_media": 0.6127,
+     "pixels_opacos": 42383,
+     "saturacao_media": 0.0,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Platoon",
+    "vote_average": 3.334,
+    "vote_count": 1
+   },
+   "logos_disponiveis": {
+    "en": 7,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 7,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 792
+  },
   "porco-rosso": {
    "classe": "claro",
    "classe_medida": "claro",
@@ -4559,6 +4600,47 @@
    "reutiliza_logo_pt": false,
    "titulo_difere_do_logo": false,
    "tmdb_id": 310569
+  },
+  "the-seventh-seal": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 54,
+    "file_path": "/fZlu2iofwEjMGmCloAvZKTZh33B.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 849,
+    "medida_w500": {
+     "altura_medida": 32,
+     "contraste_wcag": 11.776,
+     "croma_medio": 0.0,
+     "fracao_escura": 0.0843,
+     "fracao_opaca": 0.1914,
+     "largura_medida": 500,
+     "luminancia_media": 0.7421,
+     "luminancia_relativa_media": 0.6048,
+     "pixels_opacos": 3062,
+     "saturacao_media": 0.0,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "The Seventh Seal",
+    "vote_average": 1.75,
+    "vote_count": 2
+   },
+   "logos_disponiveis": {
+    "en": 2,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 2,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 490
   },
   "the-shawshank-redemption": {
    "classe": "claro",

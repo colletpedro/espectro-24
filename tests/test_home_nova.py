@@ -275,7 +275,7 @@ def test_busca_no_indice_real():
     assert out["chefao"] == ["the-godfather", "the-godfather-part-ii"]
     assert out["godfather"] == ["the-godfather", "the-godfather-part-ii"]        # pela chave do slug
     assert out["letterboxd"] == ["memories-of-murder"]  # pelo título do Letterboxd
-    assert out["ano"] == ["12-angry-men"]
+    assert out["ano"] == ["12-angry-men", "the-seventh-seal"]   # [2026-11-30] os dois de 1957
     assert out["titulo_ano"] == ["joker-2019"]
     assert out["nada"] == [] and out["vazio"] == []
 
@@ -389,8 +389,10 @@ def test_recem_chegados_reais_e_link_para_filmes_filtrado():
     out = _node("""console.log(JSON.stringify({r: S.recemChegados(D),
         hoje: S.recemDoDia(D, "2026-11-08")}));""", FILMES_REAIS)
     # [2026-11-26] boogie-nights entrou sozinho (< piso): a leva de 08/11 (29) completa a lista -> 30
-    assert out["r"]["total"] == 30 and len(out["r"]["filmes"]) == 30
-    assert out["r"]["desde"] == "2026-11-08"
+    # [2026-11-30] + platoon e the-seventh-seal (3 filmes no total, abaixo do PISO_RECEM de 8): a leva de 08/11
+    # continua completando a lista -> 32, e a leva termina em 30/11
+    assert out["r"]["total"] == 32 and len(out["r"]["filmes"]) == 32
+    assert (out["r"]["desde"], out["r"]["ate"]) == ("2026-11-08", "2026-11-30")
     assert len(out["hoje"]["filmes"]) == 3
     assert {f["slug"] for f in out["hoje"]["filmes"]} <= {f["slug"] for f in out["r"]["filmes"]}
     fonte = (JS / "inicio.js").read_text(encoding="utf-8")
@@ -405,10 +407,10 @@ def test_recem_chegados_reais_e_link_para_filmes_filtrado():
 
 @precisa_node
 def test_recem_chegados_estende_leva_pequena_ate_o_piso():
-    filmes = [_filme("n1", "N1", entrada="2026-09-30"),
-              _filme("m1", "M1", entrada="2026-09-20"),
     """[2026-11-30] O piso da leva é PISO_RECEM (8), não mais PISO_PRATELEIRA (3): com 3 filmes a prateleira
     (3 por dia) não tinha como evitar a página e a home repetia filme. Abaixo do PISO_PRATELEIRA não há leva."""
+    filmes = [_filme("n1", "N1", entrada="2026-09-30"),
+              _filme("m1", "M1", entrada="2026-09-20"),
               _filme("m2", "M2", entrada="2026-09-20"),
               _filme("v1", "V1", entrada="2026-08-01")]
     out = _node("console.log(JSON.stringify(S.recemChegados(D)));", filmes)

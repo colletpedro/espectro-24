@@ -3168,7 +3168,7 @@ window.ESPECTRO_INDICE = {
      "lift_pp": 30.0
     }
    ],
-   "assunto_comum": "critica_social",
+   "assunto_comum": "atuacao",
    "estreia": "1992-11-18",
    "entrada": "2026-09-17",
    "paises": [
@@ -3977,6 +3977,55 @@ window.ESPECTRO_INDICE = {
     "titulo": "Pinocchio"
    },
    "titulo_difere_do_logo": true
+  },
+  {
+   "slug": "platoon",
+   "titulo": "Platoon",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Platoon",
+   "chave_slug": "platoon",
+   "ano": 1986,
+   "diretor": "Oliver Stone",
+   "generos": [
+    "Drama",
+    "Guerra",
+    "Ação"
+   ],
+   "imagens": {
+    "backdrop_path": "/5hRvPi8z7XaGQJi1OZ3QKyJiAaA.jpg",
+    "backdrop_largura": 2999,
+    "backdrop_altura": 1687
+   },
+   "stills": [
+    "/5hRvPi8z7XaGQJi1OZ3QKyJiAaA.jpg",
+    "/es9FJ8G9ZXeCSPpH4Z9Q4ZFoHC.jpg",
+    "/vr0gwTvit5pTZs2wXOkvpsxCfli.jpg",
+    "/eNADUE0np4JOQRhePh8QsMy7fjC.jpg",
+    "/8LdElajDZ56XA5Y8UiIbW624x14.jpg",
+    "/q3VXM5cb6IEc7uUMryYXXMinZgZ.jpg",
+    "/5MP0OfrWnDypdIjb569xWazVTh0.jpg",
+    "/8W2kafNVwV7XAmLMB0otd40z6eb.jpg",
+    "/lvclLQKv4WZDZP7fyhZ4icAD18j.jpg",
+    "/yjetqwX44zdgLcWRo7TKXqjAGXm.jpg",
+    "/aSHGmPe5dcS09Zrji6iLlpgYz8E.jpg",
+    "/hsCyGx2rjLYq6acNdH9NOzH64tn.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 2,
+    "medianas": 14,
+    "positivas": 84
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "atuacao",
+   "estreia": "1986-12-19",
+   "entrada": "2026-11-30",
+   "paises": [
+    "GB",
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
   },
   {
    "slug": "porco-rosso",
@@ -5861,6 +5910,53 @@ window.ESPECTRO_INDICE = {
    "titulo_difere_do_logo": false
   },
   {
+   "slug": "the-seventh-seal",
+   "titulo": "O Sétimo Selo",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "The Seventh Seal",
+   "chave_slug": "the seventh seal",
+   "ano": 1957,
+   "diretor": "Ingmar Bergman",
+   "generos": [
+    "Fantasia",
+    "Drama"
+   ],
+   "imagens": {
+    "backdrop_path": "/6s2BqtDvp1BMiP70zCDU5OW6hMy.jpg",
+    "backdrop_largura": 1920,
+    "backdrop_altura": 1080
+   },
+   "stills": [
+    "/6QBzwIOl9NniZ3Lq7LZ8E1mI9Dh.jpg",
+    "/7tBfYcZH4P4AA1oFzjflUTSDZgx.jpg",
+    "/59OpGDeNcHYMgX0ELfTNlgjtZzO.jpg",
+    "/1FQzXw7TB1OXhlB4LEUO5tlwJmM.jpg",
+    "/57fFtM7TjYR6fgepwpa0lPRfvJK.jpg",
+    "/6Hl1QuT0jspmQHSV7LngWoHx0z6.jpg",
+    "/9MiezBV9zjLMdpi6JlgxbbQp00B.jpg",
+    "/g4foFfdpmxBGrItnwcjn6xJGdUj.jpg",
+    "/kQXTlQuAhdFskS9n7CJf9KOzS4P.jpg",
+    "/lq2YGYUfJSSJqIpWtApd68djoOn.jpg",
+    "/rHA49GQkHmPknkYC2lOq9ITG82H.jpg",
+    "/wv4YXxi4XsxNCzkilGhdm1xdBqs.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 2,
+    "medianas": 8,
+    "positivas": 90
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "expectativa",
+   "estreia": "1957-02-16",
+   "entrada": "2026-11-30",
+   "paises": [
+    "SE"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
    "slug": "the-shawshank-redemption",
    "titulo": "Um Sonho de Liberdade",
    "titulo_nativo": null,
@@ -6384,7 +6480,7 @@ window.ESPECTRO_INDICE = {
    },
    "contraste": "valorativo",
    "eixos_acima": [],
-   "assunto_comum": "critica_social",
+   "assunto_comum": "atuacao",
    "estreia": "2013-12-25",
    "entrada": "2026-09-17",
    "paises": [

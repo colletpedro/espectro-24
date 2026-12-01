@@ -463,11 +463,14 @@ def test_o_primeiro_quadro_da_faixa_e_o_backdrop_publicado_ou_gemeo_dele():
     # MESMO padrão: alien, cinema-paradiso, life-is-beautiful, modern-times, seven-samurai,
     # the-godfather-part-ii e wall-e. A trava de proximidade (pHash ≤ 2× o limiar) acima continua valendo
     # para todos, inclusive os 7 novos; só a lista nomeada cresceu. Um 22º caso continua sendo uma conversa.
+    # [2026-11-30, lote importado à mão] the-seventh-seal é o 22º caso, do MESMO padrão (o primeiro quadro da
+    # faixa é um gêmeo perceptual do backdrop; a trava de pHash ≤ 2× o limiar acima passou para ele). platoon e
+    # hotel-rwanda abrem a faixa no próprio backdrop. Registrado no relatório do dono; só a lista nomeada cresceu.
     assert divergentes == [
         "12-angry-men", "2001-a-space-odyssey", "alien", "anatomy-of-a-fall",
         "cats-2019", "chinatown", "cinema-paradiso", "django-unchained", "dune-2021",
         "dune-part-two", "everything-everywhere-all-at-once",
         "friday-the-13th-2009", "goodfellas", "guillermo-del-toros-pinocchio",
         "life-is-beautiful", "modern-times", "seven-samurai",
-        "the-godfather-part-ii", "the-prestige", "the-substance", "wall-e",
+        "the-godfather-part-ii", "the-prestige", "the-seventh-seal", "the-substance", "wall-e",
     ], f"mudou o conjunto de filmes cujo hero colapsou num gêmeo: {divergentes}"
