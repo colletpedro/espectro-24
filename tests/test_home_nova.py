@@ -400,7 +400,8 @@ def test_recem_chegados_reais_e_link_para_filmes_filtrado():
     # [2026-12-01] + a-fistful-of-dollars (publicado depois, 01/12): 14
     # [2026-12-01] + men-in-black (C22 pela API): a leva de 01/12 tem 8 filmes = PISO_RECEM sozinha, e a leva de
     # 30/11 deixa de completar a lista -> 8, só 01/12
-    assert out["r"]["total"] == 8 and len(out["r"]["filmes"]) == 8
+    # [2026-12-01] + the-good-the-bad-and-the-ugly, the-pursuit-of-happyness, transformers (lote 3 pela API): 11, só 01/12
+    assert out["r"]["total"] == 11 and len(out["r"]["filmes"]) == 11
     assert (out["r"]["desde"], out["r"]["ate"]) == ("2026-12-01", "2026-12-01")
     assert len(out["hoje"]["filmes"]) == 3
     assert {f["slug"] for f in out["hoje"]["filmes"]} <= {f["slug"] for f in out["r"]["filmes"]}

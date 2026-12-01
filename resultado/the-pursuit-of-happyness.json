@@ -1,0 +1,1579 @@
+{
+  "slug": "the-pursuit-of-happyness",
+  "data_coleta": "2026-09-18T06:48:51.443731+00:00",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 1215230,
+  "reviews_url": "https://letterboxd.com/film/the-pursuit-of-happyness/reviews/",
+  "ficha": {
+    "titulo": "À Procura da Felicidade",
+    "sinopse_oficial": "Chris enfrenta sérios problemas financeiros e Linda, sua esposa, decide partir. Ele agora é pai solteiro e precisa cuidar de Christopher, seu filho de 5 anos. Chris tenta usar sua habilidade como vendedor para conseguir um emprego melhor, mas só consegue um estágio não remunerado. Seus problemas financeiros não podem esperar uma promoção e eles acabam despejados. Chris e Christopher passam a dormir em abrigos ou onde quer que consigam um refúgio, mantendo a esperança de que dias melhores virão.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Drama"
+    ],
+    "duracao_min": 117,
+    "diretor": "Gabriele Muccino",
+    "diretor_transliterado": false,
+    "ano": 2006,
+    "data_estreia": "2006-12-14",
+    "fonte": "tmdb",
+    "tmdb_id": 1402,
+    "tmdb_fetched_at": "2026-11-24T05:06:36+00:00",
+    "poster_path": "/vHGC2sSh7pBWXY0qzMdPD7fcjzS.jpg",
+    "poster_largura": 1066,
+    "poster_altura": 1600,
+    "backdrop_paths": [
+      "/5jhG1lTgV0MS6tDkBMQSSitttTT.jpg",
+      "/1erWxD4OWhcuvd9Eiz6N8HBOFm4.jpg",
+      "/nKOQiWjhv6LXXSR3PiIab3LrKtU.jpg",
+      "/nzMmMevQsL6HvHfi4rwNT0xLNuu.jpg",
+      "/1tZkdH65OjTIvDFaJu3BtXpFJbg.jpg",
+      "/1RdrxorF2PM58zEXbOhZhBlNxyz.jpg",
+      "/otmFt1Olxdo1QbHk1V3v13IoIeC.jpg",
+      "/A9aXktnnsOdVtpryO3AwtwOuEd4.jpg",
+      "/rUCtxNceqeCXnXjYxunktmr7c9W.jpg",
+      "/y0mCupd7Z2kZJj9qFuabC5RMAep.jpg"
+    ],
+    "backdrop_path": "/5jhG1lTgV0MS6tDkBMQSSitttTT.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160,
+    "poster_sem_texto_path": "/kc0M2n5xFa0k8YwMggl0CSFhIrL.jpg",
+    "poster_sem_texto_largura": 2000,
+    "poster_sem_texto_altura": 3000,
+    "galeria_stills": [
+      {
+        "still_path": "/5jhG1lTgV0MS6tDkBMQSSitttTT.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/1RdrxorF2PM58zEXbOhZhBlNxyz.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/1tZkdH65OjTIvDFaJu3BtXpFJbg.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/nKOQiWjhv6LXXSR3PiIab3LrKtU.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/nzMmMevQsL6HvHfi4rwNT0xLNuu.jpg",
+        "still_largura": 2048,
+        "still_altura": 1152
+      },
+      {
+        "still_path": "/A9aXktnnsOdVtpryO3AwtwOuEd4.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/cw9E54dbiS5lJoMpOIZLVivNV3c.jpg",
+        "still_largura": 2560,
+        "still_altura": 1440
+      },
+      {
+        "still_path": "/k3Fl62APlstipGafUCT7sPr4xi2.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/y0mCupd7Z2kZJj9qFuabC5RMAep.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      }
+    ],
+    "ano_fonte": "letterboxd",
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "the-pursuit-of-happyness",
+      "titulo_letterboxd": "The Pursuit of Happyness",
+      "ano_letterboxd": 2006,
+      "tmdb_id_letterboxd": 1402,
+      "tmdb_id_escolhido": 1402,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "original_title",
+      "titulo_tmdb_correspondente": "The Pursuit of Happyness",
+      "ano_tmdb": 2006,
+      "ano_divergente": false
+    },
+    "paises": [
+      "US"
+    ]
+  },
+  "distribuicao": {
+    "n_notas_total": 1215230,
+    "por_nivel": {
+      "0.5": 2857,
+      "1.0": 6218,
+      "1.5": 5183,
+      "2.0": 24161,
+      "2.5": 29900,
+      "3.0": 131689,
+      "3.5": 180390,
+      "4.0": 400446,
+      "4.5": 166161,
+      "5.0": 268225
+    },
+    "por_bucket": {
+      "negativas": 3,
+      "medianas": 13,
+      "positivas": 84
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "the-pursuit-of-happyness",
+    "coletado_em": "2026-09-18T06:48:51.443731+00:00",
+    "versao_coletor": "1.9.6",
+    "ordenacao_usada": "by/added",
+    "histograma_bruto": {
+      "0.5": 2857,
+      "1.0": 6218,
+      "1.5": 5183,
+      "2.0": 24161,
+      "2.5": 29900,
+      "3.0": 131689,
+      "3.5": 180390,
+      "4.0": 400446,
+      "4.5": 166161,
+      "5.0": 268225
+    },
+    "orcamento_paginas_por_nivel": {
+      "0.5": 1,
+      "1.0": 3,
+      "1.5": 2,
+      "2.0": 10,
+      "2.5": 6,
+      "3.0": 10,
+      "3.5": 3,
+      "4.0": 6,
+      "4.5": 3,
+      "5.0": 4
+    },
+    "paginas_gastas_por_nivel": {
+      "0.5": 1,
+      "1.0": 3,
+      "1.5": 2,
+      "2.0": 10,
+      "2.5": 6,
+      "3.0": 13,
+      "3.5": 3,
+      "4.0": 9,
+      "4.5": 3,
+      "5.0": 7
+    },
+    "paradas_por_limite": [
+      "0.5",
+      "1.0",
+      "1.5",
+      "2.0",
+      "2.5",
+      "3.0",
+      "3.5",
+      "4.0",
+      "4.5",
+      "5.0"
+    ],
+    "contagem_bruta_por_nivel": {
+      "0.5": 12,
+      "1.0": 36,
+      "1.5": 24,
+      "2.0": 120,
+      "2.5": 72,
+      "3.0": 156,
+      "3.5": 36,
+      "4.0": 108,
+      "4.5": 36,
+      "5.0": 84
+    },
+    "contagem_estimada_valida_por_nivel": {
+      "0.5": 6,
+      "1.0": 14,
+      "1.5": 7,
+      "2.0": 40,
+      "2.5": 20,
+      "3.0": 31,
+      "3.5": 12,
+      "4.0": 17,
+      "4.5": 9,
+      "5.0": 12
+    },
+    "motivo_parada_por_nivel": {
+      "0.5": "orcamento_esgotado",
+      "1.0": "orcamento_esgotado",
+      "1.5": "orcamento_esgotado",
+      "2.0": "orcamento_esgotado",
+      "2.5": "orcamento_esgotado",
+      "3.0": "orcamento_esgotado",
+      "3.5": "orcamento_esgotado",
+      "4.0": "orcamento_esgotado",
+      "4.5": "orcamento_esgotado",
+      "5.0": "orcamento_esgotado"
+    },
+    "paginas_base_por_nivel": {
+      "0.5": 1,
+      "1.0": 3,
+      "1.5": 2,
+      "2.0": 10,
+      "2.5": 6,
+      "3.0": 10,
+      "3.5": 3,
+      "4.0": 6,
+      "4.5": 3,
+      "5.0": 4
+    },
+    "paginas_extensao_por_nivel": {
+      "0.5": 0,
+      "1.0": 0,
+      "1.5": 0,
+      "2.0": 0,
+      "2.5": 0,
+      "3.0": 3,
+      "3.5": 0,
+      "4.0": 3,
+      "4.5": 0,
+      "5.0": 3
+    },
+    "extensao_por_bucket": {
+      "negativas": {
+        "paginas_base": 16,
+        "paginas_extensao": 0,
+        "extras_por_nivel": {},
+        "motivo_parada": "meta_atingida",
+        "n_validas_pos_base": 67,
+        "n_validas_pos_extensao": 67,
+        "meta": 50
+      },
+      "medianas": {
+        "paginas_base": 16,
+        "paginas_extensao": 3,
+        "extras_por_nivel": {
+          "3.0": 3
+        },
+        "motivo_parada": "meta_atingida",
+        "n_validas_pos_base": 43,
+        "n_validas_pos_extensao": 51,
+        "meta": 50
+      },
+      "positivas": {
+        "paginas_base": 16,
+        "paginas_extensao": 6,
+        "extras_por_nivel": {
+          "4.0": 3,
+          "5.0": 3
+        },
+        "motivo_parada": "meta_atingida",
+        "n_validas_pos_base": 40,
+        "n_validas_pos_extensao": 50,
+        "meta": 50
+      }
+    },
+    "profundidade_sondagem": {
+      "nivel_sondado": 4.0,
+      "profundidade": 256,
+      "exata": false,
+      "requisicoes": 4,
+      "motivo": "teto_plataforma"
+    },
+    "profundidade_estimada_por_nivel": {
+      "0.5": 2,
+      "1.0": 4,
+      "1.5": 3,
+      "2.0": 15,
+      "2.5": 19,
+      "3.0": 84,
+      "3.5": 115,
+      "4.0": 256,
+      "4.5": 106,
+      "5.0": 171
+    },
+    "janela_temporal": {
+      "total": {
+        "n": 684,
+        "min": "2006-12-15",
+        "max": "2026-09-18",
+        "p5": "2026-06-29",
+        "p50": "2026-09-07",
+        "p95": "2026-09-17"
+      },
+      "por_bucket": {
+        "negativas": {
+          "n": 192,
+          "min": "2006-12-15",
+          "max": "2026-09-17",
+          "p5": "2026-06-24",
+          "p50": "2026-08-21",
+          "p95": "2026-09-15"
+        },
+        "medianas": {
+          "n": 228,
+          "min": "2007-10-01",
+          "max": "2026-09-18",
+          "p5": "2026-06-16",
+          "p50": "2026-09-06",
+          "p95": "2026-09-16"
+        },
+        "positivas": {
+          "n": 264,
+          "min": "2016-12-14",
+          "max": "2026-09-18",
+          "p5": "2026-08-09",
+          "p50": "2026-09-16",
+          "p95": "2026-09-17"
+        }
+      }
+    },
+    "dias_por_100_paginas": {
+      "n_paginas": 18,
+      "pagina_min": 1,
+      "pagina_max": 128,
+      "dias": 38,
+      "dias_por_100_paginas": 29.921259842519685,
+      "paginas_para_1_ano": 1220
+    },
+    "dias_por_100_paginas_por_nivel": {
+      "1.0": {
+        "n_paginas": 3,
+        "pagina_min": 1,
+        "pagina_max": 3,
+        "dias": 30,
+        "dias_por_100_paginas": 1500.0,
+        "paginas_para_1_ano": 24
+      },
+      "1.5": {
+        "n_paginas": 2,
+        "pagina_min": 1,
+        "pagina_max": 2,
+        "dias": 20,
+        "dias_por_100_paginas": 2000.0,
+        "paginas_para_1_ano": 18
+      },
+      "2.0": {
+        "n_paginas": 10,
+        "pagina_min": 1,
+        "pagina_max": 11,
+        "dias": 54,
+        "dias_por_100_paginas": 540.0,
+        "paginas_para_1_ano": 68
+      },
+      "2.5": {
+        "n_paginas": 6,
+        "pagina_min": 1,
+        "pagina_max": 10,
+        "dias": 47,
+        "dias_por_100_paginas": 522.2222222222222,
+        "paginas_para_1_ano": 70
+      },
+      "3.0": {
+        "n_paginas": 13,
+        "pagina_min": 1,
+        "pagina_max": 42,
+        "dias": 56,
+        "dias_por_100_paginas": 136.58536585365854,
+        "paginas_para_1_ano": 267
+      },
+      "3.5": {
+        "n_paginas": 3,
+        "pagina_min": 1,
+        "pagina_max": 29,
+        "dias": 26,
+        "dias_por_100_paginas": 92.85714285714286,
+        "paginas_para_1_ano": 393
+      },
+      "4.0": {
+        "n_paginas": 9,
+        "pagina_min": 1,
+        "pagina_max": 128,
+        "dias": 39,
+        "dias_por_100_paginas": 30.708661417322833,
+        "paginas_para_1_ano": 1189
+      },
+      "4.5": {
+        "n_paginas": 3,
+        "pagina_min": 1,
+        "pagina_max": 26,
+        "dias": 11,
+        "dias_por_100_paginas": 44.0,
+        "paginas_para_1_ano": 830
+      },
+      "5.0": {
+        "n_paginas": 7,
+        "pagina_min": 1,
+        "pagina_max": 43,
+        "dias": 8,
+        "dias_por_100_paginas": 19.047619047619047,
+        "paginas_para_1_ano": 1916
+      }
+    },
+    "ano_lancamento": 2006,
+    "ano_fonte": "letterboxd",
+    "identidade_letterboxd": {
+      "slug": "the-pursuit-of-happyness",
+      "titulo": "The Pursuit of Happyness",
+      "ano": 2006,
+      "tmdb_id_letterboxd": 1402,
+      "fonte": "pagina_letterboxd"
+    }
+  },
+  "origem_paginas": {},
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "0.5": 3,
+        "1.0": 7,
+        "1.5": 5,
+        "2.0": 25
+      },
+      "composicao_atingida": {
+        "0.5": 3,
+        "1.0": 7,
+        "1.5": 5,
+        "2.0": 25
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 0,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 11,
+        "p5": 1,
+        "p50": 2,
+        "p95": 11,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2007-08-05",
+        "max": "2026-09-16",
+        "p5": "2026-02-13",
+        "p50": "2026-08-18",
+        "p95": "2026-09-14"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 3,
+          "n_alvo": 3,
+          "n_brutas": 12,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 6,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 6,
+            "excedente_cota": 3,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 7,
+          "n_alvo": 7,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 21,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 21,
+            "excedente_cota": 7,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 5,
+          "n_alvo": 5,
+          "n_brutas": 24,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 17,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 17,
+            "excedente_cota": 2,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 25,
+          "n_alvo": 25,
+          "n_brutas": 120,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 4,
+          "n_descartadas_curtas": 74,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 2,
+          "motivos_descarte": {
+            "truncada_sem_texto": 2,
+            "spoiler": 4,
+            "abaixo_min_chars": 74,
+            "excedente_cota": 15,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Propaganda do capitalismo e do sonho americano",
+          "mencoes_aproximadas": 18,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O filme é visto como uma glorificação do capitalismo, retratando a meritocracia como única saída para a pobreza e ignorando desigualdades estruturais.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Ritmo arrastado e repetitivo",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A narrativa é lenta, com situações que se repetem em ciclo, tornando a experiência cansativa e previsível.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Roteiro previsível e clichê",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A trama segue uma fórmula manjada de superação, com desenvolvimento óbvio e diálogos artificiais.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Excesso de sentimentalismo e pieguice",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O longa apela para lágrimas fáceis, com momentos melodramáticos que soam forçados e pouco sutis.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Crítica à romantização da pobreza e do esforço extremo",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O filme retrata a pobreza como algo superável apenas com esforço heroico, desconsiderando fatores sistêmicos e sorte.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Atuações e relação pai-filho",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A química entre os protagonistas é elogiada, mas vista como insuficiente para salvar o restante da obra.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews negativas apontam principalmente para a exaltação acrítica do capitalismo e do sonho americano, além de criticarem o ritmo, o roteiro previsível e o excesso de sentimentalismo. Este grupo destaca a ausência de uma reflexão mais profunda sobre as causas estruturais da pobreza e a romantização do esforço individual.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 3
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "2.5": 7,
+        "3.0": 33
+      },
+      "composicao_atingida": {
+        "2.5": 9,
+        "3.0": 31
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 2,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 42,
+        "p5": 1,
+        "p50": 6,
+        "p95": 11,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2026-07-22",
+        "max": "2026-09-17",
+        "p5": "2026-08-07",
+        "p50": "2026-09-06",
+        "p95": "2026-09-16"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 9,
+          "n_alvo": 7,
+          "n_brutas": 72,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 50,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 50,
+            "excedente_cota": 11,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 31,
+          "n_alvo": 33,
+          "n_brutas": 156,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 123,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 1,
+          "motivos_descarte": {
+            "truncada_sem_texto": 1,
+            "spoiler": 1,
+            "abaixo_min_chars": 123,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "crítica à mensagem individualista e ao sonho americano",
+          "mencoes_aproximadas": 18,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews medianas questionam a ideia de que esforço individual e meritocracia bastam para superar a pobreza, apontando que o filme glorifica o capitalismo sem criticar as estruturas que perpetuam a desigualdade.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias reviews medianas questionam a ideia de que esforço individual e meritocracia bastam para superar a pobreza, apontando que o filme glorifica o capitalismo sem criticar as estruturas que perpetuam a desigualdade."
+        },
+        {
+          "tema": "atuação de Will Smith e química com Jaden",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Este grupo elogia a performance de Will Smith e a química com seu filho Jaden, destacando que as atuações são o ponto mais forte do filme, às vezes ofuscando os problemas de roteiro.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Este grupo elogia a performance de Will Smith e a química com seu filho Jaden, frequentemente destacando que as atuações são o ponto mais forte do filme, às vezes ofuscando os problemas de roteiro."
+        },
+        {
+          "tema": "ritmo arrastado e repetitividade",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews medianas consideram a narrativa lenta ou repetitiva, com a sensação de que o sofrimento do protagonista se estende demais, tornando o filme cansativo em certos momentos.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews medianas consideram a narrativa lenta ou repetitiva, com a sensação de que o sofrimento do protagonista se estende demais, tornando o filme cansativo em certos momentos."
+        },
+        {
+          "tema": "tom emocional excessivo e manipulação",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Há comentários sobre o filme tentar forçar emoção de maneira exagerada, com momentos dramáticos que soam artificiais ou piegas, e uma trilha sonora que intensifica esse efeito.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "roteiro superficial e falta de profundidade",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Críticas apontam que o roteiro não aprofunda as questões internas dos personagens, deixando de explorar as consequências emocionais da pobreza e soando raso em diálogos e desenvolvimento.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas críticas apontam que o roteiro não aprofunda as questões internas dos personagens, deixando de explorar as consequências emocionais da pobreza e soando raso em diálogos e desenvolvimento."
+        },
+        {
+          "tema": "deturpação dos fatos reais",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews medianas mencionam que o filme altera ou omite aspectos da história verdadeira para torná-la mais inspiradora, o que gera desconfiança sobre a honestidade da narrativa.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Certas reviews medianas mencionam que o filme altera ou omite aspectos da história verdadeira para torná-la mais inspiradora, o que gera desconfiança sobre a honestidade da narrativa."
+        }
+      ],
+      "observacao_geral": "As reviews medianas analisadas destacam atuações fortes, especialmente de Will Smith, mas criticam a mensagem individualista e a falta de crítica social, além de apontarem problemas de ritmo e superficialidade no roteiro.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 13
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "3.5": 7,
+        "4.0": 16,
+        "4.5": 6,
+        "5.0": 11
+      },
+      "composicao_atingida": {
+        "3.5": 7,
+        "4.0": 16,
+        "4.5": 6,
+        "5.0": 11
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 0,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 128,
+        "p5": 1,
+        "p50": 4,
+        "p95": 64,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2022-04-24",
+        "max": "2026-09-18",
+        "p5": "2025-12-11",
+        "p50": "2026-09-16",
+        "p95": "2026-09-17"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 7,
+          "n_alvo": 7,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 24,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 24,
+            "excedente_cota": 5,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 16,
+          "n_alvo": 16,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 89,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 89,
+            "excedente_cota": 1,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 6,
+          "n_alvo": 6,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 27,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 27,
+            "excedente_cota": 3,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 11,
+          "n_alvo": 11,
+          "n_brutas": 84,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 70,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 70,
+            "excedente_cota": 1,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Atuação de Will Smith e Jaden Smith",
+          "mencoes_aproximadas": 18,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As reviews elogiam a entrega emocional de Will Smith e a naturalidade de Jaden, destacando a química entre pai e filho como um dos pontos mais fortes do filme.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Emoção e choro",
+          "mencoes_aproximadas": 15,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews relatam que o filme fez chorar ou se emocionar profundamente, com destaque para momentos de vulnerabilidade que comovem o espectador.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitas reviews relatam que o filme fez chorar ou se emocionar profundamente, com destaque para momentos de vulnerabilidade que comovem o espectador."
+        },
+        {
+          "tema": "Mensagem inspiradora e superação",
+          "mencoes_aproximadas": 14,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O grupo enxerga a obra como uma história de perseverança, ressaltando que nunca se deve desistir dos sonhos, mesmo diante de dificuldades extremas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Relação pai e filho",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A conexão entre o protagonista e seu filho é apontada como o coração do filme, emocionando e servindo de exemplo de amor e proteção.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Trilha sonora e fotografia",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews elogiam a fotografia e a trilha sonora, mencionando cenas visualmente marcantes e músicas que potencializam o impacto emocional.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews elogiam a fotografia e a trilha sonora, mencionando cenas visualmente marcantes e músicas que potencializam o impacto emocional."
+        },
+        {
+          "tema": "Crítica à meritocracia e ao capitalismo",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews, mesmo positivas, problematizam a narrativa meritocrática, apontando que o filme retrata as dificuldades de forma realista, mas também expõe contradições do sistema.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Certas reviews, mesmo positivas, problematizam a narrativa meritocrática, apontando que o filme retrata as dificuldades de forma realista, mas também expõe contradições do sistema."
+        }
+      ],
+      "observacao_geral": "As reviews positivas destacam a força emocional da atuação de Will Smith e Jaden Smith, a mensagem inspiradora de perseverança e a relação comovente entre pai e filho. Este grupo também valoriza a fotografia e a trilha sonora, embora algumas reviews apontem ressalvas à ideologia meritocrática subjacente.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 84
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 40,
+      "limiar_pp": 22.83
+    },
+    "margem_lift_pp": 22.83,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 7,
+            "de_n": 40,
+            "freq_pct": 17.5,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": "Ritmo arrastado e repetitivo",
+            "exemplo_parafraseado": "A narrativa é lenta, com situações que se repetem em ciclo, tornando a experiência cansativa e previsível.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 7,
+            "de_n": 40,
+            "freq_pct": 17.5,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": "ritmo arrastado e repetitividade",
+            "exemplo_parafraseado": "Reviews medianas consideram a narrativa lenta ou repetitiva, com a sensação de que o sofrimento do protagonista se estende demais, tornando o filme cansativo em certos momentos.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 5,
+            "de_n": 40,
+            "freq_pct": 12.5,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 11,
+            "de_n": 40,
+            "freq_pct": 27.5,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": "Atuações e relação pai-filho",
+            "exemplo_parafraseado": "A química entre os protagonistas é elogiada, mas vista como insuficiente para salvar o restante da obra.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 15,
+            "de_n": 40,
+            "freq_pct": 37.5,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": "atuação de Will Smith e química com Jaden",
+            "exemplo_parafraseado": "Este grupo elogia a performance de Will Smith e a química com seu filho Jaden, destacando que as atuações são o ponto mais forte do filme, às vezes ofuscando os problemas de roteiro.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 14,
+            "de_n": 40,
+            "freq_pct": 35.0,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": "Atuação de Will Smith e Jaden Smith",
+            "exemplo_parafraseado": "As reviews elogiam a entrega emocional de Will Smith e a naturalidade de Jaden, destacando a química entre pai e filho como um dos pontos mais fortes do filme.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 2,
+            "de_n": 40,
+            "freq_pct": 5.0,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 4,
+            "de_n": 40,
+            "freq_pct": 10.0,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 3,
+            "de_n": 40,
+            "freq_pct": 7.5,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 29,
+            "de_n": 40,
+            "freq_pct": 72.5,
+            "lift_pp": -15.0,
+            "acima_da_margem": false,
+            "tema": "Roteiro previsível e clichê",
+            "exemplo_parafraseado": "A trama segue uma fórmula manjada de superação, com desenvolvimento óbvio e diálogos artificiais.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 30,
+            "de_n": 40,
+            "freq_pct": 75.0,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": "roteiro superficial e falta de profundidade",
+            "exemplo_parafraseado": "Críticas apontam que o roteiro não aprofunda as questões internas dos personagens, deixando de explorar as consequências emocionais da pobreza e soando raso em diálogos e desenvolvimento.",
+            "temas_no_mesmo_eixo": [
+              "deturpação dos fatos reais"
+            ]
+          },
+          "positivas": {
+            "mencoes": 35,
+            "de_n": 40,
+            "freq_pct": 87.5,
+            "lift_pp": 12.5,
+            "acima_da_margem": false,
+            "tema": "Relação pai e filho",
+            "exemplo_parafraseado": "A conexão entre o protagonista e seu filho é apontada como o coração do filme, emocionando e servindo de exemplo de amor e proteção.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 3,
+            "de_n": 40,
+            "freq_pct": 7.5,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 2,
+            "de_n": 40,
+            "freq_pct": 5.0,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 3,
+            "de_n": 40,
+            "freq_pct": 7.5,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": "Trilha sonora e fotografia",
+            "exemplo_parafraseado": "Reviews elogiam a fotografia e a trilha sonora, mencionando cenas visualmente marcantes e músicas que potencializam o impacto emocional.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 12,
+            "de_n": 40,
+            "freq_pct": 30.0,
+            "lift_pp": 12.5,
+            "acima_da_margem": false,
+            "tema": "Excesso de sentimentalismo e pieguice",
+            "exemplo_parafraseado": "O longa apela para lágrimas fáceis, com momentos melodramáticos que soam forçados e pouco sutis.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 7,
+            "de_n": 40,
+            "freq_pct": 17.5,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": "tom emocional excessivo e manipulação",
+            "exemplo_parafraseado": "Há comentários sobre o filme tentar forçar emoção de maneira exagerada, com momentos dramáticos que soam artificiais ou piegas, e uma trilha sonora que intensifica esse efeito.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 3,
+            "de_n": 40,
+            "freq_pct": 7.5,
+            "lift_pp": -22.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 15,
+            "de_n": 40,
+            "freq_pct": 37.5,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 16,
+            "de_n": 40,
+            "freq_pct": 40.0,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 20,
+            "de_n": 40,
+            "freq_pct": 50.0,
+            "lift_pp": 10.0,
+            "acima_da_margem": false,
+            "tema": "Emoção e choro",
+            "exemplo_parafraseado": "Reviews relatam que o filme fez chorar ou se emocionar profundamente, com destaque para momentos de vulnerabilidade que comovem o espectador.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 7,
+            "de_n": 40,
+            "freq_pct": 17.5,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 8,
+            "de_n": 40,
+            "freq_pct": 20.0,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 2,
+            "de_n": 40,
+            "freq_pct": 5.0,
+            "lift_pp": -15.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 5,
+            "de_n": 40,
+            "freq_pct": 12.5,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 5,
+            "de_n": 40,
+            "freq_pct": 12.5,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 2,
+            "de_n": 40,
+            "freq_pct": 5.0,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 22,
+            "de_n": 40,
+            "freq_pct": 55.0,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": "Propaganda do capitalismo e do sonho americano",
+            "exemplo_parafraseado": "O filme é visto como uma glorificação do capitalismo, retratando a meritocracia como única saída para a pobreza e ignorando desigualdades estruturais.",
+            "temas_no_mesmo_eixo": [
+              "Crítica à romantização da pobreza e do esforço extremo"
+            ]
+          },
+          "medianas": {
+            "mencoes": 22,
+            "de_n": 40,
+            "freq_pct": 55.0,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": "crítica à mensagem individualista e ao sonho americano",
+            "exemplo_parafraseado": "Reviews medianas questionam a ideia de que esforço individual e meritocracia bastam para superar a pobreza, apontando que o filme glorifica o capitalismo sem criticar as estruturas que perpetuam a desigualdade.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 15,
+            "de_n": 40,
+            "freq_pct": 37.5,
+            "lift_pp": -17.5,
+            "acima_da_margem": false,
+            "tema": "Mensagem inspiradora e superação",
+            "exemplo_parafraseado": "O grupo enxerga a obra como uma história de perseverança, ressaltando que nunca se deve desistir dos sonhos, mesmo diante de dificuldades extremas.",
+            "temas_no_mesmo_eixo": [
+              "Crítica à meritocracia e ao capitalismo"
+            ]
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": null
+        }
+      }
+    ],
+    "contraste": "valorativo",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "resultado/votacao-3/consenso_verificado.jsonl",
+      "classificacao": "existente"
+    }
+  },
+  "proveniencia_llm": {
+    "sintese": {
+      "provider": "featherless",
+      "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "origem": "api",
+      "rodada": "c22-api-2026-12-01",
+      "substitui": "síntese local do treinado (finetune/c22/producao, preservada)",
+      "amostra": "a mesma do C22 (finetune/c22/entrada, viewing_id em ordem)"
+    },
+    "rotulagem": {
+      "provider": "featherless",
+      "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "classificacao": {
+      "fonte": "resultado/votacao-3/consenso_verificado.jsonl",
+      "sha256": "ff4e1b1f87357f53bdf8a49dd7b6147625ea67cd8ab381c0e6cb8900eb67e6f9"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "aprecia a química entre pai e filho e a naturalidade do jovem ator",
+        "tema_origem": "POS-A",
+        "bucket_origem": "positivas",
+        "tema_texto": "Atuação de Will Smith e Jaden Smith",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "procura momentos de vulnerabilidade que comovem e fazem chorar",
+        "tema_origem": "POS-B",
+        "bucket_origem": "positivas",
+        "tema_texto": "Emoção e choro",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "busca uma história de perseverança sobre não desistir dos sonhos",
+        "tema_origem": "POS-C",
+        "bucket_origem": "positivas",
+        "tema_texto": "Mensagem inspiradora e superação",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "aceita a narrativa meritocrática embora reconheça contradições do sistema",
+        "tema_origem": "POS-F",
+        "bucket_origem": "positivas",
+        "tema_texto": "Crítica à meritocracia e ao capitalismo",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "rejeita glorificação do capitalismo que trata a meritocracia como única saída",
+        "tema_origem": "NEG-A",
+        "bucket_origem": "negativas",
+        "tema_texto": "Propaganda do capitalismo e do sonho americano",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "tolera mal uma narrativa vagarosa, com situações que voltam sempre ao mesmo ponto",
+        "tema_origem": "NEG-B",
+        "bucket_origem": "negativas",
+        "tema_texto": "Ritmo arrastado e repetitivo",
+        "rotulo_forca": "alguns"
+      },
+      {
+        "texto": "dispensa enredos de superação com desenrolar previsível e falas pouco naturais",
+        "tema_origem": "NEG-C",
+        "bucket_origem": "negativas",
+        "tema_texto": "Roteiro previsível e clichê",
+        "rotulo_forca": "alguns"
+      },
+      {
+        "texto": "evita romantização da pobreza que ignora fatores sistêmicos e sorte",
+        "tema_origem": "NEG-E",
+        "bucket_origem": "negativas",
+        "tema_texto": "Crítica à romantização da pobreza e do esforço extremo",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 84,
+        "peso_texto": "~84% das notas",
+        "nota_de_amostra": null
+      },
+      "talvez_evite": {
+        "peso_pct": 3,
+        "peso_texto": "~3% das notas",
+        "nota_de_amostra": null
+      }
+    },
+    "peso_meio": null,
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C",
+        "POS-F"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C",
+        "NEG-E",
+        "NEG-F"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [],
+      "talvez_evite": [
+        "NEG-F"
+      ]
+    },
+    "descartadas": [
+      {
+        "texto": "acha a química pai-filho insuficiente para salvar o restante da obra",
+        "tema_origem": "NEG-F",
+        "lado": "talvez_evite",
+        "flags": [
+          "exemplo_verbatim"
+        ]
+      }
+    ],
+    "sem_condicao_publicavel": [],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": {
+      "n_reprovadas": 3,
+      "n_aplicadas": 2,
+      "n_saltadas_pelo_modelo": 0,
+      "n_descartadas": 1,
+      "n_recusadas_pelo_modelo": 0
+    },
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 4,
+    "indice_escolhido": 1,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 9,
+        "n_flags": 4,
+        "flags": [
+          "exemplo_verbatim",
+          "sem_discriminacao"
+        ],
+        "n_temas_cobertos": 9,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 9
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 9,
+        "n_flags": 3,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 9,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 9
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 9,
+        "n_flags": 7,
+        "flags": [
+          "comprimento",
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 9,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 9
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 17293,
+      "completion_tokens": 1234,
+      "cache_hit_tokens": 15287,
+      "cache_miss_tokens": 2006
+    },
+    "latencia_s": 8.13,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

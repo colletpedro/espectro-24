@@ -4642,6 +4642,47 @@
    "titulo_difere_do_logo": false,
    "tmdb_id": 240
   },
+  "the-good-the-bad-and-the-ugly": {
+   "classe": "escuro_mono",
+   "classe_medida": "escuro_mono",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 129,
+    "file_path": "/ercI3zAiht68OHxDGkTtyqXbWMu.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 1266,
+    "medida_w500": {
+     "altura_medida": 51,
+     "contraste_wcag": 1.112,
+     "croma_medio": 0.0002,
+     "fracao_escura": 1.0,
+     "fracao_opaca": 0.4321,
+     "largura_medida": 500,
+     "luminancia_media": 0.0001,
+     "luminancia_relativa_media": 0.0,
+     "pixels_opacos": 11018,
+     "saturacao_media": 0.0402,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "The Good, the Bad and the Ugly",
+    "vote_average": 3.334,
+    "vote_count": 1
+   },
+   "logos_disponiveis": {
+    "en": 12,
+    "outros_ignorados": 0,
+    "sem_idioma": 4
+   },
+   "logos_total": 16,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 429
+  },
   "the-green-mile": {
    "classe": "claro",
    "classe_medida": "claro",
@@ -5010,6 +5051,47 @@
    "reutiliza_logo_pt": false,
    "titulo_difere_do_logo": false,
    "tmdb_id": 1124
+  },
+  "the-pursuit-of-happyness": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 335,
+    "file_path": "/zHNlrkRUUeDoKPWekjQikb3gMPC.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 1741,
+    "medida_w500": {
+     "altura_medida": 96,
+     "contraste_wcag": 15.267,
+     "croma_medio": 0.1797,
+     "fracao_escura": 0.0,
+     "fracao_opaca": 0.2586,
+     "largura_medida": 500,
+     "luminancia_media": 0.8424,
+     "luminancia_relativa_media": 0.7989,
+     "pixels_opacos": 12412,
+     "saturacao_media": 0.1919,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "The Pursuit of Happyness",
+    "vote_average": 3.334,
+    "vote_count": 1
+   },
+   "logos_disponiveis": {
+    "en": 2,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 2,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 1402
   },
   "the-revenant-2015": {
    "classe": "claro",
@@ -5625,6 +5707,47 @@
    "reutiliza_logo_pt": false,
    "titulo_difere_do_logo": false,
    "tmdb_id": 361743
+  },
+  "transformers": {
+   "classe": "escuro_mono",
+   "classe_medida": "escuro_mono",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 204,
+    "file_path": "/ozzvPYVLxYwXgspOrF5CyDP2A8S.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 1578,
+    "medida_w500": {
+     "altura_medida": 65,
+     "contraste_wcag": 2.35,
+     "croma_medio": 0.0699,
+     "fracao_escura": 0.5731,
+     "fracao_opaca": 0.6016,
+     "largura_medida": 500,
+     "luminancia_media": 0.2455,
+     "luminancia_relativa_media": 0.0807,
+     "pixels_opacos": 19553,
+     "saturacao_media": 0.3082,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Transformers",
+    "vote_average": 3.334,
+    "vote_count": 2
+   },
+   "logos_disponiveis": {
+    "en": 11,
+    "outros_ignorados": 0,
+    "sem_idioma": 6
+   },
+   "logos_total": 17,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 1858
   },
   "uncut-gems": {
    "classe": "claro",

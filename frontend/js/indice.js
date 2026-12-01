@@ -3063,7 +3063,7 @@ window.ESPECTRO_INDICE = {
    },
    "contraste": "valorativo",
    "eixos_acima": [],
-   "assunto_comum": "roteiro_estrutura",
+   "assunto_comum": "impacto_emocional",
    "estreia": "2010-09-17",
    "entrada": "2026-09-17",
    "paises": [
@@ -5970,6 +5970,60 @@ window.ESPECTRO_INDICE = {
    "titulo_difere_do_logo": false
   },
   {
+   "slug": "the-good-the-bad-and-the-ugly",
+   "titulo": "Três Homens em Conflito",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "The Good, the Bad and the Ugly",
+   "chave_slug": "the good the bad and the ugly",
+   "ano": 1966,
+   "diretor": "Sergio Leone",
+   "generos": [
+    "Faroeste"
+   ],
+   "imagens": {
+    "backdrop_path": "/x4biAVdPVCghBlsVIzB6NmbghIz.jpg",
+    "backdrop_largura": 1920,
+    "backdrop_altura": 1080
+   },
+   "stills": [
+    "/x4biAVdPVCghBlsVIzB6NmbghIz.jpg",
+    "/Adrip2Jqzw56KeuV2nAxucKMNXA.jpg",
+    "/bWhrKKkSzup0KEYyE2uH8Tly66w.jpg",
+    "/aTF3Ob8k3uuwLUM14DKn63JCkBr.jpg",
+    "/xqJgfpS4It0ZvE9OqCsxNXYW535.jpg",
+    "/z562msRBRSJRFIfZvSvjC4vunZF.jpg",
+    "/2DPWNVscHvLBvEJ7BilN1mLTeW3.jpg",
+    "/5WwDnYopnchzN0JpbenImamhpcS.jpg",
+    "/aLvOdCUoiYi03hZn5KqTfD8W59H.jpg",
+    "/k6lowQv0rNGTBbOf11u0txIlxsu.jpg",
+    "/oct2K1qOj9tjdinHPT6FnOixxIF.jpg",
+    "/u3BIwtb564W5bOGd7g6KbuCM0lK.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 1,
+    "medianas": 6,
+    "positivas": 93
+   },
+   "contraste": "tematico",
+   "eixos_acima": [
+    {
+     "eixo": "ritmo",
+     "lift_pp": 25.0
+    }
+   ],
+   "assunto_comum": "som_trilha",
+   "estreia": "1966-12-23",
+   "entrada": "2026-12-01",
+   "paises": [
+    "US",
+    "IT",
+    "ES",
+    "DE"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
    "slug": "the-green-mile",
    "titulo": "À Espera de um Milagre",
    "titulo_nativo": null,
@@ -6389,6 +6443,49 @@ window.ESPECTRO_INDICE = {
     "classe": "claro",
     "titulo": "O Grande Truque"
    },
+   "titulo_difere_do_logo": false
+  },
+  {
+   "slug": "the-pursuit-of-happyness",
+   "titulo": "À Procura da Felicidade",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "The Pursuit of Happyness",
+   "chave_slug": "the pursuit of happyness",
+   "ano": 2006,
+   "diretor": "Gabriele Muccino",
+   "generos": [
+    "Drama"
+   ],
+   "imagens": {
+    "backdrop_path": "/5jhG1lTgV0MS6tDkBMQSSitttTT.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/5jhG1lTgV0MS6tDkBMQSSitttTT.jpg",
+    "/1RdrxorF2PM58zEXbOhZhBlNxyz.jpg",
+    "/1tZkdH65OjTIvDFaJu3BtXpFJbg.jpg",
+    "/nKOQiWjhv6LXXSR3PiIab3LrKtU.jpg",
+    "/nzMmMevQsL6HvHfi4rwNT0xLNuu.jpg",
+    "/A9aXktnnsOdVtpryO3AwtwOuEd4.jpg",
+    "/cw9E54dbiS5lJoMpOIZLVivNV3c.jpg",
+    "/k3Fl62APlstipGafUCT7sPr4xi2.jpg",
+    "/y0mCupd7Z2kZJj9qFuabC5RMAep.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 3,
+    "medianas": 13,
+    "positivas": 84
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "critica_social",
+   "estreia": "2006-12-14",
+   "entrada": "2026-12-01",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
    "titulo_difere_do_logo": false
   },
   {
@@ -7183,6 +7280,54 @@ window.ESPECTRO_INDICE = {
     "classe": "claro",
     "titulo": "Top Gun: Maverick"
    },
+   "titulo_difere_do_logo": false
+  },
+  {
+   "slug": "transformers",
+   "titulo": "Transformers",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Transformers",
+   "chave_slug": "transformers",
+   "ano": 2007,
+   "diretor": "Michael Bay",
+   "generos": [
+    "Aventura",
+    "Ficção científica",
+    "Ação"
+   ],
+   "imagens": {
+    "backdrop_path": "/iCDMBi6WLjUBnt24dNwHqqF81UL.jpg",
+    "backdrop_largura": 1920,
+    "backdrop_altura": 1080
+   },
+   "stills": [
+    "/iCDMBi6WLjUBnt24dNwHqqF81UL.jpg",
+    "/dj1vX0u9WV5H6qhtukX9AfAUgi5.jpg",
+    "/5UcMIuPB5zDZPLbIJrHAuacvbdy.jpg",
+    "/248NLtWPHVp23VYDCZemRhlg4Dx.jpg",
+    "/swJt65WGYppLIaG5r3igaC09cCx.jpg",
+    "/hNUKnbOykE04axQdrwB2bRuUMkj.jpg",
+    "/6lSOw7TKpcJ42oXvAzwv3u3Sz8v.jpg",
+    "/bKvi3awKavZhD0pC7Ya6s9kRlGI.jpg",
+    "/jBarKMba09R6Ql77iBdXEb4KXaY.jpg",
+    "/oRatwy13xA8PUJr0uTSMCMIzEv6.jpg",
+    "/sAxTMw9WETdzzPO9RIP6GwMW5Ou.jpg",
+    "/vP7IDQKouIb0tjzID7AOExiSK9j.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 12,
+    "medianas": 31,
+    "positivas": 57
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "direcao_imagem",
+   "estreia": "2007-06-27",
+   "entrada": "2026-12-01",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
    "titulo_difere_do_logo": false
   },
   {
