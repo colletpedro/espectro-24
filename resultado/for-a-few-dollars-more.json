@@ -1,0 +1,1629 @@
+{
+  "slug": "for-a-few-dollars-more",
+  "data_coleta": "2026-09-18T06:07:25.750337+00:00",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 290961,
+  "reviews_url": "https://letterboxd.com/film/for-a-few-dollars-more/reviews/",
+  "ficha": {
+    "titulo": "Por uns Dólares a Mais",
+    "sinopse_oficial": "Monco é um astuto caçador de recompensas, que perambula pelas cidades do velho oeste americano em busca de um novo alvo. Ele o encontra quando vê o cartaz de procurado de Índio, um perigoso bandido que também está sendo procurado pelo coronel Douglas Mortimer, outro caçador de recompensas. Os dois partem no encalço de Índio mas, sem conseguir capturar o bandido nem eliminar o rival, eles precisam decidir entre unir forças ou serem eliminados pela gangue de Índio.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Faroeste"
+    ],
+    "duracao_min": 132,
+    "diretor": "Sergio Leone",
+    "diretor_transliterado": false,
+    "ano": 1965,
+    "data_estreia": "1965-12-18",
+    "fonte": "tmdb",
+    "tmdb_id": 938,
+    "tmdb_fetched_at": "2026-11-24T04:54:06+00:00",
+    "poster_path": "/6hunykeSZ1fn6oPSUP1PyCQVu9G.jpg",
+    "poster_largura": 1000,
+    "poster_altura": 1500,
+    "backdrop_paths": [
+      "/hs6OPto38fF589ScpGhl7uSU4MI.jpg",
+      "/x0bQvdpr88xVhMrVM93tEIKSM2q.jpg",
+      "/f61COvOzOOIwx7whPl5Yj78s9gY.jpg",
+      "/bHkyAtb6aeyo0OgJ0mZ3Yd7D9nL.jpg",
+      "/1IG8rQG4iPMqmfavkvyiVxe2jvO.jpg",
+      "/8tbWZYvniZcjFZEX4XiCjrbHgl4.jpg",
+      "/p8wgxReCQPQJS35bqSx3wbHUJF2.jpg",
+      "/da9UtPu25OJTVG5BdRlPwcVcUzM.jpg",
+      "/aVsy01zwKM1EAYeDZ9lZw3Prj3V.jpg",
+      "/evXj4dOXzOZ2CIOewGW2mJ0kGzE.jpg"
+    ],
+    "backdrop_path": "/hs6OPto38fF589ScpGhl7uSU4MI.jpg",
+    "backdrop_largura": 1920,
+    "backdrop_altura": 1080,
+    "poster_sem_texto_path": "/clFCB9AGBGrbdkNIlm05u2fsOzi.jpg",
+    "poster_sem_texto_largura": 1000,
+    "poster_sem_texto_altura": 1426,
+    "galeria_stills": [
+      {
+        "still_path": "/zchwq3VKF6HeKRoVpYSEJI82mPN.jpg",
+        "still_largura": 2000,
+        "still_altura": 1125
+      },
+      {
+        "still_path": "/x0bQvdpr88xVhMrVM93tEIKSM2q.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/b9qR4RWhbioZcQCXKSWbyK8gTE2.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/viAEGTVmmJvcAr1vs6UW4Ve7dp7.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/3ivYlMYaubMdzxaZ4HtZOZBVyG1.jpg",
+        "still_largura": 2275,
+        "still_altura": 1280
+      },
+      {
+        "still_path": "/7gytxr9KPP7kzGpvrvUKCMOy7yT.jpg",
+        "still_largura": 1280,
+        "still_altura": 720
+      },
+      {
+        "still_path": "/9rtyQ2GIFFjCb1bkBfJzVvGK39I.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/cABtnTwaij67EYiUcXr5WW0LEW9.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/eoqDOICeUyyZsX7u8msZAMWu0H8.jpg",
+        "still_largura": 2284,
+        "still_altura": 1285
+      },
+      {
+        "still_path": "/j63XX5rMGHMh7E3CJrZOmzqgH97.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/pDOcZ2mW5SLajvzF1Wmh9OgtofE.jpg",
+        "still_largura": 1440,
+        "still_altura": 810
+      },
+      {
+        "still_path": "/thbO0j7bJE2OASI6KPuTdwp1Qgv.jpg",
+        "still_largura": 2281,
+        "still_altura": 1282
+      }
+    ],
+    "ano_fonte": "letterboxd",
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "for-a-few-dollars-more",
+      "titulo_letterboxd": "For a Few Dollars More",
+      "ano_letterboxd": 1965,
+      "tmdb_id_letterboxd": 938,
+      "tmdb_id_escolhido": 938,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "title",
+      "titulo_tmdb_correspondente": "For a Few Dollars More",
+      "ano_tmdb": 1965,
+      "ano_divergente": false
+    },
+    "paises": [
+      "DE",
+      "IT",
+      "ES"
+    ]
+  },
+  "distribuicao": {
+    "n_notas_total": 290961,
+    "por_nivel": {
+      "0.5": 97,
+      "1.0": 267,
+      "1.5": 275,
+      "2.0": 1570,
+      "2.5": 2937,
+      "3.0": 17888,
+      "3.5": 35919,
+      "4.0": 107913,
+      "4.5": 71850,
+      "5.0": 52245
+    },
+    "por_bucket": {
+      "negativas": 1,
+      "medianas": 7,
+      "positivas": 92
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "for-a-few-dollars-more",
+    "coletado_em": "2026-09-18T06:07:25.750337+00:00",
+    "versao_coletor": "1.9.6",
+    "ordenacao_usada": "by/added",
+    "histograma_bruto": {
+      "0.5": 97,
+      "1.0": 267,
+      "1.5": 275,
+      "2.0": 1570,
+      "2.5": 2937,
+      "3.0": 17888,
+      "3.5": 35919,
+      "4.0": 107913,
+      "4.5": 71850,
+      "5.0": 52245
+    },
+    "orcamento_paginas_por_nivel": {
+      "0.5": 2,
+      "1.0": 2,
+      "1.5": 2,
+      "2.0": 10,
+      "2.5": 6,
+      "3.0": 10,
+      "3.5": 2,
+      "4.0": 7,
+      "4.5": 4,
+      "5.0": 3
+    },
+    "paginas_gastas_por_nivel": {
+      "0.5": 2,
+      "1.0": 2,
+      "1.5": 2,
+      "2.0": 8,
+      "2.5": 6,
+      "3.0": 10,
+      "3.5": 2,
+      "4.0": 7,
+      "4.5": 4,
+      "5.0": 3
+    },
+    "paradas_por_limite": [
+      "0.5",
+      "1.0",
+      "1.5",
+      "2.0",
+      "2.5",
+      "3.0",
+      "3.5",
+      "4.0",
+      "4.5",
+      "5.0"
+    ],
+    "contagem_bruta_por_nivel": {
+      "0.5": 18,
+      "1.0": 24,
+      "1.5": 24,
+      "2.0": 96,
+      "2.5": 72,
+      "3.0": 120,
+      "3.5": 24,
+      "4.0": 83,
+      "4.5": 48,
+      "5.0": 36
+    },
+    "contagem_estimada_valida_por_nivel": {
+      "0.5": 7,
+      "1.0": 5,
+      "1.5": 6,
+      "2.0": 40,
+      "2.5": 27,
+      "3.0": 42,
+      "3.5": 6,
+      "4.0": 24,
+      "4.5": 24,
+      "5.0": 11
+    },
+    "motivo_parada_por_nivel": {
+      "0.5": "orcamento_esgotado",
+      "1.0": "orcamento_esgotado",
+      "1.5": "orcamento_esgotado",
+      "2.0": "orcamento_esgotado",
+      "2.5": "orcamento_esgotado",
+      "3.0": "orcamento_esgotado",
+      "3.5": "orcamento_esgotado",
+      "4.0": "orcamento_esgotado",
+      "4.5": "orcamento_esgotado",
+      "5.0": "orcamento_esgotado"
+    },
+    "paginas_base_por_nivel": {
+      "0.5": 2,
+      "1.0": 2,
+      "1.5": 2,
+      "2.0": 8,
+      "2.5": 6,
+      "3.0": 10,
+      "3.5": 2,
+      "4.0": 7,
+      "4.5": 4,
+      "5.0": 3
+    },
+    "paginas_extensao_por_nivel": {
+      "0.5": 0,
+      "1.0": 0,
+      "1.5": 0,
+      "2.0": 0,
+      "2.5": 0,
+      "3.0": 0,
+      "3.5": 0,
+      "4.0": 0,
+      "4.5": 0,
+      "5.0": 0
+    },
+    "extensao_por_bucket": {
+      "negativas": {
+        "paginas_base": 14,
+        "paginas_extensao": 0,
+        "extras_por_nivel": {},
+        "motivo_parada": "meta_atingida",
+        "n_validas_pos_base": 58,
+        "n_validas_pos_extensao": 58,
+        "meta": 50
+      },
+      "medianas": {
+        "paginas_base": 16,
+        "paginas_extensao": 0,
+        "extras_por_nivel": {},
+        "motivo_parada": "meta_atingida",
+        "n_validas_pos_base": 69,
+        "n_validas_pos_extensao": 69,
+        "meta": 50
+      },
+      "positivas": {
+        "paginas_base": 16,
+        "paginas_extensao": 0,
+        "extras_por_nivel": {},
+        "motivo_parada": "meta_atingida",
+        "n_validas_pos_base": 65,
+        "n_validas_pos_extensao": 65,
+        "meta": 50
+      }
+    },
+    "profundidade_sondagem": {
+      "nivel_sondado": 4.0,
+      "profundidade": 256,
+      "exata": false,
+      "requisicoes": 4,
+      "motivo": "teto_plataforma"
+    },
+    "profundidade_estimada_por_nivel": {
+      "0.5": 1,
+      "1.0": 1,
+      "1.5": 1,
+      "2.0": 4,
+      "2.5": 7,
+      "3.0": 42,
+      "3.5": 85,
+      "4.0": 256,
+      "4.5": 170,
+      "5.0": 124
+    },
+    "janela_temporal": {
+      "total": {
+        "n": 545,
+        "min": "2009-03-07",
+        "max": "2026-09-18",
+        "p5": "2025-05-14",
+        "p50": "2026-08-16",
+        "p95": "2026-09-17"
+      },
+      "por_bucket": {
+        "negativas": {
+          "n": 162,
+          "min": "2021-04-13",
+          "max": "2026-09-15",
+          "p5": "2024-11-04",
+          "p50": "2026-01-03",
+          "p95": "2026-08-22"
+        },
+        "medianas": {
+          "n": 192,
+          "min": "2015-06-02",
+          "max": "2026-09-17",
+          "p5": "2026-05-11",
+          "p50": "2026-08-17",
+          "p95": "2026-09-12"
+        },
+        "positivas": {
+          "n": 191,
+          "min": "2009-03-07",
+          "max": "2026-09-18",
+          "p5": "2026-07-11",
+          "p50": "2026-09-14",
+          "p95": "2026-09-17"
+        }
+      }
+    },
+    "dias_por_100_paginas": {
+      "n_paginas": 14,
+      "pagina_min": 1,
+      "pagina_max": 128,
+      "dias": 63,
+      "dias_por_100_paginas": 49.60629921259842,
+      "paginas_para_1_ano": 736
+    },
+    "dias_por_100_paginas_por_nivel": {
+      "0.5": {
+        "n_paginas": 2,
+        "pagina_min": 1,
+        "pagina_max": 2,
+        "dias": 583,
+        "dias_por_100_paginas": 58300.0,
+        "paginas_para_1_ano": 1
+      },
+      "1.0": {
+        "n_paginas": 2,
+        "pagina_min": 1,
+        "pagina_max": 2,
+        "dias": 363,
+        "dias_por_100_paginas": 36300.0,
+        "paginas_para_1_ano": 1
+      },
+      "1.5": {
+        "n_paginas": 2,
+        "pagina_min": 1,
+        "pagina_max": 2,
+        "dias": 274,
+        "dias_por_100_paginas": 27400.0,
+        "paginas_para_1_ano": 1
+      },
+      "2.0": {
+        "n_paginas": 8,
+        "pagina_min": 1,
+        "pagina_max": 8,
+        "dias": 428,
+        "dias_por_100_paginas": 6114.285714285715,
+        "paginas_para_1_ano": 6
+      },
+      "2.5": {
+        "n_paginas": 6,
+        "pagina_min": 1,
+        "pagina_max": 7,
+        "dias": 121,
+        "dias_por_100_paginas": 2016.6666666666667,
+        "paginas_para_1_ano": 18
+      },
+      "3.0": {
+        "n_paginas": 10,
+        "pagina_min": 1,
+        "pagina_max": 21,
+        "dias": 98,
+        "dias_por_100_paginas": 490.0,
+        "paginas_para_1_ano": 74
+      },
+      "3.5": {
+        "n_paginas": 2,
+        "pagina_min": 1,
+        "pagina_max": 2,
+        "dias": 4,
+        "dias_por_100_paginas": 400.0,
+        "paginas_para_1_ano": 91
+      },
+      "4.0": {
+        "n_paginas": 7,
+        "pagina_min": 1,
+        "pagina_max": 128,
+        "dias": 68,
+        "dias_por_100_paginas": 53.54330708661417,
+        "paginas_para_1_ano": 682
+      },
+      "4.5": {
+        "n_paginas": 4,
+        "pagina_min": 1,
+        "pagina_max": 42,
+        "dias": 25,
+        "dias_por_100_paginas": 60.97560975609756,
+        "paginas_para_1_ano": 599
+      },
+      "5.0": {
+        "n_paginas": 3,
+        "pagina_min": 1,
+        "pagina_max": 31,
+        "dias": 27,
+        "dias_por_100_paginas": 90.0,
+        "paginas_para_1_ano": 406
+      }
+    },
+    "ano_lancamento": 1965,
+    "ano_fonte": "letterboxd",
+    "identidade_letterboxd": {
+      "slug": "for-a-few-dollars-more",
+      "titulo": "For a Few Dollars More",
+      "ano": 1965,
+      "tmdb_id_letterboxd": 938,
+      "fonte": "pagina_letterboxd"
+    }
+  },
+  "origem_paginas": {},
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "0.5": 2,
+        "1.0": 5,
+        "1.5": 5,
+        "2.0": 28
+      },
+      "composicao_atingida": {
+        "0.5": 2,
+        "1.0": 5,
+        "1.5": 5,
+        "2.0": 28
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 0,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 7,
+        "p5": 1,
+        "p50": 2,
+        "p95": 7,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2024-08-31",
+        "max": "2026-09-03",
+        "p5": "2025-04-13",
+        "p50": "2026-01-18",
+        "p95": "2026-08-11"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 2,
+          "n_alvo": 2,
+          "n_brutas": 18,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 10,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 10,
+            "excedente_cota": 5,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 5,
+          "n_alvo": 5,
+          "n_brutas": 24,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 19,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 19,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 5,
+          "n_alvo": 5,
+          "n_brutas": 24,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 17,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 17,
+            "excedente_cota": 1,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 28,
+          "n_alvo": 28,
+          "n_brutas": 96,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 53,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 1,
+          "motivos_descarte": {
+            "truncada_sem_texto": 1,
+            "spoiler": 2,
+            "abaixo_min_chars": 53,
+            "excedente_cota": 12,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Ritmo lento e duração excessiva",
+          "mencoes_aproximadas": 17,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews criticam que o filme demora a engrenar, com longos períodos em que nada parece acontecer, tornando a experiência arrastada e entediante, especialmente para quem já assistiu outros westerns da trilogia.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias reviews criticam que o filme demora a engrenar, com longos períodos em que nada parece acontecer, tornando a experiência arrastada e entediante, especialmente para quem já assistiu outros westerns da trilogia."
+        },
+        {
+          "tema": "Roteiro fraco e personagens pouco interessantes",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Este grupo aponta que a trama é rasa, com personagens que carecem de motivações claras e desenvolvimento, deixando de engajar o espectador e gerando uma sensação de que o filme não leva a lugar algum.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Atuações e dublagem criticados",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews mencionam que a dublagem é ruim, com diálogos desincronizados com os lábios, e que as atuações, embora boas, não compensam os problemas de ritmo e roteiro.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews mencionam que a dublagem é ruim, com diálogos desincronizados com os lábios, e que as atuações, embora boas, não compensam os problemas de ritmo e roteiro."
+        },
+        {
+          "tema": "Falta de tensão e emoção",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Espectadores dizem que o filme não transmite a tensão esperada, com momentos de ação que soam vazios e sem impacto emocional, mesmo no clímax.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Há quem diga que o filme não transmite a tensão esperada, com momentos de ação que soam vazios e sem impacto emocional, mesmo no clímax."
+        },
+        {
+          "tema": "Excesso de clichês e estereótipos",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews criticam a presença de personagens femininas que recaem em estereótipos, como damas em perigo ou prostitutas, e a falta de profundidade em personagens masculinos que parecem repetitivos.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Certas reviews criticam a presença de personagens femininas que recaem em estereótipos, como damas em perigo ou prostitutas, e a falta de profundidade em personagens masculinos que parecem repetitivos."
+        },
+        {
+          "tema": "Comparações desfavoráveis com a trilogia",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews comparam este filme desfavoravelmente com seus antecessores, considerando-o inferior em termos de execução e ritmo, e sugerindo que a trilogia só atinge seu apogeu no terceiro filme.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews comparam este filme desfavoravelmente com seus antecessores, considerando-o inferior em termos de execução e ritmo, e sugerindo que a trilogia só atinge seu apogeu no terceiro filme."
+        }
+      ],
+      "observacao_geral": "As reviews negativas destacam principalmente o ritmo lento e a duração excessiva, além de um roteiro fraco e personagens pouco interessantes. Este grupo também critica a dublagem e a falta de tensão emocional, com algumas reviews comparando o filme desfavoravelmente à trilogia.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 1
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "2.5": 6,
+        "3.0": 34
+      },
+      "composicao_atingida": {
+        "2.5": 6,
+        "3.0": 34
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 0,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 21,
+        "p5": 1,
+        "p50": 5,
+        "p95": 21,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2024-07-21",
+        "max": "2026-09-15",
+        "p5": "2026-06-05",
+        "p50": "2026-08-18",
+        "p95": "2026-09-13"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 6,
+          "n_alvo": 6,
+          "n_brutas": 72,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 44,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 44,
+            "excedente_cota": 21,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 34,
+          "n_alvo": 34,
+          "n_brutas": 120,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 75,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 1,
+          "motivos_descarte": {
+            "truncada_sem_texto": 1,
+            "spoiler": 2,
+            "abaixo_min_chars": 75,
+            "excedente_cota": 8,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Roteiro e desenvolvimento da trama",
+          "mencoes_aproximadas": 18,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews medianas criticam o roteiro por ser mais complexo e menos envolvente do que a primeira parte da trilogia, com subtramas e traições que parecem ser introduzidas apenas para prolongar a história, resultando em uma narrativa confusa e pouco satisfatória no desfecho.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias reviews medianas criticam o roteiro por ser mais complexo e menos envolvente do que a primeira parte da trilogia, com subtramas e traições que parecem ser introduzidas apenas para prolongar a história, resultando em uma narrativa confusa e pouco satisfatória no desfecho."
+        },
+        {
+          "tema": "Ritmo e duração",
+          "mencoes_aproximadas": 15,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Este grupo destaca que o filme é mais longo e lento do que a prequela, com longos períodos de tédio e uma sensação de que a trama se arrasta, especialmente no segundo ato, o que prejudica o engajamento.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Personagens e atuações",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews medianas apontam que os personagens são mais unidimensionais e pouco carismáticos, com uma falta de desenvolvimento que torna difícil se interessar por eles, embora a atuação de Clint Eastwood e Lee Van Cleef seja elogiada.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews medianas apontam que os personagens são mais unidimensionais e pouco carismáticos, com uma falta de desenvolvimento que torna difícil se interessar por eles, embora a atuação de Clint Eastwood e Lee Van Cleef seja elogiada."
+        },
+        {
+          "tema": "Música e som",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A música de Ennio Morricone é mencionada como um ponto alto, com a temática da pulseira de relógio e a trilha sonora contribuindo para a atmosfera e a tensão, mesmo que espectadores apontem que o som e os efeitos de som possam arrastarem a atenção.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A música de Ennio Morricone é frequentemente mencionada como um ponto alto, com a temática da pulseira de relógio e a trilha sonora contribuindo para a atmosfera e a tensão, mesmo que alguns apontem que o som e os efeitos de som possam arrastarem a atenção."
+        },
+        {
+          "tema": "Estilo e direção",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O estilo único de Sergio Leone, com os enquadramentos e a montagem, é elogiado, mas reviews medianas dizem que ele se perde em estilo e deixou a sustentação da trama em segundo plano.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "O estilo único de Sergio Leone, com os enquadramentos e a montagem, é elogiado, mas algumas reviews medianas dizem que ele se perde em estilo e deixou a sustentação da trama em segundo plano."
+        },
+        {
+          "tema": "Comparação com a primeira parte da trilogia",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews medianas comparam o filme à prequela, considerando-o menos impactante e mais fraco, embora ainda reconheçam a qualidade e o valor histórico da obra.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitas reviews medianas comparam o filme à prequela, considerando-o menos impactante e mais fraco, embora ainda reconheçam a qualidade e o valor histórico da obra."
+        }
+      ],
+      "observacao_geral": "As reviews medianas apontam que o filme é bom, mas não chega ao mesmo nível da primeira parte da trilogia, com críticas recorrentes ao ritmo lento, ao roteiro mais complexo e aos personagens pouco desenvolvidos, mesmo que a música e o estilo sejam destacados.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 7
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "3.5": 5,
+        "4.0": 16,
+        "4.5": 11,
+        "5.0": 8
+      },
+      "composicao_atingida": {
+        "3.5": 5,
+        "4.0": 16,
+        "4.5": 11,
+        "5.0": 8
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 0,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 128,
+        "p5": 1,
+        "p50": 3,
+        "p95": 128,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2026-07-10",
+        "max": "2026-09-18",
+        "p5": "2026-07-12",
+        "p50": "2026-09-13",
+        "p95": "2026-09-17"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 5,
+          "n_alvo": 5,
+          "n_brutas": 24,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 18,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 18,
+            "excedente_cota": 1,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 16,
+          "n_alvo": 16,
+          "n_brutas": 83,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 4,
+          "n_descartadas_curtas": 54,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 1,
+          "motivos_descarte": {
+            "truncada_sem_texto": 1,
+            "spoiler": 4,
+            "abaixo_min_chars": 54,
+            "excedente_cota": 8,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 11,
+          "n_alvo": 11,
+          "n_brutas": 48,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 23,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 23,
+            "excedente_cota": 13,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 8,
+          "n_alvo": 8,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 23,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 2,
+          "motivos_descarte": {
+            "truncada_sem_texto": 2,
+            "spoiler": 0,
+            "abaixo_min_chars": 23,
+            "excedente_cota": 3,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Fotografia e direção de Sergio Leone",
+          "mencoes_aproximadas": 18,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As reviews destacam a direção de Sergio Leone como um dos pontos altos do filme, com elogios à fotografia, ao uso de grandes ângulos e à construção de atmosfera de faroeste. Espectadores comentam que a direção é mais madura e refinada em comparação com o primeiro filme da trilogia.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "As reviews destacam a direção de Sergio Leone como um dos pontos altos do filme, com elogios à fotografia, ao uso de grandes ângulos e à construção de atmosfera de faroeste. Muitos comentam que a direção é mais madura e refinada em comparação com o primeiro filme da trilogia."
+        },
+        {
+          "tema": "Música e trilha sonora de Ennio Morricone",
+          "mencoes_aproximadas": 15,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A trilha sonora, particularmente a música da montre de relógio, é citada como um dos elementos mais marcantes e memoráveis do filme. A música é descrita como essencial para a narrativa, criando uma atmosfera única e contribuindo para o ritmo e a tensão.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A trilha sonora, particularmente a música da montre de relógio, é frequentemente citada como um dos elementos mais marcantes e memoráveis do filme. A música é descrita como essencial para a narrativa, criando uma atmosfera única e contribuindo para o ritmo e a tensão."
+        },
+        {
+          "tema": "Ritmo e duração",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Há reviews que apontam que o ritmo é lento e pode soar repetitivo, mas outras defendem que essa lentidão é intencional e permite uma construção de tensão e desenvolvimento dos personagens. A duração de quase duas horas é mencionada como um ponto que pode ser um desafio para espectadores.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Há reviews que apontam que o ritmo é lento e pode soar repetitivo, mas outras defendem que essa lentidão é intencional e permite uma construção de tensão e desenvolvimento dos personagens. A duração de quase duas horas é mencionada como um ponto que pode ser um desafio para alguns."
+        },
+        {
+          "tema": "Personagens e atuações",
+          "mencoes_aproximadas": 11,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As atuações de Clint Eastwood, Lee Van Cleef e Gian Maria Volonté são elogiadas, com destaque para a presença marcante de Van Cleef e a intensidade de Volonté. A dupla de protagonistas é descrita como complementar e envolvente.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "As atuações de Clint Eastwood, Lee Van Cleef e Gian Maria Volonté são frequentemente elogiadas, com destaque para a presença marcante de Van Cleef e a intensidade de Volonté. A dupla de protagonistas é descrita como complementar e envolvente."
+        },
+        {
+          "tema": "Roteiro e complexidade da trama",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O roteiro é considerado mais complexo e envolvente em comparação com o primeiro filme, com uma trama mais elaborada e desenvolvimento de personagens. Reviews mencionam que a história é mais interessante e tem um desfecho satisfatório, embora certos pontos ainda possam soar confusos.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "O roteiro é considerado mais complexo e envolvente em comparação com o primeiro filme, com uma trama mais elaborada e desenvolvimento de personagens. Algumas reviews mencionam que a história é mais interessante e tem um desfecho satisfatório, embora alguns pontos ainda possam soar confusos."
+        },
+        {
+          "tema": "Duo protagonista e dinâmica",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A dinâmica entre os dois protagonistas é elogiada, com personagens que têm personalidades diferentes e se complementam. A interação entre eles é vista como um dos pontos mais fortes do filme, com momentos icônicos que elevam a trama.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A dinâmica entre os dois protagonistas é frequentemente elogiada, com personagens que têm personalidades diferentes e se complementam. A interação entre eles é vista como um dos pontos mais fortes do filme, com momentos icônicos que elevam a trama."
+        }
+      ],
+      "observacao_geral": "As reviews positivas destacam a trilha sonora marcante de Ennio Morricone, a direção de Sergio Leone e a complexidade do roteiro como os principais pontos de elogio. A atuação da dupla protagonista também é frequentemente mencionada como um dos aspectos mais fortes do filme, com muitos considerando esta a melhor obra da trilogia.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 92
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 40,
+      "limiar_pp": 22.83
+    },
+    "margem_lift_pp": 22.83,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 20,
+            "de_n": 40,
+            "freq_pct": 50.0,
+            "lift_pp": 10.0,
+            "acima_da_margem": false,
+            "tema": "Ritmo lento e duração excessiva",
+            "exemplo_parafraseado": "Reviews criticam que o filme demora a engrenar, com longos períodos em que nada parece acontecer, tornando a experiência arrastada e entediante, especialmente para quem já assistiu outros westerns da trilogia.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 16,
+            "de_n": 40,
+            "freq_pct": 40.0,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": "Ritmo e duração",
+            "exemplo_parafraseado": "Este grupo destaca que o filme é mais longo e lento do que a prequela, com longos períodos de tédio e uma sensação de que a trama se arrasta, especialmente no segundo ato, o que prejudica o engajamento.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 10,
+            "de_n": 40,
+            "freq_pct": 25.0,
+            "lift_pp": -25.0,
+            "acima_da_margem": false,
+            "tema": "Ritmo e duração",
+            "exemplo_parafraseado": "Há reviews que apontam que o ritmo é lento e pode soar repetitivo, mas outras defendem que essa lentidão é intencional e permite uma construção de tensão e desenvolvimento dos personagens. A duração de quase duas horas é mencionada como um ponto que pode ser um desafio para espectadores.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 12,
+            "de_n": 40,
+            "freq_pct": 30.0,
+            "lift_pp": -25.0,
+            "acima_da_margem": false,
+            "tema": "Atuações e dublagem criticados",
+            "exemplo_parafraseado": "Reviews mencionam que a dublagem é ruim, com diálogos desincronizados com os lábios, e que as atuações, embora boas, não compensam os problemas de ritmo e roteiro.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 20,
+            "de_n": 40,
+            "freq_pct": 50.0,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": "Personagens e atuações",
+            "exemplo_parafraseado": "Reviews medianas apontam que os personagens são mais unidimensionais e pouco carismáticos, com uma falta de desenvolvimento que torna difícil se interessar por eles, embora a atuação de Clint Eastwood e Lee Van Cleef seja elogiada.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 22,
+            "de_n": 40,
+            "freq_pct": 55.0,
+            "lift_pp": 5.0,
+            "acima_da_margem": false,
+            "tema": "Personagens e atuações",
+            "exemplo_parafraseado": "As atuações de Clint Eastwood, Lee Van Cleef e Gian Maria Volonté são elogiadas, com destaque para a presença marcante de Van Cleef e a intensidade de Volonté. A dupla de protagonistas é descrita como complementar e envolvente.",
+            "temas_no_mesmo_eixo": [
+              "Duo protagonista e dinâmica"
+            ]
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 21,
+            "de_n": 40,
+            "freq_pct": 52.5,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 20,
+            "de_n": 40,
+            "freq_pct": 50.0,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": "Estilo e direção",
+            "exemplo_parafraseado": "O estilo único de Sergio Leone, com os enquadramentos e a montagem, é elogiado, mas reviews medianas dizem que ele se perde em estilo e deixou a sustentação da trama em segundo plano.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 16,
+            "de_n": 40,
+            "freq_pct": 40.0,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": "Fotografia e direção de Sergio Leone",
+            "exemplo_parafraseado": "As reviews destacam a direção de Sergio Leone como um dos pontos altos do filme, com elogios à fotografia, ao uso de grandes ângulos e à construção de atmosfera de faroeste. Espectadores comentam que a direção é mais madura e refinada em comparação com o primeiro filme da trilogia.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 27,
+            "de_n": 40,
+            "freq_pct": 67.5,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": "Roteiro fraco e personagens pouco interessantes",
+            "exemplo_parafraseado": "Este grupo aponta que a trama é rasa, com personagens que carecem de motivações claras e desenvolvimento, deixando de engajar o espectador e gerando uma sensação de que o filme não leva a lugar algum.",
+            "temas_no_mesmo_eixo": [
+              "Excesso de clichês e estereótipos"
+            ]
+          },
+          "medianas": {
+            "mencoes": 28,
+            "de_n": 40,
+            "freq_pct": 70.0,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": "Roteiro e desenvolvimento da trama",
+            "exemplo_parafraseado": "Reviews medianas criticam o roteiro por ser mais complexo e menos envolvente do que a primeira parte da trilogia, com subtramas e traições que parecem ser introduzidas apenas para prolongar a história, resultando em uma narrativa confusa e pouco satisfatória no desfecho.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 30,
+            "de_n": 40,
+            "freq_pct": 75.0,
+            "lift_pp": 5.0,
+            "acima_da_margem": false,
+            "tema": "Roteiro e complexidade da trama",
+            "exemplo_parafraseado": "O roteiro é considerado mais complexo e envolvente em comparação com o primeiro filme, com uma trama mais elaborada e desenvolvimento de personagens. Reviews mencionam que a história é mais interessante e tem um desfecho satisfatório, embora certos pontos ainda possam soar confusos.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 12,
+            "de_n": 40,
+            "freq_pct": 30.0,
+            "lift_pp": -20.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 20,
+            "de_n": 40,
+            "freq_pct": 50.0,
+            "lift_pp": 7.5,
+            "acima_da_margem": false,
+            "tema": "Música e som",
+            "exemplo_parafraseado": "A música de Ennio Morricone é mencionada como um ponto alto, com a temática da pulseira de relógio e a trilha sonora contribuindo para a atmosfera e a tensão, mesmo que espectadores apontem que o som e os efeitos de som possam arrastarem a atenção.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 17,
+            "de_n": 40,
+            "freq_pct": 42.5,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": "Música e trilha sonora de Ennio Morricone",
+            "exemplo_parafraseado": "A trilha sonora, particularmente a música da montre de relógio, é citada como um dos elementos mais marcantes e memoráveis do filme. A música é descrita como essencial para a narrativa, criando uma atmosfera única e contribuindo para o ritmo e a tensão.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 8,
+            "de_n": 40,
+            "freq_pct": 20.0,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 5,
+            "de_n": 40,
+            "freq_pct": 12.5,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 7,
+            "de_n": 40,
+            "freq_pct": 17.5,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 16,
+            "de_n": 40,
+            "freq_pct": 40.0,
+            "lift_pp": 10.0,
+            "acima_da_margem": false,
+            "tema": "Falta de tensão e emoção",
+            "exemplo_parafraseado": "Espectadores dizem que o filme não transmite a tensão esperada, com momentos de ação que soam vazios e sem impacto emocional, mesmo no clímax.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 12,
+            "de_n": 40,
+            "freq_pct": 30.0,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 7,
+            "de_n": 40,
+            "freq_pct": 17.5,
+            "lift_pp": -22.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 23,
+            "de_n": 40,
+            "freq_pct": 57.5,
+            "lift_pp": -27.5,
+            "acima_da_margem": false,
+            "tema": "Comparações desfavoráveis com a trilogia",
+            "exemplo_parafraseado": "Reviews comparam este filme desfavoravelmente com seus antecessores, considerando-o inferior em termos de execução e ritmo, e sugerindo que a trilogia só atinge seu apogeu no terceiro filme.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 32,
+            "de_n": 40,
+            "freq_pct": 80.0,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": "Comparação com a primeira parte da trilogia",
+            "exemplo_parafraseado": "Reviews medianas comparam o filme à prequela, considerando-o menos impactante e mais fraco, embora ainda reconheçam a qualidade e o valor histórico da obra.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 34,
+            "de_n": 40,
+            "freq_pct": 85.0,
+            "lift_pp": 5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 9,
+            "de_n": 40,
+            "freq_pct": 22.5,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 6,
+            "de_n": 40,
+            "freq_pct": 15.0,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 9,
+            "de_n": 40,
+            "freq_pct": 22.5,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 6,
+            "de_n": 40,
+            "freq_pct": 15.0,
+            "lift_pp": 12.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 1,
+            "de_n": 40,
+            "freq_pct": 2.5,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 0,
+            "de_n": 40,
+            "freq_pct": 0.0,
+            "lift_pp": -15.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      }
+    ],
+    "contraste": "valorativo",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "resultado/votacao-3/consenso_verificado.jsonl",
+      "classificacao": "existente"
+    }
+  },
+  "proveniencia_llm": {
+    "sintese": {
+      "provider": "local",
+      "modelo": "espectro-qwen3-8b-treinado",
+      "gguf_sha256": "e488697e7215f12c35c7fdfe9206a5af4438bfe47512a91a8698ad98cdcd6eac",
+      "fonte": "finetune/c22/producao (ramo finetune)",
+      "buckets": {
+        "negativas": {
+          "origem": "c22_sem_fallback",
+          "quantidade_fallback": null,
+          "pendentes_depois": 0,
+          "sha256": "376677772dccc4535b5369b5d599390bef881e9d84d9df16dd30d2dfdee1b7cd"
+        },
+        "medianas": {
+          "origem": "c22_sem_fallback",
+          "quantidade_fallback": null,
+          "pendentes_depois": 0,
+          "sha256": "faba2e206055895453d9d8d8983c49fffa9e1fa07cffed2bcd1b6e86513b7bd7"
+        },
+        "positivas": {
+          "origem": "c22_sem_fallback",
+          "quantidade_fallback": null,
+          "pendentes_depois": 0,
+          "sha256": "725593ad1d905904fe1a7d31c7fe1ecda3bde5b3dfe8aaba4f44c513508514fa"
+        }
+      }
+    },
+    "rotulagem": {
+      "provider": "featherless",
+      "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "classificacao": {
+      "fonte": "resultado/votacao-3/consenso_verificado.jsonl",
+      "sha256": "ff4e1b1f87357f53bdf8a49dd7b6147625ea67cd8ab381c0e6cb8900eb67e6f9"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "aprecia uma direção marcante, com fotografia e grandes ângulos que constroem atmosfera de faroeste",
+        "tema_origem": "POS-A",
+        "bucket_origem": "positivas",
+        "tema_texto": "Fotografia e direção de Sergio Leone",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "valoriza trilha sonora que sustenta o ritmo e a tensão da narrativa",
+        "tema_origem": "POS-B",
+        "bucket_origem": "positivas",
+        "tema_texto": "Música e trilha sonora de Ennio Morricone",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "tolera um ritmo lento e repetitivo em troca de tensão construída e personagens desenvolvidos",
+        "tema_origem": "POS-C",
+        "bucket_origem": "positivas",
+        "tema_texto": "Ritmo e duração",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "busca uma trama mais elaborada e envolvente, mesmo com pontos confusos",
+        "tema_origem": "POS-E",
+        "bucket_origem": "positivas",
+        "tema_texto": "Roteiro e complexidade da trama",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "prefere tramas com personagens de motivações claras e bem desenvolvidas",
+        "tema_origem": "NEG-B",
+        "bucket_origem": "negativas",
+        "tema_texto": "Roteiro fraco e personagens pouco interessantes",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "se irrita com dublagem ruim e diálogos dessincronizados, ainda que as atuações sejam boas",
+        "tema_origem": "NEG-C",
+        "bucket_origem": "negativas",
+        "tema_texto": "Atuações e dublagem criticados",
+        "rotulo_forca": "alguns"
+      },
+      {
+        "texto": "evita personagens femininas estereotipadas e figuras masculinas de pouca profundidade",
+        "tema_origem": "NEG-E",
+        "bucket_origem": "negativas",
+        "tema_texto": "Excesso de clichês e estereótipos",
+        "rotulo_forca": "alguns"
+      },
+      {
+        "texto": "espera execução e ritmo à altura dos filmes anteriores da trilogia",
+        "tema_origem": "NEG-F",
+        "bucket_origem": "negativas",
+        "tema_texto": "Comparações desfavoráveis com a trilogia",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 92,
+        "peso_texto": "~92% das notas",
+        "nota_de_amostra": null
+      },
+      "talvez_evite": {
+        "peso_pct": 1,
+        "peso_texto": "~1% das notas",
+        "nota_de_amostra": null
+      }
+    },
+    "peso_meio": null,
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C",
+        "POS-E"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C",
+        "NEG-E",
+        "NEG-F"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [],
+      "talvez_evite": [
+        "NEG-A"
+      ]
+    },
+    "descartadas": [
+      {
+        "texto": "se incomoda com um filme que demora a engrenar e tem longos períodos arrastados",
+        "tema_origem": "NEG-A",
+        "lado": "talvez_evite",
+        "flags": [
+          "exemplo_verbatim"
+        ]
+      }
+    ],
+    "sem_condicao_publicavel": [],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": {
+      "n_reprovadas": 1,
+      "n_aplicadas": 0,
+      "n_saltadas_pelo_modelo": 0,
+      "n_descartadas": 1,
+      "n_recusadas_pelo_modelo": 0
+    },
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 4,
+    "indice_escolhido": 1,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 9,
+        "n_flags": 4,
+        "flags": [
+          "comprimento"
+        ],
+        "n_temas_cobertos": 9,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 9
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 9,
+        "n_flags": 1,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 9,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 9
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 9,
+        "n_flags": 1,
+        "flags": [
+          "sem_discriminacao"
+        ],
+        "n_temas_cobertos": 9,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 9
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 18953,
+      "completion_tokens": 1207,
+      "cache_hit_tokens": 16111,
+      "cache_miss_tokens": 2842
+    },
+    "latencia_s": 17.86,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

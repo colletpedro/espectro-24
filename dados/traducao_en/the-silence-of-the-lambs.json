@@ -30,7 +30,6 @@
   "A direção de Jonathan Demme é elogiada pela forma precisa como constrói tensão, usando enquadramentos fechados e um ritmo que mantém o espectador em estado de alerta constante.": "Jonathan Demme's direction is praised for the precise way it builds tension, using tight framing and a pace that keeps the viewer in a constant state of alert.",
   "Atuação de Jodie Foster": "Jodie Foster's performance",
   "A atuação de Jodie Foster é destacada como o coração do filme, com sua habilidade de transmitir vulnerabilidade e determinação, sem precisar de diálogo.": "Jodie Foster's performance is highlighted as the heart of the film, with her ability to convey vulnerability and determination without needing dialogue.",
-  "Roteiro e adaptação": "Script and adaptation",
   "O roteiro é apontado como inteligente e econômico, sem cenas desnecessárias, e a adaptação do livro é considerada competente, mesmo com cortes.": "The script is described as smart and economical, without unnecessary scenes, and the adaptation of the book is considered competent, even with cuts.",
   "A fotografia é mencionada como marcante, com uso de close-ups e cores que reforçam a atmosfera opressiva e a beleza sombria do filme.": "The cinematography is mentioned as striking, with use of close-ups and colors that reinforce the oppressive atmosphere and the film's dark beauty.",
   "Temas feministas e representação da mulher": "Feminist themes and representation of women",
@@ -44,5 +43,7 @@
   "se irrita com roteiro previsível, cheio de furos e falta de coesão": "get irritated by a predictable script full of holes and lacking cohesion",
   "tolera um Hannibal pouco ameaçador, embora a atuação seja elogiada": "tolerate a barely threatening Hannibal, although the performance is praised"
  },
- "_orfaos": {}
+ "_orfaos": {
+  "Roteiro e adaptação": "Script and adaptation"
+ }
 }

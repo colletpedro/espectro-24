@@ -1,0 +1,1613 @@
+{
+  "slug": "ford-v-ferrari",
+  "data_coleta": "2026-09-18T07:10:49.474479+00:00",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 1133196,
+  "reviews_url": "https://letterboxd.com/film/ford-v-ferrari/reviews/",
+  "ficha": {
+    "titulo": "Ford vs Ferrari",
+    "sinopse_oficial": "O designer de carros americano Carroll Shelby e o destemido piloto britânico Ken Miles juntos combatem a interferência corporativa e as leis da física para construir um carro de corrida revolucionário e enfrentar Enzo Ferrari nas 24 horas de Le Mans na França em 1966.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Drama",
+      "História",
+      "Ação"
+    ],
+    "duracao_min": 153,
+    "diretor": "James Mangold",
+    "diretor_transliterado": false,
+    "ano": 2019,
+    "data_estreia": "2019-11-13",
+    "fonte": "tmdb",
+    "tmdb_id": 359724,
+    "tmdb_fetched_at": "2026-11-24T04:54:34+00:00",
+    "poster_path": "/t8L9dqNMclXJHP0TesPsPS2RvB1.jpg",
+    "poster_largura": 2000,
+    "poster_altura": 3000,
+    "backdrop_paths": [
+      "/2vq5GTJOahE03mNYZGxIynlHcWr.jpg",
+      "/n3UanIvmnBlH531pykuzNs4LbH6.jpg",
+      "/56DXDz52rLbwihHjw9Jfk8cuV8f.jpg",
+      "/huTGQPSYSfYC1ROJZyMZGCbtgUJ.jpg",
+      "/ydmZIafp66mHABs3QJDwvjRgZfE.jpg",
+      "/mn9k8zapebAbCqsiKf24juhXjjx.jpg",
+      "/kPqfO4pkGPlCJRMcTCx0XD29m6R.jpg",
+      "/pyTNkCQaDcZJhTb9g7Q7HGopxrQ.jpg",
+      "/tDcOCk35w1nSn3x6TRbIyuqVdcE.jpg",
+      "/Afvy0c3XzWJ7qwyP3c7jObweUYt.jpg"
+    ],
+    "backdrop_path": "/2vq5GTJOahE03mNYZGxIynlHcWr.jpg",
+    "backdrop_largura": 3000,
+    "backdrop_altura": 1688,
+    "poster_sem_texto_path": "/ecY1xoYOL8XHf62arQTAFVYQmiX.jpg",
+    "poster_sem_texto_largura": 2000,
+    "poster_sem_texto_altura": 3000,
+    "galeria_stills": [
+      {
+        "still_path": "/2vq5GTJOahE03mNYZGxIynlHcWr.jpg",
+        "still_largura": 3000,
+        "still_altura": 1688
+      },
+      {
+        "still_path": "/n3UanIvmnBlH531pykuzNs4LbH6.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/kPqfO4pkGPlCJRMcTCx0XD29m6R.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/cJrmrt91er9YRbZONwiweV5TYBc.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/gX3w0Nniv2XNYZepdKMx4fBvouK.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/cjt0UI5A7j9sX2ucbH1HoobHBWU.jpg",
+        "still_largura": 2000,
+        "still_altura": 1124
+      },
+      {
+        "still_path": "/3JTiqqbVerVyKEx6zY5RYO7LgVi.jpg",
+        "still_largura": 3333,
+        "still_altura": 1875
+      },
+      {
+        "still_path": "/eZAG6E3Nks84QJPUxT0eiA8fHmg.jpg",
+        "still_largura": 2816,
+        "still_altura": 1584
+      },
+      {
+        "still_path": "/h3CsnArUITcyUwzZQbPZFqbfDiv.jpg",
+        "still_largura": 1620,
+        "still_altura": 911
+      },
+      {
+        "still_path": "/l0hDxEqTwETp4V32IRnRSrhg26p.jpg",
+        "still_largura": 2247,
+        "still_altura": 1264
+      },
+      {
+        "still_path": "/oXMbOnQ5ZdEaLZo6FszEgP1v9k6.jpg",
+        "still_largura": 2254,
+        "still_altura": 1268
+      },
+      {
+        "still_path": "/qxkQRoRfsekcP9fFnRbnRVzlNJS.jpg",
+        "still_largura": 2254,
+        "still_altura": 1268
+      }
+    ],
+    "ano_fonte": "letterboxd",
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "ford-v-ferrari",
+      "titulo_letterboxd": "Ford v Ferrari",
+      "ano_letterboxd": 2019,
+      "tmdb_id_letterboxd": 359724,
+      "tmdb_id_escolhido": 359724,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "original_title",
+      "titulo_tmdb_correspondente": "Ford v Ferrari",
+      "ano_tmdb": 2019,
+      "ano_divergente": false
+    },
+    "paises": [
+      "US"
+    ]
+  },
+  "distribuicao": {
+    "n_notas_total": 1133196,
+    "por_nivel": {
+      "0.5": 740,
+      "1.0": 2350,
+      "1.5": 2136,
+      "2.0": 12539,
+      "2.5": 20648,
+      "3.0": 104358,
+      "3.5": 184277,
+      "4.0": 427687,
+      "4.5": 194089,
+      "5.0": 184372
+    },
+    "por_bucket": {
+      "negativas": 2,
+      "medianas": 11,
+      "positivas": 87
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "ford-v-ferrari",
+    "coletado_em": "2026-09-18T07:10:49.474479+00:00",
+    "versao_coletor": "1.9.6",
+    "ordenacao_usada": "by/added",
+    "histograma_bruto": {
+      "0.5": 740,
+      "1.0": 2350,
+      "1.5": 2136,
+      "2.0": 12539,
+      "2.5": 20648,
+      "3.0": 104358,
+      "3.5": 184277,
+      "4.0": 427687,
+      "4.5": 194089,
+      "5.0": 184372
+    },
+    "orcamento_paginas_por_nivel": {
+      "0.5": 2,
+      "1.0": 2,
+      "1.5": 2,
+      "2.0": 10,
+      "2.5": 6,
+      "3.0": 10,
+      "3.5": 3,
+      "4.0": 7,
+      "4.5": 3,
+      "5.0": 3
+    },
+    "paginas_gastas_por_nivel": {
+      "0.5": 2,
+      "1.0": 2,
+      "1.5": 2,
+      "2.0": 8,
+      "2.5": 6,
+      "3.0": 12,
+      "3.5": 3,
+      "4.0": 7,
+      "4.5": 3,
+      "5.0": 3
+    },
+    "paradas_por_limite": [
+      "0.5",
+      "1.0",
+      "1.5",
+      "2.0",
+      "2.5",
+      "3.0",
+      "3.5",
+      "4.0",
+      "4.5",
+      "5.0"
+    ],
+    "contagem_bruta_por_nivel": {
+      "0.5": 24,
+      "1.0": 24,
+      "1.5": 24,
+      "2.0": 96,
+      "2.5": 72,
+      "3.0": 144,
+      "3.5": 36,
+      "4.0": 84,
+      "4.5": 36,
+      "5.0": 36
+    },
+    "contagem_estimada_valida_por_nivel": {
+      "0.5": 9,
+      "1.0": 5,
+      "1.5": 12,
+      "2.0": 24,
+      "2.5": 18,
+      "3.0": 32,
+      "3.5": 9,
+      "4.0": 21,
+      "4.5": 12,
+      "5.0": 8
+    },
+    "motivo_parada_por_nivel": {
+      "0.5": "orcamento_esgotado",
+      "1.0": "orcamento_esgotado",
+      "1.5": "orcamento_esgotado",
+      "2.0": "orcamento_esgotado",
+      "2.5": "orcamento_esgotado",
+      "3.0": "orcamento_esgotado",
+      "3.5": "orcamento_esgotado",
+      "4.0": "orcamento_esgotado",
+      "4.5": "orcamento_esgotado",
+      "5.0": "orcamento_esgotado"
+    },
+    "paginas_base_por_nivel": {
+      "0.5": 2,
+      "1.0": 2,
+      "1.5": 2,
+      "2.0": 8,
+      "2.5": 6,
+      "3.0": 10,
+      "3.5": 3,
+      "4.0": 7,
+      "4.5": 3,
+      "5.0": 3
+    },
+    "paginas_extensao_por_nivel": {
+      "0.5": 0,
+      "1.0": 0,
+      "1.5": 0,
+      "2.0": 0,
+      "2.5": 0,
+      "3.0": 2,
+      "3.5": 0,
+      "4.0": 0,
+      "4.5": 0,
+      "5.0": 0
+    },
+    "extensao_por_bucket": {
+      "negativas": {
+        "paginas_base": 14,
+        "paginas_extensao": 0,
+        "extras_por_nivel": {},
+        "motivo_parada": "meta_atingida",
+        "n_validas_pos_base": 50,
+        "n_validas_pos_extensao": 50,
+        "meta": 50
+      },
+      "medianas": {
+        "paginas_base": 16,
+        "paginas_extensao": 2,
+        "extras_por_nivel": {
+          "3.0": 2
+        },
+        "motivo_parada": "meta_atingida",
+        "n_validas_pos_base": 42,
+        "n_validas_pos_extensao": 50,
+        "meta": 50
+      },
+      "positivas": {
+        "paginas_base": 16,
+        "paginas_extensao": 0,
+        "extras_por_nivel": {},
+        "motivo_parada": "meta_atingida",
+        "n_validas_pos_base": 50,
+        "n_validas_pos_extensao": 50,
+        "meta": 50
+      }
+    },
+    "profundidade_sondagem": {
+      "nivel_sondado": 4.0,
+      "profundidade": 256,
+      "exata": false,
+      "requisicoes": 4,
+      "motivo": "teto_plataforma"
+    },
+    "profundidade_estimada_por_nivel": {
+      "0.5": 1,
+      "1.0": 1,
+      "1.5": 1,
+      "2.0": 8,
+      "2.5": 12,
+      "3.0": 62,
+      "3.5": 110,
+      "4.0": 256,
+      "4.5": 116,
+      "5.0": 110
+    },
+    "janela_temporal": {
+      "total": {
+        "n": 576,
+        "min": "2019-06-13",
+        "max": "2026-09-18",
+        "p5": "2026-01-06",
+        "p50": "2026-08-21",
+        "p95": "2026-09-17"
+      },
+      "por_bucket": {
+        "negativas": {
+          "n": 168,
+          "min": "2019-06-13",
+          "max": "2026-09-17",
+          "p5": "2025-12-30",
+          "p50": "2026-06-14",
+          "p95": "2026-09-06"
+        },
+        "medianas": {
+          "n": 216,
+          "min": "2020-01-31",
+          "max": "2026-09-17",
+          "p5": "2026-05-22",
+          "p50": "2026-08-24",
+          "p95": "2026-09-14"
+        },
+        "positivas": {
+          "n": 192,
+          "min": "2019-12-04",
+          "max": "2026-09-18",
+          "p5": "2026-07-26",
+          "p50": "2026-09-15",
+          "p95": "2026-09-17"
+        }
+      }
+    },
+    "dias_por_100_paginas": {
+      "n_paginas": 16,
+      "pagina_min": 1,
+      "pagina_max": 128,
+      "dias": 50,
+      "dias_por_100_paginas": 39.37007874015748,
+      "paginas_para_1_ano": 927
+    },
+    "dias_por_100_paginas_por_nivel": {
+      "0.5": {
+        "n_paginas": 2,
+        "pagina_min": 1,
+        "pagina_max": 2,
+        "dias": 142,
+        "dias_por_100_paginas": 14200.0,
+        "paginas_para_1_ano": 3
+      },
+      "1.0": {
+        "n_paginas": 2,
+        "pagina_min": 1,
+        "pagina_max": 2,
+        "dias": 65,
+        "dias_por_100_paginas": 6500.0,
+        "paginas_para_1_ano": 6
+      },
+      "1.5": {
+        "n_paginas": 2,
+        "pagina_min": 1,
+        "pagina_max": 2,
+        "dias": 73,
+        "dias_por_100_paginas": 7300.0,
+        "paginas_para_1_ano": 5
+      },
+      "2.0": {
+        "n_paginas": 8,
+        "pagina_min": 1,
+        "pagina_max": 8,
+        "dias": 116,
+        "dias_por_100_paginas": 1657.142857142857,
+        "paginas_para_1_ano": 22
+      },
+      "2.5": {
+        "n_paginas": 6,
+        "pagina_min": 1,
+        "pagina_max": 6,
+        "dias": 48,
+        "dias_por_100_paginas": 960.0,
+        "paginas_para_1_ano": 38
+      },
+      "3.0": {
+        "n_paginas": 12,
+        "pagina_min": 1,
+        "pagina_max": 31,
+        "dias": 80,
+        "dias_por_100_paginas": 266.6666666666667,
+        "paginas_para_1_ano": 137
+      },
+      "3.5": {
+        "n_paginas": 3,
+        "pagina_min": 1,
+        "pagina_max": 28,
+        "dias": 35,
+        "dias_por_100_paginas": 129.62962962962962,
+        "paginas_para_1_ano": 282
+      },
+      "4.0": {
+        "n_paginas": 7,
+        "pagina_min": 1,
+        "pagina_max": 128,
+        "dias": 53,
+        "dias_por_100_paginas": 41.732283464566926,
+        "paginas_para_1_ano": 875
+      },
+      "4.5": {
+        "n_paginas": 3,
+        "pagina_min": 1,
+        "pagina_max": 29,
+        "dias": 19,
+        "dias_por_100_paginas": 67.85714285714286,
+        "paginas_para_1_ano": 538
+      },
+      "5.0": {
+        "n_paginas": 3,
+        "pagina_min": 1,
+        "pagina_max": 28,
+        "dias": 14,
+        "dias_por_100_paginas": 51.851851851851855,
+        "paginas_para_1_ano": 704
+      }
+    },
+    "ano_lancamento": 2019,
+    "ano_fonte": "letterboxd",
+    "identidade_letterboxd": {
+      "slug": "ford-v-ferrari",
+      "titulo": "Ford v Ferrari",
+      "ano": 2019,
+      "tmdb_id_letterboxd": 359724,
+      "fonte": "pagina_letterboxd"
+    }
+  },
+  "origem_paginas": {},
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "0.5": 2,
+        "1.0": 5,
+        "1.5": 5,
+        "2.0": 28
+      },
+      "composicao_atingida": {
+        "0.5": 4,
+        "1.0": 5,
+        "1.5": 7,
+        "2.0": 24
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 4,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 8,
+        "p5": 1,
+        "p50": 2,
+        "p95": 8,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2025-04-11",
+        "max": "2026-09-13",
+        "p5": "2025-12-30",
+        "p50": "2026-06-04",
+        "p95": "2026-08-29"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 4,
+          "n_alvo": 2,
+          "n_brutas": 24,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 14,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 14,
+            "excedente_cota": 5,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 5,
+          "n_alvo": 5,
+          "n_brutas": 24,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 18,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 1,
+          "motivos_descarte": {
+            "truncada_sem_texto": 1,
+            "spoiler": 0,
+            "abaixo_min_chars": 18,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 7,
+          "n_alvo": 5,
+          "n_brutas": 24,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 12,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 12,
+            "excedente_cota": 5,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 24,
+          "n_alvo": 28,
+          "n_brutas": 96,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 6,
+          "n_descartadas_curtas": 66,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 6,
+            "abaixo_min_chars": 66,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Roteiro fraco e narrativa previsível",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews negativas criticam o roteiro por ser clichê, sem profundidade e com uma trama que se presta a ser previsível, parecendo um roteiro de fórmula.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias reviews negativas criticam o roteiro por ser clichê, sem profundidade e com uma trama que se presta a ser previsível, parecendo um roteiro de fórmula."
+        },
+        {
+          "tema": "Ritmo lento e duração excessiva",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Espectadores sentiram que o filme se arrasta, com uma duração que poderia ser reduzida, tornando a experiência cansativa em vez de envolvente.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitos espectadores sentiram que o filme se arrasta, com uma duração que poderia ser reduzida, tornando a experiência cansativa em vez de envolvente."
+        },
+        {
+          "tema": "Atuações e personagens caricatos",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Críticas apontam que as atuações, especialmente a de Christian Bale, soam forçadas e que os personagens se tornam exagerados e sem nuances.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas críticas apontam que as atuações, especialmente a de Christian Bale, soam forçadas e que os personagens se tornam exagerados e sem nuances."
+        },
+        {
+          "tema": "Falta de originalidade e crítica à indústria automotiva",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Este grupo destaca a ausência de inovação no filme e a crítica à representação da indústria automotiva, com espectadores achando que o filme apoia de forma equivocada uma empresa americana.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Este grupo destaca a ausência de inovação no filme e a crítica à representação da indústria automotiva, com alguns achando que o filme apoia de forma equivocada uma empresa americana."
+        },
+        {
+          "tema": "Feminilidade e personagens femininas mal retratados",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews criticam a falta de profundidade nas personagens femininas, descrevendo-as como estereótipo e sem desenvolvimento emocional.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews criticam a falta de profundidade nas personagens femininas, descrevendo-as como estereótipo e sem desenvolvimento emocional."
+        },
+        {
+          "tema": "Final decepcionante e reviravoltas forçadas",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews apontam que o desfecho é fraco, sem sentido e que as reviravoltas são forçadas, prejudicando a narrativa e a experiência.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias reviews apontam que o desfecho é fraco, sem sentido e que as reviravoltas são forçadas, prejudicando a narrativa e a experiência."
+        }
+      ],
+      "observacao_geral": "As reviews negativas destacam principalmente problemas de roteiro, ritmo lento e personagens caricatos, além de críticas à representação da indústria automotiva e à falta de originalidade. Este grupo também reclama da falta de profundidade nas personagens femininas e do desfecho arrastado.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 2
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "2.5": 7,
+        "3.0": 33
+      },
+      "composicao_atingida": {
+        "2.5": 8,
+        "3.0": 32
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 1,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 31,
+        "p5": 1,
+        "p50": 6,
+        "p95": 16,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2020-05-16",
+        "max": "2026-09-13",
+        "p5": "2026-03-01",
+        "p50": "2026-08-23",
+        "p95": "2026-09-10"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 8,
+          "n_alvo": 7,
+          "n_brutas": 72,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 52,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 1,
+          "motivos_descarte": {
+            "truncada_sem_texto": 1,
+            "spoiler": 1,
+            "abaixo_min_chars": 52,
+            "excedente_cota": 10,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 32,
+          "n_alvo": 33,
+          "n_brutas": 144,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 5,
+          "n_descartadas_curtas": 106,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 1,
+          "motivos_descarte": {
+            "truncada_sem_texto": 1,
+            "spoiler": 5,
+            "abaixo_min_chars": 106,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Ritmo e duração excessiva",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews medianas apontam que o filme é longo demais, com uma duração de quase três horas que soa cansativa e que poderia ser encurtada sem perder a essência.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias reviews medianas apontam que o filme é longo demais, com uma duração de quase três horas que soa cansativa e que poderia ser encurtada sem perder a essência."
+        },
+        {
+          "tema": "Atuações principais",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A atuação de Christian Bale e Matt Damon é elogiada como o ponto alto do filme, mas críticos medianos consideram que a performance de Damon é mais fraca ou que a voz de Bale com sotaque britânico soa artificial.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A atuação de Christian Bale e Matt Damon é frequentemente elogiada como o ponto alto do filme, mas alguns críticos medianos consideram que a performance de Damon é mais fraca ou que a voz de Bale com sotaque britânico soa artificial."
+        },
+        {
+          "tema": "Roteiro e previsibilidade",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O roteiro é descrito como previsível e com diálogos exagerados, com fãs medianos achando que a trama poderia ter mais desenvolvimento e que a falta de profundidade na história de Ken Miles é um ponto fraco.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "O roteiro é descrito como previsível e com diálogos exagerados, com alguns fãs medianos achando que a trama poderia ter mais desenvolvimento e que a falta de profundidade na história de Ken Miles é um ponto fraco."
+        },
+        {
+          "tema": "Fotografia e direção",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A fotografia e a direção de James Mangold são elogiadas por críticos medianos, com destaque para a forma como as corridas são filmadas e para a qualidade técnica do filme.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A fotografia e a direção de James Mangold são elogiadas por vários críticos medianos, com destaque para a forma como as corridas são filmadas e para a qualidade técnica do filme."
+        },
+        {
+          "tema": "Elogio à trilha sonora",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A trilha sonora é mencionada como um dos pontos positivos do filme, com espectadores medianos apreciando a música de época que acompanha as cenas de corrida.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A trilha sonora é frequentemente mencionada como um dos pontos positivos do filme, com muitos espectadores medianos apreciando a música de época que acompanha as cenas de corrida."
+        },
+        {
+          "tema": "Final anticlimático",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Críticos medianos consideram o desfecho do filme anticlimático e decepcionante, sentindo que a narrativa perde força nas últimas cenas e que o resultado não corresponde ao que se espera de uma história baseada em fatos reais.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Alguns críticos medianos consideram o desfecho do filme anticlimático e decepcionante, sentindo que a narrativa perde força nas últimas cenas e que o resultado não corresponde ao que se espera de uma história baseada em fatos reais."
+        }
+      ],
+      "observacao_geral": "As reviews medianas apontam que o filme é bem executado tecnicamente, com atuações fortes e fotografia impressionante, mas sofre com ritmo lento, roteiro previsível e final que não atende às expectativas. Este grupo destaca que o filme é divertido e envolvente, mas não consegue despertar todo o interesse necessário para ser considerado um grande clássico.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 11
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "3.5": 7,
+        "4.0": 17,
+        "4.5": 8,
+        "5.0": 8
+      },
+      "composicao_atingida": {
+        "3.5": 7,
+        "4.0": 17,
+        "4.5": 8,
+        "5.0": 8
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 0,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 128,
+        "p5": 1,
+        "p50": 4,
+        "p95": 64,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2026-05-18",
+        "max": "2026-09-18",
+        "p5": "2026-07-26",
+        "p50": "2026-09-15",
+        "p95": "2026-09-17"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 7,
+          "n_alvo": 7,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 26,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 1,
+          "motivos_descarte": {
+            "truncada_sem_texto": 1,
+            "spoiler": 0,
+            "abaixo_min_chars": 26,
+            "excedente_cota": 2,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 17,
+          "n_alvo": 17,
+          "n_brutas": 84,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 61,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 2,
+          "motivos_descarte": {
+            "truncada_sem_texto": 2,
+            "spoiler": 0,
+            "abaixo_min_chars": 61,
+            "excedente_cota": 4,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 8,
+          "n_alvo": 8,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 3,
+          "n_descartadas_curtas": 20,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 1,
+          "motivos_descarte": {
+            "truncada_sem_texto": 1,
+            "spoiler": 3,
+            "abaixo_min_chars": 20,
+            "excedente_cota": 4,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 8,
+          "n_alvo": 8,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 27,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 27,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Atuações de Christian Bale e Matt Damon",
+          "mencoes_aproximadas": 30,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As reviews destacam que as atuações de Christian Bale e Matt Damon são excepcionais, com Bale carregando o papel de forma intensa e Damon complementando bem, criando uma química que faz o espectador se envolver com os personagens.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Ritmo e tensão das corridas",
+          "mencoes_aproximadas": 25,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Críticas elogiam o ritmo sustentado e a tensão construída nas sequências de corrida, que são descritas como emocionantes, intensas e bem filmadas, contribuindo para a imersão do espectador.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitas críticas elogiam o ritmo sustentado e a tensão construída nas sequências de corrida, que são descritas como emocionantes, intensas e bem filmadas, contribuindo para a imersão do espectador."
+        },
+        {
+          "tema": "Fotografia e trilha sonora",
+          "mencoes_aproximadas": 18,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A fotografia e a trilha sonora são mencionadas como pontos fortes, com destaque para a captura dos detalhes dos carros e o som imersivo que intensifica a experiência de pilotagem.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A fotografia e a trilha sonora são frequentemente mencionadas como pontos fortes, com destaque para a captura dos detalhes dos carros e o som imersivo que intensifica a experiência de pilotagem."
+        },
+        {
+          "tema": "Relação entre os personagens",
+          "mencoes_aproximadas": 15,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A amizade entre os protagonistas é citada como um elemento que humaniza a trama, gerando empatia e fazendo o público torcer por eles, mesmo em meio ao desafio técnico da corrida.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A amizade entre os protagonistas é frequentemente citada como um elemento que humaniza a trama, gerando empatia e fazendo o público torcer por eles, mesmo em meio ao desafio técnico da corrida."
+        },
+        {
+          "tema": "Elogio à trilha sonora e som",
+          "mencoes_aproximadas": 14,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A trilha sonora e o design de som são destacados como elementos que elevam a experiência, com os sons dos motores e os efeitos de som criando uma atmosfera envolvente.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Impacto emocional e final",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews mencionam que o filme é emocionante e que o final, embora tenha gerado algum descontentamento, é poderoso e capaz de provocar sentimentos fortes, como lágrimas e reflexão.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias reviews mencionam que o filme é emocionante e que o final, embora tenha gerado algum descontentamento, é poderoso e capaz de provocar sentimentos fortes, como lágrimas e reflexão."
+        }
+      ],
+      "observacao_geral": "As reviews positivas destacam principalmente as atuações de Christian Bale e Matt Damon, o ritmo e a tensão das corridas, a fotografia e a trilha sonora. Muitos elogiam a química entre os protagonistas e o impacto emocional do filme, apesar de alguns comentários levemente críticos ao final.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 87
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 40,
+      "limiar_pp": 22.83
+    },
+    "margem_lift_pp": 22.83,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 10,
+            "de_n": 40,
+            "freq_pct": 25.0,
+            "lift_pp": -20.0,
+            "acima_da_margem": false,
+            "tema": "Ritmo lento e duração excessiva",
+            "exemplo_parafraseado": "Espectadores sentiram que o filme se arrasta, com uma duração que poderia ser reduzida, tornando a experiência cansativa em vez de envolvente.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 18,
+            "de_n": 40,
+            "freq_pct": 45.0,
+            "lift_pp": 15.0,
+            "acima_da_margem": false,
+            "tema": "Ritmo e duração excessiva",
+            "exemplo_parafraseado": "Reviews medianas apontam que o filme é longo demais, com uma duração de quase três horas que soa cansativa e que poderia ser encurtada sem perder a essência.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 12,
+            "de_n": 40,
+            "freq_pct": 30.0,
+            "lift_pp": -15.0,
+            "acima_da_margem": false,
+            "tema": "Ritmo e tensão das corridas",
+            "exemplo_parafraseado": "Críticas elogiam o ritmo sustentado e a tensão construída nas sequências de corrida, que são descritas como emocionantes, intensas e bem filmadas, contribuindo para a imersão do espectador.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": "frequencia",
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 18,
+            "de_n": 40,
+            "freq_pct": 45.0,
+            "lift_pp": -30.0,
+            "acima_da_margem": false,
+            "tema": "Atuações e personagens caricatos",
+            "exemplo_parafraseado": "Críticas apontam que as atuações, especialmente a de Christian Bale, soam forçadas e que os personagens se tornam exagerados e sem nuances.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 18,
+            "de_n": 40,
+            "freq_pct": 45.0,
+            "lift_pp": -30.0,
+            "acima_da_margem": false,
+            "tema": "Atuações principais",
+            "exemplo_parafraseado": "A atuação de Christian Bale e Matt Damon é elogiada como o ponto alto do filme, mas críticos medianos consideram que a performance de Damon é mais fraca ou que a voz de Bale com sotaque britânico soa artificial.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 30,
+            "de_n": 40,
+            "freq_pct": 75.0,
+            "lift_pp": 30.0,
+            "acima_da_margem": true,
+            "tema": "Atuações de Christian Bale e Matt Damon",
+            "exemplo_parafraseado": "As reviews destacam que as atuações de Christian Bale e Matt Damon são excepcionais, com Bale carregando o papel de forma intensa e Damon complementando bem, criando uma química que faz o espectador se envolver com os personagens.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": null,
+          "positivas": "frequencia_e_contraste"
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 9,
+            "de_n": 40,
+            "freq_pct": 22.5,
+            "lift_pp": -25.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 9,
+            "de_n": 40,
+            "freq_pct": 22.5,
+            "lift_pp": -25.0,
+            "acima_da_margem": false,
+            "tema": "Fotografia e direção",
+            "exemplo_parafraseado": "A fotografia e a direção de James Mangold são elogiadas por críticos medianos, com destaque para a forma como as corridas são filmadas e para a qualidade técnica do filme.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 19,
+            "de_n": 40,
+            "freq_pct": 47.5,
+            "lift_pp": 25.0,
+            "acima_da_margem": true,
+            "tema": "Fotografia e trilha sonora",
+            "exemplo_parafraseado": "A fotografia e a trilha sonora são mencionadas como pontos fortes, com destaque para a captura dos detalhes dos carros e o som imersivo que intensifica a experiência de pilotagem.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": "contraste"
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 26,
+            "de_n": 40,
+            "freq_pct": 65.0,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": "Roteiro fraco e narrativa previsível",
+            "exemplo_parafraseado": "Reviews negativas criticam o roteiro por ser clichê, sem profundidade e com uma trama que se presta a ser previsível, parecendo um roteiro de fórmula.",
+            "temas_no_mesmo_eixo": [
+              "Final decepcionante e reviravoltas forçadas"
+            ]
+          },
+          "medianas": {
+            "mencoes": 30,
+            "de_n": 40,
+            "freq_pct": 75.0,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": "Roteiro e previsibilidade",
+            "exemplo_parafraseado": "O roteiro é descrito como previsível e com diálogos exagerados, com fãs medianos achando que a trama poderia ter mais desenvolvimento e que a falta de profundidade na história de Ken Miles é um ponto fraco.",
+            "temas_no_mesmo_eixo": [
+              "Final anticlimático"
+            ]
+          },
+          "positivas": {
+            "mencoes": 31,
+            "de_n": 40,
+            "freq_pct": 77.5,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": "Relação entre os personagens",
+            "exemplo_parafraseado": "A amizade entre os protagonistas é citada como um elemento que humaniza a trama, gerando empatia e fazendo o público torcer por eles, mesmo em meio ao desafio técnico da corrida.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 6,
+            "de_n": 40,
+            "freq_pct": 15.0,
+            "lift_pp": 5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 4,
+            "de_n": 40,
+            "freq_pct": 10.0,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": "Elogio à trilha sonora",
+            "exemplo_parafraseado": "A trilha sonora é mencionada como um dos pontos positivos do filme, com espectadores medianos apreciando a música de época que acompanha as cenas de corrida.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 4,
+            "de_n": 40,
+            "freq_pct": 10.0,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": "Elogio à trilha sonora e som",
+            "exemplo_parafraseado": "A trilha sonora e o design de som são destacados como elementos que elevam a experiência, com os sons dos motores e os efeitos de som criando uma atmosfera envolvente.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 9,
+            "de_n": 40,
+            "freq_pct": 22.5,
+            "lift_pp": 10.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 3,
+            "de_n": 40,
+            "freq_pct": 7.5,
+            "lift_pp": -15.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 5,
+            "de_n": 40,
+            "freq_pct": 12.5,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 6,
+            "de_n": 40,
+            "freq_pct": 15.0,
+            "lift_pp": -22.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 12,
+            "de_n": 40,
+            "freq_pct": 30.0,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 15,
+            "de_n": 40,
+            "freq_pct": 37.5,
+            "lift_pp": 7.5,
+            "acima_da_margem": false,
+            "tema": "Impacto emocional e final",
+            "exemplo_parafraseado": "Reviews mencionam que o filme é emocionante e que o final, embora tenha gerado algum descontentamento, é poderoso e capaz de provocar sentimentos fortes, como lágrimas e reflexão.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 11,
+            "de_n": 40,
+            "freq_pct": 27.5,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 7,
+            "de_n": 40,
+            "freq_pct": 17.5,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 12,
+            "de_n": 40,
+            "freq_pct": 30.0,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 6,
+            "de_n": 40,
+            "freq_pct": 15.0,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 7,
+            "de_n": 40,
+            "freq_pct": 17.5,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 3,
+            "de_n": 40,
+            "freq_pct": 7.5,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 12,
+            "de_n": 40,
+            "freq_pct": 30.0,
+            "lift_pp": 7.5,
+            "acima_da_margem": false,
+            "tema": "Falta de originalidade e crítica à indústria automotiva",
+            "exemplo_parafraseado": "Este grupo destaca a ausência de inovação no filme e a crítica à representação da indústria automotiva, com espectadores achando que o filme apoia de forma equivocada uma empresa americana.",
+            "temas_no_mesmo_eixo": [
+              "Feminilidade e personagens femininas mal retratados"
+            ]
+          },
+          "medianas": {
+            "mencoes": 9,
+            "de_n": 40,
+            "freq_pct": 22.5,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 6,
+            "de_n": 40,
+            "freq_pct": 15.0,
+            "lift_pp": -15.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      }
+    ],
+    "contraste": "tematico",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "resultado/votacao-3/consenso_verificado.jsonl",
+      "classificacao": "existente"
+    }
+  },
+  "proveniencia_llm": {
+    "sintese": {
+      "provider": "local",
+      "modelo": "espectro-qwen3-8b-treinado",
+      "gguf_sha256": "e488697e7215f12c35c7fdfe9206a5af4438bfe47512a91a8698ad98cdcd6eac",
+      "fonte": "finetune/c22/producao (ramo finetune)",
+      "buckets": {
+        "negativas": {
+          "origem": "c22_sem_fallback",
+          "quantidade_fallback": null,
+          "pendentes_depois": 0,
+          "sha256": "4f9a60b658547a4955d81efadc8a6a4424ff67c6a2f88035146359b397d97c1a"
+        },
+        "medianas": {
+          "origem": "c22_sem_fallback",
+          "quantidade_fallback": null,
+          "pendentes_depois": 0,
+          "sha256": "4063700578edad1b815936f00541403910b05a43da966b1d5a9acea45d610bf4"
+        },
+        "positivas": {
+          "origem": "c22_sem_fallback",
+          "quantidade_fallback": null,
+          "pendentes_depois": 0,
+          "sha256": "e46e544fcb93efe08ac9834637b4b4d6c241a27cdf4bf144f8647a348c769621"
+        }
+      }
+    },
+    "rotulagem": {
+      "provider": "featherless",
+      "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "classificacao": {
+      "fonte": "resultado/votacao-3/consenso_verificado.jsonl",
+      "sha256": "ff4e1b1f87357f53bdf8a49dd7b6147625ea67cd8ab381c0e6cb8900eb67e6f9"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "aprecia atuações intensas que sustentam química envolvente entre os personagens",
+        "tema_origem": "POS-A",
+        "bucket_origem": "positivas",
+        "tema_texto": "Atuações de Christian Bale e Matt Damon",
+        "rotulo_forca": "a maioria"
+      },
+      {
+        "texto": "procura ritmo sustentado e tensão emocionante nas sequências de corrida",
+        "tema_origem": "POS-B",
+        "bucket_origem": "positivas",
+        "tema_texto": "Ritmo e tensão das corridas",
+        "rotulo_forca": "a maioria"
+      },
+      {
+        "texto": "valoriza fotografia atenta aos detalhes dos carros e trilha imersiva",
+        "tema_origem": "POS-C",
+        "bucket_origem": "positivas",
+        "tema_texto": "Fotografia e trilha sonora",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "busca trilha e design de som que criem atmosfera envolvente de pilotagem",
+        "tema_origem": "POS-E",
+        "bucket_origem": "positivas",
+        "tema_texto": "Elogio à trilha sonora e som",
+        "rotulo_forca": "muitos"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "se incomoda com roteiro clichê, raso e de trama previsível",
+        "tema_origem": "NEG-A",
+        "bucket_origem": "negativas",
+        "tema_texto": "Roteiro fraco e narrativa previsível",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "se cansa com filme que se arrasta e duração que poderia ser menor",
+        "tema_origem": "NEG-B",
+        "bucket_origem": "negativas",
+        "tema_texto": "Ritmo lento e duração excessiva",
+        "rotulo_forca": "alguns"
+      },
+      {
+        "texto": "evita atuações forçadas e personagens exagerados sem nuances",
+        "tema_origem": "NEG-C",
+        "bucket_origem": "negativas",
+        "tema_texto": "Atuações e personagens caricatos",
+        "rotulo_forca": "alguns"
+      },
+      {
+        "texto": "se frustra com personagens femininas estereotipadas e sem desenvolvimento emocional",
+        "tema_origem": "NEG-E",
+        "bucket_origem": "negativas",
+        "tema_texto": "Feminilidade e personagens femininas mal retratados",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 87,
+        "peso_texto": "~87% das notas",
+        "nota_de_amostra": null
+      },
+      "talvez_evite": {
+        "peso_pct": 2,
+        "peso_texto": "~2% das notas",
+        "nota_de_amostra": null
+      }
+    },
+    "peso_meio": null,
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C",
+        "POS-E"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C",
+        "NEG-E"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [],
+      "talvez_evite": []
+    },
+    "descartadas": [],
+    "sem_condicao_publicavel": [],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": null,
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 3,
+    "indice_escolhido": 0,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 8,
+        "n_flags": 0,
+        "flags": [],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 8,
+        "n_flags": 1,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 8,
+        "n_flags": 1,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 12105,
+      "completion_tokens": 937,
+      "cache_hit_tokens": 11464,
+      "cache_miss_tokens": 641
+    },
+    "latencia_s": 12.39,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

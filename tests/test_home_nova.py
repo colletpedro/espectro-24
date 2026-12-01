@@ -395,8 +395,10 @@ def test_recem_chegados_reais_e_link_para_filmes_filtrado():
     # [2026-11-30] + full-metal-jacket, american-sniper, the-simpsons-movie e eyes-wide-shut (C22): a leva de
     # 30/11 passa a ter 7 filmes e, com boogie-nights (26/11), chega ao PISO_RECEM de 8: a leva de 08/11 deixa de
     # completar a lista -> 8, de 26/11 a 30/11
-    assert out["r"]["total"] == 8 and len(out["r"]["filmes"]) == 8
-    assert (out["r"]["desde"], out["r"]["ate"]) == ("2026-11-26", "2026-11-30")
+    # [2026-12-01] + 6 do lote 1 do C22 (blackkklansman, detachment, for-a-few-dollars-more, ford-v-ferrari,
+    # aladdin-2019, green-book): 6 de 01/12 + 7 de 30/11 = 13 >= PISO_RECEM, e a leva de 26/11 sai
+    assert out["r"]["total"] == 13 and len(out["r"]["filmes"]) == 13
+    assert (out["r"]["desde"], out["r"]["ate"]) == ("2026-11-30", "2026-12-01")
     assert len(out["hoje"]["filmes"]) == 3
     assert {f["slug"] for f in out["hoje"]["filmes"]} <= {f["slug"] for f in out["r"]["filmes"]}
     fonte = (JS / "inicio.js").read_text(encoding="utf-8")

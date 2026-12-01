@@ -325,6 +325,55 @@ window.ESPECTRO_INDICE = {
    "titulo_difere_do_logo": true
   },
   {
+   "slug": "aladdin-2019",
+   "titulo": "Aladdin",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Aladdin",
+   "chave_slug": "aladdin",
+   "ano": 2019,
+   "diretor": "Guy Ritchie",
+   "generos": [
+    "Aventura",
+    "Fantasia",
+    "Romance",
+    "Família"
+   ],
+   "imagens": {
+    "backdrop_path": "/rVqY0Bo4Npf6EIONUROxjYAJfmD.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/AcMzcoIlcrKbepvxRXsLv0Ju8oI.jpg",
+    "/yJyZRrXaYUjhOrJGga8awbw4Rud.jpg",
+    "/hM4aYTG6BRNmvVjidcMXOR9e4wU.jpg",
+    "/k40PQsaXYDXY2czuLXzCvL5BVpo.jpg",
+    "/6tHdMaW2YN6WKNNVWMNCQTiJQXI.jpg",
+    "/cLGfqAaMsXOD851zqP7hLAidH1r.jpg",
+    "/kfvtx9E67xYziapfxAryHwZnQis.jpg",
+    "/sQXoyCMxovJFB9QJaGM4MqW3GRj.jpg",
+    "/33zQdAWJdCwYX3wK3YhzKlo9zAa.jpg",
+    "/ifyAS8GFDu8kCJB5aq7gthzqElV.jpg",
+    "/qk55ZCn9eSaMjBQfYlX42QMiKfl.jpg",
+    "/uKiY16Qq3bk7DqT20l8BzQc3gXW.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 18,
+    "medianas": 34,
+    "positivas": 48
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "som_trilha",
+   "estreia": "2019-05-22",
+   "entrada": "2026-12-01",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
    "slug": "alien",
    "titulo": "Alien: O Oitavo Passageiro",
    "titulo_nativo": null,
@@ -614,7 +663,7 @@ window.ESPECTRO_INDICE = {
    },
    "contraste": "valorativo",
    "eixos_acima": [],
-   "assunto_comum": "atuacao",
+   "assunto_comum": "ritmo",
    "estreia": "1959-07-01",
    "entrada": "2026-09-17",
    "paises": [
@@ -794,6 +843,54 @@ window.ESPECTRO_INDICE = {
    "titulo_difere_do_logo": true
   },
   {
+   "slug": "blackkklansman",
+   "titulo": "Infiltrado Na Klan",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "BlacKkKlansman",
+   "chave_slug": "blackkklansman",
+   "ano": 2018,
+   "diretor": "Spike Lee",
+   "generos": [
+    "Crime",
+    "Drama",
+    "História"
+   ],
+   "imagens": {
+    "backdrop_path": "/ot3eZ9XfOF42a3zFWluMPWkfCHB.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/ot3eZ9XfOF42a3zFWluMPWkfCHB.jpg",
+    "/gMVdhfQ7q9DFHhDkehrququjGPd.jpg",
+    "/b8rfkesbUGnXmtXvmBK8YAsw7jT.jpg",
+    "/9Uh5xR04t66XFiFag1BKVyPyHqz.jpg",
+    "/s2B9HdnaaRq4L0WyaMbycnMESvv.jpg",
+    "/30jr7u2yVBRM44CnawaUiSxmC0A.jpg",
+    "/wV71e4uzlNsmkef3gsP4eJjQGt5.jpg",
+    "/78Sz6e9Y5w5cw10A5e1csU5BUUB.jpg",
+    "/fQYiFaL5pq32ujnjbf67RCKICBm.jpg",
+    "/hw9i42xtjtPfstNieBZYjVcQlzy.jpg",
+    "/pIo01slH7g6PtjMooCTQkyFfWwP.jpg",
+    "/siPzpG2tDf6WoYC4aESCY3cU54Z.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 2,
+    "medianas": 14,
+    "positivas": 84
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "critica_social",
+   "estreia": "2018-08-09",
+   "entrada": "2026-12-01",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
    "slug": "bones-and-all",
    "titulo": "Até os Ossos",
    "titulo_nativo": null,
@@ -885,7 +982,7 @@ window.ESPECTRO_INDICE = {
    },
    "contraste": "valorativo",
    "eixos_acima": [],
-   "assunto_comum": "atuacao",
+   "assunto_comum": "expectativa",
    "estreia": "1997-10-07",
    "entrada": "2026-11-26",
    "paises": [
@@ -1433,6 +1530,52 @@ window.ESPECTRO_INDICE = {
    "titulo_difere_do_logo": true
   },
   {
+   "slug": "detachment",
+   "titulo": "O Substituto",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Detachment",
+   "chave_slug": "detachment",
+   "ano": 2011,
+   "diretor": "Tony Kaye",
+   "generos": [
+    "Drama"
+   ],
+   "imagens": {
+    "backdrop_path": "/iJwtR94Yq9U83ET0TzirsGWTewH.jpg",
+    "backdrop_largura": 1280,
+    "backdrop_altura": 720
+   },
+   "stills": [
+    "/iJwtR94Yq9U83ET0TzirsGWTewH.jpg",
+    "/aU6Mj8yFZhOnTpXjobqcwrB4KPP.jpg",
+    "/frYaBZwQlmYNrulugOmtOEh9d6H.jpg",
+    "/4ofYuHHjAnzw3gsOZc0ubuFDqxt.jpg",
+    "/y0lGNfz4oe5PAz9ukDvjbSdhSnp.jpg",
+    "/2IWinS1nZAvmT8GaQLjaYIOUJ84.jpg",
+    "/cKeDF0RWDBZTep1L7LsDhnFE3q9.jpg",
+    "/dEDqbDrHhZWZntr3swfcj1QboFs.jpg",
+    "/ekQcug9XrH4MQKi3lppwlN2ktUD.jpg",
+    "/ium7wws2rr5cQzpdra5O5x2LGh.jpg",
+    "/pUFwDfbDrDZiroIzKk1Ly8avFix.jpg",
+    "/x9DzX0pSTTGglochzuw22Yu6JyK.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 4,
+    "medianas": 14,
+    "positivas": 82
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "tom_atmosfera",
+   "estreia": "2011-04-24",
+   "entrada": "2026-12-01",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
    "slug": "district-9",
    "titulo": "Distrito 9",
    "titulo_nativo": null,
@@ -1523,7 +1666,7 @@ window.ESPECTRO_INDICE = {
    },
    "contraste": "valorativo",
    "eixos_acima": [],
-   "assunto_comum": "atuacao",
+   "assunto_comum": "comparacoes",
    "estreia": "2012-12-25",
    "entrada": "2026-09-17",
    "paises": [
@@ -2004,6 +2147,54 @@ window.ESPECTRO_INDICE = {
    "titulo_difere_do_logo": false
   },
   {
+   "slug": "for-a-few-dollars-more",
+   "titulo": "Por uns Dólares a Mais",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "For a Few Dollars More",
+   "chave_slug": "for a few dollars more",
+   "ano": 1965,
+   "diretor": "Sergio Leone",
+   "generos": [
+    "Faroeste"
+   ],
+   "imagens": {
+    "backdrop_path": "/hs6OPto38fF589ScpGhl7uSU4MI.jpg",
+    "backdrop_largura": 1920,
+    "backdrop_altura": 1080
+   },
+   "stills": [
+    "/zchwq3VKF6HeKRoVpYSEJI82mPN.jpg",
+    "/x0bQvdpr88xVhMrVM93tEIKSM2q.jpg",
+    "/b9qR4RWhbioZcQCXKSWbyK8gTE2.jpg",
+    "/viAEGTVmmJvcAr1vs6UW4Ve7dp7.jpg",
+    "/3ivYlMYaubMdzxaZ4HtZOZBVyG1.jpg",
+    "/7gytxr9KPP7kzGpvrvUKCMOy7yT.jpg",
+    "/9rtyQ2GIFFjCb1bkBfJzVvGK39I.jpg",
+    "/cABtnTwaij67EYiUcXr5WW0LEW9.jpg",
+    "/eoqDOICeUyyZsX7u8msZAMWu0H8.jpg",
+    "/j63XX5rMGHMh7E3CJrZOmzqgH97.jpg",
+    "/pDOcZ2mW5SLajvzF1Wmh9OgtofE.jpg",
+    "/thbO0j7bJE2OASI6KPuTdwp1Qgv.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 1,
+    "medianas": 7,
+    "positivas": 92
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "comparacoes",
+   "estreia": "1965-12-18",
+   "entrada": "2026-12-01",
+   "paises": [
+    "DE",
+    "IT",
+    "ES"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
    "slug": "force-majeure-2014",
    "titulo": "Força Maior",
    "titulo_nativo": null,
@@ -2058,6 +2249,63 @@ window.ESPECTRO_INDICE = {
     "titulo": "Force Majeure"
    },
    "titulo_difere_do_logo": true
+  },
+  {
+   "slug": "ford-v-ferrari",
+   "titulo": "Ford vs Ferrari",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Ford v Ferrari",
+   "chave_slug": "ford v ferrari",
+   "ano": 2019,
+   "diretor": "James Mangold",
+   "generos": [
+    "Drama",
+    "História",
+    "Ação"
+   ],
+   "imagens": {
+    "backdrop_path": "/2vq5GTJOahE03mNYZGxIynlHcWr.jpg",
+    "backdrop_largura": 3000,
+    "backdrop_altura": 1688
+   },
+   "stills": [
+    "/2vq5GTJOahE03mNYZGxIynlHcWr.jpg",
+    "/n3UanIvmnBlH531pykuzNs4LbH6.jpg",
+    "/kPqfO4pkGPlCJRMcTCx0XD29m6R.jpg",
+    "/cJrmrt91er9YRbZONwiweV5TYBc.jpg",
+    "/gX3w0Nniv2XNYZepdKMx4fBvouK.jpg",
+    "/cjt0UI5A7j9sX2ucbH1HoobHBWU.jpg",
+    "/3JTiqqbVerVyKEx6zY5RYO7LgVi.jpg",
+    "/eZAG6E3Nks84QJPUxT0eiA8fHmg.jpg",
+    "/h3CsnArUITcyUwzZQbPZFqbfDiv.jpg",
+    "/l0hDxEqTwETp4V32IRnRSrhg26p.jpg",
+    "/oXMbOnQ5ZdEaLZo6FszEgP1v9k6.jpg",
+    "/qxkQRoRfsekcP9fFnRbnRVzlNJS.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 2,
+    "medianas": 11,
+    "positivas": 87
+   },
+   "contraste": "tematico",
+   "eixos_acima": [
+    {
+     "eixo": "atuacao",
+     "lift_pp": 30.0
+    },
+    {
+     "eixo": "direcao_imagem",
+     "lift_pp": 25.0
+    }
+   ],
+   "assunto_comum": "atuacao",
+   "estreia": "2019-11-13",
+   "entrada": "2026-12-01",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
   },
   {
    "slug": "friday-the-13th-2009",
@@ -2321,6 +2569,54 @@ window.ESPECTRO_INDICE = {
     "classe": "claro",
     "titulo": "Os Bons Companheiros"
    },
+   "titulo_difere_do_logo": false
+  },
+  {
+   "slug": "green-book",
+   "titulo": "Green Book: O Guia",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Green Book",
+   "chave_slug": "green book",
+   "ano": 2018,
+   "diretor": "Peter Farrelly",
+   "generos": [
+    "Drama",
+    "Comédia",
+    "História"
+   ],
+   "imagens": {
+    "backdrop_path": "/5En0fmDagt3Pk8d7P3uTwfeQceg.jpg",
+    "backdrop_largura": 1920,
+    "backdrop_altura": 1080
+   },
+   "stills": [
+    "/3NBuTZvjWDmuISyUdRnVlDYJnLv.jpg",
+    "/2Xe9lISpwXKhvKiHttbFfVRERQX.jpg",
+    "/Arxw3x7Y1jmkYryy0CodKce0Cms.jpg",
+    "/maieKYuxiINbah1dnVhp7Qdk7k5.jpg",
+    "/yJCOTcyVyO6J5OJhaSH9gmUqVlh.jpg",
+    "/bGGlPVyAaS8ua0H7wGQKgWbf4f7.jpg",
+    "/5uupyAix9HY9ZnP6bilifjlcizO.jpg",
+    "/8cWYzyizHwcAAJkSXRxKyb7PNnp.jpg",
+    "/jfnXCmMRCDVPihi98KgCiLUWHPE.jpg",
+    "/kswPNmMnxBH9JzYqP6gSPq6s3mE.jpg",
+    "/jIvpDFmc9fNEoOHpBYQluxb5yNp.jpg",
+    "/vMbFlVopC5geNbfDJMrnAkuVYUp.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 5,
+    "medianas": 15,
+    "positivas": 81
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "critica_social",
+   "estreia": "2018-11-16",
+   "entrada": "2026-12-01",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
    "titulo_difere_do_logo": false
   },
   {
@@ -3361,7 +3657,7 @@ window.ESPECTRO_INDICE = {
      "lift_pp": 30.0
     }
    ],
-   "assunto_comum": "atuacao",
+   "assunto_comum": "ritmo",
    "estreia": "1992-11-18",
    "entrada": "2026-09-17",
    "paises": [
@@ -4947,7 +5243,7 @@ window.ESPECTRO_INDICE = {
      "lift_pp": 27.5
     }
    ],
-   "assunto_comum": "som_trilha",
+   "assunto_comum": "impacto_emocional",
    "estreia": "2020-12-25",
    "entrada": "2026-09-17",
    "paises": [
@@ -6667,7 +6963,7 @@ window.ESPECTRO_INDICE = {
    },
    "contraste": "valorativo",
    "eixos_acima": [],
-   "assunto_comum": "tom_atmosfera",
+   "assunto_comum": "ritmo",
    "estreia": "2016-05-12",
    "entrada": "2026-09-14",
    "paises": [

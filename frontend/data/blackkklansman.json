@@ -1,0 +1,1560 @@
+{
+  "slug": "blackkklansman",
+  "data_coleta": "2026-09-18T07:35:10.209144+00:00",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 1218516,
+  "reviews_url": "https://letterboxd.com/film/blackkklansman/reviews/",
+  "ficha": {
+    "titulo": "Infiltrado Na Klan",
+    "sinopse_oficial": "Em 1978, Ron Stallworth, um policial negro do Colorado, conseguiu se infiltrar na Ku Klux Klan local. Ele se comunicava com os outros membros do grupo através de telefonemas e cartas, quando precisava estar fisicamente presente enviava um outro policial branco no seu lugar. Depois de meses de investigação, Ron se tornou o líder da seita, sendo responsável por sabotar uma série de linchamentos e outros crimes de ódio orquestrados pelos racistas.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Crime",
+      "Drama",
+      "História"
+    ],
+    "duracao_min": 128,
+    "diretor": "Spike Lee",
+    "diretor_transliterado": false,
+    "ano": 2018,
+    "data_estreia": "2018-08-09",
+    "fonte": "tmdb",
+    "tmdb_id": 487558,
+    "tmdb_fetched_at": "2026-11-24T04:50:21+00:00",
+    "poster_path": "/an1uqCR7gF1DWlSaoTKo6KcnIJ5.jpg",
+    "poster_largura": 1000,
+    "poster_altura": 1500,
+    "backdrop_paths": [
+      "/ot3eZ9XfOF42a3zFWluMPWkfCHB.jpg",
+      "/gMVdhfQ7q9DFHhDkehrququjGPd.jpg",
+      "/97RM7O7yWYhdHpfFYAJ3CaXwMTi.jpg",
+      "/b8rfkesbUGnXmtXvmBK8YAsw7jT.jpg",
+      "/9CNQlduTdPxeH7D4LFWMnVvoY2K.jpg",
+      "/9Uh5xR04t66XFiFag1BKVyPyHqz.jpg",
+      "/5omDZBH7CN6aneEx0L2uK4M5qTW.jpg",
+      "/lSmb2O9dp1OagnEmMELa2pqmoeZ.jpg",
+      "/s2B9HdnaaRq4L0WyaMbycnMESvv.jpg",
+      "/lMnoYqPIAVL0YaLP5YjRy7iwaYv.jpg"
+    ],
+    "backdrop_path": "/ot3eZ9XfOF42a3zFWluMPWkfCHB.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160,
+    "poster_sem_texto_path": "/7szsWQWnlYcs4QwOKPwGKg9i0mS.jpg",
+    "poster_sem_texto_largura": 2000,
+    "poster_sem_texto_altura": 3000,
+    "galeria_stills": [
+      {
+        "still_path": "/ot3eZ9XfOF42a3zFWluMPWkfCHB.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/gMVdhfQ7q9DFHhDkehrququjGPd.jpg",
+        "still_largura": 3276,
+        "still_altura": 1843
+      },
+      {
+        "still_path": "/b8rfkesbUGnXmtXvmBK8YAsw7jT.jpg",
+        "still_largura": 3648,
+        "still_altura": 2052
+      },
+      {
+        "still_path": "/9Uh5xR04t66XFiFag1BKVyPyHqz.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/s2B9HdnaaRq4L0WyaMbycnMESvv.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/30jr7u2yVBRM44CnawaUiSxmC0A.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/wV71e4uzlNsmkef3gsP4eJjQGt5.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/78Sz6e9Y5w5cw10A5e1csU5BUUB.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/fQYiFaL5pq32ujnjbf67RCKICBm.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/hw9i42xtjtPfstNieBZYjVcQlzy.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/pIo01slH7g6PtjMooCTQkyFfWwP.jpg",
+        "still_largura": 1280,
+        "still_altura": 720
+      },
+      {
+        "still_path": "/siPzpG2tDf6WoYC4aESCY3cU54Z.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      }
+    ],
+    "ano_fonte": "letterboxd",
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "blackkklansman",
+      "titulo_letterboxd": "BlacKkKlansman",
+      "ano_letterboxd": 2018,
+      "tmdb_id_letterboxd": 487558,
+      "tmdb_id_escolhido": 487558,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "original_title",
+      "titulo_tmdb_correspondente": "BlacKkKlansman",
+      "ano_tmdb": 2018,
+      "ano_divergente": false
+    },
+    "paises": [
+      "US"
+    ],
+    "logo": null,
+    "titulo_difere_do_logo": false
+  },
+  "distribuicao": {
+    "n_notas_total": 1218516,
+    "por_nivel": {
+      "0.5": 1447,
+      "1.0": 3607,
+      "1.5": 3303,
+      "2.0": 17891,
+      "2.5": 26592,
+      "3.0": 140387,
+      "3.5": 228278,
+      "4.0": 474609,
+      "4.5": 160496,
+      "5.0": 161906
+    },
+    "por_bucket": {
+      "negativas": 2,
+      "medianas": 14,
+      "positivas": 84
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "blackkklansman",
+    "coletado_em": "2026-09-18T07:35:10.209144+00:00",
+    "versao_coletor": "1.9.6",
+    "ordenacao_usada": "by/added",
+    "histograma_bruto": {
+      "0.5": 1447,
+      "1.0": 3607,
+      "1.5": 3303,
+      "2.0": 17891,
+      "2.5": 26592,
+      "3.0": 140387,
+      "3.5": 228278,
+      "4.0": 474609,
+      "4.5": 160496,
+      "5.0": 161906
+    },
+    "orcamento_paginas_por_nivel": {
+      "0.5": 2,
+      "1.0": 2,
+      "1.5": 2,
+      "2.0": 10,
+      "2.5": 6,
+      "3.0": 10,
+      "3.5": 4,
+      "4.0": 7,
+      "4.5": 2,
+      "5.0": 3
+    },
+    "paginas_gastas_por_nivel": {
+      "0.5": 2,
+      "1.0": 2,
+      "1.5": 2,
+      "2.0": 10,
+      "2.5": 6,
+      "3.0": 10,
+      "3.5": 4,
+      "4.0": 7,
+      "4.5": 2,
+      "5.0": 3
+    },
+    "paradas_por_limite": [
+      "0.5",
+      "1.0",
+      "1.5",
+      "2.0",
+      "2.5",
+      "3.0",
+      "3.5",
+      "4.0",
+      "4.5",
+      "5.0"
+    ],
+    "contagem_bruta_por_nivel": {
+      "0.5": 24,
+      "1.0": 24,
+      "1.5": 24,
+      "2.0": 120,
+      "2.5": 72,
+      "3.0": 120,
+      "3.5": 48,
+      "4.0": 84,
+      "4.5": 24,
+      "5.0": 36
+    },
+    "contagem_estimada_valida_por_nivel": {
+      "0.5": 9,
+      "1.0": 12,
+      "1.5": 8,
+      "2.0": 50,
+      "2.5": 24,
+      "3.0": 35,
+      "3.5": 13,
+      "4.0": 24,
+      "4.5": 8,
+      "5.0": 13
+    },
+    "motivo_parada_por_nivel": {
+      "0.5": "orcamento_esgotado",
+      "1.0": "orcamento_esgotado",
+      "1.5": "orcamento_esgotado",
+      "2.0": "orcamento_esgotado",
+      "2.5": "orcamento_esgotado",
+      "3.0": "orcamento_esgotado",
+      "3.5": "orcamento_esgotado",
+      "4.0": "orcamento_esgotado",
+      "4.5": "orcamento_esgotado",
+      "5.0": "orcamento_esgotado"
+    },
+    "paginas_base_por_nivel": {
+      "0.5": 2,
+      "1.0": 2,
+      "1.5": 2,
+      "2.0": 10,
+      "2.5": 6,
+      "3.0": 10,
+      "3.5": 4,
+      "4.0": 7,
+      "4.5": 2,
+      "5.0": 3
+    },
+    "paginas_extensao_por_nivel": {
+      "0.5": 0,
+      "1.0": 0,
+      "1.5": 0,
+      "2.0": 0,
+      "2.5": 0,
+      "3.0": 0,
+      "3.5": 0,
+      "4.0": 0,
+      "4.5": 0,
+      "5.0": 0
+    },
+    "extensao_por_bucket": {
+      "negativas": {
+        "paginas_base": 16,
+        "paginas_extensao": 0,
+        "extras_por_nivel": {},
+        "motivo_parada": "meta_atingida",
+        "n_validas_pos_base": 78,
+        "n_validas_pos_extensao": 78,
+        "meta": 50
+      },
+      "medianas": {
+        "paginas_base": 16,
+        "paginas_extensao": 0,
+        "extras_por_nivel": {},
+        "motivo_parada": "meta_atingida",
+        "n_validas_pos_base": 59,
+        "n_validas_pos_extensao": 59,
+        "meta": 50
+      },
+      "positivas": {
+        "paginas_base": 16,
+        "paginas_extensao": 0,
+        "extras_por_nivel": {},
+        "motivo_parada": "meta_atingida",
+        "n_validas_pos_base": 58,
+        "n_validas_pos_extensao": 58,
+        "meta": 50
+      }
+    },
+    "profundidade_sondagem": {
+      "nivel_sondado": 4.0,
+      "profundidade": 256,
+      "exata": false,
+      "requisicoes": 4,
+      "motivo": "teto_plataforma"
+    },
+    "profundidade_estimada_por_nivel": {
+      "0.5": 1,
+      "1.0": 2,
+      "1.5": 2,
+      "2.0": 10,
+      "2.5": 14,
+      "3.0": 76,
+      "3.5": 123,
+      "4.0": 256,
+      "4.5": 87,
+      "5.0": 87
+    },
+    "janela_temporal": {
+      "total": {
+        "n": 576,
+        "min": "2018-06-26",
+        "max": "2026-09-18",
+        "p5": "2026-03-07",
+        "p50": "2026-08-10",
+        "p95": "2026-09-16"
+      },
+      "por_bucket": {
+        "negativas": {
+          "n": 192,
+          "min": "2018-06-26",
+          "max": "2026-09-15",
+          "p5": "2026-03-10",
+          "p50": "2026-06-22",
+          "p95": "2026-09-03"
+        },
+        "medianas": {
+          "n": 192,
+          "min": "2018-09-11",
+          "max": "2026-09-17",
+          "p5": "2026-05-09",
+          "p50": "2026-08-22",
+          "p95": "2026-09-13"
+        },
+        "positivas": {
+          "n": 192,
+          "min": "2018-09-09",
+          "max": "2026-09-18",
+          "p5": "2025-10-30",
+          "p50": "2026-09-14",
+          "p95": "2026-09-17"
+        }
+      }
+    },
+    "dias_por_100_paginas": {
+      "n_paginas": 16,
+      "pagina_min": 1,
+      "pagina_max": 128,
+      "dias": 57,
+      "dias_por_100_paginas": 44.881889763779526,
+      "paginas_para_1_ano": 813
+    },
+    "dias_por_100_paginas_por_nivel": {
+      "0.5": {
+        "n_paginas": 2,
+        "pagina_min": 1,
+        "pagina_max": 2,
+        "dias": 121,
+        "dias_por_100_paginas": 12100.0,
+        "paginas_para_1_ano": 3
+      },
+      "1.0": {
+        "n_paginas": 2,
+        "pagina_min": 1,
+        "pagina_max": 2,
+        "dias": 45,
+        "dias_por_100_paginas": 4500.0,
+        "paginas_para_1_ano": 8
+      },
+      "1.5": {
+        "n_paginas": 2,
+        "pagina_min": 1,
+        "pagina_max": 2,
+        "dias": 55,
+        "dias_por_100_paginas": 5500.0,
+        "paginas_para_1_ano": 7
+      },
+      "2.0": {
+        "n_paginas": 10,
+        "pagina_min": 1,
+        "pagina_max": 10,
+        "dias": 140,
+        "dias_por_100_paginas": 1555.5555555555557,
+        "paginas_para_1_ano": 23
+      },
+      "2.5": {
+        "n_paginas": 6,
+        "pagina_min": 1,
+        "pagina_max": 7,
+        "dias": 59,
+        "dias_por_100_paginas": 983.3333333333334,
+        "paginas_para_1_ano": 37
+      },
+      "3.0": {
+        "n_paginas": 10,
+        "pagina_min": 1,
+        "pagina_max": 38,
+        "dias": 87,
+        "dias_por_100_paginas": 235.13513513513513,
+        "paginas_para_1_ano": 155
+      },
+      "3.5": {
+        "n_paginas": 4,
+        "pagina_min": 1,
+        "pagina_max": 31,
+        "dias": 42,
+        "dias_por_100_paginas": 140.0,
+        "paginas_para_1_ano": 261
+      },
+      "4.0": {
+        "n_paginas": 7,
+        "pagina_min": 1,
+        "pagina_max": 128,
+        "dias": 64,
+        "dias_por_100_paginas": 50.39370078740158,
+        "paginas_para_1_ano": 724
+      },
+      "4.5": {
+        "n_paginas": 2,
+        "pagina_min": 1,
+        "pagina_max": 2,
+        "dias": 2,
+        "dias_por_100_paginas": 200.0,
+        "paginas_para_1_ano": 182
+      },
+      "5.0": {
+        "n_paginas": 3,
+        "pagina_min": 1,
+        "pagina_max": 22,
+        "dias": 28,
+        "dias_por_100_paginas": 133.33333333333334,
+        "paginas_para_1_ano": 274
+      }
+    },
+    "ano_lancamento": 2018,
+    "ano_fonte": "letterboxd",
+    "identidade_letterboxd": {
+      "slug": "blackkklansman",
+      "titulo": "BlacKkKlansman",
+      "ano": 2018,
+      "tmdb_id_letterboxd": 487558,
+      "fonte": "pagina_letterboxd"
+    }
+  },
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "0.5": 2,
+        "1.0": 6,
+        "1.5": 5,
+        "2.0": 27
+      },
+      "composicao_atingida": {
+        "0.5": 2,
+        "1.0": 6,
+        "1.5": 5,
+        "2.0": 27
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 0,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 10,
+        "p5": 1,
+        "p50": 2,
+        "p95": 10,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2018-06-26",
+        "max": "2026-09-15",
+        "p5": "2026-04-11",
+        "p50": "2026-07-09",
+        "p95": "2026-09-13"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 2,
+          "n_alvo": 2,
+          "n_brutas": 24,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 14,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 1,
+          "motivos_descarte": {
+            "truncada_sem_texto": 1,
+            "spoiler": 1,
+            "abaixo_min_chars": 14,
+            "excedente_cota": 6,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 6,
+          "n_alvo": 6,
+          "n_brutas": 24,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 11,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 11,
+            "excedente_cota": 6,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 5,
+          "n_alvo": 5,
+          "n_brutas": 24,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 15,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 15,
+            "excedente_cota": 3,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 27,
+          "n_alvo": 27,
+          "n_brutas": 120,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 7,
+          "n_descartadas_curtas": 63,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 7,
+            "abaixo_min_chars": 63,
+            "excedente_cota": 23,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Ritmo e duração excessiva",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews reclamam que o filme é lento e longo demais, com cenas que parecem se estender por horas, mesmo que a duração oficial seja de duas horas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias reviews reclamam que o filme é lento e longo demais, com cenas que parecem se estender por horas, mesmo que a duração oficial seja de duas horas."
+        },
+        {
+          "tema": "Mensagem confusa e falta de nuance",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Espectadores acham que o filme se perde em sua mensagem, alternando entre comédia e drama sem conseguir manter um tom consistente, e que a crítica ao racismo é superficial e não aborda a complexidade do problema.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitos espectadores acham que o filme se perde em sua mensagem, alternando entre comédia e drama sem conseguir manter um tom consistente, e que a crítica ao racismo é superficial e não aborda a complexidade do problema."
+        },
+        {
+          "tema": "Falta de profundidade na crítica ao racismo e à polícia",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As reviews negativas criticam o filme por não explorar adequadamente a relação entre a polícia e o racismo, reduzindo a questão a um conflito de indivíduos em vez de abordar o sistema estrutural de opressão.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Roteiro fraco e confusão narrativa",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Espectadores comentam que o roteiro é confuso, com diálogos que não contribuem para a história e uma trama que parece deslocada, deixando a narrativa sem direção clara.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitos comentam que o roteiro é confuso, com diálogos que não contribuem para a história e uma trama que parece deslocada, deixando a narrativa sem direção clara."
+        },
+        {
+          "tema": "Uso inadequado de humor e comédia",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews afirmam que o filme tenta ser humorístico, mas o humor é artificial e não enriquece a crítica, tornando a experiência desconfortável.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews afirmam que o filme tenta ser humorístico, mas o humor é artificial e não enriquece a crítica, tornando a experiência desconfortável."
+        },
+        {
+          "tema": "Falta de originalidade e comparações desfavoráveis",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews comparam o filme a outras obras de Tarantino ou comédias, criticando a falta de originalidade e a execução menos eficaz do que filmes similares.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Certas reviews comparam o filme a outras obras de Tarantino ou comédias, criticando a falta de originalidade e a execução menos eficaz do que filmes similares."
+        }
+      ],
+      "observacao_geral": "As reviews negativas apontam para uma experiência desapontadora, marcada por ritmo lento, mensagem confusa e falta de profundidade na crítica ao racismo e à polícia. Este grupo destaca que o filme não entrega no potencial esperado e que sua abordagem é superficial e inadequada para o tema abordado.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 2
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "2.5": 6,
+        "3.0": 34
+      },
+      "composicao_atingida": {
+        "2.5": 6,
+        "3.0": 34
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 0,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 38,
+        "p5": 2,
+        "p50": 6,
+        "p95": 19,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2018-11-24",
+        "max": "2026-09-14",
+        "p5": "2026-05-10",
+        "p50": "2026-08-29",
+        "p95": "2026-09-12"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 6,
+          "n_alvo": 6,
+          "n_brutas": 72,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 44,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 2,
+          "motivos_descarte": {
+            "truncada_sem_texto": 2,
+            "spoiler": 2,
+            "abaixo_min_chars": 44,
+            "excedente_cota": 18,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 34,
+          "n_alvo": 34,
+          "n_brutas": 120,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 4,
+          "n_descartadas_curtas": 80,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 1,
+          "motivos_descarte": {
+            "truncada_sem_texto": 1,
+            "spoiler": 4,
+            "abaixo_min_chars": 80,
+            "excedente_cota": 1,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Ritmo e duração",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews medianas apontam que o filme tem problemas de ritmo, com trechos que parecem arrastados ou quebram a tensão, tornando a experiência menos envolvente.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias reviews medianas apontam que o filme tem problemas de ritmo, com trechos que parecem arrastados ou quebram a tensão, tornando a experiência menos envolvente."
+        },
+        {
+          "tema": "Atuações e elenco",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As reviews medianas elogiam a atuação de Adam Driver, mas criticam a falta de profundidade do personagem de John David Washington e a ausência de química entre ele e Laura Harrier.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Roteiro e paralelismos",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews medianas consideram que o roteiro tenta equilibrar o racismo da polícia e o movimento negro de forma pouco convincente, com paralelismos que soam superficiais ou forçados.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews medianas consideram que o roteiro tenta equilibrar o racismo da polícia e o movimento negro de forma pouco convincente, com paralelismos que soam superficiais ou forçados."
+        },
+        {
+          "tema": "Mensagem e crítica ao racismo",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As reviews medianas reconhecem a força da mensagem contra o racismo, mas apontam que a abordagem pode soar simplista ou falta de sutileza em sua entrega.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Final e conclusão",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews medianas criticam o desfecho do filme, achando-o abrupto ou pouco satisfatório, e questionam a coerência da resolução apresentada.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitas reviews medianas criticam o desfecho do filme, achando-o abrupto ou pouco satisfatório, e questionam a coerência da resolução apresentada."
+        },
+        {
+          "tema": "Humor e desconforto",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews medianas mencionam que o humor do filme, embora divertido, pode gerar desconforto, especialmente quando aborda assuntos sensíveis como o racismo.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews medianas mencionam que o humor do filme, embora divertido, pode gerar desconforto, especialmente quando aborda assuntos sensíveis como o racismo."
+        }
+      ],
+      "observacao_geral": "As reviews medianas destacam um grupo de espectadores que reconhecem a importância do tema e a mensagem do filme, mas criticam aspectos como ritmo, desenvolvimento de personagens e final, considerando a obra boa, porém não excepcional.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 14
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "3.5": 9,
+        "4.0": 19,
+        "4.5": 6,
+        "5.0": 6
+      },
+      "composicao_atingida": {
+        "3.5": 9,
+        "4.0": 19,
+        "4.5": 6,
+        "5.0": 6
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 0,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 128,
+        "p5": 1,
+        "p50": 3,
+        "p95": 128,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2024-12-07",
+        "max": "2026-09-17",
+        "p5": "2026-07-14",
+        "p50": "2026-09-14",
+        "p95": "2026-09-17"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 9,
+          "n_alvo": 9,
+          "n_brutas": 48,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 35,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 35,
+            "excedente_cota": 4,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 19,
+          "n_alvo": 19,
+          "n_brutas": 84,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 3,
+          "n_descartadas_curtas": 56,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 1,
+          "motivos_descarte": {
+            "truncada_sem_texto": 1,
+            "spoiler": 3,
+            "abaixo_min_chars": 56,
+            "excedente_cota": 5,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 6,
+          "n_alvo": 6,
+          "n_brutas": 24,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 15,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 15,
+            "excedente_cota": 2,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 6,
+          "n_alvo": 6,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 22,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 22,
+            "excedente_cota": 7,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Racismo e crítica social",
+          "mencoes_aproximadas": 32,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As reviews positivas destacam o filme como uma denúncia incisiva do racismo nos Estados Unidos, abordando a história real de infiltração da KKK e mostrando como os preconceitos ainda persistem na sociedade atual.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Humor e sátira",
+          "mencoes_aproximadas": 15,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Críticas elogiam a habilidade de Spike Lee em misturar humor e crítica social, caricaturando membros da KKK de forma engraçada e ao mesmo tempo ridicularizando suas crenças racistas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias críticas elogiam a habilidade de Spike Lee em misturar humor e crítica social, caricaturando membros da KKK de forma engraçada e ao mesmo tempo ridicularizando suas crenças racistas."
+        },
+        {
+          "tema": "Atuações e elenco",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A atuação de John David Washington, Adam Driver e Laura Harrier é citada como um dos pontos altos do filme, com destaque para a química entre os protagonistas e a credibilidade que as performances conferem à trama.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A atuação de John David Washington, Adam Driver e Laura Harrier é frequentemente citada como um dos pontos altos do filme, com destaque para a química entre os protagonistas e a credibilidade que as performances conferem à trama."
+        },
+        {
+          "tema": "Fotografia e direção",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A direção de Spike Lee é elogiada por sua visão visual marcante e a composição cinematográfica, com elogios à fotografia, à cor e à música que contribuem para a atmosfera do longa.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Relevância política e atualidade",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews positivas apontam que o filme é extremamente atual, refletindo os desafios políticos e sociais do presente e servindo como um espelho para os problemas raciais que ainda não foram resolvidos.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitas reviews positivas apontam que o filme é extremamente atual, refletindo os desafios políticos e sociais do presente e servindo como um espelho para os problemas raciais que ainda não foram resolvidos."
+        },
+        {
+          "tema": "Final e impacto emocional",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O desfecho do filme é mencionado como um momento poderoso e impactante, que deixa uma impressão duradoura e demonstra que a luta contra o racismo não termina, apenas se transforma.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews positivas destacam o filme como uma obra de grande impacto, que aborda de forma incisiva e humorística o racismo e a política dos EUA, com atuações elogiadas e direção visual marcante.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 84
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 40,
+      "limiar_pp": 22.83
+    },
+    "margem_lift_pp": 22.83,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 13,
+            "de_n": 40,
+            "freq_pct": 32.5,
+            "lift_pp": 17.5,
+            "acima_da_margem": false,
+            "tema": "Ritmo e duração excessiva",
+            "exemplo_parafraseado": "Reviews reclamam que o filme é lento e longo demais, com cenas que parecem se estender por horas, mesmo que a duração oficial seja de duas horas.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 6,
+            "de_n": 40,
+            "freq_pct": 15.0,
+            "lift_pp": -17.5,
+            "acima_da_margem": false,
+            "tema": "Ritmo e duração",
+            "exemplo_parafraseado": "Reviews medianas apontam que o filme tem problemas de ritmo, com trechos que parecem arrastados ou quebram a tensão, tornando a experiência menos envolvente.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 4,
+            "de_n": 40,
+            "freq_pct": 10.0,
+            "lift_pp": -22.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 7,
+            "de_n": 40,
+            "freq_pct": 17.5,
+            "lift_pp": -15.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 13,
+            "de_n": 40,
+            "freq_pct": 32.5,
+            "lift_pp": 5.0,
+            "acima_da_margem": false,
+            "tema": "Atuações e elenco",
+            "exemplo_parafraseado": "As reviews medianas elogiam a atuação de Adam Driver, mas criticam a falta de profundidade do personagem de John David Washington e a ausência de química entre ele e Laura Harrier.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 11,
+            "de_n": 40,
+            "freq_pct": 27.5,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": "Atuações e elenco",
+            "exemplo_parafraseado": "A atuação de John David Washington, Adam Driver e Laura Harrier é citada como um dos pontos altos do filme, com destaque para a química entre os protagonistas e a credibilidade que as performances conferem à trama.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 10,
+            "de_n": 40,
+            "freq_pct": 25.0,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 12,
+            "de_n": 40,
+            "freq_pct": 30.0,
+            "lift_pp": 5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 9,
+            "de_n": 40,
+            "freq_pct": 22.5,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": "Fotografia e direção",
+            "exemplo_parafraseado": "A direção de Spike Lee é elogiada por sua visão visual marcante e a composição cinematográfica, com elogios à fotografia, à cor e à música que contribuem para a atmosfera do longa.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 34,
+            "de_n": 40,
+            "freq_pct": 85.0,
+            "lift_pp": 5.0,
+            "acima_da_margem": false,
+            "tema": "Roteiro fraco e confusão narrativa",
+            "exemplo_parafraseado": "Espectadores comentam que o roteiro é confuso, com diálogos que não contribuem para a história e uma trama que parece deslocada, deixando a narrativa sem direção clara.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 32,
+            "de_n": 40,
+            "freq_pct": 80.0,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": "Roteiro e paralelismos",
+            "exemplo_parafraseado": "Reviews medianas consideram que o roteiro tenta equilibrar o racismo da polícia e o movimento negro de forma pouco convincente, com paralelismos que soam superficiais ou forçados.",
+            "temas_no_mesmo_eixo": [
+              "Final e conclusão"
+            ]
+          },
+          "positivas": {
+            "mencoes": 30,
+            "de_n": 40,
+            "freq_pct": 75.0,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 3,
+            "de_n": 40,
+            "freq_pct": 7.5,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 1,
+            "de_n": 40,
+            "freq_pct": 2.5,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 6,
+            "de_n": 40,
+            "freq_pct": 15.0,
+            "lift_pp": 7.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 11,
+            "de_n": 40,
+            "freq_pct": 27.5,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": "Uso inadequado de humor e comédia",
+            "exemplo_parafraseado": "Reviews afirmam que o filme tenta ser humorístico, mas o humor é artificial e não enriquece a crítica, tornando a experiência desconfortável.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 15,
+            "de_n": 40,
+            "freq_pct": 37.5,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": "Humor e desconforto",
+            "exemplo_parafraseado": "Reviews medianas mencionam que o humor do filme, embora divertido, pode gerar desconforto, especialmente quando aborda assuntos sensíveis como o racismo.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 15,
+            "de_n": 40,
+            "freq_pct": 37.5,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": "Humor e sátira",
+            "exemplo_parafraseado": "Críticas elogiam a habilidade de Spike Lee em misturar humor e crítica social, caricaturando membros da KKK de forma engraçada e ao mesmo tempo ridicularizando suas crenças racistas.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 15,
+            "de_n": 40,
+            "freq_pct": 37.5,
+            "lift_pp": 10.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 10,
+            "de_n": 40,
+            "freq_pct": 25.0,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 11,
+            "de_n": 40,
+            "freq_pct": 27.5,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": "Final e impacto emocional",
+            "exemplo_parafraseado": "O desfecho do filme é mencionado como um momento poderoso e impactante, que deixa uma impressão duradoura e demonstra que a luta contra o racismo não termina, apenas se transforma.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 8,
+            "de_n": 40,
+            "freq_pct": 20.0,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": "Falta de originalidade e comparações desfavoráveis",
+            "exemplo_parafraseado": "Reviews comparam o filme a outras obras de Tarantino ou comédias, criticando a falta de originalidade e a execução menos eficaz do que filmes similares.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 8,
+            "de_n": 40,
+            "freq_pct": 20.0,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 8,
+            "de_n": 40,
+            "freq_pct": 20.0,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 13,
+            "de_n": 40,
+            "freq_pct": 32.5,
+            "lift_pp": 12.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 8,
+            "de_n": 40,
+            "freq_pct": 20.0,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 3,
+            "de_n": 40,
+            "freq_pct": 7.5,
+            "lift_pp": -25.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 32,
+            "de_n": 40,
+            "freq_pct": 80.0,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": "Mensagem confusa e falta de nuance",
+            "exemplo_parafraseado": "Espectadores acham que o filme se perde em sua mensagem, alternando entre comédia e drama sem conseguir manter um tom consistente, e que a crítica ao racismo é superficial e não aborda a complexidade do problema.",
+            "temas_no_mesmo_eixo": [
+              "Falta de profundidade na crítica ao racismo e à polícia"
+            ]
+          },
+          "medianas": {
+            "mencoes": 31,
+            "de_n": 40,
+            "freq_pct": 77.5,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": "Mensagem e crítica ao racismo",
+            "exemplo_parafraseado": "As reviews medianas reconhecem a força da mensagem contra o racismo, mas apontam que a abordagem pode soar simplista ou falta de sutileza em sua entrega.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 33,
+            "de_n": 40,
+            "freq_pct": 82.5,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": "Racismo e crítica social",
+            "exemplo_parafraseado": "As reviews positivas destacam o filme como uma denúncia incisiva do racismo nos Estados Unidos, abordando a história real de infiltração da KKK e mostrando como os preconceitos ainda persistem na sociedade atual.",
+            "temas_no_mesmo_eixo": [
+              "Relevância política e atualidade"
+            ]
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      }
+    ],
+    "contraste": "valorativo",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "resultado/votacao-3/consenso_verificado.jsonl",
+      "classificacao": "existente"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "procura um retrato contundente do racismo nos Estados Unidos e de sua permanência atual",
+        "tema_origem": "POS-A",
+        "bucket_origem": "positivas",
+        "tema_texto": "Racismo e crítica social",
+        "rotulo_forca": "a maioria"
+      },
+      {
+        "texto": "aprecia humor que ridiculariza crenças racistas caricaturando membros da KKK",
+        "tema_origem": "POS-B",
+        "bucket_origem": "positivas",
+        "tema_texto": "Humor e sátira",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "valoriza atuações com química entre os protagonistas que sustenta a credibilidade da trama",
+        "tema_origem": "POS-C",
+        "bucket_origem": "positivas",
+        "tema_texto": "Atuações e elenco",
+        "rotulo_forca": "muitos"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "se incomoda com um filme lento e longo, de cenas que parecem se arrastar",
+        "tema_origem": "NEG-A",
+        "bucket_origem": "negativas",
+        "tema_texto": "Ritmo e duração excessiva",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "espera tom consistente e uma crítica ao racismo com nuance e complexidade",
+        "tema_origem": "NEG-B",
+        "bucket_origem": "negativas",
+        "tema_texto": "Mensagem confusa e falta de nuance",
+        "rotulo_forca": "alguns"
+      },
+      {
+        "texto": "busca uma crítica ao racismo que enfrente o sistema estrutural de opressão policial",
+        "tema_origem": "NEG-C",
+        "bucket_origem": "negativas",
+        "tema_texto": "Falta de profundidade na crítica ao racismo e à polícia",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 84,
+        "peso_texto": "~84% das notas",
+        "nota_de_amostra": null
+      },
+      "talvez_evite": {
+        "peso_pct": 2,
+        "peso_texto": "~2% das notas",
+        "nota_de_amostra": null
+      }
+    },
+    "peso_meio": null,
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [],
+      "talvez_evite": []
+    },
+    "descartadas": [],
+    "sem_condicao_publicavel": [],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": {
+      "n_reprovadas": 1,
+      "n_aplicadas": 1,
+      "n_saltadas_pelo_modelo": 0,
+      "n_descartadas": 0,
+      "n_recusadas_pelo_modelo": 0
+    },
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 4,
+    "indice_escolhido": 0,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 6,
+        "n_flags": 1,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 6,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 6
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 6,
+        "n_flags": 1,
+        "flags": [
+          "comprimento"
+        ],
+        "n_temas_cobertos": 6,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 6
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 6,
+        "n_flags": 1,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 6,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 6
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 15914,
+      "completion_tokens": 811,
+      "cache_hit_tokens": 14603,
+      "cache_miss_tokens": 1311
+    },
+    "latencia_s": 14.06,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

@@ -9,7 +9,6 @@
   "O roteiro parece uma colcha de retalhos, com diálogos fracos e situações forçadas apenas para mover a trama.": "The script feels like a patchwork, with weak dialogue and situations forced only to move the plot along.",
   "Favoritismo e nostalgia forçada": "Favoritism and forced nostalgia",
   "O filme apela descaradamente à nostalgia, relembrando cenas e personagens do passado em vez de criar algo novo.": "The film shamelessly appeals to nostalgia, recalling scenes and characters from the past instead of creating something new.",
-  "Problemas de ritmo e duração": "Pacing and length problems",
   "A duração é excessiva e o ritmo é arrastado, especialmente na primeira metade, tornando a experiência entediante.": "The length is excessive and the pace is slow, especially in the first half, making the experience boring.",
   "Desenvolvimento de personagens decepcionante": "Disappointing character development",
   "Personagens como Thor e Hulk são reduzidos a piadas, e suas jornadas emocionais são tratadas de forma superficial.": "Characters such as Thor and Hulk are reduced to jokes, and their emotional journeys are treated superficially.",
@@ -51,5 +50,7 @@
   "Numa fração mínima das notas (~14%), para quem se situa nessa faixa intermediária, muitos apontam inconsistências e fragilidades na lógica da viagem no tempo. Nesse mesmo grupo, boa parte avalia o desfecho como marcante, porém com um ritmo arrastado, e vários consideram que o excesso de fã-serviço e apelo à nostalgia prejudica a coesão da história.": "In a minimal fraction of ratings (~14%), for those in this intermediate range, many point to inconsistencies and weaknesses in the logic of time travel. In that same group, a good portion judges the ending striking but with a drawn-out pace, and several consider that the excess of fan service and nostalgia appeal hurts the story's cohesion.",
   "Por fim, numa fração ainda menor das notas (~4%), na perspectiva desse segmento, um número considerável critica o roteiro por considerá-lo preguiçoso e incoerente, muitos apontam favoritismo e nostalgia forçada, e uma parcela expressiva ressalta problemas no ritmo e na duração excessiva da obra.": "Finally, in an even smaller fraction of ratings (~4%), from the perspective of this segment, a considerable number criticize the script, considering it lazy and incoherent, many point to favoritism and forced nostalgia, and a significant share highlights problems with pacing and the work's excessive length."
  },
- "_orfaos": {}
+ "_orfaos": {
+  "Problemas de ritmo e duração": "Pacing and length problems"
+ }
 }

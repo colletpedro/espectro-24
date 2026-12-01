@@ -214,6 +214,47 @@
    "titulo_difere_do_logo": false,
    "tmdb_id": 965150
   },
+  "aladdin-2019": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 1270,
+    "file_path": "/1zxVrk9T2TZhWUfy8n00lOc2htB.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 2084,
+    "medida_w500": {
+     "altura_medida": 305,
+     "contraste_wcag": 9.262,
+     "croma_medio": 0.6019,
+     "fracao_escura": 0.0343,
+     "fracao_opaca": 0.2014,
+     "largura_medida": 500,
+     "luminancia_media": 0.6507,
+     "luminancia_relativa_media": 0.465,
+     "pixels_opacos": 30719,
+     "saturacao_media": 0.7575,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Aladdin",
+    "vote_average": 3.334,
+    "vote_count": 1
+   },
+   "logos_disponiveis": {
+    "en": 5,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 5,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 420817
+  },
   "alien": {
    "classe": "claro",
    "classe_medida": "claro",
@@ -582,6 +623,47 @@
    "reutiliza_logo_pt": true,
    "titulo_difere_do_logo": false,
    "tmdb_id": 346698
+  },
+  "blackkklansman": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 414,
+    "file_path": "/6FOYHEApRUw2JBgEkjnyfs3br7Z.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 4320,
+    "medida_w500": {
+     "altura_medida": 48,
+     "contraste_wcag": 9.949,
+     "croma_medio": 0.0,
+     "fracao_escura": 0.434,
+     "fracao_opaca": 0.8618,
+     "largura_medida": 500,
+     "luminancia_media": 0.5319,
+     "luminancia_relativa_media": 0.5032,
+     "pixels_opacos": 20684,
+     "saturacao_media": 0.0,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "BlacKkKlansman",
+    "vote_average": 0.0,
+    "vote_count": 0
+   },
+   "logos_disponiveis": {
+    "en": 3,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 3,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 487558
   },
   "bones-and-all": {
    "classe": "claro",
@@ -1075,6 +1157,47 @@
    "titulo_difere_do_logo": false,
    "tmdb_id": 36095
   },
+  "detachment": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 146,
+    "file_path": "/lqYVxpPmDOaaamEY2Zb27ri3L13.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 780,
+    "medida_w500": {
+     "altura_medida": 94,
+     "contraste_wcag": 10.06,
+     "croma_medio": 0.0,
+     "fracao_escura": 0.0381,
+     "fracao_opaca": 0.0999,
+     "largura_medida": 500,
+     "luminancia_media": 0.6997,
+     "luminancia_relativa_media": 0.5094,
+     "pixels_opacos": 4697,
+     "saturacao_media": 0.0,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Detachment",
+    "vote_average": 3.334,
+    "vote_count": 1
+   },
+   "logos_disponiveis": {
+    "en": 2,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 2,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 74308
+  },
   "district-9": {
    "classe": "claro",
    "classe_medida": "claro",
@@ -1526,6 +1649,47 @@
    "titulo_difere_do_logo": false,
    "tmdb_id": 550
   },
+  "for-a-few-dollars-more": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 2550,
+    "file_path": "/a6bvqMJrjJEx2GtK4bdVxJ78WpV.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 3835,
+    "medida_w500": {
+     "altura_medida": 332,
+     "contraste_wcag": 5.383,
+     "croma_medio": 0.8239,
+     "fracao_escura": 0.5898,
+     "fracao_opaca": 0.2922,
+     "largura_medida": 500,
+     "luminancia_media": 0.3454,
+     "luminancia_relativa_media": 0.2493,
+     "pixels_opacos": 48511,
+     "saturacao_media": 0.923,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "For a Few Dollars More",
+    "vote_average": 3.334,
+    "vote_count": 1
+   },
+   "logos_disponiveis": {
+    "en": 3,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 3,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 938
+  },
   "force-majeure-2014": {
    "classe": "claro",
    "classe_medida": "claro",
@@ -1566,6 +1730,47 @@
    "reutiliza_logo_pt": true,
    "titulo_difere_do_logo": false,
    "tmdb_id": 265189
+  },
+  "ford-v-ferrari": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 282,
+    "file_path": "/A543rS7tZb5V1RpVHhL62uTKZw7.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 1600,
+    "medida_w500": {
+     "altura_medida": 88,
+     "contraste_wcag": 5.543,
+     "croma_medio": 0.5184,
+     "fracao_escura": 0.0,
+     "fracao_opaca": 0.6886,
+     "largura_medida": 500,
+     "luminancia_media": 0.475,
+     "luminancia_relativa_media": 0.2582,
+     "pixels_opacos": 30298,
+     "saturacao_media": 0.6453,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Ford v Ferrari",
+    "vote_average": 3.334,
+    "vote_count": 1
+   },
+   "logos_disponiveis": {
+    "en": 5,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 5,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 359724
   },
   "friday-the-13th-2009": {
    "classe": "claro",
@@ -1771,6 +1976,47 @@
    "reutiliza_logo_pt": false,
    "titulo_difere_do_logo": false,
    "tmdb_id": 769
+  },
+  "green-book": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 291,
+    "file_path": "/teZDEtsuxhmeyuEyv6Ww5TrdHJi.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 2214,
+    "medida_w500": {
+     "altura_medida": 66,
+     "contraste_wcag": 3.953,
+     "croma_medio": 0.5921,
+     "fracao_escura": 0.0,
+     "fracao_opaca": 0.2726,
+     "largura_medida": 500,
+     "luminancia_media": 0.3961,
+     "luminancia_relativa_media": 0.1698,
+     "pixels_opacos": 8995,
+     "saturacao_media": 0.9815,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Green Book",
+    "vote_average": 3.334,
+    "vote_count": 2
+   },
+   "logos_disponiveis": {
+    "en": 3,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 3,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 490132
   },
   "guillermo-del-toros-pinocchio": {
    "classe": "claro",

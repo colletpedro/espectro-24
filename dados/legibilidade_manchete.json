@@ -5595,10 +5595,262 @@
         "1920": 14.279
       },
       "caixas_metodo": "limite conservador: imagem inteira; garantia adicional contra branco puro para qualquer caixa"
+    },
+    "blackkklansman": {
+      "backdrop_path": "/ot3eZ9XfOF42a3zFWluMPWkfCHB.jpg",
+      "caixas": {
+        "700": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1024": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1440": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1920": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "luminancia_sem_veu": {
+        "700": 0.1739,
+        "1024": 0.1739,
+        "1440": 0.1739,
+        "1920": 0.1739
+      },
+      "contraste_com_veu": {
+        "700": 11.8,
+        "1024": 11.8,
+        "1440": 11.8,
+        "1920": 11.8
+      },
+      "caixas_metodo": "limite conservador: imagem inteira; garantia adicional contra branco puro para qualquer caixa"
+    },
+    "detachment": {
+      "backdrop_path": "/iJwtR94Yq9U83ET0TzirsGWTewH.jpg",
+      "caixas": {
+        "700": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1024": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1440": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1920": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "luminancia_sem_veu": {
+        "700": 0.1227,
+        "1024": 0.1227,
+        "1440": 0.1227,
+        "1920": 0.1227
+      },
+      "contraste_com_veu": {
+        "700": 12.836,
+        "1024": 12.836,
+        "1440": 12.836,
+        "1920": 12.836
+      },
+      "caixas_metodo": "limite conservador: imagem inteira; garantia adicional contra branco puro para qualquer caixa"
+    },
+    "for-a-few-dollars-more": {
+      "backdrop_path": "/hs6OPto38fF589ScpGhl7uSU4MI.jpg",
+      "caixas": {
+        "700": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1024": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1440": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1920": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "luminancia_sem_veu": {
+        "700": 0.4139,
+        "1024": 0.4139,
+        "1440": 0.4139,
+        "1920": 0.4139
+      },
+      "contraste_com_veu": {
+        "700": 8.105,
+        "1024": 8.105,
+        "1440": 8.105,
+        "1920": 8.105
+      },
+      "caixas_metodo": "limite conservador: imagem inteira; garantia adicional contra branco puro para qualquer caixa"
+    },
+    "ford-v-ferrari": {
+      "backdrop_path": "/2vq5GTJOahE03mNYZGxIynlHcWr.jpg",
+      "caixas": {
+        "700": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1024": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1440": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1920": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "luminancia_sem_veu": {
+        "700": 0.4167,
+        "1024": 0.4167,
+        "1440": 0.4167,
+        "1920": 0.4167
+      },
+      "contraste_com_veu": {
+        "700": 8.047,
+        "1024": 8.047,
+        "1440": 8.047,
+        "1920": 8.047
+      },
+      "caixas_metodo": "limite conservador: imagem inteira; garantia adicional contra branco puro para qualquer caixa"
+    },
+    "aladdin-2019": {
+      "backdrop_path": "/rVqY0Bo4Npf6EIONUROxjYAJfmD.jpg",
+      "caixas": {
+        "700": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1024": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1440": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1920": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "luminancia_sem_veu": {
+        "700": 0.1256,
+        "1024": 0.1256,
+        "1440": 0.1256,
+        "1920": 0.1256
+      },
+      "contraste_com_veu": {
+        "700": 12.928,
+        "1024": 12.928,
+        "1440": 12.928,
+        "1920": 12.928
+      },
+      "caixas_metodo": "limite conservador: imagem inteira; garantia adicional contra branco puro para qualquer caixa"
+    },
+    "green-book": {
+      "backdrop_path": "/5En0fmDagt3Pk8d7P3uTwfeQceg.jpg",
+      "caixas": {
+        "700": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1024": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1440": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1920": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "luminancia_sem_veu": {
+        "700": 0.3269,
+        "1024": 0.3269,
+        "1440": 0.3269,
+        "1920": 0.3269
+      },
+      "contraste_com_veu": {
+        "700": 9.079,
+        "1024": 9.079,
+        "1440": 9.079,
+        "1920": 9.079
+      },
+      "caixas_metodo": "limite conservador: imagem inteira; garantia adicional contra branco puro para qualquer caixa"
     }
   },
   "garantia_novos": {
-    "filmes": 37,
+    "filmes": 43,
     "metodo": "Contraste >=4,5 contra branco puro; cobre qualquer região de qualquer imagem, sem afirmar medição de caixas no navegador.",
     "contraste": 4.669491298394515
   }
