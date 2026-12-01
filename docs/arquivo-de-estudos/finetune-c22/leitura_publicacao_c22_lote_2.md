@@ -14,6 +14,8 @@ Responda por filme na coluna `publico` de `leitura_publicacao_c22_respostas.csv`
 
 ⚠ marca o bullet com palavra de quantidade residual; a palavra aparece como **⟦assim⟧**.
 
+**⟪assim⟫** = palavra que o dicionário pt-BR não conhece (ortografia; nomes do filme não entram). É só um aviso: pode ser anglicismo correto. Defeito de grafia real conta como `N` se você achar que impede.
+
 ---
 
 ## Harry Potter and the Deathly Hallows: Part 1 (2010)  ·  `harry-potter-and-the-deathly-hallows-part-1`
@@ -114,7 +116,7 @@ Responda por filme na coluna `publico` de `leitura_publicacao_c22_respostas.csv`
 
 - **Ritmo lento e duração excessiva** — Reviews deste grupo reclamam que o filme é muito mais lento que o primeiro, com longos diálogos e cenas que parecem se arrastar, tornando a experiência cansativa.
 - **Diálogos arrastados e falta de ação** — Críticos negativos consideram que o roteiro é excessivamente dialogado, com longos monólogos que não acrescentam à narrativa, e que o filme carece de ação em comparação com o primeiro volume.
-- **Misinogia e tratamento desrespeitoso da personagem feminina** — Este grupo destaca que o filme traz uma abordagem misógina e desrespeitosa para a personagem feminina, com cenas em que ela é humilhada e tratada de forma condescendente por personagens masculinos.
+- **⟪Misinogia⟫ e tratamento desrespeitoso da personagem feminina** — Este grupo destaca que o filme traz uma abordagem misógina e desrespeitosa para a personagem feminina, com cenas em que ela é humilhada e tratada de forma condescendente por personagens masculinos.
 - **Roteiro fraco e falta de profundidade** — Comentários apontam que o roteiro é confuso e superficial, com desenvolvimento de personagens limitado e uma trama que não se sustenta em pé de igualdade com o primeiro filme.
 - **Final fraco e decepção em relação ao primeiro volume** — Espectadores esperavam um desfecho mais impactante e satisfeito, mas consideram o final deste filme morno e inferior ao que foi oferecido no primeiro volume.
 - **Personagens secundários e cenas de treinamento pouco interessantes** — Reviews criticam a falta de profundidade dos personagens secundários e a parte do treinamento com o mestre chinês, que é vista como arrastada e pouco envolvente.
@@ -122,7 +124,7 @@ Responda por filme na coluna `publico` de `leitura_publicacao_c22_respostas.csv`
 **Medianas**
 
 - **Ritmo lento e duração excessiva** — Reviews apontam que o ritmo se torna arrastado em certos trechos, com longos diálogos que quebram a dinâmica e fazem a experiência arrastar, especialmente no início da segunda parte.
-- **Falta de ação e combates menos espetaculares** — Pessoas esperavam uma sequência com mais ação e sequências de luta mais intensas, mas a segunda parte se concentra mais em diálogos e flashback, deixando a impressão de que a ação é menos frenética do que no primeiro filme.
+- **Falta de ação e combates menos espetaculares** — Pessoas esperavam uma sequência com mais ação e sequências de luta mais intensas, mas a segunda parte se concentra mais em diálogos e **⟪flashback⟫**, deixando a impressão de que a ação é menos frenética do que no primeiro filme.
 - **Personagens e desenvolvimento de arco** — Há críticas que consideram a construção dos personagens insuficiente e que o desenvolvimento da história de Beatrix não é completo, deixando certas questões sem resposta e fazendo com que o roteiro pareça menos envolvente.
 - **Roteiro e trama considerados lineares e previsíveis** — Reviews mencionam que a trama parece mais previsível e sem a mesma energia de reviravoltas que o primeiro volume, e que a narrativa é mais didática e menos envolvente.
 - **Comparação negativa com a primeira parte** — Espectadores consideram que a segunda parte é um desvio em relação ao primeiro filme, com uma sensação de que a qualidade cai, e que a experiência não é tão intensa quanto o que se espera.
@@ -164,8 +166,8 @@ Sem condição publicável: NEG-E (A formulação com lastro depende do conteúd
 **Negativas**
 
 - **Atuações e química dos atores** — Reviews criticam o desempenho de Will Smith, considerando-o pouco convincente ou exagerado, e apontam que a química entre ele e Tommy Lee Jones é boa, mas não impressionante.
-- **Roteiro e trama** — O roteiro é descrito como raso, com uma história que segue um padrão esperado e falta desenvolvimento, além de ter gags e reviravoltas pouco convincentes.
-- **Efeitos visuais e tecnologia** — As reviews apontam que os efeitos visuais são datados, com uso excessivo de CGI e green screen, e que a tecnologia parece inferior ao que se espera para uma produção da época.
+- **Roteiro e trama** — O roteiro é descrito como raso, com uma história que segue um padrão esperado e falta desenvolvimento, além de ter **⟪gags⟫** e reviravoltas pouco convincentes.
+- **Efeitos visuais e tecnologia** — As reviews apontam que os efeitos visuais são datados, com uso excessivo de CGI e green **⟪screen⟫**, e que a tecnologia parece inferior ao que se espera para uma produção da época.
 - **Ritmo e duração** — Espectadores reclamam que o filme é arrastado ou que a trama não se desenvolve de forma satisfatória, especialmente no segundo ato.
 - **Humor e tom** — O humor é criticado como previsível, infantil ou pouco engraçado, e o tom geral é considerado sem graça ou sem profundidade.
 - **Comparações e nostalgia** — Reviews mencionam que o filme é um clássico de 90, mas que a experiência é diferente do que se espera, e que a nostalgia não compensa as qualidades questionáveis.
@@ -181,7 +183,7 @@ Sem condição publicável: NEG-E (A formulação com lastro depende do conteúd
 
 **Positivas**
 
-- **Charmo e nostalgia** — Fãs descrevem a obra como um clássico dos anos 90 que ainda ressoa com a mesma graça, lembrando momentos da infância e fazendo a experiência de assistir parecer mágica.
+- **⟪Charmo⟫ e nostalgia** — Fãs descrevem a obra como um clássico dos anos 90 que ainda ressoa com a mesma graça, lembrando momentos da infância e fazendo a experiência de assistir parecer mágica.
 - **Humor e entretenimento** — A crítica positiva destaca o humor leve e as piadas que ainda são eficazes, com brincadeiras e situações absurdas que mantêm o filme divertido sem jamais se tomar serio.
 - **Dinâmica entre Will Smith e Tommy Lee Jones** — A química entre os dois protagonistas é citada como um dos pontos altos, com a energia de Will Smith contrastando com a seriedade e o sarcasmo de Tommy Lee Jones.
 - **Efeitos práticos e design de criaturas** — Reviews elogiam os efeitos práticos e o design de criaturas, mesmo que reconheçam que a tecnologia deixa um pouco a desejar em comparação com filmes modernos.
@@ -195,7 +197,7 @@ Sem condição publicável: NEG-E (A formulação com lastro depende do conteúd
 - busca a graça nostálgica de um clássico dos anos noventa que ainda ressoa  `[POS-A · a maioria]`
 - procura humor leve e piadas que continuam eficazes, com situações absurdas e divertidas  `[POS-B · cerca de metade]`
 - aprecia a química entre protagonistas, com energia contraposta a seriedade e sarcasmo  `[POS-C · muitos]`
-- aprecia criaturas feitas de forma tangible, mesmo que a técnica pareça envelhecida  `[POS-D · muitos]`
+- aprecia criaturas feitas de forma **⟪tangible⟫**, mesmo que a técnica pareça envelhecida  `[POS-D · muitos]`
 
 **Talvez evite se você…**
 
@@ -256,7 +258,7 @@ Sem condição publicável: NEG-B (Gags e reviravoltas pouco convincentes só te
 
 **Negativas**
 
-- **Feminismo mal interpretado ou superficial** — Reviews negativas criticam a suposta abordagem feminista do filme como sendo vazia, superficial ou até reacionária, com espectadores considerando que o roteiro apenas mascarata uma exploração sexual e que a libertação feminina é retratada apenas através de uma visão masculina e imatura.
+- **Feminismo mal interpretado ou superficial** — Reviews negativas criticam a suposta abordagem feminista do filme como sendo vazia, superficial ou até reacionária, com espectadores considerando que o roteiro apenas **⟪mascarata⟫** uma exploração sexual e que a libertação feminina é retratada apenas através de uma visão masculina e imatura.
 - **Sexualização excessiva e desnecessária** — A sexualização de personagens, especialmente da protagonista, é um dos pontos mais criticados. Espectadores sentem que as cenas de sexo são exageradas, desnecessárias e que o filme normaliza um comportamento que deveria ser condenado.
 - **Retrato infantil e imaturo de uma mulher adulta** — Há uma crítica à ideia de que a protagonista, uma mulher adulta, tenha a mente de uma criança. Para espectadores, isso é incoerente e retrata uma situação que é tanto perturbadora quanto absurda.
 - **Estrutura desconfortável e ritmo lento** — Reviews apontam que a experiência é desconfortável, com um ritmo que pode se tornar tedioso e que a narrativa se alonga demais, tornando a visualização um desafio para espectadores.
@@ -277,7 +279,7 @@ Sem condição publicável: NEG-B (Gags e reviravoltas pouco convincentes só te
 - **Atuação de Emma Stone** — As reviews positivas destacam a atuação de Emma Stone como um dos pontos mais fortes do filme, com espectadores considerando-a uma das melhores da carreira e responsável por dar vida à personagem Bella, que se desenvolve de forma autêntica e marcante.
 - **Estética e fotografia** — A estética visual e a fotografia são amplamente elogiadas, com críticas positivas descrevendo os cenários, a direção de arte, a produção e o uso de cores como elementos que criam uma atmosfera única e envolvente, contribuindo para a experiência surreal do filme.
 - **Personagem e desenvolvimento** — O desenvolvimento da personagem Bella e sua jornada de descoberta são citados como aspectos que geram fascínio e admiração, com espectadores apontando que a evolução da personagem é interessante e que sua curiosidade e autonomia são pontos fortes da narrativa.
-- **Ritmo e estrutura** — Reviews positivas mencionam que o ritmo do filme é irregular, com momentos em que a narrativa perde a atenção, especialmente na segunda metade, mas que a obra ainda é considerada entretentimento e bem executada.
+- **Ritmo e estrutura** — Reviews positivas mencionam que o ritmo do filme é irregular, com momentos em que a narrativa perde a atenção, especialmente na segunda metade, mas que a obra ainda é considerada **⟪entretentimento⟫** e bem executada.
 - **Controvérsia e crítica social** — A abordagem do filme em relação a temas como liberdade feminina, sexualidade e crítica social gera uma reação polarizada, com certos apoiadores elogiando a ousadia e outros questionando a representação e o foco na sexualidade, mesmo que reconhecendo a complexidade do roteiro.
 - **Finais e conclusão** — A conclusão do filme é mencionada como um ponto que pode ser longa ou que traz uma sensação de tédio, mas ainda assim é vista como satisfatória, contribuindo para a mensagem final da história.
 
@@ -306,7 +308,7 @@ Sem condição publicável: NEG-B (Gags e reviravoltas pouco convincentes só te
 - **Falta de humor e roteiro fraco** — Reviews negativas criticam a ausência de piadas eficazes e a premissa que soa artificial e sem criatividade, com roteiro que parece copiar sem sucesso a obra Superbad.
 - **Ritmo arrastado e duração excessiva** — Comentários apontam que o filme se estende demais, com um ritmo lento que desgasta e faz a experiência se tornar tediosa em vez de divertida.
 - **Tratamento desrespeitoso das mulheres** — Reviews negativas destacam que o filme sexualiza e abusa da privacidade e dos limites das personagens femininas, com cenas que parecem reforçar uma visão regredida e objetificadora.
-- **Fotografia e estilo de filmagem problemáticos** — Há críticas à qualidade da filmagem, que soa desengajada e não contribui para a experiência, além de mencionarem que o estilo de ripiar parece improvisado demais.
+- **Fotografia e estilo de filmagem problemáticos** — Há críticas à qualidade da filmagem, que soa desengajada e não contribui para a experiência, além de mencionarem que o estilo de **⟪ripiar⟫** parece improvisado demais.
 - **Comparação negativa com Superbad** — Espectadores consideram que o filme é uma versão mal executada de Superbad, que se saiu melhor em termos de roteiro, personagens e desenvolvimento.
 - **Nostalgia e expectativa frustrada** — Reviews mencionam que, apesar de nostálgicas, a experiência não corresponde à expectativa criada por seu lançamento, e o filme soa antiquado mesmo para a época em que foi feito.
 
@@ -325,7 +327,7 @@ Sem condição publicável: NEG-B (Gags e reviravoltas pouco convincentes só te
 - **Experiência imersiva e estilo found footage** — A abordagem de câmera de ação e o estilo de documentário imergem o público na festa, criando uma sensação intensa de estar no meio do caos.
 - **Nostalgia e impacto cultural** — Reviews mencionam que o filme evoca uma forte nostalgia da cultura dos anos 2010 e influenciou a forma como as festas eram vistas naquela época.
 - **Festa como experiência em si** — Críticas consideram que o filme não é algo a ser analisado, mas sim uma experiência que se vive, deixando o espectador sem controle e completamente imerso.
-- **Música e trilha sonora** — A escolha da música é citada como um ponto alto, contribuindo para a atmosfera e a vibe da festa.
+- **Música e trilha sonora** — A escolha da música é citada como um ponto alto, contribuindo para a atmosfera e a **⟪vibe⟫** da festa.
 - **Humor absurdo e caos** — O humor é descrito como absurdo e exagerado, com cenas que levam a um caos descontrolado, que espectadores acham hilariante.
 
 ### Condições
@@ -340,7 +342,7 @@ Sem condição publicável: NEG-B (Gags e reviravoltas pouco convincentes só te
 - se incomoda com piadas ausentes e premissa artificial que imita outra obra sem criatividade  `[NEG-A · muitos]`
 - evita filmes que se estendem demais e cujo ritmo lento torna a experiência tediosa  `[NEG-B · muitos]`
 - se incomoda com cenas que sexualizam personagens femininas e desrespeitam seus limites e privacidade  `[NEG-C · alguns]`
-- critica filmagem desengajada e estilo de ripiar que soa improvisado demais  `[NEG-D · alguns]`
+- critica filmagem desengajada e estilo de **⟪ripiar⟫** que soa improvisado demais  `[NEG-D · alguns]`
 
 ---
 
@@ -357,7 +359,7 @@ Sem condição publicável: NEG-B (Gags e reviravoltas pouco convincentes só te
 
 **Medianas**
 
-- **Atuação de Adam Sandler** — Reviews medianas elogiam a atuação de Adam Sandler, considerando-a como um dos pontos altos do filme e uma boa demonstração de que ele é capaz de interpretar papéis seríos, não apenas comédias.
+- **Atuação de Adam Sandler** — Reviews medianas elogiam a atuação de Adam Sandler, considerando-a como um dos pontos altos do filme e uma boa demonstração de que ele é capaz de interpretar papéis **⟪seríos⟫**, não apenas comédias.
 - **Ritmo e duração** — Reviews medianas criticam o ritmo lento e a duração do filme, sentindo que a narrativa se arrasta e que a história não se desenvolve de forma muito eficiente.
 - **Trilha sonora e música** — A trilha sonora é mencionada como um aspecto positivo, sendo descrita como intensa e capaz de transmitir ansiedade, embora pessoas achem que ela é arrastada e causa desconforto.
 - **Relação de amor e falta de conexão** — Reviews medianas apontam que a relação de amor no filme não é tão envolvente, resultando em dificuldade de conexão emocional com os personagens principais.
@@ -366,7 +368,7 @@ Sem condição publicável: NEG-B (Gags e reviravoltas pouco convincentes só te
 
 **Positivas**
 
-- **Atuação de Adam Sandler** — A atuação de Adam Sandler é destacada como um ponto alto, especialmente por sua capacidade de transformar o personagem em algo crítico e autêntico, longe dos papéis cómicos habituais. Espectadores elogiam sua interpretação como uma das melhores de sua carreira, com destaque para sua expressão de ansiedade e nervosismo.
+- **Atuação de Adam Sandler** — A atuação de Adam Sandler é destacada como um ponto alto, especialmente por sua capacidade de transformar o personagem em algo crítico e autêntico, longe dos papéis **⟪cómicos⟫** habituais. Espectadores elogiam sua interpretação como uma das melhores de sua carreira, com destaque para sua expressão de ansiedade e nervosismo.
 - **Música e trilha sonora** — A trilha sonora e a música são citadas como elementos que intensificam a experiência, criando uma atmosfera de ansiedade e tensão que acompanha o protagonista. A coluna sonora é descrita como uma força motriz que envolve o espectador, contribuindo para a imersão.
 - **Fotografia e direção de arte** — A fotografia e a direção de arte são elogiadas por sua vivacidade, uso de cores e composição de planos que transmitem a soledade e o deslocamento do protagonista. A paleta de cores e a iluminação são mencionadas como elementos que reforçam a atmosfera do filme.
 - **Ritmo e estrutura narrativa** — O ritmo e a estrutura narrativa são descritos como rápidos e desorientadores, com espectadores sentindo que a trama é confusa, mas isso é visto como parte da experiência única e imersiva do filme. Outros apreciam a forma como a narrativa é conduzida, com momentos que geram tensão e imersão.
@@ -418,7 +420,7 @@ Sem condição publicável: NEG-B (Gags e reviravoltas pouco convincentes só te
 - **Animação e estilo visual** — As reviews positivas elogiam a animação por sua originalidade e qualidade técnica, destacando a textura irregular e a aparência desgastada dos personagens, que dão um toque realista à história.
 - **Roteiro e desenvolvimento de personagens** — Espectadores positivos mencionam que o roteiro tem uma estrutura clássica de heroísmo e que a jornada de Rango é bem desenvolvida, com uma transformação convincente e uma narrativa que consegue equilibrar humor e profundidade.
 - **Humor e roteiro** — A comédia é citada como um dos pontos fortes, com piadas bem distribuídas e uma abordagem divertida e descolada que agradam tanto crianças quanto adultos.
-- **Fotografia e direção** — A fotografia e a direção são elogiadas por criar uma atmosfera visualmente marcante, com cenas de acção bem planeadas e uma abordagem do deserto que é deserta e imensa.
+- **Fotografia e direção** — A fotografia e a direção são elogiadas por criar uma atmosfera visualmente marcante, com cenas de **⟪acção⟫** bem planeadas e uma abordagem do deserto que é deserta e imensa.
 - **Tema do oeste e homenagem ao gênero** — A referência ao oeste e a homenagem ao gênero são apreciadas por espectadores, que veem a obra como uma paródia e uma homenagem ao cinema de ação clássico.
 - **Nostalgia e revisitação** — Pessoas que assistiram ao filme quando crianças o relembram com carinho, e a experiência de rever a obra em idade adulta é vista como uma recompensa que revela novos significados.
 
@@ -443,7 +445,7 @@ Sem condição publicável: NEG-B (Gags e reviravoltas pouco convincentes só te
 
 **Negativas**
 
-- **Propaganda e patriotismo excessivo** — Reviews criticam o filme por ser visto como uma propaganda americana que glorifica o exército e apresenta a guerra como uma missão nobre, em vez de retratá-la de forma antiheroica.
+- **Propaganda e patriotismo excessivo** — Reviews criticam o filme por ser visto como uma propaganda americana que glorifica o exército e apresenta a guerra como uma missão nobre, em vez de retratá-la de forma **⟪antiheroica⟫**.
 - **Roteiro e missão questionável** — Críticos apontam que a missão de resgatar Ryan é artificial e questionam a lógica por trás da ação, considerando-a uma fábula pouco realista e deslocada.
 - **Duração e ritmo arrastados** — Reviews reclamam que o filme é longo demais e que o ritmo se arrasta, especialmente na parte do meio, fazendo com que a experiência se torne cansativa.
 - **Atuações e elenco** — Pessoas criticam as atuações, especialmente a de Tom Hanks, ou acham que o elenco não consegue sustentar o peso da narrativa.
@@ -461,11 +463,11 @@ Sem condição publicável: NEG-B (Gags e reviravoltas pouco convincentes só te
 
 **Positivas**
 
-- **Fotografia e direção de Spielberg** — A direção de Spielberg é destacada como um trabalho de maestría, com cenas de combate realistas e uma abordagem que transporta o espectador para o meio da guerra.
+- **Fotografia e direção de Spielberg** — A direção de Spielberg é destacada como um trabalho de **⟪maestría⟫**, com cenas de combate realistas e uma abordagem que transporta o espectador para o meio da guerra.
 - **Abordagem brutal e realista da guerra** — O filme retrata a guerra de forma intensa e brutal, mostrando os horrores e a humanidade que sobra nesse contexto, deixando uma impressão duradoura.
 - **Atuações (Tom Hanks e Matt Damon)** — As atuações de Tom Hanks e Matt Damon são elogiadas, com destaque para a complexidade e a intensidade que ambos trazem aos seus personagens.
 - **Abertura e cena do Dia D** — A abertura do filme, com a cena do desembarque em Normandia, é descrita como uma das mais impactantes e realistas já filmadas, com uma sequência de ação que mantém o espectador no limite.
-- **Epicidade e escala do filme** — O filme é visto como um épico em todos os sentidos, com uma narrativa que abarca uma missão maior e que consegue equilibrar ação em grande escala com momentos íntimos e pessoais.
+- **⟪Epicidade⟫ e escala do filme** — O filme é visto como um épico em todos os sentidos, com uma narrativa que abarca uma missão maior e que consegue equilibrar ação em grande escala com momentos íntimos e pessoais.
 - ⚠ **Duração e ritmo** — Reviews mencionam que o filme é longo e que parte da duração poderia ser mais curta, mas a **⟦maioria⟧** concorda que a construção do ritmo é eficiente e envolvente.  
   ⚠ **QUANTIDADE RESIDUAL** (a guarda e o fallback não resolveram; reprovar este bullet = o filme não publica)
 

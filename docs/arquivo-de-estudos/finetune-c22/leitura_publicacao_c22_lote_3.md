@@ -14,6 +14,8 @@ Responda por filme na coluna `publico` de `leitura_publicacao_c22_respostas.csv`
 
 ⚠ marca o bullet com palavra de quantidade residual; a palavra aparece como **⟦assim⟧**.
 
+**⟪assim⟫** = palavra que o dicionário pt-BR não conhece (ortografia; nomes do filme não entram). É só um aviso: pode ser anglicismo correto. Defeito de grafia real conta como `N` se você achar que impede.
+
 ---
 
 ## Scarface (1983)  ·  `scarface-1983`
@@ -70,7 +72,7 @@ Responda por filme na coluna `publico` de `leitura_publicacao_c22_respostas.csv`
 
 - **Ritmo e duração arrastados** — Reviews negativas criticam o ritmo lento e a duração excessiva do filme, descrevendo-o como uma experiência cansativa e difícil de acompanhar.
 - **Roteiro confuso e sem sentido** — Este grupo aponta que a trama é intrincada e confusa, com subtramas que se entrelaçam de forma difícil de seguir.
-- **Atuações e elenco criticados** — Reviews mencionam que as atuações são insatisfatórias, com destaque para a voz em off de Jason Statham e o sotaque de Brad Pitt.
+- **Atuações e elenco criticados** — Reviews mencionam que as atuações são insatisfatórias, com destaque para a voz em **⟪off⟫** de Jason Statham e o sotaque de Brad Pitt.
 - **Humor sem graça e piadas fracassadas** — Espectadores consideram o humor do filme sem graça, com piadas que não geram risadas e tédio.
 - **Fotografia e edição problemáticas** — A edição e a fotografia são criticadas por serem arrastadas, confusas e com cortes que não contribuem para a narrativa.
 - **Racismo e estereótipos** — Reviews apontam que o filme retrata de forma problemática comunidades rom e judias, com preconceitos e estereótipos ofensivos.
@@ -81,7 +83,7 @@ Responda por filme na coluna `publico` de `leitura_publicacao_c22_respostas.csv`
 - **Roteiro confuso e com muitos personagens** — Este grupo destaca que a trama é complexa demais, com excesso de personagens e subtramas que não se conectam, tornando a narrativa difícil de acompanhar.
 - **Atuações e elenco** — A atuação de Brad Pitt e Jason Statham é citada, com elogios à performance de Pitt e críticas à monotonia de Statham.
 - **Fotografia e estilo** — A fotografia e o estilo visual do filme são apreciados por espectadores, sendo descritos como estilizados e cheios de detalhes, mas também criticados por serem confusos.
-- **Humor e mizéria britânica** — O humor é mencionado como um ponto forte, mas espectadores acham que ele é datado ou que a mizéria britânica é irritante, com críticas à falta de profundidade e ao ceticismo.
+- **Humor e ⟪mizéria⟫ britânica** — O humor é mencionado como um ponto forte, mas espectadores acham que ele é datado ou que a **⟪mizéria⟫** britânica é irritante, com críticas à falta de profundidade e ao ceticismo.
 - **Dificuldade em conectar-se com a história** — Reviews apontam que não conseguiram se envolver com a trama, achando que a história é interessante apenas em partes ou que não há um desfecho claro.
 
 **Positivas**
@@ -106,7 +108,7 @@ Responda por filme na coluna `publico` de `leitura_publicacao_c22_respostas.csv`
 
 - se incomoda com ritmo lento e duração longa que tornam a experiência cansativa  `[NEG-A · muitos]`
 - se perde com uma trama intrincada e subtramas entrelaçadas difíceis de acompanhar  `[NEG-B · muitos]`
-- se incomoda com atuações insatisfatórias, como a voz em off e o sotaque criticados  `[NEG-C · muitos]`
+- se incomoda com atuações insatisfatórias, como a voz em **⟪off⟫** e o sotaque criticados  `[NEG-C · muitos]`
 
 ---
 
@@ -302,7 +304,7 @@ Responda por filme na coluna `publico` de `leitura_publicacao_c22_respostas.csv`
 
 - **Propaganda capitalista e crítica ao sonho americano** — Reviews deste grupo consideram que o filme glorifica o capitalismo e o sonho americano de ascensão individual, retratando a pobreza e a luta como algo superáveis apenas através do esforço pessoal, sem abordar as falhas do sistema capitalista.
 - **Ritmo lento e repetitivo** — Espectadores reclamam que a trama se arrasta e se repete em cenas de dificuldade, tornando a experiência tediosa e pouco envolvente.
-- **Atuações e diálogo problemáticos** — Reviews apontam que o diálogo é artificial e as atuações não convencem, com cenas que parecem mais como um sketch do que uma narrativa séria.
+- **Atuações e diálogo problemáticos** — Reviews apontam que o diálogo é artificial e as atuações não convencem, com cenas que parecem mais como um **⟪sketch⟫** do que uma narrativa séria.
 - **Tratamento da pobreza e falta de profundidade** — Este grupo destaca que o filme não retrata a realidade da pobreza e da luta pela sobrevivência com profundidade, reduzindo as dificuldades a uma sequência de acertos e erros pessoais.
 - **Excesso de sentimentalismo e tristeza** — Reviews criticam o filme por ser excessivamente triste e sentimental, com cenas que soam forçadas e que cansam ao longo da narrativa.
 - **Mensagem idealizada e falta de crítica social** — Espectadores apontam que o filme idealiza a meritocracia e a luta pessoal, ignorando as estruturas de poder e as desigualdades sociais que perpetuam a pobreza.
@@ -358,14 +360,14 @@ Responda por filme na coluna `publico` de `leitura_publicacao_c22_respostas.csv`
 - **Fim emocionante e conclusivo** — Reviews medianas destacam que o desfecho é muito marcante e proporciona um encerramento satisfatório para a trama, sendo uma das partes mais elogiadas.
 - **Ritmo e duração problemáticos** — Reviews medianas criticam o ritmo, considerando-o lento ou repetitivo, e mencionam que a duração poderia ser menor, especialmente em certas sequências.
 - **Comparação com os primeiros filmes** — Reviews medianas comparam este filme aos primeiros da franquia, dizendo que não chega ao mesmo nível de qualidade ou emoção, mas ainda assim é bom.
-- **Personagem Lotso** — O personagem Lotso é mencionado como sendo um dos pontos mais divisiveis, com reviews medianas o desejando morto ou considerando-o irritante, enquanto outras o apreciam como um antagonista bem desenvolvido.
+- **Personagem Lotso** — O personagem Lotso é mencionado como sendo um dos pontos mais **⟪divisiveis⟫**, com reviews medianas o desejando morto ou considerando-o irritante, enquanto outras o apreciam como um antagonista bem desenvolvido.
 - **Tom e sensação de nostalgia** — Reviews medianas comentam que o filme tem um tom mais sombrio e um senso de nostalgia que pode incomodar, especialmente para quem viu os primeiros filmes como crianças.
 - **Fotografia e design** — Há comentários medianas sobre a fotografia e o design, com espectadores considerando a produção bonita e outros achando que a qualidade visual não corresponde ao padrão Pixar.
 
 **Positivas**
 
 - **Fim emocionante e impactante** — Reviews destacam que o final do filme é um dos pontos mais marcantes da trama, com cenas que fazem pessoas chorarem, especialmente ao verem Andy despedir-se dos brinquedos e passar a brinquedos para Bonnie.
-- **Vilão bem construído** — O vilão é elogiado como um dos melhores da franquia, com um arc de personagem bem desenvolvido e uma vilania que deixa muita impressão.
+- **Vilão bem construído** — O vilão é elogiado como um dos melhores da franquia, com um **⟪arc⟫** de personagem bem desenvolvido e uma vilania que deixa muita impressão.
 - **Ritmo e trama de fuga** — A trama da fuga do presídio é um dos pontos mais elogiados, sendo comparada a uma sequência de ação clássica e bem executada, com certos momentos de tensão.
 - **Amadurecimento da trama e dos personagens** — A trama é vista como mais madura do que os filmes anteriores, abordando temas de crescimento e despedida de forma sensível e bem construída, com personagens que evoluem de forma satisfatória.
 - **Animação e estilo** — A animação é elogiada, com detalhes realistas e uma estética que se destaca em relação aos outros filmes da franquia, especialmente em cenas de sujeira e destruição.

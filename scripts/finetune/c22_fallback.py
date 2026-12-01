@@ -36,6 +36,7 @@ PASTA = X.PASTA
 DIR_FALLBACK = PASTA / "fallback"
 DIR_PRODUCAO = PASTA / "producao"
 DIR_REGERACAO = PASTA / "regeracao"
+DIR_REPESCAGEM = PASTA / "repescagem"      # 2026-12-01: bucket que o dono reprovou na leitura, regerado com o defeito no reforço
 ARQ_PENDENTES = DIR_FALLBACK / "pendentes.json"
 ARQ_MANIFESTO = DIR_PRODUCAO / "manifesto.json"
 
@@ -144,7 +145,29 @@ def validadores_do_bucket(bf: dict, json_parseia: bool = True) -> dict:
             "reprovados": [k for k, ok in v["publicado"].items() if ok is False]}
 
 
-def regerar_um(entrada: dict, slug: str, bucket: str, client_call, model: str = "m") -> dict:
+def reforco_do_defeito(defeito: str | None) -> str:
+    """O trecho que CITA o defeito apontado na leitura (vai depois do reforço de validação da produção)."""
+    if not defeito:
+        return ""
+    return ("\n- DEFEITO APONTADO NA LEITURA do texto anterior (corrija este ponto e não repita o erro; "
+            f"não acrescente fato novo): {defeito.strip()}")
+
+
+def letras_nao_latinas(texto: str) -> list[str]:
+    """As letras que não são latinas (CJK, cirílico, árabe…); `ª` e `º` são português. Mesma regra de
+    `espectro24.validacao_escrita.letras_nao_latinas` (a árvore `finetune` não tem esse módulo)."""
+    import unicodedata
+    return [c for c in texto or "" if c.isalpha() and c not in "ªº" and not unicodedata.name(c, "").startswith("LATIN")]
+
+
+def bucket_com_script_nao_latino(bf: dict) -> bool:
+    campos = [bf.get("observacao_geral") or ""] + [x for t in bf.get("temas") or []
+                                                   for x in (t.get("tema"), t.get("exemplo_parafraseado")) if x]
+    return any(letras_nao_latinas(c) for c in campos)
+
+
+def regerar_um(entrada: dict, slug: str, bucket: str, client_call, model: str = "m",
+               defeito: str | None = None) -> dict:
     """UMA nova geração do bucket pela produção (`synthesize_bucket`: parse, retentativa de JSON, validações de
     idioma/escopo, guarda de quantidade e fallback). A chamada leva o reforço `_REFORCO_VALIDACAO` no system:
     com a MESMA semente e o MESMO prompt o Ollama reproduziria a saída reprovada (ESTIMADO), então a nova geração
@@ -153,16 +176,19 @@ def regerar_um(entrada: dict, slug: str, bucket: str, client_call, model: str = 
     b = X.bucket_da_entrada(entrada)
     final = S.synthesize_bucket(
         copy.deepcopy(b), model=model, fallback_quantidade=True,
-        client_call=lambda system, user, m: client_call(system + S._REFORCO_VALIDACAO, user, m))
+        client_call=lambda system, user, m: client_call(
+            system + S._REFORCO_VALIDACAO + reforco_do_defeito(defeito), user, m))
     bf = {"temas": [asdict(t) for t in final.temas], "observacao_geral": final.observacao_geral,
           "n_validas": final.n_validas, "n_analisadas": len(final.reviews_analisadas),
           "idioma_invalido": final.idioma_invalido, "escopo_suspeito": final.escopo_suspeito}
     json_ok = final.observacao_geral != "Falha ao obter JSON válido do LLM."
     val = validadores_do_bucket(bf, json_ok)
     pend = sum(1 for t in bf["temas"] if t["quantidade_pendente"])
+    script = bucket_com_script_nao_latino(bf)
     return {"slug": slug, "bucket": bucket, "bucket_final": bf, "quantidade_fallback": final.quantidade_fallback,
-            "json_parseia": json_ok, "validadores": val, "pendentes_depois": pend,
-            "passa": bool(val["passa_publicado"] and pend == 0)}
+            "json_parseia": json_ok, "validadores": val, "pendentes_depois": pend, "script_nao_latino": script,
+            "defeito_citado": defeito,
+            "passa": bool(val["passa_publicado"] and pend == 0 and not script)}
 
 
 def cmd_regerar(a) -> None:
@@ -170,21 +196,22 @@ def cmd_regerar(a) -> None:
         raise SystemExit("rode FORA do Claude Code (CLAUDECODE está no ambiente)")
     from espectro24 import sintese_local as SL
     SL.resolver_modelo(SL.MODELO_PADRAO)
-    DIR_REGERACAO.mkdir(parents=True, exist_ok=True)
+    destino = DIR_REPESCAGEM if a.defeito else DIR_REGERACAO
+    destino.mkdir(parents=True, exist_ok=True)
     for par in a.par:
         slug, bucket = par.split("/")
-        arq = DIR_REGERACAO / f"{slug}__{bucket}.json"
+        arq = destino / f"{slug}__{bucket}.json"
         if arq.exists():
             print(f"{par}: já regerado (UMA nova geração por bucket); nada a fazer")
             continue
         n0, t0 = len(SL.REGISTRO), time.time()
         novo = regerar_um(K.ler_json(X.arq_entrada(slug, bucket)), slug, bucket,
-                          lambda s, u, m: SL.client_call_local(s, u, SL.MODELO_PADRAO))
+                          lambda s, u, m: SL.client_call_local(s, u, SL.MODELO_PADRAO), defeito=a.defeito)
         novo.update(telemetria=SL.REGISTRO[n0:], parede_s=round(time.time() - t0, 1),
                     ts=datetime.now(timezone.utc).isoformat(timespec="seconds"))
         arq.write_text(json.dumps(novo, ensure_ascii=False, indent=1), encoding="utf-8")
         print(f"{par}: passa={novo['passa']} · validadores {novo['validadores']} · pendentes {novo['pendentes_depois']} "
-              f"· fallback {novo['quantidade_fallback']} · {novo['parede_s']} s")
+              f"· script não latino {novo['script_nao_latino']} · fallback {novo['quantidade_fallback']} · {novo['parede_s']} s")
 
 
 def montar_producao(dir_sintese: Path, dir_fallback: Path, dir_regeracao: Path | None = None,
@@ -254,6 +281,8 @@ def main() -> None:
     r.add_argument("--limite", type=int, default=0, help="só os N primeiros (teste de fumaça)")
     g = sub.add_parser("regerar")
     g.add_argument("par", nargs="+", help="<slug>/<bucket>")
+    g.add_argument("--defeito", help="repescagem: o defeito apontado na leitura, citado no reforço; grava em "
+                                     "finetune/c22/repescagem/ (a regeração do C4 grava em regeracao/)")
     p = sub.add_parser("aplicar")
     p.add_argument("--parcial", action="store_true")
     a = ap.parse_args()

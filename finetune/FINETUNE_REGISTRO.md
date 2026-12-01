@@ -1805,6 +1805,26 @@ Registro de fatos que já estavam nos commits e não neste arquivo. Nada foi ree
 - **Publicado (commit `834e8b6` no repositório principal, 136 filmes):** os 4 com S. `SPEC_VERSION` não subiu (1.9.51).
   Suíte completa: 3121 passaram, 3 puladas. Os 30 filmes dos 3 lotes aguardam a leitura do dono.
 
+- **Lote 1 (2026-12-01):** S em 7 (blackkklansman, detachment, for-a-few-dollars-more, ford-v-ferrari, a-fistful-of-dollars,
+  aladdin-2019, green-book); N em 3 (1917: ator em caracteres chineses; conclave: condição NEG-D quebrada; dallas-buyers-club:
+  spoiler de arco). **Publicados 6** (commit `e8fd0d4`, 142 filmes); **a-fistful-of-dollars ficou retido por teste**:
+  `test_briefing_nao_tem_algarismo_proibido_em_nenhum_filme` reprova (o exemplo de "Ritmo lento e duração excessiva" diz "100
+  minutos"; o briefing das condições carrega "100"): sem exceção aprovada para duração, nenhum texto editado e nenhum teste
+  afrouxado. **Decisão do dono pendente.** Ressalvas e defeitos dos N em `finetune/RESSALVAS_LEITURA.md`.
+- **Validadores de escrita (2026-12-01; `src/espectro24/validacao_escrita.py`):** (a) script não latino REPROVA (bucket ou condição):
+  MEDIDO 1 ocorrência nos 35 do C22 (1917) e **0** nos 144 `resultado/*.json` (inclui os 10 já publicados do C22 e todo o
+  catálogo no ar). (b) ortografia só DESTACA (marcador `⟪palavra⟫`, distinto do `⟦quantidade⟧`): hunspell pt-BR do projeto VERO
+  (LibreOffice/dictionaries, commit `5cf23af`, 2021-11-12; sha256 do `.aff` e do `.dic` conferidos em código) lido por `spylls`
+  0.1.7. Censo dos 35 filmes (29.391 palavras): 45 palavras distintas sinalizadas (56 ocorrências), das quais 13 distintas (17
+  ocorrências) são falso positivo (anglicismos correntes e derivações válidas que o dicionário não tem): **taxa de falso
+  positivo 28,9% das palavras sinalizadas, 30,4% das ocorrências, 0,058% das palavras do texto** (rótulos de Claude, não do
+  dono). Recall nos defeitos já conhecidos: 5 de 7 (Genio, doator, Stereótipo, iconica, montre pegos; "plagio" e "convolvida" são
+  palavras válidas no dicionário e não são pegas). Dados: `resultado/c22-publicacao/ortografia_medicao.json`.
+- **Repescagem (PREPARADA, nada rodou):** `docs/arquivo-de-estudos/finetune-c22/repescagem_plano.md` (1917, conclave,
+  dallas-buyers-club). Regeração local de bucket com o defeito no reforço: `c22_fallback.py regerar --defeito` (grava em
+  `finetune/c22/repescagem/`; script não latino reprova); condição no Featherless, dentro do teto restante (US$ 0,4154;
+  ESTIMADO ≤ US$ 0,03).
+
 ## O que NÃO foi medido
 
 - O que foi ENVIADO ao DeepSeek e o que ele devolveu (não gravado); quantos

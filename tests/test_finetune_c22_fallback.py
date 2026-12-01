@@ -136,3 +136,21 @@ def test_regerar_um_usa_o_prompt_de_retentativa_e_exige_validadores_e_guarda(mon
     assert r["passa"] is True and r["pendentes_depois"] == 0
     monkeypatch.setattr(FB, "validadores_do_bucket", lambda bf, j=True: {"passa_publicado": False, "reprovados": ["x"]})
     assert FB.regerar_um(_entrada(), "filme", "positivas", cliente)["passa"] is False
+
+
+def test_regerar_um_cita_o_defeito_no_reforco_e_reprova_script_nao_latino(monkeypatch):
+    """Repescagem (2026-12-01): o defeito da leitura vai no reforço; bucket com letra não latina nunca passa."""
+    sistemas = []
+    ruim = "Reviews elogiam George MacKay e 裘德·洛."
+
+    def cliente(system, user, m):
+        sistemas.append(system)
+        return _resp([LIMPO, ruim])
+
+    monkeypatch.setattr(FB, "validadores_do_bucket", lambda bf, j=True: {"passa_publicado": True, "reprovados": []})
+    r = FB.regerar_um(_entrada(), "filme", "positivas", cliente, defeito="o nome do ator saiu em chinês")
+    assert sistemas[0].endswith(S._REFORCO_VALIDACAO + FB.reforco_do_defeito("o nome do ator saiu em chinês"))
+    assert "o nome do ator saiu em chinês" in sistemas[0]
+    assert r["defeito_citado"] == "o nome do ator saiu em chinês"
+    assert r["script_nao_latino"] is True and r["passa"] is False
+    assert FB.reforco_do_defeito(None) == "" and FB.letras_nao_latinas("ação 1ª") == []

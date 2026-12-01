@@ -1,0 +1,55 @@
+{
+ "filmes": {
+  "1917": {
+   "categoria": "script não latino",
+   "defeito": "medianas, exemplo de \"Atuações e desenvolvimento de personagens\": o nome de um ator saiu em caracteres chineses (\"裘德·洛\" no lugar de \"Jude Law\")",
+   "alvo": [
+    {
+     "tipo": "bucket",
+     "bucket": "medianas",
+     "reforco": "um nome de pessoa saiu em caracteres chineses; escreva TODO o texto só com o alfabeto latino e cite pessoas pelo nome como aparece nas reviews, sem traduzir nem transliterar para outro alfabeto"
+    }
+   ]
+  },
+  "conclave": {
+   "categoria": "condição quebrada",
+   "defeito": "`talvez_evite` NEG-D: \"se belos contrastes e boa ambientação não bastam para justificar o ritmo\" (frase que não completa \"Talvez evite se você…\")",
+   "alvo": [
+    {
+     "tipo": "condicao",
+     "tema_id": "NEG-D",
+     "problema": "A condição anterior não completa a frase \"Talvez evite se você…\": reescreva como verbo no presente, 3ª pessoa, começando pelo verbo (ex.: \"se incomoda com…\", \"evita…\"), sem sujeito e sem ponto final."
+    }
+   ]
+  },
+  "dallas-buyers-club": {
+   "categoria": "spoiler de arco",
+   "defeito": "positivas, \"Arco de personagem e desenvolvimento emocional\" (\"se transforma e aprofunda sua empatia\") e `vale_a_pena` POS-C; negativas, \"Tomada de poder e narrativa do resgatador branco\" (\"salva a comunidade LGBTQ+\") e `talvez_evite` NEG-A",
+   "alvo": [
+    {
+     "tipo": "bucket",
+     "bucket": "positivas",
+     "reforco": "o texto anterior revelou o arco do protagonista (o que acontece com ele ao longo do filme); descreva só o que as reviews AVALIAM (atuação, tom, ritmo), nunca o que o personagem faz, vira ou conquista"
+    },
+    {
+     "tipo": "bucket",
+     "bucket": "negativas",
+     "reforco": "o texto anterior revelou o desfecho/papel do protagonista (\"salva a comunidade\"); critique a abordagem sem dizer o que acontece na história"
+    }
+   ]
+  }
+ },
+ "teto": {
+  "teto_usd": 0.5,
+  "gasto_usd": 0.084601347,
+  "restante_usd": 0.4154
+ },
+ "estimativa_featherless_usd": 0.0297,
+ "estimativa_base": "ESTIMADO: 3 filmes × US$ 0.0033 (máximo MEDIDO por filme) × 3 (uma segunda tentativa e margem); a regeração local de bucket não custa nada",
+ "buckets_a_regerar_no_windows": [
+  "1917/medianas",
+  "dallas-buyers-club/positivas",
+  "dallas-buyers-club/negativas"
+ ],
+ "filmes_com_bucket": 2
+}

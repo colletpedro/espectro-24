@@ -1,5 +1,9 @@
 {
- "fora": {},
+ "fora": {
+  "1917": [
+   "script não latino em medianas/exemplo_parafraseado: ['德', '洛', '裘'] (CJK)"
+  ]
+ },
  "sobra_sem_lote": [],
  "residuais": {
   "detachment": [
@@ -30,7 +34,6 @@
  ],
  "lotes": [
   [
-   "1917",
    "a-fistful-of-dollars",
    "aladdin-2019",
    "blackkklansman",
