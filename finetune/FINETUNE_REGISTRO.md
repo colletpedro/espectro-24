@@ -1825,6 +1825,37 @@ Registro de fatos que já estavam nos commits e não neste arquivo. Nada foi ree
   `finetune/c22/repescagem/`; script não latino reprova); condição no Featherless, dentro do teto restante (US$ 0,4154;
   ESTIMADO ≤ US$ 0,03).
 
+
+- **Lotes 2 e 3 + repescagem pela API (2026-12-01; decisão do dono: 1917 e dallas-buyers-club NÃO são regerados localmente).**
+  `scripts/c22_api.py` (repositório principal; saída em `execucoes/c22-api-2026-12-01/`, fora do git). Síntese pelo caminho de
+  produção (`synthesize_bucket`: prompt, retentativa com reforço, guarda e fallback), DeepSeek-V4.1-Flash-1017 na Featherless,
+  sobre a MESMA amostra do C22 (conferida por `viewing_id`, em ordem, contra `finetune/c22/entrada`, antes de cada chamada);
+  consenso do C22 reaproveitado; rotulagem e condições refeitas. Proveniência gravada por filme (`provider: featherless`,
+  `origem: api`). A síntese local fica preservada (nada sobrescrito). Só `FEATHERLESS_*` no ambiente do processo.
+  - **Diagnóstico da síntese LOCAL dos 20 (MEDIDO, validadores automáticos):** `finetune/c22/diagnostico_local_lotes23.json`:
+    0 script não latino; 23 palavras sinalizadas pelo dicionário em 10 filmes (ex.: "entretentimento", "mizéria",
+    "misinogia", "acção", "cómicos"); 3 bullets com quantidade residual; 11 buckets passaram pelo fallback de quantidade.
+  - **Custo (ESTIMADO antes: US$ 0,19 média / 0,42 pior caso; teto US$ 2,00). MEDIDO:** síntese US$ 0,1501 (78 chamadas),
+    rotulagem US$ 0,0210 (66), condições US$ 0,0319 (85, inclui a NEG-D do conclave) = **US$ 0,2030**; o débito do saldo
+    (18,5341 → 18,3310) bate. `resultado/*.json` e `dados/publicados.json` inalterados (manifesto início = fim).
+  - **Validadores de publicação (MEDIDO):** 20 de 23 passam. **Bloqueados (3):** moneyball POS-C, scarface-1983 POS-C,
+    the-dark-knight POS-B: a rotulagem deu `livre` ao tema da condição, e a R13 bloqueia tema sem eixo (decisão humana,
+    `ABERTO.md`). 0 script não latino na versão da API. Quantidade residual: snatch (medianas "Humor") e toy-story-3
+    (medianas "Final emocionante porém divisivo").
+  - **Achados da minha leitura (não substituem a do dono):** dallas-buyers-club pela API volta a descrever o arco do
+    protagonista; a NEG-D nova do conclave expressa aceitação ("aceita…, mesmo que…"). Os dois vão sinalizados no documento.
+  - **Documentos (só versão da API; os `leitura_publicacao_c22_lote_{2,3}.md` da versão local ficam como diagnóstico):**
+    `docs/arquivo-de-estudos/finetune-c22/leitura_api_c22_{repescagem,lote_2,lote_3}.md` + `_respostas.csv` (filme, publico,
+    ressalva) e `leitura_api_c22_fora.json`.
+  - **Eixo `livre` (decisão do dono, 2026-12-01, registrada como fechada no `ABERTO.md`):** condição cujo tema ficou no eixo
+    `livre` é RETIRADA, como na R13. Reaplicada sem nova chamada (US$ 0): moneyball POS-C, scarface-1983 POS-C e
+    the-dark-knight POS-B saem; os 3 passam (23 de 23) e vão para `leitura_api_c22_lote_4.md` (+ `_respostas.csv`), com a
+    condição retirada à vista. scarface-1983 tem 1 bullet com quantidade residual (medianas).
+  - **Medição de grafia do eixo (aprovada; MEDIDO, NEGATIVA):** nas respostas cruas da rotulagem, API 414 rótulos e C22
+    local 630 rótulos, **0** fora da taxonomia e **0** que a normalização (acento, caixa, separador) casaria com um eixo; os
+    4 temas sem eixo de cada rodada são `livre` explícito do modelo. Casamento normalizado NÃO implementado; nenhuma
+    condição volta (detalhe no `ABERTO.md`, 2026-12-01). Suíte completa: 3157 coletados = 3154 passaram + 3 pulados.
+
 ## O que NÃO foi medido
 
 - O que foi ENVIADO ao DeepSeek e o que ele devolveu (não gravado); quantos

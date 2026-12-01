@@ -1,0 +1,103 @@
+{
+ "fora": {},
+ "residuais": {
+  "scarface-1983": [
+   [
+    "medianas",
+    "Crítica à glamourização do crime e à idolatria do protagonista"
+   ]
+  ],
+  "snatch": [
+   [
+    "medianas",
+    "Humor"
+   ]
+  ],
+  "toy-story-3": [
+   [
+    "medianas",
+    "Final emocionante porém divisivo"
+   ]
+  ]
+ },
+ "ortografia_marcadas": {
+  "dallas-buyers-club": [
+   "cisgênero",
+   "premiável"
+  ],
+  "conclave": [
+   "comatose",
+   "tediante"
+  ],
+  "harry-potter-and-the-deathly-hallows-part-1": [
+   "Rony"
+  ],
+  "how-to-train-your-dragon": [
+   "reassisti-lo"
+  ],
+  "kill-bill-vol-2": [
+   "annoyingly",
+   "anticlimático"
+  ],
+  "men-in-black": [
+   "Elfman",
+   "live-action"
+  ],
+  "rango": [
+   "deconstrução"
+  ],
+  "saving-private-ryan": [
+   "anti-guerra"
+  ],
+  "snatch": [
+   "timing"
+  ],
+  "toy-story-3": [
+   "filler"
+  ],
+  "vertigo": [
+   "frame"
+  ],
+  "moneyball": [
+   "formulaico",
+   "formulaicos"
+  ],
+  "scarface-1983": [
+   "glamourização",
+   "over"
+  ]
+ },
+ "documentos": {
+  "repescagem": [
+   "1917",
+   "dallas-buyers-club",
+   "conclave"
+  ],
+  "lote_2": [
+   "harry-potter-and-the-deathly-hallows-part-1",
+   "how-to-train-your-dragon",
+   "kill-bill-vol-2",
+   "men-in-black",
+   "poor-things-2023",
+   "project-x-2012",
+   "punch-drunk-love",
+   "rango",
+   "saving-private-ryan"
+  ],
+  "lote_3": [
+   "snatch",
+   "spider-man-into-the-spider-verse",
+   "the-big-lebowski",
+   "the-good-the-bad-and-the-ugly",
+   "the-pursuit-of-happyness",
+   "toy-story-3",
+   "transformers",
+   "vertigo"
+  ],
+  "lote_4": [
+   "moneyball",
+   "scarface-1983",
+   "the-dark-knight"
+  ]
+ }
+}

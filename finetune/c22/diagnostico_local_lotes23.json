@@ -1,0 +1,612 @@
+{
+  "gerado_por": "scripts/c22_api.py diagnostico",
+  "utc": "2026-12-01T13:43:58.930526+00:00",
+  "etiqueta": "MEDIDO (validadores automáticos; nenhum rótulo humano)",
+  "o_que_e": "validadores de escrita (validacao_escrita.py) sobre a síntese LOCAL (Qwen3-8B + LoRA) dos 20 filmes dos lotes 2 e 3 do C22, antes da troca pela API. Diagnóstico do modelo local para a próxima rodada; o dono não leu esses textos.",
+  "fonte": "execucoes/c22-publicacao-2026-11-30/final/<slug>.json (fora do git) = finetune/c22/producao + fallback",
+  "dicionario": {
+    "projeto": "VERO (pt-BR, LibreOffice/dictionaries)",
+    "commit": "5cf23af85b47be6e398add826da1a02175be4238",
+    "data": "2021-11-12",
+    "aff_sha256": "21d8ad2a769a60e17e2b5ea4ef11d4d593a58b9e2a82d642ef82d6a4c5523865",
+    "dic_sha256": "a38bfb26b68ece2834e79fe83e48d5792652970ace12db89d1b9674bf9933183",
+    "licenca": "LGPLv3 / MPL",
+    "leitor": "spylls 0.1.7 (vendorizado, MPL 2.0)"
+  },
+  "notas": [
+    "ortografia NÃO reprova; taxa de falso positivo medida nos 35 do C22: ~29% das palavras sinalizadas (RESSALVAS_LEITURA / FINETUNE_REGISTRO, 2026-12-01)",
+    "ortografia_condicoes vem do DeepSeek (condições), não do modelo local: separado de propósito"
+  ],
+  "totais": {
+    "filmes": 20,
+    "palavras_sintese": 14724,
+    "temas": 360,
+    "ocorrencias_script_nao_latino": 0,
+    "filmes_com_script_nao_latino": 0,
+    "ocorrencias_ortografia_sintese": 23,
+    "campos_ortografia_sintese": 23,
+    "filmes_com_ortografia_sintese": 10,
+    "ocorrencias_ortografia_condicoes": 3,
+    "bullets_quantidade_pendente": 3,
+    "buckets_com_fallback_de_quantidade": 11,
+    "buckets_origem_c22_sem_fallback": 48,
+    "buckets_origem_c22_fallback_recusado_sem_ganho": 2,
+    "buckets_origem_c22_regerado": 1,
+    "buckets_origem_c22_fallback_aceito": 9
+  },
+  "palavras_sinalizadas_sintese": {
+    "entretentimento": 2,
+    "epicidade": 2,
+    "mizéria": 2,
+    "misinogia": 1,
+    "flashback": 1,
+    "gags": 1,
+    "screen": 1,
+    "charmo": 1,
+    "mascarata": 1,
+    "ripiar": 1,
+    "vibe": 1,
+    "seríos": 1,
+    "cómicos": 1,
+    "acção": 1,
+    "antiheroica": 1,
+    "maestría": 1,
+    "off": 1,
+    "sketch": 1,
+    "divisiveis": 1,
+    "arc": 1
+  },
+  "por_filme": {
+    "harry-potter-and-the-deathly-hallows-part-1": {
+      "lote": "lote_2",
+      "palavras_sintese": 793,
+      "temas": 18,
+      "script_nao_latino": [],
+      "ortografia_sintese": [],
+      "ortografia_condicoes": [],
+      "quantidade_pendente": [
+        [
+          "medianas",
+          "Falta de ação e avanço na trama"
+        ]
+      ],
+      "palavras_de_quantidade_no_texto_publicavel": 1,
+      "buckets_por_origem": {
+        "negativas": "c22_sem_fallback",
+        "medianas": "c22_fallback_recusado_sem_ganho",
+        "positivas": "c22_regerado"
+      },
+      "fallback_de_quantidade": {
+        "medianas": "recusado_sem_ganho"
+      }
+    },
+    "how-to-train-your-dragon": {
+      "lote": "lote_2",
+      "palavras_sintese": 744,
+      "temas": 18,
+      "script_nao_latino": [],
+      "ortografia_sintese": [],
+      "ortografia_condicoes": [],
+      "quantidade_pendente": [],
+      "palavras_de_quantidade_no_texto_publicavel": 0,
+      "buckets_por_origem": {
+        "negativas": "c22_sem_fallback",
+        "medianas": "c22_fallback_aceito",
+        "positivas": "c22_sem_fallback"
+      },
+      "fallback_de_quantidade": {
+        "medianas": "aceito"
+      }
+    },
+    "kill-bill-vol-2": {
+      "lote": "lote_2",
+      "palavras_sintese": 789,
+      "temas": 18,
+      "script_nao_latino": [],
+      "ortografia_sintese": [
+        {
+          "local": "negativas",
+          "campo": "tema",
+          "palavras": [
+            "Misinogia"
+          ]
+        },
+        {
+          "local": "medianas",
+          "campo": "exemplo_parafraseado",
+          "palavras": [
+            "flashback"
+          ]
+        }
+      ],
+      "ortografia_condicoes": [],
+      "quantidade_pendente": [
+        [
+          "positivas",
+          "Final e resolução da trama"
+        ]
+      ],
+      "palavras_de_quantidade_no_texto_publicavel": 1,
+      "buckets_por_origem": {
+        "negativas": "c22_sem_fallback",
+        "medianas": "c22_fallback_aceito",
+        "positivas": "c22_fallback_recusado_sem_ganho"
+      },
+      "fallback_de_quantidade": {
+        "medianas": "aceito",
+        "positivas": "recusado_sem_ganho"
+      }
+    },
+    "men-in-black": {
+      "lote": "lote_2",
+      "palavras_sintese": 734,
+      "temas": 18,
+      "script_nao_latino": [],
+      "ortografia_sintese": [
+        {
+          "local": "negativas",
+          "campo": "exemplo_parafraseado",
+          "palavras": [
+            "gags"
+          ]
+        },
+        {
+          "local": "negativas",
+          "campo": "exemplo_parafraseado",
+          "palavras": [
+            "screen"
+          ]
+        },
+        {
+          "local": "positivas",
+          "campo": "tema",
+          "palavras": [
+            "Charmo"
+          ]
+        }
+      ],
+      "ortografia_condicoes": [
+        {
+          "local": "vale_a_pena",
+          "campo": "condicao:POS-D",
+          "palavras": [
+            "tangible"
+          ]
+        }
+      ],
+      "quantidade_pendente": [],
+      "palavras_de_quantidade_no_texto_publicavel": 0,
+      "buckets_por_origem": {
+        "negativas": "c22_sem_fallback",
+        "medianas": "c22_fallback_aceito",
+        "positivas": "c22_sem_fallback"
+      },
+      "fallback_de_quantidade": {
+        "medianas": "aceito"
+      }
+    },
+    "moneyball": {
+      "lote": "lote_2",
+      "palavras_sintese": 680,
+      "temas": 18,
+      "script_nao_latino": [],
+      "ortografia_sintese": [],
+      "ortografia_condicoes": [],
+      "quantidade_pendente": [],
+      "palavras_de_quantidade_no_texto_publicavel": 0,
+      "buckets_por_origem": {
+        "negativas": "c22_sem_fallback",
+        "medianas": "c22_sem_fallback",
+        "positivas": "c22_sem_fallback"
+      },
+      "fallback_de_quantidade": {}
+    },
+    "poor-things-2023": {
+      "lote": "lote_2",
+      "palavras_sintese": 867,
+      "temas": 18,
+      "script_nao_latino": [],
+      "ortografia_sintese": [
+        {
+          "local": "negativas",
+          "campo": "exemplo_parafraseado",
+          "palavras": [
+            "mascarata"
+          ]
+        },
+        {
+          "local": "positivas",
+          "campo": "exemplo_parafraseado",
+          "palavras": [
+            "entretentimento"
+          ]
+        }
+      ],
+      "ortografia_condicoes": [],
+      "quantidade_pendente": [],
+      "palavras_de_quantidade_no_texto_publicavel": 0,
+      "buckets_por_origem": {
+        "negativas": "c22_sem_fallback",
+        "medianas": "c22_fallback_aceito",
+        "positivas": "c22_sem_fallback"
+      },
+      "fallback_de_quantidade": {
+        "medianas": "aceito"
+      }
+    },
+    "project-x-2012": {
+      "lote": "lote_2",
+      "palavras_sintese": 712,
+      "temas": 18,
+      "script_nao_latino": [],
+      "ortografia_sintese": [
+        {
+          "local": "negativas",
+          "campo": "exemplo_parafraseado",
+          "palavras": [
+            "ripiar"
+          ]
+        },
+        {
+          "local": "medianas",
+          "campo": "observacao_geral",
+          "palavras": [
+            "entretentimento"
+          ]
+        },
+        {
+          "local": "positivas",
+          "campo": "exemplo_parafraseado",
+          "palavras": [
+            "vibe"
+          ]
+        }
+      ],
+      "ortografia_condicoes": [
+        {
+          "local": "talvez_evite",
+          "campo": "condicao:NEG-D",
+          "palavras": [
+            "ripiar"
+          ]
+        }
+      ],
+      "quantidade_pendente": [],
+      "palavras_de_quantidade_no_texto_publicavel": 0,
+      "buckets_por_origem": {
+        "negativas": "c22_sem_fallback",
+        "medianas": "c22_sem_fallback",
+        "positivas": "c22_sem_fallback"
+      },
+      "fallback_de_quantidade": {}
+    },
+    "punch-drunk-love": {
+      "lote": "lote_2",
+      "palavras_sintese": 772,
+      "temas": 18,
+      "script_nao_latino": [],
+      "ortografia_sintese": [
+        {
+          "local": "medianas",
+          "campo": "exemplo_parafraseado",
+          "palavras": [
+            "seríos"
+          ]
+        },
+        {
+          "local": "positivas",
+          "campo": "exemplo_parafraseado",
+          "palavras": [
+            "cómicos"
+          ]
+        }
+      ],
+      "ortografia_condicoes": [],
+      "quantidade_pendente": [],
+      "palavras_de_quantidade_no_texto_publicavel": 0,
+      "buckets_por_origem": {
+        "negativas": "c22_sem_fallback",
+        "medianas": "c22_sem_fallback",
+        "positivas": "c22_sem_fallback"
+      },
+      "fallback_de_quantidade": {}
+    },
+    "rango": {
+      "lote": "lote_2",
+      "palavras_sintese": 641,
+      "temas": 18,
+      "script_nao_latino": [],
+      "ortografia_sintese": [
+        {
+          "local": "positivas",
+          "campo": "exemplo_parafraseado",
+          "palavras": [
+            "acção"
+          ]
+        }
+      ],
+      "ortografia_condicoes": [],
+      "quantidade_pendente": [],
+      "palavras_de_quantidade_no_texto_publicavel": 0,
+      "buckets_por_origem": {
+        "negativas": "c22_sem_fallback",
+        "medianas": "c22_sem_fallback",
+        "positivas": "c22_fallback_aceito"
+      },
+      "fallback_de_quantidade": {
+        "positivas": "aceito"
+      }
+    },
+    "saving-private-ryan": {
+      "lote": "lote_2",
+      "palavras_sintese": 699,
+      "temas": 18,
+      "script_nao_latino": [],
+      "ortografia_sintese": [
+        {
+          "local": "negativas",
+          "campo": "exemplo_parafraseado",
+          "palavras": [
+            "antiheroica"
+          ]
+        },
+        {
+          "local": "positivas",
+          "campo": "observacao_geral",
+          "palavras": [
+            "epicidade"
+          ]
+        },
+        {
+          "local": "positivas",
+          "campo": "exemplo_parafraseado",
+          "palavras": [
+            "maestría"
+          ]
+        },
+        {
+          "local": "positivas",
+          "campo": "tema",
+          "palavras": [
+            "Epicidade"
+          ]
+        }
+      ],
+      "ortografia_condicoes": [],
+      "quantidade_pendente": [
+        [
+          "positivas",
+          "Duração e ritmo"
+        ]
+      ],
+      "palavras_de_quantidade_no_texto_publicavel": 1,
+      "buckets_por_origem": {
+        "negativas": "c22_sem_fallback",
+        "medianas": "c22_sem_fallback",
+        "positivas": "c22_fallback_aceito"
+      },
+      "fallback_de_quantidade": {
+        "positivas": "aceito"
+      }
+    },
+    "scarface-1983": {
+      "lote": "lote_3",
+      "palavras_sintese": 723,
+      "temas": 18,
+      "script_nao_latino": [],
+      "ortografia_sintese": [],
+      "ortografia_condicoes": [],
+      "quantidade_pendente": [],
+      "palavras_de_quantidade_no_texto_publicavel": 0,
+      "buckets_por_origem": {
+        "negativas": "c22_sem_fallback",
+        "medianas": "c22_sem_fallback",
+        "positivas": "c22_sem_fallback"
+      },
+      "fallback_de_quantidade": {}
+    },
+    "snatch": {
+      "lote": "lote_3",
+      "palavras_sintese": 642,
+      "temas": 18,
+      "script_nao_latino": [],
+      "ortografia_sintese": [
+        {
+          "local": "negativas",
+          "campo": "exemplo_parafraseado",
+          "palavras": [
+            "off"
+          ]
+        },
+        {
+          "local": "medianas",
+          "campo": "tema",
+          "palavras": [
+            "mizéria"
+          ]
+        },
+        {
+          "local": "medianas",
+          "campo": "exemplo_parafraseado",
+          "palavras": [
+            "mizéria"
+          ]
+        }
+      ],
+      "ortografia_condicoes": [
+        {
+          "local": "talvez_evite",
+          "campo": "condicao:NEG-C",
+          "palavras": [
+            "off"
+          ]
+        }
+      ],
+      "quantidade_pendente": [],
+      "palavras_de_quantidade_no_texto_publicavel": 0,
+      "buckets_por_origem": {
+        "negativas": "c22_sem_fallback",
+        "medianas": "c22_sem_fallback",
+        "positivas": "c22_sem_fallback"
+      },
+      "fallback_de_quantidade": {}
+    },
+    "spider-man-into-the-spider-verse": {
+      "lote": "lote_3",
+      "palavras_sintese": 720,
+      "temas": 18,
+      "script_nao_latino": [],
+      "ortografia_sintese": [],
+      "ortografia_condicoes": [],
+      "quantidade_pendente": [],
+      "palavras_de_quantidade_no_texto_publicavel": 0,
+      "buckets_por_origem": {
+        "negativas": "c22_sem_fallback",
+        "medianas": "c22_sem_fallback",
+        "positivas": "c22_sem_fallback"
+      },
+      "fallback_de_quantidade": {}
+    },
+    "the-big-lebowski": {
+      "lote": "lote_3",
+      "palavras_sintese": 679,
+      "temas": 18,
+      "script_nao_latino": [],
+      "ortografia_sintese": [],
+      "ortografia_condicoes": [],
+      "quantidade_pendente": [],
+      "palavras_de_quantidade_no_texto_publicavel": 0,
+      "buckets_por_origem": {
+        "negativas": "c22_sem_fallback",
+        "medianas": "c22_sem_fallback",
+        "positivas": "c22_sem_fallback"
+      },
+      "fallback_de_quantidade": {}
+    },
+    "the-dark-knight": {
+      "lote": "lote_3",
+      "palavras_sintese": 1062,
+      "temas": 18,
+      "script_nao_latino": [],
+      "ortografia_sintese": [],
+      "ortografia_condicoes": [],
+      "quantidade_pendente": [],
+      "palavras_de_quantidade_no_texto_publicavel": 0,
+      "buckets_por_origem": {
+        "negativas": "c22_sem_fallback",
+        "medianas": "c22_fallback_aceito",
+        "positivas": "c22_sem_fallback"
+      },
+      "fallback_de_quantidade": {
+        "medianas": "aceito"
+      }
+    },
+    "the-good-the-bad-and-the-ugly": {
+      "lote": "lote_3",
+      "palavras_sintese": 723,
+      "temas": 18,
+      "script_nao_latino": [],
+      "ortografia_sintese": [],
+      "ortografia_condicoes": [],
+      "quantidade_pendente": [],
+      "palavras_de_quantidade_no_texto_publicavel": 0,
+      "buckets_por_origem": {
+        "negativas": "c22_sem_fallback",
+        "medianas": "c22_sem_fallback",
+        "positivas": "c22_fallback_aceito"
+      },
+      "fallback_de_quantidade": {
+        "positivas": "aceito"
+      }
+    },
+    "the-pursuit-of-happyness": {
+      "lote": "lote_3",
+      "palavras_sintese": 746,
+      "temas": 18,
+      "script_nao_latino": [],
+      "ortografia_sintese": [
+        {
+          "local": "negativas",
+          "campo": "exemplo_parafraseado",
+          "palavras": [
+            "sketch"
+          ]
+        }
+      ],
+      "ortografia_condicoes": [],
+      "quantidade_pendente": [],
+      "palavras_de_quantidade_no_texto_publicavel": 0,
+      "buckets_por_origem": {
+        "negativas": "c22_sem_fallback",
+        "medianas": "c22_sem_fallback",
+        "positivas": "c22_sem_fallback"
+      },
+      "fallback_de_quantidade": {}
+    },
+    "toy-story-3": {
+      "lote": "lote_3",
+      "palavras_sintese": 658,
+      "temas": 18,
+      "script_nao_latino": [],
+      "ortografia_sintese": [
+        {
+          "local": "medianas",
+          "campo": "exemplo_parafraseado",
+          "palavras": [
+            "divisiveis"
+          ]
+        },
+        {
+          "local": "positivas",
+          "campo": "exemplo_parafraseado",
+          "palavras": [
+            "arc"
+          ]
+        }
+      ],
+      "ortografia_condicoes": [],
+      "quantidade_pendente": [],
+      "palavras_de_quantidade_no_texto_publicavel": 0,
+      "buckets_por_origem": {
+        "negativas": "c22_fallback_aceito",
+        "medianas": "c22_sem_fallback",
+        "positivas": "c22_sem_fallback"
+      },
+      "fallback_de_quantidade": {
+        "negativas": "aceito"
+      }
+    },
+    "transformers": {
+      "lote": "lote_3",
+      "palavras_sintese": 733,
+      "temas": 18,
+      "script_nao_latino": [],
+      "ortografia_sintese": [],
+      "ortografia_condicoes": [],
+      "quantidade_pendente": [],
+      "palavras_de_quantidade_no_texto_publicavel": 0,
+      "buckets_por_origem": {
+        "negativas": "c22_sem_fallback",
+        "medianas": "c22_sem_fallback",
+        "positivas": "c22_sem_fallback"
+      },
+      "fallback_de_quantidade": {}
+    },
+    "vertigo": {
+      "lote": "lote_3",
+      "palavras_sintese": 607,
+      "temas": 18,
+      "script_nao_latino": [],
+      "ortografia_sintese": [],
+      "ortografia_condicoes": [],
+      "quantidade_pendente": [],
+      "palavras_de_quantidade_no_texto_publicavel": 0,
+      "buckets_por_origem": {
+        "negativas": "c22_sem_fallback",
+        "medianas": "c22_sem_fallback",
+        "positivas": "c22_sem_fallback"
+      },
+      "fallback_de_quantidade": {}
+    }
+  }
+}
