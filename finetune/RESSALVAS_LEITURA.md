@@ -93,3 +93,29 @@ the-big-lebowski, moneyball): 13 S e 10 N. Publicado só o voto original (4 S).
    (medir contra rótulo manual antes de implementar).
 3. **Perda de precisão ao resumir** (men-in-black, snatch, the-dark-knight) e **resíduo de tradução** (annoyingly,
    comatose).
+
+## Gate revisado (2026-12-02) — 11 dos 19 N publicados pelo voto do dono
+
+Regra: `docs/LEITURA_TRAMA.md` (reprova × ressalva). Proposta e voto: `docs/arquivo-de-estudos/finetune-c22/reclassificacao_19.md`.
+Texto não editado; as ressalvas abaixo são as da tabela da rodada da API.
+
+| Filme | Ressalva | Observação |
+|---|---|---|
+| 1917 | "câmera em primeira pessoa… jogo eletrônico" (medianas) | imprecisão atribuída ao grupo de reviews |
+| kill-bill-vol-2 | confronto Noiva × Elle; "annoyingly falante" | cena citada para comentar; palavra em inglês isolada |
+| snatch | POS-A "papel cômico e difícil de Brad Pitt" | perda de precisão |
+| spider-man-into-the-spider-verse | "O filme é muito superestimado" (voz própria); NEG-E circular | NEG-B ("Superestimado") retida pela R13, não vai ao ar |
+| the-big-lebowski | NEG-A "não riu…" | condição fraca, compreensível |
+| moneyball | "Phillip Seymour Hoffman" | grafia de nome |
+| dallas-buyers-club | "se torna herói da comunidade" | **decisão do dono**: a proposta era N (estado final do arco) |
+| rango | "de mentiroso e covarde a herói verdadeiro"; "deconstrução" | **decisão do dono**: a proposta era N (estado final do arco) |
+| conclave | NEG-D invertida ("aceita belos contrastes…") | **decisão do dono contra a regra do gate** (condição invertida = REPROVA) |
+| poor-things-2023 | NEG-F invertida ("tolera ressalvas ao filme…") | **decisão do dono contra a regra do gate** |
+| vertigo | "papéis distintos", "moldar a mulher" (negativas e NEG-D) | **decisão do dono contra a régua**: trechos 8, 9 e 10 julgados NÃO PODE e publicados |
+
+Ficam N e vão para a regeração: harry-potter-and-the-deathly-hallows-part-1, how-to-train-your-dragon, project-x-2012,
+punch-drunk-love, saving-private-ryan, toy-story-3, scarface-1983, the-dark-knight.
+
+**Para o modelo (PROPOSTO):** os 3 publicados contra a regra continuam sendo EXEMPLOS DE DEFEITO para treino e para o
+gabarito do revisor: o voto de publicar não muda o rótulo do trecho.
+

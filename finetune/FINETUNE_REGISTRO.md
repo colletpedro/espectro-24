@@ -1866,6 +1866,19 @@ Registro de fatos que já estavam nos commits e não neste arquivo. Nada foi ree
   - **Achado:** a troca da síntese local pela API NÃO resolveu o spoiler de trama (10 dos 19 N); condição invertida em
     "Talvez evite" apareceu em 5 filmes (estágio de condições). Ver os padrões em `RESSALVAS_LEITURA.md`.
 
+## Gate revisado e reclassificação dos 19 N (2026-12-01 e 2026-12-02)
+
+- **Regra do gate (2026-12-01):** REPROVA × RESSALVA em `docs/LEITURA_TRAMA.md` e no SPEC (repositório principal,
+  `a9c145c`); o cabeçalho dos documentos de leitura a copia.
+- **Revisor de defeitos (MEDIDO, 2026-12-01):** NEGATIVO em todos os tipos na validação (`finetune/revisor/RELATORIO.md`);
+  a leitura do dono continua sendo o único gate. US$ 0,0401.
+- **Reclassificação (2026-12-02):** proposta 6 S / 13 N; voto do dono 11 S / 8 N (`reclassificacao_19.md`). Três publicam
+  contra a própria regra, por decisão confirmada do dono: vertigo (spoiler), conclave e poor-things-2023 (condição
+  invertida). Ressalvas em `RESSALVAS_LEITURA.md`.
+- **Publicado (repositório principal):** commit `4218b00`, 158 filmes; suíte completa verde (3104 passaram + 23 pulados).
+  Push pendente: depende do aval do dono para `rango` e `snatch` na lista nomeada do hero (pHash 0 e 8, limiar 14) e da
+  ordem com a publicação de outra sessão.
+
 ## O que NÃO foi medido
 
 - O que foi ENVIADO ao DeepSeek e o que ele devolveu (não gravado); quantos
