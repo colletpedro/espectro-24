@@ -97,3 +97,10 @@ def test_regua_sem_marcadores_falha_em_vez_de_cair_no_criterio_antigo(monkeypatc
     monkeypatch.setattr(LP, "ARQ_REGUA", arq)
     with pytest.raises(ValueError, match="marcadores"):
         LP.regua_de_trama()
+
+
+def test_cabecalho_da_leitura_traz_a_regra_do_gate_reprova_e_ressalva():
+    import leitura_publicacao_c22 as LP
+    for cab in (LA.cabecalho("x", "x.csv"), LP.cabecalho("x")):
+        texto = "\n".join(cab)
+        assert "REPROVA (`N`)" in texto and "RESSALVA (`S`" in texto

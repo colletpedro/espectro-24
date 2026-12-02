@@ -4139,3 +4139,21 @@ concordem em contagem e slugs, e que os arquivos servidos estejam versionados
 e sem modificação pendente. O hook `.githooks/pre-push` roda esse teste e
 bloqueia o push se falhar (ativação: `git config core.hooksPath .githooks`,
 no README).
+
+---
+
+## Gate de leitura do dono: reprova × ressalva (2026-12-01)
+
+### REGRA: só reprova o que impede a leitura ou engana; o resto é ressalva
+
+Decisão do dono. Na leitura antes da publicação, cada filme recebe `S` ou `N`:
+
+- **REPROVA (`N`):** spoiler concreto pela régua de spoiler; frase quebrada ou trecho em outra língua ou alfabeto;
+  condição invertida que o código não conseguiu corrigir; afirmação falsa sobre o filme.
+- **RESSALVA (`S`, registrada em `finetune/RESSALVAS_LEITURA.md` para melhorar o modelo):** acento ou palavra errada
+  isolada; condição fraca, mas compreensível; imprecisão menor; voz um pouco própria.
+
+A régua de spoiler e esta regra têm fonte única em `docs/LEITURA_TRAMA.md`; os cabeçalhos dos documentos de leitura
+são gerados a partir dela. Texto publicado continua sem edição à mão: o que reprova volta para a geração.
+É regra de processo, não de artefato: `SPEC_VERSION` não sobe.
+

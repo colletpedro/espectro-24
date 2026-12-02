@@ -100,17 +100,22 @@ def film(doc: dict, titulo: str, so_buckets: tuple[str, ...] = BUCKETS, desconhe
 ARQ_REGUA = ROOT / "docs" / "LEITURA_TRAMA.md"
 
 
-def regua_de_trama() -> list[str]:
-    """As linhas da régua de spoiler entre `<!-- regua:inicio -->` e `<!-- regua:fim -->` de `docs/LEITURA_TRAMA.md`
-    (fonte única; o cabeçalho de todo documento de leitura vem daqui). Sem os marcadores, falha: nunca cai no antigo."""
+def _bloco_marcado(nome: str) -> list[str]:
     t = ARQ_REGUA.read_text(encoding="utf-8")
-    ini, fim = "<!-- regua:inicio -->", "<!-- regua:fim -->"
+    ini, fim = f"<!-- {nome}:inicio -->", f"<!-- {nome}:fim -->"
     if t.count(ini) != 1 or t.count(fim) != 1 or t.index(ini) > t.index(fim):
-        raise ValueError(f"{ARQ_REGUA}: marcadores da régua ausentes ou fora de ordem")
+        raise ValueError(f"{ARQ_REGUA}: marcadores `{nome}` ausentes ou fora de ordem")
     linhas = t.split(ini, 1)[1].split(fim, 1)[0].strip().splitlines()
     if not linhas:
-        raise ValueError(f"{ARQ_REGUA}: régua vazia")
+        raise ValueError(f"{ARQ_REGUA}: bloco `{nome}` vazio")
     return linhas
+
+
+def regua_de_trama() -> list[str]:
+    """A régua de spoiler e a regra do gate (reprova × ressalva), entre os marcadores `regua` e `gate` de
+    `docs/LEITURA_TRAMA.md` (fonte única; o cabeçalho de todo documento de leitura vem daqui). Sem os marcadores,
+    falha: nunca cai num critério antigo."""
+    return _bloco_marcado("regua") + [""] + _bloco_marcado("gate")
 
 
 def cabecalho(titulo: str) -> list[str]:

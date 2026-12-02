@@ -1,7 +1,8 @@
 # Leitura de trama — régua de spoiler
 
-Fonte única da régua usada na leitura do dono. Os scripts de leitura (`scripts/leitura_publicacao_c22.py`,
-`scripts/leitura_api_c22.py`) copiam para o cabeçalho de cada documento o trecho entre os marcadores abaixo.
+Fonte única da régua de spoiler e da regra do gate usadas na leitura do dono. Os scripts de leitura
+(`scripts/leitura_publicacao_c22.py`, `scripts/leitura_api_c22.py`) copiam para o cabeçalho de cada documento os
+trechos entre os marcadores abaixo (`regua` e `gate`).
 Mudou a régua aqui, o próximo documento gerado já sai com ela.
 
 Histórico: o critério anterior (⚑ TRAMA / ◐ borda, até 2026-12-01) e as tabelas marcadas com ele ficam em
@@ -14,6 +15,13 @@ Histórico: o critério anterior (⚑ TRAMA / ◐ borda, até 2026-12-01) e as t
 - **PODE:** premissa (sinopse ou trailer), tom, gênero, temas, atuações; qualificações abstratas do final ou do arco ("final emocionante", "o desfecho surpreende", "a amizade supera as diferenças", "há uma jornada de transformação"); opinião sobre a abordagem do filme.
 - **Teste em uma linha:** a frase conta O QUE ACONTECE ou só COMO O FILME É?
 <!-- regua:fim -->
+
+<!-- gate:inicio -->
+**Regra do gate** (do dono, 2026-12-01; `docs/LEITURA_TRAMA.md`):
+
+- **REPROVA (`N`):** spoiler concreto pela régua; frase quebrada ou trecho em outra língua ou alfabeto; condição invertida que o código não conseguiu corrigir; afirmação falsa sobre o filme.
+- **RESSALVA (`S`, anote na coluna `ressalva`; vai para `RESSALVAS_LEITURA.md` para melhorar o modelo):** acento ou palavra errada isolada; condição fraca, mas compreensível; imprecisão menor; voz um pouco própria.
+<!-- gate:fim -->
 
 ## Respostas do dono à revisão pela régua (`docs/arquivo-de-estudos/finetune-c22/regua_spoiler_revisao.md`, ramo `finetune`)
 
