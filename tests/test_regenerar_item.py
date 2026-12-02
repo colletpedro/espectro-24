@@ -260,6 +260,36 @@ def test_exemplo_antigo_ausente_em_eixos_nao_grava(cena, livro):
     assert _hash_dos_arquivos(cena.pasta) == antes
 
 
+def test_tema_so_em_temas_no_mesmo_eixo_grava_com_zero_celulas(cena, livro):
+    """Decisão do dono (2026-12-02): tema que está em `eixos` só como nome secundário
+    (`temas_no_mesmo_eixo`, sem cópia do exemplo) é regenerado com 0 células trocadas."""
+    d = _ler(cena.pasta / "bullets.json")
+    d["eixos"] = {"positivas": {"foto": {"tema": "Fotografia", "exemplo_parafraseado": "A fotografia em preto e branco é elogiada.",
+                                         "temas_no_mesmo_eixo": [TEMA]}}}
+    (cena.pasta / "bullets.json").write_text(json.dumps(d, ensure_ascii=False), encoding="utf-8")
+    livro.configurar([_json(OUTRO)])
+    r = _rodar(cena)
+    assert r["depois"] == OUTRO and r["celulas_eixos"] == 0
+    depois = _ler(cena.pasta / "bullets.json")
+    assert ANTIGO not in json.dumps(depois["eixos"], ensure_ascii=False)
+    assert depois["buckets"][1]["temas"][1]["exemplo_parafraseado"] == OUTRO
+
+
+def test_texto_antigo_que_sobra_em_eixos_nao_grava(cena, livro):
+    """O texto antigo copiado sob OUTRO tema (célula que a troca não alcança) impede a gravação."""
+    d = _ler(cena.pasta / "bullets.json")
+    d["eixos"]["positivas"]["contexto"]["temas_no_mesmo_eixo"] = []
+    d["eixos"]["positivas"]["outra"] = {"tema": "Outro tema", "exemplo_parafraseado": ANTIGO}
+    d["eixos"]["positivas"].pop("contexto")
+    d["eixos"]["positivas"]["foto"]["temas_no_mesmo_eixo"] = [TEMA]
+    (cena.pasta / "bullets.json").write_text(json.dumps(d, ensure_ascii=False), encoding="utf-8")
+    livro.configurar([_json(OUTRO)])
+    antes = _hash_dos_arquivos(cena.pasta)
+    with pytest.raises(AssertionError, match="sobra em `eixos`"):
+        _rodar(cena)
+    assert _hash_dos_arquivos(cena.pasta) == antes
+
+
 def test_amostra_divergente_recusa_antes_de_chamar(cena, livro, monkeypatch):
     from espectro24 import pipeline as P
     monkeypatch.setattr(P, "amostra_do_bruto",

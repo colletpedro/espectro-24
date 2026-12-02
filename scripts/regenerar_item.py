@@ -80,6 +80,17 @@ def _trocar_no_eixos(no, tema: str, antigo: str, novo: str) -> int:
     return n
 
 
+def _so_em_temas_no_mesmo_eixo(no, tema: str) -> bool:
+    """O tema aparece em alguma lista `temas_no_mesmo_eixo` de `eixos` (sem célula própria)."""
+    if isinstance(no, dict):
+        if tema in (no.get("temas_no_mesmo_eixo") or []):
+            return True
+        return any(_so_em_temas_no_mesmo_eixo(v, tema) for v in no.values())
+    if isinstance(no, list):
+        return any(_so_em_temas_no_mesmo_eixo(v, tema) for v in no)
+    return False
+
+
 REFORCO_RETENTATIVA = (
     "\n\nREFORÇO — a resposta anterior não passou nas validações (JSON, idioma, aspas, "
     "quantidade vaga ou palavras coladas). Refaça com atenção à grafia e SEM nenhum evento da trama.")
@@ -167,7 +178,11 @@ def regenerar_exemplo(out: Path, slug: str, bucket_nome: str, tema_nome: str, *,
     tema["exemplo_parafraseado"] = texto
     tema["aspas_removidas"] = bool(aspas)
     n_eixos = _trocar_no_eixos(doc.get("eixos"), tema_nome, antigo, texto)
-    assert n_eixos >= 1, "o exemplo antigo não aparece em `eixos`"
+    # 0 células só é aceito quando o tema está em `eixos` APENAS como nome secundário
+    # (`temas_no_mesmo_eixo`, sem cópia do exemplo) — decisão do dono, 2026-12-02.
+    if n_eixos == 0:
+        assert _so_em_temas_no_mesmo_eixo(doc.get("eixos"), tema_nome), "o exemplo antigo não aparece em `eixos`"
+        assert antigo not in json.dumps(doc.get("eixos"), ensure_ascii=False), "o texto antigo sobra em `eixos`"
     # a validação do bucket (mesma de `rodar_filme`) e o doc de volta
     estado = IPP.ler(p / "estado.json")
     estado["validadores_bullets"][bucket_nome] = validar_publicado(bdoc)
