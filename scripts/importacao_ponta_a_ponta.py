@@ -42,7 +42,10 @@ from espectro24.atomico import escrever_atomico  # noqa: E402
 
 OUT = ROOT / "execucoes" / "importacao-manual-2026-11-26"
 DS = "deepseek-ai/DeepSeek-V4.1-Flash-1017"
-TETO_USD = "1.50"
+# Teto de uma sessão NOVA: US$ 2,00 (decisão do dono, 2026-12-02; com a concorrência 20 da
+# classificação, a reserva de pior caso passava de US$ 1,50 com ~US$ 0,32 gastos no lote 5-7).
+# Sessão já aberta mantém o teto gravado no seu livro-caixa (imutável): ver `teto_da_sessao`.
+TETO_USD = "2.00"
 SLUGS = ("boogie-nights", "primetime-2026")
 
 
@@ -70,10 +73,27 @@ def sha(p):
     return hashlib.sha256(Path(p).read_bytes()).hexdigest()
 
 
+def teto_da_sessao(pasta=None) -> str:
+    """O teto da sessão em `pasta` (default OUT): o gravado no `caixa.sqlite3`, se a sessão já
+    existe (a configuração persistida é imutável), senão `TETO_USD`."""
+    import sqlite3
+    from decimal import Decimal
+    db = Path(pasta or OUT) / "caixa.sqlite3"
+    if db.exists():
+        with sqlite3.connect(db) as c:
+            try:
+                linha = c.execute("SELECT teto FROM config WHERE id=1").fetchone()
+            except sqlite3.OperationalError:
+                linha = None
+        if linha:
+            return str((Decimal(linha[0]) / Decimal(10**9)).quantize(Decimal("0.01")))
+    return TETO_USD
+
+
 def ambiente():
     from dotenv import load_dotenv
     load_dotenv(ROOT / ".env")
-    os.environ.update(FEATHERLESS_SESSION_DIR=str(OUT), FEATHERLESS_TETO_USD=TETO_USD,
+    os.environ.update(FEATHERLESS_SESSION_DIR=str(OUT), FEATHERLESS_TETO_USD=teto_da_sessao(),
                       FEATHERLESS_ETAPA="1")
     os.environ.pop("FEATHERLESS_PRAZO_UTC", None)
 
@@ -206,7 +226,7 @@ def rodar_filme(slug):
     estado.update(estado="gerado", fim_utc=datetime.now(timezone.utc).isoformat())
     salvar(estado_p, estado)
     conferir_invariantes()
-    print(slug, "gerado", F.Sessao(OUT, TETO_USD, etapa="1").resumo())
+    print(slug, "gerado", F.Sessao(OUT, teto_da_sessao(), etapa="1").resumo())
 
 
 def custo_por_estagio():
@@ -229,7 +249,7 @@ def custo_por_estagio():
 def relatorio():
     from espectro24 import featherless as F
     ambiente()
-    saida = {"sessao": F.Sessao(OUT, TETO_USD, etapa="1").resumo()}
+    saida = {"sessao": F.Sessao(OUT, teto_da_sessao(), etapa="1").resumo()}
     saida["custo_por_estagio"], saida["custo_por_filme"] = custo_por_estagio()
     try:
         saida["saldo_final"] = conta("credits/balance")
