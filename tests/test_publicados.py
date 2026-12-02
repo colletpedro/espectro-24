@@ -39,7 +39,7 @@ def _data_js() -> dict:
 
 def test_lista_versionada_sem_repeticao(bd):
     slugs = bd.ler_publicados()
-    assert len(slugs) == len(set(slugs)) == 159  # 2026-12-01: + men-in-black; + the-good-the-bad-and-the-ugly, the-pursuit-of-happyness, transformers (C22 pela API); 2026-12-02: + 12 dos lotes 5-7 importados à mão
+    assert len(slugs) == len(set(slugs)) == 170  # 2026-12-02: + 11 do C22 pelo gate revisado. 2026-12-01: + men-in-black; + the-good-the-bad-and-the-ugly, the-pursuit-of-happyness, transformers (C22 pela API); 2026-12-02: + 12 dos lotes 5-7 importados à mão
     assert slugs == sorted(slugs)
 
 

@@ -4,10 +4,8 @@
  "fonte_sha256": "0e5c436d8263af3afec1b899ac85402a97b0bbb0e74b139ef82bdd1fe508f61d",
  "titulo_en": "Spirited Away",
  "textos": {
-  "Roteiro confuso e sem sentido": "Confusing, senseless script",
   "Reviews descrevem a história como desconexa e sem um fio condutor claro, com eventos que parecem aleatórios e sem explicação, dificultando o envolvimento com a trama.": "Reviews describe the story as disjointed and without a clear thread, with events that seem random and unexplained, making it hard to get involved in the plot.",
   "Espectadores consideram o filme superestimado e relatam decepção, sentindo que não corresponde à fama e às expectativas criadas.": "Viewers consider the film overrated and report disappointment, feeling that it doesn't live up to its fame and the expectations created.",
-  "Animação bonita, mas insuficiente": "Beautiful animation, but not enough",
   "A animação é elogiada pela beleza, porém vista como o único ponto positivo em meio a críticas à história e ao desenvolvimento.": "The animation is praised for its beauty, but seen as the only positive amid criticism of the story and its development.",
   "Personagens e diálogos fracos": "Weak characters and dialogue",
   "Críticas apontam personagens pouco cativantes ou irritantes, diálogos sem riqueza e falta de conexão emocional com a jornada.": "Critics point to characters who are unengaging or irritating, dialogue lacking richness and no emotional connection with the journey.",
@@ -42,5 +40,8 @@
   "se interessa por uma protagonista que evolui de medrosa a independente e confiante": "are interested in a protagonist who evolves from fearful to independent and confident",
   "se incomoda com histórias desconexas, sem fio condutor e de eventos inexplicados": "are bothered by disjointed stories with no clear thread and unexplained events"
  },
- "_orfaos": {}
+ "_orfaos": {
+  "Roteiro confuso e sem sentido": "Confusing, senseless script",
+  "Animação bonita, mas insuficiente": "Beautiful animation, but not enough"
+ }
 }

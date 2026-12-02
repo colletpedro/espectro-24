@@ -50,6 +50,47 @@
    "titulo_difere_do_logo": false,
    "tmdb_id": 389
   },
+  "1917": {
+   "classe": "escuro_cor",
+   "classe_medida": "escuro_cor",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 1296,
+    "file_path": "/wwSU87KF5cqBLI4ani5vOnYIErh.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 3194,
+    "medida_w500": {
+     "altura_medida": 203,
+     "contraste_wcag": 2.683,
+     "croma_medio": 0.2524,
+     "fracao_escura": 0.6663,
+     "fracao_opaca": 0.5476,
+     "largura_medida": 500,
+     "luminancia_media": 0.2564,
+     "luminancia_relativa_media": 0.0992,
+     "pixels_opacos": 55584,
+     "saturacao_media": 0.5717,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "1917",
+    "vote_average": 3.334,
+    "vote_count": 2
+   },
+   "logos_disponiveis": {
+    "en": 11,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 11,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 530915
+  },
   "2001-a-space-odyssey": {
    "classe": "claro",
    "classe_medida": "claro",
@@ -1198,6 +1239,47 @@
    "titulo_difere_do_logo": false,
    "tmdb_id": 11216
   },
+  "conclave": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 638,
+    "file_path": "/hp9dYNAV9vR5CHYSOzgpqMeEkZk.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 4319,
+    "medida_w500": {
+     "altura_medida": 74,
+     "contraste_wcag": 18.869,
+     "croma_medio": 0.0,
+     "fracao_escura": 0.0,
+     "fracao_opaca": 0.206,
+     "largura_medida": 500,
+     "luminancia_media": 0.9996,
+     "luminancia_relativa_media": 0.9992,
+     "pixels_opacos": 7621,
+     "saturacao_media": 0.0,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Conclave",
+    "vote_average": 10.0,
+    "vote_count": 9
+   },
+   "logos_disponiveis": {
+    "en": 8,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 8,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 974576
+  },
   "cujo": {
    "classe": "claro",
    "classe_medida": "claro",
@@ -1279,6 +1361,47 @@
    "reutiliza_logo_pt": true,
    "titulo_difere_do_logo": false,
    "tmdb_id": 36095
+  },
+  "dallas-buyers-club": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 2340,
+    "file_path": "/tBCEsNStgdxJ1xQiqHPJIuXTEcQ.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 2913,
+    "medida_w500": {
+     "altura_medida": 402,
+     "contraste_wcag": 6.474,
+     "croma_medio": 0.3317,
+     "fracao_escura": 0.0,
+     "fracao_opaca": 0.2148,
+     "largura_medida": 500,
+     "luminancia_media": 0.539,
+     "luminancia_relativa_media": 0.31,
+     "pixels_opacos": 43176,
+     "saturacao_media": 0.5158,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Dallas Buyers Club",
+    "vote_average": 3.334,
+    "vote_count": 1
+   },
+   "logos_disponiveis": {
+    "en": 9,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 9,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 152532
   },
   "detachment": {
    "classe": "claro",
@@ -2797,6 +2920,47 @@
    "titulo_difere_do_logo": false,
    "tmdb_id": 329
   },
+  "kill-bill-vol-2": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 1281,
+    "file_path": "/oWnoYWltTGSfTcUZrXYHwJ3Fl9j.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 3284,
+    "medida_w500": {
+     "altura_medida": 195,
+     "contraste_wcag": 13.7,
+     "croma_medio": 0.6415,
+     "fracao_escura": 0.0832,
+     "fracao_opaca": 0.6072,
+     "largura_medida": 500,
+     "luminancia_media": 0.8051,
+     "luminancia_relativa_media": 0.7118,
+     "pixels_opacos": 59203,
+     "saturacao_media": 0.6659,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Kill Bill: Vol. 2",
+    "vote_average": 3.334,
+    "vote_count": 1
+   },
+   "logos_disponiveis": {
+    "en": 15,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 15,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 393
+  },
   "la-haine": {
    "classe": "claro",
    "classe_medida": "claro",
@@ -3247,6 +3411,47 @@
    "reutiliza_logo_pt": false,
    "titulo_difere_do_logo": false,
    "tmdb_id": 3082
+  },
+  "moneyball": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 393,
+    "file_path": "/oXfvfPZGsqg42bX6mwK2QhPzy1m.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 3840,
+    "medida_w500": {
+     "altura_medida": 51,
+     "contraste_wcag": 18.867,
+     "croma_medio": 0.0,
+     "fracao_escura": 0.0,
+     "fracao_opaca": 0.4186,
+     "largura_medida": 498,
+     "luminancia_media": 0.9996,
+     "luminancia_relativa_media": 0.9991,
+     "pixels_opacos": 10632,
+     "saturacao_media": 0.0,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Moneyball",
+    "vote_average": 0.0,
+    "vote_count": 0
+   },
+   "logos_disponiveis": {
+    "en": 3,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 3,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 60308
   },
   "mother-2017": {
    "classe": "claro",
@@ -3740,6 +3945,47 @@
    "titulo_difere_do_logo": false,
    "tmdb_id": 792
   },
+  "poor-things-2023": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 1299,
+    "file_path": "/jrOkl4kulRFFn39pmxs066p5vSA.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 2233,
+    "medida_w500": {
+     "altura_medida": 291,
+     "contraste_wcag": 18.861,
+     "croma_medio": 0.0,
+     "fracao_escura": 0.0,
+     "fracao_opaca": 0.1225,
+     "largura_medida": 500,
+     "luminancia_media": 0.9995,
+     "luminancia_relativa_media": 0.9988,
+     "pixels_opacos": 17820,
+     "saturacao_media": 0.0,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Poor Things",
+    "vote_average": 3.334,
+    "vote_count": 1
+   },
+   "logos_disponiveis": {
+    "en": 5,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 5,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 792307
+  },
   "porco-rosso": {
    "classe": "claro",
    "classe_medida": "claro",
@@ -3985,6 +4231,47 @@
    "reutiliza_logo_pt": false,
    "titulo_difere_do_logo": false,
    "tmdb_id": 680
+  },
+  "rango": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 1200,
+    "file_path": "/cufyuJsl0jJL3y6VQWTL0TFo3wX.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 2614,
+    "medida_w500": {
+     "altura_medida": 230,
+     "contraste_wcag": 15.9,
+     "croma_medio": 0.0216,
+     "fracao_escura": 0.0169,
+     "fracao_opaca": 0.4526,
+     "largura_medida": 500,
+     "luminancia_media": 0.8782,
+     "luminancia_relativa_media": 0.8341,
+     "pixels_opacos": 52047,
+     "saturacao_media": 0.0547,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Rango",
+    "vote_average": 3.334,
+    "vote_count": 1
+   },
+   "logos_disponiveis": {
+    "en": 5,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 5,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 44896
   },
   "rear-window": {
    "classe": "claro",
@@ -4314,6 +4601,47 @@
    "titulo_difere_do_logo": false,
    "tmdb_id": 1233413
   },
+  "snatch": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 2607,
+    "file_path": "/ae7W9djmY41tY9YlRUPeFJJszc9.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 2608,
+    "medida_w500": {
+     "altura_medida": 500,
+     "contraste_wcag": 3.437,
+     "croma_medio": 0.2247,
+     "fracao_escura": 0.7665,
+     "fracao_opaca": 0.498,
+     "largura_medida": 500,
+     "luminancia_media": 0.1786,
+     "luminancia_relativa_media": 0.1411,
+     "pixels_opacos": 124508,
+     "saturacao_media": 0.2719,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Snatch",
+    "vote_average": 3.334,
+    "vote_count": 1
+   },
+   "logos_disponiveis": {
+    "en": 9,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 9,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 107
+  },
   "soul-2020": {
    "classe": "claro",
    "classe_medida": "claro",
@@ -4436,6 +4764,47 @@
    "reutiliza_logo_pt": false,
    "titulo_difere_do_logo": false,
    "tmdb_id": 569094
+  },
+  "spider-man-into-the-spider-verse": {
+   "classe": "escuro_cor",
+   "classe_medida": "escuro_cor",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 1299,
+    "file_path": "/xrM5rEtoW0Hd0QXmy5b4WBGZuHd.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 4049,
+    "medida_w500": {
+     "altura_medida": 160,
+     "contraste_wcag": 2.653,
+     "croma_medio": 0.4512,
+     "fracao_escura": 0.8556,
+     "fracao_opaca": 0.5029,
+     "largura_medida": 500,
+     "luminancia_media": 0.1831,
+     "luminancia_relativa_media": 0.0975,
+     "pixels_opacos": 40233,
+     "saturacao_media": 0.7751,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Spider-Man: Into the Spider-Verse",
+    "vote_average": 3.334,
+    "vote_count": 1
+   },
+   "logos_disponiveis": {
+    "en": 10,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 10,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 324857
   },
   "spirited-away": {
    "classe": "claro",
@@ -4641,6 +5010,47 @@
    "reutiliza_logo_pt": true,
    "titulo_difere_do_logo": false,
    "tmdb_id": 17295
+  },
+  "the-big-lebowski": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 474,
+    "file_path": "/9y7SHMO5WvyEWBbfG0TibeWszYX.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 1800,
+    "medida_w500": {
+     "altura_medida": 132,
+     "contraste_wcag": 18.878,
+     "croma_medio": 0.0,
+     "fracao_escura": 0.0,
+     "fracao_opaca": 0.3923,
+     "largura_medida": 500,
+     "luminancia_media": 0.9999,
+     "luminancia_relativa_media": 0.9997,
+     "pixels_opacos": 25889,
+     "saturacao_media": 0.0,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "The Big Lebowski",
+    "vote_average": 8.362,
+    "vote_count": 6
+   },
+   "logos_disponiveis": {
+    "en": 12,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 12,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 115
   },
   "the-brutalist": {
    "classe": "claro",
@@ -6281,6 +6691,47 @@
    "reutiliza_logo_pt": false,
    "titulo_difere_do_logo": false,
    "tmdb_id": 473033
+  },
+  "vertigo": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 303,
+    "file_path": "/zb2r1Ir9EUOiUSXjntIPpRO7zFi.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 2000,
+    "medida_w500": {
+     "altura_medida": 76,
+     "contraste_wcag": 18.876,
+     "croma_medio": 0.0,
+     "fracao_escura": 0.0,
+     "fracao_opaca": 0.3851,
+     "largura_medida": 500,
+     "luminancia_media": 0.9998,
+     "luminancia_relativa_media": 0.9996,
+     "pixels_opacos": 14634,
+     "saturacao_media": 0.0,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Vertigo",
+    "vote_average": 2.278,
+    "vote_count": 4
+   },
+   "logos_disponiveis": {
+    "en": 4,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 4,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 426
   },
   "wall-e": {
    "classe": "claro",

@@ -108,6 +108,57 @@ window.ESPECTRO_INDICE = {
    "titulo_difere_do_logo": false
   },
   {
+   "slug": "1917",
+   "titulo": "1917",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "1917",
+   "chave_slug": "1917",
+   "ano": 2019,
+   "diretor": "Sam Mendes",
+   "generos": [
+    "Guerra",
+    "Drama",
+    "História"
+   ],
+   "imagens": {
+    "backdrop_path": "/2lBOQK06tltt8SQaswgb8d657Mv.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/2lBOQK06tltt8SQaswgb8d657Mv.jpg",
+    "/2WgieNR1tGHlpJUsolbVzbUbE1O.jpg",
+    "/t3VZPH4VS0LkpJjMR6T0ppsdavA.jpg",
+    "/u4nqe3IS9JjiCRNLs5anI0uBGEy.jpg",
+    "/lr17gkfPjS7sv8plOMrBEb9hz3P.jpg",
+    "/85ZtxTnFyaDcftmLnEBaf6ssdoN.jpg",
+    "/ds9GKAMhxv5AbprmZ2xCpK8FiEG.jpg",
+    "/3MBR6vsFwRR27L7X3Sq6jvQL65b.jpg",
+    "/ztXcF5ID3rnE48cpyOg3h0LYB7M.jpg",
+    "/9blCgJ0jh2JiE8GxGJ6WSeVW3pp.jpg",
+    "/el9aP5Xc5FR0cBFCfkkxNgkpcoe.jpg",
+    "/oLnrv52O6UdTGHSCysrnFsH2rPt.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 2,
+    "medianas": 11,
+    "positivas": 87
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "direcao_imagem",
+   "estreia": "2019-12-25",
+   "entrada": "2026-12-02",
+   "paises": [
+    "US",
+    "GB",
+    "ES",
+    "IN"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
    "slug": "2001-a-space-odyssey",
    "titulo": "2001: Uma Odisséia no Espaço",
    "titulo_nativo": null,
@@ -1557,6 +1608,54 @@ window.ESPECTRO_INDICE = {
    "titulo_difere_do_logo": false
   },
   {
+   "slug": "conclave",
+   "titulo": "Conclave",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Conclave",
+   "chave_slug": "conclave",
+   "ano": 2024,
+   "diretor": "Edward Berger",
+   "generos": [
+    "Drama",
+    "Thriller"
+   ],
+   "imagens": {
+    "backdrop_path": "/91SnazWmEWnnH988aaz0l6NaWY9.jpg",
+    "backdrop_largura": 1744,
+    "backdrop_altura": 981
+   },
+   "stills": [
+    "/91SnazWmEWnnH988aaz0l6NaWY9.jpg",
+    "/muzq3LRUsmMgyZm1ndySjVX45Hi.jpg",
+    "/66nlC5LDZmDUWONGkUZT2BrOszG.jpg",
+    "/9FIlMCzILJQfwA08quDmipfCdyg.jpg",
+    "/nmJUojmm9ltxvz9jQagYFdfQIde.jpg",
+    "/8Wb3wxU71HuQQR0zhAARPZv8Xpr.jpg",
+    "/1QpIwmntClFqmBLylKBWqz6uv7Z.jpg",
+    "/6V7w9XOfsz77u1yHoQKupoYmAqW.jpg",
+    "/d47YIEUmheWIYk5U0DEqNvxQGfl.jpg",
+    "/hjxtUO7YdHMvESAs4eTZMCoXXCP.jpg",
+    "/lvOUbtt0Lx0uNej0HrMBYSuOFNA.jpg",
+    "/sT4hGtBQ3pGeXbYgE66NDB9AKI4.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 2,
+    "medianas": 13,
+    "positivas": 85
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "direcao_imagem",
+   "estreia": "2024-10-25",
+   "entrada": "2026-12-02",
+   "paises": [
+    "GB",
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
    "slug": "cujo",
    "titulo": "Cujo",
    "titulo_nativo": null,
@@ -1666,6 +1765,53 @@ window.ESPECTRO_INDICE = {
     "titulo": "Cure"
    },
    "titulo_difere_do_logo": true
+  },
+  {
+   "slug": "dallas-buyers-club",
+   "titulo": "Clube de Compras Dallas",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Dallas Buyers Club",
+   "chave_slug": "dallas buyers club",
+   "ano": 2013,
+   "diretor": "Jean-Marc Vallée",
+   "generos": [
+    "Drama",
+    "História"
+   ],
+   "imagens": {
+    "backdrop_path": "/sbVKj98cq0FztCukzu47bu0H8o7.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/sbVKj98cq0FztCukzu47bu0H8o7.jpg",
+    "/jHwASc8hBtdfRGUmxS6pq5mHiyN.jpg",
+    "/1EGqWX9pMgvDM6eD9ElQ6qPGCxK.jpg",
+    "/301ZgAjWz8mFnBNFYM4dLFhGhfw.jpg",
+    "/5V6Gc7XgrKTpkoK46Fs0OZQUUcK.jpg",
+    "/ciE33GFXIw02W7oTHFdet7XNqxZ.jpg",
+    "/f0Af4qTzZIl9mqmuAjJp7Ivb5BD.jpg",
+    "/hXSLOvwqyNYxqw4BDTqAzz2rZac.jpg",
+    "/n0ryHtReCwiXcva61qurTeLmMFO.jpg",
+    "/rGvIkAG5euAUIHvMVdmrV8YPZrR.jpg",
+    "/vRRQYvfbbl8Xjfxv7g9e2TnzndS.jpg",
+    "/wyl4eI5EewWSUyGOVGVqThT4HOA.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 2,
+    "medianas": 12,
+    "positivas": 86
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "atuacao",
+   "estreia": "2013-11-01",
+   "entrada": "2026-12-02",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
   },
   {
    "slug": "detachment",
@@ -2063,7 +2209,7 @@ window.ESPECTRO_INDICE = {
    },
    "contraste": "valorativo",
    "eixos_acima": [],
-   "assunto_comum": "direcao_imagem",
+   "assunto_comum": "comparacoes",
    "estreia": "2024-02-27",
    "entrada": "2026-08-22",
    "paises": [
@@ -2632,7 +2778,7 @@ window.ESPECTRO_INDICE = {
    },
    "contraste": "valorativo",
    "eixos_acima": [],
-   "assunto_comum": "roteiro_estrutura",
+   "assunto_comum": "critica_social",
    "estreia": "2017-02-24",
    "entrada": "2026-09-14",
    "paises": [
@@ -3581,6 +3727,54 @@ window.ESPECTRO_INDICE = {
    "titulo_difere_do_logo": false
   },
   {
+   "slug": "kill-bill-vol-2",
+   "titulo": "Kill Bill: Volume 2",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Kill Bill: Vol. 2",
+   "chave_slug": "kill bill vol 2",
+   "ano": 2004,
+   "diretor": "Quentin Tarantino",
+   "generos": [
+    "Ação",
+    "Crime",
+    "Thriller"
+   ],
+   "imagens": {
+    "backdrop_path": "/pgG6tzJzC8mjGqhaT8IWwEk00xf.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/pgG6tzJzC8mjGqhaT8IWwEk00xf.jpg",
+    "/1MgsvTmD6ANIRJISNRLvYPWwzo0.jpg",
+    "/k1aoe8vcQV2WAboKxgy0s44Vrfb.jpg",
+    "/5G0x4O0b99eh7ikjXblsYXVPrRN.jpg",
+    "/k6RMDp6FYWAs4L4Pn5fEt5GREyT.jpg",
+    "/bmAHGRMKTDPqivFYPTKcX49Q5V9.jpg",
+    "/xEJxAMcOIwBgyLsnx3ClNS43Ots.jpg",
+    "/368Qzx69FKm6dQQDN1Zd3rqUP66.jpg",
+    "/60AsIL6Z5egtVd9YLpIzVqIoIGD.jpg",
+    "/aFFZNQzuTPRq2VSgFQktP3Q2Pum.jpg",
+    "/l7kpDMt7bfnHkYQhZHDkYZ5RiCr.jpg",
+    "/qP8gcBkMF8YZiQ9tN5akirMTVsM.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 2,
+    "medianas": 11,
+    "positivas": 87
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "comparacoes",
+   "estreia": "2004-04-16",
+   "entrada": "2026-12-02",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
    "slug": "la-haine",
    "titulo": "O Ódio",
    "titulo_nativo": null,
@@ -4153,6 +4347,57 @@ window.ESPECTRO_INDICE = {
    "assunto_comum": "critica_social",
    "estreia": "1936-02-05",
    "entrada": "2026-11-08",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
+   "slug": "moneyball",
+   "titulo": "O Homem Que Mudou o Jogo",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Moneyball",
+   "chave_slug": "moneyball",
+   "ano": 2011,
+   "diretor": "Bennett Miller",
+   "generos": [
+    "Drama"
+   ],
+   "imagens": {
+    "backdrop_path": "/iN7L98XRZe2H2EtiSRAXCkujQ1d.jpg",
+    "backdrop_largura": 1280,
+    "backdrop_altura": 720
+   },
+   "stills": [
+    "/iN7L98XRZe2H2EtiSRAXCkujQ1d.jpg",
+    "/kYlBNDkB5qFdpTDpnlQdH0CdK3T.jpg",
+    "/yDyB157xeZvX3aejVowW8RpPugf.jpg",
+    "/7Q2WBWN3gtdJUOQMXopKigOj02S.jpg",
+    "/7BX4um8SguRb2AbnbzVWLHg3a7o.jpg",
+    "/mcQgtuAsI7xRAtCRqhEf4v5fluV.jpg",
+    "/pnjDnkh6QjYAt0mGAp0b8DX04ra.jpg",
+    "/yq0aSDzs9LRkpUoKskoc9Z9sswv.jpg",
+    "/4gaCw0l9A7GsFETsN5Uzf9nU55I.jpg",
+    "/f5yPkdVTsAg6Ud4bwsu2WG0hVmh.jpg",
+    "/qTgDJMYzuGrzn02paX0RTaiip1X.jpg",
+    "/uD1iRVGn1O5XCqBObYsdCZ6pBwk.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 2,
+    "medianas": 14,
+    "positivas": 83
+   },
+   "contraste": "tematico",
+   "eixos_acima": [
+    {
+     "eixo": "ritmo",
+     "lift_pp": 27.5
+    }
+   ],
+   "assunto_comum": "atuacao",
+   "estreia": "2011-09-23",
+   "entrada": "2026-12-02",
    "paises": [
     "US"
    ],
@@ -4799,6 +5044,56 @@ window.ESPECTRO_INDICE = {
    "titulo_difere_do_logo": false
   },
   {
+   "slug": "poor-things-2023",
+   "titulo": "Pobres Criaturas",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Poor Things",
+   "chave_slug": "poor things",
+   "ano": 2023,
+   "diretor": "Yorgos Lanthimos",
+   "generos": [
+    "Ficção científica",
+    "Romance",
+    "Comédia"
+   ],
+   "imagens": {
+    "backdrop_path": "/zh6IdheEYinU4TPtorWsjx6qPQE.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/zh6IdheEYinU4TPtorWsjx6qPQE.jpg",
+    "/h0oBqUpax591vOacpBsDJ8cynjk.jpg",
+    "/2jIoYb2PXSvX2NJOkATjDCAy3vL.jpg",
+    "/8jzHZjLTXkOTVNO6XeDdHRFRIrh.jpg",
+    "/rr9VSr9VEV5XC5bgCPiJJbc2f59.jpg",
+    "/A6fPAdIKjU3cWGKHvviizMSWoT6.jpg",
+    "/2AnpAB7JLRTJd5h0oVO7jKmRF8z.jpg",
+    "/66E2EQA8qVGw6zsiRKiigo0xiH2.jpg",
+    "/bp51mmgOs0jfycCg9CpJ3W827NL.jpg",
+    "/gVPOp5bffB4M554Axx7831by62i.jpg",
+    "/ky58Mb7JSUqYHxWc0f3e8PffgOA.jpg",
+    "/qcvlIcLYjEFt81svX0iZhdFds4H.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 7,
+    "medianas": 14,
+    "positivas": 79
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "direcao_imagem",
+   "estreia": "2023-12-07",
+   "entrada": "2026-12-02",
+   "paises": [
+    "IE",
+    "GB",
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
    "slug": "porco-rosso",
    "titulo": "Porco Rosso: O Último Herói Romântico",
    "titulo_nativo": null,
@@ -5108,6 +5403,61 @@ window.ESPECTRO_INDICE = {
    "assunto_comum": "expectativa",
    "estreia": "1994-09-10",
    "entrada": "2026-11-08",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
+   "slug": "rango",
+   "titulo": "Rango",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Rango",
+   "chave_slug": "rango",
+   "ano": 2011,
+   "diretor": "Gore Verbinski",
+   "generos": [
+    "Animação",
+    "Comédia",
+    "Família",
+    "Faroeste",
+    "Aventura"
+   ],
+   "imagens": {
+    "backdrop_path": "/6B2tOYhaIpv3kPKBkvdebX624Gw.jpg",
+    "backdrop_largura": 1920,
+    "backdrop_altura": 1080
+   },
+   "stills": [
+    "/nOc10mbFKxWxJ6OzjoivSF3q4wu.jpg",
+    "/7dp5f7YPNBSuDJ1F2ae96eCzuSU.jpg",
+    "/351FKulpjWbwT4rqYsm2C1EQEo1.jpg",
+    "/sVMj6nkxI3epOWL4kTFkZngWAmF.jpg",
+    "/6VOugswiq1nW05M9935fSTu3QVQ.jpg",
+    "/A8qBxVrcnVjFgoOsR0w8MJYGGA9.jpg",
+    "/dKKeoEEIyXyUwZyrZzUk4eUO1X6.jpg",
+    "/gMuwlLkl4LxoA7ku6HYCIjPr6GY.jpg",
+    "/khkxQWeXznqSxNIAwjTbIUZtdCA.jpg",
+    "/oAYSBHYQj800BG3qqcGvBCDIpr2.jpg",
+    "/sLCbhHuC2DIQf4aHA4RpPAXA2N3.jpg",
+    "/wOum52oI9xuNdfnEBKL9a4uY8zQ.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 7,
+    "medianas": 20,
+    "positivas": 73
+   },
+   "contraste": "tematico",
+   "eixos_acima": [
+    {
+     "eixo": "comparacoes",
+     "lift_pp": 25.0
+    }
+   ],
+   "assunto_comum": "direcao_imagem",
+   "estreia": "2011-03-02",
+   "entrada": "2026-12-02",
    "paises": [
     "US"
    ],
@@ -5530,6 +5880,53 @@ window.ESPECTRO_INDICE = {
    "titulo_difere_do_logo": false
   },
   {
+   "slug": "snatch",
+   "titulo": "Snatch: Porcos e Diamantes",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Snatch",
+   "chave_slug": "snatch",
+   "ano": 2000,
+   "diretor": "Guy Ritchie",
+   "generos": [
+    "Crime",
+    "Comédia"
+   ],
+   "imagens": {
+    "backdrop_path": "/32V4uHVRU2fbDsQl1dsYsZm3uba.jpg",
+    "backdrop_largura": 1920,
+    "backdrop_altura": 1080
+   },
+   "stills": [
+    "/MNfRkGXbIGWTAUQStO8XHswcYh.jpg",
+    "/llq1uA10ybzdrrGr1ZfOmpIZXN3.jpg",
+    "/zfDunJqllYI4V5XE2PkKo3mZk6x.jpg",
+    "/kg6Dl2ldqG9CrtqH8OBViM3dvTU.jpg",
+    "/mCukYtbduu32UmRw1OAHpAWcKem.jpg",
+    "/q9cpIQn76HHam2G6h36EFYTZExH.jpg",
+    "/4igeVes6nIsK3rEUaHkcpDm9kRW.jpg",
+    "/8d41ly1QZcUUQTb3Dlp9MzBmJRH.jpg",
+    "/ebuk7XniomwE2xvqcPAlZoK8qqv.jpg",
+    "/gKKenfYRuSthziZamgDdHgEBtvy.jpg",
+    "/qhMBQjUIdc4OtQ8lB31Rg0Ngq1P.jpg",
+    "/ugNbY67gAjWC7hrXzL6MF4VEJk9.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 2,
+    "medianas": 12,
+    "positivas": 86
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "atuacao",
+   "estreia": "2000-09-01",
+   "entrada": "2026-12-02",
+   "paises": [
+    "GB"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
    "slug": "soul-2020",
    "titulo": "Soul",
    "titulo_nativo": null,
@@ -5694,6 +6091,55 @@ window.ESPECTRO_INDICE = {
     "classe": "claro",
     "titulo": "Homem-Aranha: Através do Aranhaverso"
    },
+   "titulo_difere_do_logo": false
+  },
+  {
+   "slug": "spider-man-into-the-spider-verse",
+   "titulo": "Homem-Aranha: No Aranhaverso",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Spider-Man: Into the Spider-Verse",
+   "chave_slug": "spider man into the spider verse",
+   "ano": 2018,
+   "diretor": "Bob Persichetti",
+   "generos": [
+    "Animação",
+    "Ação",
+    "Aventura",
+    "Ficção científica"
+   ],
+   "imagens": {
+    "backdrop_path": "/1ntePsIqeklfmrQJqZPncCydsqY.jpg",
+    "backdrop_largura": 1920,
+    "backdrop_altura": 1080
+   },
+   "stills": [
+    "/1ntePsIqeklfmrQJqZPncCydsqY.jpg",
+    "/o1UKhrt254nLNqNkAwdNVVKJsfF.jpg",
+    "/shROD2YqREzo4TuonTsTVnnjpPC.jpg",
+    "/w8zAgH43X32uiDYyVFKjoWVgKi.jpg",
+    "/cANfckGKWwJ5l0pToCvdu3dwJqT.jpg",
+    "/jHBsbMgKE1sI3QbeuojDQ7HscEQ.jpg",
+    "/2SWlBWjOacvwN0gQn9bi9A7fOGd.jpg",
+    "/5v8GN9YoDRXAx0E3TRFCSyEwBQn.jpg",
+    "/bII9g04BrGysZZEyjEHv5i2HFbt.jpg",
+    "/glyXd9xc0Xq4N9TiW4SIvP5kWia.jpg",
+    "/mVDWhJWAC1vygTRRnZiive9XJs.jpg",
+    "/sY2s47WjdxLE3QY4vEoYLxRqWUK.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 1,
+    "medianas": 6,
+    "positivas": 93
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "direcao_imagem",
+   "estreia": "2018-12-06",
+   "entrada": "2026-12-02",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
    "titulo_difere_do_logo": false
   },
   {
@@ -5952,6 +6398,54 @@ window.ESPECTRO_INDICE = {
     "titulo": "The Battle of Algiers"
    },
    "titulo_difere_do_logo": true
+  },
+  {
+   "slug": "the-big-lebowski",
+   "titulo": "O Grande Lebowski",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "The Big Lebowski",
+   "chave_slug": "the big lebowski",
+   "ano": 1998,
+   "diretor": "Joel Coen",
+   "generos": [
+    "Comédia",
+    "Crime"
+   ],
+   "imagens": {
+    "backdrop_path": "/lpTXHNKCozJgfUQZZJ1Xn3LKpIS.jpg",
+    "backdrop_largura": 1920,
+    "backdrop_altura": 1080
+   },
+   "stills": [
+    "/lpTXHNKCozJgfUQZZJ1Xn3LKpIS.jpg",
+    "/77ElMccPnTMPouRxSdbJ4nEjf69.jpg",
+    "/gJHaZv4T25LyS714mBvIEYW3vg1.jpg",
+    "/5Hs64K7XXjvrmBXGjjN1MuWh8Xd.jpg",
+    "/Ab0GnmJ6EcAjsgA8aMG56r1ja85.jpg",
+    "/5tj53j2ZORvHWfFOGp9aBYjBGpE.jpg",
+    "/2SsiSh9io5U18oSojzofrG3zUh6.jpg",
+    "/9ykAQnlO0yMzyvY9S9YgEc5vZrK.jpg",
+    "/fax2sLzw7G7VjA3qr95Z9zrHWLI.jpg",
+    "/mDUdBXxfGSIqlKfx4f5jg8Kpznc.jpg",
+    "/qemtsdwQpeIRTlGiClSvvzZWuzn.jpg",
+    "/x8ZEBkhXFlDAzCtbinp4ry9dw9i.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 3,
+    "medianas": 12,
+    "positivas": 85
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "tom_atmosfera",
+   "estreia": "1998-03-06",
+   "entrada": "2026-12-02",
+   "paises": [
+    "GB",
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
   },
   {
    "slug": "the-brutalist",
@@ -7163,7 +7657,7 @@ window.ESPECTRO_INDICE = {
    },
    "contraste": "valorativo",
    "eixos_acima": [],
-   "assunto_comum": "tom_atmosfera",
+   "assunto_comum": "expectativa",
    "estreia": "1980-05-23",
    "entrada": "2026-12-02",
    "paises": [
@@ -7693,7 +8187,7 @@ window.ESPECTRO_INDICE = {
    },
    "contraste": "valorativo",
    "eixos_acima": [],
-   "assunto_comum": "atuacao",
+   "assunto_comum": "critica_social",
    "estreia": "2013-12-25",
    "entrada": "2026-09-17",
    "paises": [
@@ -7959,6 +8453,59 @@ window.ESPECTRO_INDICE = {
     "classe": "claro",
     "titulo": "Joias Brutas"
    },
+   "titulo_difere_do_logo": false
+  },
+  {
+   "slug": "vertigo",
+   "titulo": "Um Corpo Que Cai",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Vertigo",
+   "chave_slug": "vertigo",
+   "ano": 1958,
+   "diretor": "Alfred Hitchcock",
+   "generos": [
+    "Mistério",
+    "Romance",
+    "Thriller"
+   ],
+   "imagens": {
+    "backdrop_path": "/rtVwkTqllcmyY4TVOycgVBHppWf.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/rtVwkTqllcmyY4TVOycgVBHppWf.jpg",
+    "/3tOSDtk8wtCxNyqJoK6vkPkqcHq.jpg",
+    "/ajyd21JKfu0BnCv7mJjF7EB6yqK.jpg",
+    "/s3Eeszg2RVAnrB9XqtB83VI1Ogp.jpg",
+    "/leh2pDBF0SXQCSvh0qABzKxKQry.jpg",
+    "/d1UFzNHmUvhoWqtxDDlXGcz9d0S.jpg",
+    "/14e5tnNiKXoHphrm6vVXWHPXPDL.jpg",
+    "/4NEoGh79kDFWXgQ17DPBfCJ6odL.jpg",
+    "/896vpLIELuMJ77QvOQKWtGc3j3S.jpg",
+    "/bEDWutgyFzeRMuifziN7fhjnF4J.jpg",
+    "/k42pCngCDcJbSbP5VtGBbAFmfKA.jpg",
+    "/qqfbzEFDdL8SnWLctuJrJesKK2C.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 2,
+    "medianas": 10,
+    "positivas": 87
+   },
+   "contraste": "tematico",
+   "eixos_acima": [
+    {
+     "eixo": "expectativa",
+     "lift_pp": 25.0
+    }
+   ],
+   "assunto_comum": "direcao_imagem",
+   "estreia": "1958-05-28",
+   "entrada": "2026-12-02",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
    "titulo_difere_do_logo": false
   },
   {

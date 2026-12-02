@@ -21,7 +21,6 @@
   "A atuação de Adrien Brody é elogiada como um ponto alto do filme, com espectadores considerando que ele entrega uma interpretação intensa e marcante, mesmo em meio a críticas ao roteiro ou à direção.": "Adrien Brody's performance is praised as a high point of the film, with viewers considering that he delivers an intense, striking interpretation, even amid criticism of the script or the direction.",
   "Roteiro e direção: excesso de mensagens e falta de profundidade": "Script and direction: too many messages and lack of depth",
   "Este grupo critica o roteiro por tentar abordar temas de uma só vez, resultando em uma narrativa confusa e pouco desenvolvida, com mensagens que parecem forçadas e sem um desenvolvimento aprofundado.": "This group criticizes the script for trying to address themes all at once, resulting in a confusing, underdeveloped narrative, with messages that seem forced and lack in-depth development.",
-  "Estilo visual e edição": "Visual style and editing",
   "O estilo visual e a edição são mencionados como pontos de discordância, com reviews considerando o uso de câmera irregular e cenas que parecem arrancadas de forma abrupta, tornando a experiência desconfortável.": "The visual style and editing are mentioned as points of disagreement, with reviews considering the uneven camera work and scenes that seem abruptly cut off, making the experience uncomfortable.",
   "Crítica à educação e à sociedade": "Critique of education and society",
   "A crítica à educação e à sociedade é um tema recorrente, com espectadores reconhecendo a relevância dos problemas apresentados, mas espectadores acham que a abordagem é exagerada ou que a mensagem é demais.": "The critique of education and society is a recurring theme, with viewers recognizing the relevance of the problems presented, but viewers feel the approach is exaggerated or the message is too much.",
@@ -45,5 +44,7 @@
   "se frustra com atuações fracas ou artificiais que dificultam a conexão emocional": "get frustrated by weak or artificial performances that hinder emotional connection",
   "evita uma abordagem pretensiosa que parece mais profunda do que realmente é": "avoid a pretentious approach that seems deeper than it really is"
  },
- "_orfaos": {}
+ "_orfaos": {
+  "Estilo visual e edição": "Visual style and editing"
+ }
 }

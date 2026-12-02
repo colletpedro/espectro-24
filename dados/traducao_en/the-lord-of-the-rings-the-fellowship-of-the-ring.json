@@ -11,7 +11,6 @@
   "Há queixas de que a trama é confusa, com eventos mal explicados e personagens que aparecem sem contexto, exigindo conhecimento prévio da obra.": "There are complaints that the plot is confusing, with poorly explained events and characters who appear without context, requiring prior knowledge of the source material.",
   "Atuações e aspectos técnicos criticados": "Criticized performances and technical aspects",
   "Espectadores consideram as atuações ridículas e a direção de cenas de ação fraca, embora espectadores elogiem figurino e fotografia.": "Viewers find the performances ridiculous and the staging of the action scenes weak, although viewers praise the costumes and cinematography.",
-  "Tédio e dificuldade em assistir": "Boredom and difficulty getting through it",
   "Reviews negativas relatam sono e desinteresse durante a exibição, descrevendo a experiência como arrastada e difícil de acompanhar até o fim.": "Negative reviews report drowsiness and disinterest during the screening, describing the experience as drawn out and hard to follow to the end.",
   "Expectativa frustrada e pressão social": "Unmet expectations and social pressure",
   "Pessoas dizem que tentaram gostar por causa da fama, mas se sentiram pressionadas ou decepcionadas, achando que o filme não corresponde à aclamação.": "People say they tried to like it because of its reputation, but felt pressured or disappointed, finding that the film does not live up to its acclaim.",
@@ -45,5 +44,7 @@
   "prefere tramas explicadas sem exigir conhecimento prévio da obra": "prefer plots that are explained without requiring prior knowledge of the source material",
   "teme tédio, sono e uma experiência arrastada e sem envolvimento": "dread boredom, drowsiness and a drawn-out, unengaging experience"
  },
- "_orfaos": {}
+ "_orfaos": {
+  "Tédio e dificuldade em assistir": "Boredom and difficulty getting through it"
+ }
 }

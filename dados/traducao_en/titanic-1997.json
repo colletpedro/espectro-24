@@ -35,7 +35,6 @@
   "A música de James Horner é lembrada como memorável e emocionante, contribuindo para a atmosfera do filme e sendo mencionada como um dos seus grandes trunfos.": "James Horner's score is remembered as memorable and moving, contributing to the film's atmosphere and mentioned as one of its great strengths.",
   "crítica social e de classes": "social and class critique",
   "Reviews apontam que o filme retrata bem as diferenças de classe a bordo, contrastando a opulência da primeira classe com a simplicidade dos passageiros pobres e criticando a frieza dos ricos.": "Reviews note that the film portrays the class differences on board well, contrasting the opulence of first class with the simplicity of the poor passengers and criticizing the coldness of the rich.",
-  "ritmo e duração": "pacing and runtime",
   "Há comentários sobre a longa duração, com espectadores considerando o início lento, mas elogiando o desenvolvimento gradual e a forma como o tempo passa rapidamente durante o naufrágio.": "There are comments on the long runtime, with viewers finding the start slow but praising the gradual development and how quickly the time passes during the sinking.",
   "se envolve com uma história de amor que emociona e permanece na memória": "get absorbed by a love story that moves you and stays in the memory",
   "aprecia a reconstrução minuciosa do transatlântico e do desastre, com efeitos grandiosos": "appreciate the meticulous reconstruction of the ocean liner and the disaster, with grand effects",
@@ -46,5 +45,7 @@
   "se incomoda com personagens unidimensionais de motivações artificiais e protagonista egoísta": "are bothered by one-dimensional characters with artificial motivations and a selfish lead",
   "valoriza mais o roteiro que a boa produção, pois o romance não o compensa": "value the script more than good production values, since the romance does not make up for it"
  },
- "_orfaos": {}
+ "_orfaos": {
+  "ritmo e duração": "pacing and runtime"
+ }
 }

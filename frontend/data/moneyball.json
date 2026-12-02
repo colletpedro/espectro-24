@@ -1,0 +1,1555 @@
+{
+  "slug": "moneyball",
+  "data_coleta": "2026-09-18T06:59:53.022614+00:00",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 902145,
+  "reviews_url": "https://letterboxd.com/film/moneyball/reviews/",
+  "ficha": {
+    "titulo": "O Homem Que Mudou o Jogo",
+    "sinopse_oficial": "O gerente geral da Oakland A, Billy Beane, desafia o sistema e a sabedoria convencional quando é forçado a recompor sua pequena equipe com um orçamento baixo. Apesar da oposição da velha guarda, a mídia, fãs e o próprio gerente de campo, Beane – com a ajuda de um economista jovem, formado em Yale – cria uma lista de desajustados... e acaba mudando para sempre o modo como o baseball é jogado.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Drama"
+    ],
+    "duracao_min": 134,
+    "diretor": "Bennett Miller",
+    "diretor_transliterado": false,
+    "ano": 2011,
+    "data_estreia": "2011-09-23",
+    "fonte": "tmdb",
+    "tmdb_id": 60308,
+    "tmdb_fetched_at": "2026-11-24T04:58:58+00:00",
+    "poster_path": "/kNloN3TqTBDd1Fcl980LzpWDhzY.jpg",
+    "poster_largura": 1080,
+    "poster_altura": 1620,
+    "backdrop_paths": [
+      "/kYlBNDkB5qFdpTDpnlQdH0CdK3T.jpg",
+      "/yDyB157xeZvX3aejVowW8RpPugf.jpg",
+      "/u8ZEk9zBobrxrpqiHLe41DdKWmE.jpg",
+      "/iN7L98XRZe2H2EtiSRAXCkujQ1d.jpg",
+      "/uiHHEFQJLP5dnPe84BU4ZB7j5PL.jpg",
+      "/7Q2WBWN3gtdJUOQMXopKigOj02S.jpg",
+      "/y5PH2cM3mHt2Q74lMzhuqQi93sh.jpg",
+      "/mcQgtuAsI7xRAtCRqhEf4v5fluV.jpg",
+      "/7BX4um8SguRb2AbnbzVWLHg3a7o.jpg",
+      "/7gyIH73PvuNmKuYrEG9eH8gFani.jpg"
+    ],
+    "backdrop_path": "/iN7L98XRZe2H2EtiSRAXCkujQ1d.jpg",
+    "backdrop_largura": 1280,
+    "backdrop_altura": 720,
+    "poster_sem_texto_path": "/dgTfKotd8AZhzARLPOesViwRHqV.jpg",
+    "poster_sem_texto_largura": 2000,
+    "poster_sem_texto_altura": 3000,
+    "galeria_stills": [
+      {
+        "still_path": "/iN7L98XRZe2H2EtiSRAXCkujQ1d.jpg",
+        "still_largura": 1280,
+        "still_altura": 720
+      },
+      {
+        "still_path": "/kYlBNDkB5qFdpTDpnlQdH0CdK3T.jpg",
+        "still_largura": 1280,
+        "still_altura": 720
+      },
+      {
+        "still_path": "/yDyB157xeZvX3aejVowW8RpPugf.jpg",
+        "still_largura": 1280,
+        "still_altura": 720
+      },
+      {
+        "still_path": "/7Q2WBWN3gtdJUOQMXopKigOj02S.jpg",
+        "still_largura": 3000,
+        "still_altura": 1688
+      },
+      {
+        "still_path": "/7BX4um8SguRb2AbnbzVWLHg3a7o.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/mcQgtuAsI7xRAtCRqhEf4v5fluV.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/pnjDnkh6QjYAt0mGAp0b8DX04ra.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/yq0aSDzs9LRkpUoKskoc9Z9sswv.jpg",
+        "still_largura": 3839,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/4gaCw0l9A7GsFETsN5Uzf9nU55I.jpg",
+        "still_largura": 1280,
+        "still_altura": 720
+      },
+      {
+        "still_path": "/f5yPkdVTsAg6Ud4bwsu2WG0hVmh.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/qTgDJMYzuGrzn02paX0RTaiip1X.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/uD1iRVGn1O5XCqBObYsdCZ6pBwk.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      }
+    ],
+    "ano_fonte": "letterboxd",
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "moneyball",
+      "titulo_letterboxd": "Moneyball",
+      "ano_letterboxd": 2011,
+      "tmdb_id_letterboxd": 60308,
+      "tmdb_id_escolhido": 60308,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "original_title",
+      "titulo_tmdb_correspondente": "Moneyball",
+      "ano_tmdb": 2011,
+      "ano_divergente": false
+    },
+    "paises": [
+      "US"
+    ],
+    "logo": null,
+    "titulo_difere_do_logo": false
+  },
+  "distribuicao": {
+    "n_notas_total": 902145,
+    "por_nivel": {
+      "0.5": 921,
+      "1.0": 2594,
+      "1.5": 2391,
+      "2.0": 13965,
+      "2.5": 21561,
+      "3.0": 109209,
+      "3.5": 185376,
+      "4.0": 335669,
+      "4.5": 127454,
+      "5.0": 103005
+    },
+    "por_bucket": {
+      "negativas": 2,
+      "medianas": 14,
+      "positivas": 83
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "moneyball",
+    "coletado_em": "2026-09-18T06:59:53.022614+00:00",
+    "versao_coletor": "1.9.6",
+    "ordenacao_usada": "by/added",
+    "histograma_bruto": {
+      "0.5": 921,
+      "1.0": 2594,
+      "1.5": 2391,
+      "2.0": 13965,
+      "2.5": 21561,
+      "3.0": 109209,
+      "3.5": 185376,
+      "4.0": 335669,
+      "4.5": 127454,
+      "5.0": 103005
+    },
+    "orcamento_paginas_por_nivel": {
+      "0.5": 2,
+      "1.0": 2,
+      "1.5": 2,
+      "2.0": 10,
+      "2.5": 6,
+      "3.0": 10,
+      "3.5": 4,
+      "4.0": 7,
+      "4.5": 3,
+      "5.0": 2
+    },
+    "paginas_gastas_por_nivel": {
+      "0.5": 2,
+      "1.0": 2,
+      "1.5": 2,
+      "2.0": 12,
+      "2.5": 6,
+      "3.0": 14,
+      "3.5": 4,
+      "4.0": 10,
+      "4.5": 3,
+      "5.0": 2
+    },
+    "paradas_por_limite": [
+      "0.5",
+      "1.0",
+      "1.5",
+      "2.0",
+      "2.5",
+      "3.0",
+      "3.5",
+      "4.0",
+      "4.5",
+      "5.0"
+    ],
+    "contagem_bruta_por_nivel": {
+      "0.5": 24,
+      "1.0": 24,
+      "1.5": 24,
+      "2.0": 144,
+      "2.5": 72,
+      "3.0": 168,
+      "3.5": 48,
+      "4.0": 120,
+      "4.5": 36,
+      "5.0": 24
+    },
+    "contagem_estimada_valida_por_nivel": {
+      "0.5": 8,
+      "1.0": 3,
+      "1.5": 6,
+      "2.0": 34,
+      "2.5": 16,
+      "3.0": 37,
+      "3.5": 13,
+      "4.0": 22,
+      "4.5": 9,
+      "5.0": 6
+    },
+    "motivo_parada_por_nivel": {
+      "0.5": "orcamento_esgotado",
+      "1.0": "orcamento_esgotado",
+      "1.5": "orcamento_esgotado",
+      "2.0": "orcamento_esgotado",
+      "2.5": "orcamento_esgotado",
+      "3.0": "orcamento_esgotado",
+      "3.5": "orcamento_esgotado",
+      "4.0": "orcamento_esgotado",
+      "4.5": "orcamento_esgotado",
+      "5.0": "orcamento_esgotado"
+    },
+    "paginas_base_por_nivel": {
+      "0.5": 2,
+      "1.0": 2,
+      "1.5": 2,
+      "2.0": 10,
+      "2.5": 6,
+      "3.0": 10,
+      "3.5": 4,
+      "4.0": 7,
+      "4.5": 3,
+      "5.0": 2
+    },
+    "paginas_extensao_por_nivel": {
+      "0.5": 0,
+      "1.0": 0,
+      "1.5": 0,
+      "2.0": 2,
+      "2.5": 0,
+      "3.0": 4,
+      "3.5": 0,
+      "4.0": 3,
+      "4.5": 0,
+      "5.0": 0
+    },
+    "extensao_por_bucket": {
+      "negativas": {
+        "paginas_base": 16,
+        "paginas_extensao": 2,
+        "extras_por_nivel": {
+          "2.0": 2
+        },
+        "motivo_parada": "meta_atingida",
+        "n_validas_pos_base": 45,
+        "n_validas_pos_extensao": 50,
+        "meta": 50
+      },
+      "medianas": {
+        "paginas_base": 16,
+        "paginas_extensao": 4,
+        "extras_por_nivel": {
+          "3.0": 4
+        },
+        "motivo_parada": "meta_atingida",
+        "n_validas_pos_base": 45,
+        "n_validas_pos_extensao": 53,
+        "meta": 50
+      },
+      "positivas": {
+        "paginas_base": 16,
+        "paginas_extensao": 3,
+        "extras_por_nivel": {
+          "4.0": 3
+        },
+        "motivo_parada": "meta_atingida",
+        "n_validas_pos_base": 44,
+        "n_validas_pos_extensao": 50,
+        "meta": 50
+      }
+    },
+    "profundidade_sondagem": {
+      "nivel_sondado": 4.0,
+      "profundidade": 256,
+      "exata": false,
+      "requisicoes": 4,
+      "motivo": "teto_plataforma"
+    },
+    "profundidade_estimada_por_nivel": {
+      "0.5": 1,
+      "1.0": 2,
+      "1.5": 2,
+      "2.0": 11,
+      "2.5": 16,
+      "3.0": 83,
+      "3.5": 141,
+      "4.0": 256,
+      "4.5": 97,
+      "5.0": 79
+    },
+    "janela_temporal": {
+      "total": {
+        "n": 684,
+        "min": "2011-09-23",
+        "max": "2026-09-18",
+        "p5": "2026-07-11",
+        "p50": "2026-09-03",
+        "p95": "2026-09-17"
+      },
+      "por_bucket": {
+        "negativas": {
+          "n": 216,
+          "min": "2018-03-23",
+          "max": "2026-09-17",
+          "p5": "2026-06-30",
+          "p50": "2026-08-14",
+          "p95": "2026-09-11"
+        },
+        "medianas": {
+          "n": 240,
+          "min": "2011-09-24",
+          "max": "2026-09-18",
+          "p5": "2026-08-14",
+          "p50": "2026-09-06",
+          "p95": "2026-09-16"
+        },
+        "positivas": {
+          "n": 228,
+          "min": "2011-09-23",
+          "max": "2026-09-18",
+          "p5": "2026-07-11",
+          "p50": "2026-09-15",
+          "p95": "2026-09-17"
+        }
+      }
+    },
+    "dias_por_100_paginas": {
+      "n_paginas": 18,
+      "pagina_min": 1,
+      "pagina_max": 128,
+      "dias": 29,
+      "dias_por_100_paginas": 22.834645669291337,
+      "paginas_para_1_ano": 1598
+    },
+    "dias_por_100_paginas_por_nivel": {
+      "0.5": {
+        "n_paginas": 2,
+        "pagina_min": 1,
+        "pagina_max": 2,
+        "dias": 67,
+        "dias_por_100_paginas": 6700.0,
+        "paginas_para_1_ano": 5
+      },
+      "1.0": {
+        "n_paginas": 2,
+        "pagina_min": 1,
+        "pagina_max": 2,
+        "dias": 8,
+        "dias_por_100_paginas": 800.0,
+        "paginas_para_1_ano": 46
+      },
+      "1.5": {
+        "n_paginas": 2,
+        "pagina_min": 1,
+        "pagina_max": 2,
+        "dias": 13,
+        "dias_por_100_paginas": 1300.0,
+        "paginas_para_1_ano": 28
+      },
+      "2.0": {
+        "n_paginas": 12,
+        "pagina_min": 1,
+        "pagina_max": 12,
+        "dias": 55,
+        "dias_por_100_paginas": 500.0,
+        "paginas_para_1_ano": 73
+      },
+      "2.5": {
+        "n_paginas": 6,
+        "pagina_min": 1,
+        "pagina_max": 8,
+        "dias": 22,
+        "dias_por_100_paginas": 314.2857142857143,
+        "paginas_para_1_ano": 116
+      },
+      "3.0": {
+        "n_paginas": 14,
+        "pagina_min": 1,
+        "pagina_max": 42,
+        "dias": 34,
+        "dias_por_100_paginas": 82.92682926829268,
+        "paginas_para_1_ano": 440
+      },
+      "3.5": {
+        "n_paginas": 4,
+        "pagina_min": 1,
+        "pagina_max": 35,
+        "dias": 21,
+        "dias_por_100_paginas": 61.76470588235294,
+        "paginas_para_1_ano": 591
+      },
+      "4.0": {
+        "n_paginas": 10,
+        "pagina_min": 1,
+        "pagina_max": 128,
+        "dias": 30,
+        "dias_por_100_paginas": 23.62204724409449,
+        "paginas_para_1_ano": 1545
+      },
+      "4.5": {
+        "n_paginas": 3,
+        "pagina_min": 1,
+        "pagina_max": 24,
+        "dias": 14,
+        "dias_por_100_paginas": 60.869565217391305,
+        "paginas_para_1_ano": 600
+      },
+      "5.0": {
+        "n_paginas": 2,
+        "pagina_min": 1,
+        "pagina_max": 2,
+        "dias": 1,
+        "dias_por_100_paginas": 100.0,
+        "paginas_para_1_ano": 365
+      }
+    },
+    "ano_lancamento": 2011,
+    "ano_fonte": "letterboxd",
+    "identidade_letterboxd": {
+      "slug": "moneyball",
+      "titulo": "Moneyball",
+      "ano": 2011,
+      "tmdb_id_letterboxd": 60308,
+      "fonte": "pagina_letterboxd"
+    }
+  },
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "0.5": 2,
+        "1.0": 5,
+        "1.5": 5,
+        "2.0": 28
+      },
+      "composicao_atingida": {
+        "0.5": 2,
+        "1.0": 3,
+        "1.5": 5,
+        "2.0": 30
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 2,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 12,
+        "p5": 1,
+        "p50": 5,
+        "p95": 12,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2026-06-30",
+        "max": "2026-09-17",
+        "p5": "2026-07-21",
+        "p50": "2026-08-17",
+        "p95": "2026-09-03"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 2,
+          "n_alvo": 2,
+          "n_brutas": 24,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 15,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 2,
+          "motivos_descarte": {
+            "truncada_sem_texto": 2,
+            "spoiler": 0,
+            "abaixo_min_chars": 15,
+            "excedente_cota": 5,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 3,
+          "n_alvo": 5,
+          "n_brutas": 24,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 21,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 21,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 5,
+          "n_alvo": 5,
+          "n_brutas": 24,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 18,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 18,
+            "excedente_cota": 1,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 30,
+          "n_alvo": 28,
+          "n_brutas": 144,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 106,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 4,
+          "motivos_descarte": {
+            "truncada_sem_texto": 4,
+            "spoiler": 0,
+            "abaixo_min_chars": 106,
+            "excedente_cota": 4,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Ritmo lento e arrastado",
+          "mencoes_aproximadas": 18,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews reclamam que o filme se arrasta, com cenas longas e pouca ação, tornando a experiência entediante.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias reviews reclamam que o filme se arrasta, com cenas longas e pouca ação, tornando a experiência entediante."
+        },
+        {
+          "tema": "Foco excessivo em estatísticas e burocracia",
+          "mencoes_aproximadas": 15,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O grupo critica que o longa se concentra demais em planilhas, reuniões administrativas e análise de dados, deixando de lado o esporte em si.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Personagem principal antipático",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O protagonista interpretado por Brad Pitt é descrito como alguém sem carisma e de difícil torcida, o que prejudica o envolvimento com a história.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Falta de emoção e conexão",
+          "mencoes_aproximadas": 11,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Espectadores sentiram que o filme não consegue criar vínculo emocional, com personagens superficiais e uma história que não desperta interesse.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitos sentiram que o filme não consegue criar vínculo emocional, com personagens superficiais e uma história que não desperta interesse."
+        },
+        {
+          "tema": "Atuações fracas ou desperdiçadas",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As reviews apontam atuações aquém do esperado, especialmente de Brad Pitt, e lamentam o pouco tempo de tela de atores coadjuvantes.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Roteiro previsível e genérico",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O texto é visto como formulaico e sem originalidade, com uma trama que não surpreende e diálogos pouco memoráveis.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews negativas destacam principalmente o ritmo arrastado, o excesso de estatísticas e a falta de emoção, além de críticas à atuação e ao roteiro. Este grupo considera o filme entediante e pouco envolvente.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 2
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "2.5": 7,
+        "3.0": 33
+      },
+      "composicao_atingida": {
+        "2.5": 7,
+        "3.0": 33
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 0,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 21,
+        "p5": 1,
+        "p50": 5,
+        "p95": 21,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2011-09-24",
+        "max": "2026-09-17",
+        "p5": "2022-04-13",
+        "p50": "2026-09-04",
+        "p95": "2026-09-16"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 7,
+          "n_alvo": 7,
+          "n_brutas": 72,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 53,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 1,
+          "motivos_descarte": {
+            "truncada_sem_texto": 1,
+            "spoiler": 2,
+            "abaixo_min_chars": 53,
+            "excedente_cota": 9,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 33,
+          "n_alvo": 33,
+          "n_brutas": 168,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 130,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 130,
+            "excedente_cota": 4,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Falta de conexão emocional e frieza",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews medianas relatam que o filme não conseguiu envolvê-las emocionalmente, descrevendo a experiência como estéril ou vazia, com personagens pouco desenvolvidos.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias reviews medianas relatam que o filme não conseguiu envolvê-las emocionalmente, descrevendo a experiência como estéril ou vazia, com personagens pouco desenvolvidos."
+        },
+        {
+          "tema": "Atuações (destaque para Brad Pitt e Jonah Hill)",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews elogiam a atuação de Brad Pitt, mas outras a consideram automática ou fechada; Jonah Hill é visto como um alívio cômico eficaz por espectadores, enquanto outros acham sua escalação estranha.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews elogiam a atuação de Brad Pitt, mas outras a consideram automática ou fechada; Jonah Hill é visto como um alívio cômico eficaz por alguns, enquanto outros acham sua escalação estranha."
+        },
+        {
+          "tema": "Ritmo lento e excesso de diálogos",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O ritmo é descrito como arrastado, com cenas longas e muita conversa, tornando o filme entediante em certos momentos.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "O ritmo é frequentemente descrito como arrastado, com cenas longas e muita conversa, tornando o filme entediante em certos momentos."
+        },
+        {
+          "tema": "Foco excessivo em estatísticas e falta de ação esportiva",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Este grupo aponta que o filme se concentra demais nos números e na parte administrativa, deixando de lado a emoção dos jogos e a conexão com os atletas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Personagens secundários subutilizados (ex.: Phillip Seymour Hoffman)",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Críticas mencionam que Phillip Seymour Hoffman tem pouco tempo de tela e seu talento é desperdiçado, assim como outros personagens coadjuvantes não recebem profundidade.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Roteiro previsível e genérico",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews medianas consideram a estrutura narrativa fórmula de filmes de superação esportiva, sem grandes surpresas ou originalidade.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews medianas consideram a estrutura narrativa fórmula de filmes de superação esportiva, sem grandes surpresas ou originalidade."
+        }
+      ],
+      "observacao_geral": "As reviews medianas apontam para uma experiência morna: o filme é tecnicamente competente e tem seus momentos, mas falha em emocionar ou manter o interesse de forma consistente. Este grupo destaca a frieza emocional, o ritmo arrastado e a sensação de que o longa não se aprofunda nem nos personagens nem na ação esportiva.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 14
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "3.5": 10,
+        "4.0": 18,
+        "4.5": 7,
+        "5.0": 5
+      },
+      "composicao_atingida": {
+        "3.5": 10,
+        "4.0": 18,
+        "4.5": 7,
+        "5.0": 5
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 0,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 35,
+        "p5": 1,
+        "p50": 3,
+        "p95": 35,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2025-06-11",
+        "max": "2026-09-17",
+        "p5": "2026-08-10",
+        "p50": "2026-09-15",
+        "p95": "2026-09-17"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 10,
+          "n_alvo": 10,
+          "n_brutas": 48,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 34,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 34,
+            "excedente_cota": 3,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 18,
+          "n_alvo": 18,
+          "n_brutas": 120,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 3,
+          "n_descartadas_curtas": 95,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 3,
+            "abaixo_min_chars": 95,
+            "excedente_cota": 4,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 7,
+          "n_alvo": 7,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 25,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 2,
+          "motivos_descarte": {
+            "truncada_sem_texto": 2,
+            "spoiler": 0,
+            "abaixo_min_chars": 25,
+            "excedente_cota": 2,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 5,
+          "n_alvo": 5,
+          "n_brutas": 24,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 18,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 18,
+            "excedente_cota": 1,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Atuações e química do elenco",
+          "mencoes_aproximadas": 28,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As reviews positivas elogiam a performance de Brad Pitt e a química com Jonah Hill, além de destacarem atuações contidas e nuances de atores coadjuvantes.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Roteiro e diálogos",
+          "mencoes_aproximadas": 20,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Este grupo destaca a qualidade do roteiro, com diálogos afiados e uma narrativa que torna temas áridos envolventes.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Abordagem de estatística e análise de dados",
+          "mencoes_aproximadas": 18,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As reviews positivas enfatizam como o filme torna a estatística e a análise de dados fascinantes, mostrando uma abordagem inovadora no esporte.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "História de superação e inspiração",
+          "mencoes_aproximadas": 17,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Este grupo aponta o filme como uma história de superação inspiradora, que emociona e motiva mesmo quem não acompanha beisebol.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Bastidores do esporte e gestão",
+          "mencoes_aproximadas": 15,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As reviews positivas valorizam o olhar sobre os bastidores do esporte, incluindo negociações, gestão de equipe e a rotina de um gerente geral.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Fotografia e direção",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Este grupo elogia a direção de Bennett Miller e a fotografia, considerada subestimada, que contribui para a atmosfera do filme.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews positivas destacam principalmente as atuações, o roteiro inteligente e a capacidade de tornar a estatística envolvente, resultando em uma experiência inspiradora mesmo para quem não é fã de beisebol.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 83
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 40,
+      "limiar_pp": 22.83
+    },
+    "margem_lift_pp": 22.83,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 18,
+            "de_n": 40,
+            "freq_pct": 45.0,
+            "lift_pp": 27.5,
+            "acima_da_margem": true,
+            "tema": "Ritmo lento e arrastado",
+            "exemplo_parafraseado": "Reviews reclamam que o filme se arrasta, com cenas longas e pouca ação, tornando a experiência entediante.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 7,
+            "de_n": 40,
+            "freq_pct": 17.5,
+            "lift_pp": -27.5,
+            "acima_da_margem": false,
+            "tema": "Ritmo lento e excesso de diálogos",
+            "exemplo_parafraseado": "O ritmo é descrito como arrastado, com cenas longas e muita conversa, tornando o filme entediante em certos momentos.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 7,
+            "de_n": 40,
+            "freq_pct": 17.5,
+            "lift_pp": -27.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "contraste",
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 21,
+            "de_n": 40,
+            "freq_pct": 52.5,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": "Atuações fracas ou desperdiçadas",
+            "exemplo_parafraseado": "As reviews apontam atuações aquém do esperado, especialmente de Brad Pitt, e lamentam o pouco tempo de tela de atores coadjuvantes.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 19,
+            "de_n": 40,
+            "freq_pct": 47.5,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": "Atuações (destaque para Brad Pitt e Jonah Hill)",
+            "exemplo_parafraseado": "Reviews elogiam a atuação de Brad Pitt, mas outras a consideram automática ou fechada; Jonah Hill é visto como um alívio cômico eficaz por espectadores, enquanto outros acham sua escalação estranha.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 22,
+            "de_n": 40,
+            "freq_pct": 55.0,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": "Atuações e química do elenco",
+            "exemplo_parafraseado": "As reviews positivas elogiam a performance de Brad Pitt e a química com Jonah Hill, além de destacarem atuações contidas e nuances de atores coadjuvantes.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 3,
+            "de_n": 40,
+            "freq_pct": 7.5,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 4,
+            "de_n": 40,
+            "freq_pct": 10.0,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 5,
+            "de_n": 40,
+            "freq_pct": 12.5,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": "Fotografia e direção",
+            "exemplo_parafraseado": "Este grupo elogia a direção de Bennett Miller e a fotografia, considerada subestimada, que contribui para a atmosfera do filme.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 32,
+            "de_n": 40,
+            "freq_pct": 80.0,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": "Foco excessivo em estatísticas e burocracia",
+            "exemplo_parafraseado": "O grupo critica que o longa se concentra demais em planilhas, reuniões administrativas e análise de dados, deixando de lado o esporte em si.",
+            "temas_no_mesmo_eixo": [
+              "Personagem principal antipático",
+              "Roteiro previsível e genérico"
+            ]
+          },
+          "medianas": {
+            "mencoes": 28,
+            "de_n": 40,
+            "freq_pct": 70.0,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": "Foco excessivo em estatísticas e falta de ação esportiva",
+            "exemplo_parafraseado": "Este grupo aponta que o filme se concentra demais nos números e na parte administrativa, deixando de lado a emoção dos jogos e a conexão com os atletas.",
+            "temas_no_mesmo_eixo": [
+              "Personagens secundários subutilizados (ex.: Phillip Seymour Hoffman)",
+              "Roteiro previsível e genérico"
+            ]
+          },
+          "positivas": {
+            "mencoes": 33,
+            "de_n": 40,
+            "freq_pct": 82.5,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": "Roteiro e diálogos",
+            "exemplo_parafraseado": "Este grupo destaca a qualidade do roteiro, com diálogos afiados e uma narrativa que torna temas áridos envolventes.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 3,
+            "de_n": 40,
+            "freq_pct": 7.5,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 2,
+            "de_n": 40,
+            "freq_pct": 5.0,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 4,
+            "de_n": 40,
+            "freq_pct": 10.0,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 7,
+            "de_n": 40,
+            "freq_pct": 17.5,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 7,
+            "de_n": 40,
+            "freq_pct": 17.5,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 5,
+            "de_n": 40,
+            "freq_pct": 12.5,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 13,
+            "de_n": 40,
+            "freq_pct": 32.5,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": "Falta de emoção e conexão",
+            "exemplo_parafraseado": "Espectadores sentiram que o filme não consegue criar vínculo emocional, com personagens superficiais e uma história que não desperta interesse.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 13,
+            "de_n": 40,
+            "freq_pct": 32.5,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": "Falta de conexão emocional e frieza",
+            "exemplo_parafraseado": "Reviews medianas relatam que o filme não conseguiu envolvê-las emocionalmente, descrevendo a experiência como estéril ou vazia, com personagens pouco desenvolvidos.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 15,
+            "de_n": 40,
+            "freq_pct": 37.5,
+            "lift_pp": 5.0,
+            "acima_da_margem": false,
+            "tema": "História de superação e inspiração",
+            "exemplo_parafraseado": "Este grupo aponta o filme como uma história de superação inspiradora, que emociona e motiva mesmo quem não acompanha beisebol.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 10,
+            "de_n": 40,
+            "freq_pct": 25.0,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 10,
+            "de_n": 40,
+            "freq_pct": 25.0,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 7,
+            "de_n": 40,
+            "freq_pct": 17.5,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 15,
+            "de_n": 40,
+            "freq_pct": 37.5,
+            "lift_pp": 17.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 8,
+            "de_n": 40,
+            "freq_pct": 20.0,
+            "lift_pp": -17.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 4,
+            "de_n": 40,
+            "freq_pct": 10.0,
+            "lift_pp": -27.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 5,
+            "de_n": 40,
+            "freq_pct": 12.5,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 6,
+            "de_n": 40,
+            "freq_pct": 15.0,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 4,
+            "de_n": 40,
+            "freq_pct": 10.0,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": "Bastidores do esporte e gestão",
+            "exemplo_parafraseado": "As reviews positivas valorizam o olhar sobre os bastidores do esporte, incluindo negociações, gestão de equipe e a rotina de um gerente geral.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      }
+    ],
+    "contraste": "tematico",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "resultado/votacao-3/consenso_verificado.jsonl",
+      "classificacao": "existente"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "aprecia atuações contidas e a química entre os protagonistas",
+        "tema_origem": "POS-A",
+        "bucket_origem": "positivas",
+        "tema_texto": "Atuações e química do elenco",
+        "rotulo_forca": "a maioria"
+      },
+      {
+        "texto": "procura diálogos afiados e uma narrativa que torne temas áridos envolventes",
+        "tema_origem": "POS-B",
+        "bucket_origem": "positivas",
+        "tema_texto": "Roteiro e diálogos",
+        "rotulo_forca": "muitos"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "se incomoda com cenas longas, pouca ação e um ritmo arrastado",
+        "tema_origem": "NEG-A",
+        "bucket_origem": "negativas",
+        "tema_texto": "Ritmo lento e arrastado",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "desiste quando o foco recai em planilhas, reuniões e análise de dados",
+        "tema_origem": "NEG-B",
+        "bucket_origem": "negativas",
+        "tema_texto": "Foco excessivo em estatísticas e burocracia",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "precisa de um protagonista carismático para torcer por ele",
+        "tema_origem": "NEG-C",
+        "bucket_origem": "negativas",
+        "tema_texto": "Personagem principal antipático",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "espera atuações fortes e mais espaço para os coadjuvantes",
+        "tema_origem": "NEG-E",
+        "bucket_origem": "negativas",
+        "tema_texto": "Atuações fracas ou desperdiçadas",
+        "rotulo_forca": "alguns"
+      },
+      {
+        "texto": "busca uma trama original e diálogos memoráveis, não formulaicos",
+        "tema_origem": "NEG-F",
+        "bucket_origem": "negativas",
+        "tema_texto": "Roteiro previsível e genérico",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 83,
+        "peso_texto": "~83% das notas",
+        "nota_de_amostra": null
+      },
+      "talvez_evite": {
+        "peso_pct": 2,
+        "peso_texto": "~2% das notas",
+        "nota_de_amostra": null
+      }
+    },
+    "peso_meio": null,
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C",
+        "NEG-E",
+        "NEG-F"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [],
+      "talvez_evite": []
+    },
+    "descartadas": [],
+    "sem_condicao_publicavel": [],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": null,
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 3,
+    "indice_escolhido": 2,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 8,
+        "n_flags": 6,
+        "flags": [
+          "comprimento",
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 8,
+        "n_flags": 4,
+        "flags": [
+          "comprimento",
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 8,
+        "n_flags": 0,
+        "flags": [],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 11871,
+      "completion_tokens": 982,
+      "cache_hit_tokens": 11320,
+      "cache_miss_tokens": 551
+    },
+    "latencia_s": 6.97,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

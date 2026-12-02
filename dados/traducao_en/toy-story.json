@@ -25,7 +25,6 @@
   "Importância histórica": "Historical importance",
   "O filme é reconhecido como um marco tecnológico por ser o primeiro longa totalmente em 3D, mas esse mérito nem sempre se traduz em envolvimento emocional para este grupo.": "The film is recognized as a technological milestone for being the first fully 3D feature, but that merit does not always translate into emotional engagement for this group.",
   "Revisitar o filme traz à memória a infância e os momentos simples daquela época, despertando um carinho especial por essa fase da vida.": "Revisiting the film brings back memories of childhood and the simple moments of that time, stirring a special affection for that phase of life.",
-  "Humor e diálogos": "Humor and dialogue",
   "O humor é constante e eficaz, com piadas e diálogos que funcionam em níveis, divertindo tanto crianças quanto adultos.": "The humor is constant and effective, with jokes and dialogue that work on several levels, entertaining both children and adults.",
   "Personagens icônicos e dublagem": "Iconic characters and voice acting",
   "Woody e Buzz são personagens marcantes, e a dublagem original é lembrada como perfeita, dando personalidade e carisma a cada um.": "Woody and Buzz are memorable characters, and the original voice acting is remembered as perfect, giving each of them personality and charisma.",
@@ -42,5 +41,7 @@
   "estranha animação datada, de visual que não se sustenta hoje": "are put off by dated animation whose visuals don't hold up today",
   "evita clima perturbador com brinquedos deformados que assustam crianças": "avoid a disturbing atmosphere with deformed toys that frighten children"
  },
- "_orfaos": {}
+ "_orfaos": {
+  "Humor e diálogos": "Humor and dialogue"
+ }
 }

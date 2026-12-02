@@ -1,0 +1,42 @@
+{
+ "_leia": "Preencha cada valor null com a tradução EN da chave PT (a chave NUNCA muda). Regras em dados/traducao_en/_GUIA.md. Não edite 'slug' nem 'fonte_sha256'. Strings repetidas entre filmes estão em _vocabulario.json, não aqui.",
+ "slug": "the-big-lebowski",
+ "fonte_sha256": "50311723940912926f7138637542a5a02aa5b1812e8d68466801cd3d9d1649aa",
+ "titulo_en": "The Big Lebowski",
+ "textos": {
+  "Humor sem graça / piadas fracassadas": "Unfunny humor / jokes that fall flat",
+  "Reviews negativas relatam que não riram uma vez sequer, considerando as piadas forçadas, repetitivas ou simplesmente sem graça, e que o humor absurdo não funcionou para elas.": "Negative reviews report that they did not laugh even once, finding the jokes forced, repetitive or simply unfunny, and that the absurd humor did not work for them.",
+  "Este grupo descreve a trama como confusa, arrastada e repleta de reviravoltas aleatórias que não levam a lugar algum, com diálogos vazios e falta de foco.": "This group describes the plot as confusing, drawn-out and full of random twists that lead nowhere, with empty dialogue and a lack of focus.",
+  "Personagens irritantes ou desagradáveis": "Irritating or unpleasant characters",
+  "As reviews negativas apontam que os personagens, especialmente o protagonista e seu amigo, são irritantes, rasos e difíceis de se importar, tornando a experiência cansativa.": "Negative reviews point out that the characters, especially the protagonist and his friend, are irritating, shallow and hard to care about, making the experience tiring.",
+  "Críticas mencionam que o filme é longo e monótono, com um ritmo que torna difícil permanecer interessado, levando ao tédio.": "Critics mention that the film is long and monotonous, with a pace that makes it hard to stay interested, leading to boredom.",
+  "Sátira e comentário social mal executados": "Poorly executed satire and social commentary",
+  "Reviews questionam a eficácia da sátira, considerando que o comentário sobre racismo e sexismo é diluído ou mal compreendido, soando mais ofensivo do que crítico.": "Reviews question the effectiveness of the satire, considering that the commentary on racism and sexism is diluted or misunderstood, coming across as more offensive than critical.",
+  "Expectativa frustrada / superestimado": "Frustrated expectations / overrated",
+  "Este grupo relata decepção em relação à fama cultuada do filme, sentindo que não corresponde ao hype e que a experiência não justifica a aclamação.": "This group reports disappointment relative to the film's cult status, feeling that it does not live up to the hype and that the experience does not justify the acclaim.",
+  "Reviews medianas relatam que, apesar de reconhecerem o estilo cômico, riram pouco ou nada, achando as piadas fracas ou repetitivas.": "Mixed reviews report that, despite recognizing the comic style, they laughed little or not at all, finding the jokes weak or repetitive.",
+  "Personagem Walter Sobchak": "The character Walter Sobchak",
+  "O personagem Walter é citado como o melhor ou o mais divertido por espectadores, mas também como insuportável e irritante por outros, dividindo opiniões.": "The character Walter is cited by viewers as the best or the funniest, but also as unbearable and irritating by others, dividing opinion.",
+  "Este grupo de reviews medianas menciona que o filme é longo demais, arrastado na segunda metade ou entediante em certos momentos.": "This group of mixed reviews mentions that the film is too long, drawn-out in the second half or boring at certain moments.",
+  "As reviews medianas destacam que a trama é aleatória, difícil de acompanhar e cheia de subtramas que não levam a lugar nenhum.": "Mixed reviews highlight that the plot is random, hard to follow and full of subplots that lead nowhere.",
+  "Reviews medianas elogiam as atuações, especialmente a de John Goodman, e a química do elenco, mesmo quando não gostam do filme como um todo.": "Mixed reviews praise the performances, especially John Goodman's, and the chemistry of the cast, even when they do not like the film as a whole.",
+  "Personagens femininas e tratamento": "Female characters and their treatment",
+  "Reviews medianas criticam a forma como as personagens femininas são escritas, considerando-as rasas, sexualizadas ou mal desenvolvidas.": "Mixed reviews criticize the way the female characters are written, considering them shallow, sexualized or underdeveloped.",
+  "As reviews destacam o humor peculiar e inteligente do filme, com situações absurdas e diálogos que fazem rir, sem apelar para uma comédia escrachada.": "Reviews highlight the film's quirky, intelligent humor, with absurd situations and dialogue that makes you laugh, without resorting to broad comedy.",
+  "O grupo elogia o elenco, especialmente a performance de Jeff Bridges como o Dude, a energia de John Goodman como Walter e as participações memoráveis de Steve Buscemi e Philip Seymour Hoffman.": "The group praises the cast, especially Jeff Bridges's performance as the Dude, John Goodman's energy as Walter and the memorable appearances by Steve Buscemi and Philip Seymour Hoffman.",
+  "O texto enaltece o roteiro original dos irmãos Coen, que subverte expectativas e constrói uma trama aparentemente sem rumo, mas cheia de significado e coerência interna.": "The writing extols the Coen brothers' original script, which subverts expectations and builds a seemingly aimless plot that is nonetheless full of meaning and internal coherence.",
+  "A seleção musical é citada como um ponto alto, com canções que embalam o clima descontraído e ajudam a construir a atmosfera única do longa.": "The music selection is cited as a high point, with songs that set the laid-back mood and help build the film's unique atmosphere.",
+  "As reviews mencionam a direção de fotografia caprichada, com enquadramentos criativos e sequências oníricas que se destacam visualmente.": "Reviews mention the polished cinematography, with creative framing and dreamlike sequences that stand out visually.",
+  "Filosofia e crítica social": "Philosophy and social critique",
+  "Reviews refletem sobre a filosofia de vida do protagonista, que prega a leveza e a aceitação diante do absurdo, além de uma sátira sutil a ideologias e ao modo de vida americano.": "Reviews reflect on the protagonist's philosophy of life, which preaches lightness and acceptance in the face of the absurd, along with a subtle satire of ideologies and the American way of life.",
+  "aprecia um humor peculiar e inteligente, feito de situações absurdas e diálogos engraçados": "appreciate quirky, intelligent humor made of absurd situations and funny dialogue",
+  "busca um elenco carismático, com atuações energéticas e participações marcantes": "look for a charismatic cast, with energetic performances and memorable appearances",
+  "tolera uma trama aparentemente sem rumo, contanto que tenha coerência e significado por dentro": "tolerate a seemingly aimless plot, as long as it has coherence and meaning underneath",
+  "não riu com piadas forçadas e repetitivas, nem com o humor absurdo": "did not laugh at forced, repetitive jokes, nor at the absurd humor",
+  "se incomoda com uma trama confusa, arrastada e sem foco, de reviravoltas aleatórias": "are bothered by a confusing, drawn-out, unfocused plot with random twists"
+ },
+ "_orfaos": {
+  "Roteiro confuso e sem sentido": "Confusing, pointless script",
+  "Humor que não funciona para todos": "Humor that does not work for everyone"
+ }
+}

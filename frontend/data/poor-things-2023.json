@@ -1,0 +1,1598 @@
+{
+  "slug": "poor-things-2023",
+  "data_coleta": "2026-09-18T06:22:03.364060+00:00",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 2661215,
+  "reviews_url": "https://letterboxd.com/film/poor-things-2023/reviews/",
+  "ficha": {
+    "titulo": "Pobres Criaturas",
+    "sinopse_oficial": "A jovem Bella Baxter é trazida de volta à vida pelo cientista Dr. Godwin Baxter. Querendo ver mais do mundo, ela foge com um advogado e viaja pelos continentes. Livre dos preconceitos de sua época, Bella exige igualdade e libertação.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Ficção científica",
+      "Romance",
+      "Comédia"
+    ],
+    "duracao_min": 141,
+    "diretor": "Yorgos Lanthimos",
+    "diretor_transliterado": true,
+    "ano": 2023,
+    "data_estreia": "2023-12-07",
+    "fonte": "tmdb",
+    "tmdb_id": 792307,
+    "tmdb_fetched_at": "2026-11-24T05:00:06+00:00",
+    "poster_path": "/iOdcXYSVzBgmBJzNIlIMOZ6fz0F.jpg",
+    "poster_largura": 1637,
+    "poster_altura": 2458,
+    "backdrop_paths": [
+      "/zh6IdheEYinU4TPtorWsjx6qPQE.jpg",
+      "/h0oBqUpax591vOacpBsDJ8cynjk.jpg",
+      "/cNffd3wkuIYZMelbPRAZ23E5HBT.jpg",
+      "/o6e8Y0Q7RZIWi4qcJq4s5OYOVJs.jpg",
+      "/fS89P93Lq6pyT7d8ox8AMAEtXUs.jpg",
+      "/gsVC7HMf4VR2XFOyqjTSklY2Tms.jpg",
+      "/jp5MBWKaDVBuzaSFHTHGc9kpu51.jpg",
+      "/zCrUFSJKYLtQDpaAIdbNQ50FUpZ.jpg",
+      "/8n011HNULsfcHKpL9VKc58gVSrp.jpg",
+      "/q2E18ybZg0KkpR8nERH67GOGx33.jpg"
+    ],
+    "backdrop_path": "/zh6IdheEYinU4TPtorWsjx6qPQE.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160,
+    "poster_sem_texto_path": "/ubgZ6CiNzKpW77jV8B1FosUY9aR.jpg",
+    "poster_sem_texto_largura": 2000,
+    "poster_sem_texto_altura": 3000,
+    "galeria_stills": [
+      {
+        "still_path": "/zh6IdheEYinU4TPtorWsjx6qPQE.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/h0oBqUpax591vOacpBsDJ8cynjk.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/2jIoYb2PXSvX2NJOkATjDCAy3vL.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/8jzHZjLTXkOTVNO6XeDdHRFRIrh.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/rr9VSr9VEV5XC5bgCPiJJbc2f59.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/A6fPAdIKjU3cWGKHvviizMSWoT6.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/2AnpAB7JLRTJd5h0oVO7jKmRF8z.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/66E2EQA8qVGw6zsiRKiigo0xiH2.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/bp51mmgOs0jfycCg9CpJ3W827NL.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/gVPOp5bffB4M554Axx7831by62i.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/ky58Mb7JSUqYHxWc0f3e8PffgOA.jpg",
+        "still_largura": 1696,
+        "still_altura": 954
+      },
+      {
+        "still_path": "/qcvlIcLYjEFt81svX0iZhdFds4H.jpg",
+        "still_largura": 1511,
+        "still_altura": 850
+      }
+    ],
+    "ano_fonte": "letterboxd",
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "poor-things-2023",
+      "titulo_letterboxd": "Poor Things",
+      "ano_letterboxd": 2023,
+      "tmdb_id_letterboxd": 792307,
+      "tmdb_id_escolhido": 792307,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "original_title",
+      "titulo_tmdb_correspondente": "Poor Things",
+      "ano_tmdb": 2023,
+      "ano_divergente": false
+    },
+    "paises": [
+      "IE",
+      "GB",
+      "US"
+    ],
+    "logo": null,
+    "titulo_difere_do_logo": false
+  },
+  "distribuicao": {
+    "n_notas_total": 2661215,
+    "por_nivel": {
+      "0.5": 27530,
+      "1.0": 45908,
+      "1.5": 25266,
+      "2.0": 98951,
+      "2.5": 84873,
+      "3.0": 275459,
+      "3.5": 304614,
+      "4.0": 744470,
+      "4.5": 445174,
+      "5.0": 608970
+    },
+    "por_bucket": {
+      "negativas": 7,
+      "medianas": 14,
+      "positivas": 79
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "poor-things-2023",
+    "coletado_em": "2026-09-18T06:22:03.364060+00:00",
+    "versao_coletor": "1.9.6",
+    "ordenacao_usada": "by/added",
+    "histograma_bruto": {
+      "0.5": 27530,
+      "1.0": 45908,
+      "1.5": 25266,
+      "2.0": 98951,
+      "2.5": 84873,
+      "3.0": 275459,
+      "3.5": 304614,
+      "4.0": 744470,
+      "4.5": 445174,
+      "5.0": 608970
+    },
+    "orcamento_paginas_por_nivel": {
+      "0.5": 2,
+      "1.0": 4,
+      "1.5": 2,
+      "2.0": 8,
+      "2.5": 6,
+      "3.0": 10,
+      "3.5": 2,
+      "4.0": 6,
+      "4.5": 3,
+      "5.0": 5
+    },
+    "paginas_gastas_por_nivel": {
+      "0.5": 2,
+      "1.0": 4,
+      "1.5": 2,
+      "2.0": 8,
+      "2.5": 6,
+      "3.0": 11,
+      "3.5": 2,
+      "4.0": 6,
+      "4.5": 3,
+      "5.0": 5
+    },
+    "paradas_por_limite": [
+      "0.5",
+      "1.0",
+      "1.5",
+      "2.0",
+      "2.5",
+      "3.0",
+      "3.5",
+      "4.0",
+      "4.5",
+      "5.0"
+    ],
+    "contagem_bruta_por_nivel": {
+      "0.5": 24,
+      "1.0": 48,
+      "1.5": 24,
+      "2.0": 96,
+      "2.5": 72,
+      "3.0": 132,
+      "3.5": 24,
+      "4.0": 72,
+      "4.5": 36,
+      "5.0": 60
+    },
+    "contagem_estimada_valida_por_nivel": {
+      "0.5": 8,
+      "1.0": 13,
+      "1.5": 8,
+      "2.0": 24,
+      "2.5": 21,
+      "3.0": 29,
+      "3.5": 8,
+      "4.0": 19,
+      "4.5": 11,
+      "5.0": 21
+    },
+    "motivo_parada_por_nivel": {
+      "0.5": "orcamento_esgotado",
+      "1.0": "orcamento_esgotado",
+      "1.5": "orcamento_esgotado",
+      "2.0": "orcamento_esgotado",
+      "2.5": "orcamento_esgotado",
+      "3.0": "orcamento_esgotado",
+      "3.5": "orcamento_esgotado",
+      "4.0": "orcamento_esgotado",
+      "4.5": "orcamento_esgotado",
+      "5.0": "orcamento_esgotado"
+    },
+    "paginas_base_por_nivel": {
+      "0.5": 2,
+      "1.0": 4,
+      "1.5": 2,
+      "2.0": 8,
+      "2.5": 6,
+      "3.0": 10,
+      "3.5": 2,
+      "4.0": 6,
+      "4.5": 3,
+      "5.0": 5
+    },
+    "paginas_extensao_por_nivel": {
+      "0.5": 0,
+      "1.0": 0,
+      "1.5": 0,
+      "2.0": 0,
+      "2.5": 0,
+      "3.0": 1,
+      "3.5": 0,
+      "4.0": 0,
+      "4.5": 0,
+      "5.0": 0
+    },
+    "extensao_por_bucket": {
+      "negativas": {
+        "paginas_base": 16,
+        "paginas_extensao": 0,
+        "extras_por_nivel": {},
+        "motivo_parada": "meta_atingida",
+        "n_validas_pos_base": 53,
+        "n_validas_pos_extensao": 53,
+        "meta": 50
+      },
+      "medianas": {
+        "paginas_base": 16,
+        "paginas_extensao": 1,
+        "extras_por_nivel": {
+          "3.0": 1
+        },
+        "motivo_parada": "meta_atingida",
+        "n_validas_pos_base": 47,
+        "n_validas_pos_extensao": 50,
+        "meta": 50
+      },
+      "positivas": {
+        "paginas_base": 16,
+        "paginas_extensao": 0,
+        "extras_por_nivel": {},
+        "motivo_parada": "meta_atingida",
+        "n_validas_pos_base": 59,
+        "n_validas_pos_extensao": 59,
+        "meta": 50
+      }
+    },
+    "profundidade_sondagem": {
+      "nivel_sondado": 4.0,
+      "profundidade": 256,
+      "exata": false,
+      "requisicoes": 4,
+      "motivo": "teto_plataforma"
+    },
+    "profundidade_estimada_por_nivel": {
+      "0.5": 9,
+      "1.0": 16,
+      "1.5": 9,
+      "2.0": 34,
+      "2.5": 29,
+      "3.0": 95,
+      "3.5": 105,
+      "4.0": 256,
+      "4.5": 153,
+      "5.0": 209
+    },
+    "janela_temporal": {
+      "total": {
+        "n": 588,
+        "min": "2023-05-01",
+        "max": "2026-09-18",
+        "p5": "2025-04-04",
+        "p50": "2026-09-13",
+        "p95": "2026-09-17"
+      },
+      "por_bucket": {
+        "negativas": {
+          "n": 192,
+          "min": "2023-12-17",
+          "max": "2026-09-18",
+          "p5": "2026-06-21",
+          "p50": "2026-09-12",
+          "p95": "2026-09-17"
+        },
+        "medianas": {
+          "n": 204,
+          "min": "2023-05-01",
+          "max": "2026-09-18",
+          "p5": "2026-08-18",
+          "p50": "2026-09-12",
+          "p95": "2026-09-17"
+        },
+        "positivas": {
+          "n": 192,
+          "min": "2023-09-08",
+          "max": "2026-09-18",
+          "p5": "2024-03-03",
+          "p50": "2026-09-16",
+          "p95": "2026-09-17"
+        }
+      }
+    },
+    "dias_por_100_paginas": {
+      "n_paginas": 17,
+      "pagina_min": 1,
+      "pagina_max": 128,
+      "dias": 33,
+      "dias_por_100_paginas": 25.984251968503937,
+      "paginas_para_1_ano": 1405
+    },
+    "dias_por_100_paginas_por_nivel": {
+      "0.5": {
+        "n_paginas": 2,
+        "pagina_min": 1,
+        "pagina_max": 2,
+        "dias": 3,
+        "dias_por_100_paginas": 300.0,
+        "paginas_para_1_ano": 122
+      },
+      "1.0": {
+        "n_paginas": 4,
+        "pagina_min": 1,
+        "pagina_max": 4,
+        "dias": 8,
+        "dias_por_100_paginas": 266.6666666666667,
+        "paginas_para_1_ano": 137
+      },
+      "1.5": {
+        "n_paginas": 2,
+        "pagina_min": 1,
+        "pagina_max": 2,
+        "dias": 4,
+        "dias_por_100_paginas": 400.0,
+        "paginas_para_1_ano": 91
+      },
+      "2.0": {
+        "n_paginas": 8,
+        "pagina_min": 1,
+        "pagina_max": 17,
+        "dias": 20,
+        "dias_por_100_paginas": 125.0,
+        "paginas_para_1_ano": 292
+      },
+      "2.5": {
+        "n_paginas": 6,
+        "pagina_min": 1,
+        "pagina_max": 14,
+        "dias": 18,
+        "dias_por_100_paginas": 138.46153846153845,
+        "paginas_para_1_ano": 264
+      },
+      "3.0": {
+        "n_paginas": 11,
+        "pagina_min": 1,
+        "pagina_max": 48,
+        "dias": 29,
+        "dias_por_100_paginas": 61.702127659574465,
+        "paginas_para_1_ano": 592
+      },
+      "3.5": {
+        "n_paginas": 2,
+        "pagina_min": 1,
+        "pagina_max": 2,
+        "dias": 1,
+        "dias_por_100_paginas": 100.0,
+        "paginas_para_1_ano": 365
+      },
+      "4.0": {
+        "n_paginas": 6,
+        "pagina_min": 1,
+        "pagina_max": 128,
+        "dias": 33,
+        "dias_por_100_paginas": 25.984251968503937,
+        "paginas_para_1_ano": 1405
+      },
+      "4.5": {
+        "n_paginas": 3,
+        "pagina_min": 1,
+        "pagina_max": 38,
+        "dias": 18,
+        "dias_por_100_paginas": 48.648648648648646,
+        "paginas_para_1_ano": 750
+      },
+      "5.0": {
+        "n_paginas": 5,
+        "pagina_min": 1,
+        "pagina_max": 52,
+        "dias": 17,
+        "dias_por_100_paginas": 33.333333333333336,
+        "paginas_para_1_ano": 1095
+      }
+    },
+    "ano_lancamento": 2023,
+    "ano_fonte": "letterboxd",
+    "identidade_letterboxd": {
+      "slug": "poor-things-2023",
+      "titulo": "Poor Things",
+      "ano": 2023,
+      "tmdb_id_letterboxd": 792307,
+      "fonte": "pagina_letterboxd"
+    }
+  },
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "0.5": 6,
+        "1.0": 9,
+        "1.5": 5,
+        "2.0": 20
+      },
+      "composicao_atingida": {
+        "0.5": 6,
+        "1.0": 9,
+        "1.5": 5,
+        "2.0": 20
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 0,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 17,
+        "p5": 1,
+        "p50": 2,
+        "p95": 6,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2023-12-17",
+        "max": "2026-09-18",
+        "p5": "2026-08-21",
+        "p50": "2026-09-12",
+        "p95": "2026-09-17"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 6,
+          "n_alvo": 6,
+          "n_brutas": 24,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 14,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 1,
+          "motivos_descarte": {
+            "truncada_sem_texto": 1,
+            "spoiler": 1,
+            "abaixo_min_chars": 14,
+            "excedente_cota": 2,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 9,
+          "n_alvo": 9,
+          "n_brutas": 48,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 32,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 2,
+          "motivos_descarte": {
+            "truncada_sem_texto": 2,
+            "spoiler": 1,
+            "abaixo_min_chars": 32,
+            "excedente_cota": 3,
+            "duplicata": 0,
+            "outros": 0,
+            "recusada_conteudo": 1
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 5,
+          "n_alvo": 5,
+          "n_brutas": 24,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 16,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 16,
+            "excedente_cota": 2,
+            "duplicata": 0,
+            "outros": 0,
+            "recusada_conteudo": 1
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 20,
+          "n_alvo": 20,
+          "n_brutas": 96,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 3,
+          "n_descartadas_curtas": 67,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 2,
+          "motivos_descarte": {
+            "truncada_sem_texto": 2,
+            "spoiler": 3,
+            "abaixo_min_chars": 67,
+            "excedente_cota": 4,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Sexualização de uma personagem com mente infantil",
+          "mencoes_aproximadas": 25,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews criticam a premissa de uma mulher adulta com mentalidade de criança sendo retratada em cenas sexuais, considerando isso perturbador e moralmente problemático.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias reviews criticam a premissa de uma mulher adulta com mentalidade de criança sendo retratada em cenas sexuais, considerando isso perturbador e moralmente problemático."
+        },
+        {
+          "tema": "Feminismo questionável ou falso",
+          "mencoes_aproximadas": 18,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Este grupo aponta que o filme se apresenta como feminista, mas acaba reforçando o olhar masculino e a objetificação, soando incoerente ou oportunista.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Excesso de cenas sexuais e nudismo",
+          "mencoes_aproximadas": 15,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews negativas reclamam da quantidade excessiva de cenas de sexo e nudez, sentindo-as gratuitas e desconfortáveis.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitas reviews negativas reclamam da quantidade excessiva de cenas de sexo e nudez, sentindo-as gratuitas e desconfortáveis."
+        },
+        {
+          "tema": "Desconforto e sensação de repulsa",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As reviews descrevem reações viscerais de nojo e incômodo, com pessoas dizendo que precisaram parar de assistir ou se sentir sujas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "As reviews descrevem reações viscerais de nojo e incômodo, com algumas pessoas dizendo que precisaram parar de assistir ou se sentir sujas."
+        },
+        {
+          "tema": "Roteiro raso e mal desenvolvido",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Críticas mencionam que a história é superficial, previsível ou mal escrita, com desenvolvimento de personagens inconsistente e mensagem mal explorada.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Elogio à estética e figurinos",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Apesar das críticas, reviews reconhecem a beleza visual, os figurinos e a fotografia como pontos positivos do filme.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Apesar das críticas, várias reviews reconhecem a beleza visual, os figurinos e a fotografia como pontos positivos do filme."
+        }
+      ],
+      "observacao_geral": "As reviews negativas concentram-se no desconforto causado pela premissa de uma personagem com mente infantil em situações sexuais e na incoerência da proposta feminista. Este grupo também critica o excesso de cenas explícitas e o roteiro, embora reconheça a qualidade estética.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 7
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "2.5": 9,
+        "3.0": 31
+      },
+      "composicao_atingida": {
+        "2.5": 13,
+        "3.0": 27
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 4,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 48,
+        "p5": 2,
+        "p50": 6,
+        "p95": 24,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2024-01-01",
+        "max": "2026-09-16",
+        "p5": "2024-06-10",
+        "p50": "2026-09-12",
+        "p95": "2026-09-16"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 13,
+          "n_alvo": 9,
+          "n_brutas": 72,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 50,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 1,
+          "motivos_descarte": {
+            "truncada_sem_texto": 1,
+            "spoiler": 0,
+            "abaixo_min_chars": 50,
+            "excedente_cota": 8,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 27,
+          "n_alvo": 31,
+          "n_brutas": 132,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 3,
+          "n_descartadas_curtas": 95,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 5,
+          "motivos_descarte": {
+            "truncada_sem_texto": 5,
+            "spoiler": 3,
+            "abaixo_min_chars": 95,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0,
+            "recusada_conteudo": 2
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Visual e fotografia",
+          "mencoes_aproximadas": 28,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As reviews medianas destacam que a fotografia, os cenários e o design de produção são visualmente impressionantes e hipnóticos, comparando a estética a um sonho ou a um quadro surreal.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Atuação de Emma Stone",
+          "mencoes_aproximadas": 22,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Este grupo elogia a performance de Emma Stone como impecável e digna de prêmio, sendo apontada como o ponto alto do filme.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Este grupo elogia a performance de Emma Stone como impecável e digna de prêmio, sendo frequentemente apontada como o ponto alto do filme."
+        },
+        {
+          "tema": "Excesso de cenas sexuais",
+          "mencoes_aproximadas": 20,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews medianas criticam a quantidade excessiva de cenas de sexo, considerando-as desnecessárias, desconfortáveis ou que tornam o filme arrastado.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitas reviews medianas criticam a quantidade excessiva de cenas de sexo, considerando-as desnecessárias, desconfortáveis ou que tornam o filme arrastado."
+        },
+        {
+          "tema": "Roteiro e desenvolvimento da trama",
+          "mencoes_aproximadas": 18,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As reviews apontam que, apesar de ideias interessantes, o roteiro se perde em momentos arrastados e excessivamente excêntricos, com um desfecho que soa apressado ou incoerente.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Mensagem feminista questionada",
+          "mencoes_aproximadas": 15,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Espectadores deste grupo questionam se a abordagem realmente transmite uma mensagem feminista, argumentando que a sexualização da protagonista e a dependência de figuras masculinas soam problemáticas ou superficiais.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Parte deste grupo questiona se a abordagem realmente transmite uma mensagem feminista, argumentando que a sexualização da protagonista e a dependência de figuras masculinas soam problemáticas ou superficiais."
+        },
+        {
+          "tema": "Ritmo e duração",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews medianas mencionam que o filme é longo e que o ritmo se torna tedioso, especialmente na segunda metade, fazendo a duração parecer maior do que é.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews medianas mencionam que o filme é longo e que o ritmo se torna tedioso, especialmente na segunda metade, fazendo a duração parecer maior do que é."
+        }
+      ],
+      "observacao_geral": "As reviews medianas equilibram elogios à atuação de Emma Stone e ao visual deslumbrante com críticas ao excesso de cenas sexuais, ao roteiro irregular e à eficácia da mensagem feminista. Este grupo demonstra uma recepção mista, reconhecendo a originalidade e a qualidade técnica, mas expressando desconforto com a abordagem temática e o ritmo.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 14
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "3.5": 6,
+        "4.0": 14,
+        "4.5": 8,
+        "5.0": 12
+      },
+      "composicao_atingida": {
+        "3.5": 6,
+        "4.0": 14,
+        "4.5": 8,
+        "5.0": 12
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 0,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 128,
+        "p5": 1,
+        "p50": 3,
+        "p95": 64,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2024-01-08",
+        "max": "2026-09-18",
+        "p5": "2024-04-24",
+        "p50": "2026-09-16",
+        "p95": "2026-09-18"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 6,
+          "n_alvo": 6,
+          "n_brutas": 24,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 16,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 16,
+            "excedente_cota": 2,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 14,
+          "n_alvo": 14,
+          "n_brutas": 72,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 52,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 52,
+            "excedente_cota": 5,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 8,
+          "n_alvo": 8,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 24,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 24,
+            "excedente_cota": 3,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 12,
+          "n_alvo": 12,
+          "n_brutas": 60,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 3,
+          "n_descartadas_curtas": 36,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 3,
+            "abaixo_min_chars": 36,
+            "excedente_cota": 8,
+            "duplicata": 0,
+            "outros": 0,
+            "recusada_conteudo": 1
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Atuação de Emma Stone",
+          "mencoes_aproximadas": 22,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As reviews positivas destacam a performance de Emma Stone como um dos pontos mais fortes, descrevendo-a como comprometida, precisa e digna de prêmios.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Fotografia e visuais",
+          "mencoes_aproximadas": 20,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A fotografia e os visuais são elogiados, com menções a cores, enquadramentos e uma estética surreal que marca a experiência.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A fotografia e os visuais são frequentemente elogiados, com menções a cores, enquadramentos e uma estética surreal que marca a experiência."
+        },
+        {
+          "tema": "Direção de arte e figurinos",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Os cenários, figurinos e a direção de arte são citados como impressionantes, contribuindo para a atmosfera única do filme.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Elenco coadjuvante",
+          "mencoes_aproximadas": 11,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As atuações de Mark Ruffalo e Willem Dafoe são elogiadas, com comentários sobre o carisma e a surpresa que proporcionam.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Roteiro e jornada da protagonista",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A evolução da personagem Bella e a forma como o roteiro aborda descoberta e amadurecimento são destacadas, ainda que espectadores apontem problemas de ritmo.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A evolução da personagem Bella e a forma como o roteiro aborda descoberta e amadurecimento são destacadas, ainda que alguns apontem problemas de ritmo."
+        },
+        {
+          "tema": "Trilha sonora e som",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A trilha sonora incomum e a mixagem de som são mencionadas como elementos que completam a experiência sensorial do filme.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews positivas apontam para uma forte apreciação da atuação de Emma Stone, dos aspectos visuais e da originalidade do filme, com alguns reparos pontuais sobre ritmo e roteiro. Este grupo destaca a experiência estética e a jornada da protagonista como principais atrativos.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 79
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 40,
+      "limiar_pp": 22.83
+    },
+    "margem_lift_pp": 22.83,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 4,
+            "de_n": 40,
+            "freq_pct": 10.0,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 9,
+            "de_n": 40,
+            "freq_pct": 22.5,
+            "lift_pp": 7.5,
+            "acima_da_margem": false,
+            "tema": "Ritmo e duração",
+            "exemplo_parafraseado": "Reviews medianas mencionam que o filme é longo e que o ritmo se torna tedioso, especialmente na segunda metade, fazendo a duração parecer maior do que é.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 6,
+            "de_n": 40,
+            "freq_pct": 15.0,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 9,
+            "de_n": 40,
+            "freq_pct": 22.5,
+            "lift_pp": -42.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 20,
+            "de_n": 40,
+            "freq_pct": 50.0,
+            "lift_pp": -15.0,
+            "acima_da_margem": false,
+            "tema": "Atuação de Emma Stone",
+            "exemplo_parafraseado": "Este grupo elogia a performance de Emma Stone como impecável e digna de prêmio, sendo apontada como o ponto alto do filme.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 26,
+            "de_n": 40,
+            "freq_pct": 65.0,
+            "lift_pp": 15.0,
+            "acima_da_margem": false,
+            "tema": "Atuação de Emma Stone",
+            "exemplo_parafraseado": "As reviews positivas destacam a performance de Emma Stone como um dos pontos mais fortes, descrevendo-a como comprometida, precisa e digna de prêmios.",
+            "temas_no_mesmo_eixo": [
+              "Elenco coadjuvante"
+            ]
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 23,
+            "de_n": 40,
+            "freq_pct": 57.5,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": "Elogio à estética e figurinos",
+            "exemplo_parafraseado": "Apesar das críticas, reviews reconhecem a beleza visual, os figurinos e a fotografia como pontos positivos do filme.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 24,
+            "de_n": 40,
+            "freq_pct": 60.0,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": "Visual e fotografia",
+            "exemplo_parafraseado": "As reviews medianas destacam que a fotografia, os cenários e o design de produção são visualmente impressionantes e hipnóticos, comparando a estética a um sonho ou a um quadro surreal.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 27,
+            "de_n": 40,
+            "freq_pct": 67.5,
+            "lift_pp": 7.5,
+            "acima_da_margem": false,
+            "tema": "Fotografia e visuais",
+            "exemplo_parafraseado": "A fotografia e os visuais são elogiados, com menções a cores, enquadramentos e uma estética surreal que marca a experiência.",
+            "temas_no_mesmo_eixo": [
+              "Direção de arte e figurinos"
+            ]
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 30,
+            "de_n": 40,
+            "freq_pct": 75.0,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": "Roteiro raso e mal desenvolvido",
+            "exemplo_parafraseado": "Críticas mencionam que a história é superficial, previsível ou mal escrita, com desenvolvimento de personagens inconsistente e mensagem mal explorada.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 33,
+            "de_n": 40,
+            "freq_pct": 82.5,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": "Roteiro e desenvolvimento da trama",
+            "exemplo_parafraseado": "As reviews apontam que, apesar de ideias interessantes, o roteiro se perde em momentos arrastados e excessivamente excêntricos, com um desfecho que soa apressado ou incoerente.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 35,
+            "de_n": 40,
+            "freq_pct": 87.5,
+            "lift_pp": 5.0,
+            "acima_da_margem": false,
+            "tema": "Roteiro e jornada da protagonista",
+            "exemplo_parafraseado": "A evolução da personagem Bella e a forma como o roteiro aborda descoberta e amadurecimento são destacadas, ainda que espectadores apontem problemas de ritmo.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 1,
+            "de_n": 40,
+            "freq_pct": 2.5,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 2,
+            "de_n": 40,
+            "freq_pct": 5.0,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 4,
+            "de_n": 40,
+            "freq_pct": 10.0,
+            "lift_pp": 5.0,
+            "acima_da_margem": false,
+            "tema": "Trilha sonora e som",
+            "exemplo_parafraseado": "A trilha sonora incomum e a mixagem de som são mencionadas como elementos que completam a experiência sensorial do filme.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 12,
+            "de_n": 40,
+            "freq_pct": 30.0,
+            "lift_pp": -17.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 18,
+            "de_n": 40,
+            "freq_pct": 45.0,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 19,
+            "de_n": 40,
+            "freq_pct": 47.5,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 18,
+            "de_n": 40,
+            "freq_pct": 45.0,
+            "lift_pp": 12.5,
+            "acima_da_margem": false,
+            "tema": "Desconforto e sensação de repulsa",
+            "exemplo_parafraseado": "As reviews descrevem reações viscerais de nojo e incômodo, com pessoas dizendo que precisaram parar de assistir ou se sentir sujas.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 9,
+            "de_n": 40,
+            "freq_pct": 22.5,
+            "lift_pp": -22.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 13,
+            "de_n": 40,
+            "freq_pct": 32.5,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 6,
+            "de_n": 40,
+            "freq_pct": 15.0,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 7,
+            "de_n": 40,
+            "freq_pct": 17.5,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 11,
+            "de_n": 40,
+            "freq_pct": 27.5,
+            "lift_pp": 10.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 6,
+            "de_n": 40,
+            "freq_pct": 15.0,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 2,
+            "de_n": 40,
+            "freq_pct": 5.0,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 5,
+            "de_n": 40,
+            "freq_pct": 12.5,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 25,
+            "de_n": 40,
+            "freq_pct": 62.5,
+            "lift_pp": 17.5,
+            "acima_da_margem": false,
+            "tema": "Sexualização de uma personagem com mente infantil",
+            "exemplo_parafraseado": "Reviews criticam a premissa de uma mulher adulta com mentalidade de criança sendo retratada em cenas sexuais, considerando isso perturbador e moralmente problemático.",
+            "temas_no_mesmo_eixo": [
+              "Feminismo questionável ou falso",
+              "Excesso de cenas sexuais e nudismo"
+            ]
+          },
+          "medianas": {
+            "mencoes": 18,
+            "de_n": 40,
+            "freq_pct": 45.0,
+            "lift_pp": -17.5,
+            "acima_da_margem": false,
+            "tema": "Excesso de cenas sexuais",
+            "exemplo_parafraseado": "Reviews medianas criticam a quantidade excessiva de cenas de sexo, considerando-as desnecessárias, desconfortáveis ou que tornam o filme arrastado.",
+            "temas_no_mesmo_eixo": [
+              "Mensagem feminista questionada"
+            ]
+          },
+          "positivas": {
+            "mencoes": 11,
+            "de_n": 40,
+            "freq_pct": 27.5,
+            "lift_pp": -35.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": null,
+          "positivas": null
+        }
+      }
+    ],
+    "contraste": "valorativo",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "resultado/votacao-3/consenso_verificado.jsonl",
+      "classificacao": "existente"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "aprecia uma atuação comprometida e precisa com peso de prêmio",
+        "tema_origem": "POS-A",
+        "bucket_origem": "positivas",
+        "tema_texto": "Atuação de Emma Stone",
+        "rotulo_forca": "cerca de metade"
+      },
+      {
+        "texto": "valoriza uma estética surreal construída por cores e escolhas de enquadramento",
+        "tema_origem": "POS-B",
+        "bucket_origem": "positivas",
+        "tema_texto": "Fotografia e visuais",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "se interessa por descoberta e amadurecimento, tolerando tropeços de ritmo",
+        "tema_origem": "POS-E",
+        "bucket_origem": "positivas",
+        "tema_texto": "Roteiro e jornada da protagonista",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "considera problemático ver personagem adulta com mente infantil em cenas sexuais",
+        "tema_origem": "NEG-A",
+        "bucket_origem": "negativas",
+        "tema_texto": "Sexualização de uma personagem com mente infantil",
+        "rotulo_forca": "a maioria"
+      },
+      {
+        "texto": "se incomoda com pretensão feminista que reproduz olhar masculino e objetificação",
+        "tema_origem": "NEG-B",
+        "bucket_origem": "negativas",
+        "tema_texto": "Feminismo questionável ou falso",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "acha gratuitas e desconfortáveis as cenas de sexo e nudez",
+        "tema_origem": "NEG-C",
+        "bucket_origem": "negativas",
+        "tema_texto": "Excesso de cenas sexuais e nudismo",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "evita reações de nojo e incômodo que fazem querer parar de assistir",
+        "tema_origem": "NEG-D",
+        "bucket_origem": "negativas",
+        "tema_texto": "Desconforto e sensação de repulsa",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "tolera ressalvas ao filme mas se atrai pelo esmero visual e pelo figurino",
+        "tema_origem": "NEG-F",
+        "bucket_origem": "negativas",
+        "tema_texto": "Elogio à estética e figurinos",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 79,
+        "peso_texto": "~79% das notas",
+        "nota_de_amostra": null
+      },
+      "talvez_evite": {
+        "peso_pct": 7,
+        "peso_texto": "~7% das notas",
+        "nota_de_amostra": null
+      }
+    },
+    "peso_meio": null,
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C",
+        "POS-E"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C",
+        "NEG-D",
+        "NEG-F"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [
+        "POS-C"
+      ],
+      "talvez_evite": []
+    },
+    "descartadas": [
+      {
+        "texto": "valoriza cenários, figurinos e direção de arte que criam atmosfera única",
+        "tema_origem": "POS-C",
+        "lado": "vale_a_pena",
+        "flags": [
+          "exemplo_verbatim"
+        ]
+      }
+    ],
+    "sem_condicao_publicavel": [],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": {
+      "n_reprovadas": 3,
+      "n_aplicadas": 2,
+      "n_saltadas_pelo_modelo": 0,
+      "n_descartadas": 1,
+      "n_recusadas_pelo_modelo": 0
+    },
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 4,
+    "indice_escolhido": 2,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 9,
+        "n_flags": 5,
+        "flags": [
+          "comprimento",
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 9,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 9
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 9,
+        "n_flags": 5,
+        "flags": [
+          "cliche",
+          "comprimento",
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 9,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 9
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 9,
+        "n_flags": 3,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 9,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 9
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 18095,
+      "completion_tokens": 1279,
+      "cache_hit_tokens": 15686,
+      "cache_miss_tokens": 2409
+    },
+    "latencia_s": 8.66,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

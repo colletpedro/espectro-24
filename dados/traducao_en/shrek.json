@@ -14,11 +14,9 @@
   "Shrek é descrito como nojento, mal-humorado e irritante, com atitudes mesquinhas em relação ao Burro, o que torna difícil torcer por ele.": "Shrek is described as disgusting, grumpy and irritating, with petty attitudes toward Donkey, which makes it hard to root for him.",
   "mensagens problemáticas": "problematic messages",
   "Reviews negativas criticam o que consideram mensagens nocivas embutidas na história, apontando que a amizade é retratada como algo que deve ser mantido a qualquer custo, mesmo diante de maus-tratos, e que a narrativa reforça papéis de gênero e expectativas conservadoras sobre o casamento, além de piadas de teor adulto inseridas em uma obra voltada ao público infantil.": "Negative reviews criticize what they consider harmful messages embedded in the story, pointing out that friendship is portrayed as something to be kept at any cost, even in the face of mistreatment, and that the narrative reinforces gender roles and conservative expectations about marriage, as well as adult jokes inserted into a work aimed at children.",
-  "ritmo lento e arrastado": "slow, drawn-out pacing",
   "O ritmo é considerado lento e esticado, com pouco conteúdo para sustentar a duração, tornando a experiência cansativa.": "The pacing is considered slow and stretched, with little content to sustain the runtime, making the experience tiring.",
   "Envelhecimento dos gráficos 3D": "Aging 3D graphics",
   "Reviews medianas comentam que a animação em 3D, revolucionária na época, hoje parece datada, com texturas plastificadas e iluminação que não se sustenta em alta definição.": "Mixed reviews remark that the 3D animation, revolutionary at the time, looks dated today, with plasticky textures and lighting that doesn't hold up in high definition.",
-  "Humor que não funciona para todos": "Humor that doesn't work for everyone",
   "Pessoas acham as piadas exageradas ou apelativas para o público adulto, enquanto outras consideram que o humor envelheceu e que nem todas as piadas acertam.": "People find the jokes excessive or crude for adult audiences, while others feel the humor has aged and that not every joke lands.",
   "O enredo é visto como básico e sem grandes reviravoltas, com certos trechos arrastados ou pouco desafiadores.": "The plot is seen as basic and without major twists, with certain stretches that drag or offer little challenge.",
   "Reviews medianas mencionam que o filme é superestimado ou que não correspondeu às altas expectativas criadas pela fama cultuada ao longo dos anos.": "Mixed reviews mention that the film is overrated or did not live up to the high expectations created by its cult fame over the years.",
@@ -47,5 +45,8 @@
   "se irrita com um protagonista mal-humorado e mesquinho com o Burro": "are irritated by a grumpy protagonist who is petty with Donkey",
   "se incomoda com amizade tóxica apresentada como modelo e estereótipos de gênero": "are bothered by toxic friendship presented as a model and by gender stereotypes"
  },
- "_orfaos": {}
+ "_orfaos": {
+  "ritmo lento e arrastado": "slow, drawn-out pacing",
+  "Humor que não funciona para todos": "Humor that doesn't work for everyone"
+ }
 }

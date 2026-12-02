@@ -1,0 +1,1594 @@
+{
+  "slug": "kill-bill-vol-2",
+  "data_coleta": "2026-09-18T05:27:33.211159+00:00",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 1972759,
+  "reviews_url": "https://letterboxd.com/film/kill-bill-vol-2/reviews/",
+  "ficha": {
+    "titulo": "Kill Bill: Volume 2",
+    "sinopse_oficial": "Após ser traída por Bill e seu antigo grupo, a Noiva assassina fica à beira da morte por 4 anos. Após despertar do coma, ela vai atrás de cada um dos seus antigos companheiros para matá-los. Na segunda parte dessa busca por vingança, a noiva vai continuar sua procura por Bill, atacando os últimos dois sobreviventes do grupo: Budd e Elle Driver . O confronto com seu antigo mestre, e mandante da sua morte, vai revelar novas surpresas para a assassina.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Ação",
+      "Crime",
+      "Thriller"
+    ],
+    "duracao_min": 138,
+    "diretor": "Quentin Tarantino",
+    "diretor_transliterado": false,
+    "ano": 2004,
+    "data_estreia": "2004-04-16",
+    "fonte": "tmdb",
+    "tmdb_id": 393,
+    "tmdb_fetched_at": "2026-11-24T04:58:13+00:00",
+    "poster_path": "/qUe5LcD5gnbRFHNZBZf5qt56ylv.jpg",
+    "poster_largura": 2000,
+    "poster_altura": 3000,
+    "backdrop_paths": [
+      "/pgG6tzJzC8mjGqhaT8IWwEk00xf.jpg",
+      "/e5BEz8Jq7xR2kzWab1GllAlLUf7.jpg",
+      "/akXPz7zK6NZ8YxGqjcHunGK9bXL.jpg",
+      "/u0FdUPs16qoKeQaHo74DMOYKFOw.jpg",
+      "/k1aoe8vcQV2WAboKxgy0s44Vrfb.jpg",
+      "/g6BaULlnwbHMXtWWPizWywpD5O4.jpg",
+      "/70EtzaGfO2d8X5n8SLI4s61KuJh.jpg",
+      "/5G0x4O0b99eh7ikjXblsYXVPrRN.jpg",
+      "/k6RMDp6FYWAs4L4Pn5fEt5GREyT.jpg",
+      "/f8AqznYDaWNARDX3YlVx2YWEY0a.jpg"
+    ],
+    "backdrop_path": "/pgG6tzJzC8mjGqhaT8IWwEk00xf.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160,
+    "poster_sem_texto_path": "/2E976jHYdHqaMFN9rZBKXztR3Mn.jpg",
+    "poster_sem_texto_largura": 2000,
+    "poster_sem_texto_altura": 3000,
+    "galeria_stills": [
+      {
+        "still_path": "/pgG6tzJzC8mjGqhaT8IWwEk00xf.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/1MgsvTmD6ANIRJISNRLvYPWwzo0.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/k1aoe8vcQV2WAboKxgy0s44Vrfb.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/5G0x4O0b99eh7ikjXblsYXVPrRN.jpg",
+        "still_largura": 1422,
+        "still_altura": 800
+      },
+      {
+        "still_path": "/k6RMDp6FYWAs4L4Pn5fEt5GREyT.jpg",
+        "still_largura": 1422,
+        "still_altura": 800
+      },
+      {
+        "still_path": "/bmAHGRMKTDPqivFYPTKcX49Q5V9.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/xEJxAMcOIwBgyLsnx3ClNS43Ots.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/368Qzx69FKm6dQQDN1Zd3rqUP66.jpg",
+        "still_largura": 2560,
+        "still_altura": 1440
+      },
+      {
+        "still_path": "/60AsIL6Z5egtVd9YLpIzVqIoIGD.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/aFFZNQzuTPRq2VSgFQktP3Q2Pum.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/l7kpDMt7bfnHkYQhZHDkYZ5RiCr.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/qP8gcBkMF8YZiQ9tN5akirMTVsM.jpg",
+        "still_largura": 2048,
+        "still_altura": 1152
+      }
+    ],
+    "ano_fonte": "letterboxd",
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "kill-bill-vol-2",
+      "titulo_letterboxd": "Kill Bill: Vol. 2",
+      "ano_letterboxd": 2004,
+      "tmdb_id_letterboxd": 393,
+      "tmdb_id_escolhido": 393,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "original_title",
+      "titulo_tmdb_correspondente": "Kill Bill: Vol. 2",
+      "ano_tmdb": 2004,
+      "ano_divergente": false
+    },
+    "paises": [
+      "US"
+    ]
+  },
+  "distribuicao": {
+    "n_notas_total": 1972759,
+    "por_nivel": {
+      "0.5": 2302,
+      "1.0": 6086,
+      "1.5": 4779,
+      "2.0": 26621,
+      "2.5": 34289,
+      "3.0": 177794,
+      "3.5": 264067,
+      "4.0": 670212,
+      "4.5": 317188,
+      "5.0": 469421
+    },
+    "por_bucket": {
+      "negativas": 2,
+      "medianas": 11,
+      "positivas": 87
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "kill-bill-vol-2",
+    "coletado_em": "2026-09-18T05:27:33.211159+00:00",
+    "versao_coletor": "1.9.6",
+    "ordenacao_usada": "by/added",
+    "histograma_bruto": {
+      "0.5": 2302,
+      "1.0": 6086,
+      "1.5": 4779,
+      "2.0": 26621,
+      "2.5": 34289,
+      "3.0": 177794,
+      "3.5": 264067,
+      "4.0": 670212,
+      "4.5": 317188,
+      "5.0": 469421
+    },
+    "orcamento_paginas_por_nivel": {
+      "0.5": 2,
+      "1.0": 2,
+      "1.5": 2,
+      "2.0": 10,
+      "2.5": 6,
+      "3.0": 10,
+      "3.5": 3,
+      "4.0": 6,
+      "4.5": 3,
+      "5.0": 4
+    },
+    "paginas_gastas_por_nivel": {
+      "0.5": 2,
+      "1.0": 4,
+      "1.5": 3,
+      "2.0": 15,
+      "2.5": 6,
+      "3.0": 16,
+      "3.5": 3,
+      "4.0": 7,
+      "4.5": 4,
+      "5.0": 8
+    },
+    "paradas_por_limite": [
+      "0.5",
+      "1.0",
+      "1.5",
+      "2.0",
+      "2.5",
+      "3.0",
+      "3.5",
+      "4.0",
+      "4.5",
+      "5.0"
+    ],
+    "contagem_bruta_por_nivel": {
+      "0.5": 24,
+      "1.0": 48,
+      "1.5": 36,
+      "2.0": 180,
+      "2.5": 72,
+      "3.0": 192,
+      "3.5": 36,
+      "4.0": 84,
+      "4.5": 48,
+      "5.0": 96
+    },
+    "contagem_estimada_valida_por_nivel": {
+      "0.5": 5,
+      "1.0": 10,
+      "1.5": 6,
+      "2.0": 32,
+      "2.5": 15,
+      "3.0": 36,
+      "3.5": 7,
+      "4.0": 21,
+      "4.5": 9,
+      "5.0": 15
+    },
+    "motivo_parada_por_nivel": {
+      "0.5": "orcamento_esgotado",
+      "1.0": "orcamento_esgotado",
+      "1.5": "orcamento_esgotado",
+      "2.0": "orcamento_esgotado",
+      "2.5": "orcamento_esgotado",
+      "3.0": "orcamento_esgotado",
+      "3.5": "orcamento_esgotado",
+      "4.0": "orcamento_esgotado",
+      "4.5": "orcamento_esgotado",
+      "5.0": "orcamento_esgotado"
+    },
+    "paginas_base_por_nivel": {
+      "0.5": 2,
+      "1.0": 2,
+      "1.5": 2,
+      "2.0": 10,
+      "2.5": 6,
+      "3.0": 10,
+      "3.5": 3,
+      "4.0": 6,
+      "4.5": 3,
+      "5.0": 4
+    },
+    "paginas_extensao_por_nivel": {
+      "0.5": 0,
+      "1.0": 2,
+      "1.5": 1,
+      "2.0": 5,
+      "2.5": 0,
+      "3.0": 6,
+      "3.5": 0,
+      "4.0": 1,
+      "4.5": 1,
+      "5.0": 4
+    },
+    "extensao_por_bucket": {
+      "negativas": {
+        "paginas_base": 16,
+        "paginas_extensao": 8,
+        "extras_por_nivel": {
+          "1.0": 2,
+          "1.5": 1,
+          "2.0": 5
+        },
+        "motivo_parada": "meta_atingida",
+        "n_validas_pos_base": 35,
+        "n_validas_pos_extensao": 53,
+        "meta": 50
+      },
+      "medianas": {
+        "paginas_base": 16,
+        "paginas_extensao": 6,
+        "extras_por_nivel": {
+          "3.0": 6
+        },
+        "motivo_parada": "meta_atingida",
+        "n_validas_pos_base": 37,
+        "n_validas_pos_extensao": 51,
+        "meta": 50
+      },
+      "positivas": {
+        "paginas_base": 16,
+        "paginas_extensao": 6,
+        "extras_por_nivel": {
+          "4.0": 1,
+          "4.5": 1,
+          "5.0": 4
+        },
+        "motivo_parada": "meta_atingida",
+        "n_validas_pos_base": 36,
+        "n_validas_pos_extensao": 52,
+        "meta": 50
+      }
+    },
+    "profundidade_sondagem": {
+      "nivel_sondado": 4.0,
+      "profundidade": 256,
+      "exata": false,
+      "requisicoes": 4,
+      "motivo": "teto_plataforma"
+    },
+    "profundidade_estimada_por_nivel": {
+      "0.5": 1,
+      "1.0": 2,
+      "1.5": 2,
+      "2.0": 10,
+      "2.5": 13,
+      "3.0": 68,
+      "3.5": 101,
+      "4.0": 256,
+      "4.5": 121,
+      "5.0": 179
+    },
+    "janela_temporal": {
+      "total": {
+        "n": 816,
+        "min": "2004-12-31",
+        "max": "2026-09-18",
+        "p5": "2026-07-29",
+        "p50": "2026-09-10",
+        "p95": "2026-09-17"
+      },
+      "por_bucket": {
+        "negativas": {
+          "n": 288,
+          "min": "2020-06-29",
+          "max": "2026-09-18",
+          "p5": "2026-07-12",
+          "p50": "2026-08-24",
+          "p95": "2026-09-13"
+        },
+        "medianas": {
+          "n": 264,
+          "min": "2004-12-31",
+          "max": "2026-09-18",
+          "p5": "2026-07-17",
+          "p50": "2026-09-12",
+          "p95": "2026-09-17"
+        },
+        "positivas": {
+          "n": 264,
+          "min": "2024-10-18",
+          "max": "2026-09-18",
+          "p5": "2026-08-29",
+          "p50": "2026-09-17",
+          "p95": "2026-09-18"
+        }
+      }
+    },
+    "dias_por_100_paginas": {
+      "n_paginas": 22,
+      "pagina_min": 1,
+      "pagina_max": 128,
+      "dias": 18,
+      "dias_por_100_paginas": 14.173228346456693,
+      "paginas_para_1_ano": 2575
+    },
+    "dias_por_100_paginas_por_nivel": {
+      "0.5": {
+        "n_paginas": 2,
+        "pagina_min": 1,
+        "pagina_max": 2,
+        "dias": 14,
+        "dias_por_100_paginas": 1400.0,
+        "paginas_para_1_ano": 26
+      },
+      "1.0": {
+        "n_paginas": 4,
+        "pagina_min": 1,
+        "pagina_max": 4,
+        "dias": 37,
+        "dias_por_100_paginas": 1233.3333333333333,
+        "paginas_para_1_ano": 30
+      },
+      "1.5": {
+        "n_paginas": 3,
+        "pagina_min": 1,
+        "pagina_max": 3,
+        "dias": 17,
+        "dias_por_100_paginas": 850.0,
+        "paginas_para_1_ano": 43
+      },
+      "2.0": {
+        "n_paginas": 15,
+        "pagina_min": 1,
+        "pagina_max": 15,
+        "dias": 39,
+        "dias_por_100_paginas": 278.57142857142856,
+        "paginas_para_1_ano": 131
+      },
+      "2.5": {
+        "n_paginas": 6,
+        "pagina_min": 1,
+        "pagina_max": 6,
+        "dias": 12,
+        "dias_por_100_paginas": 240.0,
+        "paginas_para_1_ano": 152
+      },
+      "3.0": {
+        "n_paginas": 16,
+        "pagina_min": 1,
+        "pagina_max": 34,
+        "dias": 20,
+        "dias_por_100_paginas": 60.60606060606061,
+        "paginas_para_1_ano": 602
+      },
+      "3.5": {
+        "n_paginas": 3,
+        "pagina_min": 1,
+        "pagina_max": 25,
+        "dias": 9,
+        "dias_por_100_paginas": 37.5,
+        "paginas_para_1_ano": 973
+      },
+      "4.0": {
+        "n_paginas": 7,
+        "pagina_min": 1,
+        "pagina_max": 128,
+        "dias": 19,
+        "dias_por_100_paginas": 14.960629921259843,
+        "paginas_para_1_ano": 2440
+      },
+      "4.5": {
+        "n_paginas": 4,
+        "pagina_min": 1,
+        "pagina_max": 30,
+        "dias": 7,
+        "dias_por_100_paginas": 24.137931034482758,
+        "paginas_para_1_ano": 1512
+      },
+      "5.0": {
+        "n_paginas": 8,
+        "pagina_min": 1,
+        "pagina_max": 45,
+        "dias": 7,
+        "dias_por_100_paginas": 15.909090909090908,
+        "paginas_para_1_ano": 2294
+      }
+    },
+    "ano_lancamento": 2004,
+    "ano_fonte": "letterboxd",
+    "identidade_letterboxd": {
+      "slug": "kill-bill-vol-2",
+      "titulo": "Kill Bill: Vol. 2",
+      "ano": 2004,
+      "tmdb_id_letterboxd": 393,
+      "fonte": "pagina_letterboxd"
+    }
+  },
+  "origem_paginas": {},
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "0.5": 2,
+        "1.0": 6,
+        "1.5": 5,
+        "2.0": 27
+      },
+      "composicao_atingida": {
+        "0.5": 2,
+        "1.0": 6,
+        "1.5": 5,
+        "2.0": 27
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 0,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 14,
+        "p5": 1,
+        "p50": 4,
+        "p95": 12,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2024-02-22",
+        "max": "2026-09-16",
+        "p5": "2026-08-08",
+        "p50": "2026-08-27",
+        "p95": "2026-09-13"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 2,
+          "n_alvo": 2,
+          "n_brutas": 24,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 18,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 18,
+            "excedente_cota": 3,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 6,
+          "n_alvo": 6,
+          "n_brutas": 48,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 37,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 37,
+            "excedente_cota": 4,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 5,
+          "n_alvo": 5,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 3,
+          "n_descartadas_curtas": 27,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 3,
+            "abaixo_min_chars": 27,
+            "excedente_cota": 1,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 27,
+          "n_alvo": 27,
+          "n_brutas": 180,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 9,
+          "n_descartadas_curtas": 136,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 3,
+          "motivos_descarte": {
+            "truncada_sem_texto": 3,
+            "spoiler": 9,
+            "abaixo_min_chars": 136,
+            "excedente_cota": 5,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Ritmo lento e excesso de diálogos",
+          "mencoes_aproximadas": 18,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews reclamam que o filme é arrastado, com longos trechos de conversa que tornam a experiência entediante, especialmente para quem esperava ação.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitas reviews reclamam que o filme é arrastado, com longos trechos de conversa que tornam a experiência entediante, especialmente para quem esperava ação."
+        },
+        {
+          "tema": "Comparação desfavorável com o primeiro volume",
+          "mencoes_aproximadas": 15,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Opiniões apontam que este volume é inferior ao anterior, com menos cenas de luta e uma sensação de que a história não justifica a continuação.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Diversas opiniões apontam que este volume é inferior ao anterior, com menos cenas de luta e uma sensação de que a história não justifica a continuação."
+        },
+        {
+          "tema": "Falta de ação e cenas de luta menos impactantes",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O filme é criticado por trocar a energia das lutas do primeiro pela exposição, deixando os confrontos finais mornos e pouco empolgantes.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Personagens e motivações superficiais ou incoerentes",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Comentários mencionam que os personagens carecem de profundidade e que as motivações, especialmente as da protagonista, parecem simplistas ou mal desenvolvidas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Tom misógino e tratamento redutor das personagens femininas",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews criticam a forma como o filme retrata as mulheres, com diálogos e situações que soam condescendentes e reforçam estereótipos de gênero.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews criticam a forma como o filme retrata as mulheres, com diálogos e situações que soam condescendentes e reforçam estereótipos de gênero."
+        },
+        {
+          "tema": "Estereótipos culturais e apropriação",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Há apontamentos sobre o uso de clichês orientais, como o mestre de kung fu caricato, e uma visão pouco respeitosa de culturas estrangeiras.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews negativas deste grupo destacam principalmente o ritmo arrastado, a preferência por diálogos em vez de ação e a sensação de inferioridade em relação ao primeiro volume. Também aparecem críticas ao desenvolvimento dos personagens e a questões de representação cultural e de gênero.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 2
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "2.5": 6,
+        "3.0": 34
+      },
+      "composicao_atingida": {
+        "2.5": 6,
+        "3.0": 34
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 0,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 34,
+        "p5": 1,
+        "p50": 6,
+        "p95": 14,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2004-12-31",
+        "max": "2026-09-17",
+        "p5": "2023-05-15",
+        "p50": "2026-09-12",
+        "p95": "2026-09-16"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 6,
+          "n_alvo": 6,
+          "n_brutas": 72,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 3,
+          "n_descartadas_curtas": 53,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 1,
+          "motivos_descarte": {
+            "truncada_sem_texto": 1,
+            "spoiler": 3,
+            "abaixo_min_chars": 53,
+            "excedente_cota": 9,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 34,
+          "n_alvo": 34,
+          "n_brutas": 192,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 8,
+          "n_descartadas_curtas": 146,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 2,
+          "motivos_descarte": {
+            "truncada_sem_texto": 2,
+            "spoiler": 8,
+            "abaixo_min_chars": 146,
+            "excedente_cota": 2,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Ritmo mais lento e arrastado",
+          "mencoes_aproximadas": 18,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A transição de ritmo em relação ao primeiro filme é sentida como arrastada, com sequências que se alongam e tornam a experiência cansativa.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Excesso de diálogos e exposição",
+          "mencoes_aproximadas": 15,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A grande quantidade de conversas e explicações é vista como um problema, pois quebra o fluxo e tira parte da diversão.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Comparação desfavorável com o primeiro volume",
+          "mencoes_aproximadas": 14,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A continuação é colocada abaixo do primeiro filme, seja pela falta de ação ou pela mudança de tom.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A continuação é frequentemente colocada abaixo do primeiro filme, seja pela falta de ação ou pela mudança de tom."
+        },
+        {
+          "tema": "Menos cenas de ação e mais foco no drama",
+          "mencoes_aproximadas": 11,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A ausência de combates frequentes e a opção por um tom mais dramático dividem opiniões, sendo apontadas como pontos que reduzem o entusiasmo.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Personagem Bill e sua caracterização",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Bill é descrito como um vilão pouco ameaçador ou até annoyingly falante, o que enfraquece o impacto do confronto final.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Desenvolvimento emocional da protagonista",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A tentativa de aprofundar o lado emocional da personagem principal soa superficial ou forçada para espectadores.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A tentativa de aprofundar o lado emocional da personagem principal soa superficial ou forçada para parte do público."
+        }
+      ],
+      "observacao_geral": "As reviews medianas apontam para uma continuação que, embora tecnicamente competente, decepciona pela lentidão, pelo excesso de diálogos e pela comparação constante com o primeiro volume. Este grupo destaca a mudança de ritmo e a menor ênfase em ação como os principais fatores para a experiência morna.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "quantidade_fallback": "aceito",
+      "share_real": 11
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "3.5": 6,
+        "4.0": 16,
+        "4.5": 7,
+        "5.0": 11
+      },
+      "composicao_atingida": {
+        "3.5": 6,
+        "4.0": 16,
+        "4.5": 7,
+        "5.0": 11
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 0,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 128,
+        "p5": 1,
+        "p50": 3,
+        "p95": 64,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2026-08-19",
+        "max": "2026-09-18",
+        "p5": "2026-08-29",
+        "p50": "2026-09-17",
+        "p95": "2026-09-17"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 6,
+          "n_alvo": 6,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 28,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 28,
+            "excedente_cota": 1,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 16,
+          "n_alvo": 16,
+          "n_brutas": 84,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 3,
+          "n_descartadas_curtas": 58,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 2,
+          "motivos_descarte": {
+            "truncada_sem_texto": 2,
+            "spoiler": 3,
+            "abaixo_min_chars": 58,
+            "excedente_cota": 5,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 7,
+          "n_alvo": 7,
+          "n_brutas": 48,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 4,
+          "n_descartadas_curtas": 35,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 4,
+            "abaixo_min_chars": 35,
+            "excedente_cota": 2,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 11,
+          "n_alvo": 11,
+          "n_brutas": 96,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 3,
+          "n_descartadas_curtas": 78,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 3,
+            "abaixo_min_chars": 78,
+            "excedente_cota": 3,
+            "duplicata": 0,
+            "outros": 0,
+            "recusada_conteudo": 1
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Comparação com o primeiro filme",
+          "mencoes_aproximadas": 18,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Este grupo compara constantemente com o volume anterior, apontando que a segunda parte é mais lenta e menos focada em ação, embora apresente maior profundidade narrativa.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Atuação de Uma Thurman",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A atuação da protagonista é elogiada pela intensidade e pela capacidade de transmitir emoção, sendo considerada um dos pontos altos do filme.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Desenvolvimento dos personagens",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As reviews positivas destacam que o filme investe mais no passado dos personagens, especialmente na relação entre a Noiva e Bill, tornando a história mais emocional.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Cenas de luta e violência",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As cenas de luta são descritas como criativas e brutais, com destaque para o confronto entre a Noiva e Elle, embora em menor quantidade que no primeiro volume.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Trilha sonora e estilo visual",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A trilha sonora e a estética são elogiadas por reforçarem a atmosfera e a identidade do filme, com menções à influência de westerns e à fotografia marcante.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Confronto final com Bill",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O desfecho do embate com Bill divide opiniões: espectadores o consideram anticlimático, enquanto outros o veem como emocionalmente satisfatório e coerente com a jornada da protagonista.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "O desfecho do embate com Bill divide opiniões: alguns o consideram anticlimático, enquanto outros o veem como emocionalmente satisfatório e coerente com a jornada da protagonista."
+        }
+      ],
+      "observacao_geral": "As reviews positivas apontam para uma apreciação da profundidade emocional e do desenvolvimento dos personagens, ainda que haja comparações com o primeiro volume e críticas pontuais ao ritmo e à resolução do confronto final. Este grupo destaca a atuação de Uma Thurman, a trilha sonora e as cenas de ação, demonstrando que a obra agrada por sua ambição narrativa e estilo visual.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "quantidade_fallback": "aceito",
+      "share_real": 87
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 40,
+      "limiar_pp": 22.83
+    },
+    "margem_lift_pp": 22.83,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 13,
+            "de_n": 40,
+            "freq_pct": 32.5,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": "Ritmo lento e excesso de diálogos",
+            "exemplo_parafraseado": "Reviews reclamam que o filme é arrastado, com longos trechos de conversa que tornam a experiência entediante, especialmente para quem esperava ação.",
+            "temas_no_mesmo_eixo": [
+              "Falta de ação e cenas de luta menos impactantes"
+            ]
+          },
+          "medianas": {
+            "mencoes": 15,
+            "de_n": 40,
+            "freq_pct": 37.5,
+            "lift_pp": 5.0,
+            "acima_da_margem": false,
+            "tema": "Ritmo mais lento e arrastado",
+            "exemplo_parafraseado": "A transição de ritmo em relação ao primeiro filme é sentida como arrastada, com sequências que se alongam e tornam a experiência cansativa.",
+            "temas_no_mesmo_eixo": [
+              "Menos cenas de ação e mais foco no drama"
+            ]
+          },
+          "positivas": {
+            "mencoes": 12,
+            "de_n": 40,
+            "freq_pct": 30.0,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 3,
+            "de_n": 40,
+            "freq_pct": 7.5,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 3,
+            "de_n": 40,
+            "freq_pct": 7.5,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 8,
+            "de_n": 40,
+            "freq_pct": 20.0,
+            "lift_pp": 12.5,
+            "acima_da_margem": false,
+            "tema": "Atuação de Uma Thurman",
+            "exemplo_parafraseado": "A atuação da protagonista é elogiada pela intensidade e pela capacidade de transmitir emoção, sendo considerada um dos pontos altos do filme.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 4,
+            "de_n": 40,
+            "freq_pct": 10.0,
+            "lift_pp": -35.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 12,
+            "de_n": 40,
+            "freq_pct": 30.0,
+            "lift_pp": -15.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 18,
+            "de_n": 40,
+            "freq_pct": 45.0,
+            "lift_pp": 15.0,
+            "acima_da_margem": false,
+            "tema": "Cenas de luta e violência",
+            "exemplo_parafraseado": "As cenas de luta são descritas como criativas e brutais, com destaque para o confronto entre a Noiva e Elle, embora em menor quantidade que no primeiro volume.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 35,
+            "de_n": 40,
+            "freq_pct": 87.5,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": "Personagens e motivações superficiais ou incoerentes",
+            "exemplo_parafraseado": "Comentários mencionam que os personagens carecem de profundidade e que as motivações, especialmente as da protagonista, parecem simplistas ou mal desenvolvidas.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 36,
+            "de_n": 40,
+            "freq_pct": 90.0,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": "Excesso de diálogos e exposição",
+            "exemplo_parafraseado": "A grande quantidade de conversas e explicações é vista como um problema, pois quebra o fluxo e tira parte da diversão.",
+            "temas_no_mesmo_eixo": [
+              "Personagem Bill e sua caracterização",
+              "Desenvolvimento emocional da protagonista"
+            ]
+          },
+          "positivas": {
+            "mencoes": 35,
+            "de_n": 40,
+            "freq_pct": 87.5,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": "Desenvolvimento dos personagens",
+            "exemplo_parafraseado": "As reviews positivas destacam que o filme investe mais no passado dos personagens, especialmente na relação entre a Noiva e Bill, tornando a história mais emocional.",
+            "temas_no_mesmo_eixo": [
+              "Confronto final com Bill"
+            ]
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 4,
+            "de_n": 40,
+            "freq_pct": 10.0,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 1,
+            "de_n": 40,
+            "freq_pct": 2.5,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 6,
+            "de_n": 40,
+            "freq_pct": 15.0,
+            "lift_pp": 5.0,
+            "acima_da_margem": false,
+            "tema": "Trilha sonora e estilo visual",
+            "exemplo_parafraseado": "A trilha sonora e a estética são elogiadas por reforçarem a atmosfera e a identidade do filme, com menções à influência de westerns e à fotografia marcante.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 7,
+            "de_n": 40,
+            "freq_pct": 17.5,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 12,
+            "de_n": 40,
+            "freq_pct": 30.0,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 11,
+            "de_n": 40,
+            "freq_pct": 27.5,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 16,
+            "de_n": 40,
+            "freq_pct": 40.0,
+            "lift_pp": 15.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 9,
+            "de_n": 40,
+            "freq_pct": 22.5,
+            "lift_pp": -17.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 10,
+            "de_n": 40,
+            "freq_pct": 25.0,
+            "lift_pp": -15.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 28,
+            "de_n": 40,
+            "freq_pct": 70.0,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": "Comparação desfavorável com o primeiro volume",
+            "exemplo_parafraseado": "Opiniões apontam que este volume é inferior ao anterior, com menos cenas de luta e uma sensação de que a história não justifica a continuação.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 30,
+            "de_n": 40,
+            "freq_pct": 75.0,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": "Comparação desfavorável com o primeiro volume",
+            "exemplo_parafraseado": "A continuação é colocada abaixo do primeiro filme, seja pela falta de ação ou pela mudança de tom.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 31,
+            "de_n": 40,
+            "freq_pct": 77.5,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": "Comparação com o primeiro filme",
+            "exemplo_parafraseado": "Este grupo compara constantemente com o volume anterior, apontando que a segunda parte é mais lenta e menos focada em ação, embora apresente maior profundidade narrativa.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 17,
+            "de_n": 40,
+            "freq_pct": 42.5,
+            "lift_pp": 15.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 11,
+            "de_n": 40,
+            "freq_pct": 27.5,
+            "lift_pp": -15.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 5,
+            "de_n": 40,
+            "freq_pct": 12.5,
+            "lift_pp": -30.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 8,
+            "de_n": 40,
+            "freq_pct": 20.0,
+            "lift_pp": 12.5,
+            "acima_da_margem": false,
+            "tema": "Tom misógino e tratamento redutor das personagens femininas",
+            "exemplo_parafraseado": "Reviews criticam a forma como o filme retrata as mulheres, com diálogos e situações que soam condescendentes e reforçam estereótipos de gênero.",
+            "temas_no_mesmo_eixo": [
+              "Estereótipos culturais e apropriação"
+            ]
+          },
+          "medianas": {
+            "mencoes": 3,
+            "de_n": 40,
+            "freq_pct": 7.5,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 1,
+            "de_n": 40,
+            "freq_pct": 2.5,
+            "lift_pp": -17.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      }
+    ],
+    "contraste": "valorativo",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "resultado/votacao-3/consenso_verificado.jsonl",
+      "classificacao": "existente"
+    }
+  },
+  "proveniencia_llm": {
+    "sintese": {
+      "provider": "featherless",
+      "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "origem": "api",
+      "rodada": "c22-api-2026-12-01",
+      "substitui": "síntese local do treinado (finetune/c22/producao, preservada)",
+      "amostra": "a mesma do C22 (finetune/c22/entrada, viewing_id em ordem)"
+    },
+    "rotulagem": {
+      "provider": "featherless",
+      "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "classificacao": {
+      "fonte": "resultado/votacao-3/consenso_verificado.jsonl",
+      "sha256": "ff4e1b1f87357f53bdf8a49dd7b6147625ea67cd8ab381c0e6cb8900eb67e6f9"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "tolera um ritmo mais lento e menos ação, desde que haja maior profundidade narrativa",
+        "tema_origem": "POS-A",
+        "bucket_origem": "positivas",
+        "tema_texto": "Comparação com o primeiro filme",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "valoriza uma atuação intensa e emotiva como ponto alto do filme",
+        "tema_origem": "POS-B",
+        "bucket_origem": "positivas",
+        "tema_texto": "Atuação de Uma Thurman",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "se interessa pelo passado dos personagens e pela relação entre a Noiva e Bill",
+        "tema_origem": "POS-C",
+        "bucket_origem": "positivas",
+        "tema_texto": "Desenvolvimento dos personagens",
+        "rotulo_forca": "alguns"
+      },
+      {
+        "texto": "aprecia lutas criativas e brutais, mesmo em menor quantidade que no primeiro",
+        "tema_origem": "POS-D",
+        "bucket_origem": "positivas",
+        "tema_texto": "Cenas de luta e violência",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "espera ação constante e se incomoda com ritmo arrastado e longos diálogos",
+        "tema_origem": "NEG-A",
+        "bucket_origem": "negativas",
+        "tema_texto": "Ritmo lento e excesso de diálogos",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "prefere o volume anterior e se incomoda com menos lutas e continuação pouco justificada",
+        "tema_origem": "NEG-B",
+        "bucket_origem": "negativas",
+        "tema_texto": "Comparação desfavorável com o primeiro volume",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "espera confrontos energéticos no lugar de exposição e troca de ação por diálogo",
+        "tema_origem": "NEG-C",
+        "bucket_origem": "negativas",
+        "tema_texto": "Falta de ação e cenas de luta menos impactantes",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "se incomoda com personagens de pouca profundidade e motivações simplistas",
+        "tema_origem": "NEG-D",
+        "bucket_origem": "negativas",
+        "tema_texto": "Personagens e motivações superficiais ou incoerentes",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 87,
+        "peso_texto": "~87% das notas",
+        "nota_de_amostra": null
+      },
+      "talvez_evite": {
+        "peso_pct": 2,
+        "peso_texto": "~2% das notas",
+        "nota_de_amostra": null
+      }
+    },
+    "peso_meio": null,
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C",
+        "POS-D"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C",
+        "NEG-D"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [],
+      "talvez_evite": []
+    },
+    "descartadas": [],
+    "sem_condicao_publicavel": [],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": null,
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 3,
+    "indice_escolhido": 1,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 8,
+        "n_flags": 4,
+        "flags": [
+          "comprimento",
+          "exemplo_verbatim",
+          "sem_discriminacao"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 8,
+        "n_flags": 0,
+        "flags": [],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 8,
+        "n_flags": 5,
+        "flags": [
+          "comprimento",
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 12864,
+      "completion_tokens": 970,
+      "cache_hit_tokens": 11957,
+      "cache_miss_tokens": 907
+    },
+    "latencia_s": 6.82,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

@@ -21,7 +21,6 @@
   "Reviews medianas consideram que o roteiro tenta equilibrar o racismo da polícia e o movimento negro de forma pouco convincente, com paralelismos que soam superficiais ou forçados.": "Mixed reviews consider that the script tries to balance police racism and the Black movement in an unconvincing way, with parallels that sound superficial or forced.",
   "Mensagem e crítica ao racismo": "Message and critique of racism",
   "As reviews medianas reconhecem a força da mensagem contra o racismo, mas apontam que a abordagem pode soar simplista ou falta de sutileza em sua entrega.": "Mixed reviews acknowledge the strength of the message against racism, but point out that the approach can sound simplistic or lack subtlety in its delivery.",
-  "Final e conclusão": "Ending and conclusion",
   "Reviews medianas criticam o desfecho do filme, achando-o abrupto ou pouco satisfatório, e questionam a coerência da resolução apresentada.": "Mixed reviews criticize the film's ending, finding it abrupt or not very satisfying, and question the coherence of the resolution presented.",
   "Humor e desconforto": "Humor and discomfort",
   "Reviews medianas mencionam que o humor do filme, embora divertido, pode gerar desconforto, especialmente quando aborda assuntos sensíveis como o racismo.": "Mixed reviews mention that the film's humor, although entertaining, can cause discomfort, especially when it deals with sensitive subjects such as racism.",
@@ -42,5 +41,7 @@
   "espera tom consistente e uma crítica ao racismo com nuance e complexidade": "expect a consistent tone and a critique of racism with nuance and complexity",
   "busca uma crítica ao racismo que enfrente o sistema estrutural de opressão policial": "look for a critique of racism that confronts the structural system of police oppression"
  },
- "_orfaos": {}
+ "_orfaos": {
+  "Final e conclusão": "Ending and conclusion"
+ }
 }

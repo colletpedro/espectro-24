@@ -1,0 +1,1592 @@
+{
+  "slug": "dallas-buyers-club",
+  "data_coleta": "2026-09-18T06:25:50.307378+00:00",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 687810,
+  "reviews_url": "https://letterboxd.com/film/dallas-buyers-club/reviews/",
+  "ficha": {
+    "titulo": "Clube de Compras Dallas",
+    "sinopse_oficial": "Ron Woodroof, um eletricista heterossexual de Dallas, foi diagnosticado com AIDS em 1986, durante uma das épocas mais obscuras da doença. Embora os médicos tenham lhe dado apenas alguns meses de vida, Woodroof se recusou a aceitar o prognóstico e, procurando tratamentos alternativos, ele passa a contrabandear drogas ilegais do México.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Drama",
+      "História"
+    ],
+    "duracao_min": 116,
+    "diretor": "Jean-Marc Vallée",
+    "diretor_transliterado": false,
+    "ano": 2013,
+    "data_estreia": "2013-11-01",
+    "fonte": "tmdb",
+    "tmdb_id": 152532,
+    "tmdb_fetched_at": "2026-11-24T04:51:10+00:00",
+    "poster_path": "/uLSEfTUCaTZ55ltUSUeVgL4E2xt.jpg",
+    "poster_largura": 1400,
+    "poster_altura": 2100,
+    "backdrop_paths": [
+      "/sbVKj98cq0FztCukzu47bu0H8o7.jpg",
+      "/jHwASc8hBtdfRGUmxS6pq5mHiyN.jpg",
+      "/bYo99KUhunvMdD1OjvAuAP2LiN1.jpg",
+      "/l44aUpuHMyp0NctwUdTh2ztVL8X.jpg",
+      "/j4B40hp0GC2mCLEIiBi9PSe2gEq.jpg",
+      "/wAJFlWWOmQ5mBEFwPw8f184TwVt.jpg",
+      "/f0Af4qTzZIl9mqmuAjJp7Ivb5BD.jpg",
+      "/fX766ur9juYOUJ76PDDMF61QuH7.jpg",
+      "/i1Hufw6ifANwEmm9ONxGnSACeCS.jpg",
+      "/1sL0agBlr3lmfqPRCuWjIHO2UyK.jpg"
+    ],
+    "backdrop_path": "/sbVKj98cq0FztCukzu47bu0H8o7.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160,
+    "poster_sem_texto_path": "/7v7q85zRNJzs3uvpnqVVWhmeDi.jpg",
+    "poster_sem_texto_largura": 1000,
+    "poster_sem_texto_altura": 1426,
+    "galeria_stills": [
+      {
+        "still_path": "/sbVKj98cq0FztCukzu47bu0H8o7.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/jHwASc8hBtdfRGUmxS6pq5mHiyN.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/1EGqWX9pMgvDM6eD9ElQ6qPGCxK.jpg",
+        "still_largura": 1280,
+        "still_altura": 720
+      },
+      {
+        "still_path": "/301ZgAjWz8mFnBNFYM4dLFhGhfw.jpg",
+        "still_largura": 1280,
+        "still_altura": 720
+      },
+      {
+        "still_path": "/5V6Gc7XgrKTpkoK46Fs0OZQUUcK.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/ciE33GFXIw02W7oTHFdet7XNqxZ.jpg",
+        "still_largura": 1280,
+        "still_altura": 720
+      },
+      {
+        "still_path": "/f0Af4qTzZIl9mqmuAjJp7Ivb5BD.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/hXSLOvwqyNYxqw4BDTqAzz2rZac.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/n0ryHtReCwiXcva61qurTeLmMFO.jpg",
+        "still_largura": 1280,
+        "still_altura": 720
+      },
+      {
+        "still_path": "/rGvIkAG5euAUIHvMVdmrV8YPZrR.jpg",
+        "still_largura": 1280,
+        "still_altura": 720
+      },
+      {
+        "still_path": "/vRRQYvfbbl8Xjfxv7g9e2TnzndS.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/wyl4eI5EewWSUyGOVGVqThT4HOA.jpg",
+        "still_largura": 1280,
+        "still_altura": 720
+      }
+    ],
+    "ano_fonte": "letterboxd",
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "dallas-buyers-club",
+      "titulo_letterboxd": "Dallas Buyers Club",
+      "ano_letterboxd": 2013,
+      "tmdb_id_letterboxd": 152532,
+      "tmdb_id_escolhido": 152532,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "original_title",
+      "titulo_tmdb_correspondente": "Dallas Buyers Club",
+      "ano_tmdb": 2013,
+      "ano_divergente": false
+    },
+    "paises": [
+      "US"
+    ]
+  },
+  "distribuicao": {
+    "n_notas_total": 687810,
+    "por_nivel": {
+      "0.5": 862,
+      "1.0": 1942,
+      "1.5": 1792,
+      "2.0": 9064,
+      "2.5": 13145,
+      "3.0": 69241,
+      "3.5": 119718,
+      "4.0": 277966,
+      "4.5": 102995,
+      "5.0": 91085
+    },
+    "por_bucket": {
+      "negativas": 2,
+      "medianas": 12,
+      "positivas": 86
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "dallas-buyers-club",
+    "coletado_em": "2026-09-18T06:25:50.307378+00:00",
+    "versao_coletor": "1.9.6",
+    "ordenacao_usada": "by/added",
+    "histograma_bruto": {
+      "0.5": 862,
+      "1.0": 1942,
+      "1.5": 1792,
+      "2.0": 9064,
+      "2.5": 13145,
+      "3.0": 69241,
+      "3.5": 119718,
+      "4.0": 277966,
+      "4.5": 102995,
+      "5.0": 91085
+    },
+    "orcamento_paginas_por_nivel": {
+      "0.5": 2,
+      "1.0": 2,
+      "1.5": 2,
+      "2.0": 10,
+      "2.5": 6,
+      "3.0": 10,
+      "3.5": 3,
+      "4.0": 8,
+      "4.5": 3,
+      "5.0": 2
+    },
+    "paginas_gastas_por_nivel": {
+      "0.5": 2,
+      "1.0": 2,
+      "1.5": 2,
+      "2.0": 8,
+      "2.5": 6,
+      "3.0": 10,
+      "3.5": 3,
+      "4.0": 8,
+      "4.5": 3,
+      "5.0": 2
+    },
+    "paradas_por_limite": [
+      "0.5",
+      "1.0",
+      "1.5",
+      "2.0",
+      "2.5",
+      "3.0",
+      "3.5",
+      "4.0",
+      "4.5",
+      "5.0"
+    ],
+    "contagem_bruta_por_nivel": {
+      "0.5": 24,
+      "1.0": 24,
+      "1.5": 24,
+      "2.0": 96,
+      "2.5": 72,
+      "3.0": 120,
+      "3.5": 36,
+      "4.0": 96,
+      "4.5": 36,
+      "5.0": 24
+    },
+    "contagem_estimada_valida_por_nivel": {
+      "0.5": 8,
+      "1.0": 9,
+      "1.5": 7,
+      "2.0": 37,
+      "2.5": 23,
+      "3.0": 39,
+      "3.5": 7,
+      "4.0": 29,
+      "4.5": 13,
+      "5.0": 10
+    },
+    "motivo_parada_por_nivel": {
+      "0.5": "orcamento_esgotado",
+      "1.0": "orcamento_esgotado",
+      "1.5": "orcamento_esgotado",
+      "2.0": "orcamento_esgotado",
+      "2.5": "orcamento_esgotado",
+      "3.0": "orcamento_esgotado",
+      "3.5": "orcamento_esgotado",
+      "4.0": "orcamento_esgotado",
+      "4.5": "orcamento_esgotado",
+      "5.0": "orcamento_esgotado"
+    },
+    "paginas_base_por_nivel": {
+      "0.5": 2,
+      "1.0": 2,
+      "1.5": 2,
+      "2.0": 8,
+      "2.5": 6,
+      "3.0": 10,
+      "3.5": 3,
+      "4.0": 8,
+      "4.5": 3,
+      "5.0": 2
+    },
+    "paginas_extensao_por_nivel": {
+      "0.5": 0,
+      "1.0": 0,
+      "1.5": 0,
+      "2.0": 0,
+      "2.5": 0,
+      "3.0": 0,
+      "3.5": 0,
+      "4.0": 0,
+      "4.5": 0,
+      "5.0": 0
+    },
+    "extensao_por_bucket": {
+      "negativas": {
+        "paginas_base": 14,
+        "paginas_extensao": 0,
+        "extras_por_nivel": {},
+        "motivo_parada": "meta_atingida",
+        "n_validas_pos_base": 61,
+        "n_validas_pos_extensao": 61,
+        "meta": 50
+      },
+      "medianas": {
+        "paginas_base": 16,
+        "paginas_extensao": 0,
+        "extras_por_nivel": {},
+        "motivo_parada": "meta_atingida",
+        "n_validas_pos_base": 62,
+        "n_validas_pos_extensao": 62,
+        "meta": 50
+      },
+      "positivas": {
+        "paginas_base": 16,
+        "paginas_extensao": 0,
+        "extras_por_nivel": {},
+        "motivo_parada": "meta_atingida",
+        "n_validas_pos_base": 59,
+        "n_validas_pos_extensao": 59,
+        "meta": 50
+      }
+    },
+    "profundidade_sondagem": {
+      "nivel_sondado": 4.0,
+      "profundidade": 256,
+      "exata": false,
+      "requisicoes": 4,
+      "motivo": "teto_plataforma"
+    },
+    "profundidade_estimada_por_nivel": {
+      "0.5": 1,
+      "1.0": 2,
+      "1.5": 2,
+      "2.0": 8,
+      "2.5": 12,
+      "3.0": 64,
+      "3.5": 110,
+      "4.0": 256,
+      "4.5": 95,
+      "5.0": 84
+    },
+    "janela_temporal": {
+      "total": {
+        "n": 552,
+        "min": "2000-05-23",
+        "max": "2026-09-18",
+        "p5": "2026-03-26",
+        "p50": "2026-08-24",
+        "p95": "2026-09-17"
+      },
+      "por_bucket": {
+        "negativas": {
+          "n": 168,
+          "min": "2024-01-04",
+          "max": "2026-09-17",
+          "p5": "2026-03-19",
+          "p50": "2026-06-12",
+          "p95": "2026-09-07"
+        },
+        "medianas": {
+          "n": 192,
+          "min": "2014-08-01",
+          "max": "2026-09-17",
+          "p5": "2026-06-09",
+          "p50": "2026-08-27",
+          "p95": "2026-09-15"
+        },
+        "positivas": {
+          "n": 192,
+          "min": "2000-05-23",
+          "max": "2026-09-18",
+          "p5": "2026-06-30",
+          "p50": "2026-09-15",
+          "p95": "2026-09-17"
+        }
+      }
+    },
+    "dias_por_100_paginas": {
+      "n_paginas": 14,
+      "pagina_min": 1,
+      "pagina_max": 128,
+      "dias": 77,
+      "dias_por_100_paginas": 60.62992125984252,
+      "paginas_para_1_ano": 602
+    },
+    "dias_por_100_paginas_por_nivel": {
+      "0.5": {
+        "n_paginas": 2,
+        "pagina_min": 1,
+        "pagina_max": 2,
+        "dias": 124,
+        "dias_por_100_paginas": 12400.0,
+        "paginas_para_1_ano": 3
+      },
+      "1.0": {
+        "n_paginas": 2,
+        "pagina_min": 1,
+        "pagina_max": 2,
+        "dias": 93,
+        "dias_por_100_paginas": 9300.0,
+        "paginas_para_1_ano": 4
+      },
+      "1.5": {
+        "n_paginas": 2,
+        "pagina_min": 1,
+        "pagina_max": 2,
+        "dias": 90,
+        "dias_por_100_paginas": 9000.0,
+        "paginas_para_1_ano": 4
+      },
+      "2.0": {
+        "n_paginas": 8,
+        "pagina_min": 1,
+        "pagina_max": 8,
+        "dias": 160,
+        "dias_por_100_paginas": 2285.714285714286,
+        "paginas_para_1_ano": 16
+      },
+      "2.5": {
+        "n_paginas": 6,
+        "pagina_min": 1,
+        "pagina_max": 6,
+        "dias": 71,
+        "dias_por_100_paginas": 1420.0,
+        "paginas_para_1_ano": 26
+      },
+      "3.0": {
+        "n_paginas": 10,
+        "pagina_min": 1,
+        "pagina_max": 32,
+        "dias": 98,
+        "dias_por_100_paginas": 316.1290322580645,
+        "paginas_para_1_ano": 115
+      },
+      "3.5": {
+        "n_paginas": 3,
+        "pagina_min": 1,
+        "pagina_max": 28,
+        "dias": 37,
+        "dias_por_100_paginas": 137.03703703703704,
+        "paginas_para_1_ano": 266
+      },
+      "4.0": {
+        "n_paginas": 8,
+        "pagina_min": 1,
+        "pagina_max": 128,
+        "dias": 79,
+        "dias_por_100_paginas": 62.20472440944882,
+        "paginas_para_1_ano": 587
+      },
+      "4.5": {
+        "n_paginas": 3,
+        "pagina_min": 1,
+        "pagina_max": 24,
+        "dias": 25,
+        "dias_por_100_paginas": 108.69565217391305,
+        "paginas_para_1_ano": 336
+      },
+      "5.0": {
+        "n_paginas": 2,
+        "pagina_min": 1,
+        "pagina_max": 2,
+        "dias": 2,
+        "dias_por_100_paginas": 200.0,
+        "paginas_para_1_ano": 182
+      }
+    },
+    "ano_lancamento": 2013,
+    "ano_fonte": "letterboxd",
+    "identidade_letterboxd": {
+      "slug": "dallas-buyers-club",
+      "titulo": "Dallas Buyers Club",
+      "ano": 2013,
+      "tmdb_id_letterboxd": 152532,
+      "fonte": "pagina_letterboxd"
+    }
+  },
+  "origem_paginas": {},
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "0.5": 2,
+        "1.0": 6,
+        "1.5": 5,
+        "2.0": 27
+      },
+      "composicao_atingida": {
+        "0.5": 2,
+        "1.0": 6,
+        "1.5": 5,
+        "2.0": 27
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 0,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 7,
+        "p5": 1,
+        "p50": 2,
+        "p95": 7,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2025-11-22",
+        "max": "2026-09-08",
+        "p5": "2026-04-12",
+        "p50": "2026-06-09",
+        "p95": "2026-09-06"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 2,
+          "n_alvo": 2,
+          "n_brutas": 24,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 16,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 16,
+            "excedente_cota": 6,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 6,
+          "n_alvo": 6,
+          "n_brutas": 24,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 13,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 13,
+            "excedente_cota": 3,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 5,
+          "n_alvo": 5,
+          "n_brutas": 24,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 16,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 16,
+            "excedente_cota": 2,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 27,
+          "n_alvo": 27,
+          "n_brutas": 96,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 3,
+          "n_descartadas_curtas": 56,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 3,
+            "abaixo_min_chars": 56,
+            "excedente_cota": 10,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Elogios à atuação de Matthew McConaughey",
+          "mencoes_aproximadas": 20,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A atuação de Matthew McConaughey é destacada como o ponto mais forte, com espectadores considerando sua entrega digna de prêmios, mesmo quando o filme como um todo desagrada.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A atuação de Matthew McConaughey é frequentemente destacada como o ponto mais forte, com alguns considerando sua entrega digna de prêmios, mesmo quando o filme como um todo desagrada."
+        },
+        {
+          "tema": "Representação de pessoas trans e elenco cisgênero",
+          "mencoes_aproximadas": 14,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A escolha de Jared Leto, um ator cisgênero, para interpretar uma personagem trans é criticada por reforçar estereótipos e por não dar oportunidade a atores transgêneros.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Crítica ao protagonista heterossexual e branco como salvador",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Espectadores consideram problemático centrar a narrativa da crise da AIDS em um homem branco heterossexual e homofóbico, que passa por uma jornada de redenção e se torna herói da comunidade.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitos consideram problemático centrar a narrativa da crise da AIDS em um homem branco heterossexual e homofóbico, que passa por uma jornada de redenção e se torna herói da comunidade."
+        },
+        {
+          "tema": "Roteiro previsível e superficial",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O roteiro é visto como genérico, com desenvolvimento apressado, diálogos fracos e falta de profundidade emocional, tornando a história arrastada e pouco envolvente.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Distorção dos fatos reais e do protagonista",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A decisão de retratar Ron Woodroof como homofóbico e heterossexual, quando relatos indicam que ele era bissexual e aliado da comunidade LGBT, é apontada como uma deturpação histórica que prejudica a mensagem.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Direção sem identidade visual e ritmo lento",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A direção é considerada burocrática, sem estilo próprio, e o ritmo é classificado como lento e entediante, com momentos que parecem se arrastar.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A direção é considerada burocrática, sem estilo próprio, e o ritmo é frequentemente classificado como lento e entediante, com momentos que parecem se arrastar."
+        }
+      ],
+      "observacao_geral": "As reviews negativas analisadas destacam problemas como a representação problemática de personagens trans, a narrativa centrada em um salvador branco heterossexual, o roteiro previsível e a falta de profundidade emocional, além de apontarem distorções históricas. Mesmo quando elogiam a atuação de Matthew McConaughey, essas críticas consideram que o filme não sustenta seu peso dramático e temático.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 2
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "2.5": 6,
+        "3.0": 34
+      },
+      "composicao_atingida": {
+        "2.5": 6,
+        "3.0": 34
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 0,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 32,
+        "p5": 1,
+        "p50": 6,
+        "p95": 32,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2025-02-01",
+        "max": "2026-09-17",
+        "p5": "2026-06-10",
+        "p50": "2026-08-30",
+        "p95": "2026-09-14"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 6,
+          "n_alvo": 6,
+          "n_brutas": 72,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 49,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 49,
+            "excedente_cota": 17,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 34,
+          "n_alvo": 34,
+          "n_brutas": 120,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 3,
+          "n_descartadas_curtas": 75,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 3,
+          "motivos_descarte": {
+            "truncada_sem_texto": 3,
+            "spoiler": 3,
+            "abaixo_min_chars": 75,
+            "excedente_cota": 5,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "atuação de Matthew McConaughey",
+          "mencoes_aproximadas": 24,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews medianas elogiam a performance de Matthew McConaughey, descrevendo-a como intensa, comprometida e às vezes digna de prêmio, sendo o principal ponto positivo do filme.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitas reviews medianas elogiam a performance de Matthew McConaughey, descrevendo-a como intensa, comprometida e às vezes digna de prêmio, sendo o principal ponto positivo do filme."
+        },
+        {
+          "tema": "escolha de elenco para personagem transgênero",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Críticas questionam a escalação de um ator cisgênero para interpretar uma mulher trans, considerando a decisão problemática e desatualizada.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias críticas questionam a escalação de um ator cisgênero para interpretar uma mulher trans, considerando a decisão problemática e desatualizada."
+        },
+        {
+          "tema": "ritmo e duração",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews medianas apontam problemas de ritmo, com partes arrastadas e um desfecho apressado, enquanto outras consideram a narrativa lenta e cansativa.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews medianas apontam problemas de ritmo, com partes arrastadas e um desfecho apressado, enquanto outras consideram a narrativa lenta e cansativa."
+        },
+        {
+          "tema": "roteiro e desenvolvimento da história",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Há críticas ao roteiro por ser superficial, previsível ou por tomar liberdades com a história real, além de momentos pouco convincentes.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "abordagem de temas sensíveis (AIDS, homofobia)",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews discutem como o filme retrata o preconceito e a epidemia de AIDS, achando a abordagem por vezes problemática ou excessivamente centrada em um protagonista hétero.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Certas reviews discutem como o filme retrata o preconceito e a epidemia de AIDS, achando a abordagem por vezes problemática ou excessivamente centrada em um protagonista hétero."
+        },
+        {
+          "tema": "química entre os protagonistas",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A relação entre os personagens principais é vista como tocante e bem interpretada, sendo um dos pontos altos para espectadores.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A relação entre os personagens principais é vista como tocante e bem interpretada, sendo um dos pontos altos para alguns."
+        }
+      ],
+      "observacao_geral": "As reviews medianas destacam especialmente a atuação de Matthew McConaughey, mas apontam ressalvas quanto ao roteiro, ritmo e escolhas de elenco. Este grupo também demonstra desconforto com a abordagem de temas sensíveis e com a falta de profundidade em certos aspectos.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 12
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "3.5": 8,
+        "4.0": 19,
+        "4.5": 7,
+        "5.0": 6
+      },
+      "composicao_atingida": {
+        "3.5": 7,
+        "4.0": 20,
+        "4.5": 7,
+        "5.0": 6
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 1,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 128,
+        "p5": 1,
+        "p50": 2,
+        "p95": 128,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2026-06-28",
+        "max": "2026-09-18",
+        "p5": "2026-06-30",
+        "p50": "2026-09-15",
+        "p95": "2026-09-17"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 7,
+          "n_alvo": 8,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 27,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 2,
+          "motivos_descarte": {
+            "truncada_sem_texto": 2,
+            "spoiler": 0,
+            "abaixo_min_chars": 27,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 20,
+          "n_alvo": 19,
+          "n_brutas": 96,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 64,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 2,
+          "motivos_descarte": {
+            "truncada_sem_texto": 2,
+            "spoiler": 1,
+            "abaixo_min_chars": 64,
+            "excedente_cota": 9,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 7,
+          "n_alvo": 7,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 22,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 22,
+            "excedente_cota": 6,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 6,
+          "n_alvo": 6,
+          "n_brutas": 24,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 12,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 1,
+          "motivos_descarte": {
+            "truncada_sem_texto": 1,
+            "spoiler": 1,
+            "abaixo_min_chars": 12,
+            "excedente_cota": 4,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Atuações e elenco",
+          "mencoes_aproximadas": 34,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As reviews destacam as atuações como o ponto mais forte, mencionando a intensidade e a transformação física do protagonista e a surpresa positiva com a performance de Jared Leto.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Arco e evolução do protagonista",
+          "mencoes_aproximadas": 18,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews elogiam a jornada de transformação do personagem principal, sua mudança de comportamento e a forma como passa a enxergar o mundo.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitas reviews elogiam a jornada de transformação do personagem principal, sua mudança de comportamento e a forma como passa a enxergar o mundo."
+        },
+        {
+          "tema": "Crítica ao sistema de saúde e à indústria farmacêutica",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O grupo aponta a crítica contundente às instituições de saúde e às empresas farmacêuticas, vistas como mais preocupadas com lucro do que com o bem-estar dos pacientes.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "História verídica e contexto da crise da AIDS",
+          "mencoes_aproximadas": 11,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As reviews ressaltam a importância de retratar a crise da AIDS nos anos 80 e o valor de a história ser baseada em fatos reais, mesmo com liberdades dramatúrgicas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Emoção e impacto emocional",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O filme é descrito como profundamente comovente, levando espectadores às lágrimas e provocando uma forte resposta emocional.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "O filme é descrito como profundamente comovente, levando vários espectadores às lágrimas e provocando uma forte resposta emocional."
+        },
+        {
+          "tema": "Ritmo e roteiro",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews mencionam que o ritmo é irregular, com partes arrastadas, e que o roteiro deixa pontas soltas ou se apoia demais nas atuações.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews mencionam que o ritmo é irregular, com partes arrastadas, e que o roteiro deixa pontas soltas ou se apoia demais nas atuações."
+        }
+      ],
+      "observacao_geral": "Este grupo de reviews positivas destaca especialmente as atuações e o arco de transformação do protagonista, além da crítica social e do impacto emocional da história. Apesar de elogios amplos, algumas reviews apontam ressalvas quanto ao ritmo e à fidelidade histórica.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 86
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 40,
+      "limiar_pp": 22.83
+    },
+    "margem_lift_pp": 22.83,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 8,
+            "de_n": 40,
+            "freq_pct": 20.0,
+            "lift_pp": -20.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 16,
+            "de_n": 40,
+            "freq_pct": 40.0,
+            "lift_pp": 20.0,
+            "acima_da_margem": false,
+            "tema": "ritmo e duração",
+            "exemplo_parafraseado": "Reviews medianas apontam problemas de ritmo, com partes arrastadas e um desfecho apressado, enquanto outras consideram a narrativa lenta e cansativa.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 4,
+            "de_n": 40,
+            "freq_pct": 10.0,
+            "lift_pp": -30.0,
+            "acima_da_margem": false,
+            "tema": "Ritmo e roteiro",
+            "exemplo_parafraseado": "Reviews mencionam que o ritmo é irregular, com partes arrastadas, e que o roteiro deixa pontas soltas ou se apoia demais nas atuações.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 34,
+            "de_n": 40,
+            "freq_pct": 85.0,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": "Elogios à atuação de Matthew McConaughey",
+            "exemplo_parafraseado": "A atuação de Matthew McConaughey é destacada como o ponto mais forte, com espectadores considerando sua entrega digna de prêmios, mesmo quando o filme como um todo desagrada.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 34,
+            "de_n": 40,
+            "freq_pct": 85.0,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": "atuação de Matthew McConaughey",
+            "exemplo_parafraseado": "Reviews medianas elogiam a performance de Matthew McConaughey, descrevendo-a como intensa, comprometida e às vezes digna de prêmio, sendo o principal ponto positivo do filme.",
+            "temas_no_mesmo_eixo": [
+              "química entre os protagonistas"
+            ]
+          },
+          "positivas": {
+            "mencoes": 37,
+            "de_n": 40,
+            "freq_pct": 92.5,
+            "lift_pp": 7.5,
+            "acima_da_margem": false,
+            "tema": "Atuações e elenco",
+            "exemplo_parafraseado": "As reviews destacam as atuações como o ponto mais forte, mencionando a intensidade e a transformação física do protagonista e a surpresa positiva com a performance de Jared Leto.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 8,
+            "de_n": 40,
+            "freq_pct": 20.0,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": "Direção sem identidade visual e ritmo lento",
+            "exemplo_parafraseado": "A direção é considerada burocrática, sem estilo próprio, e o ritmo é classificado como lento e entediante, com momentos que parecem se arrastar.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 8,
+            "de_n": 40,
+            "freq_pct": 20.0,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 5,
+            "de_n": 40,
+            "freq_pct": 12.5,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 34,
+            "de_n": 40,
+            "freq_pct": 85.0,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": "Roteiro previsível e superficial",
+            "exemplo_parafraseado": "O roteiro é visto como genérico, com desenvolvimento apressado, diálogos fracos e falta de profundidade emocional, tornando a história arrastada e pouco envolvente.",
+            "temas_no_mesmo_eixo": [
+              "Distorção dos fatos reais e do protagonista"
+            ]
+          },
+          "medianas": {
+            "mencoes": 32,
+            "de_n": 40,
+            "freq_pct": 80.0,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": "roteiro e desenvolvimento da história",
+            "exemplo_parafraseado": "Há críticas ao roteiro por ser superficial, previsível ou por tomar liberdades com a história real, além de momentos pouco convincentes.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 34,
+            "de_n": 40,
+            "freq_pct": 85.0,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": "Arco e evolução do protagonista",
+            "exemplo_parafraseado": "Reviews elogiam a jornada de transformação do personagem principal, sua mudança de comportamento e a forma como passa a enxergar o mundo.",
+            "temas_no_mesmo_eixo": [
+              "História verídica e contexto da crise da AIDS"
+            ]
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 1,
+            "de_n": 40,
+            "freq_pct": 2.5,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 2,
+            "de_n": 40,
+            "freq_pct": 5.0,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 0,
+            "de_n": 40,
+            "freq_pct": 0.0,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 3,
+            "de_n": 40,
+            "freq_pct": 7.5,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 4,
+            "de_n": 40,
+            "freq_pct": 10.0,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": "abordagem de temas sensíveis (AIDS, homofobia)",
+            "exemplo_parafraseado": "Reviews discutem como o filme retrata o preconceito e a epidemia de AIDS, achando a abordagem por vezes problemática ou excessivamente centrada em um protagonista hétero.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 1,
+            "de_n": 40,
+            "freq_pct": 2.5,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 17,
+            "de_n": 40,
+            "freq_pct": 42.5,
+            "lift_pp": 20.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 8,
+            "de_n": 40,
+            "freq_pct": 20.0,
+            "lift_pp": -22.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 9,
+            "de_n": 40,
+            "freq_pct": 22.5,
+            "lift_pp": -20.0,
+            "acima_da_margem": false,
+            "tema": "Emoção e impacto emocional",
+            "exemplo_parafraseado": "O filme é descrito como profundamente comovente, levando espectadores às lágrimas e provocando uma forte resposta emocional.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 8,
+            "de_n": 40,
+            "freq_pct": 20.0,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 11,
+            "de_n": 40,
+            "freq_pct": 27.5,
+            "lift_pp": 7.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 7,
+            "de_n": 40,
+            "freq_pct": 17.5,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 5,
+            "de_n": 40,
+            "freq_pct": 12.5,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 10,
+            "de_n": 40,
+            "freq_pct": 25.0,
+            "lift_pp": 12.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 2,
+            "de_n": 40,
+            "freq_pct": 5.0,
+            "lift_pp": -20.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 29,
+            "de_n": 40,
+            "freq_pct": 72.5,
+            "lift_pp": 22.5,
+            "acima_da_margem": false,
+            "tema": "Representação de pessoas trans e elenco cisgênero",
+            "exemplo_parafraseado": "A escolha de Jared Leto, um ator cisgênero, para interpretar uma personagem trans é criticada por reforçar estereótipos e por não dar oportunidade a atores transgêneros.",
+            "temas_no_mesmo_eixo": [
+              "Crítica ao protagonista heterossexual e branco como salvador"
+            ]
+          },
+          "medianas": {
+            "mencoes": 17,
+            "de_n": 40,
+            "freq_pct": 42.5,
+            "lift_pp": -30.0,
+            "acima_da_margem": false,
+            "tema": "escolha de elenco para personagem transgênero",
+            "exemplo_parafraseado": "Críticas questionam a escalação de um ator cisgênero para interpretar uma mulher trans, considerando a decisão problemática e desatualizada.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 20,
+            "de_n": 40,
+            "freq_pct": 50.0,
+            "lift_pp": -22.5,
+            "acima_da_margem": false,
+            "tema": "Crítica ao sistema de saúde e à indústria farmacêutica",
+            "exemplo_parafraseado": "O grupo aponta a crítica contundente às instituições de saúde e às empresas farmacêuticas, vistas como mais preocupadas com lucro do que com o bem-estar dos pacientes.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      }
+    ],
+    "contraste": "valorativo",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "resultado/votacao-3/consenso_verificado.jsonl",
+      "classificacao": "existente"
+    }
+  },
+  "proveniencia_llm": {
+    "sintese": {
+      "provider": "featherless",
+      "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "origem": "api",
+      "rodada": "c22-api-2026-12-01",
+      "substitui": "síntese local do treinado (finetune/c22/producao, preservada)",
+      "amostra": "a mesma do C22 (finetune/c22/entrada, viewing_id em ordem)"
+    },
+    "rotulagem": {
+      "provider": "featherless",
+      "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "classificacao": {
+      "fonte": "resultado/votacao-3/consenso_verificado.jsonl",
+      "sha256": "ff4e1b1f87357f53bdf8a49dd7b6147625ea67cd8ab381c0e6cb8900eb67e6f9"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "aprecia atuações intensas e uma transformação física marcante do protagonista",
+        "tema_origem": "POS-A",
+        "bucket_origem": "positivas",
+        "tema_texto": "Atuações e elenco",
+        "rotulo_forca": "quase todos"
+      },
+      {
+        "texto": "aprecia acompanhar como o protagonista muda de comportamento e de olhar sobre o mundo",
+        "tema_origem": "POS-B",
+        "bucket_origem": "positivas",
+        "tema_texto": "Arco e evolução do protagonista",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "valoriza uma obra que expõe instituições de saúde e farmacêuticas mais voltadas ao lucro",
+        "tema_origem": "POS-C",
+        "bucket_origem": "positivas",
+        "tema_texto": "Crítica ao sistema de saúde e à indústria farmacêutica",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "se interessa por uma história verídica sobre a crise da AIDS nos anos oitenta",
+        "tema_origem": "POS-D",
+        "bucket_origem": "positivas",
+        "tema_texto": "História verídica e contexto da crise da AIDS",
+        "rotulo_forca": "muitos"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "despreza o filme e o elenco, mas não a entrega premiável de Matthew McConaughey",
+        "tema_origem": "NEG-A",
+        "bucket_origem": "negativas",
+        "tema_texto": "Elogios à atuação de Matthew McConaughey",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "se incomoda com elenco cisgênero em papéis trans, reforçando estereótipos",
+        "tema_origem": "NEG-B",
+        "bucket_origem": "negativas",
+        "tema_texto": "Representação de pessoas trans e elenco cisgênero",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "evita narrativas que fazem de um homem branco heterossexual o herói da comunidade",
+        "tema_origem": "NEG-C",
+        "bucket_origem": "negativas",
+        "tema_texto": "Crítica ao protagonista heterossexual e branco como salvador",
+        "rotulo_forca": "muitos"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 86,
+        "peso_texto": "~86% das notas",
+        "nota_de_amostra": null
+      },
+      "talvez_evite": {
+        "peso_pct": 2,
+        "peso_texto": "~2% das notas",
+        "nota_de_amostra": null
+      }
+    },
+    "peso_meio": null,
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C",
+        "POS-D"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [],
+      "talvez_evite": []
+    },
+    "descartadas": [],
+    "sem_condicao_publicavel": [],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": {
+      "n_reprovadas": 4,
+      "n_aplicadas": 4,
+      "n_saltadas_pelo_modelo": 0,
+      "n_descartadas": 0,
+      "n_recusadas_pelo_modelo": 0
+    },
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 4,
+    "indice_escolhido": 0,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 7,
+        "n_flags": 6,
+        "flags": [
+          "comprimento",
+          "digito",
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 7,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 7
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 7,
+        "n_flags": 8,
+        "flags": [
+          "cliche",
+          "comprimento",
+          "digito",
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 7,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 7
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 7,
+        "n_flags": 6,
+        "flags": [
+          "cliche",
+          "comprimento",
+          "digito",
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 7,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 7
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 16335,
+      "completion_tokens": 1096,
+      "cache_hit_tokens": 14725,
+      "cache_miss_tokens": 1610
+    },
+    "latencia_s": 8.73,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

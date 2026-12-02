@@ -16,7 +16,6 @@
   "Espectadores expressam surpresa negativa, já que esperavam mais devido à aclamação e à reputação do diretor, mas não se conectaram com a obra.": "Viewers express negative surprise, since they expected more given the acclaim and the director's reputation, but did not connect with the work.",
   "Roteiro e desenvolvimento narrativo": "Script and narrative development",
   "O roteiro é apontado como confuso, com desenvolvimento irregular e que não sustenta a história, especialmente na segunda metade.": "The script is described as confusing, with uneven development that does not sustain the story, especially in the second half.",
-  "Final e reviravoltas": "Ending and twists",
   "O desfecho é criticado por ser anticlimático, forçado e repleto de reviravoltas excessivas que soam implausíveis.": "The ending is criticized as anticlimactic, forced and full of excessive twists that feel implausible.",
   "As atuações dividem opiniões: espectadores elogiam o elenco, enquanto outros consideram certas performances exageradas ou inadequadas.": "The performances divide opinions: viewers praise the cast, while others consider certain performances exaggerated or inappropriate.",
   "Edição e ritmo": "Editing and pacing",
@@ -41,5 +40,7 @@
   "se incomoda com palavrões constantes, insultos raciais e homofóbicos e violência gratuita": "are bothered by constant profanity, racial and homophobic slurs and gratuitous violence",
   "tolera atuações competentes, embora elas não salvem o filme de seus problemas": "put up with competent performances, even though they do not save the film from its problems"
  },
- "_orfaos": {}
+ "_orfaos": {
+  "Final e reviravoltas": "Ending and twists"
+ }
 }
