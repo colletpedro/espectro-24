@@ -1875,9 +1875,10 @@ Registro de fatos que já estavam nos commits e não neste arquivo. Nada foi ree
 - **Reclassificação (2026-12-02):** proposta 6 S / 13 N; voto do dono 11 S / 8 N (`reclassificacao_19.md`). Três publicam
   contra a própria regra, por decisão confirmada do dono: vertigo (spoiler), conclave e poor-things-2023 (condição
   invertida). Ressalvas em `RESSALVAS_LEITURA.md`.
-- **Publicado (repositório principal):** commit `4218b00`, 158 filmes; suíte completa verde (3104 passaram + 23 pulados).
-  Push pendente: depende do aval do dono para `rango` e `snatch` na lista nomeada do hero (pHash 0 e 8, limiar 14) e da
-  ordem com a publicação de outra sessão.
+- **Publicado (repositório principal):** commit `6ae3df6` (refeito sobre os lotes 5-7 da outra sessão, `b386981`),
+  170 filmes; suíte completa verde (3115 passaram + 23 pulados). `rango` e `snatch` entraram na lista nomeada do hero com
+  aval do dono (pHash 0 e 8, limiar 14). Verificado no site ao vivo: `indice.js` com 170 e `/data/<slug>.json` 200 nos 11.
+  Em `resultado/`, só os 11 arquivos novos.
 
 ## O que NÃO foi medido
 

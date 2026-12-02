@@ -12,7 +12,7 @@ filmes é o que você já leu; nada foi regerado. Spoiler que você não rejulgo
 
 Preencha a última coluna com `S` (confirmo a proposta) ou `N` (não confirmo). Só os confirmados como S são publicados.
 
-**Voto do dono (2026-12-02, no chat; a última coluna diz se o filme publica):** 11 S e 8 N. Diverge da proposta em 5 filmes, que passam a S: dallas-buyers-club, conclave, poor-things-2023, rango e vertigo. Eu apontei que vertigo (trechos 8–10 julgados NÃO PODE) e conclave e poor-things-2023 (condição invertida, REPROVA pela regra) contrariam a própria régua; o dono respondeu "confirmo o que eu falei". Publicados no commit `4218b00` (repositório principal).
+**Voto do dono (2026-12-02, no chat; a última coluna diz se o filme publica):** 11 S e 8 N. Diverge da proposta em 5 filmes, que passam a S: dallas-buyers-club, conclave, poor-things-2023, rango e vertigo. Eu apontei que vertigo (trechos 8–10 julgados NÃO PODE) e conclave e poor-things-2023 (condição invertida, REPROVA pela regra) contrariam a própria régua; o dono respondeu "confirmo o que eu falei". Publicados no commit `6ae3df6` (repositório principal).
 
 | # | Filme | Proposta | Motivo (uma frase) | Trecho decisivo | voto do dono (2026-12-02): publica? |
 |---|---|---|---|---|---|
