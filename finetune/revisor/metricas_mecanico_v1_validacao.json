@@ -1,0 +1,21 @@
+{
+ "tipo": "condicao_invertida",
+ "positivos_dono": 2,
+ "marcados": 2,
+ "acertos": 2,
+ "recall": 1.0,
+ "recall_ic95": [
+  0.342,
+  1.0
+ ],
+ "precisao": 1.0,
+ "precisao_ic95": [
+  0.342,
+  1.0
+ ],
+ "passa": true,
+ "erros": [],
+ "versao": "v1",
+ "sha256": "c28d9afaecfac90a93dfd7deed27bda7a75958b76d2fed99593f9a37e4949d9b",
+ "particao": "validacao"
+}

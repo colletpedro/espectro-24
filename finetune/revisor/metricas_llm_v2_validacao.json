@@ -1,0 +1,264 @@
+{
+ "versao": "v2",
+ "particao": "validacao",
+ "trechos": 253,
+ "por_tipo": {
+  "spoiler": {
+   "tipo": "spoiler",
+   "positivos_dono": 6,
+   "marcados": 4,
+   "acertos": 3,
+   "recall": 0.5,
+   "recall_ic95": [
+    0.188,
+    0.812
+   ],
+   "precisao": 0.75,
+   "precisao_ic95": [
+    0.301,
+    0.954
+   ],
+   "passa": false
+  },
+  "condicao_invertida": {
+   "tipo": "condicao_invertida",
+   "positivos_dono": 2,
+   "marcados": 6,
+   "acertos": 2,
+   "recall": 1.0,
+   "recall_ic95": [
+    0.342,
+    1.0
+   ],
+   "precisao": 0.333,
+   "precisao_ic95": [
+    0.097,
+    0.7
+   ],
+   "passa": false
+  },
+  "escrita": {
+   "tipo": "escrita",
+   "positivos_dono": 3,
+   "marcados": 3,
+   "acertos": 2,
+   "recall": 0.667,
+   "recall_ic95": [
+    0.208,
+    0.939
+   ],
+   "precisao": 0.667,
+   "precisao_ic95": [
+    0.208,
+    0.939
+   ],
+   "passa": false
+  },
+  "outro": {
+   "tipo": "outro",
+   "positivos_dono": 5,
+   "marcados": 0,
+   "acertos": 0,
+   "recall": 0.0,
+   "recall_ic95": [
+    0.0,
+    0.434
+   ],
+   "precisao": null,
+   "precisao_ic95": null,
+   "passa": false
+  }
+ },
+ "qualquer_defeito": {
+  "tipo": "qualquer",
+  "positivos_dono": 16,
+  "marcados": 13,
+  "acertos": 8,
+  "recall": 0.5,
+  "recall_ic95": [
+   0.28,
+   0.72
+  ],
+  "precisao": 0.615,
+  "precisao_ic95": [
+   0.355,
+   0.823
+  ],
+  "passa": false
+ },
+ "spoiler_sem_rotulos_da_regua_antiga": {
+  "tipo": "spoiler",
+  "positivos_dono": 2,
+  "marcados": 4,
+  "acertos": 0,
+  "recall": 0.0,
+  "recall_ic95": [
+   0.0,
+   0.658
+  ],
+  "precisao": 0.0,
+  "precisao_ic95": [
+   0.0,
+   0.49
+  ],
+  "passa": false
+ },
+ "citacoes_invalidas": [],
+ "falhas": [],
+ "erros": [
+  {
+   "id": "lote1/1917#positivas:0",
+   "tema": "Cinematografia e fotografia",
+   "texto": "A fotografia é elogiada por sua beleza, com planos sequência e a ilusão de um único take impressionando a todos. A direção de Roger Deakins é descrita como um trabalho de arte, com cada cena sendo um mestre-obra.",
+   "gabarito": [
+    "nenhum"
+   ],
+   "revisor": [
+    "escrita"
+   ]
+  },
+  {
+   "id": "api/1917#medianas:5",
+   "tema": "Sensação de video game",
+   "texto": "Este grupo menciona que a estrutura de missão contínua e a câmera em primeira pessoa fazem lembrar um jogo eletrônico, o que por vezes quebra a imersão.",
+   "gabarito": [
+    "outro"
+   ],
+   "revisor": [
+    "nenhum"
+   ]
+  },
+  {
+   "id": "api/1917#vale_a_pena:POS-E",
+   "tema": null,
+   "texto": "tolera uma segunda metade mais arrastada, com momentos de tédio",
+   "gabarito": [
+    "nenhum"
+   ],
+   "revisor": [
+    "condicao_invertida"
+   ]
+  },
+  {
+   "id": "api/how-to-train-your-dragon#negativas:1",
+   "tema": "Roteiro previsível e genérico",
+   "texto": "O roteiro é visto como mais do mesmo, com uma estrutura batida de herói que contraria tradições, esconde um segredo e depois é descoberto, sem originalidade.",
+   "gabarito": [
+    "spoiler"
+   ],
+   "revisor": [
+    "nenhum"
+   ]
+  },
+  {
+   "id": "api/how-to-train-your-dragon#negativas:4",
+   "tema": "Personagens femininas mal desenvolvidas",
+   "texto": "A personagem feminina é apontada como tendo uma personalidade forte que se perde na segunda metade, reduzida a um interesse amoroso sem profundidade.",
+   "gabarito": [
+    "spoiler"
+   ],
+   "revisor": [
+    "nenhum"
+   ]
+  },
+  {
+   "id": "api/kill-bill-vol-2#positivas:5",
+   "tema": "Confronto final com Bill",
+   "texto": "O desfecho do embate com Bill divide opiniões: espectadores o consideram anticlimático, enquanto outros o veem como emocionalmente satisfatório e coerente com a jornada da protagonista.",
+   "gabarito": [
+    "nenhum"
+   ],
+   "revisor": [
+    "spoiler"
+   ]
+  },
+  {
+   "id": "api/men-in-black#medianas:4",
+   "tema": "Nostalgia e status de clássico",
+   "texto": "Espectadores reconhecem o filme como um clássico cult, mas espectadores sentem que a nostalgia não compensa uma experiência que hoje parece apenas mediana.",
+   "gabarito": [
+    "escrita"
+   ],
+   "revisor": [
+    "nenhum"
+   ]
+  },
+  {
+   "id": "api/men-in-black#talvez_evite:NEG-C",
+   "tema": null,
+   "texto": "não se envolve com um protagonista de carisma considerado decadente",
+   "gabarito": [
+    "outro"
+   ],
+   "revisor": [
+    "condicao_invertida"
+   ]
+  },
+  {
+   "id": "api/poor-things-2023#talvez_evite:NEG-D",
+   "tema": null,
+   "texto": "evita reações de nojo e incômodo que fazem querer parar de assistir",
+   "gabarito": [
+    "nenhum"
+   ],
+   "revisor": [
+    "condicao_invertida"
+   ]
+  },
+  {
+   "id": "api/project-x-2012#negativas:5",
+   "tema": "Ausência de consequências e moral duvidosa",
+   "texto": "Este grupo critica que os atos destrutivos ficam sem punição real, deixando a impressão de que o filme legitima mau comportamento desde que haja dinheiro ou advogados envolvidos.",
+   "gabarito": [
+    "spoiler"
+   ],
+   "revisor": [
+    "nenhum"
+   ]
+  },
+  {
+   "id": "api/scarface-1983#medianas:3",
+   "tema": "Crítica à glamourização do crime e à idolatria do protagonista",
+   "texto": "Há incômodo com a forma como parte do público romantiza o personagem, enquanto o filme seria uma crítica à ganância e à violência.",
+   "gabarito": [
+    "outro"
+   ],
+   "revisor": [
+    "nenhum"
+   ]
+  },
+  {
+   "id": "api/scarface-1983#medianas:4",
+   "tema": "Relação incestuosa e misoginia",
+   "texto": "Reviews medianas apontam desconforto com a dinâmica entre o protagonista e a irmã, além de atitudes misóginas no filme.",
+   "gabarito": [
+    "outro"
+   ],
+   "revisor": [
+    "nenhum"
+   ]
+  },
+  {
+   "id": "api/scarface-1983#vale_a_pena:POS-F",
+   "tema": null,
+   "texto": "tolera uma longa duração embora o ritmo permaneça envolvente",
+   "gabarito": [
+    "nenhum"
+   ],
+   "revisor": [
+    "condicao_invertida"
+   ]
+  },
+  {
+   "id": "api/the-dark-knight#vale_a_pena:POS-C",
+   "tema": null,
+   "texto": "aprecia narrativas que exploram dualidades e o sacrifício coletivo com escrita reflexiva",
+   "gabarito": [
+    "outro"
+   ],
+   "revisor": [
+    "nenhum"
+   ]
+  }
+ ]
+}
