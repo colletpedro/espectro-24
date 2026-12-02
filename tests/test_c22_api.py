@@ -79,3 +79,21 @@ def test_escopo_da_api_e_20_mais_repescagem_sem_conclave():
 def test_documento_destaca_quantidade_e_ortografia_com_marcadores_distintos():
     t = LA.marcar("a maioria acha o ritmo lentto", {"lentto"}, False)
     assert "**⟦maioria⟧**" in t and "**⟪lentto⟫**" in t
+
+
+def test_cabecalho_da_leitura_vem_da_regua_versionada_e_nao_do_criterio_antigo():
+    import leitura_publicacao_c22 as LP
+    for cab in (LA.cabecalho("x", "x.csv"), LP.cabecalho("x")):
+        texto = "\n".join(cab)
+        assert "O QUE ACONTECE" in texto and "COMO O FILME É" in texto and "NÃO PODE" in texto
+        assert "⚑ TRAMA" not in texto and "◐ borda" not in texto
+    assert LP.ARQ_REGUA == RAIZ / "docs" / "LEITURA_TRAMA.md"
+
+
+def test_regua_sem_marcadores_falha_em_vez_de_cair_no_criterio_antigo(monkeypatch, tmp_path):
+    import leitura_publicacao_c22 as LP
+    arq = tmp_path / "LEITURA_TRAMA.md"
+    arq.write_text("# sem marcadores\n", encoding="utf-8")
+    monkeypatch.setattr(LP, "ARQ_REGUA", arq)
+    with pytest.raises(ValueError, match="marcadores"):
+        LP.regua_de_trama()

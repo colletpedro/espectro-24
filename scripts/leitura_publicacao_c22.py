@@ -21,7 +21,6 @@ import argparse
 import csv
 import json
 import re
-import re
 import sys
 from pathlib import Path
 
@@ -98,16 +97,29 @@ def film(doc: dict, titulo: str, so_buckets: tuple[str, ...] = BUCKETS, desconhe
     return L
 
 
+ARQ_REGUA = ROOT / "docs" / "LEITURA_TRAMA.md"
+
+
+def regua_de_trama() -> list[str]:
+    """As linhas da régua de spoiler entre `<!-- regua:inicio -->` e `<!-- regua:fim -->` de `docs/LEITURA_TRAMA.md`
+    (fonte única; o cabeçalho de todo documento de leitura vem daqui). Sem os marcadores, falha: nunca cai no antigo."""
+    t = ARQ_REGUA.read_text(encoding="utf-8")
+    ini, fim = "<!-- regua:inicio -->", "<!-- regua:fim -->"
+    if t.count(ini) != 1 or t.count(fim) != 1 or t.index(ini) > t.index(fim):
+        raise ValueError(f"{ARQ_REGUA}: marcadores da régua ausentes ou fora de ordem")
+    linhas = t.split(ini, 1)[1].split(fim, 1)[0].strip().splitlines()
+    if not linhas:
+        raise ValueError(f"{ARQ_REGUA}: régua vazia")
+    return linhas
+
+
 def cabecalho(titulo: str) -> list[str]:
     return [f"# Leitura do dono — {titulo}", "",
             f"Responda por filme na coluna `publico` de `{ARQ_RESPOSTAS.name}`:", "",
             "> **publico? S/N (S = bom E sem spoiler de trama)**", "",
             "`S` = você publica o filme como está (bullets e condições). `N` = há algo que impede. "
             "Se hesitar, é `N`. Texto não é editado: `N` tira o filme desta rodada.", "",
-            "**Critério de trama** (`LEITURA_TRAMA.md`):", "",
-            "- **⚑ TRAMA** = o texto descreve um acontecimento do enredo (o que alguém faz ou o que acontece). Reprove.",
-            "- **◐ borda** = cita o desfecho, a premissa ou uma cena sem dizer o que acontece, ou repete a mensagem do filme. Sua decisão.",
-            "- Juízo sobre o final (\"desfecho emocionante\") não conta.", "",
+            *regua_de_trama(), "",
             "⚠ marca o bullet com palavra de quantidade residual; a palavra aparece como **⟦assim⟧**.", "",
             "**⟪assim⟫** = palavra que o dicionário pt-BR não conhece (ortografia; nomes do filme não entram). "
             "É só um aviso: pode ser anglicismo correto. Defeito de grafia real conta como `N` se você achar que impede.", "",

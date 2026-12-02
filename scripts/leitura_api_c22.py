@@ -96,10 +96,7 @@ def cabecalho(titulo: str, csv_nome: str) -> list[str]:
             "`S` = você publica o filme como está (bullets e condições). `N` = há algo que impede. "
             "Se hesitar, é `N`. Texto não é editado: `N` tira o filme desta rodada. "
             "A `ressalva` é insumo da próxima rodada (vai para `RESSALVAS_LEITURA.md`).", "",
-            "**Critério de trama** (`LEITURA_TRAMA.md`):", "",
-            "- **⚑ TRAMA** = o texto descreve um acontecimento do enredo (o que alguém faz ou o que acontece). Reprove.",
-            "- **◐ borda** = cita o desfecho, a premissa ou uma cena sem dizer o que acontece, ou repete a mensagem do filme. Sua decisão.",
-            "- Juízo sobre o final (\"desfecho emocionante\") não conta.", "",
+            *L.regua_de_trama(), "",
             "**⟦assim⟧** = palavra de quantidade (lista congelada da guarda). ⚠ marca o bullet em que a guarda e o fallback "
             "não a resolveram.", "",
             "**⟪assim⟫** = palavra que o dicionário pt-BR não conhece (nomes do filme não entram). É só aviso: pode ser "
