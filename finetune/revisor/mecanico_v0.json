@@ -1,0 +1,5 @@
+{
+ "descricao": "Condição invertida: em 'Talvez evite se você…' a condição descreve tolerância/aceitação em vez de motivo para evitar. Só condições de talvez_evite; texto em casefold.",
+ "negacoes_que_anulam": ["\\bnão (aceita|tolera|suporta|admite)\\b"],
+ "padroes": ["\\baceita\\b", "\\btolera\\b", "\\bsuporta\\b", "\\badmite\\b", "\\brelev[ae]\\b", "\\bperdoa\\b", "\\bnão se importa\\b", "\\bnão liga\\b", "\\bnão se incomoda\\b"]
+}
