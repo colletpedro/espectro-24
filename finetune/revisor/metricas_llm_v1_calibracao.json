@@ -1,0 +1,621 @@
+{
+ "versao": "v1",
+ "particao": "calibracao",
+ "trechos": 579,
+ "por_tipo": {
+  "spoiler": {
+   "tipo": "spoiler",
+   "positivos_dono": 23,
+   "marcados": 7,
+   "acertos": 7,
+   "recall": 0.304,
+   "recall_ic95": [
+    0.156,
+    0.509
+   ],
+   "precisao": 1.0,
+   "precisao_ic95": [
+    0.646,
+    1.0
+   ],
+   "passa": false
+  },
+  "condicao_invertida": {
+   "tipo": "condicao_invertida",
+   "positivos_dono": 5,
+   "marcados": 12,
+   "acertos": 5,
+   "recall": 1.0,
+   "recall_ic95": [
+    0.566,
+    1.0
+   ],
+   "precisao": 0.417,
+   "precisao_ic95": [
+    0.193,
+    0.68
+   ],
+   "passa": false
+  },
+  "escrita": {
+   "tipo": "escrita",
+   "positivos_dono": 19,
+   "marcados": 19,
+   "acertos": 10,
+   "recall": 0.526,
+   "recall_ic95": [
+    0.317,
+    0.727
+   ],
+   "precisao": 0.526,
+   "precisao_ic95": [
+    0.317,
+    0.727
+   ],
+   "passa": false
+  },
+  "outro": {
+   "tipo": "outro",
+   "positivos_dono": 10,
+   "marcados": 9,
+   "acertos": 6,
+   "recall": 0.6,
+   "recall_ic95": [
+    0.313,
+    0.832
+   ],
+   "precisao": 0.667,
+   "precisao_ic95": [
+    0.354,
+    0.879
+   ],
+   "passa": false
+  }
+ },
+ "qualquer_defeito": {
+  "tipo": "qualquer",
+  "positivos_dono": 55,
+  "marcados": 47,
+  "acertos": 30,
+  "recall": 0.545,
+  "recall_ic95": [
+   0.415,
+   0.67
+  ],
+  "precisao": 0.638,
+  "precisao_ic95": [
+   0.495,
+   0.76
+  ],
+  "passa": false
+ },
+ "spoiler_sem_rotulos_da_regua_antiga": {
+  "tipo": "spoiler",
+  "positivos_dono": 4,
+  "marcados": 7,
+  "acertos": 3,
+  "recall": 0.75,
+  "recall_ic95": [
+   0.301,
+   0.954
+  ],
+  "precisao": 0.429,
+  "precisao_ic95": [
+   0.158,
+   0.75
+  ],
+  "passa": false
+ },
+ "citacoes_invalidas": [],
+ "falhas": [],
+ "erros": [
+  {
+   "id": "lote1/a-fistful-of-dollars#negativas:5",
+   "tema": "Uso de dublagem como crítica de plagio",
+   "texto": "Reviews apontam que o filme é uma cópia desastrosa de Yojimbo, e que a dublagem e a falta de originalidade são um sinal disso, com uma execução que soa como uma recriação mal feita.",
+   "gabarito": [
+    "escrita"
+   ],
+   "revisor": [
+    "nenhum"
+   ]
+  },
+  {
+   "id": "lote1/a-fistful-of-dollars#medianas:1",
+   "tema": "Roteiro fraco e trama confusa",
+   "texto": "Espectadores comentaram que a história é simples e pouco envolvente, com personagens secundários que não contribuem para a narrativa de forma significativa. A construção da trama soa convolvida e sem muito desenvolvimento.",
+   "gabarito": [
+    "escrita"
+   ],
+   "revisor": [
+    "nenhum"
+   ]
+  },
+  {
+   "id": "lote1/aladdin-2019#negativas:4",
+   "tema": "Crítica à falta de respeito cultural e representação",
+   "texto": "Reviews apontam que o filme não representa a cultura árabe de forma adequada, misturando elementos indígenos e caindo em estereótipos, o que gera desconforto.",
+   "gabarito": [
+    "nenhum"
+   ],
+   "revisor": [
+    "escrita"
+   ]
+  },
+  {
+   "id": "lote1/aladdin-2019#medianas:3",
+   "tema": "Comparação com a versão animada",
+   "texto": "Reviews medias comparam o filme à animação original, geralmente considerando-o inferior, mas ainda divertido e envolvente.",
+   "gabarito": [
+    "nenhum"
+   ],
+   "revisor": [
+    "escrita"
+   ]
+  },
+  {
+   "id": "lote1/aladdin-2019#medianas:5",
+   "tema": "Atuação de Naomi Scott como Jasmine",
+   "texto": "A atuação de Naomi Scott como Jasmine é destacada, com elogios à sua carisma e à forma como equilibra a personagem entre a rebelião e a vulnerabilidade.",
+   "gabarito": [
+    "nenhum"
+   ],
+   "revisor": [
+    "escrita"
+   ]
+  },
+  {
+   "id": "lote1/aladdin-2019#vale_a_pena:POS-B",
+   "tema": null,
+   "texto": "aprecia uma atuação carismática e hilária no papel do Gênio",
+   "gabarito": [
+    "nenhum"
+   ],
+   "revisor": [
+    "escrita"
+   ]
+  },
+  {
+   "id": "lote1/conclave#negativas:2",
+   "tema": "Atuações e elenco",
+   "texto": "Reviews elogiam a atuação de Ralph Fiennes, mas criticam o desempenho geral do elenco, que consideram comatose ou sem carisma.",
+   "gabarito": [
+    "nenhum"
+   ],
+   "revisor": [
+    "escrita"
+   ]
+  },
+  {
+   "id": "lote1/conclave#negativas:3",
+   "tema": "Fotografia e estilo visuais",
+   "texto": "A fotografia e a direção de arte são citadas como pontos fortes, com belos contrastes e uma ambientação que contribuem para a atmosfera, mesmo que o ritmo não justifique isso.",
+   "gabarito": [
+    "nenhum"
+   ],
+   "revisor": [
+    "condicao_invertida"
+   ]
+  },
+  {
+   "id": "lote1/conclave#talvez_evite:NEG-C",
+   "tema": null,
+   "texto": "embora Ralph Fiennes se destaque, se incomoda com elenco sem carisma",
+   "gabarito": [
+    "nenhum"
+   ],
+   "revisor": [
+    "condicao_invertida"
+   ]
+  },
+  {
+   "id": "lote1/conclave#talvez_evite:NEG-D",
+   "tema": null,
+   "texto": "se belos contrastes e boa ambientação não bastam para justificar o ritmo",
+   "gabarito": [
+    "escrita"
+   ],
+   "revisor": [
+    "condicao_invertida"
+   ]
+  },
+  {
+   "id": "lote1/dallas-buyers-club#negativas:0",
+   "tema": "Tomada de poder e narrativa do resgatador branco",
+   "texto": "As reviews criticam a abordagem que mostra um homem branco, heterossexual e homofóbico como protagonista para contar a história da crise do AIDS, transformando-o em um resgatador que salva a comunidade LGBTQ+, o que é visto como uma forma de heroização e um tom de santo.",
+   "gabarito": [
+    "spoiler"
+   ],
+   "revisor": [
+    "nenhum"
+   ]
+  },
+  {
+   "id": "lote1/dallas-buyers-club#medianas:4",
+   "tema": "Fotografia e direção",
+   "texto": "A fotografia e a direção são mencionadas de forma menos freqüente, com comentários que destacam a realidade e o estilo documental, mas também apontam que a direção poderia ter sido mais inventiva.",
+   "gabarito": [
+    "nenhum"
+   ],
+   "revisor": [
+    "escrita"
+   ]
+  },
+  {
+   "id": "lote1/dallas-buyers-club#positivas:2",
+   "tema": "Arco de personagem e desenvolvimento emocional",
+   "texto": "As reviews elogiam a jornada de Ron Woodroof, destacando como ele se transforma e aprofunda sua empatia, o que torna a história inspiradora e tocante.",
+   "gabarito": [
+    "spoiler"
+   ],
+   "revisor": [
+    "nenhum"
+   ]
+  },
+  {
+   "id": "lote1/dallas-buyers-club#vale_a_pena:POS-C",
+   "tema": null,
+   "texto": "acompanha como um personagem se transforma e amplia a empatia ao longo da história",
+   "gabarito": [
+    "spoiler"
+   ],
+   "revisor": [
+    "nenhum"
+   ]
+  },
+  {
+   "id": "lote1/dallas-buyers-club#talvez_evite:NEG-A",
+   "tema": null,
+   "texto": "evita narrativas que heroizam um homem branco como resgatador da comunidade LGBTQ+",
+   "gabarito": [
+    "spoiler"
+   ],
+   "revisor": [
+    "nenhum"
+   ]
+  },
+  {
+   "id": "lote1/dallas-buyers-club#talvez_evite:NEG-D",
+   "tema": null,
+   "texto": "tolera a química entre os protagonistas, mas não perdoa as falhas do filme",
+   "gabarito": [
+    "nenhum"
+   ],
+   "revisor": [
+    "condicao_invertida"
+   ]
+  },
+  {
+   "id": "lote1/detachment#medianas:4",
+   "tema": "Crítica à educação e à sociedade",
+   "texto": "A crítica à educação e à sociedade é um tema recorrente, com espectadores reconhecendo a relevância dos problemas apresentados, mas espectadores acham que a abordagem é exagerada ou que a mensagem é demais.",
+   "gabarito": [
+    "nenhum"
+   ],
+   "revisor": [
+    "escrita"
+   ]
+  },
+  {
+   "id": "lote1/for-a-few-dollars-more#medianas:3",
+   "tema": "Música e som",
+   "texto": "A música de Ennio Morricone é mencionada como um ponto alto, com a temática da pulseira de relógio e a trilha sonora contribuindo para a atmosfera e a tensão, mesmo que espectadores apontem que o som e os efeitos de som possam arrastarem a atenção.",
+   "gabarito": [
+    "nenhum"
+   ],
+   "revisor": [
+    "escrita"
+   ]
+  },
+  {
+   "id": "lote1/green-book#negativas:0",
+   "tema": "Stereótipo do resgatador branco",
+   "texto": "As reviews negativas apontam que o filme se parece mais com uma fábula de resgate branco do que uma obra que retrate de forma justa e complexa a luta contra o racismo, com o personagem branco sendo retratado como o herói que acaba com suas próprias preconceitos.",
+   "gabarito": [
+    "escrita",
+    "spoiler"
+   ],
+   "revisor": [
+    "escrita"
+   ]
+  },
+  {
+   "id": "lote1/green-book#medianas:1",
+   "tema": "Atuações",
+   "texto": "A atuação dos protagonistas é destacada como um dos pontos fortes do filme, com destaque para a carisma de Mahershala Ali e a habilidade de Viggo Mortensen em transmitir humor e carisma.",
+   "gabarito": [
+    "nenhum"
+   ],
+   "revisor": [
+    "escrita"
+   ]
+  },
+  {
+   "id": "lote1/green-book#positivas:1",
+   "tema": "Amizade entre personagens de origens diferentes",
+   "texto": "Reviews valorizam a amizade que se desenvolve entre o pianista negro e o motorista branco, mostrando como ela supera preconceitos e constrói conexão humana.",
+   "gabarito": [
+    "spoiler"
+   ],
+   "revisor": [
+    "nenhum"
+   ]
+  },
+  {
+   "id": "lote1/green-book#positivas:3",
+   "tema": "Roteiro e desenvolvimento de personagens",
+   "texto": "O roteiro é apontado como eficiente, com um desenvolvimento de personagens que mostra mudanças internas, especialmente na forma como o motorista começa a questionar seus próprios preconceitos.",
+   "gabarito": [
+    "spoiler"
+   ],
+   "revisor": [
+    "nenhum"
+   ]
+  },
+  {
+   "id": "lote1/green-book#vale_a_pena:POS-B",
+   "tema": null,
+   "texto": "se interessa por uma amizade entre origens diferentes que supera preconceitos",
+   "gabarito": [
+    "spoiler"
+   ],
+   "revisor": [
+    "nenhum"
+   ]
+  },
+  {
+   "id": "lote1/green-book#vale_a_pena:POS-D",
+   "tema": null,
+   "texto": "aprecia um roteiro eficiente que mostra personagens revendo seus preconceitos",
+   "gabarito": [
+    "spoiler"
+   ],
+   "revisor": [
+    "nenhum"
+   ]
+  },
+  {
+   "id": "api/dallas-buyers-club#negativas:2",
+   "tema": "Crítica ao protagonista heterossexual e branco como salvador",
+   "texto": "Espectadores consideram problemático centrar a narrativa da crise da AIDS em um homem branco heterossexual e homofóbico, que passa por uma jornada de redenção e se torna herói da comunidade.",
+   "gabarito": [
+    "spoiler"
+   ],
+   "revisor": [
+    "nenhum"
+   ]
+  },
+  {
+   "id": "api/dallas-buyers-club#vale_a_pena:POS-B",
+   "tema": null,
+   "texto": "aprecia acompanhar como o protagonista muda de comportamento e de olhar sobre o mundo",
+   "gabarito": [
+    "spoiler"
+   ],
+   "revisor": [
+    "nenhum"
+   ]
+  },
+  {
+   "id": "api/dallas-buyers-club#talvez_evite:NEG-A",
+   "tema": null,
+   "texto": "despreza o filme e o elenco, mas não a entrega premiável de Matthew McConaughey",
+   "gabarito": [
+    "outro"
+   ],
+   "revisor": [
+    "condicao_invertida"
+   ]
+  },
+  {
+   "id": "api/conclave#negativas:3",
+   "tema": "Fotografia e estilo visuais",
+   "texto": "A fotografia e a direção de arte são citadas como pontos fortes, com belos contrastes e uma ambientação que contribuem para a atmosfera, mesmo que o ritmo não justifique isso.",
+   "gabarito": [
+    "nenhum"
+   ],
+   "revisor": [
+    "condicao_invertida"
+   ]
+  },
+  {
+   "id": "api/conclave#talvez_evite:NEG-A",
+   "tema": null,
+   "texto": "se incomoda com um filme cansativo que se arrasta e perde o interesse",
+   "gabarito": [
+    "escrita"
+   ],
+   "revisor": [
+    "nenhum"
+   ]
+  },
+  {
+   "id": "api/conclave#talvez_evite:NEG-C",
+   "tema": null,
+   "texto": "embora Ralph Fiennes se destaque, se incomoda com elenco sem carisma",
+   "gabarito": [
+    "nenhum"
+   ],
+   "revisor": [
+    "condicao_invertida"
+   ]
+  },
+  {
+   "id": "api/punch-drunk-love#negativas:2",
+   "tema": "Trilha sonora e mixagem de som",
+   "texto": "A música é descrita como excessivamente alta, dissonante e incômoda, com espectadores elogiando sua função de transmitir a ansiedade do protagonista, mas outros a considerando irritante e prejudicial à experiência.",
+   "gabarito": [
+    "nenhum"
+   ],
+   "revisor": [
+    "outro"
+   ]
+  },
+  {
+   "id": "api/punch-drunk-love#positivas:3",
+   "tema": "Personagem e arco de Barry",
+   "texto": "O protagonista é descrito como alguém complexo, socialmente desajeitado e emocionalmente vulnerável, cuja jornada de autodescoberta e aceitação do amor comove.",
+   "gabarito": [
+    "spoiler"
+   ],
+   "revisor": [
+    "nenhum"
+   ]
+  },
+  {
+   "id": "api/punch-drunk-love#talvez_evite:NEG-C",
+   "tema": null,
+   "texto": "tolera música dissonante e alta que causa incômodo, embora funcione como ansiedade",
+   "gabarito": [
+    "condicao_invertida",
+    "escrita"
+   ],
+   "revisor": [
+    "condicao_invertida"
+   ]
+  },
+  {
+   "id": "api/rango#positivas:3",
+   "tema": "Homenagem e deconstrução do faroeste",
+   "texto": "Este grupo aprecia como o filme referencia e ao mesmo tempo subverte os clichês do faroeste, com uma atmosfera autêntica do velho oeste e personagens carismáticos.",
+   "gabarito": [
+    "escrita"
+   ],
+   "revisor": [
+    "nenhum"
+   ]
+  },
+  {
+   "id": "api/saving-private-ryan#negativas:1",
+   "tema": "Pregação anti-guerra falha",
+   "texto": "Pessoas apontam que, apesar de tentar passar uma mensagem anti-guerra, o longa acaba glorificando a violência e o sacrifício, soando contraditório e superficial.",
+   "gabarito": [
+    "escrita"
+   ],
+   "revisor": [
+    "nenhum"
+   ]
+  },
+  {
+   "id": "api/snatch#medianas:2",
+   "tema": "Humor",
+   "texto": "O humor britânico agrada a parte do público, mas também é visto como datado ou de difícil compreensão por outros.",
+   "gabarito": [
+    "outro"
+   ],
+   "revisor": [
+    "nenhum"
+   ]
+  },
+  {
+   "id": "api/snatch#positivas:0",
+   "tema": "Elenco e atuações",
+   "texto": "As reviews elogiam o elenco como um dos pontos fortes, destacando atuações carismáticas e memoráveis, com menção especial à performance de Brad Pitt em um papel cômico e difícil de entender.",
+   "gabarito": [
+    "nenhum"
+   ],
+   "revisor": [
+    "outro"
+   ]
+  },
+  {
+   "id": "api/spider-man-into-the-spider-verse#talvez_evite:NEG-E",
+   "tema": null,
+   "texto": "acha irritante uma trilha sonora desagradável, inclusive a música tema",
+   "gabarito": [
+    "outro"
+   ],
+   "revisor": [
+    "nenhum"
+   ]
+  },
+  {
+   "id": "api/the-good-the-bad-and-the-ugly#negativas:4",
+   "tema": "Atuações e personagens pouco cativantes",
+   "texto": "As atuações, incluindo a de Clint Eastwood, são vistas como fracas ou os personagens são considerados antipáticos e difíceis de torcer.",
+   "gabarito": [
+    "escrita"
+   ],
+   "revisor": [
+    "nenhum"
+   ]
+  },
+  {
+   "id": "api/the-good-the-bad-and-the-ugly#talvez_evite:NEG-E",
+   "tema": null,
+   "texto": "se incomoda com atuações fracas e personagens antipáticos, difíceis de torcer",
+   "gabarito": [
+    "escrita"
+   ],
+   "revisor": [
+    "nenhum"
+   ]
+  },
+  {
+   "id": "api/toy-story-3#medianas:1",
+   "tema": "Final emocionante porém divisivo",
+   "texto": "O desfecho é visto como tocante por parte deste grupo, mas outras reviews medianas o consideram forçado ou excessivamente melodramático.",
+   "gabarito": [
+    "outro"
+   ],
+   "revisor": [
+    "nenhum"
+   ]
+  },
+  {
+   "id": "api/toy-story-3#positivas:1",
+   "tema": "Vilão marcante (Lotso)",
+   "texto": "O antagonista é elogiado como um dos melhores da Pixar, com uma história de origem bem construída e uma presença intimidadora.",
+   "gabarito": [
+    "spoiler"
+   ],
+   "revisor": [
+    "nenhum"
+   ]
+  },
+  {
+   "id": "api/toy-story-3#vale_a_pena:POS-A",
+   "tema": null,
+   "texto": "procura um encerramento comovente que fecha a saga com emoção",
+   "gabarito": [
+    "spoiler"
+   ],
+   "revisor": [
+    "nenhum"
+   ]
+  },
+  {
+   "id": "api/toy-story-3#vale_a_pena:POS-B",
+   "tema": null,
+   "texto": "aprecia um antagonista intimidador com origem bem construída",
+   "gabarito": [
+    "spoiler"
+   ],
+   "revisor": [
+    "nenhum"
+   ]
+  },
+  {
+   "id": "api/vertigo#negativas:5",
+   "tema": "superestimado e datado",
+   "texto": "Espectadores consideram o filme supervalorizado pela crítica, com elementos que não envelheceram bem e uma narrativa que não se sustenta para o público atual.",
+   "gabarito": [
+    "nenhum"
+   ],
+   "revisor": [
+    "outro"
+   ]
+  },
+  {
+   "id": "api/vertigo#talvez_evite:NEG-D",
+   "tema": null,
+   "texto": "se incomoda com a representação da obsessão masculina que manipula e molda a mulher",
+   "gabarito": [
+    "spoiler"
+   ],
+   "revisor": [
+    "nenhum"
+   ]
+  }
+ ]
+}

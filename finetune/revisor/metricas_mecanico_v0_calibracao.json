@@ -1,0 +1,38 @@
+{
+ "tipo": "condicao_invertida",
+ "positivos_dono": 5,
+ "marcados": 7,
+ "acertos": 5,
+ "recall": 1.0,
+ "recall_ic95": [
+  0.566,
+  1.0
+ ],
+ "precisao": 0.714,
+ "precisao_ic95": [
+  0.359,
+  0.918
+ ],
+ "passa": true,
+ "erros": [
+  {
+   "id": "lote1/dallas-buyers-club#talvez_evite:NEG-D",
+   "texto": "tolera a química entre os protagonistas, mas não perdoa as falhas do filme",
+   "gabarito": [
+    "nenhum"
+   ],
+   "casou": "tolera"
+  },
+  {
+   "id": "api/the-pursuit-of-happyness#talvez_evite:NEG-B",
+   "texto": "tolera mal uma narrativa vagarosa, com situações que voltam sempre ao mesmo ponto",
+   "gabarito": [
+    "nenhum"
+   ],
+   "casou": "tolera"
+  }
+ ],
+ "versao": "v0",
+ "sha256": "373e746db33e38a5edc139ad70089a5cb657252ea073183410198d9b5ffa0005",
+ "particao": "calibracao"
+}

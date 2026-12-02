@@ -1,0 +1,10 @@
+{
+ "versao": "v2",
+ "mecanico": "v1",
+ "sha256": {
+  "prompt_v2.md": "860f7aa115cb1358051a82f44c0c2c20a547d9905a720156bde2db65c35be1d1",
+  "mecanico_v1.json": "c28d9afaecfac90a93dfd7deed27bda7a75958b76d2fed99593f9a37e4949d9b",
+  "gabarito.jsonl": "1c6fbceef84584b8064ff2495299cda93a9f7ce08e218ee4bf1a2c9be1ab2dbb",
+  "divisao.json": "02e5c9d5a9e17b89f60f4f44e33e4ffac5f07802178eb37424749bfe2233233f"
+ }
+}
