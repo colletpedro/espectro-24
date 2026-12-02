@@ -85,6 +85,12 @@ CACHE_DETALHE_TMDB = RAIZ / "dados" / "cache" / "_tmdb_detalhe"
 _SLUG_RE = re.compile(r"^[a-z0-9][a-z0-9\-_.]*$")
 
 
+class LinhaDescartada(ValueError):
+    """Defeito de exportação de UMA linha que a descarta sem recusar o arquivo (decisão do dono,
+    2026-12-01): `review_id` fora do padrão `/<usuario>/film/<slug>/` (o exportador pôs um nome de
+    exibição com "/") ou texto da review vazio. A linha não entra, o relatório e o meta a contam."""
+
+
 class ImportacaoRecusada(ValueError):
     """O arquivo inteiro é recusado; nada é gravado."""
 
@@ -183,9 +189,12 @@ def validar_meta(meta) -> dict:
 def _data_valida(d) -> str | None:
     """`null` é aceito (a chave TEM de existir): a exportação traz `data: null` nas reviews sem data
     de diário (~2,5% no lote 2026); `ReviewBruta.data` já é opcional, nada na seleção a lê, e o
-    meta registra quantas ficaram sem data (`reviews_sem_data`). Texto que não é AAAA-MM-DD válida
-    continua recusando o arquivo."""
-    if d is None:
+    meta registra quantas ficaram sem data (`reviews_sem_data`).
+
+    A string VAZIA (`""`, exatamente) vale `null` — decisão do dono (2026-12-01): os lotes 5-7
+    trazem `""` onde os anteriores traziam `null` (8 a 35 por arquivo), mesma semântica. Qualquer
+    outro texto que não é AAAA-MM-DD válida (espaços inclusive) continua recusando o arquivo."""
+    if d is None or d == "":
         return None
     if not isinstance(d, str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", d):
         raise ImportacaoRecusada(f"data fora do formato AAAA-MM-DD: {d!r}")
@@ -202,6 +211,8 @@ def validar_review(linha: dict, n_linha: int, slug: str) -> ReviewBruta:
     faltando = [c for c in CAMPOS_REVIEW if c not in linha or (linha[c] is None and c != "data")]
     if faltando:
         raise ImportacaoRecusada(f"linha {n_linha}: sem campo obrigatório: {', '.join(faltando)}")
+    if isinstance(linha["review"], str) and not linha["review"].strip():
+        raise LinhaDescartada("review_vazia")
     for c in ("review_id", "url", "usuario", "review"):
         if not isinstance(linha[c], str) or not linha[c].strip():
             raise ImportacaoRecusada(f"linha {n_linha}: campo {c!r} vazio ou não textual")
@@ -217,7 +228,7 @@ def validar_review(linha: dict, n_linha: int, slug: str) -> ReviewBruta:
     # outro filme é arquivo misturado, não material parcial.
     m = re.fullmatch(r"/([^/]+)/film/([^/]+)/(?:\d+/)?", rid)
     if not m:
-        raise ImportacaoRecusada(f"linha {n_linha}: review_id fora do padrão: {rid!r}")
+        raise LinhaDescartada("review_id_fora_do_padrao")
     if m.group(2) != slug:
         raise ImportacaoRecusada(
             f"linha {n_linha}: review_id de outro filme ({m.group(2)!r} != {slug!r})")
@@ -233,13 +244,20 @@ def validar_review(linha: dict, n_linha: int, slug: str) -> ReviewBruta:
         ordenacao_origem=ORIGEM)
 
 
-def ler_reviews(caminho: Path, slug: str) -> list[ReviewBruta]:
+def ler_reviews(caminho: Path, slug: str,
+                descartes: list[dict] | None = None) -> list[ReviewBruta]:
     """Lê o jsonl INTEIRO. Linha corrompida recusa o arquivo (aqui NÃO se ignora
-    linha ruim em silêncio: o material é pequeno e foi feito à mão)."""
+    linha ruim em silêncio: o material é pequeno e foi feito à mão). A exceção
+    estreita é `LinhaDescartada`: a linha sai e vai para `descartes` (linha e
+    motivo), que o relatório e o meta contam.
+
+    As linhas são separadas SÓ por "\n": `str.splitlines()` também parte em
+    U+2028/U+2029/U+0085, que o JSON permite cru dentro de uma string (o lote 6
+    e o 7 trazem U+2028 no texto de uma review) e partia uma linha válida."""
     brutas: list[ReviewBruta] = []
     texto = Path(caminho).read_text(encoding="utf-8")
     n = 0
-    for i, linha in enumerate(texto.splitlines(), 1):
+    for i, linha in enumerate(texto.split("\n"), 1):
         if not linha.strip():
             continue
         n += 1
@@ -247,8 +265,12 @@ def ler_reviews(caminho: Path, slug: str) -> list[ReviewBruta]:
             obj = json.loads(linha)
         except ValueError as e:
             raise ImportacaoRecusada(f"linha {i}: JSON inválido ({e})")
-        brutas.append(validar_review(obj, i, slug))
-    if not n:
+        try:
+            brutas.append(validar_review(obj, i, slug))
+        except LinhaDescartada as e:
+            if descartes is not None:
+                descartes.append({"linha": i, "motivo": str(e)})
+    if not brutas:
         raise ImportacaoRecusada("reviews.jsonl sem nenhuma review")
     return brutas
 
@@ -256,7 +278,7 @@ def ler_reviews(caminho: Path, slug: str) -> list[ReviewBruta]:
 def usuarios_repetidos(caminho: Path) -> dict[str, list[dict]]:
     """`{usuario: [{review_id, nota, n_chars, spoiler}, ...]}` só dos repetidos."""
     por: dict[str, list[dict]] = {}
-    for linha in Path(caminho).read_text(encoding="utf-8").splitlines():
+    for linha in Path(caminho).read_text(encoding="utf-8").split("\n"):
         if not linha.strip():
             continue
         o = json.loads(linha)
@@ -431,7 +453,8 @@ def importar(arq_meta: Path, arq_reviews: Path, *,
         raise ImportacaoRecusada(f"meta.json inválido: {e}")
     meta = validar_meta(bruto_meta)
     slug = meta["slug"]
-    brutas = ler_reviews(arq_reviews, slug)
+    descartes: list[dict] = []
+    brutas = ler_reviews(arq_reviews, slug, descartes)
 
     ids_no_arquivo: dict[str, ReviewBruta] = {}
     duplicadas_no_arquivo = 0
@@ -473,7 +496,9 @@ def importar(arq_meta: Path, arq_reviews: Path, *,
     agora = agora or _agora()
     arquivos = {"meta": {"nome": arq_meta.name, "sha256": sha256_arquivo(arq_meta)},
                 "reviews": {"nome": arq_reviews.name, "sha256": sha256_arquivo(arq_reviews)}}
-    resumo = {"n_linhas_arquivo": len(brutas),
+    resumo = {"n_linhas_arquivo": len(brutas) + len(descartes),
+              "n_linhas_descartadas": len(descartes),
+              "linhas_descartadas": descartes,
               "n_duplicadas_no_arquivo": duplicadas_no_arquivo,
               "n_ja_existentes_por_id": ja_por_id,
               "n_ja_existentes_por_url": ja_por_url,

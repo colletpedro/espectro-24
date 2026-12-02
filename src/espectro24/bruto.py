@@ -411,6 +411,20 @@ def atualizar_meta(slug: str, atualizacoes: dict,
         json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
+# U+2028, U+2029 e U+0085 são válidos crus dentro de uma string JSON, mas
+# `str.splitlines()` (usado por `carregar`) parte a linha neles e a review some
+# em silêncio. Gravados ESCAPADOS, a linha sobrevive a qualquer leitor e o
+# texto carregado é idêntico. Só muda o byte de linhas que hoje se perderiam.
+_SEPARADORES_DE_LINHA = {"\u2028": "\\u2028", "\u2029": "\\u2029", "\x85": "\\u0085"}
+
+
+def linha_jsonl(obj: dict) -> str:
+    s = json.dumps(obj, ensure_ascii=False)
+    for c, esc in _SEPARADORES_DE_LINHA.items():
+        s = s.replace(c, esc)
+    return s + "\n"
+
+
 def persistir(slug: str, meta: dict, reviews: Iterable[ReviewBruta],
               raiz: str | Path = DADOS_BRUTO_DIR) -> ResultadoPersistencia:
     """Grava o lote, mesclando com o que já existe. Idempotente e incremental.
@@ -452,8 +466,7 @@ def persistir(slug: str, meta: dict, reviews: Iterable[ReviewBruta],
     destino = dir_do_filme(slug, raiz)
     destino.mkdir(parents=True, exist_ok=True)
     caminho_reviews(slug, raiz).write_text(
-        "".join(json.dumps(asdict(por_id[i]), ensure_ascii=False) + "\n"
-                for i in ordem),
+        "".join(linha_jsonl(asdict(por_id[i])) for i in ordem),
         encoding="utf-8")
     caminho_meta(slug, raiz).write_text(
         json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

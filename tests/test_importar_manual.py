@@ -166,7 +166,17 @@ def test_data_null_e_aceita_e_o_meta_conta_as_reviews_sem_data(tmp_path):
     assert meta["importacao_manual"]["reviews_sem_data"] == 2
 
 
-@pytest.mark.parametrize("ruim", ["", "ontem", "2026-13-01", "2026-02-30", "26-11-25", 20261125, False])
+def test_data_string_vazia_vale_null(tmp_path):
+    """Decisão do dono (2026-12-01): os lotes 5-7 trazem `data: ""` onde os anteriores traziam `null`;
+    a string vazia EXATA vale `null` (e conta em `reviews_sem_data`)."""
+    rel = _importar(tmp_path, _meta(), [_rev("ana"), _rev("bia", data=""), _rev("cai", data=None)])
+    assert rel["n_novas"] == 3
+    meta, reviews = carregar("filme-x", raiz=tmp_path / "bruto")
+    assert [r.data for r in reviews] == ["2026-11-25", None, None]
+    assert meta["importacao_manual"]["reviews_sem_data"] == 2
+
+
+@pytest.mark.parametrize("ruim", ["  ", "ontem", "2026-13-01", "2026-02-30", "26-11-25", 20261125, False])
 def test_data_que_nao_e_nem_null_nem_data_valida_continua_recusando(ruim, tmp_path):
     with pytest.raises(IM.ImportacaoRecusada, match="linha 2"):
         _importar(tmp_path, _meta(), [_rev("ana"), _rev("bia", data=ruim)])
@@ -181,9 +191,52 @@ def test_outros_campos_null_continuam_recusando(tmp_path):
             _importar(tmp_path, _meta(), [_rev("ana"), r])
 
 
-def test_texto_vazio_conta_como_campo_ausente(tmp_path):
-    with pytest.raises(IM.ImportacaoRecusada, match="review"):
+def test_review_com_texto_vazio_e_descartada_e_contada(tmp_path):
+    """Decisão do dono (2026-12-01): texto vazio é defeito de UMA linha; ela sai, o resto entra, e o
+    relatório e o meta a registram (antes: recusava o arquivo inteiro)."""
+    rel = _importar(tmp_path, _meta(), [_rev("ana"), _rev("bia", texto="   "), _rev("cai", texto="")])
+    assert rel["n_novas"] == 1 and rel["n_linhas_arquivo"] == 3
+    assert rel["linhas_descartadas"] == [{"linha": 2, "motivo": "review_vazia"},
+                                         {"linha": 3, "motivo": "review_vazia"}]
+    meta, reviews = carregar("filme-x", raiz=tmp_path / "bruto")
+    assert [r.id for r in reviews] == ["/ana/film/filme-x/"]
+    assert meta["importacao_manual"]["n_linhas_descartadas"] == 2
+
+
+def test_arquivo_so_com_reviews_vazias_continua_recusado(tmp_path):
+    with pytest.raises(IM.ImportacaoRecusada, match="sem nenhuma review"):
         _importar(tmp_path, _meta(), [_rev("ana", texto="   ")])
+    assert not (tmp_path / "bruto").exists()
+
+
+def test_review_id_fora_do_padrao_e_descartada_e_contada(tmp_path):
+    """O exportador dos lotes 5-7 pôs nome de exibição com "/" no lugar do usuário
+    (`/Kats /marty/film/...`): a linha sai e é contada; o resto do arquivo entra."""
+    ruim = _rev("ana")
+    ruim.update(review_id="/Kats /marty/film/filme-x/", url="https://letterboxd.com/Kats /marty/film/filme-x/",
+                usuario="Kats /marty")
+    rel = _importar(tmp_path, _meta(), [ruim, _rev("bia")])
+    assert rel["n_novas"] == 1
+    assert rel["linhas_descartadas"] == [{"linha": 1, "motivo": "review_id_fora_do_padrao"}]
+
+
+def test_review_id_de_outro_filme_ou_usuario_continua_recusando_o_arquivo(tmp_path):
+    with pytest.raises(IM.ImportacaoRecusada, match="outro filme"):
+        _importar(tmp_path, _meta(), [_rev("ana"), _rev("bia", slug="outro")])
+    r = _rev("ana")
+    r["review_id"] = "/bia/film/filme-x/"
+    with pytest.raises(IM.ImportacaoRecusada, match="outro usuário"):
+        _importar(tmp_path, _meta(), [r])
+
+
+def test_separador_unicode_dentro_do_texto_nao_parte_a_linha(tmp_path):
+    """U+2028/U+2029/U+0085 crus são válidos dentro de uma string JSON; `splitlines()` partia a linha
+    (the-shining e elite-squad, lotes 6 e 7). Só "\n" separa linhas."""
+    texto = "primeira parte\u2028segunda\u2029terceira\x85quarta"
+    rel = _importar(tmp_path, _meta(), [_rev("ana", texto=texto), _rev("bia")])
+    assert rel["n_novas"] == 2 and rel["n_linhas_descartadas"] == 0
+    _, reviews = carregar("filme-x", raiz=tmp_path / "bruto")
+    assert reviews[0].texto == texto
 
 
 def test_review_de_outro_filme_recusa_o_arquivo(tmp_path):

@@ -252,3 +252,19 @@ def test_autor_hash_e_estavel_e_nao_contem_o_handle():
 def test_autor_hash_de_ausente_e_vazio():
     assert autor_hash(None) == ""
     assert autor_hash("") == ""
+
+
+def test_separadores_unicode_sao_gravados_escapados_e_a_review_sobrevive(tmp_path):
+    """`carregar` usa `splitlines()`, que parte em U+2028/U+2029/U+0085 crus (válidos em JSON) e
+    descartava a review em silêncio. `persistir` os grava escapados: o texto volta idêntico."""
+    from espectro24.bruto import ReviewBruta, carregar, persistir
+    texto = "antes meio depois\x85fim"
+    r = ReviewBruta(id="/ana/film/x/", nivel=4.0, texto=texto, n_chars=len(texto), spoiler_flag=False,
+                    pagina_origem=1, url="https://letterboxd.com/ana/film/x/", autor_hash="h",
+                    truncada=False, texto_completo=True, data=None)
+    persistir("x", {"slug": "x"}, [r], raiz=tmp_path)
+    cru = (tmp_path / "x" / "reviews.jsonl").read_text(encoding="utf-8")
+    assert " " not in cru and " " not in cru and "\x85" not in cru
+    assert len(cru.splitlines()) == 1
+    _, rs = carregar("x", raiz=tmp_path)
+    assert [x.texto for x in rs] == [texto]
