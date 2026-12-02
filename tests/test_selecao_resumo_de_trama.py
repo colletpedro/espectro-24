@@ -135,13 +135,19 @@ def test_clebcinestats_era_selecionada_e_agora_e_excluida_por_resumo_de_trama():
 
 def test_os_resumos_conhecidos_do_corpus_abrem_com_h3_e_nenhum_ensaio_cai():
     """Trava a medição: a regra tira exatamente os resumos conhecidos (11 em 193 brutos em 2026-11-26;
-    12 em 2026-11-29, com o do `platoon` do lote 2026: o mesmo autor e o mesmo formato, 19.898 caracteres)."""
+    12 em 2026-11-29, com o do `platoon` do lote 2026: o mesmo autor e o mesmo formato, 19.898 caracteres;
+    11 em 2026-12-01: os lotes 5-7 substituem 5 brutos parciais da coleta automatizada, que tinham 5 resumos
+    (back-to-the-future, spirited-away, os dois Senhor dos Anéis e the-matrix; arquivados em
+    `dados/bruto/_arquivados/`), e a exportação manual traz 4: jurassic-park, return-of-the-king, the-matrix e
+    toy-story)."""
     achados = []
     for d in sorted(BRUTO.iterdir()):
         if (d / "reviews.jsonl").exists():
             _, rs = carregar(d.name, raiz=BRUTO)
             achados += [(d.name, r.n_chars) for r in rs if S.e_resumo_de_trama(r.texto)]
-    assert len(achados) == 12
+    assert len(achados) == 11
     assert all(n >= 13000 for _, n in achados)
     assert {s for s, _ in achados} >= {"boogie-nights", "casablanca", "its-a-wonderful-life",
-                                       "modern-times", "seven-samurai", "rear-window", "platoon"}
+                                       "modern-times", "seven-samurai", "rear-window", "platoon",
+                                       "jurassic-park", "the-lord-of-the-rings-the-return-of-the-king",
+                                       "the-matrix", "toy-story"}

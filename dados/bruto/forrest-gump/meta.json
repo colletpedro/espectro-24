@@ -1,63 +1,72 @@
 {
   "slug": "forrest-gump",
-  "coletado_em": "2026-11-12T13:32:44.298727+00:00",
+  "coletado_em": "2026-12-01",
+  "versao_coletor": "importacao_manual",
+  "ordenacao_usada": "importacao_manual",
+  "histograma_bruto": {
+    "0.5": 10341,
+    "1.0": 24477,
+    "1.5": 13751,
+    "2.0": 77181,
+    "2.5": 68888,
+    "3.0": 400624,
+    "3.5": 404466,
+    "4.0": 1291002,
+    "4.5": 623012,
+    "5.0": 1576998
+  },
+  "total_notas": 4490740,
+  "contagem_bruta_por_nivel": {
+    "0.5": 36,
+    "1.0": 36,
+    "1.5": 36,
+    "2.0": 36,
+    "2.5": 108,
+    "3.0": 108,
+    "3.5": 36,
+    "4.0": 36,
+    "4.5": 36,
+    "5.0": 36
+  },
+  "ano_lancamento": 1994,
+  "ano_fonte": "importacao_manual",
   "identidade_letterboxd": {
     "slug": "forrest-gump",
     "titulo": "Forrest Gump",
     "ano": 1994,
     "tmdb_id_letterboxd": 13,
-    "fonte": "pagina_letterboxd"
+    "fonte": "importacao_manual"
   },
-  "ano_lancamento": 1994,
-  "ordenacao_usada": "by/added",
-  "piloto": false,
-  "coleta_completa": false,
-  "estado_coleta": "parcial_com_lacunas",
-  "histograma_bruto": {},
-  "orcamento_paginas_por_nivel": {
-    "0.5": 1,
-    "1.0": 1,
-    "1.5": 1,
-    "2.0": 1,
-    "2.5": 2,
-    "3.0": 2,
-    "3.5": 1,
-    "4.0": 1,
-    "4.5": 1,
-    "5.0": 1
+  "importacao_manual": {
+    "origem": "importacao_manual",
+    "importado_em": "2026-12-02T02:20:31+00:00",
+    "arquivos": {
+      "meta": {
+        "nome": "forrest-gump-meta.json",
+        "sha256": "c6716acd63b1dd365470f2419532c44d668a2f5b37c109be8dd0cf57ac1e6338"
+      },
+      "reviews": {
+        "nome": "forrest-gump.jsonl",
+        "sha256": "2dfa5bd04f224ae9127b44e02816a58ba2e096f00dadad0c0c363728089c192b"
+      }
+    },
+    "n_linhas_arquivo": 504,
+    "n_linhas_descartadas": 0,
+    "linhas_descartadas": [],
+    "n_duplicadas_no_arquivo": 0,
+    "n_ja_existentes_por_id": 0,
+    "n_ja_existentes_por_url": 0,
+    "n_novas": 504,
+    "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+    "reviews_sem_data": 35,
+    "janela_temporal": "nao_calculada (depende de data)",
+    "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+    "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+    "texto": "integral declarado pelo exportador (truncada=false)",
+    "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+    "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
   },
-  "niveis_concluidos": [
-    0.5,
-    1.0,
-    1.5,
-    2.0,
-    2.5,
-    3.0,
-    3.5,
-    4.0,
-    4.5
-  ],
-  "paginas_gastas_por_nivel": {
-    "0.5": 1,
-    "1.0": 1,
-    "1.5": 1,
-    "2.0": 1,
-    "2.5": 2,
-    "3.0": 2,
-    "3.5": 1,
-    "4.0": 1,
-    "4.5": 1
-  },
-  "extensao_por_bucket": null,
-  "nivel_ausente_por_falha": true,
-  "transporte": "direto_lento",
-  "amostra_pos_coleta": {
-    "negativas": 40,
-    "medianas": 40,
-    "positivas": 6
-  },
-  "histograma_pendente": true,
-  "erros_firecrawl": 3,
-  "falha_transporte": "FetchError_extensao",
-  "reconferencia_identidade_ok": true
+  "paises_tmdb": [
+    "US"
+  ]
 }

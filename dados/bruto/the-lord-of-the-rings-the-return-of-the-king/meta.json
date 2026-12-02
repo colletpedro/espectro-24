@@ -1,102 +1,78 @@
 {
   "slug": "the-lord-of-the-rings-the-return-of-the-king",
-  "coletado_em": "2026-11-11T21:29:37.869167+00:00",
+  "coletado_em": "2026-12-01",
+  "versao_coletor": "importacao_manual",
+  "ordenacao_usada": "importacao_manual",
+  "histograma_bruto": {
+    "0.5": 3249,
+    "1.0": 8365,
+    "1.5": 3147,
+    "2.0": 22868,
+    "2.5": 18163,
+    "3.0": 121344,
+    "3.5": 122170,
+    "4.0": 481241,
+    "4.5": 393287,
+    "5.0": 1434351
+  },
+  "total_notas": 2608185,
+  "contagem_bruta_por_nivel": {
+    "0.5": 36,
+    "1.0": 36,
+    "1.5": 35,
+    "2.0": 36,
+    "2.5": 108,
+    "3.0": 108,
+    "3.5": 36,
+    "4.0": 36,
+    "4.5": 36,
+    "5.0": 36
+  },
+  "ano_lancamento": 2003,
+  "ano_fonte": "importacao_manual",
   "identidade_letterboxd": {
     "slug": "the-lord-of-the-rings-the-return-of-the-king",
     "titulo": "The Lord of the Rings: The Return of the King",
     "ano": 2003,
     "tmdb_id_letterboxd": 122,
-    "fonte": "pagina_letterboxd"
+    "fonte": "importacao_manual"
   },
-  "ano_lancamento": 2003,
-  "ordenacao_usada": "by/added",
-  "piloto": false,
-  "coleta_completa": false,
-  "estado_coleta": "parcial_com_lacunas",
-  "histograma_bruto": {},
-  "orcamento_paginas_por_nivel": {
-    "0.5": 1,
-    "1.0": 1,
-    "1.5": 1,
-    "2.0": 1,
-    "2.5": 2,
-    "3.0": 2,
-    "3.5": 1,
-    "4.0": 1,
-    "4.5": 1,
-    "5.0": 1
-  },
-  "niveis_concluidos": [
-    0.5,
-    1.0,
-    1.5,
-    2.0,
-    2.5,
-    3.0,
-    3.5,
-    4.0,
-    4.5
-  ],
-  "paginas_gastas_por_nivel": {
-    "0.5": 1,
-    "1.0": 1,
-    "1.5": 1,
-    "2.0": 1,
-    "2.5": 2,
-    "3.0": 2,
-    "3.5": 1,
-    "4.0": 1,
-    "4.5": 1
-  },
-  "transporte": "firecrawl",
-  "amostra_pos_coleta": {
-    "negativas": 40,
-    "medianas": 40,
-    "positivas": 35
-  },
-  "histograma_pendente": true,
-  "erros_firecrawl": 1,
-  "falha_transporte": "FetchError",
-  "extensao_por_bucket": {
-    "negativas": {
-      "paginas_base": 4,
-      "paginas_extensao": 11,
-      "extras_por_nivel": {
-        "0.5": 2,
-        "1.0": 5,
-        "1.5": 1,
-        "2.0": 3
+  "importacao_manual": {
+    "origem": "importacao_manual",
+    "importado_em": "2026-12-02T02:21:30+00:00",
+    "arquivos": {
+      "meta": {
+        "nome": "the-lord-of-the-rings-the-return-of-the-king-meta.json",
+        "sha256": "c431dff1bbcb4e53bf7cd2b1c08740b2c35aa55d1f22704fa121abf6a2a2ecc1"
       },
-      "motivo_parada": "meta_atingida",
-      "n_validas_pos_base": 16,
-      "n_validas_pos_extensao": 42,
-      "meta": 40
+      "reviews": {
+        "nome": "the-lord-of-the-rings-the-return-of-the-king.jsonl",
+        "sha256": "7dcc00c5f5ee883c788356ac99bf77e3d84df57f4a72b715d49ee4ddfe31011a"
+      }
     },
-    "medianas": {
-      "paginas_base": 4,
-      "paginas_extensao": 7,
-      "extras_por_nivel": {
-        "2.5": 4,
-        "3.0": 3
-      },
-      "motivo_parada": "meta_atingida",
-      "n_validas_pos_base": 12,
-      "n_validas_pos_extensao": 40,
-      "meta": 40
-    },
-    "positivas": {
-      "paginas_base": 3,
-      "paginas_extensao": 7,
-      "extras_por_nivel": {
-        "3.5": 3,
-        "4.0": 2,
-        "4.5": 2
-      },
-      "motivo_parada": "material_esgotado",
-      "n_validas_pos_base": 10,
-      "n_validas_pos_extensao": 35,
-      "meta": 40
-    }
+    "n_linhas_arquivo": 504,
+    "n_linhas_descartadas": 1,
+    "linhas_descartadas": [
+      {
+        "linha": 97,
+        "motivo": "review_id_fora_do_padrao"
+      }
+    ],
+    "n_duplicadas_no_arquivo": 0,
+    "n_ja_existentes_por_id": 0,
+    "n_ja_existentes_por_url": 0,
+    "n_novas": 503,
+    "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+    "reviews_sem_data": 20,
+    "janela_temporal": "nao_calculada (depende de data)",
+    "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+    "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+    "texto": "integral declarado pelo exportador (truncada=false)",
+    "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+    "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
   },
-  "nivel_ausente_por_falha": true
+  "paises_tmdb": [
+    "NZ",
+    "US"
+  ]
 }

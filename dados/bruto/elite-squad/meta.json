@@ -1,0 +1,77 @@
+{
+  "slug": "elite-squad",
+  "coletado_em": "2026-12-01",
+  "versao_coletor": "importacao_manual",
+  "ordenacao_usada": "importacao_manual",
+  "histograma_bruto": {
+    "0.5": 419,
+    "1.0": 752,
+    "1.5": 618,
+    "2.0": 2514,
+    "2.5": 3371,
+    "3.0": 14252,
+    "3.5": 23637,
+    "4.0": 68552,
+    "4.5": 36751,
+    "5.0": 75727
+  },
+  "total_notas": 226593,
+  "contagem_bruta_por_nivel": {
+    "0.5": 36,
+    "1.0": 35,
+    "1.5": 36,
+    "2.0": 36,
+    "2.5": 108,
+    "3.0": 108,
+    "3.5": 36,
+    "4.0": 36,
+    "4.5": 36,
+    "5.0": 36
+  },
+  "ano_lancamento": 2007,
+  "ano_fonte": "importacao_manual",
+  "identidade_letterboxd": {
+    "slug": "elite-squad",
+    "titulo": "Elite Squad",
+    "ano": 2007,
+    "tmdb_id_letterboxd": 7347,
+    "fonte": "importacao_manual"
+  },
+  "importacao_manual": {
+    "origem": "importacao_manual",
+    "importado_em": "2026-12-02T02:24:19+00:00",
+    "arquivos": {
+      "meta": {
+        "nome": "elite-squad-meta.json",
+        "sha256": "392b71360c3443a0d0a4d8a7a15177a69105954d8e51ffceb7325f8e011f6aa7"
+      },
+      "reviews": {
+        "nome": "elite-squad.jsonl",
+        "sha256": "9e53c60d7d24bac4dafc159d5dc493b945c74bc7a129a063f9527d5da353f99e"
+      }
+    },
+    "n_linhas_arquivo": 504,
+    "n_linhas_descartadas": 1,
+    "linhas_descartadas": [
+      {
+        "linha": 59,
+        "motivo": "review_vazia"
+      }
+    ],
+    "n_duplicadas_no_arquivo": 0,
+    "n_ja_existentes_por_id": 0,
+    "n_ja_existentes_por_url": 0,
+    "n_novas": 503,
+    "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+    "reviews_sem_data": 8,
+    "janela_temporal": "nao_calculada (depende de data)",
+    "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+    "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+    "texto": "integral declarado pelo exportador (truncada=false)",
+    "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+    "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+  },
+  "paises_tmdb": [
+    "BR"
+  ]
+}

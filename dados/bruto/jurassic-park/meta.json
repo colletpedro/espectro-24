@@ -1,0 +1,72 @@
+{
+  "slug": "jurassic-park",
+  "coletado_em": "2026-12-01",
+  "versao_coletor": "importacao_manual",
+  "ordenacao_usada": "importacao_manual",
+  "histograma_bruto": {
+    "0.5": 2425,
+    "1.0": 8331,
+    "1.5": 5298,
+    "2.0": 42369,
+    "2.5": 42223,
+    "3.0": 284211,
+    "3.5": 298656,
+    "4.0": 805522,
+    "4.5": 327106,
+    "5.0": 739377
+  },
+  "total_notas": 2555518,
+  "contagem_bruta_por_nivel": {
+    "0.5": 36,
+    "1.0": 36,
+    "1.5": 36,
+    "2.0": 36,
+    "2.5": 108,
+    "3.0": 108,
+    "3.5": 36,
+    "4.0": 36,
+    "4.5": 36,
+    "5.0": 36
+  },
+  "ano_lancamento": 1993,
+  "ano_fonte": "importacao_manual",
+  "identidade_letterboxd": {
+    "slug": "jurassic-park",
+    "titulo": "Jurassic Park",
+    "ano": 1993,
+    "tmdb_id_letterboxd": 329,
+    "fonte": "importacao_manual"
+  },
+  "importacao_manual": {
+    "origem": "importacao_manual",
+    "importado_em": "2026-12-02T02:22:39+00:00",
+    "arquivos": {
+      "meta": {
+        "nome": "jurassic-park-meta.json",
+        "sha256": "fb0e435758b355e6fd13ec5110b946d04fd8669d52dbf14cc5e2a4153efcb39a"
+      },
+      "reviews": {
+        "nome": "jurassic-park.jsonl",
+        "sha256": "26603ace2f0b84af1a31826ca556a7ea7b0cd42109b1964190df14f778fcd608"
+      }
+    },
+    "n_linhas_arquivo": 504,
+    "n_linhas_descartadas": 0,
+    "linhas_descartadas": [],
+    "n_duplicadas_no_arquivo": 0,
+    "n_ja_existentes_por_id": 0,
+    "n_ja_existentes_por_url": 0,
+    "n_novas": 504,
+    "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+    "reviews_sem_data": 31,
+    "janela_temporal": "nao_calculada (depende de data)",
+    "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+    "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+    "texto": "integral declarado pelo exportador (truncada=false)",
+    "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+    "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+  },
+  "paises_tmdb": [
+    "US"
+  ]
+}
