@@ -1,0 +1,83 @@
+{
+ "trechos": 832,
+ "unidades": 33,
+ "filmes": 30,
+ "calibracao": {
+  "trechos": 579,
+  "filmes": 21,
+  "sem_defeito": 524,
+  "com_defeito": 55,
+  "spoiler": {
+   "bullet": 14,
+   "condicao": 9
+  },
+  "condicao_invertida": {
+   "bullet": 0,
+   "condicao": 5
+  },
+  "escrita": {
+   "bullet": 14,
+   "condicao": 5
+  },
+  "outro": {
+   "bullet": 5,
+   "condicao": 5
+  }
+ },
+ "validacao": {
+  "trechos": 253,
+  "filmes": 9,
+  "sem_defeito": 237,
+  "com_defeito": 16,
+  "spoiler": {
+   "bullet": 6,
+   "condicao": 0
+  },
+  "condicao_invertida": {
+   "bullet": 0,
+   "condicao": 2
+  },
+  "escrita": {
+   "bullet": 3,
+   "condicao": 0
+  },
+  "outro": {
+   "bullet": 3,
+   "condicao": 2
+  }
+ },
+ "total": {
+  "trechos": 832,
+  "filmes": 30,
+  "sem_defeito": 761,
+  "com_defeito": 71,
+  "spoiler": {
+   "bullet": 20,
+   "condicao": 9
+  },
+  "condicao_invertida": {
+   "bullet": 0,
+   "condicao": 7
+  },
+  "escrita": {
+   "bullet": 17,
+   "condicao": 5
+  },
+  "outro": {
+   "bullet": 8,
+   "condicao": 7
+  }
+ },
+ "sem_trecho": [
+  {
+   "unidade": "api/transformers",
+   "justificativa": "elogio aos efeitos visuais ficou fora das condições positivas (ausência, não trecho)"
+  }
+ ],
+ "pode_regua_nova": [
+  "api/harry-potter-and-the-deathly-hallows-part-1#positivas:3",
+  "api/harry-potter-and-the-deathly-hallows-part-1#medianas:5",
+  "api/vertigo#positivas:1",
+  "api/vertigo#vale_a_pena:POS-C"
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "seed": 20261201,
+ "fracao": 0.3,
+ "validacao": [
+  "1917",
+  "blackkklansman",
+  "how-to-train-your-dragon",
+  "kill-bill-vol-2",
+  "men-in-black",
+  "poor-things-2023",
+  "project-x-2012",
+  "scarface-1983",
+  "the-dark-knight"
+ ],
+ "calibracao": [
+  "a-fistful-of-dollars",
+  "aladdin-2019",
+  "conclave",
+  "dallas-buyers-club",
+  "detachment",
+  "for-a-few-dollars-more",
+  "ford-v-ferrari",
+  "green-book",
+  "harry-potter-and-the-deathly-hallows-part-1",
+  "moneyball",
+  "punch-drunk-love",
+  "rango",
+  "saving-private-ryan",
+  "snatch",
+  "spider-man-into-the-spider-verse",
+  "the-big-lebowski",
+  "the-good-the-bad-and-the-ugly",
+  "the-pursuit-of-happyness",
+  "toy-story-3",
+  "transformers",
+  "vertigo"
+ ]
+}
