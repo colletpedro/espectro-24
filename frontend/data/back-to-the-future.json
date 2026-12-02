@@ -1,0 +1,1341 @@
+{
+  "slug": "back-to-the-future",
+  "data_coleta": "2026-12-01",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 3076987,
+  "reviews_url": "https://letterboxd.com/film/back-to-the-future/reviews/",
+  "ficha": {
+    "titulo": "De Volta para o Futuro",
+    "sinopse_oficial": "Marty McFly, um típico adolescente americano dos anos 80, acidentalmente é enviado de volta ao ano de 1955 em um carro modificado para ser uma máquino do tempo, inventada por um cientista louco. Durante sua fantástica e maluca viagem no tempo, McFly tem que fazer com que seus futuros pais se encontrem e se apaixonem, para que assim ele possa ir de volta para o futuro.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Aventura",
+      "Comédia",
+      "Ficção científica"
+    ],
+    "duracao_min": 115,
+    "diretor": "Robert Zemeckis",
+    "diretor_transliterado": false,
+    "ano": 1985,
+    "data_estreia": "1985-07-03",
+    "fonte": "tmdb",
+    "tmdb_id": 105,
+    "tmdb_fetched_at": "2026-12-02T02:22:38+00:00",
+    "poster_path": "/i996T0lI1fGtFEowiH3V6eZthL0.jpg",
+    "poster_largura": 1000,
+    "poster_altura": 1500,
+    "backdrop_paths": [
+      "/5bzPWQ2dFUl2aZKkp7ILJVVkRed.jpg",
+      "/2H2YYbn8wDzYXtak83Md6PAwMdp.jpg",
+      "/pZCLGHynFPOv8dve6u9waxknLth.jpg",
+      "/qskzmLTbarKnXDbo2HRj4NJ3vcW.jpg",
+      "/hxSB02ksqnkXY4hPGAXqgO2fL01.jpg",
+      "/yz8QL8WFD8yj0LA5zIlNOgcHvZK.jpg",
+      "/cSjoKG6CNQUPArytccI0FmZ6I63.jpg",
+      "/QCqjm2JMaN6qptzMjmPuWXsMFA.jpg",
+      "/mqNU1BytVJnrmMyxalqs9F0vgBf.jpg",
+      "/mh2f2iwNgoGwDzjmjspszW6oesU.jpg"
+    ],
+    "backdrop_path": "/5bzPWQ2dFUl2aZKkp7ILJVVkRed.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160,
+    "poster_sem_texto_path": "/2aFbFXuzqaBOwiG33S3bqZIn5mn.jpg",
+    "poster_sem_texto_largura": 2000,
+    "poster_sem_texto_altura": 3000,
+    "galeria_stills": [
+      {
+        "still_path": "/5bzPWQ2dFUl2aZKkp7ILJVVkRed.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/2H2YYbn8wDzYXtak83Md6PAwMdp.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/9TspQ3nOC5WVWBvztOSmhIPkM0I.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/mqNU1BytVJnrmMyxalqs9F0vgBf.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/xLHJJzXiE7TqUqHmIia4uvFI3Lg.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/877f7BJivcS7Gz13WnHxMI1sSD7.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/lqfVLFVXcHE2dovbHtRts7IjXdQ.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/hpFGu9sTzNDBVwW8pX73ez55UB6.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/3rEIxeD5SFPQ01crteorUTC9wl4.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/9rok8bzQm3pmg3pNeZltpchKshG.jpg",
+        "still_largura": 1847,
+        "still_altura": 1040
+      },
+      {
+        "still_path": "/jQxgdBeywDRV5xz7iwsgNWntHq0.jpg",
+        "still_largura": 1424,
+        "still_altura": 800
+      },
+      {
+        "still_path": "/uBpgDbSqBPBiYElbpsEcPkgvuBP.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      }
+    ],
+    "ano_fonte": null,
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "back-to-the-future",
+      "titulo_letterboxd": "Back to the Future",
+      "ano_letterboxd": 1985,
+      "tmdb_id_letterboxd": 105,
+      "tmdb_id_escolhido": 105,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "original_title",
+      "titulo_tmdb_correspondente": "Back to the Future",
+      "ano_tmdb": 1985,
+      "ano_divergente": false
+    },
+    "paises": [
+      "US"
+    ],
+    "logo": null,
+    "titulo_difere_do_logo": false
+  },
+  "distribuicao": {
+    "n_notas_total": 3076987,
+    "por_nivel": {
+      "0.5": 2172,
+      "1.0": 7302,
+      "1.5": 4480,
+      "2.0": 37456,
+      "2.5": 39561,
+      "3.0": 290629,
+      "3.5": 323003,
+      "4.0": 944094,
+      "4.5": 414418,
+      "5.0": 1013872
+    },
+    "por_bucket": {
+      "negativas": 2,
+      "medianas": 11,
+      "positivas": 88
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "back-to-the-future",
+    "coletado_em": "2026-12-01",
+    "versao_coletor": "importacao_manual",
+    "ordenacao_usada": "importacao_manual",
+    "histograma_bruto": {
+      "0.5": 2172,
+      "1.0": 7302,
+      "1.5": 4480,
+      "2.0": 37456,
+      "2.5": 39561,
+      "3.0": 290629,
+      "3.5": 323003,
+      "4.0": 944094,
+      "4.5": 414418,
+      "5.0": 1013872
+    },
+    "total_notas": 3076987,
+    "contagem_bruta_por_nivel": {
+      "0.5": 36,
+      "1.0": 36,
+      "1.5": 36,
+      "2.0": 36,
+      "2.5": 108,
+      "3.0": 108,
+      "3.5": 36,
+      "4.0": 36,
+      "4.5": 36,
+      "5.0": 35
+    },
+    "ano_lancamento": 1985,
+    "ano_fonte": "importacao_manual",
+    "identidade_letterboxd": {
+      "slug": "back-to-the-future",
+      "titulo": "Back to the Future",
+      "ano": 1985,
+      "tmdb_id_letterboxd": 105,
+      "fonte": "importacao_manual"
+    },
+    "importacao_manual": {
+      "origem": "importacao_manual",
+      "importado_em": "2026-12-02T02:22:39+00:00",
+      "arquivos": {
+        "meta": {
+          "nome": "back-to-the-future-meta.json",
+          "sha256": "fa7791f519c88c2b725490e69f0f871d1fa76a5fb572cd4fe2593f4dff29a646"
+        },
+        "reviews": {
+          "nome": "back-to-the-future.jsonl",
+          "sha256": "eeced60c424ba0410c4d1b70ebfa82c3feebf0bb66a0e408a77cffe4aa143105"
+        }
+      },
+      "n_linhas_arquivo": 504,
+      "n_linhas_descartadas": 1,
+      "linhas_descartadas": [
+        {
+          "linha": 470,
+          "motivo": "review_id_fora_do_padrao"
+        }
+      ],
+      "n_duplicadas_no_arquivo": 0,
+      "n_ja_existentes_por_id": 0,
+      "n_ja_existentes_por_url": 0,
+      "n_novas": 503,
+      "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+      "reviews_sem_data": 13,
+      "janela_temporal": "nao_calculada (depende de data)",
+      "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+      "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+      "texto": "integral declarado pelo exportador (truncada=false)",
+      "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+      "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+    },
+    "paises_tmdb": [
+      "US"
+    ]
+  },
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 15,
+      "composicao_alvo": {
+        "0.5": 2,
+        "1.0": 6,
+        "1.5": 3,
+        "2.0": 29
+      },
+      "composicao_atingida": {
+        "0.5": 2,
+        "1.0": 5,
+        "1.5": 4,
+        "2.0": 4
+      },
+      "cascata_por_degrau": {
+        "150": 15
+      },
+      "deficit_redistribuido": 1,
+      "distribuicao_pagina_origem": {
+        "n": 15,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 15,
+        "min": "2018-11-12",
+        "max": "2026-11-30",
+        "p5": "2026-07-04",
+        "p50": "2026-10-01",
+        "p95": "2026-11-28"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 2,
+          "n_alvo": 2,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 3,
+          "n_descartadas_curtas": 31,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 3,
+            "abaixo_min_chars": 31,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 5,
+          "n_alvo": 6,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 29,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 29,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 4,
+          "n_alvo": 3,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 32,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 32,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 4,
+          "n_alvo": 29,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 30,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 30,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "roteiro e lógica de viagem no tempo",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 15,
+          "exemplo_parafraseado": "O enredo é confuso e as regras da viagem no tempo são difíceis de acompanhar, dependendo de soluções convenientes em vez de ciência coerente.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "desconforto moral e ético",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 15,
+          "exemplo_parafraseado": "A trama envolve situações eticamente questionáveis, como interferência no passado dos pais, romance inadequado e comportamentos moralmente problemáticos tratados de forma leviana.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "crítica ideológica e política",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 15,
+          "exemplo_parafraseado": "O filme é acusado de promover ideologia de direita, jingoísmo americano, propaganda antilíbia e uma visão de mundo baseada em ressentimento e nostalgia.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "nostalgia e superestimação",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 15,
+          "exemplo_parafraseado": "Espectadores consideram o filme superestimado e atribuem sua popularidade à nostalgia, sem que ele se sustente para novos espectadores.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitos consideram o filme superestimado e atribuem sua popularidade à nostalgia, sem que ele se sustente para novos espectadores."
+        },
+        {
+          "tema": "tom e humor inadequados",
+          "mencoes_aproximadas": 3,
+          "n_reviews_analisadas": 15,
+          "exemplo_parafraseado": "O humor é visto como embaraçoso e a abordagem de temas sérios é considerada inadequada, tornando o filme desconfortável em vez de divertido.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "ritmo e execução técnica",
+          "mencoes_aproximadas": 3,
+          "n_reviews_analisadas": 15,
+          "exemplo_parafraseado": "A direção é criticada por falhas na execução de ideias, com ritmo irregular e inserções desnecessárias que prejudicam a fluidez.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews negativas destacam problemas de lógica no roteiro, desconforto com questões morais e críticas à ideologia e ao humor do filme. Este grupo também aponta que a obra é superestimada e depende de nostalgia para ser apreciada.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 2
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 24,
+      "composicao_alvo": {
+        "2.5": 5,
+        "3.0": 35
+      },
+      "composicao_atingida": {
+        "2.5": 12,
+        "3.0": 12
+      },
+      "cascata_por_degrau": {
+        "150": 24
+      },
+      "deficit_redistribuido": 7,
+      "distribuicao_pagina_origem": {
+        "n": 24,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 24,
+        "min": "2026-10-07",
+        "max": "2026-11-29",
+        "p5": "2026-10-18",
+        "p50": "2026-11-20",
+        "p95": "2026-11-28"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 12,
+          "n_alvo": 5,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 4,
+          "n_descartadas_curtas": 92,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 4,
+            "abaixo_min_chars": 92,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 12,
+          "n_alvo": 35,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 94,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 94,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Premissa desconfortável envolvendo a mãe",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 24,
+          "exemplo_parafraseado": "Reviews medianas destacam incômodo com a premissa de o protagonista despertar interesse romântico na própria mãe durante a viagem no tempo, considerando essa escolha de roteiro desnecessária ou bizarra.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias reviews medianas destacam incômodo com a premissa de o protagonista despertar interesse romântico na própria mãe durante a viagem no tempo, considerando essa escolha de roteiro desnecessária ou bizarra."
+        },
+        {
+          "tema": "Ritmo lento e arrastado",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 24,
+          "exemplo_parafraseado": "Este grupo aponta que a primeira metade ou o terço inicial do filme é lento e difícil de acompanhar, melhorando apenas na parte final.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Clássico superestimado",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 24,
+          "exemplo_parafraseado": "Reviews medianas questionam o status de clássico do filme, afirmando que ele não corresponde ao hype e que seu conceito de viagem no tempo é básico.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews medianas questionam o status de clássico do filme, afirmando que ele não corresponde ao hype e que seu conceito de viagem no tempo é básico."
+        },
+        {
+          "tema": "Nostalgia e charme oitentista",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 24,
+          "exemplo_parafraseado": "Espectadores do grupo reconhecem o valor nostálgico e a estética dos anos 80, descrevendo o filme como divertido e reconfortante, mesmo sem envolvimento profundo.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Parte do grupo reconhece o valor nostálgico e a estética dos anos 80, descrevendo o filme como divertido e reconfortante, mesmo sem envolvimento profundo."
+        },
+        {
+          "tema": "Atuações e personagens carismáticos",
+          "mencoes_aproximadas": 3,
+          "n_reviews_analisadas": 24,
+          "exemplo_parafraseado": "As reviews medianas elogiam o carisma de Michael J. Fox e a atuação de Christopher Lloyd, além de destacarem a diversão proporcionada por Thomas F. Wilson como Biff.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Efeitos práticos e fotografia eficazes",
+          "mencoes_aproximadas": 2,
+          "n_reviews_analisadas": 24,
+          "exemplo_parafraseado": "Reviews medianas mencionam que os efeitos especiais práticos e a fotografia continuam visualmente impressionantes para a época.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews medianas mencionam que os efeitos especiais práticos e a fotografia continuam visualmente impressionantes para a época."
+        }
+      ],
+      "observacao_geral": "As reviews medianas deste grupo destacam incômodo com a premissa envolvendo a mãe do protagonista e criticam o ritmo lento, enquanto reconhecem o carisma dos atores e o charme nostálgico dos anos 80. Este conjunto específico vê o filme como um clássico superestimado, com entretenimento moderado mas sem grande envolvimento emocional.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 11
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 36,
+      "composicao_alvo": {
+        "3.5": 5,
+        "4.0": 14,
+        "4.5": 6,
+        "5.0": 15
+      },
+      "composicao_atingida": {
+        "3.5": 7,
+        "4.0": 10,
+        "4.5": 10,
+        "5.0": 9
+      },
+      "cascata_por_degrau": {
+        "150": 36
+      },
+      "deficit_redistribuido": 6,
+      "distribuicao_pagina_origem": {
+        "n": 36,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 35,
+        "min": "2022-05-28",
+        "max": "2026-12-01",
+        "p5": "2026-11-28",
+        "p50": "2026-11-30",
+        "p95": "2026-12-01"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 7,
+          "n_alvo": 5,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 28,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 28,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 10,
+          "n_alvo": 14,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 26,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 26,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 10,
+          "n_alvo": 6,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 26,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 26,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 9,
+          "n_alvo": 15,
+          "n_brutas": 35,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 26,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 26,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Nostalgia e charme atemporal",
+          "mencoes_aproximadas": 18,
+          "n_reviews_analisadas": 36,
+          "exemplo_parafraseado": "Reviews destacam que o filme marcou a infância ou juventude e que, mesmo décadas depois, continua encantando e sendo um clássico querido.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitas reviews destacam que o filme marcou a infância ou juventude e que, mesmo décadas depois, continua encantando e sendo um clássico querido."
+        },
+        {
+          "tema": "Ritmo e diversão",
+          "mencoes_aproximadas": 15,
+          "n_reviews_analisadas": 36,
+          "exemplo_parafraseado": "O longa é descrito como extremamente divertido, com ritmo ágil que prende a atenção do começo ao fim, equilibrando comédia, ação e aventura.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Atuações e química do elenco",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 36,
+          "exemplo_parafraseado": "As atuações de Michael J. Fox e Christopher Lloyd são elogiadas, com destaque para a química entre os dois e o carisma dos personagens.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Trilha sonora e estética oitentista",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 36,
+          "exemplo_parafraseado": "A música e o visual dos anos 80 são muito apreciados, contribuindo para a atmosfera envolvente e icônica do filme.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Roteiro criativo e viagem no tempo",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 36,
+          "exemplo_parafraseado": "A abordagem da viagem no tempo é vista como criativa e bem executada, com uma trama que se sustenta e prende o espectador.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Carisma dos personagens e do ator principal",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 36,
+          "exemplo_parafraseado": "Marty McFly é citado como um protagonista carismático e cativante, e fãs brincam sobre ter um amigo cientista ou querer ser como ele.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Marty McFly é frequentemente citado como um protagonista carismático e cativante, e alguns fãs brincam sobre ter um amigo cientista ou querer ser como ele."
+        }
+      ],
+      "observacao_geral": "As reviews positivas destacam a diversão, o charme nostálgico e a criatividade do filme, com ênfase nas atuações e na trilha sonora. Este grupo demonstra grande afeto pelo longa, considerando-o um clássico atemporal e altamente rewatchable.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 88
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 15,
+      "limiar_pp": 37.28
+    },
+    "margem_lift_pp": 37.28,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 3,
+            "de_n": 15,
+            "freq_pct": 20.0,
+            "lift_pp": -9.2,
+            "acima_da_margem": false,
+            "tema": "ritmo e execução técnica",
+            "exemplo_parafraseado": "A direção é criticada por falhas na execução de ideias, com ritmo irregular e inserções desnecessárias que prejudicam a fluidez.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 7,
+            "de_n": 24,
+            "freq_pct": 29.2,
+            "lift_pp": 9.2,
+            "acima_da_margem": false,
+            "tema": "Ritmo lento e arrastado",
+            "exemplo_parafraseado": "Este grupo aponta que a primeira metade ou o terço inicial do filme é lento e difícil de acompanhar, melhorando apenas na parte final.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 4,
+            "de_n": 36,
+            "freq_pct": 11.1,
+            "lift_pp": -18.1,
+            "acima_da_margem": false,
+            "tema": "Ritmo e diversão",
+            "exemplo_parafraseado": "O longa é descrito como extremamente divertido, com ritmo ágil que prende a atenção do começo ao fim, equilibrando comédia, ação e aventura.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 2,
+            "de_n": 15,
+            "freq_pct": 13.3,
+            "lift_pp": -11.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 3,
+            "de_n": 24,
+            "freq_pct": 12.5,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": "Atuações e personagens carismáticos",
+            "exemplo_parafraseado": "As reviews medianas elogiam o carisma de Michael J. Fox e a atuação de Christopher Lloyd, além de destacarem a diversão proporcionada por Thomas F. Wilson como Biff.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 9,
+            "de_n": 36,
+            "freq_pct": 25.0,
+            "lift_pp": 11.7,
+            "acima_da_margem": false,
+            "tema": "Atuações e química do elenco",
+            "exemplo_parafraseado": "As atuações de Michael J. Fox e Christopher Lloyd são elogiadas, com destaque para a química entre os dois e o carisma dos personagens.",
+            "temas_no_mesmo_eixo": [
+              "Carisma dos personagens e do ator principal"
+            ]
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 1,
+            "de_n": 15,
+            "freq_pct": 6.7,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 1,
+            "de_n": 24,
+            "freq_pct": 4.2,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": "Efeitos práticos e fotografia eficazes",
+            "exemplo_parafraseado": "Reviews medianas mencionam que os efeitos especiais práticos e a fotografia continuam visualmente impressionantes para a época.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 6,
+            "de_n": 36,
+            "freq_pct": 16.7,
+            "lift_pp": 10.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 7,
+            "de_n": 15,
+            "freq_pct": 46.7,
+            "lift_pp": -33.9,
+            "acima_da_margem": false,
+            "tema": "roteiro e lógica de viagem no tempo",
+            "exemplo_parafraseado": "O enredo é confuso e as regras da viagem no tempo são difíceis de acompanhar, dependendo de soluções convenientes em vez de ciência coerente.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 16,
+            "de_n": 24,
+            "freq_pct": 66.7,
+            "lift_pp": -13.9,
+            "acima_da_margem": false,
+            "tema": "Premissa desconfortável envolvendo a mãe",
+            "exemplo_parafraseado": "Reviews medianas destacam incômodo com a premissa de o protagonista despertar interesse romântico na própria mãe durante a viagem no tempo, considerando essa escolha de roteiro desnecessária ou bizarra.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 29,
+            "de_n": 36,
+            "freq_pct": 80.6,
+            "lift_pp": 13.9,
+            "acima_da_margem": false,
+            "tema": "Roteiro criativo e viagem no tempo",
+            "exemplo_parafraseado": "A abordagem da viagem no tempo é vista como criativa e bem executada, com uma trama que se sustenta e prende o espectador.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 0,
+            "de_n": 15,
+            "freq_pct": 0.0,
+            "lift_pp": -19.4,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 3,
+            "de_n": 24,
+            "freq_pct": 12.5,
+            "lift_pp": -6.9,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 7,
+            "de_n": 36,
+            "freq_pct": 19.4,
+            "lift_pp": 6.9,
+            "acima_da_margem": false,
+            "tema": "Trilha sonora e estética oitentista",
+            "exemplo_parafraseado": "A música e o visual dos anos 80 são muito apreciados, contribuindo para a atmosfera envolvente e icônica do filme.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 3,
+            "de_n": 15,
+            "freq_pct": 20.0,
+            "lift_pp": -10.6,
+            "acima_da_margem": false,
+            "tema": "tom e humor inadequados",
+            "exemplo_parafraseado": "O humor é visto como embaraçoso e a abordagem de temas sérios é considerada inadequada, tornando o filme desconfortável em vez de divertido.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 3,
+            "de_n": 24,
+            "freq_pct": 12.5,
+            "lift_pp": -18.1,
+            "acima_da_margem": false,
+            "tema": "Nostalgia e charme oitentista",
+            "exemplo_parafraseado": "Espectadores do grupo reconhecem o valor nostálgico e a estética dos anos 80, descrevendo o filme como divertido e reconfortante, mesmo sem envolvimento profundo.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 11,
+            "de_n": 36,
+            "freq_pct": 30.6,
+            "lift_pp": 10.6,
+            "acima_da_margem": false,
+            "tema": "Nostalgia e charme atemporal",
+            "exemplo_parafraseado": "Reviews destacam que o filme marcou a infância ou juventude e que, mesmo décadas depois, continua encantando e sendo um clássico querido.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 5,
+            "de_n": 15,
+            "freq_pct": 33.3,
+            "lift_pp": -8.3,
+            "acima_da_margem": false,
+            "tema": "desconforto moral e ético",
+            "exemplo_parafraseado": "A trama envolve situações eticamente questionáveis, como interferência no passado dos pais, romance inadequado e comportamentos moralmente problemáticos tratados de forma leviana.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 10,
+            "de_n": 24,
+            "freq_pct": 41.7,
+            "lift_pp": 5.6,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 13,
+            "de_n": 36,
+            "freq_pct": 36.1,
+            "lift_pp": -5.6,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 6,
+            "de_n": 15,
+            "freq_pct": 40.0,
+            "lift_pp": -14.2,
+            "acima_da_margem": false,
+            "tema": "nostalgia e superestimação",
+            "exemplo_parafraseado": "Espectadores consideram o filme superestimado e atribuem sua popularidade à nostalgia, sem que ele se sustente para novos espectadores.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 13,
+            "de_n": 24,
+            "freq_pct": 54.2,
+            "lift_pp": 14.2,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 12,
+            "de_n": 36,
+            "freq_pct": 33.3,
+            "lift_pp": -20.8,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": "frequencia",
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 6,
+            "de_n": 15,
+            "freq_pct": 40.0,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 12,
+            "de_n": 24,
+            "freq_pct": 50.0,
+            "lift_pp": 8.3,
+            "acima_da_margem": false,
+            "tema": "Clássico superestimado",
+            "exemplo_parafraseado": "Reviews medianas questionam o status de clássico do filme, afirmando que ele não corresponde ao hype e que seu conceito de viagem no tempo é básico.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 15,
+            "de_n": 36,
+            "freq_pct": 41.7,
+            "lift_pp": -8.3,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 7,
+            "de_n": 15,
+            "freq_pct": 46.7,
+            "lift_pp": 30.0,
+            "acima_da_margem": false,
+            "tema": "crítica ideológica e política",
+            "exemplo_parafraseado": "O filme é acusado de promover ideologia de direita, jingoísmo americano, propaganda antilíbia e uma visão de mundo baseada em ressentimento e nostalgia.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 4,
+            "de_n": 24,
+            "freq_pct": 16.7,
+            "lift_pp": -30.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 2,
+            "de_n": 36,
+            "freq_pct": 5.6,
+            "lift_pp": -41.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": null,
+          "positivas": null
+        }
+      }
+    ],
+    "contraste": "valorativo",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "execucoes/lotes/5-6-7-2026-12-01/back-to-the-future/classificacao/consenso_verificado.jsonl",
+      "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "revisita um clássico querido que marcou sua infância ou juventude",
+        "tema_origem": "POS-A",
+        "bucket_origem": "positivas",
+        "tema_texto": "Nostalgia e charme atemporal",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "busca diversão com ritmo ágil que equilibra comédia, ação e aventura",
+        "tema_origem": "POS-B",
+        "bucket_origem": "positivas",
+        "tema_texto": "Ritmo e diversão",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "valoriza a química carismática entre Michael J. Fox e Christopher Lloyd",
+        "tema_origem": "POS-C",
+        "bucket_origem": "positivas",
+        "tema_texto": "Atuações e química do elenco",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "curte uma abordagem criativa e bem executada da viagem no tempo",
+        "tema_origem": "POS-E",
+        "bucket_origem": "positivas",
+        "tema_texto": "Roteiro criativo e viagem no tempo",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "se desconforta com situações eticamente questionáveis tratadas de forma leviana",
+        "tema_origem": "NEG-B",
+        "bucket_origem": "negativas",
+        "tema_texto": "desconforto moral e ético",
+        "rotulo_forca": "muitos"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 88,
+        "peso_texto": "~88% das notas",
+        "nota_de_amostra": "amostra pequena"
+      },
+      "talvez_evite": {
+        "peso_pct": 2,
+        "peso_texto": "~2% das notas",
+        "nota_de_amostra": "amostra pequena"
+      }
+    },
+    "peso_meio": null,
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C",
+        "POS-E"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-C"
+      ]
+    },
+    "descartadas": [
+      {
+        "texto": "se incomoda com enredos confusos e regras de viagem no tempo difíceis de acompanhar",
+        "tema_origem": "NEG-A",
+        "lado": "talvez_evite",
+        "flags": [
+          "exemplo_verbatim"
+        ]
+      },
+      {
+        "texto": "se incomoda com jingoísmo americano e propaganda antilíbia",
+        "tema_origem": "NEG-C",
+        "lado": "talvez_evite",
+        "flags": [
+          "exemplo_verbatim"
+        ]
+      }
+    ],
+    "sem_condicao_publicavel": [],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": {
+      "n_reprovadas": 2,
+      "n_aplicadas": 0,
+      "n_saltadas_pelo_modelo": 0,
+      "n_descartadas": 2,
+      "n_recusadas_pelo_modelo": 0
+    },
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 4,
+    "indice_escolhido": 1,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 7,
+        "n_flags": 4,
+        "flags": [
+          "comprimento",
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 7,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 7
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 7,
+        "n_flags": 2,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 7,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 7
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 7,
+        "n_flags": 2,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 7,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 7
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 16562,
+      "completion_tokens": 948,
+      "cache_hit_tokens": 14932,
+      "cache_miss_tokens": 1630
+    },
+    "latencia_s": 13.08,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

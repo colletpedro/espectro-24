@@ -1,0 +1,1383 @@
+{
+  "slug": "the-lord-of-the-rings-the-return-of-the-king",
+  "data_coleta": "2026-12-01",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 2608185,
+  "reviews_url": "https://letterboxd.com/film/the-lord-of-the-rings-the-return-of-the-king/reviews/",
+  "ficha": {
+    "titulo": "O Senhor dos Anéis: O Retorno do Rei",
+    "sinopse_oficial": "O confronto final entre as forças do bem e do mal que lutam pelo controle do futuro da Terra-Média se aproxima. Sauron planeja um grande ataque a Minas Tirith, capital de Gondor, o que faz com que Gandalf e Pippin partam para o local na intenção de ajudar a resistência. Um exército é reunido por Théoden em Rohan, em mais uma tentativa de deter as forças de Sauron. Enquanto isso, Frodo, Sam e Gollum seguem sua viagem rumo à Montanha da Perdição para destruir o Um Anel.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Aventura",
+      "Fantasia",
+      "Ação"
+    ],
+    "duracao_min": 202,
+    "diretor": "Peter Jackson",
+    "diretor_transliterado": false,
+    "ano": 2003,
+    "data_estreia": "2003-12-17",
+    "fonte": "tmdb",
+    "tmdb_id": 122,
+    "tmdb_fetched_at": "2026-12-02T02:21:30+00:00",
+    "poster_path": "/rU4oIKv5I4C59DpcXKmT7kNwGI0.jpg",
+    "poster_largura": 2000,
+    "poster_altura": 3000,
+    "backdrop_paths": [
+      "/ctiw6FZK4N36LmkjSklWEbuvlq9.jpg",
+      "/2u7zbn8EudG6kLlBzUYqP8RyFU4.jpg",
+      "/9DeGfFIqjph5CBFVQrD6wv9S7rR.jpg",
+      "/bpeiV13Lix5oGzUmGKFdKf9h0RP.jpg",
+      "/9xOmYwIKLX8pTlDaLKdrvkao8Ju.jpg",
+      "/z9Yp7Tcf4ehKcCiH3aVta4kW5tP.jpg",
+      "/5JrZAtyk3LwiiAWLW0kwz41XZJC.jpg",
+      "/tvzlqpf7FgtBBBosJZIoRKtx6UZ.jpg",
+      "/a7p3RuCocDAwurgu2bJbAEhJagf.jpg",
+      "/pm0RiwNpSja8gR0BTWpxo5a9Bbl.jpg"
+    ],
+    "backdrop_path": "/ctiw6FZK4N36LmkjSklWEbuvlq9.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160,
+    "poster_sem_texto_path": "/bF5zy7sK6NjahI8sINu0Hwj0BtO.jpg",
+    "poster_sem_texto_largura": 1000,
+    "poster_sem_texto_altura": 1426,
+    "galeria_stills": [
+      {
+        "still_path": "/ctiw6FZK4N36LmkjSklWEbuvlq9.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/2u7zbn8EudG6kLlBzUYqP8RyFU4.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/39qSE0gIgbYHIhIgWgWytfFicXb.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/ol3ZbJFkawkiQTtlXBwiLpwmvYz.jpg",
+        "still_largura": 2249,
+        "still_altura": 1265
+      },
+      {
+        "still_path": "/vMWwOiwwQY2Q9j2MWR4OFYpACm2.jpg",
+        "still_largura": 1280,
+        "still_altura": 720
+      },
+      {
+        "still_path": "/eHvyNjogDkIRnezhPJKWAQ7WhAp.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/3d6iuDdGduWMTard3mOsEuJCg4s.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/8fiklc4Qnl6ak4V2XSDgDYGWYEo.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/cxlQtJ4kheFTzTBc1qtIdH47Y0l.jpg",
+        "still_largura": 2250,
+        "still_altura": 1266
+      },
+      {
+        "still_path": "/j80tHgqqP5s7J7hGrgYouMNSVXh.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/nOeqN7g8bVBRDRrvHTnWndRCkc.jpg",
+        "still_largura": 1600,
+        "still_altura": 900
+      },
+      {
+        "still_path": "/sBzVwDFzSvGWaZgP3jtZkE3YCZY.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      }
+    ],
+    "ano_fonte": null,
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "the-lord-of-the-rings-the-return-of-the-king",
+      "titulo_letterboxd": "The Lord of the Rings: The Return of the King",
+      "ano_letterboxd": 2003,
+      "tmdb_id_letterboxd": 122,
+      "tmdb_id_escolhido": 122,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "original_title",
+      "titulo_tmdb_correspondente": "The Lord of the Rings: The Return of the King",
+      "ano_tmdb": 2003,
+      "ano_divergente": false
+    },
+    "paises": [
+      "NZ",
+      "US"
+    ],
+    "logo": null,
+    "titulo_difere_do_logo": false
+  },
+  "distribuicao": {
+    "n_notas_total": 2608185,
+    "por_nivel": {
+      "0.5": 3249,
+      "1.0": 8365,
+      "1.5": 3147,
+      "2.0": 22868,
+      "2.5": 18163,
+      "3.0": 121344,
+      "3.5": 122170,
+      "4.0": 481241,
+      "4.5": 393287,
+      "5.0": 1434351
+    },
+    "por_bucket": {
+      "negativas": 1,
+      "medianas": 5,
+      "positivas": 93
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "the-lord-of-the-rings-the-return-of-the-king",
+    "coletado_em": "2026-12-01",
+    "versao_coletor": "importacao_manual",
+    "ordenacao_usada": "importacao_manual",
+    "histograma_bruto": {
+      "0.5": 3249,
+      "1.0": 8365,
+      "1.5": 3147,
+      "2.0": 22868,
+      "2.5": 18163,
+      "3.0": 121344,
+      "3.5": 122170,
+      "4.0": 481241,
+      "4.5": 393287,
+      "5.0": 1434351
+    },
+    "total_notas": 2608185,
+    "contagem_bruta_por_nivel": {
+      "0.5": 36,
+      "1.0": 36,
+      "1.5": 35,
+      "2.0": 36,
+      "2.5": 108,
+      "3.0": 108,
+      "3.5": 36,
+      "4.0": 36,
+      "4.5": 36,
+      "5.0": 36
+    },
+    "ano_lancamento": 2003,
+    "ano_fonte": "importacao_manual",
+    "identidade_letterboxd": {
+      "slug": "the-lord-of-the-rings-the-return-of-the-king",
+      "titulo": "The Lord of the Rings: The Return of the King",
+      "ano": 2003,
+      "tmdb_id_letterboxd": 122,
+      "fonte": "importacao_manual"
+    },
+    "importacao_manual": {
+      "origem": "importacao_manual",
+      "importado_em": "2026-12-02T02:21:30+00:00",
+      "arquivos": {
+        "meta": {
+          "nome": "the-lord-of-the-rings-the-return-of-the-king-meta.json",
+          "sha256": "c431dff1bbcb4e53bf7cd2b1c08740b2c35aa55d1f22704fa121abf6a2a2ecc1"
+        },
+        "reviews": {
+          "nome": "the-lord-of-the-rings-the-return-of-the-king.jsonl",
+          "sha256": "7dcc00c5f5ee883c788356ac99bf77e3d84df57f4a72b715d49ee4ddfe31011a"
+        }
+      },
+      "n_linhas_arquivo": 504,
+      "n_linhas_descartadas": 1,
+      "linhas_descartadas": [
+        {
+          "linha": 97,
+          "motivo": "review_id_fora_do_padrao"
+        }
+      ],
+      "n_duplicadas_no_arquivo": 0,
+      "n_ja_existentes_por_id": 0,
+      "n_ja_existentes_por_url": 0,
+      "n_novas": 503,
+      "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+      "reviews_sem_data": 20,
+      "janela_temporal": "nao_calculada (depende de data)",
+      "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+      "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+      "texto": "integral declarado pelo exportador (truncada=false)",
+      "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+      "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+    },
+    "paises_tmdb": [
+      "NZ",
+      "US"
+    ]
+  },
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 30,
+      "composicao_alvo": {
+        "0.5": 4,
+        "1.0": 9,
+        "1.5": 3,
+        "2.0": 24
+      },
+      "composicao_atingida": {
+        "0.5": 7,
+        "1.0": 3,
+        "1.5": 14,
+        "2.0": 6
+      },
+      "cascata_por_degrau": {
+        "150": 30
+      },
+      "deficit_redistribuido": 14,
+      "distribuicao_pagina_origem": {
+        "n": 30,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 29,
+        "min": "2003-12-20",
+        "max": "2026-11-21",
+        "p5": "2026-06-09",
+        "p50": "2026-10-17",
+        "p95": "2026-11-17"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 7,
+          "n_alvo": 4,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 27,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 27,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0,
+            "resumo_de_trama": 1
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 3,
+          "n_alvo": 9,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 33,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 33,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 14,
+          "n_alvo": 3,
+          "n_brutas": 35,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 20,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 20,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 6,
+          "n_alvo": 24,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 30,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 30,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Personagens sem profundidade ou desenvolvimento",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 30,
+          "exemplo_parafraseado": "As reviews negativas apontam que os personagens são genéricos e carentes de desenvolvimento, com motivações superficiais que não despertam envolvimento emocional.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Duração excessiva e ritmo arrastado",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 30,
+          "exemplo_parafraseado": "Este grupo destaca que a trilogia é longa demais, com cenas arrastadas e um ritmo lento que torna a experiência cansativa e entediante.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Roteiro raso e previsível",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 30,
+          "exemplo_parafraseado": "As críticas negativas mencionam que a trama é simplória, com uma estrutura maniqueísta de bem contra o mal e falta de complexidade narrativa.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Efeitos especiais datados ou irregulares",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 30,
+          "exemplo_parafraseado": "Reviews negativas consideram que os efeitos visuais, embora impressionantes para a época, hoje parecem ultrapassados ou mal executados em certas cenas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews negativas consideram que os efeitos visuais, embora impressionantes para a época, hoje parecem ultrapassados ou mal executados em certas cenas."
+        },
+        {
+          "tema": "Atuações fracas ou caricatas",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 30,
+          "exemplo_parafraseado": "Este grupo critica a atuação do elenco, descrevendo-a como desastrosa ou sem expressividade, o que prejudica a conexão com os personagens.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Excesso de cenas de batalha repetitivas",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 30,
+          "exemplo_parafraseado": "As reviews negativas reclamam que as sequências de batalha são longas e repetitivas, dominando o filme e tornando a experiência monótona.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews negativas deste grupo destacam principalmente problemas de desenvolvimento de personagens, ritmo lento e roteiro raso, considerando a trilogia superestimada. A duração excessiva e as cenas de batalha repetitivas também são apontadas como fatores que tornam a experiência entediante.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 1
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "2.5": 5,
+        "3.0": 35
+      },
+      "composicao_atingida": {
+        "2.5": 10,
+        "3.0": 30
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 5,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 39,
+        "min": "2022-05-18",
+        "max": "2026-11-30",
+        "p5": "2026-11-12",
+        "p50": "2026-11-20",
+        "p95": "2026-11-29"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 10,
+          "n_alvo": 5,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 3,
+          "n_descartadas_curtas": 73,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 3,
+            "abaixo_min_chars": 73,
+            "excedente_cota": 22,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 30,
+          "n_alvo": 35,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 3,
+          "n_descartadas_curtas": 75,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 3,
+            "abaixo_min_chars": 75,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Duração excessiva e ritmo lento",
+          "mencoes_aproximadas": 18,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews medianas reclamam que o filme é longo demais, com momentos arrastados e uma sensação de que a história poderia ser mais enxuta, especialmente na versão estendida.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias reviews medianas reclamam que o filme é longo demais, com momentos arrastados e uma sensação de que a história poderia ser mais enxuta, especialmente na versão estendida."
+        },
+        {
+          "tema": "Roteiro e desenvolvimento de personagens",
+          "mencoes_aproximadas": 15,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Este grupo aponta falhas no roteiro, como conveniências, personagens subutilizados e decisões de trama que soam repetitivas ou pouco críveis.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Efeitos visuais e técnicos",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews medianas elogiam os visuais e efeitos para a época, enquanto outras criticam a dependência de telas verdes e a falta de polimento em certos momentos.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews medianas elogiam os visuais e efeitos para a época, enquanto outras criticam a dependência de telas verdes e a falta de polimento em certos momentos."
+        },
+        {
+          "tema": "Atuações e caracterização",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Há menções à atuação considerada irregular e à caracterização de personagens, com destaque para críticas à condução de Frodo e elogios a Sam.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Comparação com outras obras e franquias",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews medianas comparam a trilogia a outras produções, como Game of Thrones e Harry Potter, geralmente de forma desfavorável ou apontando semelhanças.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Diversas reviews medianas comparam a trilogia a outras produções, como Game of Thrones e Harry Potter, geralmente de forma desfavorável ou apontando semelhanças."
+        },
+        {
+          "tema": "Expectativa versus realidade e superestimação",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Este grupo questiona o status cultuado da trilogia, considerando-a superestimada ou menos impactante do que o esperado, apesar de reconhecer sua influência.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews medianas analisadas destacam principalmente problemas de duração, ritmo e roteiro, além de críticas à caracterização e comparações com outras obras. Apesar de reconhecerem aspectos técnicos e a grandiosidade da produção, este grupo demonstra uma recepção morna, com ressalvas significativas.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 5
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 33,
+      "composicao_alvo": {
+        "3.5": 2,
+        "4.0": 8,
+        "4.5": 6,
+        "5.0": 24
+      },
+      "composicao_atingida": {
+        "3.5": 15,
+        "4.0": 8,
+        "4.5": 4,
+        "5.0": 6
+      },
+      "cascata_por_degrau": {
+        "150": 33
+      },
+      "deficit_redistribuido": 13,
+      "distribuicao_pagina_origem": {
+        "n": 33,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 33,
+        "min": "2026-11-28",
+        "max": "2026-12-01",
+        "p5": "2026-11-29",
+        "p50": "2026-11-30",
+        "p95": "2026-12-01"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 15,
+          "n_alvo": 2,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 19,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 19,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 8,
+          "n_alvo": 8,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 27,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 27,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 4,
+          "n_alvo": 6,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 30,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 30,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 6,
+          "n_alvo": 24,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 30,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 30,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Samwise como destaque",
+          "mencoes_aproximadas": 18,
+          "n_reviews_analisadas": 33,
+          "exemplo_parafraseado": "Sam é elogiado como o verdadeiro herói da história, com sua lealdade e coragem sendo os pontos mais altos do filme.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Sam é frequentemente elogiado como o verdadeiro herói da história, com sua lealdade e coragem sendo os pontos mais altos do filme."
+        },
+        {
+          "tema": "Duração longa e ritmo",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 33,
+          "exemplo_parafraseado": "Espectadores comentam que o filme é muito longo, com um ritmo por vezes arrastado, especialmente nas cenas finais e nas batalhas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitos comentam que o filme é muito longo, com um ritmo por vezes arrastado, especialmente nas cenas finais e nas batalhas."
+        },
+        {
+          "tema": "Efeitos visuais e CGI",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 33,
+          "exemplo_parafraseado": "Os efeitos especiais são vistos como impressionantes para a época, mas espectadores os consideram datados em certas cenas de batalha.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Os efeitos especiais são vistos como impressionantes para a época, mas alguns os consideram datados em certas cenas de batalha."
+        },
+        {
+          "tema": "Batalhas e cenas de ação",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 33,
+          "exemplo_parafraseado": "As batalhas são descritas como épicas e bem executadas, embora espectadores sintam que se prolongam demais.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "As batalhas são descritas como épicas e bem executadas, embora alguns sintam que se prolongam demais."
+        },
+        {
+          "tema": "Elenco e atuações",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 33,
+          "exemplo_parafraseado": "As atuações são elogiadas, especialmente as de personagens como Aragorn, Gandalf e Éowyn, contribuindo para o impacto emocional.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Conclusão da trilogia",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 33,
+          "exemplo_parafraseado": "O filme é visto como um encerramento satisfatório e emocionante para a saga, com um desfecho que emociona e completa a jornada.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews positivas destacam a grandiosidade da conclusão da trilogia, com ênfase nas atuações, nas batalhas épicas e no impacto emocional do desfecho, embora apontem ressalvas quanto à duração e ao ritmo.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 93
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 30,
+      "limiar_pp": 26.36
+    },
+    "margem_lift_pp": 26.36,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 12,
+            "de_n": 30,
+            "freq_pct": 40.0,
+            "lift_pp": 0.6,
+            "acima_da_margem": false,
+            "tema": "Duração excessiva e ritmo arrastado",
+            "exemplo_parafraseado": "Este grupo destaca que a trilogia é longa demais, com cenas arrastadas e um ritmo lento que torna a experiência cansativa e entediante.",
+            "temas_no_mesmo_eixo": [
+              "Excesso de cenas de batalha repetitivas"
+            ]
+          },
+          "medianas": {
+            "mencoes": 15,
+            "de_n": 40,
+            "freq_pct": 37.5,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": "Duração excessiva e ritmo lento",
+            "exemplo_parafraseado": "Reviews medianas reclamam que o filme é longo demais, com momentos arrastados e uma sensação de que a história poderia ser mais enxuta, especialmente na versão estendida.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 13,
+            "de_n": 33,
+            "freq_pct": 39.4,
+            "lift_pp": -0.6,
+            "acima_da_margem": false,
+            "tema": "Duração longa e ritmo",
+            "exemplo_parafraseado": "Espectadores comentam que o filme é muito longo, com um ritmo por vezes arrastado, especialmente nas cenas finais e nas batalhas.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 6,
+            "de_n": 30,
+            "freq_pct": 20.0,
+            "lift_pp": -7.3,
+            "acima_da_margem": false,
+            "tema": "Atuações fracas ou caricatas",
+            "exemplo_parafraseado": "Este grupo critica a atuação do elenco, descrevendo-a como desastrosa ou sem expressividade, o que prejudica a conexão com os personagens.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 8,
+            "de_n": 40,
+            "freq_pct": 20.0,
+            "lift_pp": -7.3,
+            "acima_da_margem": false,
+            "tema": "Atuações e caracterização",
+            "exemplo_parafraseado": "Há menções à atuação considerada irregular e à caracterização de personagens, com destaque para críticas à condução de Frodo e elogios a Sam.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 9,
+            "de_n": 33,
+            "freq_pct": 27.3,
+            "lift_pp": 7.3,
+            "acima_da_margem": false,
+            "tema": "Samwise como destaque",
+            "exemplo_parafraseado": "Sam é elogiado como o verdadeiro herói da história, com sua lealdade e coragem sendo os pontos mais altos do filme.",
+            "temas_no_mesmo_eixo": [
+              "Elenco e atuações"
+            ]
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 6,
+            "de_n": 30,
+            "freq_pct": 20.0,
+            "lift_pp": -7.3,
+            "acima_da_margem": false,
+            "tema": "Efeitos especiais datados ou irregulares",
+            "exemplo_parafraseado": "Reviews negativas consideram que os efeitos visuais, embora impressionantes para a época, hoje parecem ultrapassados ou mal executados em certas cenas.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 8,
+            "de_n": 40,
+            "freq_pct": 20.0,
+            "lift_pp": -7.3,
+            "acima_da_margem": false,
+            "tema": "Efeitos visuais e técnicos",
+            "exemplo_parafraseado": "Reviews medianas elogiam os visuais e efeitos para a época, enquanto outras criticam a dependência de telas verdes e a falta de polimento em certos momentos.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 9,
+            "de_n": 33,
+            "freq_pct": 27.3,
+            "lift_pp": 7.3,
+            "acima_da_margem": false,
+            "tema": "Efeitos visuais e CGI",
+            "exemplo_parafraseado": "Os efeitos especiais são vistos como impressionantes para a época, mas espectadores os consideram datados em certas cenas de batalha.",
+            "temas_no_mesmo_eixo": [
+              "Batalhas e cenas de ação"
+            ]
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 26,
+            "de_n": 30,
+            "freq_pct": 86.7,
+            "lift_pp": 16.7,
+            "acima_da_margem": false,
+            "tema": "Personagens sem profundidade ou desenvolvimento",
+            "exemplo_parafraseado": "As reviews negativas apontam que os personagens são genéricos e carentes de desenvolvimento, com motivações superficiais que não despertam envolvimento emocional.",
+            "temas_no_mesmo_eixo": [
+              "Roteiro raso e previsível"
+            ]
+          },
+          "medianas": {
+            "mencoes": 28,
+            "de_n": 40,
+            "freq_pct": 70.0,
+            "lift_pp": -16.7,
+            "acima_da_margem": false,
+            "tema": "Roteiro e desenvolvimento de personagens",
+            "exemplo_parafraseado": "Este grupo aponta falhas no roteiro, como conveniências, personagens subutilizados e decisões de trama que soam repetitivas ou pouco críveis.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 22,
+            "de_n": 33,
+            "freq_pct": 66.7,
+            "lift_pp": -20.0,
+            "acima_da_margem": false,
+            "tema": "Conclusão da trilogia",
+            "exemplo_parafraseado": "O filme é visto como um encerramento satisfatório e emocionante para a saga, com um desfecho que emociona e completa a jornada.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 3,
+            "de_n": 30,
+            "freq_pct": 10.0,
+            "lift_pp": 0.9,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 2,
+            "de_n": 40,
+            "freq_pct": 5.0,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 3,
+            "de_n": 33,
+            "freq_pct": 9.1,
+            "lift_pp": -0.9,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 2,
+            "de_n": 30,
+            "freq_pct": 6.7,
+            "lift_pp": -8.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 2,
+            "de_n": 40,
+            "freq_pct": 5.0,
+            "lift_pp": -10.2,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 5,
+            "de_n": 33,
+            "freq_pct": 15.2,
+            "lift_pp": 8.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 7,
+            "de_n": 30,
+            "freq_pct": 23.3,
+            "lift_pp": -43.3,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 15,
+            "de_n": 40,
+            "freq_pct": 37.5,
+            "lift_pp": -29.2,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 22,
+            "de_n": 33,
+            "freq_pct": 66.7,
+            "lift_pp": 29.2,
+            "acima_da_margem": true,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": "frequencia_e_contraste"
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 19,
+            "de_n": 30,
+            "freq_pct": 63.3,
+            "lift_pp": -14.2,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 31,
+            "de_n": 40,
+            "freq_pct": 77.5,
+            "lift_pp": 14.2,
+            "acima_da_margem": false,
+            "tema": "Comparação com outras obras e franquias",
+            "exemplo_parafraseado": "Reviews medianas comparam a trilogia a outras produções, como Game of Thrones e Harry Potter, geralmente de forma desfavorável ou apontando semelhanças.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 20,
+            "de_n": 33,
+            "freq_pct": 60.6,
+            "lift_pp": -16.9,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 12,
+            "de_n": 30,
+            "freq_pct": 40.0,
+            "lift_pp": 5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 14,
+            "de_n": 40,
+            "freq_pct": 35.0,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": "Expectativa versus realidade e superestimação",
+            "exemplo_parafraseado": "Este grupo questiona o status cultuado da trilogia, considerando-a superestimada ou menos impactante do que o esperado, apesar de reconhecer sua influência.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 9,
+            "de_n": 33,
+            "freq_pct": 27.3,
+            "lift_pp": -12.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 9,
+            "de_n": 30,
+            "freq_pct": 30.0,
+            "lift_pp": 7.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 9,
+            "de_n": 40,
+            "freq_pct": 22.5,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 4,
+            "de_n": 33,
+            "freq_pct": 12.1,
+            "lift_pp": -17.9,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      }
+    ],
+    "contraste": "tematico",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "execucoes/lotes/5-6-7-2026-12-01/the-lord-of-the-rings-the-return-of-the-king/classificacao/consenso_verificado.jsonl",
+      "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "se interessa por um herói cuja lealdade e coragem são o ponto alto",
+        "tema_origem": "POS-A",
+        "bucket_origem": "positivas",
+        "tema_texto": "Samwise como destaque",
+        "rotulo_forca": "cerca de metade"
+      },
+      {
+        "texto": "busca batalhas épicas e bem executadas, embora se prolonguem demais",
+        "tema_origem": "POS-D",
+        "bucket_origem": "positivas",
+        "tema_texto": "Batalhas e cenas de ação",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "valoriza atuações que sustentam o impacto emocional de Aragorn, Gandalf e Éowyn",
+        "tema_origem": "POS-E",
+        "bucket_origem": "positivas",
+        "tema_texto": "Elenco e atuações",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "se incomoda com personagens genéricos e motivações superficiais que não envolvem",
+        "tema_origem": "NEG-A",
+        "bucket_origem": "negativas",
+        "tema_texto": "Personagens sem profundidade ou desenvolvimento",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "dispensa tramas simplórias, de bem contra o mal e sem complexidade",
+        "tema_origem": "NEG-C",
+        "bucket_origem": "negativas",
+        "tema_texto": "Roteiro raso e previsível",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "desconfia de efeitos ultrapassados, embora impressionantes para a época",
+        "tema_origem": "NEG-D",
+        "bucket_origem": "negativas",
+        "tema_texto": "Efeitos especiais datados ou irregulares",
+        "rotulo_forca": "alguns"
+      },
+      {
+        "texto": "se cansa de batalhas longas e repetitivas que dominam o filme",
+        "tema_origem": "NEG-F",
+        "bucket_origem": "negativas",
+        "tema_texto": "Excesso de cenas de batalha repetitivas",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 93,
+        "peso_texto": "~93% das notas",
+        "nota_de_amostra": "amostra pequena"
+      },
+      "talvez_evite": {
+        "peso_pct": 1,
+        "peso_texto": "~1% das notas",
+        "nota_de_amostra": "amostra pequena"
+      }
+    },
+    "peso_meio": null,
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C",
+        "POS-D",
+        "POS-E"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C",
+        "NEG-D",
+        "NEG-F"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [
+        "POS-B",
+        "POS-C"
+      ],
+      "talvez_evite": [
+        "NEG-B"
+      ]
+    },
+    "descartadas": [
+      {
+        "texto": "tolera uma longa duração com ritmo arrastado em troca da experiência",
+        "tema_origem": "POS-B",
+        "lado": "vale_a_pena",
+        "flags": [
+          "sem_discriminacao"
+        ]
+      },
+      {
+        "texto": "aprecia efeitos impressionantes para a época, mesmo com CGI datado em batalhas",
+        "tema_origem": "POS-C",
+        "lado": "vale_a_pena",
+        "flags": [
+          "sem_discriminacao"
+        ]
+      },
+      {
+        "texto": "evita uma trilogia longa demais, de cenas arrastadas e ritmo cansativo",
+        "tema_origem": "NEG-B",
+        "lado": "talvez_evite",
+        "flags": [
+          "exemplo_verbatim"
+        ]
+      }
+    ],
+    "sem_condicao_publicavel": [],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": {
+      "n_reprovadas": 3,
+      "n_aplicadas": 0,
+      "n_saltadas_pelo_modelo": 0,
+      "n_descartadas": 3,
+      "n_recusadas_pelo_modelo": 0
+    },
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 4,
+    "indice_escolhido": 0,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 10,
+        "n_flags": 3,
+        "flags": [
+          "exemplo_verbatim",
+          "sem_discriminacao"
+        ],
+        "n_temas_cobertos": 10,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 10
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 10,
+        "n_flags": 3,
+        "flags": [
+          "exemplo_verbatim",
+          "sem_discriminacao"
+        ],
+        "n_temas_cobertos": 10,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 10
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 10,
+        "n_flags": 7,
+        "flags": [
+          "ancora_nao_verificavel",
+          "comprimento",
+          "exemplo_verbatim",
+          "sem_discriminacao"
+        ],
+        "n_temas_cobertos": 10,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 10
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 19251,
+      "completion_tokens": 1370,
+      "cache_hit_tokens": 16218,
+      "cache_miss_tokens": 3033
+    },
+    "latencia_s": 6.0,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

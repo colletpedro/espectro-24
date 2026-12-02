@@ -1,0 +1,1335 @@
+{
+  "slug": "jurassic-park",
+  "data_coleta": "2026-12-01",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 2555518,
+  "reviews_url": "https://letterboxd.com/film/jurassic-park/reviews/",
+  "ficha": {
+    "titulo": "Jurassic Park: O Parque dos Dinossauros",
+    "sinopse_oficial": "Um parque construído por um milionário tem dinossauros diversos como habitantes, extintos a sessenta e cinco milhões de anos. Isto é possível por ter sido encontrado um inseto fossilizado, que tinha sugado sangue destes dinossauros, de onde pôde-se isolar o DNA, o código químico da vida e, a partir deste ponto, recriá-los em laboratório. Mas, o que parecia ser um sonho se torna um pesadelo, quando a experiência sai do controle de seus criadores.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Aventura",
+      "Ficção científica"
+    ],
+    "duracao_min": 127,
+    "diretor": "Steven Spielberg",
+    "diretor_transliterado": false,
+    "ano": 1993,
+    "data_estreia": "1993-06-11",
+    "fonte": "tmdb",
+    "tmdb_id": 329,
+    "tmdb_fetched_at": "2026-12-02T01:49:19+00:00",
+    "poster_path": "/mgjJ7FH4V3exsmoHwXrmsUhn0h1.jpg",
+    "poster_largura": 1000,
+    "poster_altura": 1500,
+    "backdrop_paths": [
+      "/f082quUW2kAtZXFZVGEfhwacZoG.jpg",
+      "/4SyDTF02R5BepqSdQmOaNCHObzF.jpg",
+      "/o7LzVmlOSYc3EspyVMC9bsTTARc.jpg",
+      "/alqZDg4DXBpNCVTzRPXe5zkkAXX.jpg",
+      "/2Nhw5RdJXUZlHpbXqImtbvtqjdA.jpg",
+      "/86FXPjGWjrqKmmLszHow0KbI0Gd.jpg",
+      "/6e6Vy7HpStdnEzpkZuva7TdBXte.jpg",
+      "/v5DX0xMcl6tb8aRlB62iudhUSxp.jpg",
+      "/d4YLydQw6Q7WEsUqjjLXVvxWQHc.jpg",
+      "/x1tVfYIm0GBrrVKenOIl2h93w2r.jpg"
+    ],
+    "backdrop_path": "/f082quUW2kAtZXFZVGEfhwacZoG.jpg",
+    "backdrop_largura": 1920,
+    "backdrop_altura": 1080,
+    "poster_sem_texto_path": "/4g5cX40vJPzHFzKVPYkAxfTGCWQ.jpg",
+    "poster_sem_texto_largura": 2000,
+    "poster_sem_texto_altura": 3000,
+    "galeria_stills": [
+      {
+        "still_path": "/f082quUW2kAtZXFZVGEfhwacZoG.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/4SyDTF02R5BepqSdQmOaNCHObzF.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/7G7fY6A3q3ZqLEsCNn7QJAtSiZ.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/qEb40gA5dYgaWZ2X0FHvQKOhWVr.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/fcErc5zyvou7y8v5w8keO0CpunG.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/bG2LrYX7Vl6Kb0sbLNUKdD6mPt7.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/4rBeHucd8TTfJOaer7wqfJDQJpI.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/A6TDieDeaHyK35hJNBLDfefMvPx.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/dkuwHFjBweVx7Zr2KgWo5M0xNNj.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/icGVWOH8DuvOCjkbLPC3fTSNING.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/nLW1XrWvscaOSHZ6gVDZyH8QZ3T.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/tfbbtG0AmZp8MDqwDRaO0suSIRl.jpg",
+        "still_largura": 1280,
+        "still_altura": 720
+      }
+    ],
+    "ano_fonte": null,
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "jurassic-park",
+      "titulo_letterboxd": "Jurassic Park",
+      "ano_letterboxd": 1993,
+      "tmdb_id_letterboxd": 329,
+      "tmdb_id_escolhido": 329,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "original_title",
+      "titulo_tmdb_correspondente": "Jurassic Park",
+      "ano_tmdb": 1993,
+      "ano_divergente": false
+    },
+    "paises": [
+      "US"
+    ],
+    "logo": null,
+    "titulo_difere_do_logo": false
+  },
+  "distribuicao": {
+    "n_notas_total": 2555518,
+    "por_nivel": {
+      "0.5": 2425,
+      "1.0": 8331,
+      "1.5": 5298,
+      "2.0": 42369,
+      "2.5": 42223,
+      "3.0": 284211,
+      "3.5": 298656,
+      "4.0": 805522,
+      "4.5": 327106,
+      "5.0": 739377
+    },
+    "por_bucket": {
+      "negativas": 2,
+      "medianas": 13,
+      "positivas": 85
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "jurassic-park",
+    "coletado_em": "2026-12-01",
+    "versao_coletor": "importacao_manual",
+    "ordenacao_usada": "importacao_manual",
+    "histograma_bruto": {
+      "0.5": 2425,
+      "1.0": 8331,
+      "1.5": 5298,
+      "2.0": 42369,
+      "2.5": 42223,
+      "3.0": 284211,
+      "3.5": 298656,
+      "4.0": 805522,
+      "4.5": 327106,
+      "5.0": 739377
+    },
+    "total_notas": 2555518,
+    "contagem_bruta_por_nivel": {
+      "0.5": 36,
+      "1.0": 36,
+      "1.5": 36,
+      "2.0": 36,
+      "2.5": 108,
+      "3.0": 108,
+      "3.5": 36,
+      "4.0": 36,
+      "4.5": 36,
+      "5.0": 36
+    },
+    "ano_lancamento": 1993,
+    "ano_fonte": "importacao_manual",
+    "identidade_letterboxd": {
+      "slug": "jurassic-park",
+      "titulo": "Jurassic Park",
+      "ano": 1993,
+      "tmdb_id_letterboxd": 329,
+      "fonte": "importacao_manual"
+    },
+    "importacao_manual": {
+      "origem": "importacao_manual",
+      "importado_em": "2026-12-02T02:22:39+00:00",
+      "arquivos": {
+        "meta": {
+          "nome": "jurassic-park-meta.json",
+          "sha256": "fb0e435758b355e6fd13ec5110b946d04fd8669d52dbf14cc5e2a4153efcb39a"
+        },
+        "reviews": {
+          "nome": "jurassic-park.jsonl",
+          "sha256": "26603ace2f0b84af1a31826ca556a7ea7b0cd42109b1964190df14f778fcd608"
+        }
+      },
+      "n_linhas_arquivo": 504,
+      "n_linhas_descartadas": 0,
+      "linhas_descartadas": [],
+      "n_duplicadas_no_arquivo": 0,
+      "n_ja_existentes_por_id": 0,
+      "n_ja_existentes_por_url": 0,
+      "n_novas": 504,
+      "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+      "reviews_sem_data": 31,
+      "janela_temporal": "nao_calculada (depende de data)",
+      "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+      "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+      "texto": "integral declarado pelo exportador (truncada=false)",
+      "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+      "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+    },
+    "paises_tmdb": [
+      "US"
+    ]
+  },
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 23,
+      "composicao_alvo": {
+        "0.5": 2,
+        "1.0": 6,
+        "1.5": 3,
+        "2.0": 29
+      },
+      "composicao_atingida": {
+        "0.5": 4,
+        "1.0": 6,
+        "1.5": 8,
+        "2.0": 5
+      },
+      "cascata_por_degrau": {
+        "150": 23
+      },
+      "deficit_redistribuido": 7,
+      "distribuicao_pagina_origem": {
+        "n": 23,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 21,
+        "min": "2024-02-22",
+        "max": "2026-11-30",
+        "p5": "2024-08-22",
+        "p50": "2026-10-02",
+        "p95": "2026-11-30"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 4,
+          "n_alvo": 2,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 32,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 32,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 6,
+          "n_alvo": 6,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 30,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 30,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 8,
+          "n_alvo": 3,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 27,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 27,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 5,
+          "n_alvo": 29,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 3,
+          "n_descartadas_curtas": 28,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 3,
+            "abaixo_min_chars": 28,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Envelhecimento dos efeitos visuais e CGI",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 23,
+          "exemplo_parafraseado": "Os efeitos especiais, embora possam ter sido impressionantes na época, soam datados hoje; os dinossauros parecem plásticos ou pouco convincentes para os padrões atuais.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Ritmo lento e tédio",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 23,
+          "exemplo_parafraseado": "A narrativa demora a engrenar e a primeira hora é arrastada, com trechos entediantes que não prendem a atenção.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Roteiro fraco e falta de lógica",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 23,
+          "exemplo_parafraseado": "Este grupo reclama que a história é sustentada por soluções improvisadas e diálogos simplórios, com decisões dos personagens que parecem não fazer sentido e situações que se desfazem de uma cena para outra, deixando a impressão de que o texto foi escrito às pressas e sem coerência interna.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Personagens desinteressantes e mal desenvolvidos",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 23,
+          "exemplo_parafraseado": "Os personagens humanos não cativam e suas motivações são fracas, tornando difícil se importar com o que acontece com eles.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Nostalgia como único mérito",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 23,
+          "exemplo_parafraseado": "O filme só é lembrado com carinho por causa da nostalgia; sem essa lente, a obra não se sustenta para novos espectadores.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Terror e ação pouco eficazes",
+          "mencoes_aproximadas": 3,
+          "n_reviews_analisadas": 23,
+          "exemplo_parafraseado": "As cenas de suspense e terror são fracas e repetitivas, não gerando tensão ou medo real.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews negativas deste grupo apontam principalmente para um envelhecimento dos efeitos, ritmo lento e roteiro inconsistente, com a nostalgia sendo vista como o principal fator de apreço. Este recorte específico de notas baixas destaca insatisfação com a execução técnica e narrativa, sem representar a recepção geral do filme.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 2
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "2.5": 5,
+        "3.0": 35
+      },
+      "composicao_atingida": {
+        "2.5": 24,
+        "3.0": 16
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 19,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 38,
+        "min": "2017-07-29",
+        "max": "2026-11-30",
+        "p5": "2025-11-15",
+        "p50": "2026-11-14",
+        "p95": "2026-11-29"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 24,
+          "n_alvo": 5,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 3,
+          "n_descartadas_curtas": 75,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 3,
+            "abaixo_min_chars": 75,
+            "excedente_cota": 5,
+            "duplicata": 0,
+            "outros": 0,
+            "resumo_de_trama": 1
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 16,
+          "n_alvo": 35,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 3,
+          "n_descartadas_curtas": 89,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 3,
+            "abaixo_min_chars": 89,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Efeitos visuais e técnicos",
+          "mencoes_aproximadas": 15,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As reviews elogiam os efeitos práticos e digitais, considerando-os impressionantes para a época e ainda eficazes, com destaque para a criação dos dinossauros.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Personagens infantis irritantes",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews criticam as crianças do filme, descrevendo-as como insuportáveis, mal interpretadas ou que tomam decisões estúpidas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias reviews criticam as crianças do filme, descrevendo-as como insuportáveis, mal interpretadas ou que tomam decisões estúpidas."
+        },
+        {
+          "tema": "Roteiro e lógica",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O roteiro é apontado como previsível, cheio de furos e incoerências, com personagens que agem de forma ilógica e diálogos fracos.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Ritmo e entretenimento",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews mencionam que o filme é divertido, mas outras o consideram entediante em certos momentos, com ritmo irregular.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews mencionam que o filme é divertido, mas outras o consideram entediante em certos momentos, com ritmo irregular."
+        },
+        {
+          "tema": "Nostalgia e clássico",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O filme é reconhecido como um clássico e objeto de nostalgia, mas pessoas questionam se isso é suficiente para sustentar seu status.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "O filme é reconhecido como um clássico e objeto de nostalgia, mas algumas pessoas questionam se isso é suficiente para sustentar seu status."
+        },
+        {
+          "tema": "Atuações",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As atuações são criticadas por serem fracas ou medianas, com exceção de Jeff Goldblum, que é elogiado.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "As atuações são criticadas por serem fracas ou medianas, com exceção de Jeff Goldblum, que é frequentemente elogiado."
+        }
+      ],
+      "observacao_geral": "As reviews medianas destacam os efeitos visuais marcantes e a nostalgia, mas criticam personagens infantis irritantes, furos de roteiro e atuações irregulares. Este grupo reconhece a importância histórica do filme, porém questiona seu status de obra-prima.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 13
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "3.5": 5,
+        "4.0": 15,
+        "4.5": 6,
+        "5.0": 14
+      },
+      "composicao_atingida": {
+        "3.5": 6,
+        "4.0": 9,
+        "4.5": 14,
+        "5.0": 11
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 9,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 39,
+        "min": "2025-07-03",
+        "max": "2026-12-01",
+        "p5": "2026-11-27",
+        "p50": "2026-11-30",
+        "p95": "2026-12-01"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 6,
+          "n_alvo": 5,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 28,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 28,
+            "excedente_cota": 1,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 9,
+          "n_alvo": 15,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 27,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 27,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 14,
+          "n_alvo": 6,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 21,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 21,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 11,
+          "n_alvo": 14,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 25,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 25,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Nostalgia e infância",
+          "mencoes_aproximadas": 18,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews destacam que o filme marcou a infância e desperta lembranças afetivas, sendo reassistido com carinho por quem cresceu com ele.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitas reviews destacam que o filme marcou a infância e desperta lembranças afetivas, sendo reassistido com carinho por quem cresceu com ele."
+        },
+        {
+          "tema": "Efeitos visuais e práticos",
+          "mencoes_aproximadas": 15,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Os efeitos são elogiados por ainda impressionarem, com destaque para a combinação de CGI e animatrônicos que dá realismo aos dinossauros.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Direção de Steven Spielberg",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A direção de Spielberg é exaltada como magistral, capaz de criar tensão, maravilhamento e momentos icônicos.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Trilha sonora",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A trilha sonora de John Williams é lembrada como memorável e essencial para a experiência emocionante do filme.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Elenco e atuações",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O elenco é bastante elogiado, com menções especiais às atuações de Sam Neill, Laura Dern e Jeff Goldblum.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Dinossauros e aventura",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A presença dos dinossauros e a atmosfera de aventura são pontos altos, proporcionando diversão e tensão.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews positivas destacam a nostalgia, os efeitos ainda impressionantes e a direção de Spielberg como principais qualidades. Este grupo também valoriza a trilha sonora, o elenco e a aventura com dinossauros.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 85
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 23,
+      "limiar_pp": 30.11
+    },
+    "margem_lift_pp": 30.11,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 4,
+            "de_n": 23,
+            "freq_pct": 17.4,
+            "lift_pp": 4.9,
+            "acima_da_margem": false,
+            "tema": "Ritmo lento e tédio",
+            "exemplo_parafraseado": "A narrativa demora a engrenar e a primeira hora é arrastada, com trechos entediantes que não prendem a atenção.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 5,
+            "de_n": 40,
+            "freq_pct": 12.5,
+            "lift_pp": -4.9,
+            "acima_da_margem": false,
+            "tema": "Ritmo e entretenimento",
+            "exemplo_parafraseado": "Reviews mencionam que o filme é divertido, mas outras o consideram entediante em certos momentos, com ritmo irregular.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 3,
+            "de_n": 40,
+            "freq_pct": 7.5,
+            "lift_pp": -9.9,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 4,
+            "de_n": 23,
+            "freq_pct": 17.4,
+            "lift_pp": -10.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 7,
+            "de_n": 40,
+            "freq_pct": 17.5,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": "Atuações",
+            "exemplo_parafraseado": "As atuações são criticadas por serem fracas ou medianas, com exceção de Jeff Goldblum, que é elogiado.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 11,
+            "de_n": 40,
+            "freq_pct": 27.5,
+            "lift_pp": 10.0,
+            "acima_da_margem": false,
+            "tema": "Elenco e atuações",
+            "exemplo_parafraseado": "O elenco é bastante elogiado, com menções especiais às atuações de Sam Neill, Laura Dern e Jeff Goldblum.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 8,
+            "de_n": 23,
+            "freq_pct": 34.8,
+            "lift_pp": -17.7,
+            "acima_da_margem": false,
+            "tema": "Envelhecimento dos efeitos visuais e CGI",
+            "exemplo_parafraseado": "Os efeitos especiais, embora possam ter sido impressionantes na época, soam datados hoje; os dinossauros parecem plásticos ou pouco convincentes para os padrões atuais.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 14,
+            "de_n": 40,
+            "freq_pct": 35.0,
+            "lift_pp": -17.5,
+            "acima_da_margem": false,
+            "tema": "Efeitos visuais e técnicos",
+            "exemplo_parafraseado": "As reviews elogiam os efeitos práticos e digitais, considerando-os impressionantes para a época e ainda eficazes, com destaque para a criação dos dinossauros.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 21,
+            "de_n": 40,
+            "freq_pct": 52.5,
+            "lift_pp": 17.5,
+            "acima_da_margem": false,
+            "tema": "Efeitos visuais e práticos",
+            "exemplo_parafraseado": "Os efeitos são elogiados por ainda impressionarem, com destaque para a combinação de CGI e animatrônicos que dá realismo aos dinossauros.",
+            "temas_no_mesmo_eixo": [
+              "Direção de Steven Spielberg"
+            ]
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 14,
+            "de_n": 23,
+            "freq_pct": 60.9,
+            "lift_pp": -6.6,
+            "acima_da_margem": false,
+            "tema": "Roteiro fraco e falta de lógica",
+            "exemplo_parafraseado": "Este grupo reclama que a história é sustentada por soluções improvisadas e diálogos simplórios, com decisões dos personagens que parecem não fazer sentido e situações que se desfazem de uma cena para outra, deixando a impressão de que o texto foi escrito às pressas e sem coerência interna.",
+            "temas_no_mesmo_eixo": [
+              "Personagens desinteressantes e mal desenvolvidos"
+            ]
+          },
+          "medianas": {
+            "mencoes": 27,
+            "de_n": 40,
+            "freq_pct": 67.5,
+            "lift_pp": 6.6,
+            "acima_da_margem": false,
+            "tema": "Personagens infantis irritantes",
+            "exemplo_parafraseado": "Reviews criticam as crianças do filme, descrevendo-as como insuportáveis, mal interpretadas ou que tomam decisões estúpidas.",
+            "temas_no_mesmo_eixo": [
+              "Roteiro e lógica"
+            ]
+          },
+          "positivas": {
+            "mencoes": 18,
+            "de_n": 40,
+            "freq_pct": 45.0,
+            "lift_pp": -22.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 2,
+            "de_n": 23,
+            "freq_pct": 8.7,
+            "lift_pp": -3.8,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 4,
+            "de_n": 40,
+            "freq_pct": 10.0,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 5,
+            "de_n": 40,
+            "freq_pct": 12.5,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": "Trilha sonora",
+            "exemplo_parafraseado": "A trilha sonora de John Williams é lembrada como memorável e essencial para a experiência emocionante do filme.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 2,
+            "de_n": 23,
+            "freq_pct": 8.7,
+            "lift_pp": -13.8,
+            "acima_da_margem": false,
+            "tema": "Terror e ação pouco eficazes",
+            "exemplo_parafraseado": "As cenas de suspense e terror são fracas e repetitivas, não gerando tensão ou medo real.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 5,
+            "de_n": 40,
+            "freq_pct": 12.5,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 9,
+            "de_n": 40,
+            "freq_pct": 22.5,
+            "lift_pp": 10.0,
+            "acima_da_margem": false,
+            "tema": "Dinossauros e aventura",
+            "exemplo_parafraseado": "A presença dos dinossauros e a atmosfera de aventura são pontos altos, proporcionando diversão e tensão.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 10,
+            "de_n": 23,
+            "freq_pct": 43.5,
+            "lift_pp": 1.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 16,
+            "de_n": 40,
+            "freq_pct": 40.0,
+            "lift_pp": -3.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 17,
+            "de_n": 40,
+            "freq_pct": 42.5,
+            "lift_pp": -1.0,
+            "acima_da_margem": false,
+            "tema": "Nostalgia e infância",
+            "exemplo_parafraseado": "Reviews destacam que o filme marcou a infância e desperta lembranças afetivas, sendo reassistido com carinho por quem cresceu com ele.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 10,
+            "de_n": 23,
+            "freq_pct": 43.5,
+            "lift_pp": -11.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 18,
+            "de_n": 40,
+            "freq_pct": 45.0,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": "Nostalgia e clássico",
+            "exemplo_parafraseado": "O filme é reconhecido como um clássico e objeto de nostalgia, mas pessoas questionam se isso é suficiente para sustentar seu status.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 22,
+            "de_n": 40,
+            "freq_pct": 55.0,
+            "lift_pp": 10.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 14,
+            "de_n": 23,
+            "freq_pct": 60.9,
+            "lift_pp": 3.4,
+            "acima_da_margem": false,
+            "tema": "Nostalgia como único mérito",
+            "exemplo_parafraseado": "O filme só é lembrado com carinho por causa da nostalgia; sem essa lente, a obra não se sustenta para novos espectadores.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 23,
+            "de_n": 40,
+            "freq_pct": 57.5,
+            "lift_pp": -3.4,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 19,
+            "de_n": 40,
+            "freq_pct": 47.5,
+            "lift_pp": -13.4,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 5,
+            "de_n": 23,
+            "freq_pct": 21.7,
+            "lift_pp": -5.8,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 11,
+            "de_n": 40,
+            "freq_pct": 27.5,
+            "lift_pp": 5.8,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 4,
+            "de_n": 40,
+            "freq_pct": 10.0,
+            "lift_pp": -17.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      }
+    ],
+    "contraste": "valorativo",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "execucoes/lotes/5-6-7-2026-12-01/jurassic-park/classificacao/consenso_verificado.jsonl",
+      "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "cresceu com o filme e guarda lembranças afetivas da infância ligadas a ele",
+        "tema_origem": "POS-A",
+        "bucket_origem": "positivas",
+        "tema_texto": "Nostalgia e infância",
+        "rotulo_forca": "muitos",
+        "par_recusado": "NEG-E"
+      },
+      {
+        "texto": "se impressiona com efeitos que aliam CGI e animatrônicos para dar realismo aos dinossauros",
+        "tema_origem": "POS-B",
+        "bucket_origem": "positivas",
+        "tema_texto": "Efeitos visuais e práticos",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "busca uma direção que gera tensão e maravilhamento em momentos marcantes",
+        "tema_origem": "POS-C",
+        "bucket_origem": "positivas",
+        "tema_texto": "Direção de Steven Spielberg",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "não suporta dinossauros que hoje parecem plásticos, ainda que impressionassem na época",
+        "tema_origem": "NEG-A",
+        "bucket_origem": "negativas",
+        "tema_texto": "Envelhecimento dos efeitos visuais e CGI",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "tolera mal uma trama que custa a começar e demora a prender",
+        "tema_origem": "NEG-B",
+        "bucket_origem": "negativas",
+        "tema_texto": "Ritmo lento e tédio",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 85,
+        "peso_texto": "~85% das notas",
+        "nota_de_amostra": null
+      },
+      "talvez_evite": {
+        "peso_pct": 2,
+        "peso_texto": "~2% das notas",
+        "nota_de_amostra": "amostra pequena"
+      }
+    },
+    "peso_meio": null,
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C",
+        "NEG-E"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [],
+      "talvez_evite": [
+        "NEG-C"
+      ]
+    },
+    "descartadas": [
+      {
+        "texto": "se incomoda com uma história mal amarrada, diálogos ruins e situações sem sentido",
+        "tema_origem": "NEG-C",
+        "lado": "talvez_evite",
+        "flags": [
+          "exemplo_verbatim"
+        ]
+      }
+    ],
+    "sem_condicao_publicavel": [
+      {
+        "tema_origem": "NEG-E",
+        "lado": "talvez_evite",
+        "regra": "R12",
+        "origem": "modelo"
+      }
+    ],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": {
+      "n_reprovadas": 2,
+      "n_aplicadas": 1,
+      "n_saltadas_pelo_modelo": 0,
+      "n_descartadas": 1,
+      "n_recusadas_pelo_modelo": 0
+    },
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 4,
+    "indice_escolhido": 0,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 6,
+        "n_flags": 2,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 6,
+        "n_temas_recusados": 1,
+        "n_temas_resolvidos": 7
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 7,
+        "n_flags": 4,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 7,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 7
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 7,
+        "n_flags": 4,
+        "flags": [
+          "escopo_generalizado",
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 7,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 7
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 16699,
+      "completion_tokens": 991,
+      "cache_hit_tokens": 15053,
+      "cache_miss_tokens": 1646
+    },
+    "latencia_s": 8.07,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

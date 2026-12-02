@@ -29,7 +29,6 @@
   "Química entre os protagonistas": "Chemistry between the leads",
   "A parceria entre os dois agentes é o coração do filme, com um contraste divertido entre o novato entusiasmado e o veterano cínico, e essa dinâmica sustenta o humor e o ritmo da história.": "The partnership between the two agents is the heart of the film, with an amusing contrast between the eager rookie and the cynical veteran, and that dynamic sustains the humor and the pacing of the story.",
   "O filme acerta ao não se levar a sério, misturando piadas para adultos e crianças, e essa leveza é apontada como um dos seus maiores atrativos.": "The film gets it right by not taking itself seriously, mixing jokes for adults and children, and that lightness is cited as one of its biggest draws.",
-  "Nostalgia e memória afetiva": "Nostalgia and fond memories",
   "Reviews destacam a lembrança de assistir ao filme na infância, seja em VHS ou na TV, e como essa experiência marcou a relação com a obra.": "Reviews highlight the memory of watching the film in childhood, whether on VHS or on TV, and how that experience shaped their relationship with it.",
   "Diversão descompromissada": "Carefree fun",
   "As reviews descrevem o filme como uma opção leve e divertida, ideal para assistir sem expectativas e passar um bom momento.": "The reviews describe the film as a light, fun option, ideal for watching without expectations and having a good time.",
@@ -44,5 +43,7 @@
   "não se envolve com um protagonista de carisma considerado decadente": "don't connect with a lead whose charisma is considered faded",
   "dispensa humor infantil e exagerado com cara de desenho animado": "have no patience for childish, exaggerated humor that looks like a cartoon"
  },
- "_orfaos": {}
+ "_orfaos": {
+  "Nostalgia e memória afetiva": "Nostalgia and fond memories"
+ }
 }

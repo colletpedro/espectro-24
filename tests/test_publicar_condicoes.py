@@ -321,7 +321,12 @@ def test_a_regra_reproduz_as_oito_da_lista_e_so_retem_as_tres_medidas():
     [2026-11-30, publicação do C22] +1 (`full-metal-jacket`/NEG-F, o tema "Expectativa vs. realidade"). Mesmo
     diagnóstico, MEDIDO: o tema foi PEDIDO em `temas_pedidos`, a R13 o retém (eixo `expectativa`) e NENHUMA condição
     publicada do filme tem `tema_origem` NEG-F (`publicar_condicoes.aplicar_retiradas` retirou 1 condição).
-    Igualdade exata: a regra não mudou uma linha, o catálogo mudou."""
+    Igualdade exata: a regra não mudou uma linha, o catálogo mudou.
+
+    [2026-12-02, lotes 5-7 importados à mão] +4 (`jurassic-park`/NEG-E "Nostalgia como único mérito",
+    `spirited-away`/NEG-B, `the-matrix`/NEG-C e `toy-story`/NEG-E, os três "Superestimado…"). Mesmo diagnóstico,
+    MEDIDO nos 4: eixo `expectativa`, o tema foi PEDIDO em `temas_pedidos`, a R13 o retém e NENHUMA condição
+    publicada do filme tem esse `tema_origem`. Igualdade exata: a regra não mudou uma linha, o catálogo mudou."""
     if not (RAIZ / "resultado" / "votacao-3" / "consenso.jsonl").exists():
         pytest.skip("catálogo ausente neste checkout")
     retidos = _temas_retidos_no_catalogo()
@@ -344,6 +349,11 @@ def test_a_regra_reproduz_as_oito_da_lista_e_so_retem_as_tres_medidas():
         ("seven-samurai", "NEG-E"),
         # a publicação do C22 (síntese local, 2026-11-30; ver o docstring)
         ("full-metal-jacket", "NEG-F"),
+        # os lotes 5-7 importados à mão (2026-12-02; ver o docstring)
+        ("jurassic-park", "NEG-E"),
+        ("spirited-away", "NEG-B"),
+        ("the-matrix", "NEG-C"),
+        ("toy-story", "NEG-E"),
     }
 
 

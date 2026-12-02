@@ -1,0 +1,1356 @@
+{
+  "slug": "spirited-away",
+  "data_coleta": "2026-12-01",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 4187434,
+  "reviews_url": "https://letterboxd.com/film/spirited-away/reviews/",
+  "ficha": {
+    "titulo": "A Viagem de Chihiro",
+    "sinopse_oficial": "Chihiro e seus pais estão se mudando para uma cidade diferente. A caminho da nova casa, o pai decide pegar um atalho. Eles se deparam com uma mesa repleta de comida, embora ninguém esteja por perto. Chihiro sente o perigo, mas seus pais começam a comer. Quando anoitece, eles se transformam em porcos. Agora, apenas Chihiro pode salvá-los.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Animação",
+      "Família",
+      "Fantasia",
+      "Aventura"
+    ],
+    "duracao_min": 125,
+    "diretor": "Hayao Miyazaki",
+    "diretor_transliterado": false,
+    "ano": 2001,
+    "data_estreia": "2001-07-20",
+    "fonte": "tmdb",
+    "tmdb_id": 129,
+    "tmdb_fetched_at": "2026-12-02T01:50:41+00:00",
+    "poster_path": "/hhoKhsyJ3hFaxEm5pMdZRiTu2lJ.jpg",
+    "poster_largura": 1000,
+    "poster_altura": 1500,
+    "backdrop_paths": [
+      "/dyJvKsNs2KP8qQnAXbRwDjblViy.jpg",
+      "/m4TUa2ciEWSlk37rOsjiSIvZDXE.jpg",
+      "/bVggfCvAPnFalIctxgpaCRTF97z.jpg",
+      "/hZth9NCeXvvO7Xi98d8q34e1Ier.jpg",
+      "/6oaL4DP75yABrd5EbC4H2zq5ghc.jpg",
+      "/Ab8mkHmkYADjU7wQiOkia9BzGvS.jpg",
+      "/hXd2cgvvVh1EzSxuyNysiLErjVM.jpg",
+      "/ukfI9QkU1aIhOhKXYWE9n3z1mFR.jpg",
+      "/mSDsSDwaP3E7dEfUPWy4J0djt4O.jpg",
+      "/rHi6MPPdCj775tIGOAZYJ8UZy1X.jpg"
+    ],
+    "backdrop_path": "/dyJvKsNs2KP8qQnAXbRwDjblViy.jpg",
+    "backdrop_largura": 1920,
+    "backdrop_altura": 1080,
+    "poster_sem_texto_path": "/vUn89LJRkJQJ5QiAETXVrNzVFl0.jpg",
+    "poster_sem_texto_largura": 1700,
+    "poster_sem_texto_altura": 2408,
+    "galeria_stills": [
+      {
+        "still_path": "/dxEV2zuZzCtMFc61PA8xa5t6P9I.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/peWBHe4HBIXzgF94NvYEBm2406P.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/22QSPfoHDxzExQgH1F6z39kvYkA.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/2iyAsHKMLvGqddkS4BU82fS1QT7.jpg",
+        "still_largura": 1852,
+        "still_altura": 1038
+      },
+      {
+        "still_path": "/dO1WAwGac9KgFdenoLyD8clXpsA.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/1nQSaOhMuQ91rIP7CizQFBUEF3e.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/8h4qNVrjbg8s2vngnWe0i83XJ19.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/362Yo4yd1MrU4yNC85EOeY3E1vo.jpg",
+        "still_largura": 2176,
+        "still_altura": 1222
+      },
+      {
+        "still_path": "/9o2lolGzLk6IJ9YhxNnQnoX6Kil.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/uFi9zQprNd6CinlaAE7VXTZucln.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/fCYCRR6aCtOyg0a0TgAYxeJ416T.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/qitMV0pY7MSNCe21kEN4Dh8eqIG.jpg",
+        "still_largura": 1826,
+        "still_altura": 1027
+      }
+    ],
+    "ano_fonte": null,
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "spirited-away",
+      "titulo_letterboxd": "Spirited Away",
+      "ano_letterboxd": 2001,
+      "tmdb_id_letterboxd": 129,
+      "tmdb_id_escolhido": 129,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "title",
+      "titulo_tmdb_correspondente": "Spirited Away",
+      "ano_tmdb": 2001,
+      "ano_divergente": false
+    },
+    "paises": [
+      "JP"
+    ],
+    "logo": null,
+    "titulo_difere_do_logo": false
+  },
+  "distribuicao": {
+    "n_notas_total": 4187434,
+    "por_nivel": {
+      "0.5": 3594,
+      "1.0": 9121,
+      "1.5": 4701,
+      "2.0": 29600,
+      "2.5": 30148,
+      "3.0": 207584,
+      "3.5": 249047,
+      "4.0": 994581,
+      "4.5": 620450,
+      "5.0": 2038608
+    },
+    "por_bucket": {
+      "negativas": 1,
+      "medianas": 6,
+      "positivas": 93
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "spirited-away",
+    "coletado_em": "2026-12-01",
+    "versao_coletor": "importacao_manual",
+    "ordenacao_usada": "importacao_manual",
+    "histograma_bruto": {
+      "0.5": 3594,
+      "1.0": 9121,
+      "1.5": 4701,
+      "2.0": 29600,
+      "2.5": 30148,
+      "3.0": 207584,
+      "3.5": 249047,
+      "4.0": 994581,
+      "4.5": 620450,
+      "5.0": 2038608
+    },
+    "total_notas": 4187434,
+    "contagem_bruta_por_nivel": {
+      "0.5": 36,
+      "1.0": 36,
+      "1.5": 36,
+      "2.0": 36,
+      "2.5": 108,
+      "3.0": 108,
+      "3.5": 36,
+      "4.0": 36,
+      "4.5": 36,
+      "5.0": 36
+    },
+    "ano_lancamento": 2001,
+    "ano_fonte": "importacao_manual",
+    "identidade_letterboxd": {
+      "slug": "spirited-away",
+      "titulo": "Spirited Away",
+      "ano": 2001,
+      "tmdb_id_letterboxd": 129,
+      "fonte": "importacao_manual"
+    },
+    "importacao_manual": {
+      "origem": "importacao_manual",
+      "importado_em": "2026-12-02T02:24:20+00:00",
+      "arquivos": {
+        "meta": {
+          "nome": "spirited-away-meta.json",
+          "sha256": "3852a3b607ae4385d4b7aed84c31cea50d875930ae0eb0f6442c569d844e5f24"
+        },
+        "reviews": {
+          "nome": "spirited-away.jsonl",
+          "sha256": "4fd26895ef28a9bc4ccc572b427834c0f3e9e26bf8084ef4e7432704b090c74d"
+        }
+      },
+      "n_linhas_arquivo": 504,
+      "n_linhas_descartadas": 0,
+      "linhas_descartadas": [],
+      "n_duplicadas_no_arquivo": 0,
+      "n_ja_existentes_por_id": 0,
+      "n_ja_existentes_por_url": 0,
+      "n_novas": 504,
+      "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+      "reviews_sem_data": 23,
+      "janela_temporal": "nao_calculada (depende de data)",
+      "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+      "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+      "texto": "integral declarado pelo exportador (truncada=false)",
+      "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+      "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+    },
+    "paises_tmdb": [
+      "JP"
+    ]
+  },
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 27,
+      "composicao_alvo": {
+        "0.5": 3,
+        "1.0": 8,
+        "1.5": 4,
+        "2.0": 25
+      },
+      "composicao_atingida": {
+        "0.5": 5,
+        "1.0": 6,
+        "1.5": 7,
+        "2.0": 9
+      },
+      "cascata_por_degrau": {
+        "150": 27
+      },
+      "deficit_redistribuido": 5,
+      "distribuicao_pagina_origem": {
+        "n": 27,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 25,
+        "min": "2026-09-28",
+        "max": "2026-11-30",
+        "p5": "2026-10-06",
+        "p50": "2026-11-14",
+        "p95": "2026-11-30"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 5,
+          "n_alvo": 3,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 30,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 30,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 6,
+          "n_alvo": 8,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 29,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 29,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 7,
+          "n_alvo": 4,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 29,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 29,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 9,
+          "n_alvo": 25,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 26,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 26,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Roteiro confuso e sem sentido",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 27,
+          "exemplo_parafraseado": "Reviews descrevem a história como desconexa e sem um fio condutor claro, com eventos que parecem aleatórios e sem explicação, dificultando o envolvimento com a trama.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias reviews descrevem a história como desconexa e sem um fio condutor claro, com eventos que parecem aleatórios e sem explicação, dificultando o envolvimento com a trama."
+        },
+        {
+          "tema": "Superestimado e decepcionante",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 27,
+          "exemplo_parafraseado": "Espectadores consideram o filme superestimado e relatam decepção, sentindo que não corresponde à fama e às expectativas criadas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Alguns espectadores consideram o filme superestimado e relatam decepção, sentindo que não corresponde à fama e às expectativas criadas."
+        },
+        {
+          "tema": "Animação bonita, mas insuficiente",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 27,
+          "exemplo_parafraseado": "A animação é elogiada pela beleza, porém vista como o único ponto positivo em meio a críticas à história e ao desenvolvimento.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A animação é frequentemente elogiada pela beleza, porém vista como o único ponto positivo em meio a críticas à história e ao desenvolvimento."
+        },
+        {
+          "tema": "Personagens e diálogos fracos",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 27,
+          "exemplo_parafraseado": "Críticas apontam personagens pouco cativantes ou irritantes, diálogos sem riqueza e falta de conexão emocional com a jornada.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Ritmo lento e entediante",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 27,
+          "exemplo_parafraseado": "O ritmo é descrito como arrastado, com sequências longas e momentos de tédio que tornam a experiência cansativa para espectadores.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "O ritmo é descrito como arrastado, com sequências longas e momentos de tédio que tornam a experiência cansativa para parte do público."
+        },
+        {
+          "tema": "Tom assustador ou desconfortável",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 27,
+          "exemplo_parafraseado": "Reviews mencionam cenas traumatizantes ou uma atmosfera opressiva que gerou aversão ao filme, especialmente em revisões posteriores.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews mencionam cenas traumatizantes ou uma atmosfera opressiva que gerou aversão ao filme, especialmente em revisões posteriores."
+        }
+      ],
+      "observacao_geral": "As reviews negativas deste grupo destacam principalmente a confusão narrativa, a percepção de superestimação e a desconexão com os personagens, apesar de reconhecerem a qualidade da animação. Este recorte reflete insatisfação com o roteiro e o ritmo, sem representar a recepção geral do filme.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "quantidade_fallback": "aceito",
+      "share_real": 1
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "2.5": 5,
+        "3.0": 35
+      },
+      "composicao_atingida": {
+        "2.5": 17,
+        "3.0": 23
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 12,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2025-11-03",
+        "max": "2026-12-01",
+        "p5": "2026-11-04",
+        "p50": "2026-11-27",
+        "p95": "2026-11-30"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 17,
+          "n_alvo": 5,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 87,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 87,
+            "excedente_cota": 4,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 23,
+          "n_alvo": 35,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 84,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 84,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Roteiro confuso ou mal desenvolvido",
+          "mencoes_aproximadas": 18,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews medianas consideram a trama confusa, com eventos desconexos e relações entre personagens pouco desenvolvidas, o que prejudica o envolvimento com a história.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Diversas reviews medianas consideram a trama confusa, com eventos desconexos e relações entre personagens pouco desenvolvidas, o que prejudica o envolvimento com a história."
+        },
+        {
+          "tema": "Superestimado / hype excessivo",
+          "mencoes_aproximadas": 15,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Pessoas deste grupo acham que o filme é superestimado e não corresponde à fama de obra-prima, gerando decepção frente às altas expectativas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias pessoas deste grupo acham que o filme é superestimado e não corresponde à fama de obra-prima, gerando decepção frente às altas expectativas."
+        },
+        {
+          "tema": "Personagens pouco cativantes ou mal explorados",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews apontam que personagens como Haku e Sem Rosto são mal desenvolvidos ou têm motivações confusas, dificultando a conexão emocional.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews apontam que personagens como Haku e Sem Rosto são mal desenvolvidos ou têm motivações confusas, dificultando a conexão emocional."
+        },
+        {
+          "tema": "Ritmo lento ou arrastado",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Há menções de que o filme é longo e cansa em certos momentos, com trechos que poderiam ser mais ágeis.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Mensagens simplistas ou superficiais",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Comentários criticam a abordagem de temas como ganância e trabalho por serem maniqueístas ou pouco aprofundados.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Alguns comentários criticam a abordagem de temas como ganância e trabalho por serem maniqueístas ou pouco aprofundados."
+        },
+        {
+          "tema": "Animação e trilha sonora elogiadas",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A qualidade visual e a música são destacadas como pontos fortes, mesmo quando a história não agrada.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A qualidade visual e a música são frequentemente destacadas como pontos fortes, mesmo quando a história não agrada."
+        }
+      ],
+      "observacao_geral": "As reviews medianas analisadas destacam principalmente problemas de roteiro, ritmo e desenvolvimento de personagens, além de considerarem o filme superestimado, embora reconheçam a qualidade da animação e da trilha sonora.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 6
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 30,
+      "composicao_alvo": {
+        "3.5": 3,
+        "4.0": 10,
+        "4.5": 6,
+        "5.0": 21
+      },
+      "composicao_atingida": {
+        "3.5": 8,
+        "4.0": 5,
+        "4.5": 9,
+        "5.0": 8
+      },
+      "cascata_por_degrau": {
+        "150": 30
+      },
+      "deficit_redistribuido": 8,
+      "distribuicao_pagina_origem": {
+        "n": 30,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 28,
+        "min": "2026-11-22",
+        "max": "2026-12-01",
+        "p5": "2026-11-26",
+        "p50": "2026-11-30",
+        "p95": "2026-12-01"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 8,
+          "n_alvo": 3,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 28,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 28,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 5,
+          "n_alvo": 10,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 30,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 30,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 9,
+          "n_alvo": 6,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 27,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 27,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 8,
+          "n_alvo": 21,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 28,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 28,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "animação e estética visual",
+          "mencoes_aproximadas": 18,
+          "n_reviews_analisadas": 30,
+          "exemplo_parafraseado": "A qualidade da animação e a beleza visual são destacadas, com espectadores elogiando cada quadro como uma obra de arte.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A qualidade da animação e a beleza visual são frequentemente destacadas, com muitos elogiando cada quadro como uma obra de arte."
+        },
+        {
+          "tema": "trilha sonora e efeitos sonoros",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 30,
+          "exemplo_parafraseado": "A música e os efeitos sonoros são mencionados como elementos que enriquecem a experiência, com espectadores os considerando entre os melhores aspectos do filme.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A música e os efeitos sonoros são mencionados como elementos que enriquecem a experiência, com alguns os considerando entre os melhores aspectos do filme."
+        },
+        {
+          "tema": "construção de mundo e imaginação",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 30,
+          "exemplo_parafraseado": "O universo criado é descrito como fascinante e imaginativo, com detalhes que prendem a atenção e convidam a explorar mais.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "amadurecimento e desenvolvimento da protagonista",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 30,
+          "exemplo_parafraseado": "A jornada de crescimento da personagem principal é elogiada por mostrar sua evolução de uma criança medrosa para alguém mais independente e confiante.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "temas e mensagens profundas",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 30,
+          "exemplo_parafraseado": "Espectadores destacam as reflexões sobre identidade, ganância, natureza e amadurecimento, considerando que o filme transmite mensagens significativas sobre a vida real.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitos destacam as reflexões sobre identidade, ganância, natureza e amadurecimento, considerando que o filme transmite mensagens significativas sobre a vida real."
+        },
+        {
+          "tema": "experiência mágica e imersiva",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 30,
+          "exemplo_parafraseado": "As reviews descrevem uma sensação de encantamento e imersão, como se o espectador fosse transportado para dentro daquele mundo.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews positivas destacam a animação impecável, a trilha sonora marcante e a riqueza do universo criado, além de valorizarem a jornada de amadurecimento da protagonista e as mensagens simbólicas do filme. Este grupo demonstra forte apego emocional e admiração pela obra, frequentemente associando-a a memórias afetivas e à maestria de Miyazaki.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 93
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 27,
+      "limiar_pp": 27.79
+    },
+    "margem_lift_pp": 27.79,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 4,
+            "de_n": 27,
+            "freq_pct": 14.8,
+            "lift_pp": -2.7,
+            "acima_da_margem": false,
+            "tema": "Ritmo lento e entediante",
+            "exemplo_parafraseado": "O ritmo é descrito como arrastado, com sequências longas e momentos de tédio que tornam a experiência cansativa para espectadores.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 7,
+            "de_n": 40,
+            "freq_pct": 17.5,
+            "lift_pp": 2.7,
+            "acima_da_margem": false,
+            "tema": "Ritmo lento ou arrastado",
+            "exemplo_parafraseado": "Há menções de que o filme é longo e cansa em certos momentos, com trechos que poderiam ser mais ágeis.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 2,
+            "de_n": 30,
+            "freq_pct": 6.7,
+            "lift_pp": -10.8,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 3,
+            "de_n": 27,
+            "freq_pct": 11.1,
+            "lift_pp": 1.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 2,
+            "de_n": 40,
+            "freq_pct": 5.0,
+            "lift_pp": -6.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 3,
+            "de_n": 30,
+            "freq_pct": 10.0,
+            "lift_pp": -1.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 13,
+            "de_n": 27,
+            "freq_pct": 48.1,
+            "lift_pp": -5.2,
+            "acima_da_margem": false,
+            "tema": "Animação bonita, mas insuficiente",
+            "exemplo_parafraseado": "A animação é elogiada pela beleza, porém vista como o único ponto positivo em meio a críticas à história e ao desenvolvimento.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 16,
+            "de_n": 40,
+            "freq_pct": 40.0,
+            "lift_pp": -13.3,
+            "acima_da_margem": false,
+            "tema": "Animação e trilha sonora elogiadas",
+            "exemplo_parafraseado": "A qualidade visual e a música são destacadas como pontos fortes, mesmo quando a história não agrada.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 16,
+            "de_n": 30,
+            "freq_pct": 53.3,
+            "lift_pp": 5.2,
+            "acima_da_margem": false,
+            "tema": "animação e estética visual",
+            "exemplo_parafraseado": "A qualidade da animação e a beleza visual são destacadas, com espectadores elogiando cada quadro como uma obra de arte.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 17,
+            "de_n": 27,
+            "freq_pct": 63.0,
+            "lift_pp": -7.0,
+            "acima_da_margem": false,
+            "tema": "Roteiro confuso e sem sentido",
+            "exemplo_parafraseado": "Reviews descrevem a história como desconexa e sem um fio condutor claro, com eventos que parecem aleatórios e sem explicação, dificultando o envolvimento com a trama.",
+            "temas_no_mesmo_eixo": [
+              "Personagens e diálogos fracos"
+            ]
+          },
+          "medianas": {
+            "mencoes": 28,
+            "de_n": 40,
+            "freq_pct": 70.0,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": "Roteiro confuso ou mal desenvolvido",
+            "exemplo_parafraseado": "Reviews medianas consideram a trama confusa, com eventos desconexos e relações entre personagens pouco desenvolvidas, o que prejudica o envolvimento com a história.",
+            "temas_no_mesmo_eixo": [
+              "Personagens pouco cativantes ou mal explorados"
+            ]
+          },
+          "positivas": {
+            "mencoes": 21,
+            "de_n": 30,
+            "freq_pct": 70.0,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": "construção de mundo e imaginação",
+            "exemplo_parafraseado": "O universo criado é descrito como fascinante e imaginativo, com detalhes que prendem a atenção e convidam a explorar mais.",
+            "temas_no_mesmo_eixo": [
+              "amadurecimento e desenvolvimento da protagonista"
+            ]
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 3,
+            "de_n": 27,
+            "freq_pct": 11.1,
+            "lift_pp": -12.2,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 7,
+            "de_n": 40,
+            "freq_pct": 17.5,
+            "lift_pp": -5.8,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 7,
+            "de_n": 30,
+            "freq_pct": 23.3,
+            "lift_pp": 5.8,
+            "acima_da_margem": false,
+            "tema": "trilha sonora e efeitos sonoros",
+            "exemplo_parafraseado": "A música e os efeitos sonoros são mencionados como elementos que enriquecem a experiência, com espectadores os considerando entre os melhores aspectos do filme.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 8,
+            "de_n": 27,
+            "freq_pct": 29.6,
+            "lift_pp": 3.0,
+            "acima_da_margem": false,
+            "tema": "Tom assustador ou desconfortável",
+            "exemplo_parafraseado": "Reviews mencionam cenas traumatizantes ou uma atmosfera opressiva que gerou aversão ao filme, especialmente em revisões posteriores.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 8,
+            "de_n": 40,
+            "freq_pct": 20.0,
+            "lift_pp": -9.6,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 8,
+            "de_n": 30,
+            "freq_pct": 26.7,
+            "lift_pp": -3.0,
+            "acima_da_margem": false,
+            "tema": "experiência mágica e imersiva",
+            "exemplo_parafraseado": "As reviews descrevem uma sensação de encantamento e imersão, como se o espectador fosse transportado para dentro daquele mundo.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 12,
+            "de_n": 27,
+            "freq_pct": 44.4,
+            "lift_pp": -0.6,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 18,
+            "de_n": 40,
+            "freq_pct": 45.0,
+            "lift_pp": 0.6,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 7,
+            "de_n": 30,
+            "freq_pct": 23.3,
+            "lift_pp": -21.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 9,
+            "de_n": 27,
+            "freq_pct": 33.3,
+            "lift_pp": -20.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 12,
+            "de_n": 40,
+            "freq_pct": 30.0,
+            "lift_pp": -23.3,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 16,
+            "de_n": 30,
+            "freq_pct": 53.3,
+            "lift_pp": 20.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 17,
+            "de_n": 27,
+            "freq_pct": 63.0,
+            "lift_pp": -2.0,
+            "acima_da_margem": false,
+            "tema": "Superestimado e decepcionante",
+            "exemplo_parafraseado": "Espectadores consideram o filme superestimado e relatam decepção, sentindo que não corresponde à fama e às expectativas criadas.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 26,
+            "de_n": 40,
+            "freq_pct": 65.0,
+            "lift_pp": 2.0,
+            "acima_da_margem": false,
+            "tema": "Superestimado / hype excessivo",
+            "exemplo_parafraseado": "Pessoas deste grupo acham que o filme é superestimado e não corresponde à fama de obra-prima, gerando decepção frente às altas expectativas.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 14,
+            "de_n": 30,
+            "freq_pct": 46.7,
+            "lift_pp": -18.3,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 5,
+            "de_n": 27,
+            "freq_pct": 18.5,
+            "lift_pp": -4.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 9,
+            "de_n": 40,
+            "freq_pct": 22.5,
+            "lift_pp": 4.0,
+            "acima_da_margem": false,
+            "tema": "Mensagens simplistas ou superficiais",
+            "exemplo_parafraseado": "Comentários criticam a abordagem de temas como ganância e trabalho por serem maniqueístas ou pouco aprofundados.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 4,
+            "de_n": 30,
+            "freq_pct": 13.3,
+            "lift_pp": -9.2,
+            "acima_da_margem": false,
+            "tema": "temas e mensagens profundas",
+            "exemplo_parafraseado": "Espectadores destacam as reflexões sobre identidade, ganância, natureza e amadurecimento, considerando que o filme transmite mensagens significativas sobre a vida real.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      }
+    ],
+    "contraste": "valorativo",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "execucoes/lotes/5-6-7-2026-12-01/sessao_b/spirited-away/classificacao/consenso_verificado.jsonl",
+      "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "valoriza animação tão cuidada que cada quadro parece obra de arte",
+        "tema_origem": "POS-A",
+        "bucket_origem": "positivas",
+        "tema_texto": "animação e estética visual",
+        "rotulo_forca": "cerca de metade"
+      },
+      {
+        "texto": "se importa com música e efeitos sonoros que enriquecem a experiência",
+        "tema_origem": "POS-B",
+        "bucket_origem": "positivas",
+        "tema_texto": "trilha sonora e efeitos sonoros",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "busca um universo fascinante e imaginativo, cheio de detalhes a explorar",
+        "tema_origem": "POS-C",
+        "bucket_origem": "positivas",
+        "tema_texto": "construção de mundo e imaginação",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "se interessa por uma protagonista que evolui de medrosa a independente e confiante",
+        "tema_origem": "POS-D",
+        "bucket_origem": "positivas",
+        "tema_texto": "amadurecimento e desenvolvimento da protagonista",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "se incomoda com histórias desconexas, sem fio condutor e de eventos inexplicados",
+        "tema_origem": "NEG-A",
+        "bucket_origem": "negativas",
+        "tema_texto": "Roteiro confuso e sem sentido",
+        "rotulo_forca": "muitos"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 93,
+        "peso_texto": "~93% das notas",
+        "nota_de_amostra": "amostra pequena"
+      },
+      "talvez_evite": {
+        "peso_pct": 1,
+        "peso_texto": "~1% das notas",
+        "nota_de_amostra": "amostra pequena"
+      }
+    },
+    "peso_meio": null,
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C",
+        "POS-D"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [],
+      "talvez_evite": [
+        "NEG-B",
+        "NEG-C"
+      ]
+    },
+    "descartadas": [
+      {
+        "texto": "se frustra quando a fama e as expectativas não se confirmam",
+        "tema_origem": "NEG-B",
+        "lado": "talvez_evite",
+        "flags": [
+          "sem_discriminacao"
+        ]
+      },
+      {
+        "texto": "tolera uma animação bela mesmo quando a história e o desenvolvimento deixam a desejar",
+        "tema_origem": "NEG-C",
+        "lado": "talvez_evite",
+        "flags": [
+          "sem_discriminacao"
+        ]
+      }
+    ],
+    "sem_condicao_publicavel": [],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": {
+      "n_reprovadas": 2,
+      "n_aplicadas": 0,
+      "n_saltadas_pelo_modelo": 0,
+      "n_descartadas": 2,
+      "n_recusadas_pelo_modelo": 0
+    },
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 4,
+    "indice_escolhido": 2,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 7,
+        "n_flags": 4,
+        "flags": [
+          "exemplo_verbatim",
+          "sem_discriminacao",
+          "tema_verbatim"
+        ],
+        "n_temas_cobertos": 7,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 7
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 7,
+        "n_flags": 4,
+        "flags": [
+          "comprimento",
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 7,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 7
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 7,
+        "n_flags": 2,
+        "flags": [
+          "sem_discriminacao"
+        ],
+        "n_temas_cobertos": 7,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 7
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 16958,
+      "completion_tokens": 924,
+      "cache_hit_tokens": 15072,
+      "cache_miss_tokens": 1886
+    },
+    "latencia_s": 6.25,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

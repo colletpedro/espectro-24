@@ -173,6 +173,47 @@
    "titulo_difere_do_logo": false,
    "tmdb_id": 15804
   },
+  "a-dogs-will": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 116,
+    "file_path": "/uq8zLuDwKzrlkZJjFWAAlEm6s4N.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 762,
+    "medida_w500": {
+     "altura_medida": 76,
+     "contraste_wcag": 18.883,
+     "croma_medio": 0.0,
+     "fracao_escura": 0.0,
+     "fracao_opaca": 0.4643,
+     "largura_medida": 500,
+     "luminancia_media": 1.0,
+     "luminancia_relativa_media": 1.0,
+     "pixels_opacos": 17644,
+     "saturacao_media": 0.0,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "A Dog's Will",
+    "vote_average": 0.0,
+    "vote_count": 0
+   },
+   "logos_disponiveis": {
+    "en": 1,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 1,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 40096
+  },
   "a-fistful-of-dollars": {
    "classe": "escuro_mono",
    "classe_medida": "escuro_mono",
@@ -623,6 +664,47 @@
    "reutiliza_logo_pt": false,
    "titulo_difere_do_logo": false,
    "tmdb_id": 299534
+  },
+  "back-to-the-future": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 24,
+    "file_path": "/7hXsyx9em5FhNdeEf0tehFmG06r.svg",
+    "file_type": "svg",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 54,
+    "medida_w500": {
+     "altura_medida": 223,
+     "contraste_wcag": 9.557,
+     "croma_medio": 0.7672,
+     "fracao_escura": 0.0,
+     "fracao_opaca": 0.5844,
+     "largura_medida": 500,
+     "luminancia_media": 0.6564,
+     "luminancia_relativa_media": 0.4814,
+     "pixels_opacos": 65159,
+     "saturacao_media": 0.817,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Back to the Future",
+    "vote_average": 3.334,
+    "vote_count": 1
+   },
+   "logos_disponiveis": {
+    "en": 16,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 16,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 105
   },
   "barbie": {
    "classe": "claro",
@@ -1566,6 +1648,47 @@
    "reutiliza_logo_pt": true,
    "titulo_difere_do_logo": false,
    "tmdb_id": 489925
+  },
+  "elite-squad": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 138,
+    "file_path": "/uUx1Oft1dqQKXxQ9dyuGgDDCA9M.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 798,
+    "medida_w500": {
+     "altura_medida": 86,
+     "contraste_wcag": 7.21,
+     "croma_medio": 0.024,
+     "fracao_escura": 0.2241,
+     "fracao_opaca": 0.4899,
+     "largura_medida": 497,
+     "luminancia_media": 0.5362,
+     "luminancia_relativa_media": 0.3509,
+     "pixels_opacos": 20938,
+     "saturacao_media": 0.0472,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Elite Squad",
+    "vote_average": 3.334,
+    "vote_count": 1
+   },
+   "logos_disponiveis": {
+    "en": 3,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 3,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 7347
   },
   "everything-everywhere-all-at-once": {
    "classe": "claro",
@@ -2632,6 +2755,47 @@
    "reutiliza_logo_pt": false,
    "titulo_difere_do_logo": false,
    "tmdb_id": 889737
+  },
+  "jurassic-park": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 24,
+    "file_path": "/djIhZiHr974aA5Cyprgal4YAJDl.svg",
+    "file_type": "svg",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 32,
+    "medida_w500": {
+     "altura_medida": 372,
+     "contraste_wcag": 5.634,
+     "croma_medio": 0.3241,
+     "fracao_escura": 0.4942,
+     "fracao_opaca": 0.7002,
+     "largura_medida": 500,
+     "luminancia_media": 0.3189,
+     "luminancia_relativa_media": 0.2633,
+     "pixels_opacos": 130243,
+     "saturacao_media": 0.3908,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Jurassic Park",
+    "vote_average": 3.334,
+    "vote_count": 1
+   },
+   "logos_disponiveis": {
+    "en": 16,
+    "outros_ignorados": 0,
+    "sem_idioma": 3
+   },
+   "logos_total": 19,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 329
   },
   "la-haine": {
    "classe": "claro",
@@ -4027,6 +4191,47 @@
    "titulo_difere_do_logo": false,
    "tmdb_id": 346
   },
+  "shrek": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 1232,
+    "file_path": "/mEtAnquVJzgMwmBeZNw4fhccj2s.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 4304,
+    "medida_w500": {
+     "altura_medida": 143,
+     "contraste_wcag": 7.177,
+     "croma_medio": 0.454,
+     "fracao_escura": 0.0011,
+     "fracao_opaca": 0.3614,
+     "largura_medida": 500,
+     "luminancia_media": 0.589,
+     "luminancia_relativa_media": 0.3491,
+     "pixels_opacos": 25840,
+     "saturacao_media": 0.697,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Shrek",
+    "vote_average": 3.334,
+    "vote_count": 1
+   },
+   "logos_disponiveis": {
+    "en": 13,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 13,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 808
+  },
   "shutter-island": {
    "classe": "claro",
    "classe_medida": "claro",
@@ -4231,6 +4436,47 @@
    "reutiliza_logo_pt": false,
    "titulo_difere_do_logo": false,
    "tmdb_id": 569094
+  },
+  "spirited-away": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 176,
+    "file_path": "/iXlYeSfA0ZZhqFoSsA8uSX4iaDW.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 1687,
+    "medida_w500": {
+     "altura_medida": 52,
+     "contraste_wcag": 18.883,
+     "croma_medio": 0.0,
+     "fracao_escura": 0.0,
+     "fracao_opaca": 0.1982,
+     "largura_medida": 500,
+     "luminancia_media": 1.0,
+     "luminancia_relativa_media": 1.0,
+     "pixels_opacos": 5153,
+     "saturacao_media": 0.0,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Spirited Away",
+    "vote_average": 3.334,
+    "vote_count": 1
+   },
+   "logos_disponiveis": {
+    "en": 6,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 6,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 129
   },
   "star-wars": {
    "classe": "claro",
@@ -4888,6 +5134,88 @@
    "titulo_difere_do_logo": false,
    "tmdb_id": 8587
   },
+  "the-lord-of-the-rings-the-fellowship-of-the-ring": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 909,
+    "file_path": "/87sl6r7n7Qx0fALtLZFxM3mU3KM.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 4320,
+    "medida_w500": {
+     "altura_medida": 105,
+     "contraste_wcag": 11.483,
+     "croma_medio": 0.3289,
+     "fracao_escura": 0.0,
+     "fracao_opaca": 0.2896,
+     "largura_medida": 499,
+     "luminancia_media": 0.7703,
+     "luminancia_relativa_media": 0.5885,
+     "pixels_opacos": 15174,
+     "saturacao_media": 0.3879,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "The Lord of the Rings: The Fellowship of the Ring",
+    "vote_average": 3.334,
+    "vote_count": 2
+   },
+   "logos_disponiveis": {
+    "en": 19,
+    "outros_ignorados": 0,
+    "sem_idioma": 1
+   },
+   "logos_total": 20,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 120
+  },
+  "the-lord-of-the-rings-the-return-of-the-king": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 445,
+    "file_path": "/mZtF6SOsVddoK3I3VLi2oTZ5BR2.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 2100,
+    "medida_w500": {
+     "altura_medida": 106,
+     "contraste_wcag": 11.866,
+     "croma_medio": 0.3072,
+     "fracao_escura": 0.0,
+     "fracao_opaca": 0.2904,
+     "largura_medida": 500,
+     "luminancia_media": 0.7842,
+     "luminancia_relativa_media": 0.6098,
+     "pixels_opacos": 15391,
+     "saturacao_media": 0.3617,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "The Lord of the Rings: The Return of the King",
+    "vote_average": 2.542,
+    "vote_count": 5
+   },
+   "logos_disponiveis": {
+    "en": 19,
+    "outros_ignorados": 0,
+    "sem_idioma": 1
+   },
+   "logos_total": 20,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 122
+  },
   "the-lord-of-the-rings-the-two-towers": {
    "classe": "claro",
    "classe_medida": "claro",
@@ -4928,6 +5256,47 @@
    "reutiliza_logo_pt": false,
    "titulo_difere_do_logo": false,
    "tmdb_id": 121
+  },
+  "the-matrix": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 24,
+    "file_path": "/xslT5YyQOaqcVKAZxcoq2YbcbEf.svg",
+    "file_type": "svg",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 143,
+    "medida_w500": {
+     "altura_medida": 84,
+     "contraste_wcag": 16.709,
+     "croma_medio": 0.0619,
+     "fracao_escura": 0.0,
+     "fracao_opaca": 0.1865,
+     "largura_medida": 500,
+     "luminancia_media": 0.9443,
+     "luminancia_relativa_media": 0.8791,
+     "pixels_opacos": 7831,
+     "saturacao_media": 0.0647,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "The Matrix",
+    "vote_average": 3.334,
+    "vote_count": 1
+   },
+   "logos_disponiveis": {
+    "en": 17,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 17,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 603
   },
   "the-northman": {
    "classe": "claro",
@@ -5256,6 +5625,47 @@
    "reutiliza_logo_pt": false,
    "titulo_difere_do_logo": false,
    "tmdb_id": 278
+  },
+  "the-shining": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 681,
+    "file_path": "/7Qc7geNI4C4i9A1OFk0aPe5VYzn.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 4319,
+    "medida_w500": {
+     "altura_medida": 79,
+     "contraste_wcag": 18.883,
+     "croma_medio": 0.0,
+     "fracao_escura": 0.0,
+     "fracao_opaca": 0.6433,
+     "largura_medida": 500,
+     "luminancia_media": 1.0,
+     "luminancia_relativa_media": 1.0,
+     "pixels_opacos": 25411,
+     "saturacao_media": 0.0,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "The Shining",
+    "vote_average": 3.334,
+    "vote_count": 1
+   },
+   "logos_disponiveis": {
+    "en": 9,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 9,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 694
   },
   "the-silence-of-the-lambs": {
    "classe": "claro",
@@ -5667,6 +6077,47 @@
    "titulo_difere_do_logo": false,
    "tmdb_id": 106646
   },
+  "titanic-1997": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 367,
+    "file_path": "/rLzHguwcdni9Jam8rMtMlg5XG2D.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 1717,
+    "medida_w500": {
+     "altura_medida": 107,
+     "contraste_wcag": 9.134,
+     "croma_medio": 0.1633,
+     "fracao_escura": 0.0231,
+     "fracao_opaca": 0.3962,
+     "largura_medida": 500,
+     "luminancia_media": 0.6598,
+     "luminancia_relativa_media": 0.4579,
+     "pixels_opacos": 21195,
+     "saturacao_media": 0.2816,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Titanic",
+    "vote_average": 5.778,
+    "vote_count": 9
+   },
+   "logos_disponiveis": {
+    "en": 24,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 24,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 597
+  },
   "top-gun-maverick": {
    "classe": "claro",
    "classe_medida": "claro",
@@ -5707,6 +6158,47 @@
    "reutiliza_logo_pt": false,
    "titulo_difere_do_logo": false,
    "tmdb_id": 361743
+  },
+  "toy-story": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 1064,
+    "file_path": "/eX8LcW1zdjxvWNB5ZsZuhPO7NtP.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 1413,
+    "medida_w500": {
+     "altura_medida": 377,
+     "contraste_wcag": 8.005,
+     "croma_medio": 0.741,
+     "fracao_escura": 0.3594,
+     "fracao_opaca": 0.7487,
+     "largura_medida": 500,
+     "luminancia_media": 0.5051,
+     "luminancia_relativa_media": 0.3951,
+     "pixels_opacos": 141137,
+     "saturacao_media": 0.8385,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Toy Story",
+    "vote_average": 6.2,
+    "vote_count": 10
+   },
+   "logos_disponiveis": {
+    "en": 14,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 14,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 862
   },
   "transformers": {
    "classe": "escuro_mono",

@@ -1,0 +1,1279 @@
+{
+  "slug": "a-dogs-will",
+  "data_coleta": "2026-12-01",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 131880,
+  "reviews_url": "https://letterboxd.com/film/a-dogs-will/reviews/",
+  "ficha": {
+    "titulo": "O Auto da Compadecida",
+    "sinopse_oficial": "As aventuras dos nordestinos João Grilo, um sertanejo pobre e mentiroso, e Chicó, o mais covarde dos homens. Ambos lutam pelo pão de cada dia e atravessam por vários episódios enganando a todos do pequeno vilarejo de Taperoá, no sertão da Paraíba. A salvação da dupla acontece com a aparição da Nossa Senhora. Adaptação da obra de Ariano Suassuna.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Comédia",
+      "Drama",
+      "Fantasia",
+      "Romance"
+    ],
+    "duracao_min": 104,
+    "diretor": "Guel Arraes",
+    "diretor_transliterado": false,
+    "ano": 2000,
+    "data_estreia": "2000-09-15",
+    "fonte": "tmdb",
+    "tmdb_id": 40096,
+    "tmdb_fetched_at": "2026-12-02T01:47:32+00:00",
+    "poster_path": "/y3IhuITELtprMhUd7bccu629rba.jpg",
+    "poster_largura": 1067,
+    "poster_altura": 1600,
+    "backdrop_paths": [
+      "/alQqTpmEkxSLgajfEYTsTH6nAKB.jpg",
+      "/aiPwQvYaM8t868QritCBrh1B04Y.jpg",
+      "/j601nB1RoOI1iGsuYMdNNBwjrqb.jpg",
+      "/xw1gA0lm0AEhGLoR6sE8IYCQAV4.jpg",
+      "/xf5LitErZM7DEDd3nz72D7mtRXR.jpg",
+      "/mp46BHNOUKXBFux2DbuEQkU2qpZ.jpg"
+    ],
+    "backdrop_path": "/alQqTpmEkxSLgajfEYTsTH6nAKB.jpg",
+    "backdrop_largura": 1920,
+    "backdrop_altura": 1080,
+    "poster_sem_texto_path": "/vtelCNmF6ipa4LeCl2rKEZIras3.jpg",
+    "poster_sem_texto_largura": 1000,
+    "poster_sem_texto_altura": 1500,
+    "galeria_stills": [
+      {
+        "still_path": "/alQqTpmEkxSLgajfEYTsTH6nAKB.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/j601nB1RoOI1iGsuYMdNNBwjrqb.jpg",
+        "still_largura": 1280,
+        "still_altura": 720
+      },
+      {
+        "still_path": "/xw1gA0lm0AEhGLoR6sE8IYCQAV4.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/xf5LitErZM7DEDd3nz72D7mtRXR.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/mp46BHNOUKXBFux2DbuEQkU2qpZ.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      }
+    ],
+    "ano_fonte": null,
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "a-dogs-will",
+      "titulo_letterboxd": "A Dog's Will",
+      "ano_letterboxd": 2000,
+      "tmdb_id_letterboxd": 40096,
+      "tmdb_id_escolhido": 40096,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "alternative_title",
+      "titulo_tmdb_correspondente": "A Dog's Will",
+      "ano_tmdb": 2000,
+      "ano_divergente": false
+    },
+    "paises": [
+      "BR"
+    ],
+    "logo": null,
+    "titulo_difere_do_logo": false
+  },
+  "distribuicao": {
+    "n_notas_total": 131880,
+    "por_nivel": {
+      "0.5": 344,
+      "1.0": 383,
+      "1.5": 315,
+      "2.0": 1018,
+      "2.5": 1002,
+      "3.0": 3741,
+      "3.5": 5384,
+      "4.0": 21153,
+      "4.5": 15294,
+      "5.0": 83246
+    },
+    "por_bucket": {
+      "negativas": 2,
+      "medianas": 4,
+      "positivas": 95
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "a-dogs-will",
+    "coletado_em": "2026-12-01",
+    "versao_coletor": "importacao_manual",
+    "ordenacao_usada": "importacao_manual",
+    "histograma_bruto": {
+      "0.5": 344,
+      "1.0": 383,
+      "1.5": 315,
+      "2.0": 1018,
+      "2.5": 1002,
+      "3.0": 3741,
+      "3.5": 5384,
+      "4.0": 21153,
+      "4.5": 15294,
+      "5.0": 83246
+    },
+    "total_notas": 131880,
+    "contagem_bruta_por_nivel": {
+      "0.5": 36,
+      "1.0": 36,
+      "1.5": 36,
+      "2.0": 36,
+      "2.5": 108,
+      "3.0": 108,
+      "3.5": 36,
+      "4.0": 36,
+      "4.5": 36,
+      "5.0": 36
+    },
+    "ano_lancamento": 2000,
+    "ano_fonte": "importacao_manual",
+    "identidade_letterboxd": {
+      "slug": "a-dogs-will",
+      "titulo": "A Dog's Will",
+      "ano": 2000,
+      "tmdb_id_letterboxd": 40096,
+      "fonte": "importacao_manual"
+    },
+    "importacao_manual": {
+      "origem": "importacao_manual",
+      "importado_em": "2026-12-02T02:24:09+00:00",
+      "arquivos": {
+        "meta": {
+          "nome": "a-dogs-will-meta.json",
+          "sha256": "faeb44e203debc4ae066bba494b92c7994fcc7627139009bb53b87d7c564439e"
+        },
+        "reviews": {
+          "nome": "a-dogs-will.jsonl",
+          "sha256": "bf92bcf574d23861ae7b8abfcb32e5d46cd40beab7cab041838d7da5c281af77"
+        }
+      },
+      "n_linhas_arquivo": 504,
+      "n_linhas_descartadas": 0,
+      "linhas_descartadas": [],
+      "n_duplicadas_no_arquivo": 0,
+      "n_ja_existentes_por_id": 0,
+      "n_ja_existentes_por_url": 0,
+      "n_novas": 504,
+      "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+      "reviews_sem_data": 14,
+      "janela_temporal": "nao_calculada (depende de data)",
+      "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+      "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+      "texto": "integral declarado pelo exportador (truncada=false)",
+      "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+      "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+    },
+    "paises_tmdb": [
+      "BR"
+    ]
+  },
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "0.5": 7,
+        "1.0": 7,
+        "1.5": 6,
+        "2.0": 20
+      },
+      "composicao_atingida": {
+        "0.5": 8,
+        "1.0": 7,
+        "1.5": 15,
+        "2.0": 10
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 10,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 39,
+        "min": "2022-08-17",
+        "max": "2026-10-20",
+        "p5": "2022-09-04",
+        "p50": "2025-01-03",
+        "p95": "2026-09-04"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 8,
+          "n_alvo": 7,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 26,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 26,
+            "excedente_cota": 2,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 7,
+          "n_alvo": 7,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 29,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 29,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 15,
+          "n_alvo": 6,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 18,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 18,
+            "excedente_cota": 1,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 10,
+          "n_alvo": 20,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 26,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 26,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Falta de graça e comédia sem humor",
+          "mencoes_aproximadas": 14,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Pessoas relatam que as piadas não provocam riso, soando forçadas, infantis ou repetitivas, e que a tentativa de fazer humor cansa rápido.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias pessoas relatam que as piadas não provocam riso, soando forçadas, infantis ou repetitivas, e que a tentativa de fazer humor cansa rápido."
+        },
+        {
+          "tema": "Montagem e edição caóticas",
+          "mencoes_aproximadas": 11,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Relatos apontam cortes abruptos e desconexos, com cenas que parecem picotadas de uma minissérie, prejudicando o ritmo e a fluidez da narrativa.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Diversos relatos apontam cortes abruptos e desconexos, com cenas que parecem picotadas de uma minissérie, prejudicando o ritmo e a fluidez da narrativa."
+        },
+        {
+          "tema": "Atuações exageradas e de novela",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As críticas mencionam atores gritando e gesticulando em excesso, com um estilo teatral que lembra telenovela e afasta o espectador.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Nota inflada e suspeita de manipulação",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Espectadores questionam a posição elevada do filme em rankings, atribuindo-a a um esforço coordenado de usuários brasileiros para inflar a nota artificialmente.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitos questionam a posição elevada do filme em rankings, atribuindo-a a um esforço coordenado de usuários brasileiros para inflar a nota artificialmente."
+        },
+        {
+          "tema": "Aparência de produção televisiva e técnica pobre",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O filme é descrito como tendo qualidade de programa de TV, com direção limitada, fotografia sem inspiração e efeitos visuais toscos.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Ritmo arrastado e cansativo",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Pessoas acham o filme longo demais para a história que conta, com momentos maçantes e uma sensação de exaustão durante a exibição.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas pessoas acham o filme longo demais para a história que conta, com momentos maçantes e uma sensação de exaustão durante a exibição."
+        }
+      ],
+      "observacao_geral": "As reviews negativas deste grupo destacam problemas de humor, montagem e atuação, além de questionarem a alta nota do filme em plataformas. A insatisfação é atribuída à estética televisiva e à percepção de que o filme é supervalorizado.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 2
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "2.5": 8,
+        "3.0": 32
+      },
+      "composicao_atingida": {
+        "2.5": 8,
+        "3.0": 32
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 0,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 39,
+        "min": "2024-09-07",
+        "max": "2026-11-25",
+        "p5": "2025-08-15",
+        "p50": "2026-04-27",
+        "p95": "2026-10-24"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 8,
+          "n_alvo": 8,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 4,
+          "n_descartadas_curtas": 65,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 4,
+            "abaixo_min_chars": 65,
+            "excedente_cota": 31,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 32,
+          "n_alvo": 32,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 73,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 73,
+            "excedente_cota": 2,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Humor datado ou pouco engraçado",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Pessoas relatam que as piadas soam ultrapassadas e que o humor forçado ou regional nem sempre funciona, fazendo com que certos momentos pareçam mais irritantes do que engraçados.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Parte do público considera que as piadas envelheceram e que o tom exagerado soa mais bobo do que engraçado, embora reconheça o valor cultural da obra."
+        },
+        {
+          "tema": "Montagem acelerada e ritmo irregular",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A edição picotada e o ritmo acelerado são apontados como confusos, com cortes que às vezes cansam e prejudicam a fluidez da narrativa.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Expectativa frustrada e superestimação",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Espectadores dizem que o filme é superestimado e que a experiência não correspondeu à fama de clássico absoluto da comédia nacional.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Há quem diga que o filme é superestimado e que a experiência não correspondeu à fama de clássico absoluto da comédia nacional."
+        },
+        {
+          "tema": "Tom teatral e adaptação da peça",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A encenação lembra uma peça de teatro filmada, o que para pessoas funciona bem e para outras soa artificial ou excessivamente teatral.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A encenação lembra uma peça de teatro filmada, o que para algumas pessoas funciona bem e para outras soa artificial ou excessivamente teatral."
+        },
+        {
+          "tema": "Sátira social e crítica religiosa",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A obra é vista como uma comédia inteligente que expõe ganância, hipocrisia e manipulação religiosa, embora a mensagem nem sempre agrade a todos.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Elenco e atuações",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As atuações são elogiadas pela química e pelo carisma, mas há ressalvas sobre sotaques e interpretações que soam forçadas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews medianas apontam uma admiração contida: reconhecem o valor cultural e alguns momentos divertidos, mas destacam humor datado, montagem picotada e expectativas não correspondidas. Este grupo vê o filme como um clássico com qualidades, porém com obstáculos que impedem uma conexão mais entusiasmada.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "quantidade_fallback": "aceito",
+      "share_real": 4
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "3.5": 2,
+        "4.0": 7,
+        "4.5": 5,
+        "5.0": 26
+      },
+      "composicao_atingida": {
+        "3.5": 7,
+        "4.0": 7,
+        "4.5": 13,
+        "5.0": 13
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 13,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 38,
+        "min": "2021-05-09",
+        "max": "2026-11-29",
+        "p5": "2023-11-21",
+        "p50": "2026-11-13",
+        "p95": "2026-11-28"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 7,
+          "n_alvo": 2,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 28,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 28,
+            "excedente_cota": 1,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 7,
+          "n_alvo": 7,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 27,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 27,
+            "excedente_cota": 1,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 13,
+          "n_alvo": 5,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 21,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 21,
+            "excedente_cota": 1,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 13,
+          "n_alvo": 26,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 23,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 23,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Humor e comédia",
+          "mencoes_aproximadas": 28,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As reviews destacam que o filme é muito engraçado, com um humor inteligente e situações cômicas que fazem rir do início ao fim, sendo considerado um dos melhores do gênero no cinema brasileiro.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Atuações e elenco",
+          "mencoes_aproximadas": 22,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Este grupo elogia as atuações, especialmente a química entre os protagonistas e a performance de Fernanda Montenegro, considerando o elenco impecável e memorável.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Crítica social e sátira",
+          "mencoes_aproximadas": 18,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As reviews positivas apontam que o filme faz uma sátira social afiada, abordando desigualdade, corrupção e exploração no sertão nordestino de forma crítica e bem-humorada.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Cultura e identidade nordestina",
+          "mencoes_aproximadas": 16,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O grupo destaca a forte representação da cultura nordestina, com regionalismo, tradições e personagens que refletem a identidade do povo brasileiro.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Personagens marcantes",
+          "mencoes_aproximadas": 15,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "João Grilo e Chicó são citados como personagens icônicos e carismáticos, com uma dinâmica perfeita que torna o filme envolvente e memorável.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Estética teatral e visual",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews elogiam a estética teatral, as cores e a fotografia, incluindo referências à xilogravura e à representação visual do céu e do inferno, consideradas impressionantes.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitas reviews elogiam a estética teatral, as cores e a fotografia, incluindo referências à xilogravura e à representação visual do céu e do inferno, consideradas impressionantes."
+        }
+      ],
+      "observacao_geral": "As reviews positivas analisadas destacam o humor, as atuações e a crítica social presente no filme, além da representação da cultura nordestina e da estética teatral. Este grupo específico valoriza especialmente a comédia e a identidade brasileira retratada na obra.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 95
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 40,
+      "limiar_pp": 22.83
+    },
+    "margem_lift_pp": 22.83,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 14,
+            "de_n": 40,
+            "freq_pct": 35.0,
+            "lift_pp": 10.0,
+            "acima_da_margem": false,
+            "tema": "Montagem e edição caóticas",
+            "exemplo_parafraseado": "Relatos apontam cortes abruptos e desconexos, com cenas que parecem picotadas de uma minissérie, prejudicando o ritmo e a fluidez da narrativa.",
+            "temas_no_mesmo_eixo": [
+              "Ritmo arrastado e cansativo"
+            ]
+          },
+          "medianas": {
+            "mencoes": 10,
+            "de_n": 40,
+            "freq_pct": 25.0,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": "Montagem acelerada e ritmo irregular",
+            "exemplo_parafraseado": "A edição picotada e o ritmo acelerado são apontados como confusos, com cortes que às vezes cansam e prejudicam a fluidez da narrativa.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 8,
+            "de_n": 40,
+            "freq_pct": 20.0,
+            "lift_pp": -15.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 16,
+            "de_n": 40,
+            "freq_pct": 40.0,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": "Atuações exageradas e de novela",
+            "exemplo_parafraseado": "As críticas mencionam atores gritando e gesticulando em excesso, com um estilo teatral que lembra telenovela e afasta o espectador.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 9,
+            "de_n": 40,
+            "freq_pct": 22.5,
+            "lift_pp": -25.0,
+            "acima_da_margem": false,
+            "tema": "Elenco e atuações",
+            "exemplo_parafraseado": "As atuações são elogiadas pela química e pelo carisma, mas há ressalvas sobre sotaques e interpretações que soam forçadas.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 19,
+            "de_n": 40,
+            "freq_pct": 47.5,
+            "lift_pp": 7.5,
+            "acima_da_margem": false,
+            "tema": "Atuações e elenco",
+            "exemplo_parafraseado": "Este grupo elogia as atuações, especialmente a química entre os protagonistas e a performance de Fernanda Montenegro, considerando o elenco impecável e memorável.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 9,
+            "de_n": 40,
+            "freq_pct": 22.5,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": "Aparência de produção televisiva e técnica pobre",
+            "exemplo_parafraseado": "O filme é descrito como tendo qualidade de programa de TV, com direção limitada, fotografia sem inspiração e efeitos visuais toscos.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 7,
+            "de_n": 40,
+            "freq_pct": 17.5,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 12,
+            "de_n": 40,
+            "freq_pct": 30.0,
+            "lift_pp": 7.5,
+            "acima_da_margem": false,
+            "tema": "Estética teatral e visual",
+            "exemplo_parafraseado": "Reviews elogiam a estética teatral, as cores e a fotografia, incluindo referências à xilogravura e à representação visual do céu e do inferno, consideradas impressionantes.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 27,
+            "de_n": 40,
+            "freq_pct": 67.5,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 28,
+            "de_n": 40,
+            "freq_pct": 70.0,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 23,
+            "de_n": 40,
+            "freq_pct": 57.5,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": "Personagens marcantes",
+            "exemplo_parafraseado": "João Grilo e Chicó são citados como personagens icônicos e carismáticos, com uma dinâmica perfeita que torna o filme envolvente e memorável.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 4,
+            "de_n": 40,
+            "freq_pct": 10.0,
+            "lift_pp": 5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 0,
+            "de_n": 40,
+            "freq_pct": 0.0,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 2,
+            "de_n": 40,
+            "freq_pct": 5.0,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 16,
+            "de_n": 40,
+            "freq_pct": 40.0,
+            "lift_pp": -22.5,
+            "acima_da_margem": false,
+            "tema": "Falta de graça e comédia sem humor",
+            "exemplo_parafraseado": "Pessoas relatam que as piadas não provocam riso, soando forçadas, infantis ou repetitivas, e que a tentativa de fazer humor cansa rápido.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 23,
+            "de_n": 40,
+            "freq_pct": 57.5,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": "Humor datado ou pouco engraçado",
+            "exemplo_parafraseado": "Pessoas relatam que as piadas soam ultrapassadas e que o humor forçado ou regional nem sempre funciona, fazendo com que certos momentos pareçam mais irritantes do que engraçados.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 25,
+            "de_n": 40,
+            "freq_pct": 62.5,
+            "lift_pp": 5.0,
+            "acima_da_margem": false,
+            "tema": "Humor e comédia",
+            "exemplo_parafraseado": "As reviews destacam que o filme é muito engraçado, com um humor inteligente e situações cômicas que fazem rir do início ao fim, sendo considerado um dos melhores do gênero no cinema brasileiro.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 12,
+            "de_n": 40,
+            "freq_pct": 30.0,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 12,
+            "de_n": 40,
+            "freq_pct": 30.0,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 12,
+            "de_n": 40,
+            "freq_pct": 30.0,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 21,
+            "de_n": 40,
+            "freq_pct": 52.5,
+            "lift_pp": 5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 19,
+            "de_n": 40,
+            "freq_pct": 47.5,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": "Tom teatral e adaptação da peça",
+            "exemplo_parafraseado": "A encenação lembra uma peça de teatro filmada, o que para pessoas funciona bem e para outras soa artificial ou excessivamente teatral.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 18,
+            "de_n": 40,
+            "freq_pct": 45.0,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 20,
+            "de_n": 40,
+            "freq_pct": 50.0,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 19,
+            "de_n": 40,
+            "freq_pct": 47.5,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": "Expectativa frustrada e superestimação",
+            "exemplo_parafraseado": "Espectadores dizem que o filme é superestimado e que a experiência não correspondeu à fama de clássico absoluto da comédia nacional.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 9,
+            "de_n": 40,
+            "freq_pct": 22.5,
+            "lift_pp": -27.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 23,
+            "de_n": 40,
+            "freq_pct": 57.5,
+            "lift_pp": 7.5,
+            "acima_da_margem": false,
+            "tema": "Nota inflada e suspeita de manipulação",
+            "exemplo_parafraseado": "Espectadores questionam a posição elevada do filme em rankings, atribuindo-a a um esforço coordenado de usuários brasileiros para inflar a nota artificialmente.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 18,
+            "de_n": 40,
+            "freq_pct": 45.0,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": "Sátira social e crítica religiosa",
+            "exemplo_parafraseado": "A obra é vista como uma comédia inteligente que expõe ganância, hipocrisia e manipulação religiosa, embora a mensagem nem sempre agrade a todos.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 20,
+            "de_n": 40,
+            "freq_pct": 50.0,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": "Crítica social e sátira",
+            "exemplo_parafraseado": "As reviews positivas apontam que o filme faz uma sátira social afiada, abordando desigualdade, corrupção e exploração no sertão nordestino de forma crítica e bem-humorada.",
+            "temas_no_mesmo_eixo": [
+              "Cultura e identidade nordestina"
+            ]
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": null,
+          "positivas": null
+        }
+      }
+    ],
+    "contraste": "valorativo",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "execucoes/lotes/5-6-7-2026-12-01/sessao_b/a-dogs-will/classificacao/consenso_verificado.jsonl",
+      "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "busca uma comédia que faça rir do início ao fim, com situações cômicas inteligentes",
+        "tema_origem": "POS-A",
+        "bucket_origem": "positivas",
+        "tema_texto": "Humor e comédia",
+        "rotulo_forca": "a maioria"
+      },
+      {
+        "texto": "valoriza a química entre protagonistas e uma atuação marcante de Fernanda Montenegro",
+        "tema_origem": "POS-B",
+        "bucket_origem": "positivas",
+        "tema_texto": "Atuações e elenco",
+        "rotulo_forca": "cerca de metade"
+      },
+      {
+        "texto": "aprecia sátira social afiada sobre desigualdade e exploração no sertão nordestino",
+        "tema_origem": "POS-C",
+        "bucket_origem": "positivas",
+        "tema_texto": "Crítica social e sátira",
+        "rotulo_forca": "muitos"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "se incomoda com piadas forçadas, infantis ou repetitivas que não provocam riso",
+        "tema_origem": "NEG-A",
+        "bucket_origem": "negativas",
+        "tema_texto": "Falta de graça e comédia sem humor",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "se irrita com cortes abruptos e cenas picotadas que prejudicam o ritmo da narrativa",
+        "tema_origem": "NEG-B",
+        "bucket_origem": "negativas",
+        "tema_texto": "Montagem e edição caóticas",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "evita atores que gritam e gesticulam em excesso, com estilo teatral de novela",
+        "tema_origem": "NEG-C",
+        "bucket_origem": "negativas",
+        "tema_texto": "Atuações exageradas e de novela",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 95,
+        "peso_texto": "~95% das notas",
+        "nota_de_amostra": null
+      },
+      "talvez_evite": {
+        "peso_pct": 2,
+        "peso_texto": "~2% das notas",
+        "nota_de_amostra": null
+      }
+    },
+    "peso_meio": null,
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [],
+      "talvez_evite": []
+    },
+    "descartadas": [],
+    "sem_condicao_publicavel": [],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": null,
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 3,
+    "indice_escolhido": 1,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 6,
+        "n_flags": 2,
+        "flags": [
+          "comprimento",
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 6,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 6
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 6,
+        "n_flags": 0,
+        "flags": [],
+        "n_temas_cobertos": 6,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 6
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 6,
+        "n_flags": 0,
+        "flags": [],
+        "n_temas_cobertos": 6,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 6
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 11733,
+      "completion_tokens": 789,
+      "cache_hit_tokens": 11265,
+      "cache_miss_tokens": 468
+    },
+    "latencia_s": 5.4,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

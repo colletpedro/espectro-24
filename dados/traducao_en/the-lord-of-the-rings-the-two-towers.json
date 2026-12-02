@@ -16,13 +16,11 @@
   "Críticas mencionam que a única personagem feminina relevante tem papel acessório, o que incomodou parte do público.": "Reviews mention that the only significant female character has a secondary role, which bothered a portion of the audience.",
   "Reviews medianas consideram o filme excessivamente longo e lento, com trechos que parecem se estender sem necessidade, tornando a experiência cansativa em certos momentos.": "Middling reviews consider the film excessively long and slow, with stretches that seem to go on unnecessarily, making the experience tiring at certain moments.",
   "Este grupo aponta que a continuação não mantém o mesmo nível de interesse do filme anterior, sendo visto como inferior em construção e envolvimento.": "This group points out that the sequel does not maintain the same level of interest as the previous film, being seen as inferior in construction and engagement.",
-  "Batalhas e cenas de ação": "Battles and action scenes",
   "As sequências de batalha dividem opiniões: reviews medianas as consideram visualmente impressionantes e empolgantes, enquanto outras as acham superestimadas ou excessivamente longas.": "The battle sequences divide opinion: middling reviews find them visually impressive and exciting, while others find them overrated or excessively long.",
   "Personagens e dinâmicas": "Characters and dynamics",
   "O trio formado por Aragorn, Legolas e Gimli é bastante elogiado, assim como a dupla de hobbits e o personagem Gollum, que gera reações variadas, sendo considerado interessante por uns e irritante por outros.": "The trio of Aragorn, Legolas and Gimli is widely praised, as is the pair of hobbits and the character Gollum, who generates varied reactions, being considered interesting by some and irritating by others.",
   "Estrutura de filme do meio": "Middle-film structure",
   "Reviews medianas descrevem a obra como uma ponte entre o primeiro e o terceiro filme, sentindo que a trama principal pouco avança e que o longa serve apenas para preparar o desfecho.": "Middling reviews describe the work as a bridge between the first and third films, feeling that the main plot advances little and that the film serves only to prepare the ending.",
-  "Efeitos visuais e técnicos": "Visual and technical effects",
   "Os aspectos técnicos, como efeitos práticos, fotografia e trilha sonora, são reconhecidos como de alta qualidade, mas nem sempre suficientes para despertar envolvimento emocional duradouro.": "The technical aspects, such as practical effects, cinematography and score, are recognized as high quality, but not always enough to inspire lasting emotional involvement.",
   "Batalha do Abismo de Helm e cenas de ação": "Battle of Helm's Deep and action scenes",
   "A sequência da batalha no Abismo de Helm é citada como o ponto alto do filme, com destaque para sua escala épica, coreografia impressionante e tensão, sendo considerada por espectadores como a melhor cena de ação de toda a trilogia.": "The battle sequence at Helm's Deep is cited as the high point of the film, with emphasis on its epic scale, impressive choreography and tension, and is considered by viewers to be the best action scene of the entire trilogy.",
@@ -41,5 +39,8 @@
   "evita histórias que não despertam interesse e tornam difícil se importar": "steer clear of stories that do not spark interest and make it hard to care",
   "se irrita com personagens superficiais, sem carisma e que não evoluem": "get irritated by superficial, uncharismatic characters who do not evolve"
  },
- "_orfaos": {}
+ "_orfaos": {
+  "Batalhas e cenas de ação": "Battles and action scenes",
+  "Efeitos visuais e técnicos": "Visual and technical effects"
+ }
 }

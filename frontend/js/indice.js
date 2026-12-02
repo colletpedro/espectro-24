@@ -273,6 +273,48 @@ window.ESPECTRO_INDICE = {
    "titulo_difere_do_logo": true
   },
   {
+   "slug": "a-dogs-will",
+   "titulo": "O Auto da Compadecida",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "A Dog's Will",
+   "chave_slug": "a dogs will",
+   "ano": 2000,
+   "diretor": "Guel Arraes",
+   "generos": [
+    "Comédia",
+    "Drama",
+    "Fantasia",
+    "Romance"
+   ],
+   "imagens": {
+    "backdrop_path": "/alQqTpmEkxSLgajfEYTsTH6nAKB.jpg",
+    "backdrop_largura": 1920,
+    "backdrop_altura": 1080
+   },
+   "stills": [
+    "/alQqTpmEkxSLgajfEYTsTH6nAKB.jpg",
+    "/j601nB1RoOI1iGsuYMdNNBwjrqb.jpg",
+    "/xw1gA0lm0AEhGLoR6sE8IYCQAV4.jpg",
+    "/xf5LitErZM7DEDd3nz72D7mtRXR.jpg",
+    "/mp46BHNOUKXBFux2DbuEQkU2qpZ.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 2,
+    "medianas": 4,
+    "positivas": 95
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "tom_atmosfera",
+   "estreia": "2000-09-15",
+   "entrada": "2026-12-02",
+   "paises": [
+    "BR"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
    "slug": "a-fistful-of-dollars",
    "titulo": "Por um Punhado de Dólares",
    "titulo_nativo": null,
@@ -832,6 +874,54 @@ window.ESPECTRO_INDICE = {
    "titulo_difere_do_logo": false
   },
   {
+   "slug": "back-to-the-future",
+   "titulo": "De Volta para o Futuro",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Back to the Future",
+   "chave_slug": "back to the future",
+   "ano": 1985,
+   "diretor": "Robert Zemeckis",
+   "generos": [
+    "Aventura",
+    "Comédia",
+    "Ficção científica"
+   ],
+   "imagens": {
+    "backdrop_path": "/5bzPWQ2dFUl2aZKkp7ILJVVkRed.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/5bzPWQ2dFUl2aZKkp7ILJVVkRed.jpg",
+    "/2H2YYbn8wDzYXtak83Md6PAwMdp.jpg",
+    "/9TspQ3nOC5WVWBvztOSmhIPkM0I.jpg",
+    "/mqNU1BytVJnrmMyxalqs9F0vgBf.jpg",
+    "/xLHJJzXiE7TqUqHmIia4uvFI3Lg.jpg",
+    "/877f7BJivcS7Gz13WnHxMI1sSD7.jpg",
+    "/lqfVLFVXcHE2dovbHtRts7IjXdQ.jpg",
+    "/hpFGu9sTzNDBVwW8pX73ez55UB6.jpg",
+    "/3rEIxeD5SFPQ01crteorUTC9wl4.jpg",
+    "/9rok8bzQm3pmg3pNeZltpchKshG.jpg",
+    "/jQxgdBeywDRV5xz7iwsgNWntHq0.jpg",
+    "/uBpgDbSqBPBiYElbpsEcPkgvuBP.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 2,
+    "medianas": 11,
+    "positivas": 88
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "expectativa",
+   "estreia": "1985-07-03",
+   "entrada": "2026-12-02",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
    "slug": "barbie",
    "titulo": "Barbie",
    "titulo_nativo": null,
@@ -1030,7 +1120,7 @@ window.ESPECTRO_INDICE = {
    },
    "contraste": "valorativo",
    "eixos_acima": [],
-   "assunto_comum": "expectativa",
+   "assunto_comum": "atuacao",
    "estreia": "1997-10-07",
    "entrada": "2026-11-26",
    "paises": [
@@ -1133,7 +1223,7 @@ window.ESPECTRO_INDICE = {
    },
    "contraste": "valorativo",
    "eixos_acima": [],
-   "assunto_comum": "expectativa",
+   "assunto_comum": "impacto_emocional",
    "estreia": "2006-06-08",
    "entrada": "2026-09-17",
    "paises": [
@@ -1714,7 +1804,7 @@ window.ESPECTRO_INDICE = {
    },
    "contraste": "valorativo",
    "eixos_acima": [],
-   "assunto_comum": "comparacoes",
+   "assunto_comum": "atuacao",
    "estreia": "2012-12-25",
    "entrada": "2026-09-17",
    "paises": [
@@ -1973,7 +2063,7 @@ window.ESPECTRO_INDICE = {
    },
    "contraste": "valorativo",
    "eixos_acima": [],
-   "assunto_comum": "comparacoes",
+   "assunto_comum": "direcao_imagem",
    "estreia": "2024-02-27",
    "entrada": "2026-08-22",
    "paises": [
@@ -2038,6 +2128,54 @@ window.ESPECTRO_INDICE = {
     "titulo": "Eighth Grade"
    },
    "titulo_difere_do_logo": true
+  },
+  {
+   "slug": "elite-squad",
+   "titulo": "Tropa de Elite",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Elite Squad",
+   "chave_slug": "elite squad",
+   "ano": 2007,
+   "diretor": "José Padilha",
+   "generos": [
+    "Drama",
+    "Ação",
+    "Crime"
+   ],
+   "imagens": {
+    "backdrop_path": "/huUgrGkCetYSkDl5fMvZCXCbFKl.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/huUgrGkCetYSkDl5fMvZCXCbFKl.jpg",
+    "/5sHJwXD8eR30WN8HxmQV6mEoHrw.jpg",
+    "/toTvLL9gJs6g12wY5pdjSrU5nTf.jpg",
+    "/tGb044NgQYQJr58fta5O3OB6SpQ.jpg",
+    "/wQivPkRjRwDsUk9NL2H5F14GF8q.jpg",
+    "/cVd5jWij8YERFxL88D1R9XVxwzy.jpg",
+    "/o0lBoLMYJtkFgDOTAwWmYIWHdD9.jpg",
+    "/qScq6ZNmLVQ9BovqEDLJr7lVdTV.jpg",
+    "/978ALxGu5TGwg06ffGnatmJkZ1D.jpg",
+    "/tSRgKE6x9iiibhjD3vNiLCBEQ3U.jpg",
+    "/1JNl2d55elaUAmUxp1haWmEI9H7.jpg",
+    "/kzHoBwidKAQKcmh1uqsfWwQ3SIV.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 2,
+    "medianas": 8,
+    "positivas": 90
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "critica_social",
+   "estreia": "2007-10-05",
+   "entrada": "2026-12-02",
+   "paises": [
+    "BR"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
   },
   {
    "slug": "everything-everywhere-all-at-once",
@@ -2131,7 +2269,7 @@ window.ESPECTRO_INDICE = {
    },
    "contraste": "valorativo",
    "eixos_acima": [],
-   "assunto_comum": "tom_atmosfera",
+   "assunto_comum": "ritmo",
    "estreia": "1999-07-16",
    "entrada": "2026-11-30",
    "paises": [
@@ -3393,6 +3531,53 @@ window.ESPECTRO_INDICE = {
     "classe": "claro",
     "titulo": "Coringa: Delírio a Dois"
    },
+   "titulo_difere_do_logo": false
+  },
+  {
+   "slug": "jurassic-park",
+   "titulo": "Jurassic Park: O Parque dos Dinossauros",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Jurassic Park",
+   "chave_slug": "jurassic park",
+   "ano": 1993,
+   "diretor": "Steven Spielberg",
+   "generos": [
+    "Aventura",
+    "Ficção científica"
+   ],
+   "imagens": {
+    "backdrop_path": "/f082quUW2kAtZXFZVGEfhwacZoG.jpg",
+    "backdrop_largura": 1920,
+    "backdrop_altura": 1080
+   },
+   "stills": [
+    "/f082quUW2kAtZXFZVGEfhwacZoG.jpg",
+    "/4SyDTF02R5BepqSdQmOaNCHObzF.jpg",
+    "/7G7fY6A3q3ZqLEsCNn7QJAtSiZ.jpg",
+    "/qEb40gA5dYgaWZ2X0FHvQKOhWVr.jpg",
+    "/fcErc5zyvou7y8v5w8keO0CpunG.jpg",
+    "/bG2LrYX7Vl6Kb0sbLNUKdD6mPt7.jpg",
+    "/4rBeHucd8TTfJOaer7wqfJDQJpI.jpg",
+    "/A6TDieDeaHyK35hJNBLDfefMvPx.jpg",
+    "/dkuwHFjBweVx7Zr2KgWo5M0xNNj.jpg",
+    "/icGVWOH8DuvOCjkbLPC3fTSNING.jpg",
+    "/nLW1XrWvscaOSHZ6gVDZyH8QZ3T.jpg",
+    "/tfbbtG0AmZp8MDqwDRaO0suSIRl.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 2,
+    "medianas": 13,
+    "positivas": 85
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "expectativa",
+   "estreia": "1993-06-11",
+   "entrada": "2026-12-02",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
    "titulo_difere_do_logo": false
   },
   {
@@ -5189,6 +5374,56 @@ window.ESPECTRO_INDICE = {
    "titulo_difere_do_logo": false
   },
   {
+   "slug": "shrek",
+   "titulo": "Shrek",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Shrek",
+   "chave_slug": "shrek",
+   "ano": 2001,
+   "diretor": "Andrew Adamson",
+   "generos": [
+    "Animação",
+    "Comédia",
+    "Fantasia",
+    "Aventura",
+    "Família"
+   ],
+   "imagens": {
+    "backdrop_path": "/2Biv1mSzaaxWOqvcnDZn4GcYEAb.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/2Biv1mSzaaxWOqvcnDZn4GcYEAb.jpg",
+    "/sRvXNDItGlWCqtO3j6wks52FmbD.jpg",
+    "/2l5UHZBcp9cx1PwKLdisJ0gV9jB.jpg",
+    "/aXFKBfPvZa4NFmqyvG8sno19A0k.jpg",
+    "/j46mGvyoGK9TBH2c1syEg6jGSAO.jpg",
+    "/zmBgIAfGz4TlwL6wuD6g0taEAvb.jpg",
+    "/xFb2VglYrfqY01SBDmjhIqoY5GW.jpg",
+    "/18cuKl8MHUHxHuhkY2fLw12FYmK.jpg",
+    "/4xGL3KQbmLmWWLTnTmprcqRvmdp.jpg",
+    "/c61R7sb6fE5CJV6MrZexx2r2SZV.jpg",
+    "/huDB7wxtC65na18nXB1OlDOyQ2S.jpg",
+    "/qHCZIRS9YTMSV2nSSbpILkyTPJK.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 2,
+    "medianas": 12,
+    "positivas": 85
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "tom_atmosfera",
+   "estreia": "2001-05-18",
+   "entrada": "2026-12-02",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
    "slug": "shutter-island",
    "titulo": "Ilha do Medo",
    "titulo_nativo": null,
@@ -5459,6 +5694,55 @@ window.ESPECTRO_INDICE = {
     "classe": "claro",
     "titulo": "Homem-Aranha: Através do Aranhaverso"
    },
+   "titulo_difere_do_logo": false
+  },
+  {
+   "slug": "spirited-away",
+   "titulo": "A Viagem de Chihiro",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Spirited Away",
+   "chave_slug": "spirited away",
+   "ano": 2001,
+   "diretor": "Hayao Miyazaki",
+   "generos": [
+    "Animação",
+    "Família",
+    "Fantasia",
+    "Aventura"
+   ],
+   "imagens": {
+    "backdrop_path": "/dyJvKsNs2KP8qQnAXbRwDjblViy.jpg",
+    "backdrop_largura": 1920,
+    "backdrop_altura": 1080
+   },
+   "stills": [
+    "/dxEV2zuZzCtMFc61PA8xa5t6P9I.jpg",
+    "/peWBHe4HBIXzgF94NvYEBm2406P.jpg",
+    "/22QSPfoHDxzExQgH1F6z39kvYkA.jpg",
+    "/2iyAsHKMLvGqddkS4BU82fS1QT7.jpg",
+    "/dO1WAwGac9KgFdenoLyD8clXpsA.jpg",
+    "/1nQSaOhMuQ91rIP7CizQFBUEF3e.jpg",
+    "/8h4qNVrjbg8s2vngnWe0i83XJ19.jpg",
+    "/362Yo4yd1MrU4yNC85EOeY3E1vo.jpg",
+    "/9o2lolGzLk6IJ9YhxNnQnoX6Kil.jpg",
+    "/uFi9zQprNd6CinlaAE7VXTZucln.jpg",
+    "/fCYCRR6aCtOyg0a0TgAYxeJ416T.jpg",
+    "/qitMV0pY7MSNCe21kEN4Dh8eqIG.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 1,
+    "medianas": 6,
+    "positivas": 93
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "expectativa",
+   "estreia": "2001-07-20",
+   "entrada": "2026-12-02",
+   "paises": [
+    "JP"
+   ],
+   "logo": null,
    "titulo_difere_do_logo": false
   },
   {
@@ -6235,6 +6519,109 @@ window.ESPECTRO_INDICE = {
    "titulo_difere_do_logo": false
   },
   {
+   "slug": "the-lord-of-the-rings-the-fellowship-of-the-ring",
+   "titulo": "O Senhor dos Anéis: A Sociedade do Anel",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "The Lord of the Rings: The Fellowship of the Ring",
+   "chave_slug": "the lord of the rings the fellowship of the ring",
+   "ano": 2001,
+   "diretor": "Peter Jackson",
+   "generos": [
+    "Aventura",
+    "Fantasia",
+    "Ação"
+   ],
+   "imagens": {
+    "backdrop_path": "/z51Wzj94hvAIsWfknifKTqKJRwp.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/7OfW7ON5xVKgZzcfjqGCB9zGjkh.jpg",
+    "/oiwc338EoBgS4sEI2ixAny4KQKg.jpg",
+    "/tqj7NKj11keFuLzPsBDMUq2dOUO.jpg",
+    "/3h6iaoCWldcSS4sVBhTEVMroFvs.jpg",
+    "/sfs1fEcg6GA8WaVjZYj4C5LjCmm.jpg",
+    "/cjThOe6Z16E2EgmhUKjKCdZynQt.jpg",
+    "/4BEE96MnraIINPbYdTKAvyuzXu.jpg",
+    "/lqfPg1CAJezp3iwtQghl0skDwbm.jpg",
+    "/6PXi4rEno07osnQLaDDWzyDd8tw.jpg",
+    "/eM7lZkN3kyHEd32lN16iVo4pVjx.jpg",
+    "/oOa02JinhnXVCC9O4NtLr7hUmEN.jpg",
+    "/w7WFfdTDGmqatojc7BAfXV7ilUT.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 2,
+    "medianas": 7,
+    "positivas": 91
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "expectativa",
+   "estreia": "2001-12-18",
+   "entrada": "2026-12-02",
+   "paises": [
+    "NZ",
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
+   "slug": "the-lord-of-the-rings-the-return-of-the-king",
+   "titulo": "O Senhor dos Anéis: O Retorno do Rei",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "The Lord of the Rings: The Return of the King",
+   "chave_slug": "the lord of the rings the return of the king",
+   "ano": 2003,
+   "diretor": "Peter Jackson",
+   "generos": [
+    "Aventura",
+    "Fantasia",
+    "Ação"
+   ],
+   "imagens": {
+    "backdrop_path": "/ctiw6FZK4N36LmkjSklWEbuvlq9.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/ctiw6FZK4N36LmkjSklWEbuvlq9.jpg",
+    "/2u7zbn8EudG6kLlBzUYqP8RyFU4.jpg",
+    "/39qSE0gIgbYHIhIgWgWytfFicXb.jpg",
+    "/ol3ZbJFkawkiQTtlXBwiLpwmvYz.jpg",
+    "/vMWwOiwwQY2Q9j2MWR4OFYpACm2.jpg",
+    "/eHvyNjogDkIRnezhPJKWAQ7WhAp.jpg",
+    "/3d6iuDdGduWMTard3mOsEuJCg4s.jpg",
+    "/8fiklc4Qnl6ak4V2XSDgDYGWYEo.jpg",
+    "/cxlQtJ4kheFTzTBc1qtIdH47Y0l.jpg",
+    "/j80tHgqqP5s7J7hGrgYouMNSVXh.jpg",
+    "/nOeqN7g8bVBRDRrvHTnWndRCkc.jpg",
+    "/sBzVwDFzSvGWaZgP3jtZkE3YCZY.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 1,
+    "medianas": 5,
+    "positivas": 93
+   },
+   "contraste": "tematico",
+   "eixos_acima": [
+    {
+     "eixo": "impacto_emocional",
+     "lift_pp": 29.2
+    }
+   ],
+   "assunto_comum": "comparacoes",
+   "estreia": "2003-12-17",
+   "entrada": "2026-12-02",
+   "paises": [
+    "NZ",
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
    "slug": "the-lord-of-the-rings-the-two-towers",
    "titulo": "O Senhor dos Anéis: As Duas Torres",
    "titulo_nativo": null,
@@ -6273,11 +6660,58 @@ window.ESPECTRO_INDICE = {
    },
    "contraste": "valorativo",
    "eixos_acima": [],
-   "assunto_comum": "comparacoes",
+   "assunto_comum": "ritmo",
    "estreia": "2002-12-18",
    "entrada": "2026-11-08",
    "paises": [
     "NZ",
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
+   "slug": "the-matrix",
+   "titulo": "Matrix",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "The Matrix",
+   "chave_slug": "the matrix",
+   "ano": 1999,
+   "diretor": "Lana Wachowski",
+   "generos": [
+    "Ação",
+    "Ficção científica"
+   ],
+   "imagens": {
+    "backdrop_path": "/tlm8UkiQsitc8rSuIAscQDCnP8d.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/tlm8UkiQsitc8rSuIAscQDCnP8d.jpg",
+    "/lrtSb1skJayPydZk0OSMAKjBOVe.jpg",
+    "/bFrAd2tAgmuS81EOSrNobqZ0eks.jpg",
+    "/As3zzCTdNDfXG1Y0Bsf5hqmDKq0.jpg",
+    "/y0A0bNb6Rql9jvY3D35jzyjnCXx.jpg",
+    "/a1tiAYcSwnpyTVhxzcSfaZBl9qF.jpg",
+    "/gc9megeBhYAwDCcFrJ3mumYrIJw.jpg",
+    "/rp2elKHMp8EwVyaNtrjl9K9si7A.jpg",
+    "/LLKwumJCVNYzLLvmimIdWn11qr.jpg",
+    "/eWLnTuCq8aAu1ZtCEmDks6xGClJ.jpg",
+    "/imqmsfc1cmfKkvqXjF2SxoQSk1G.jpg",
+    "/qjViOInFrvd13ben3jJSNd6AO0r.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 2,
+    "medianas": 11,
+    "positivas": 87
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "expectativa",
+   "estreia": "1999-03-31",
+   "entrada": "2026-12-02",
+   "paises": [
     "US"
    ],
    "logo": null,
@@ -6692,6 +7126,54 @@ window.ESPECTRO_INDICE = {
    "titulo_difere_do_logo": false
   },
   {
+   "slug": "the-shining",
+   "titulo": "O Iluminado",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "The Shining",
+   "chave_slug": "the shining",
+   "ano": 1980,
+   "diretor": "Stanley Kubrick",
+   "generos": [
+    "Terror",
+    "Thriller"
+   ],
+   "imagens": {
+    "backdrop_path": "/AdKA2F1SzYPhSZdEbjH1Zh75UVQ.jpg",
+    "backdrop_largura": 1920,
+    "backdrop_altura": 1080
+   },
+   "stills": [
+    "/lEqwBnJxiLFbjadBcDi2B2FrsDF.jpg",
+    "/3eBK57pZdc2zs4P8F3G00M1k25k.jpg",
+    "/xUL6EUIiT37Wpk4Wo8Gc8ISBeJU.jpg",
+    "/2CrV8d8r8XcUW4SRjACFXoly1E8.jpg",
+    "/69Bxkgm25PO9L5iCSON6kz8L9eX.jpg",
+    "/1bMP5Enje0MMnjXvGpijRIf1Hf3.jpg",
+    "/5zyLcxu1QrbQjS5VQZTmcp4bmIP.jpg",
+    "/atUAYmLnQbQqzgamDrR9477rPK3.jpg",
+    "/hWF9xu4wSiOaZ7AoxhCD1ALdeBt.jpg",
+    "/leWrCHdGUcPwXMRLoK1ugMSR43F.jpg",
+    "/qZu3hYG601PdtKCx9N9uMD06NsX.jpg",
+    "/vTUOcaQ7cphjecaJtY6FyzBgXkr.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 3,
+    "medianas": 10,
+    "positivas": 87
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "tom_atmosfera",
+   "estreia": "1980-05-23",
+   "entrada": "2026-12-02",
+   "paises": [
+    "GB",
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
    "slug": "the-silence-of-the-lambs",
    "titulo": "O Silêncio dos Inocentes",
    "titulo_nativo": null,
@@ -6997,7 +7479,7 @@ window.ESPECTRO_INDICE = {
    },
    "contraste": "valorativo",
    "eixos_acima": [],
-   "assunto_comum": "expectativa",
+   "assunto_comum": "impacto_emocional",
    "estreia": "1998-06-04",
    "entrada": "2026-09-17",
    "paises": [
@@ -7226,6 +7708,53 @@ window.ESPECTRO_INDICE = {
    "titulo_difere_do_logo": false
   },
   {
+   "slug": "titanic-1997",
+   "titulo": "Titanic",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Titanic",
+   "chave_slug": "titanic",
+   "ano": 1997,
+   "diretor": "James Cameron",
+   "generos": [
+    "Drama",
+    "Romance"
+   ],
+   "imagens": {
+    "backdrop_path": "/sCzcYW9h55WcesOqA12cgEr9Exw.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/iVLQRAaGD39zLmiLWB5mUQ2rJx4.jpg",
+    "/rzdPqYx7Um4FUZeD8wpXqjAUcEm.jpg",
+    "/4SBcoy6Go14rWvgM4oRUcrKt6y5.jpg",
+    "/eaupa27sINg5uE86yBej94tIqYp.jpg",
+    "/vaUz9DIA5GNewoVdoqm2mVOtjt3.jpg",
+    "/srkKuhjFwAUqbBAw3unCeYZFxKc.jpg",
+    "/f7uiYhM92k2qttFhg7qHZgv1Wva.jpg",
+    "/4eylxg940ocgdkHjab2Tm8jv2hb.jpg",
+    "/wwBecTUDvuVikJGXq2xdGYHmhU4.jpg",
+    "/a2rchzvzpMyFTzyyMzRXVUH9hcf.jpg",
+    "/gKUHaXApE2qpCUndHlbRqDnHpIp.jpg",
+    "/qJo583OhqO7M4IHYOQZ9rZfBjr6.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 5,
+    "medianas": 20,
+    "positivas": 75
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "expectativa",
+   "estreia": "1997-12-18",
+   "entrada": "2026-12-02",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
    "slug": "top-gun-maverick",
    "titulo": "Top Gun: Maverick",
    "titulo_nativo": null,
@@ -7280,6 +7809,55 @@ window.ESPECTRO_INDICE = {
     "classe": "claro",
     "titulo": "Top Gun: Maverick"
    },
+   "titulo_difere_do_logo": false
+  },
+  {
+   "slug": "toy-story",
+   "titulo": "Toy Story: Um Mundo de Aventuras",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Toy Story",
+   "chave_slug": "toy story",
+   "ano": 1995,
+   "diretor": "John Lasseter",
+   "generos": [
+    "Família",
+    "Comédia",
+    "Animação",
+    "Aventura"
+   ],
+   "imagens": {
+    "backdrop_path": "/8AqWECiUHnz1Crj69uB9vhiK9Le.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/8AqWECiUHnz1Crj69uB9vhiK9Le.jpg",
+    "/bSoOThXLrbgtphS2eZjwy2xYwVt.jpg",
+    "/gYyfVAoGfpDQjxCGQWgzgg3VmbX.jpg",
+    "/aNVNJKfDlK28dRSwa3HkXlW1h6f.jpg",
+    "/1O41db0b9yYiXrsXGNt6nYYNXeE.jpg",
+    "/5L1LAXNreJJYV9kLU6kfJqrFlVq.jpg",
+    "/c1oOCXKVJPnzwuzWaKqZ6WIly62.jpg",
+    "/dltyZfobobSrvS66pPSBi4jwVaU.jpg",
+    "/gI8Hu8Zy92ft0fkQO03fckHjJiq.jpg",
+    "/nCUHR9EWGhMACmqNCJcMnHtThPg.jpg",
+    "/qVwEzc4YEMAOV3Kb3rXbPBFKvRp.jpg",
+    "/w1xMRxUVDQ4tklyqPdXLf53rcsq.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 2,
+    "medianas": 13,
+    "positivas": 85
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "comparacoes",
+   "estreia": "1995-11-22",
+   "entrada": "2026-12-02",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
    "titulo_difere_do_logo": false
   },
   {

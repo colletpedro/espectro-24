@@ -3,7 +3,7 @@
  "passada": 1,
  "eixo": "impacto_emocional",
  "fonte": "resultado/votacao-3/consenso.jsonl",
- "fonte_n_linhas": 21829,
+ "fonte_n_linhas": 22978,
  "n_candidatas": 11825,
  "n_verificadas": 11798,
  "n_falharam": 37,
@@ -487,6 +487,136 @@
     "consenso_verificado": "execucoes/lote-2026-11-29/the-seventh-seal/classificacao/consenso_verificado.jsonl",
     "consenso_verificado_sha256": "8ad82b8ed3fb9176648a5ed67cd7e8b68ff7a2e52a0448dffa2a6c86b62f0a26",
     "n_linhas": 110,
+    "n_removidas": 0
+   }
+  ]
+ },
+ "incorporacao_importacao_5-6-7-2026-12-01": {
+  "descricao": "Filmes importados à mão (5-6-7-2026-12-01), classificados por filme com DeepSeek-V4.1-Flash-1017 via Featherless (3 passadas + verificador); linhas ACRESCENTADAS aos dois consensos.",
+  "filmes": [
+   {
+    "origem": "importacao_manual",
+    "slug": "the-matrix",
+    "consenso": "execucoes/lotes/5-6-7-2026-12-01/the-matrix/classificacao/consenso.jsonl",
+    "consenso_sha256": "88517ea02a42c1fa0da0c15b51f8b16d6dd853977c09622263f5bae5d50f4029",
+    "consenso_verificado": "execucoes/lotes/5-6-7-2026-12-01/the-matrix/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "c6ed31bc6cf4fc80cc17628af71fed5a12a120401f07a5d6c3d7fa631ef5e4f1",
+    "n_linhas": 109,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "titanic-1997",
+    "consenso": "execucoes/lotes/5-6-7-2026-12-01/titanic-1997/classificacao/consenso.jsonl",
+    "consenso_sha256": "6be1aec90f8ae52d14c9025051b93a0fcc80c0dac160639665b152df59f76d57",
+    "consenso_verificado": "execucoes/lotes/5-6-7-2026-12-01/titanic-1997/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "17b44b7639fc171bf5933e5e2ee6ce516d52951335e5f1a3dea5c1df23f261c0",
+    "n_linhas": 75,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "the-lord-of-the-rings-the-fellowship-of-the-ring",
+    "consenso": "execucoes/lotes/5-6-7-2026-12-01/the-lord-of-the-rings-the-fellowship-of-the-ring/classificacao/consenso.jsonl",
+    "consenso_sha256": "bbc26975a757ed7004c659b498a85485da9baed659ebe0b26093084b9e07af14",
+    "consenso_verificado": "execucoes/lotes/5-6-7-2026-12-01/the-lord-of-the-rings-the-fellowship-of-the-ring/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "e6905c29e97273c895705ca1b144e25320b7f927d662a126cd49a72048acbebc",
+    "n_linhas": 90,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "the-lord-of-the-rings-the-return-of-the-king",
+    "consenso": "execucoes/lotes/5-6-7-2026-12-01/the-lord-of-the-rings-the-return-of-the-king/classificacao/consenso.jsonl",
+    "consenso_sha256": "03776d5d1daf3416a1095a97eb7b20f96b2826a76b8350cd8e6fd372d42b4d72",
+    "consenso_verificado": "execucoes/lotes/5-6-7-2026-12-01/the-lord-of-the-rings-the-return-of-the-king/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "abe10e29e83b740e158a09b00f928f561735055ca8a487ea3a573548b48e6f42",
+    "n_linhas": 103,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "jurassic-park",
+    "consenso": "execucoes/lotes/5-6-7-2026-12-01/jurassic-park/classificacao/consenso.jsonl",
+    "consenso_sha256": "ca5325642fd9da5558c0fb4608e8ed7c7bcda8c497152aee132642a93353c010",
+    "consenso_verificado": "execucoes/lotes/5-6-7-2026-12-01/jurassic-park/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "a4f532803d7dea16ad38a9c049c9a3f56f64996dec09a250e89e1cf73cd5cac6",
+    "n_linhas": 103,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "back-to-the-future",
+    "consenso": "execucoes/lotes/5-6-7-2026-12-01/back-to-the-future/classificacao/consenso.jsonl",
+    "consenso_sha256": "ba72b93988386cc2a83131e34ec20c2206825010240a161b1c8166f415e377a2",
+    "consenso_verificado": "execucoes/lotes/5-6-7-2026-12-01/back-to-the-future/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "7eb0dccf459f24bee2f7fb5d0a56143d33f1d5a9d0a17b90c7434cf4b242074e",
+    "n_linhas": 75,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "shrek",
+    "consenso": "execucoes/lotes/5-6-7-2026-12-01/shrek/classificacao/consenso.jsonl",
+    "consenso_sha256": "de6f09f22ffe66236d9d2581c7c2b9767b52110ec64293990343c9c4843a82f1",
+    "consenso_verificado": "execucoes/lotes/5-6-7-2026-12-01/shrek/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "edc84af6cbcd2411966781265bcafb2cb72973e7831740a81c47c80799adbc8c",
+    "n_linhas": 58,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "toy-story",
+    "consenso": "execucoes/lotes/5-6-7-2026-12-01/toy-story/classificacao/consenso.jsonl",
+    "consenso_sha256": "91e96c938213aec5e35a3cb81ad47e39c52e64da8ee9d1663ce9ada10e2e07e9",
+    "consenso_verificado": "execucoes/lotes/5-6-7-2026-12-01/toy-story/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "1e130e5d8e8d358ab5a06bb0fc362a5191c78540c0b2805ee478f5361b77b875",
+    "n_linhas": 79,
+    "n_removidas": 0
+   }
+  ]
+ },
+ "incorporacao_importacao_sessao_b": {
+  "descricao": "Filmes importados à mão (sessao_b), classificados por filme com DeepSeek-V4.1-Flash-1017 via Featherless (3 passadas + verificador); linhas ACRESCENTADAS aos dois consensos.",
+  "filmes": [
+   {
+    "origem": "importacao_manual",
+    "slug": "the-shining",
+    "consenso": "execucoes/lotes/5-6-7-2026-12-01/sessao_b/the-shining/classificacao/consenso.jsonl",
+    "consenso_sha256": "6ee581154d4d1928fb44c29288ed61642c6bdfab35a6705f796617f2b784114b",
+    "consenso_verificado": "execucoes/lotes/5-6-7-2026-12-01/sessao_b/the-shining/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "7276231b8aeadd24981bd46043a08d1068bf9e2e40be21c07ed548f2b08ccd1f",
+    "n_linhas": 120,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "spirited-away",
+    "consenso": "execucoes/lotes/5-6-7-2026-12-01/sessao_b/spirited-away/classificacao/consenso.jsonl",
+    "consenso_sha256": "b3719bcb48d835185fa49c5ffc33978a5b6ea3f5c909bf4ab71c092ccca9e26d",
+    "consenso_verificado": "execucoes/lotes/5-6-7-2026-12-01/sessao_b/spirited-away/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "48061bf4f02af532d00f20b9e0c04e2c6cfa948bc2a166ca24cecf8837fae32a",
+    "n_linhas": 97,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "a-dogs-will",
+    "consenso": "execucoes/lotes/5-6-7-2026-12-01/sessao_b/a-dogs-will/classificacao/consenso.jsonl",
+    "consenso_sha256": "91fc9480f30860df83fc841b7423ae5d708d4c39f20ff450d8adfcbc380a619c",
+    "consenso_verificado": "execucoes/lotes/5-6-7-2026-12-01/sessao_b/a-dogs-will/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "1c006c94c8adb6a841f350f923726cd7e386557c9ee2ba86dc5b1b45950b7862",
+    "n_linhas": 120,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "elite-squad",
+    "consenso": "execucoes/lotes/5-6-7-2026-12-01/sessao_b/elite-squad/classificacao/consenso.jsonl",
+    "consenso_sha256": "82678551e14867985696f66dc46395c6a5f149d935a4078c90a680a6bedd2320",
+    "consenso_verificado": "execucoes/lotes/5-6-7-2026-12-01/sessao_b/elite-squad/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "f5ead0645d022be8feeccb10812d9b4adb21319aff51c1702e339f79edd2eb13",
+    "n_linhas": 120,
     "n_removidas": 0
    }
   ]

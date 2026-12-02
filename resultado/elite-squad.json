@@ -1,0 +1,1383 @@
+{
+  "slug": "elite-squad",
+  "data_coleta": "2026-12-01",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 226593,
+  "reviews_url": "https://letterboxd.com/film/elite-squad/reviews/",
+  "ficha": {
+    "titulo": "Tropa de Elite",
+    "sinopse_oficial": "Rio de Janeiro, 1997. Nascimento, capitão da Tropa de Elite do Rio de Janeiro, é designado para chefiar uma das equipes que tem como missão \"apaziguar\" o Morro do Turano por um motivo que ele considera insensato. Mas ele tem que cumprir as ordens enquanto procura por um substituto. Sua mulher, Rosane, está no final da gravidez e todos os dias lhe pede para sair da linha de frente do batalhão. Pressionado, o capitão sente os efeitos do estresse.Neste clima, é chamado para mais uma emergência num morro. Em meio a um tiroteio em um baile funk, Nascimento e sua equipe têm que resgatar dois aspirantes a oficiais da PM: Neto e Matias. Ansiosos por entrar em ação e impressionados com a eficiência de seus salvadores, os dois se candidatam ao curso de formação da Tropa de Elite.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Drama",
+      "Ação",
+      "Crime"
+    ],
+    "duracao_min": 115,
+    "diretor": "José Padilha",
+    "diretor_transliterado": false,
+    "ano": 2007,
+    "data_estreia": "2007-10-05",
+    "fonte": "tmdb",
+    "tmdb_id": 7347,
+    "tmdb_fetched_at": "2026-12-02T02:24:19+00:00",
+    "poster_path": "/wFMkqerSlifIae2cja6K1fdvz2G.jpg",
+    "poster_largura": 2000,
+    "poster_altura": 3000,
+    "backdrop_paths": [
+      "/pUysMePU0VomIz5rTr1WLWGsDPE.jpg",
+      "/huUgrGkCetYSkDl5fMvZCXCbFKl.jpg",
+      "/3lb8Ey02ez5YyNLA6NsmbSz5DfQ.jpg",
+      "/wKqTPrR2zTp15p6kUKBxrM5Mt9y.jpg",
+      "/5sHJwXD8eR30WN8HxmQV6mEoHrw.jpg",
+      "/hdYBWhJLXrWJwPrNH1d34nKR5MU.jpg",
+      "/tGb044NgQYQJr58fta5O3OB6SpQ.jpg",
+      "/wQivPkRjRwDsUk9NL2H5F14GF8q.jpg",
+      "/qScq6ZNmLVQ9BovqEDLJr7lVdTV.jpg",
+      "/cVd5jWij8YERFxL88D1R9XVxwzy.jpg"
+    ],
+    "backdrop_path": "/huUgrGkCetYSkDl5fMvZCXCbFKl.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160,
+    "poster_sem_texto_path": "/y3kRUIK54LcuRs3ZwKWhbsNR3cg.jpg",
+    "poster_sem_texto_largura": 2000,
+    "poster_sem_texto_altura": 3000,
+    "galeria_stills": [
+      {
+        "still_path": "/huUgrGkCetYSkDl5fMvZCXCbFKl.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/5sHJwXD8eR30WN8HxmQV6mEoHrw.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/toTvLL9gJs6g12wY5pdjSrU5nTf.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/tGb044NgQYQJr58fta5O3OB6SpQ.jpg",
+        "still_largura": 2560,
+        "still_altura": 1440
+      },
+      {
+        "still_path": "/wQivPkRjRwDsUk9NL2H5F14GF8q.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/cVd5jWij8YERFxL88D1R9XVxwzy.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/o0lBoLMYJtkFgDOTAwWmYIWHdD9.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/qScq6ZNmLVQ9BovqEDLJr7lVdTV.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/978ALxGu5TGwg06ffGnatmJkZ1D.jpg",
+        "still_largura": 1980,
+        "still_altura": 1113
+      },
+      {
+        "still_path": "/tSRgKE6x9iiibhjD3vNiLCBEQ3U.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/1JNl2d55elaUAmUxp1haWmEI9H7.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/kzHoBwidKAQKcmh1uqsfWwQ3SIV.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      }
+    ],
+    "ano_fonte": null,
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "elite-squad",
+      "titulo_letterboxd": "Elite Squad",
+      "ano_letterboxd": 2007,
+      "tmdb_id_letterboxd": 7347,
+      "tmdb_id_escolhido": 7347,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "alternative_title",
+      "titulo_tmdb_correspondente": "Elite Squad",
+      "ano_tmdb": 2007,
+      "ano_divergente": false
+    },
+    "paises": [
+      "BR"
+    ]
+  },
+  "distribuicao": {
+    "n_notas_total": 226593,
+    "por_nivel": {
+      "0.5": 419,
+      "1.0": 752,
+      "1.5": 618,
+      "2.0": 2514,
+      "2.5": 3371,
+      "3.0": 14252,
+      "3.5": 23637,
+      "4.0": 68552,
+      "4.5": 36751,
+      "5.0": 75727
+    },
+    "por_bucket": {
+      "negativas": 2,
+      "medianas": 8,
+      "positivas": 90
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "elite-squad",
+    "coletado_em": "2026-12-01",
+    "versao_coletor": "importacao_manual",
+    "ordenacao_usada": "importacao_manual",
+    "histograma_bruto": {
+      "0.5": 419,
+      "1.0": 752,
+      "1.5": 618,
+      "2.0": 2514,
+      "2.5": 3371,
+      "3.0": 14252,
+      "3.5": 23637,
+      "4.0": 68552,
+      "4.5": 36751,
+      "5.0": 75727
+    },
+    "total_notas": 226593,
+    "contagem_bruta_por_nivel": {
+      "0.5": 36,
+      "1.0": 35,
+      "1.5": 36,
+      "2.0": 36,
+      "2.5": 108,
+      "3.0": 108,
+      "3.5": 36,
+      "4.0": 36,
+      "4.5": 36,
+      "5.0": 36
+    },
+    "ano_lancamento": 2007,
+    "ano_fonte": "importacao_manual",
+    "identidade_letterboxd": {
+      "slug": "elite-squad",
+      "titulo": "Elite Squad",
+      "ano": 2007,
+      "tmdb_id_letterboxd": 7347,
+      "fonte": "importacao_manual"
+    },
+    "importacao_manual": {
+      "origem": "importacao_manual",
+      "importado_em": "2026-12-02T02:24:19+00:00",
+      "arquivos": {
+        "meta": {
+          "nome": "elite-squad-meta.json",
+          "sha256": "392b71360c3443a0d0a4d8a7a15177a69105954d8e51ffceb7325f8e011f6aa7"
+        },
+        "reviews": {
+          "nome": "elite-squad.jsonl",
+          "sha256": "9e53c60d7d24bac4dafc159d5dc493b945c74bc7a129a063f9527d5da353f99e"
+        }
+      },
+      "n_linhas_arquivo": 504,
+      "n_linhas_descartadas": 1,
+      "linhas_descartadas": [
+        {
+          "linha": 59,
+          "motivo": "review_vazia"
+        }
+      ],
+      "n_duplicadas_no_arquivo": 0,
+      "n_ja_existentes_por_id": 0,
+      "n_ja_existentes_por_url": 0,
+      "n_novas": 503,
+      "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+      "reviews_sem_data": 8,
+      "janela_temporal": "nao_calculada (depende de data)",
+      "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+      "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+      "texto": "integral declarado pelo exportador (truncada=false)",
+      "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+      "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+    },
+    "paises_tmdb": [
+      "BR"
+    ]
+  },
+  "origem_paginas": {},
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "0.5": 4,
+        "1.0": 7,
+        "1.5": 6,
+        "2.0": 23
+      },
+      "composicao_atingida": {
+        "0.5": 6,
+        "1.0": 7,
+        "1.5": 10,
+        "2.0": 17
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 6,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 37,
+        "min": "2021-12-26",
+        "max": "2026-11-27",
+        "p5": "2026-03-13",
+        "p50": "2026-10-02",
+        "p95": "2026-11-24"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 6,
+          "n_alvo": 4,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 17,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 17,
+            "excedente_cota": 13,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 7,
+          "n_alvo": 7,
+          "n_brutas": 35,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 18,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 18,
+            "excedente_cota": 9,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 10,
+          "n_alvo": 6,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 14,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 14,
+            "excedente_cota": 12,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 17,
+          "n_alvo": 23,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 18,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 18,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Glorificação da violência policial e do BOPE",
+          "mencoes_aproximadas": 28,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Este grupo avalia que o filme, mesmo quando tenta se apresentar como denúncia, acaba enaltecendo a corporação e a brutalidade de suas operações, transformando o capitão em figura admirada e fazendo a plateia torcer por ele em vez de questioná-lo; a forma como a violência é filmada e narrada seria empolgante e quase catártica, e a tentativa de atribuir os abusos a um sistema abstrato soaria como desculpa que enfraquece qualquer crítica real.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitas reviews criticam que o filme enaltece o BOPE e a tortura, retratando a polícia como heroica e justificando a violência como necessário, o que acaba por romantizar abusos e reforçar uma visão fascista da segurança pública."
+        },
+        {
+          "tema": "Narração em primeira pessoa que induz o espectador",
+          "mencoes_aproximadas": 18,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A narração constante do protagonista é apontada como um recurso que força o público a adotar a perspectiva do policial, tornando difícil manter um distanciamento crítico e, em vez disso, criando cumplicidade com a violência retratada.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Estereotipização da favela e dos moradores",
+          "mencoes_aproximadas": 16,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As reviews destacam que os moradores das favelas são retratados de forma superficial e estereotipada, reduzidos a criminosos ou vítimas sem profundidade, enquanto a complexidade social e as raízes históricas da violência são ignoradas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Mensagem política ambígua ou fascista",
+          "mencoes_aproximadas": 15,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Comentários consideram que o filme falha ao tentar criticar o sistema, pois acaba transmitindo uma mensagem conservadora e até fascista, ao apresentar a violência policial como solução e ao não questionar verdadeiramente as estruturas de poder.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Vários comentários consideram que o filme falha ao tentar criticar o sistema, pois acaba transmitindo uma mensagem conservadora e até fascista, ao apresentar a violência policial como solução e ao não questionar verdadeiramente as estruturas de poder."
+        },
+        {
+          "tema": "Câmera tremida e estilo visual desconfortável",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A fotografia com câmera trêmula e close-ups excessivos é criticada por causar desconforto e dificultar a compreensão das cenas de ação, sendo vista como um recurso estilístico que não funciona bem.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Personagens rasos e atuações fracas",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews apontam que os personagens são caricatos e as atuações, em certos momentos, soam exageradas ou fracas, o que compromete a credibilidade da história e a imersão do espectador.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews apontam que os personagens são caricatos e as atuações, em certos momentos, soam exageradas ou fracas, o que compromete a credibilidade da história e a imersão do espectador."
+        }
+      ],
+      "observacao_geral": "As reviews negativas analisadas destacam principalmente a glorificação da violência policial, a narração que induz o espectador e a estereotipização da favela, apontando uma mensagem política ambígua ou fascista. Este grupo também critica recursos técnicos como a câmera tremida e considera os personagens rasos.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 2
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "2.5": 8,
+        "3.0": 32
+      },
+      "composicao_atingida": {
+        "2.5": 8,
+        "3.0": 32
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 0,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2017-06-13",
+        "max": "2026-11-28",
+        "p5": "2026-10-26",
+        "p50": "2026-11-06",
+        "p95": "2026-11-26"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 8,
+          "n_alvo": 8,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 3,
+          "n_descartadas_curtas": 56,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 3,
+            "abaixo_min_chars": 56,
+            "excedente_cota": 41,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 32,
+          "n_alvo": 32,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 72,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 72,
+            "excedente_cota": 3,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Ambiguidade moral e possível glamourização da violência policial",
+          "mencoes_aproximadas": 24,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews apontam que, apesar de o filme tentar criticar a violência e a corrupção, ele acaba romantizando o BOPE e justificando os atos brutais, deixando a crítica ambígua e perigosa.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitas reviews apontam que, apesar de o filme tentar criticar a violência e a corrupção, ele acaba romantizando o BOPE e justificando os atos brutais, deixando a crítica ambígua e perigosa."
+        },
+        {
+          "tema": "Narração e perspectiva do protagonista",
+          "mencoes_aproximadas": 15,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A narração em primeira pessoa do Capitão Nascimento é vista como um recurso que conduz o espectador a uma identificação com sua visão autoritária, dificultando uma leitura crítica.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Atuação de Wagner Moura",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A performance de Wagner Moura é elogiada como intensa e marcante, sendo considerada o principal ponto forte do filme.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A performance de Wagner Moura é frequentemente elogiada como intensa e marcante, sendo considerada o principal ponto forte do filme."
+        },
+        {
+          "tema": "Montagem e ritmo",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A montagem frenética e o ritmo acelerado são citados como eficientes para criar tensão, embora espectadores considerem que isso prejudica a clareza em certos momentos.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A montagem frenética e o ritmo acelerado são citados como eficientes para criar tensão, embora alguns considerem que isso prejudica a clareza em certos momentos."
+        },
+        {
+          "tema": "Roteiro e desenvolvimento de personagens",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Críticas apontam que o roteiro é fraco e simplifica questões complexas, com personagens pouco aprofundados e arcos narrativos inconsistentes.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Fotografia e estética",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A fotografia com filtro amarelado e a câmera inquieta dividem opiniões: espectadores a consideram imersiva e adequada ao tom do filme, outros a veem como exagerada e datada.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A fotografia com filtro amarelado e a câmera inquieta dividem opiniões: alguns a consideram imersiva e adequada ao tom do filme, outros a veem como exagerada e datada."
+        }
+      ],
+      "observacao_geral": "As reviews medianas deste grupo destacam a força técnica do filme, especialmente a atuação de Wagner Moura e a montagem, mas criticam a ambiguidade moral que, para muitos, acaba glorificando a violência policial. A perspectiva narrativa e o roteiro são apontados como fatores que comprometem a crítica pretendida.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 8
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "3.5": 5,
+        "4.0": 13,
+        "4.5": 7,
+        "5.0": 15
+      },
+      "composicao_atingida": {
+        "3.5": 6,
+        "4.0": 9,
+        "4.5": 8,
+        "5.0": 17
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 4,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 39,
+        "min": "2023-06-30",
+        "max": "2026-12-01",
+        "p5": "2026-10-12",
+        "p50": "2026-11-29",
+        "p95": "2026-12-01"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 6,
+          "n_alvo": 5,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 28,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 28,
+            "excedente_cota": 2,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 9,
+          "n_alvo": 13,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 27,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 27,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 8,
+          "n_alvo": 7,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 4,
+          "n_descartadas_curtas": 23,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 4,
+            "abaixo_min_chars": 23,
+            "excedente_cota": 1,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 17,
+          "n_alvo": 15,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 18,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 18,
+            "excedente_cota": 1,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Atuação de Wagner Moura",
+          "mencoes_aproximadas": 14,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Elogios à performance intensa e carismática do protagonista, destacando a construção complexa do personagem e sua presença marcante em cena.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Crítica à corrupção e ao sistema",
+          "mencoes_aproximadas": 13,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O filme é visto como uma denúncia da corrupção policial e política, expondo a falência das instituições e o ciclo vicioso de violência que atinge a sociedade.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Narração em primeira pessoa",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A narração do protagonista é apontada como um recurso eficiente que prende a atenção e acrescenta profundidade à perspectiva apresentada.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Debate sobre a crítica e suas ambiguidades",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A mensagem do filme é considerada complexa e passível de más interpretações, com espectadores questionando se a obra critica ou endossa a violência policial.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A mensagem do filme é considerada complexa e passível de más interpretações, com alguns espectadores questionando se a obra critica ou endossa a violência policial."
+        },
+        {
+          "tema": "Realidade e violência no cinema brasileiro",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A produção é elogiada por retratar de forma crua e realista a violência urbana e as desigualdades sociais do Brasil, sendo considerada uma obra marcante do cinema nacional.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Fotografia e estética",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A qualidade visual, a fotografia e a estética suja e caótica são destacadas como elementos que contribuem para a imersão na atmosfera da história.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews positivas deste grupo destacam a atuação de Wagner Moura, a crítica social e a estética realista do filme, embora alguns apontem ambiguidades na mensagem e no ritmo da narrativa.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "quantidade_fallback": "aceito",
+      "share_real": 90
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 40,
+      "limiar_pp": 22.83
+    },
+    "margem_lift_pp": 22.83,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 2,
+            "de_n": 40,
+            "freq_pct": 5.0,
+            "lift_pp": -20.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 10,
+            "de_n": 40,
+            "freq_pct": 25.0,
+            "lift_pp": 20.0,
+            "acima_da_margem": false,
+            "tema": "Montagem e ritmo",
+            "exemplo_parafraseado": "A montagem frenética e o ritmo acelerado são citados como eficientes para criar tensão, embora espectadores considerem que isso prejudica a clareza em certos momentos.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 2,
+            "de_n": 40,
+            "freq_pct": 5.0,
+            "lift_pp": -20.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 10,
+            "de_n": 40,
+            "freq_pct": 25.0,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": "Personagens rasos e atuações fracas",
+            "exemplo_parafraseado": "Reviews apontam que os personagens são caricatos e as atuações, em certos momentos, soam exageradas ou fracas, o que compromete a credibilidade da história e a imersão do espectador.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 8,
+            "de_n": 40,
+            "freq_pct": 20.0,
+            "lift_pp": -17.5,
+            "acima_da_margem": false,
+            "tema": "Atuação de Wagner Moura",
+            "exemplo_parafraseado": "A performance de Wagner Moura é elogiada como intensa e marcante, sendo considerada o principal ponto forte do filme.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 15,
+            "de_n": 40,
+            "freq_pct": 37.5,
+            "lift_pp": 12.5,
+            "acima_da_margem": false,
+            "tema": "Atuação de Wagner Moura",
+            "exemplo_parafraseado": "Elogios à performance intensa e carismática do protagonista, destacando a construção complexa do personagem e sua presença marcante em cena.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 14,
+            "de_n": 40,
+            "freq_pct": 35.0,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": "Câmera tremida e estilo visual desconfortável",
+            "exemplo_parafraseado": "A fotografia com câmera trêmula e close-ups excessivos é criticada por causar desconforto e dificultar a compreensão das cenas de ação, sendo vista como um recurso estilístico que não funciona bem.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 13,
+            "de_n": 40,
+            "freq_pct": 32.5,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": "Fotografia e estética",
+            "exemplo_parafraseado": "A fotografia com filtro amarelado e a câmera inquieta dividem opiniões: espectadores a consideram imersiva e adequada ao tom do filme, outros a veem como exagerada e datada.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 6,
+            "de_n": 40,
+            "freq_pct": 15.0,
+            "lift_pp": -20.0,
+            "acima_da_margem": false,
+            "tema": "Fotografia e estética",
+            "exemplo_parafraseado": "A qualidade visual, a fotografia e a estética suja e caótica são destacadas como elementos que contribuem para a imersão na atmosfera da história.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 32,
+            "de_n": 40,
+            "freq_pct": 80.0,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": "Narração em primeira pessoa que induz o espectador",
+            "exemplo_parafraseado": "A narração constante do protagonista é apontada como um recurso que força o público a adotar a perspectiva do policial, tornando difícil manter um distanciamento crítico e, em vez disso, criando cumplicidade com a violência retratada.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 36,
+            "de_n": 40,
+            "freq_pct": 90.0,
+            "lift_pp": 10.0,
+            "acima_da_margem": false,
+            "tema": "Narração e perspectiva do protagonista",
+            "exemplo_parafraseado": "A narração em primeira pessoa do Capitão Nascimento é vista como um recurso que conduz o espectador a uma identificação com sua visão autoritária, dificultando uma leitura crítica.",
+            "temas_no_mesmo_eixo": [
+              "Roteiro e desenvolvimento de personagens"
+            ]
+          },
+          "positivas": {
+            "mencoes": 32,
+            "de_n": 40,
+            "freq_pct": 80.0,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": "Narração em primeira pessoa",
+            "exemplo_parafraseado": "A narração do protagonista é apontada como um recurso eficiente que prende a atenção e acrescenta profundidade à perspectiva apresentada.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 2,
+            "de_n": 40,
+            "freq_pct": 5.0,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 1,
+            "de_n": 40,
+            "freq_pct": 2.5,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 1,
+            "de_n": 40,
+            "freq_pct": 2.5,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 15,
+            "de_n": 40,
+            "freq_pct": 37.5,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 14,
+            "de_n": 40,
+            "freq_pct": 35.0,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 9,
+            "de_n": 40,
+            "freq_pct": 22.5,
+            "lift_pp": -15.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 7,
+            "de_n": 40,
+            "freq_pct": 17.5,
+            "lift_pp": -20.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 11,
+            "de_n": 40,
+            "freq_pct": 27.5,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 15,
+            "de_n": 40,
+            "freq_pct": 37.5,
+            "lift_pp": 10.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 12,
+            "de_n": 40,
+            "freq_pct": 30.0,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 14,
+            "de_n": 40,
+            "freq_pct": 35.0,
+            "lift_pp": 5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 10,
+            "de_n": 40,
+            "freq_pct": 25.0,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 7,
+            "de_n": 40,
+            "freq_pct": 17.5,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 12,
+            "de_n": 40,
+            "freq_pct": 30.0,
+            "lift_pp": 5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 10,
+            "de_n": 40,
+            "freq_pct": 25.0,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 36,
+            "de_n": 40,
+            "freq_pct": 90.0,
+            "lift_pp": 5.0,
+            "acima_da_margem": false,
+            "tema": "Glorificação da violência policial e do BOPE",
+            "exemplo_parafraseado": "Este grupo avalia que o filme, mesmo quando tenta se apresentar como denúncia, acaba enaltecendo a corporação e a brutalidade de suas operações, transformando o capitão em figura admirada e fazendo a plateia torcer por ele em vez de questioná-lo; a forma como a violência é filmada e narrada seria empolgante e quase catártica, e a tentativa de atribuir os abusos a um sistema abstrato soaria como desculpa que enfraquece qualquer crítica real.",
+            "temas_no_mesmo_eixo": [
+              "Estereotipização da favela e dos moradores",
+              "Mensagem política ambígua ou fascista"
+            ]
+          },
+          "medianas": {
+            "mencoes": 33,
+            "de_n": 40,
+            "freq_pct": 82.5,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": "Ambiguidade moral e possível glamourização da violência policial",
+            "exemplo_parafraseado": "Reviews apontam que, apesar de o filme tentar criticar a violência e a corrupção, ele acaba romantizando o BOPE e justificando os atos brutais, deixando a crítica ambígua e perigosa.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 34,
+            "de_n": 40,
+            "freq_pct": 85.0,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": "Crítica à corrupção e ao sistema",
+            "exemplo_parafraseado": "O filme é visto como uma denúncia da corrupção policial e política, expondo a falência das instituições e o ciclo vicioso de violência que atinge a sociedade.",
+            "temas_no_mesmo_eixo": [
+              "Realidade e violência no cinema brasileiro"
+            ]
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      }
+    ],
+    "contraste": "valorativo",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "execucoes/lotes/5-6-7-2026-12-01/sessao_b/elite-squad/classificacao/consenso_verificado.jsonl",
+      "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  },
+  "proveniencia_llm": {
+    "sintese": {
+      "provider": "featherless",
+      "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "rotulagem": {
+      "provider": "featherless",
+      "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "classificacao": {
+      "fonte": "execucoes/lotes/5-6-7-2026-12-01/sessao_b/elite-squad/classificacao/consenso_verificado.jsonl",
+      "sha256": "f5ead0645d022be8feeccb10812d9b4adb21319aff51c1702e339f79edd2eb13"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "procura uma atuação intensa e carismática que constrói um personagem complexo e marcante",
+        "tema_origem": "POS-A",
+        "bucket_origem": "positivas",
+        "tema_texto": "Atuação de Wagner Moura",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "procura um retrato da corrupção que mostre instituições falidas",
+        "tema_origem": "POS-B",
+        "bucket_origem": "positivas",
+        "tema_texto": "Crítica à corrupção e ao sistema",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "procura um retrato cru da violência urbana e das desigualdades brasileiras",
+        "tema_origem": "POS-E",
+        "bucket_origem": "positivas",
+        "tema_texto": "Realidade e violência no cinema brasileiro",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "se incomoda com enaltecimento do BOPE e da tortura como heroísmo",
+        "tema_origem": "NEG-A",
+        "bucket_origem": "negativas",
+        "tema_texto": "Glorificação da violência policial e do BOPE",
+        "rotulo_forca": "a maioria"
+      },
+      {
+        "texto": "evita uma narração constante que dificulte o distanciamento crítico",
+        "tema_origem": "NEG-B",
+        "bucket_origem": "negativas",
+        "tema_texto": "Narração em primeira pessoa que induz o espectador",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "se incomoda com moradores de favela retratados de forma estereotipada, sem profundidade social",
+        "tema_origem": "NEG-C",
+        "bucket_origem": "negativas",
+        "tema_texto": "Estereotipização da favela e dos moradores",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "desconfia de obras que pretendem criticar o sistema mas transmitem mensagem conservadora",
+        "tema_origem": "NEG-D",
+        "bucket_origem": "negativas",
+        "tema_texto": "Mensagem política ambígua ou fascista",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "evita personagens caricatos e atuações exageradas que comprometam a credibilidade da história",
+        "tema_origem": "NEG-F",
+        "bucket_origem": "negativas",
+        "tema_texto": "Personagens rasos e atuações fracas",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 90,
+        "peso_texto": "~90% das notas",
+        "nota_de_amostra": null
+      },
+      "talvez_evite": {
+        "peso_pct": 2,
+        "peso_texto": "~2% das notas",
+        "nota_de_amostra": null
+      }
+    },
+    "peso_meio": null,
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C",
+        "POS-D",
+        "POS-E"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C",
+        "NEG-D",
+        "NEG-F"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [
+        "POS-C"
+      ],
+      "talvez_evite": []
+    },
+    "descartadas": [
+      {
+        "texto": "aprecia uma narração em primeira pessoa que prende a atenção e aprofunda a perspectiva",
+        "tema_origem": "POS-C",
+        "lado": "vale_a_pena",
+        "flags": [
+          "tema_verbatim"
+        ]
+      }
+    ],
+    "sem_condicao_publicavel": [],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": {
+      "n_reprovadas": 6,
+      "n_aplicadas": 5,
+      "n_saltadas_pelo_modelo": 0,
+      "n_descartadas": 1,
+      "n_recusadas_pelo_modelo": 0
+    },
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 4,
+    "indice_escolhido": 2,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 10,
+        "n_flags": 9,
+        "flags": [
+          "comprimento",
+          "exemplo_verbatim",
+          "sem_discriminacao",
+          "tema_verbatim"
+        ],
+        "n_temas_cobertos": 10,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 10
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 10,
+        "n_flags": 9,
+        "flags": [
+          "comprimento",
+          "exemplo_verbatim",
+          "tema_verbatim"
+        ],
+        "n_temas_cobertos": 10,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 10
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 10,
+        "n_flags": 6,
+        "flags": [
+          "comprimento",
+          "exemplo_verbatim",
+          "tema_verbatim"
+        ],
+        "n_temas_cobertos": 10,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 10
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 17870,
+      "completion_tokens": 1538,
+      "cache_hit_tokens": 15402,
+      "cache_miss_tokens": 2468
+    },
+    "latencia_s": 11.1,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

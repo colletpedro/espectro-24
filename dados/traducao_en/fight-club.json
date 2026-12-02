@@ -5,7 +5,6 @@
  "titulo_en": "Fight Club",
  "textos": {
   "As avaliações concentram-se no roteiro e na estrutura da narrativa, mas divergem quanto ao seu funcionamento. Enquanto a maioria dos que recomendam valoriza a condução das viradas da história, a maioria dos que não recomendam, no material reduzido analisado, aponta figuras antipáticas e atitudes masculinas nocivas.": "The reviews center on the script and the structure of the narrative, but diverge on how well it works. While most of those who recommend it value the handling of the story's twists, most of those who do not recommend it, in the limited material analyzed, point to unlikable figures and harmful male attitudes.",
-  "Superestimado e decepcionante": "Overrated and disappointing",
   "O filme é visto como superestimado e não corresponde ao hype, sendo considerado mediano ou chato por grande parte deste grupo.": "The film is seen as overrated and as not living up to the hype, being considered mediocre or boring by a large portion of this group.",
   "O ritmo é frequentemente descrito como lento e arrastado, com partes entediantes e dificuldade em manter o interesse.": "The pacing is often described as slow and dragging, with boring stretches and difficulty holding interest.",
   "Personagens desagradáveis e masculinidade tóxica": "Unpleasant characters and toxic masculinity",
@@ -49,5 +48,7 @@
   "Os diferentes grupos avaliam os mesmos aspectos da obra e concordam sobre os seus temas centrais, discordando no veredito sobre o funcionamento da narrativa. Na grande maioria das notas (~90%), a reviravolta é celebrada por cerca de metade, enquanto boa parte enaltece as atuações de Brad Pitt e Edward Norton, e uma parcela expressiva valoriza as críticas dirigidas ao consumismo e à masculinidade tóxica.": "The different groups assess the same aspects of the work and agree on its central themes, disagreeing on the verdict about how the narrative works. In the vast majority of ratings (~90%), the twist is celebrated by about half, while a good portion praises the performances of Brad Pitt and Edward Norton, and a significant share values the criticism aimed at consumerism and toxic masculinity.",
   "Na leitura de quem se posiciona numa fração mínima das notas (~8%), vários acham a produção superestimada, ao mesmo tempo em que alguns apontam ressalvas no ritmo e no engajamento, e uma fatia menor contesta o tratamento conferido à masculinidade. Por fim, sob a perspectiva de uma fração ainda menor das notas (~2%), muitos julgam o longa decepcionante e superestimado, um número considerável se queixa de um ritmo lento e arrastado, e boa parte critica a presença de personagens desagradáveis e a abordagem da masculinidade tóxica.": "In the view of those who fall within a minimal fraction of the ratings (~8%), several find the production overrated, while some point to reservations about pacing and engagement, and a smaller slice contests the treatment given to masculinity. Finally, from the perspective of an even smaller fraction of the ratings (~2%), many judge the film disappointing and overrated, a considerable number complain of a slow, dragging pace, and a good portion criticizes the presence of unpleasant characters and the approach to toxic masculinity."
  },
- "_orfaos": {}
+ "_orfaos": {
+  "Superestimado e decepcionante": "Overrated and disappointing"
+ }
 }

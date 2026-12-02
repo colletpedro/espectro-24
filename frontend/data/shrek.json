@@ -1,0 +1,1351 @@
+{
+  "slug": "shrek",
+  "data_coleta": "2026-12-01",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 3138105,
+  "reviews_url": "https://letterboxd.com/film/shrek/reviews/",
+  "ficha": {
+    "titulo": "Shrek",
+    "sinopse_oficial": "Em um pântano distante vive Shrek, um ogro solitário que vê, sem mais nem menos, sua vida ser invadida por uma série de personagens de contos de fada. Todos eles foram expulsos de suas casas pelo maligno Lorde Farquaad. Determinado a recuperar a tranquilidade, Shrek faz um acordo com Farquaad: todos os personagens poderão retornar aos seus lares se ele e seu amigo Burro resgatarem uma princesa que foi aprisionada por um dragão.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Animação",
+      "Comédia",
+      "Fantasia",
+      "Aventura",
+      "Família"
+    ],
+    "duracao_min": 90,
+    "diretor": "Andrew Adamson",
+    "diretor_transliterado": false,
+    "ano": 2001,
+    "data_estreia": "2001-05-18",
+    "fonte": "tmdb",
+    "tmdb_id": 808,
+    "tmdb_fetched_at": "2026-12-02T01:49:47+00:00",
+    "poster_path": "/wxeqfC221YMptRRdzxlijAh7q8l.jpg",
+    "poster_largura": 1000,
+    "poster_altura": 1500,
+    "backdrop_paths": [
+      "/2Biv1mSzaaxWOqvcnDZn4GcYEAb.jpg",
+      "/sRvXNDItGlWCqtO3j6wks52FmbD.jpg",
+      "/bNTHSd3UqqLzIVwbDOGPnx3ScfF.jpg",
+      "/40Wtp7kMG6mZ4d5T1jfrd8qrvD4.jpg",
+      "/w0eKUOEog2ImtktCHAMUZws8qif.jpg",
+      "/2l5UHZBcp9cx1PwKLdisJ0gV9jB.jpg",
+      "/k8u2H0GvPHbnEdIqqGZ31Ze1mfL.jpg",
+      "/qxeMaFHL57htamTtwdKOEb1tX6u.jpg",
+      "/jSCo2nCV3uBKLjHe7oQ9uVlzdrC.jpg",
+      "/rer4UYM9u21mSU7YkDfnanunsAr.jpg"
+    ],
+    "backdrop_path": "/2Biv1mSzaaxWOqvcnDZn4GcYEAb.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160,
+    "poster_sem_texto_path": "/tSy7UYVycENxeAZZU59ybrjfhsC.jpg",
+    "poster_sem_texto_largura": 1000,
+    "poster_sem_texto_altura": 1426,
+    "galeria_stills": [
+      {
+        "still_path": "/2Biv1mSzaaxWOqvcnDZn4GcYEAb.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/sRvXNDItGlWCqtO3j6wks52FmbD.jpg",
+        "still_largura": 3000,
+        "still_altura": 1688
+      },
+      {
+        "still_path": "/2l5UHZBcp9cx1PwKLdisJ0gV9jB.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/aXFKBfPvZa4NFmqyvG8sno19A0k.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/j46mGvyoGK9TBH2c1syEg6jGSAO.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/zmBgIAfGz4TlwL6wuD6g0taEAvb.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/xFb2VglYrfqY01SBDmjhIqoY5GW.jpg",
+        "still_largura": 3000,
+        "still_altura": 1688
+      },
+      {
+        "still_path": "/18cuKl8MHUHxHuhkY2fLw12FYmK.jpg",
+        "still_largura": 1280,
+        "still_altura": 720
+      },
+      {
+        "still_path": "/4xGL3KQbmLmWWLTnTmprcqRvmdp.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/c61R7sb6fE5CJV6MrZexx2r2SZV.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/huDB7wxtC65na18nXB1OlDOyQ2S.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/qHCZIRS9YTMSV2nSSbpILkyTPJK.jpg",
+        "still_largura": 1280,
+        "still_altura": 720
+      }
+    ],
+    "ano_fonte": null,
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "shrek",
+      "titulo_letterboxd": "Shrek",
+      "ano_letterboxd": 2001,
+      "tmdb_id_letterboxd": 808,
+      "tmdb_id_escolhido": 808,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "original_title",
+      "titulo_tmdb_correspondente": "Shrek",
+      "ano_tmdb": 2001,
+      "ano_divergente": false
+    },
+    "paises": [
+      "US"
+    ],
+    "logo": null,
+    "titulo_difere_do_logo": false
+  },
+  "distribuicao": {
+    "n_notas_total": 3138105,
+    "por_nivel": {
+      "0.5": 4897,
+      "1.0": 13158,
+      "1.5": 7665,
+      "2.0": 52411,
+      "2.5": 51608,
+      "3.0": 331865,
+      "3.5": 346547,
+      "4.0": 952308,
+      "4.5": 324303,
+      "5.0": 1053343
+    },
+    "por_bucket": {
+      "negativas": 2,
+      "medianas": 12,
+      "positivas": 85
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "shrek",
+    "coletado_em": "2026-12-01",
+    "versao_coletor": "importacao_manual",
+    "ordenacao_usada": "importacao_manual",
+    "histograma_bruto": {
+      "0.5": 4897,
+      "1.0": 13158,
+      "1.5": 7665,
+      "2.0": 52411,
+      "2.5": 51608,
+      "3.0": 331865,
+      "3.5": 346547,
+      "4.0": 952308,
+      "4.5": 324303,
+      "5.0": 1053343
+    },
+    "total_notas": 3138105,
+    "contagem_bruta_por_nivel": {
+      "0.5": 36,
+      "1.0": 36,
+      "1.5": 36,
+      "2.0": 36,
+      "2.5": 108,
+      "3.0": 108,
+      "3.5": 36,
+      "4.0": 36,
+      "4.5": 36,
+      "5.0": 36
+    },
+    "ano_lancamento": 2001,
+    "ano_fonte": "importacao_manual",
+    "identidade_letterboxd": {
+      "slug": "shrek",
+      "titulo": "Shrek",
+      "ano": 2001,
+      "tmdb_id_letterboxd": 808,
+      "fonte": "importacao_manual"
+    },
+    "importacao_manual": {
+      "origem": "importacao_manual",
+      "importado_em": "2026-12-02T02:22:39+00:00",
+      "arquivos": {
+        "meta": {
+          "nome": "shrek-meta.json",
+          "sha256": "830f9f4a0ceb0ecc75d568eba550c0da578911e339cf789726154bde3da5df49"
+        },
+        "reviews": {
+          "nome": "shrek.jsonl",
+          "sha256": "04fe0e989f3de779600f769b405aaa020a7ce4ffc6380bef4817b30fd411b2f3"
+        }
+      },
+      "n_linhas_arquivo": 504,
+      "n_linhas_descartadas": 0,
+      "linhas_descartadas": [],
+      "n_duplicadas_no_arquivo": 0,
+      "n_ja_existentes_por_id": 0,
+      "n_ja_existentes_por_url": 0,
+      "n_novas": 504,
+      "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+      "reviews_sem_data": 27,
+      "janela_temporal": "nao_calculada (depende de data)",
+      "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+      "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+      "texto": "integral declarado pelo exportador (truncada=false)",
+      "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+      "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+    },
+    "paises_tmdb": [
+      "US"
+    ]
+  },
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 16,
+      "composicao_alvo": {
+        "0.5": 2,
+        "1.0": 7,
+        "1.5": 4,
+        "2.0": 27
+      },
+      "composicao_atingida": {
+        "0.5": 5,
+        "1.0": 4,
+        "1.5": 4,
+        "2.0": 3
+      },
+      "cascata_por_degrau": {
+        "150": 16
+      },
+      "deficit_redistribuido": 3,
+      "distribuicao_pagina_origem": {
+        "n": 16,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 16,
+        "min": "2020-12-03",
+        "max": "2026-11-29",
+        "p5": "2026-09-15",
+        "p50": "2026-11-09",
+        "p95": "2026-11-28"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 5,
+          "n_alvo": 2,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 31,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 31,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 4,
+          "n_alvo": 7,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 32,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 32,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 4,
+          "n_alvo": 4,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 32,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 32,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 3,
+          "n_alvo": 27,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 33,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 33,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "humor datado e piadas fracas",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 16,
+          "exemplo_parafraseado": "As piadas são consideradas sem graça e repetitivas, com um humor escatológico e referências que não se sustentam, tornando a experiência entediante.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "animação feia ou datada",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 16,
+          "exemplo_parafraseado": "A qualidade visual é criticada como feia, com personagens humanos mal renderizados e um aspecto que lembra um videogame mal feito, apesar de certos elogios aos cenários.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A qualidade visual é criticada como feia, com personagens humanos mal renderizados e um aspecto que lembra um videogame mal feito, apesar de alguns elogios aos cenários."
+        },
+        {
+          "tema": "roteiro vazio e previsível",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 16,
+          "exemplo_parafraseado": "A história é vista como básica e sem substância, dependendo de uma fórmula previsível e de uma mensagem convencional sobre beleza interior que não justifica o hype.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "personagem Shrek desagradável",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 16,
+          "exemplo_parafraseado": "Shrek é descrito como nojento, mal-humorado e irritante, com atitudes mesquinhas em relação ao Burro, o que torna difícil torcer por ele.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "mensagens problemáticas",
+          "mencoes_aproximadas": 3,
+          "n_reviews_analisadas": 16,
+          "exemplo_parafraseado": "Reviews negativas criticam o que consideram mensagens nocivas embutidas na história, apontando que a amizade é retratada como algo que deve ser mantido a qualquer custo, mesmo diante de maus-tratos, e que a narrativa reforça papéis de gênero e expectativas conservadoras sobre o casamento, além de piadas de teor adulto inseridas em uma obra voltada ao público infantil.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "ritmo lento e arrastado",
+          "mencoes_aproximadas": 2,
+          "n_reviews_analisadas": 16,
+          "exemplo_parafraseado": "O ritmo é considerado lento e esticado, com pouco conteúdo para sustentar a duração, tornando a experiência cansativa.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews negativas apontam para uma rejeição ao humor datado, à animação considerada feia e ao roteiro previsível, além de críticas às mensagens problemáticas e ao protagonista desagradável; parte do grupo também menciona experiências pessoais negativas associadas ao filme.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 2
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 28,
+      "composicao_alvo": {
+        "2.5": 5,
+        "3.0": 35
+      },
+      "composicao_atingida": {
+        "2.5": 17,
+        "3.0": 11
+      },
+      "cascata_por_degrau": {
+        "150": 28
+      },
+      "deficit_redistribuido": 12,
+      "distribuicao_pagina_origem": {
+        "n": 28,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 27,
+        "min": "2026-10-26",
+        "max": "2026-11-30",
+        "p5": "2026-10-29",
+        "p50": "2026-11-20",
+        "p95": "2026-11-30"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 17,
+          "n_alvo": 5,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 90,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 90,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 11,
+          "n_alvo": 35,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 97,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 97,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Envelhecimento dos gráficos 3D",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 28,
+          "exemplo_parafraseado": "Reviews medianas comentam que a animação em 3D, revolucionária na época, hoje parece datada, com texturas plastificadas e iluminação que não se sustenta em alta definição.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Diversas reviews medianas comentam que a animação em 3D, revolucionária na época, hoje parece datada, com texturas plastificadas e iluminação que não se sustenta em alta definição."
+        },
+        {
+          "tema": "Humor que não funciona para todos",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 28,
+          "exemplo_parafraseado": "Pessoas acham as piadas exageradas ou apelativas para o público adulto, enquanto outras consideram que o humor envelheceu e que nem todas as piadas acertam.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas pessoas acham as piadas exageradas ou apelativas para o público adulto, enquanto outras consideram que o humor envelheceu e que nem todas as piadas acertam."
+        },
+        {
+          "tema": "Roteiro simples e previsível",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 28,
+          "exemplo_parafraseado": "O enredo é visto como básico e sem grandes reviravoltas, com certos trechos arrastados ou pouco desafiadores.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "O enredo é visto como básico e sem grandes reviravoltas, com alguns trechos arrastados ou pouco desafiadores."
+        },
+        {
+          "tema": "Expectativa versus realidade",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 28,
+          "exemplo_parafraseado": "Reviews medianas mencionam que o filme é superestimado ou que não correspondeu às altas expectativas criadas pela fama cultuada ao longo dos anos.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Certas reviews medianas mencionam que o filme é superestimado ou que não correspondeu às altas expectativas criadas pela fama cultuada ao longo dos anos."
+        },
+        {
+          "tema": "Sátira e referências culturais",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 28,
+          "exemplo_parafraseado": "A paródia de contos de fadas e as referências à cultura pop são reconhecidas como um ponto forte, mas espectadores acham que dependem de piadas datadas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A paródia de contos de fadas e as referências à cultura pop são reconhecidas como um ponto forte, mas alguns acham que dependem de piadas datadas."
+        },
+        {
+          "tema": "Personagens e química",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 28,
+          "exemplo_parafraseado": "Há comentários sobre a falta de química entre os protagonistas e sobre a simplicidade dos personagens, que mesmo carismáticos não sustentam o romance.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews medianas apontam que Shrek é um filme divertido e importante para a animação, mas que hoje soa datado em termos técnicos e com humor que não agrada a todos. Este grupo destaca que o filme é superestimado e que sua fama não se traduz em uma experiência totalmente satisfatória para quem o assiste pela primeira vez na vida adulta.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 12
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "sem_quantificador",
+      "n_validas": 14,
+      "composicao_alvo": {
+        "3.5": 5,
+        "4.0": 14,
+        "4.5": 5,
+        "5.0": 16
+      },
+      "composicao_atingida": {
+        "3.5": 4,
+        "4.0": 5,
+        "4.5": 3,
+        "5.0": 2
+      },
+      "cascata_por_degrau": {
+        "150": 14
+      },
+      "deficit_redistribuido": 0,
+      "distribuicao_pagina_origem": {
+        "n": 14,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 14,
+        "min": "2021-02-28",
+        "max": "2026-12-01",
+        "p5": "2023-01-31",
+        "p50": "2026-11-30",
+        "p95": "2026-12-01"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 4,
+          "n_alvo": 5,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 32,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 32,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 5,
+          "n_alvo": 14,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 31,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 31,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 3,
+          "n_alvo": 5,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 33,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 33,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 2,
+          "n_alvo": 16,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 33,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 33,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Humor e referências",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 14,
+          "exemplo_parafraseado": "O humor é afiado e atemporal, com piadas que ainda funcionam e referências à cultura pop que divertem, mesmo que algumas sejam datadas para espectadores.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "O humor é afiado e atemporal, com piadas que ainda funcionam e referências à cultura pop que divertem, mesmo que algumas sejam datadas para parte do público.",
+          "quantidade_pendente": true
+        },
+        {
+          "tema": "Personagens e elenco de voz",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 14,
+          "exemplo_parafraseado": "Os personagens são cativantes e o elenco de dublagem, incluindo celebridades, é destacado pelo esforço e química entre eles, tornando a experiência envolvente.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Mensagens e temas profundos",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 14,
+          "exemplo_parafraseado": "O filme aborda temas como autoaceitação, amizade e solidão de forma sensível, com uma mensagem sobre amar a si mesmo antes de amar o outro.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Qualidade da animação e aspectos técnicos",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 14,
+          "exemplo_parafraseado": "A animação é elogiada por sua qualidade duradoura, com visuais marcantes e uma trilha sonora memorável que contribuem para o encanto do filme.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Nostalgia e memória afetiva",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 14,
+          "exemplo_parafraseado": "Reviews mencionam o forte valor nostálgico, lembrando a infância e a experiência de reassistir ao filme após anos, mantendo o carinho.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitas reviews mencionam o forte valor nostálgico, lembrando a infância e a experiência de reassistir ao filme após anos, mantendo o carinho."
+        },
+        {
+          "tema": "Sátira aos contos de fadas",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 14,
+          "exemplo_parafraseado": "A subversão dos clichês dos contos de fadas é elogiada, com uma abordagem criativa que se apropria dos tropos e os reinventa com personalidade.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews positivas destacam o humor inteligente, a nostalgia e as mensagens emocionais do filme, com elogios à animação e aos personagens. Este grupo demonstra grande afeto pela obra, frequentemente associando-a a memórias de infância e à sua capacidade de se manter relevante ao longo do tempo.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "quantidade_fallback": "recusado_sem_ganho",
+      "share_real": 85
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 14,
+      "limiar_pp": 38.59
+    },
+    "margem_lift_pp": 38.59,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 1,
+            "de_n": 16,
+            "freq_pct": 6.2,
+            "lift_pp": -0.9,
+            "acima_da_margem": false,
+            "tema": "ritmo lento e arrastado",
+            "exemplo_parafraseado": "O ritmo é considerado lento e esticado, com pouco conteúdo para sustentar a duração, tornando a experiência cansativa.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 2,
+            "de_n": 28,
+            "freq_pct": 7.1,
+            "lift_pp": 0.9,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 0,
+            "de_n": 14,
+            "freq_pct": 0.0,
+            "lift_pp": -7.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 2,
+            "de_n": 16,
+            "freq_pct": 12.5,
+            "lift_pp": -8.9,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 1,
+            "de_n": 28,
+            "freq_pct": 3.6,
+            "lift_pp": -17.9,
+            "acima_da_margem": false,
+            "tema": "Personagens e química",
+            "exemplo_parafraseado": "Há comentários sobre a falta de química entre os protagonistas e sobre a simplicidade dos personagens, que mesmo carismáticos não sustentam o romance.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 3,
+            "de_n": 14,
+            "freq_pct": 21.4,
+            "lift_pp": 8.9,
+            "acima_da_margem": false,
+            "tema": "Personagens e elenco de voz",
+            "exemplo_parafraseado": "Os personagens são cativantes e o elenco de dublagem, incluindo celebridades, é destacado pelo esforço e química entre eles, tornando a experiência envolvente.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 6,
+            "de_n": 16,
+            "freq_pct": 37.5,
+            "lift_pp": 8.9,
+            "acima_da_margem": false,
+            "tema": "animação feia ou datada",
+            "exemplo_parafraseado": "A qualidade visual é criticada como feia, com personagens humanos mal renderizados e um aspecto que lembra um videogame mal feito, apesar de certos elogios aos cenários.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 8,
+            "de_n": 28,
+            "freq_pct": 28.6,
+            "lift_pp": -8.9,
+            "acima_da_margem": false,
+            "tema": "Envelhecimento dos gráficos 3D",
+            "exemplo_parafraseado": "Reviews medianas comentam que a animação em 3D, revolucionária na época, hoje parece datada, com texturas plastificadas e iluminação que não se sustenta em alta definição.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 3,
+            "de_n": 14,
+            "freq_pct": 21.4,
+            "lift_pp": -16.1,
+            "acima_da_margem": false,
+            "tema": "Qualidade da animação e aspectos técnicos",
+            "exemplo_parafraseado": "A animação é elogiada por sua qualidade duradoura, com visuais marcantes e uma trilha sonora memorável que contribuem para o encanto do filme.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 8,
+            "de_n": 16,
+            "freq_pct": 50.0,
+            "lift_pp": -28.6,
+            "acima_da_margem": false,
+            "tema": "roteiro vazio e previsível",
+            "exemplo_parafraseado": "A história é vista como básica e sem substância, dependendo de uma fórmula previsível e de uma mensagem convencional sobre beleza interior que não justifica o hype.",
+            "temas_no_mesmo_eixo": [
+              "personagem Shrek desagradável"
+            ]
+          },
+          "medianas": {
+            "mencoes": 18,
+            "de_n": 28,
+            "freq_pct": 64.3,
+            "lift_pp": -14.3,
+            "acima_da_margem": false,
+            "tema": "Roteiro simples e previsível",
+            "exemplo_parafraseado": "O enredo é visto como básico e sem grandes reviravoltas, com certos trechos arrastados ou pouco desafiadores.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 11,
+            "de_n": 14,
+            "freq_pct": 78.6,
+            "lift_pp": 14.3,
+            "acima_da_margem": false,
+            "tema": "Sátira aos contos de fadas",
+            "exemplo_parafraseado": "A subversão dos clichês dos contos de fadas é elogiada, com uma abordagem criativa que se apropria dos tropos e os reinventa com personalidade.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 2,
+            "de_n": 16,
+            "freq_pct": 12.5,
+            "lift_pp": -16.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 3,
+            "de_n": 28,
+            "freq_pct": 10.7,
+            "lift_pp": -17.9,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 4,
+            "de_n": 14,
+            "freq_pct": 28.6,
+            "lift_pp": 16.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 6,
+            "de_n": 16,
+            "freq_pct": 37.5,
+            "lift_pp": -5.4,
+            "acima_da_margem": false,
+            "tema": "humor datado e piadas fracas",
+            "exemplo_parafraseado": "As piadas são consideradas sem graça e repetitivas, com um humor escatológico e referências que não se sustentam, tornando a experiência entediante.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 10,
+            "de_n": 28,
+            "freq_pct": 35.7,
+            "lift_pp": -7.1,
+            "acima_da_margem": false,
+            "tema": "Humor que não funciona para todos",
+            "exemplo_parafraseado": "Pessoas acham as piadas exageradas ou apelativas para o público adulto, enquanto outras consideram que o humor envelheceu e que nem todas as piadas acertam.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 6,
+            "de_n": 14,
+            "freq_pct": 42.9,
+            "lift_pp": 5.4,
+            "acima_da_margem": false,
+            "tema": "Humor e referências",
+            "exemplo_parafraseado": "O humor é afiado e atemporal, com piadas que ainda funcionam e referências à cultura pop que divertem, mesmo que algumas sejam datadas para espectadores.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 7,
+            "de_n": 16,
+            "freq_pct": 43.8,
+            "lift_pp": 8.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 6,
+            "de_n": 28,
+            "freq_pct": 21.4,
+            "lift_pp": -22.3,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 5,
+            "de_n": 14,
+            "freq_pct": 35.7,
+            "lift_pp": -8.0,
+            "acima_da_margem": false,
+            "tema": "Nostalgia e memória afetiva",
+            "exemplo_parafraseado": "Reviews mencionam o forte valor nostálgico, lembrando a infância e a experiência de reassistir ao filme após anos, mantendo o carinho.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 6,
+            "de_n": 16,
+            "freq_pct": 37.5,
+            "lift_pp": -19.6,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 16,
+            "de_n": 28,
+            "freq_pct": 57.1,
+            "lift_pp": 7.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 7,
+            "de_n": 14,
+            "freq_pct": 50.0,
+            "lift_pp": -7.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 4,
+            "de_n": 16,
+            "freq_pct": 25.0,
+            "lift_pp": -32.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 16,
+            "de_n": 28,
+            "freq_pct": 57.1,
+            "lift_pp": 21.4,
+            "acima_da_margem": false,
+            "tema": "Expectativa versus realidade",
+            "exemplo_parafraseado": "Reviews medianas mencionam que o filme é superestimado ou que não correspondeu às altas expectativas criadas pela fama cultuada ao longo dos anos.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 5,
+            "de_n": 14,
+            "freq_pct": 35.7,
+            "lift_pp": -21.4,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 5,
+            "de_n": 16,
+            "freq_pct": 31.2,
+            "lift_pp": -8.0,
+            "acima_da_margem": false,
+            "tema": "mensagens problemáticas",
+            "exemplo_parafraseado": "Reviews negativas criticam o que consideram mensagens nocivas embutidas na história, apontando que a amizade é retratada como algo que deve ser mantido a qualquer custo, mesmo diante de maus-tratos, e que a narrativa reforça papéis de gênero e expectativas conservadoras sobre o casamento, além de piadas de teor adulto inseridas em uma obra voltada ao público infantil.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 11,
+            "de_n": 28,
+            "freq_pct": 39.3,
+            "lift_pp": 8.0,
+            "acima_da_margem": false,
+            "tema": "Sátira e referências culturais",
+            "exemplo_parafraseado": "A paródia de contos de fadas e as referências à cultura pop são reconhecidas como um ponto forte, mas espectadores acham que dependem de piadas datadas.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 3,
+            "de_n": 14,
+            "freq_pct": 21.4,
+            "lift_pp": -17.9,
+            "acima_da_margem": false,
+            "tema": "Mensagens e temas profundos",
+            "exemplo_parafraseado": "O filme aborda temas como autoaceitação, amizade e solidão de forma sensível, com uma mensagem sobre amar a si mesmo antes de amar o outro.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      }
+    ],
+    "contraste": "valorativo",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "execucoes/lotes/5-6-7-2026-12-01/shrek/classificacao/consenso_verificado.jsonl",
+      "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "aprecia um humor afiado com referências à cultura pop, ainda que algumas envelheçam",
+        "tema_origem": "POS-A",
+        "bucket_origem": "positivas",
+        "tema_texto": "Humor e referências",
+        "rotulo_forca": null
+      },
+      {
+        "texto": "se envolve com personagens cativantes e a química do elenco de dublagem",
+        "tema_origem": "POS-B",
+        "bucket_origem": "positivas",
+        "tema_texto": "Personagens e elenco de voz",
+        "rotulo_forca": null
+      },
+      {
+        "texto": "se interessa por uma mensagem de amor-próprio antes do vínculo com outro",
+        "tema_origem": "POS-C",
+        "bucket_origem": "positivas",
+        "tema_texto": "Mensagens e temas profundos",
+        "rotulo_forca": null
+      },
+      {
+        "texto": "valoriza animação visualmente marcante e trilha sonora memorável",
+        "tema_origem": "POS-D",
+        "bucket_origem": "positivas",
+        "tema_texto": "Qualidade da animação e aspectos técnicos",
+        "rotulo_forca": null
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "se incomoda com piadas repetitivas e humor escatológico que não se sustenta",
+        "tema_origem": "NEG-A",
+        "bucket_origem": "negativas",
+        "tema_texto": "humor datado e piadas fracas",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "tolera cenários elogiados, mas se irrita com humanos mal renderizados e aspecto de videogame",
+        "tema_origem": "NEG-B",
+        "bucket_origem": "negativas",
+        "tema_texto": "animação feia ou datada",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "evita história básica e previsível que depende de fórmula convencional sobre beleza interior",
+        "tema_origem": "NEG-C",
+        "bucket_origem": "negativas",
+        "tema_texto": "roteiro vazio e previsível",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "se irrita com um protagonista mal-humorado e mesquinho com o Burro",
+        "tema_origem": "NEG-D",
+        "bucket_origem": "negativas",
+        "tema_texto": "personagem Shrek desagradável",
+        "rotulo_forca": "alguns"
+      },
+      {
+        "texto": "se incomoda com amizade tóxica apresentada como modelo e estereótipos de gênero",
+        "tema_origem": "NEG-E",
+        "bucket_origem": "negativas",
+        "tema_texto": "mensagens problemáticas",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 85,
+        "peso_texto": "~85% das notas",
+        "nota_de_amostra": "amostra pequena"
+      },
+      "talvez_evite": {
+        "peso_pct": 2,
+        "peso_texto": "~2% das notas",
+        "nota_de_amostra": "amostra pequena"
+      }
+    },
+    "peso_meio": null,
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C",
+        "POS-D"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C",
+        "NEG-D",
+        "NEG-E"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [],
+      "talvez_evite": []
+    },
+    "descartadas": [],
+    "sem_condicao_publicavel": [],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": {
+      "n_reprovadas": 1,
+      "n_aplicadas": 1,
+      "n_saltadas_pelo_modelo": 0,
+      "n_descartadas": 0,
+      "n_recusadas_pelo_modelo": 0
+    },
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 4,
+    "indice_escolhido": 2,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 9,
+        "n_flags": 2,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 9,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 9
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 8,
+        "n_flags": 1,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 1,
+        "n_temas_resolvidos": 9
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 9,
+        "n_flags": 1,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 9,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 9
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 18029,
+      "completion_tokens": 1169,
+      "cache_hit_tokens": 15674,
+      "cache_miss_tokens": 2355
+    },
+    "latencia_s": 11.85,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

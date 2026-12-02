@@ -28,7 +28,6 @@
   "Humor e tom exagerado": "Humor and over-the-top tone",
   "O humor é visto como irregular: espectadores acham as piadas forçadas ou juvenis, enquanto outros se divertem com o absurdo e a energia caótica da direção de Michael Bay.": "The humor is seen as uneven: viewers find the jokes forced or juvenile, while others enjoy the absurdity and the chaotic energy of Michael Bay's direction.",
   "As reviews elogiam os efeitos visuais e a qualidade do CGI, considerando-os impressionantes e que envelheceram bem.": "The reviews praise the visual effects and the quality of the CGI, finding them impressive and well aged.",
-  "Nostalgia e infância": "Nostalgia and childhood",
   "Reviews destacam a forte nostalgia e o valor afetivo do filme, relembrando a infância e momentos em família.": "Reviews highlight the film's strong nostalgia and sentimental value, recalling childhood and family moments.",
   "Trilha sonora e Linkin Park": "Soundtrack and Linkin Park",
   "A trilha sonora é elogiada, com menções especiais à banda Linkin Park e ao impacto de suas músicas.": "The soundtrack is praised, with special mentions of the band Linkin Park and the impact of their songs.",
@@ -43,5 +42,7 @@
   "evita filmes longos demais, que demoram a engrenar e têm momentos arrastados": "avoid films that are far too long, slow to get going and have drawn-out moments",
   "dispensa piadas e falas forçadas, com tom adolescente que não funciona": "have no patience for forced jokes and lines with an adolescent tone that doesn't work"
  },
- "_orfaos": {}
+ "_orfaos": {
+  "Nostalgia e infância": "Nostalgia and childhood"
+ }
 }

@@ -1,0 +1,1316 @@
+{
+  "slug": "toy-story",
+  "data_coleta": "2026-12-01",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 2858098,
+  "reviews_url": "https://letterboxd.com/film/toy-story/reviews/",
+  "ficha": {
+    "titulo": "Toy Story: Um Mundo de Aventuras",
+    "sinopse_oficial": "Buzz Lightyear é o novo e sofisticado astronauta de brinquedo do garoto Andy. Buzz não imaginava que encontraria um rival: Woody, um cowboy de brinquedo que, dominado pelo ciúme, acredita ter perdido um lugar precioso no coração do seu dono. Os dois brinquedos vivem brigando até que vão parar nas garras do vizinho, um verdadeiro destruidor de brinquedos. Agora, mais do que nunca, Buzz e Woody precisam precisam se unir para escapar do perigo. Com a ajuda de seus amigos da caixa de brinquedos, eles vão viver uma incrível aventura.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Família",
+      "Comédia",
+      "Animação",
+      "Aventura"
+    ],
+    "duracao_min": 81,
+    "diretor": "John Lasseter",
+    "diretor_transliterado": false,
+    "ano": 1995,
+    "data_estreia": "1995-11-22",
+    "fonte": "tmdb",
+    "tmdb_id": 862,
+    "tmdb_fetched_at": "2026-12-02T01:54:01+00:00",
+    "poster_path": "/686F0CEPmI4ZXjFbWtIHQOBwnfI.jpg",
+    "poster_largura": 2000,
+    "poster_altura": 3000,
+    "backdrop_paths": [
+      "/8AqWECiUHnz1Crj69uB9vhiK9Le.jpg",
+      "/bSoOThXLrbgtphS2eZjwy2xYwVt.jpg",
+      "/3Rfvhy1Nl6sSGJwyjb0QiZzZYlB.jpg",
+      "/lxD5ak7BOoinRNehOCA85CQ8ubr.jpg",
+      "/gYyfVAoGfpDQjxCGQWgzgg3VmbX.jpg",
+      "/ed5mA8kaM5hhVT1k0pmhPKwoVhu.jpg",
+      "/kIuGWAJ13pqmKADnQ6CzM95hj7Q.jpg",
+      "/7TuPIo1mJFiVdYaZKy5cCFVOG00.jpg",
+      "/tOam1CRoxZmFVUouglRPFvV5Gq0.jpg",
+      "/3ICg1xxeTHXmutpfi06sSTmy2gY.jpg"
+    ],
+    "backdrop_path": "/8AqWECiUHnz1Crj69uB9vhiK9Le.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160,
+    "poster_sem_texto_path": "/nxmf3Jm56N2ALONWlIGuZHCvfb1.jpg",
+    "poster_sem_texto_largura": 2000,
+    "poster_sem_texto_altura": 3000,
+    "galeria_stills": [
+      {
+        "still_path": "/8AqWECiUHnz1Crj69uB9vhiK9Le.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/bSoOThXLrbgtphS2eZjwy2xYwVt.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/gYyfVAoGfpDQjxCGQWgzgg3VmbX.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/aNVNJKfDlK28dRSwa3HkXlW1h6f.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/1O41db0b9yYiXrsXGNt6nYYNXeE.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/5L1LAXNreJJYV9kLU6kfJqrFlVq.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/c1oOCXKVJPnzwuzWaKqZ6WIly62.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/dltyZfobobSrvS66pPSBi4jwVaU.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/gI8Hu8Zy92ft0fkQO03fckHjJiq.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/nCUHR9EWGhMACmqNCJcMnHtThPg.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/qVwEzc4YEMAOV3Kb3rXbPBFKvRp.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/w1xMRxUVDQ4tklyqPdXLf53rcsq.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      }
+    ],
+    "ano_fonte": null,
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "toy-story",
+      "titulo_letterboxd": "Toy Story",
+      "ano_letterboxd": 1995,
+      "tmdb_id_letterboxd": 862,
+      "tmdb_id_escolhido": 862,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "original_title",
+      "titulo_tmdb_correspondente": "Toy Story",
+      "ano_tmdb": 1995,
+      "ano_divergente": false
+    },
+    "paises": [
+      "US"
+    ],
+    "logo": null,
+    "titulo_difere_do_logo": false
+  },
+  "distribuicao": {
+    "n_notas_total": 2858098,
+    "por_nivel": {
+      "0.5": 3356,
+      "1.0": 10841,
+      "1.5": 5871,
+      "2.0": 47898,
+      "2.5": 44590,
+      "3.0": 319410,
+      "3.5": 320059,
+      "4.0": 957023,
+      "4.5": 343701,
+      "5.0": 805349
+    },
+    "por_bucket": {
+      "negativas": 2,
+      "medianas": 13,
+      "positivas": 85
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "toy-story",
+    "coletado_em": "2026-12-01",
+    "versao_coletor": "importacao_manual",
+    "ordenacao_usada": "importacao_manual",
+    "histograma_bruto": {
+      "0.5": 3356,
+      "1.0": 10841,
+      "1.5": 5871,
+      "2.0": 47898,
+      "2.5": 44590,
+      "3.0": 319410,
+      "3.5": 320059,
+      "4.0": 957023,
+      "4.5": 343701,
+      "5.0": 805349
+    },
+    "total_notas": 2858098,
+    "contagem_bruta_por_nivel": {
+      "0.5": 36,
+      "1.0": 36,
+      "1.5": 36,
+      "2.0": 36,
+      "2.5": 108,
+      "3.0": 108,
+      "3.5": 36,
+      "4.0": 36,
+      "4.5": 36,
+      "5.0": 36
+    },
+    "ano_lancamento": 1995,
+    "ano_fonte": "importacao_manual",
+    "identidade_letterboxd": {
+      "slug": "toy-story",
+      "titulo": "Toy Story",
+      "ano": 1995,
+      "tmdb_id_letterboxd": 862,
+      "fonte": "importacao_manual"
+    },
+    "importacao_manual": {
+      "origem": "importacao_manual",
+      "importado_em": "2026-12-02T02:24:09+00:00",
+      "arquivos": {
+        "meta": {
+          "nome": "toy-story-meta.json",
+          "sha256": "2a3989b836b28b256b99028b249c66c3cb13d4eb175a80bf9045d1dc4b9d0275"
+        },
+        "reviews": {
+          "nome": "toy-story.jsonl",
+          "sha256": "f4b88e386f55ba458b058f001164df8927e3bc9a2146bac397ed4aeb6f6880f2"
+        }
+      },
+      "n_linhas_arquivo": 504,
+      "n_linhas_descartadas": 0,
+      "linhas_descartadas": [],
+      "n_duplicadas_no_arquivo": 0,
+      "n_ja_existentes_por_id": 0,
+      "n_ja_existentes_por_url": 0,
+      "n_novas": 504,
+      "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+      "reviews_sem_data": 26,
+      "janela_temporal": "nao_calculada (depende de data)",
+      "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+      "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+      "texto": "integral declarado pelo exportador (truncada=false)",
+      "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+      "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+    },
+    "paises_tmdb": [
+      "US"
+    ]
+  },
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 23,
+      "composicao_alvo": {
+        "0.5": 2,
+        "1.0": 6,
+        "1.5": 4,
+        "2.0": 28
+      },
+      "composicao_atingida": {
+        "0.5": 7,
+        "1.0": 4,
+        "1.5": 7,
+        "2.0": 5
+      },
+      "cascata_por_degrau": {
+        "150": 23
+      },
+      "deficit_redistribuido": 8,
+      "distribuicao_pagina_origem": {
+        "n": 23,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 23,
+        "min": "2004-07-19",
+        "max": "2026-11-28",
+        "p5": "2026-08-06",
+        "p50": "2026-09-27",
+        "p95": "2026-11-27"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 7,
+          "n_alvo": 2,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 28,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 28,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 4,
+          "n_alvo": 6,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 31,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 31,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 7,
+          "n_alvo": 4,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 28,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 28,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0,
+            "resumo_de_trama": 1
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 5,
+          "n_alvo": 28,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 31,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 31,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Personagens e personalidade de Woody",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 23,
+          "exemplo_parafraseado": "Woody é visto como narcisista, egocêntrico e inseguro, com comportamento possessivo e irritante, o que torna difícil torcer por ele.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Envelhecimento da animação e estética",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 23,
+          "exemplo_parafraseado": "A animação é considerada datada, feia e até assustadora, com visual que não se sustenta para os padrões atuais.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Tom sombrio e personagens assustadores",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 23,
+          "exemplo_parafraseado": "O filme é descrito como perturbador, com o menino Sid e seus brinquedos deformados sendo especialmente horripilantes, chegando a assustar crianças.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Ritmo lento e tédio",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 23,
+          "exemplo_parafraseado": "A narrativa é arrastada e entediante, com desenvolvimento morno e piadas fracas, fazendo a experiência parecer longa demais.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Superestimado e sem originalidade",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 23,
+          "exemplo_parafraseado": "O filme é visto como superestimado, sem nada de especial, e sua fama não se justifica diante de uma história fraca e personagens desinteressantes.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Mensagens e valores questionáveis",
+          "mencoes_aproximadas": 3,
+          "n_reviews_analisadas": 23,
+          "exemplo_parafraseado": "Críticas apontam que o filme normaliza comportamentos egoístas, tem uma visão ditatorial entre os brinquedos e demoniza crianças pobres, além de reforçar estereótipos de gênero.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews negativas destacam problemas como personagens irritantes, animação datada, tom assustador e ritmo lento, considerando o filme superestimado e com mensagens questionáveis. Este grupo específico não demonstra apego emocional à obra e aponta falhas que comprometem a experiência.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 2
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 35,
+      "composicao_alvo": {
+        "2.5": 5,
+        "3.0": 35
+      },
+      "composicao_atingida": {
+        "2.5": 18,
+        "3.0": 17
+      },
+      "cascata_por_degrau": {
+        "150": 35
+      },
+      "deficit_redistribuido": 13,
+      "distribuicao_pagina_origem": {
+        "n": 35,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 34,
+        "min": "1996-08-01",
+        "max": "2026-11-28",
+        "p5": "2018-11-25",
+        "p50": "2026-11-03",
+        "p95": "2026-11-27"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 18,
+          "n_alvo": 5,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 89,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 89,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 17,
+          "n_alvo": 35,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 90,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 90,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Envelhecimento da animação",
+          "mencoes_aproximadas": 14,
+          "n_reviews_analisadas": 35,
+          "exemplo_parafraseado": "Reviews comentam que a animação, embora revolucionária em 1995, hoje parece datada e às vezes até assustadora, com personagens de aparência estranha.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias reviews comentam que a animação, embora revolucionária em 1995, hoje parece datada e às vezes até assustadora, com personagens de aparência estranha."
+        },
+        {
+          "tema": "Nostalgia e falta dela",
+          "mencoes_aproximadas": 13,
+          "n_reviews_analisadas": 35,
+          "exemplo_parafraseado": "Espectadores dizem que o filme é fortemente sustentado pela nostalgia de quem cresceu com ele, e que quem assiste pela primeira vez sem essa conexão sente menos impacto.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitos espectadores dizem que o filme é fortemente sustentado pela nostalgia de quem cresceu com ele, e que quem assiste pela primeira vez sem essa conexão sente menos impacto."
+        },
+        {
+          "tema": "Roteiro simples e previsível",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 35,
+          "exemplo_parafraseado": "O roteiro é descrito como básico, com uma história que pode soar infantil ou repetitiva, e certos momentos forçados.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "O roteiro é descrito como básico, com uma história que pode soar infantil ou repetitiva, e alguns momentos forçados."
+        },
+        {
+          "tema": "Personagens marcantes",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 35,
+          "exemplo_parafraseado": "Woody e Buzz são lembrados como personagens bem construídos, com destaque para a dinâmica de rivalidade e evolução entre eles, além de coadjuvantes carismáticos.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Trilha sonora e canções",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 35,
+          "exemplo_parafraseado": "A música é elogiada por espectadores como icônica, especialmente a canção tema, embora haja quem ache as demais faixas fracas ou datadas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A música é elogiada por alguns como icônica, especialmente a canção tema, embora haja quem ache as demais faixas fracas ou datadas."
+        },
+        {
+          "tema": "Importância histórica",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 35,
+          "exemplo_parafraseado": "O filme é reconhecido como um marco tecnológico por ser o primeiro longa totalmente em 3D, mas esse mérito nem sempre se traduz em envolvimento emocional para este grupo.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews medianas apontam para uma recepção morna: reconhecem a importância histórica e o carinho nostálgico, mas criticam a animação datada, o roteiro simples e a falta de conexão emocional para quem não cresceu com o filme.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 13
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 21,
+      "composicao_alvo": {
+        "3.5": 5,
+        "4.0": 16,
+        "4.5": 6,
+        "5.0": 13
+      },
+      "composicao_atingida": {
+        "3.5": 4,
+        "4.0": 5,
+        "4.5": 5,
+        "5.0": 7
+      },
+      "cascata_por_degrau": {
+        "150": 21
+      },
+      "deficit_redistribuido": 0,
+      "distribuicao_pagina_origem": {
+        "n": 21,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 21,
+        "min": "1996-03-25",
+        "max": "2026-12-01",
+        "p5": "2026-11-26",
+        "p50": "2026-11-29",
+        "p95": "2026-12-01"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 4,
+          "n_alvo": 5,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 32,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 32,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 5,
+          "n_alvo": 16,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 31,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 31,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 5,
+          "n_alvo": 6,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 31,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 31,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 7,
+          "n_alvo": 13,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 29,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 29,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Nostalgia e infância",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 21,
+          "exemplo_parafraseado": "Revisitar o filme traz à memória a infância e os momentos simples daquela época, despertando um carinho especial por essa fase da vida.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Humor e diálogos",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 21,
+          "exemplo_parafraseado": "O humor é constante e eficaz, com piadas e diálogos que funcionam em níveis, divertindo tanto crianças quanto adultos.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "O humor é constante e eficaz, com piadas e diálogos que funcionam em vários níveis, divertindo tanto crianças quanto adultos."
+        },
+        {
+          "tema": "Personagens icônicos e dublagem",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 21,
+          "exemplo_parafraseado": "Woody e Buzz são personagens marcantes, e a dublagem original é lembrada como perfeita, dando personalidade e carisma a cada um.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Animação inovadora e técnica",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 21,
+          "exemplo_parafraseado": "A animação por computador foi revolucionária para a época, e mesmo com limitações técnicas ainda impressiona e mantém seu charme.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Amizade e emoção",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 21,
+          "exemplo_parafraseado": "A relação de amizade entre os personagens principais é tocante e transmite uma mensagem emocionante sobre companheirismo e aceitação.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Roteiro e escrita inteligente",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 21,
+          "exemplo_parafraseado": "O roteiro é elogiado pela densidade e inteligência, equilibrando comédia, aventura e temas profundos de forma acessível e envolvente.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews positivas destacam a nostalgia, o humor atemporal e a inovação técnica como pontos fortes, além de exaltarem os personagens carismáticos e a emoção da história. Este grupo demonstra grande afeto pelo filme, frequentemente associando-o a memórias de infância e à sua importância histórica na animação.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 85
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 21,
+      "limiar_pp": 31.51
+    },
+    "margem_lift_pp": 31.51,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 3,
+            "de_n": 23,
+            "freq_pct": 13.0,
+            "lift_pp": 13.0,
+            "acima_da_margem": false,
+            "tema": "Ritmo lento e tédio",
+            "exemplo_parafraseado": "A narrativa é arrastada e entediante, com desenvolvimento morno e piadas fracas, fazendo a experiência parecer longa demais.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 0,
+            "de_n": 35,
+            "freq_pct": 0.0,
+            "lift_pp": -13.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 0,
+            "de_n": 21,
+            "freq_pct": 0.0,
+            "lift_pp": -13.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 0,
+            "de_n": 23,
+            "freq_pct": 0.0,
+            "lift_pp": -23.8,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 3,
+            "de_n": 35,
+            "freq_pct": 8.6,
+            "lift_pp": -15.2,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 5,
+            "de_n": 21,
+            "freq_pct": 23.8,
+            "lift_pp": 15.2,
+            "acima_da_margem": false,
+            "tema": "Personagens icônicos e dublagem",
+            "exemplo_parafraseado": "Woody e Buzz são personagens marcantes, e a dublagem original é lembrada como perfeita, dando personalidade e carisma a cada um.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 6,
+            "de_n": 23,
+            "freq_pct": 26.1,
+            "lift_pp": -8.2,
+            "acima_da_margem": false,
+            "tema": "Envelhecimento da animação e estética",
+            "exemplo_parafraseado": "A animação é considerada datada, feia e até assustadora, com visual que não se sustenta para os padrões atuais.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 12,
+            "de_n": 35,
+            "freq_pct": 34.3,
+            "lift_pp": 8.2,
+            "acima_da_margem": false,
+            "tema": "Envelhecimento da animação",
+            "exemplo_parafraseado": "Reviews comentam que a animação, embora revolucionária em 1995, hoje parece datada e às vezes até assustadora, com personagens de aparência estranha.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 5,
+            "de_n": 21,
+            "freq_pct": 23.8,
+            "lift_pp": -10.5,
+            "acima_da_margem": false,
+            "tema": "Animação inovadora e técnica",
+            "exemplo_parafraseado": "A animação por computador foi revolucionária para a época, e mesmo com limitações técnicas ainda impressiona e mantém seu charme.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 18,
+            "de_n": 23,
+            "freq_pct": 78.3,
+            "lift_pp": 4.0,
+            "acima_da_margem": false,
+            "tema": "Personagens e personalidade de Woody",
+            "exemplo_parafraseado": "Woody é visto como narcisista, egocêntrico e inseguro, com comportamento possessivo e irritante, o que torna difícil torcer por ele.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 26,
+            "de_n": 35,
+            "freq_pct": 74.3,
+            "lift_pp": -4.0,
+            "acima_da_margem": false,
+            "tema": "Roteiro simples e previsível",
+            "exemplo_parafraseado": "O roteiro é descrito como básico, com uma história que pode soar infantil ou repetitiva, e certos momentos forçados.",
+            "temas_no_mesmo_eixo": [
+              "Personagens marcantes"
+            ]
+          },
+          "positivas": {
+            "mencoes": 14,
+            "de_n": 21,
+            "freq_pct": 66.7,
+            "lift_pp": -11.6,
+            "acima_da_margem": false,
+            "tema": "Humor e diálogos",
+            "exemplo_parafraseado": "O humor é constante e eficaz, com piadas e diálogos que funcionam em níveis, divertindo tanto crianças quanto adultos.",
+            "temas_no_mesmo_eixo": [
+              "Roteiro e escrita inteligente"
+            ]
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 0,
+            "de_n": 23,
+            "freq_pct": 0.0,
+            "lift_pp": -17.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 6,
+            "de_n": 35,
+            "freq_pct": 17.1,
+            "lift_pp": 12.4,
+            "acima_da_margem": false,
+            "tema": "Trilha sonora e canções",
+            "exemplo_parafraseado": "A música é elogiada por espectadores como icônica, especialmente a canção tema, embora haja quem ache as demais faixas fracas ou datadas.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 1,
+            "de_n": 21,
+            "freq_pct": 4.8,
+            "lift_pp": -12.4,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 4,
+            "de_n": 23,
+            "freq_pct": 17.4,
+            "lift_pp": -15.9,
+            "acima_da_margem": false,
+            "tema": "Tom sombrio e personagens assustadores",
+            "exemplo_parafraseado": "O filme é descrito como perturbador, com o menino Sid e seus brinquedos deformados sendo especialmente horripilantes, chegando a assustar crianças.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 9,
+            "de_n": 35,
+            "freq_pct": 25.7,
+            "lift_pp": -7.6,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 7,
+            "de_n": 21,
+            "freq_pct": 33.3,
+            "lift_pp": 7.6,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 14,
+            "de_n": 23,
+            "freq_pct": 60.9,
+            "lift_pp": 18.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 15,
+            "de_n": 35,
+            "freq_pct": 42.9,
+            "lift_pp": -18.0,
+            "acima_da_margem": false,
+            "tema": "Nostalgia e falta dela",
+            "exemplo_parafraseado": "Espectadores dizem que o filme é fortemente sustentado pela nostalgia de quem cresceu com ele, e que quem assiste pela primeira vez sem essa conexão sente menos impacto.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 9,
+            "de_n": 21,
+            "freq_pct": 42.9,
+            "lift_pp": -18.0,
+            "acima_da_margem": false,
+            "tema": "Nostalgia e infância",
+            "exemplo_parafraseado": "Revisitar o filme traz à memória a infância e os momentos simples daquela época, despertando um carinho especial por essa fase da vida.",
+            "temas_no_mesmo_eixo": [
+              "Amizade e emoção"
+            ]
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 8,
+            "de_n": 23,
+            "freq_pct": 34.8,
+            "lift_pp": -46.2,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 23,
+            "de_n": 35,
+            "freq_pct": 65.7,
+            "lift_pp": -15.2,
+            "acima_da_margem": false,
+            "tema": "Importância histórica",
+            "exemplo_parafraseado": "O filme é reconhecido como um marco tecnológico por ser o primeiro longa totalmente em 3D, mas esse mérito nem sempre se traduz em envolvimento emocional para este grupo.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 17,
+            "de_n": 21,
+            "freq_pct": 81.0,
+            "lift_pp": 15.2,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 11,
+            "de_n": 23,
+            "freq_pct": 47.8,
+            "lift_pp": -17.9,
+            "acima_da_margem": false,
+            "tema": "Superestimado e sem originalidade",
+            "exemplo_parafraseado": "O filme é visto como superestimado, sem nada de especial, e sua fama não se justifica diante de uma história fraca e personagens desinteressantes.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 23,
+            "de_n": 35,
+            "freq_pct": 65.7,
+            "lift_pp": 17.9,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 6,
+            "de_n": 21,
+            "freq_pct": 28.6,
+            "lift_pp": -37.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 8,
+            "de_n": 23,
+            "freq_pct": 34.8,
+            "lift_pp": 23.4,
+            "acima_da_margem": false,
+            "tema": "Mensagens e valores questionáveis",
+            "exemplo_parafraseado": "Críticas apontam que o filme normaliza comportamentos egoístas, tem uma visão ditatorial entre os brinquedos e demoniza crianças pobres, além de reforçar estereótipos de gênero.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 4,
+            "de_n": 35,
+            "freq_pct": 11.4,
+            "lift_pp": -23.4,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 2,
+            "de_n": 21,
+            "freq_pct": 9.5,
+            "lift_pp": -25.3,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      }
+    ],
+    "contraste": "valorativo",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "execucoes/lotes/5-6-7-2026-12-01/toy-story/classificacao/consenso_verificado.jsonl",
+      "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "busca reencontrar lembranças da infância e do carinho por essa fase",
+        "tema_origem": "POS-A",
+        "bucket_origem": "positivas",
+        "tema_texto": "Nostalgia e infância",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "aprecia humor constante com piadas que divertem crianças e adultos",
+        "tema_origem": "POS-B",
+        "bucket_origem": "positivas",
+        "tema_texto": "Humor e diálogos",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "valoriza personagens marcantes e uma dublagem que lhes dá carisma",
+        "tema_origem": "POS-C",
+        "bucket_origem": "positivas",
+        "tema_texto": "Personagens icônicos e dublagem",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "se incomoda com protagonista possessivo, egocêntrico e difícil de torcer",
+        "tema_origem": "NEG-A",
+        "bucket_origem": "negativas",
+        "tema_texto": "Personagens e personalidade de Woody",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "estranha animação datada, de visual que não se sustenta hoje",
+        "tema_origem": "NEG-B",
+        "bucket_origem": "negativas",
+        "tema_texto": "Envelhecimento da animação e estética",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "evita clima perturbador com brinquedos deformados que assustam crianças",
+        "tema_origem": "NEG-C",
+        "bucket_origem": "negativas",
+        "tema_texto": "Tom sombrio e personagens assustadores",
+        "rotulo_forca": "muitos"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 85,
+        "peso_texto": "~85% das notas",
+        "nota_de_amostra": "amostra pequena"
+      },
+      "talvez_evite": {
+        "peso_pct": 2,
+        "peso_texto": "~2% das notas",
+        "nota_de_amostra": "amostra pequena"
+      }
+    },
+    "peso_meio": null,
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C",
+        "NEG-E"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [],
+      "talvez_evite": []
+    },
+    "descartadas": [],
+    "sem_condicao_publicavel": [],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": null,
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 3,
+    "indice_escolhido": 2,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 7,
+        "n_flags": 3,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 7,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 7
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 7,
+        "n_flags": 3,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 7,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 7
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 7,
+        "n_flags": 0,
+        "flags": [],
+        "n_temas_cobertos": 7,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 7
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 12141,
+      "completion_tokens": 849,
+      "cache_hit_tokens": 11493,
+      "cache_miss_tokens": 648
+    },
+    "latencia_s": 5.75,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}
