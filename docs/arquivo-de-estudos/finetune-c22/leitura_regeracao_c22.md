@@ -21,7 +21,7 @@ Responda por filme em `leitura_regeracao_c22_respostas.csv`: coluna `publico` (S
 
 **⟪assim⟫** = palavra que o dicionário pt-BR não conhece (nomes do filme não entram). É só aviso: pode ser anglicismo correto (a taxa de falso positivo medida foi ~29% das palavras sinalizadas).
 
-**⟨assim⟩** = trecho que o revisor LLM congelado apontou (tipo entre colchetes). **Ele só destaca:** foi NEGATIVO na validação (spoiler: achou metade; condição invertida: 1 acerto para cada 3 marcas), então trecho sem ⟨⟩ pode ter defeito e trecho com ⟨⟩ pode estar certo. Quem decide é a sua leitura.
+**⟨assim⟩** = trecho que o revisor LLM congelado apontou; o tipo vem no fim da linha, em ⟨revisor: …⟩. **Ele só destaca:** foi NEGATIVO na validação (spoiler: achou metade; condição invertida: 1 acerto para cada 3 marcas), então trecho sem ⟨⟩ pode ter defeito e trecho com ⟨⟩ pode estar certo. Quem decide é a sua leitura.
 
 **O que mudou nesta rodada:** a régua de spoiler entrou no prompt de síntese, e condição de "Talvez evite" com verbo de tolerância (aceita, tolera, releva…) é regerada e, se persistir, não vai ao ar (aparece riscada abaixo do filme). A amostra de reviews é a mesma de antes.
 
