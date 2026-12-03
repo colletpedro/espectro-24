@@ -109,7 +109,22 @@ Instruções fixas (invariáveis):
 1. Anti-spoiler: descreva as críticas em nível temático (ritmo, atuações, \
 fotografia, roteiro em termos abstratos). É PROIBIDO mencionar eventos da \
 trama, destinos de personagens, reviravoltas ou o final, mesmo que as reviews \
-os mencionem.
+os mencionem. Régua (vale para temas e exemplos):
+   - NÃO PODE: fato concreto de trama depois da premissa: evento, conteúdo de \
+revelação ou reviravolta, quem morre, quem vence, o que o personagem faz no \
+clímax ou no final.
+   - PODE: premissa (o que uma sinopse ou trailer conta), tom, gênero, temas, \
+atuações; qualificações abstratas do final ou do arco (final emocionante, o \
+desfecho surpreende, há uma jornada de transformação); opinião sobre a \
+abordagem do filme.
+   - Teste em uma linha: a frase conta O QUE ACONTECE ou só COMO O FILME É? \
+Se conta o que acontece, reescreva em termos de como o filme é.
+   - Eufemismo não salva: dizer o destino sem a palavra (desfecho doloroso de \
+um personagem, momento que leva às lágrimas por causa do que acontece com ele) \
+é o mesmo que dizer.
+   - Marcador de tempo da trama (depois, na segunda metade, no final, acaba \
+por) transforma avaliação em fato de trama: não use.
+   - Pista sobre identidade, papel duplo ou reviravolta também é revelação.
 2. `exemplo_parafraseado` é paráfrase, NUNCA citação literal de nenhuma review.
 3. Temas ordenados por `mencoes_aproximadas` decrescente; no máximo {MAX_TEMAS} \
 temas por bucket; não invente temas de menção única, salvo se o bucket tiver \

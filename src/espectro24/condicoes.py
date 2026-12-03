@@ -1312,6 +1312,38 @@ def validar(cond: dict, idx: dict) -> list[str]:
     return validar_com_avisos(cond, idx)[0]
 
 
+# [2026-12-03] CONDIÇÃO INVERTIDA — "Talvez evite se você… aceita/tolera X" descreve TOLERÂNCIA (um motivo para
+# assistir), não o motivo para evitar. Regra do gate do dono: condição invertida que o código não corrige REPROVA.
+# A regra é a `mecanico_v1` do revisor de defeitos, CONGELADA antes da validação (ramo `finetune`,
+# `finetune/revisor/mecanico_v1.json`, `congelado.json`) e copiada aqui sem mudança: calibração recall 5/5 e
+# precisão 5/6; validação 2/2 e 2/2 (IC de Wilson 0,34–1,00, n pequeno). Só o lado `talvez_evite`; a negação
+# ("não tolera", "tolera mal") é motivo para evitar e é apagada antes de procurar o verbo. Como flag de trava, segue o
+# caminho de toda flag: retry DIRECIONADO com a explicação abaixo e, se continuar invertida, a condição vai para
+# `descartadas` (não é publicada; o tema fica sem condição, como na R13).
+_INVERTIDA_NEGACOES = (
+    re.compile(r"\bnão (aceita|tolera|suporta|admite)\b"),
+    re.compile(r"\b(aceita|tolera|suporta|admite) mal\b"),
+)
+_INVERTIDA_PADROES = tuple(re.compile(p) for p in (
+    r"\baceita\b", r"\btolera\b", r"\bsuporta\b", r"\badmite\b", r"\brelev[ae]\b", r"\bperdoa\b",
+    r"\bnão se importa\b", r"\bnão liga\b", r"\bnão se incomoda\b",
+))
+
+
+def condicao_invertida(cond: dict) -> str | None:
+    """O verbo de tolerância que inverte uma condição de `talvez_evite` (a citação), ou None."""
+    if cond.get("lado") != "talvez_evite":
+        return None
+    t = (cond.get("texto") or "").casefold()
+    for n in _INVERTIDA_NEGACOES:
+        t = n.sub(" ", t)
+    for p in _INVERTIDA_PADROES:
+        m = p.search(t)
+        if m:
+            return m.group(0)
+    return None
+
+
 def _todas_as_flags(cond: dict, idx: dict) -> list[str]:
     """As flags mecânicas de UMA condição, sem olhar a autoria."""
     texto = cond.get("texto") or ""
@@ -1339,6 +1371,8 @@ def _todas_as_flags(cond: dict, idx: dict) -> list[str]:
         flags.append("cliche")
     if any(m in plano for m in _PERFIL_DE_LEITOR):
         flags.append("perfil_de_leitor")
+    if condicao_invertida(cond):
+        flags.append("condicao_invertida")
     flags += _validar_ancora(cond, idx)
     flags += _validar_discriminacao(cond, idx)
     return sorted(set(flags))
@@ -1376,6 +1410,12 @@ _EXPLICACAO = {
                          "palavra que separa uma da outra",
     "tema_repetido": "o mesmo tema aparece duas vezes — em duas condições, "
                      "ou numa condição e em `sem_condicao`",
+    "condicao_invertida": 'completa "Talvez evite se você…" com TOLERÂNCIA '
+                          '(aceita, tolera, releva, não se importa): isso é '
+                          "motivo para ASSISTIR. Escreva o motivo pelo qual "
+                          "este grupo NÃO recomenda (ex.: se incomoda com…, "
+                          "evita…, espera… e se frustra), sem verbo de "
+                          "tolerância",
 }
 
 

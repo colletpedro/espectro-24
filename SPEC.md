@@ -1858,7 +1858,7 @@ que vale — inclusive as fatias de lei que viviam dentro daqueles blocos.)*
 **Motivação (evidência empírica):** rodando o prompt v1.1.1 (sem preâmbulo) sobre o bucket `negativas` de `oppenheimer-2023`, o flash-lite escreveu `observacao_geral: "a maioria dos críticos considera o filme um fracasso"` — generalizando um recorte filtrado por construção (só notas ≤2.5) para a opinião geral do filme. O preâmbulo ataca esse erro de enquadramento na raiz, antes de qualquer instrução de formato.
 
 **b. Instruções fixas (invariáveis) — as 5 anteriores + 2 novas (v1.1.2):**
-  1. Anti-spoiler: descrever críticas em nível temático (ritmo, atuações, fotografia, roteiro em termos abstratos); **proibido mencionar eventos da trama, destinos de personagens, reviravoltas ou o final**, mesmo que as reviews os mencionem.
+  1. Anti-spoiler: descrever críticas em nível temático (ritmo, atuações, fotografia, roteiro em termos abstratos); **proibido mencionar eventos da trama, destinos de personagens, reviravoltas ou o final**, mesmo que as reviews os mencionem. **[2026-12-03]** A instrução 1 passa a carregar a régua de spoiler do dono (`docs/LEITURA_TRAMA.md`): NÃO PODE (fato concreto depois da premissa), PODE (premissa, tom, qualificações abstratas do final ou do arco), o teste "o que acontece × como o filme é" e três lições dos julgamentos do dono (eufemismo não salva; marcador de tempo da trama; pista de identidade ou reviravolta). Sem exemplos de filmes. Ver "Correção na origem" no fim deste documento.
   2. `exemplo_parafraseado` é paráfrase, nunca citação literal de review.
   3. Temas ordenados por `mencoes_aproximadas` decrescente; máximo 6 temas por bucket; não inventar temas com menção única salvo se o bucket tiver < 5 reviews.
   4. Reviews em qualquer idioma; saída sempre em pt-BR.
@@ -4156,4 +4156,32 @@ Decisão do dono. Na leitura antes da publicação, cada filme recebe `S` ou `N`
 A régua de spoiler e esta regra têm fonte única em `docs/LEITURA_TRAMA.md`; os cabeçalhos dos documentos de leitura
 são gerados a partir dela. Texto publicado continua sem edição à mão: o que reprova volta para a geração.
 É regra de processo, não de artefato: `SPEC_VERSION` não sobe.
+
+## Correção na origem: régua de spoiler no prompt e condição invertida (2026-12-03)
+
+Decisão do dono (gate revisado, passo 3). Duas mudanças de geração; nada publicado muda.
+
+1. **Síntese (`synthesize.build_system_prompt`, instrução 1):** a régua de spoiler do dono entra no prompt, para os
+   três buckets e para tudo que o reusa (`scripts/regenerar_item.py`). O texto da régua não traz exemplos de filmes:
+   os exemplos julgados são de filmes que serão regerados e contaminariam a medição. As três "lições" são síntese
+   minha dos motivos do dono (marcadas PROPOSTO em `docs/LEITURA_TRAMA.md`). Teste:
+   `tests/test_synthesize.py::test_prompt_de_sintese_carrega_a_regua_de_spoiler_do_dono` (confere também que os
+   trechos centrais continuam iguais na régua versionada).
+2. **Condições (`condicoes.condicao_invertida`, flag `condicao_invertida`):** em "Talvez evite se você…", condição que
+   descreve TOLERÂNCIA (`aceita`, `tolera`, `suporta`, `admite`, `releva`, `perdoa`, `não se importa`, `não liga`,
+   `não se incomoda`; negações "não tolera" e "tolera mal" apagadas antes) é flag de TRAVA. Regra = `mecanico_v1` do
+   revisor de defeitos, congelada antes da validação (calibração 5/5 e 5/6; validação 2/2, IC 0,34–1,00). Segue o
+   caminho de toda flag: retry direcionado com a explicação do erro (o reforço) e, se continuar invertida, a condição
+   vai para `descartadas` e o tema fica sem condição (como na R13). Só vale para geração nova e para a trava de
+   `scripts/publicar_condicoes.py`.
+
+**Medido no catálogo no ar (2026-12-03, 170 filmes):** a regra marca 12 das 611 condições de "Talvez evite", em 10
+filmes (aladdin-2019 ×2, conclave, one-flew-over-the-cuckoos-nest, poor-things-2023, psycho ×2, shrek,
+terminator-2-judgment-day, the-departed, the-intouchables, the-silence-of-the-lambs). Nenhuma foi tirada do ar:
+conclave e poor-things-2023 publicaram por decisão do dono; as outras são decisão pendente do dono.
+
+**`SPEC_VERSION` NÃO sobe (PROPOSTO, decisão do dono):** o contrato persistido não muda (nenhuma chave nova no
+resultado; a flag nova só aparece em `descartadas`, que já existe), e subir a constante faria
+`publicar_catalogo.py` ver os 170 como pendentes (custo sem retorno, mesma regra registrada na v1.9.21). A
+rastreabilidade do prompt vai na proveniência da rodada que o usar (sha256 do prompt de síntese por bucket).
 

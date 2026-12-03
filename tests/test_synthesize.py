@@ -349,3 +349,24 @@ def test_idioma_e_escopo_ruins_juntos_disparam_uma_unica_retentativa_combinada()
     assert len(calls) == 2                 # 1 chamada normal + 1 retentativa combinada
     assert b.idioma_invalido is False
     assert b.escopo_suspeito is False
+
+
+def test_prompt_de_sintese_carrega_a_regua_de_spoiler_do_dono():
+    """[2026-12-03] A régua de `docs/LEITURA_TRAMA.md` entra no prompt de síntese (correção na origem). Sem exemplos
+    de filmes: os exemplos julgados são dos filmes que vão ser regerados e contaminariam a medição."""
+    from pathlib import Path
+    regua = (Path(__file__).resolve().parent.parent / "docs" / "LEITURA_TRAMA.md").read_text(encoding="utf-8")
+    for nome in ("negativas", "medianas", "positivas"):
+        p = build_system_prompt(nome)
+        for trecho in ("NÃO PODE: fato concreto de trama depois da premissa",
+                       "quem morre, quem vence, o que o personagem faz no clímax ou no final",
+                       "qualificações abstratas do final ou do arco",
+                       "a frase conta O QUE ACONTECE ou só COMO O FILME É?",
+                       "Eufemismo não salva", "Marcador de tempo da trama"):
+            assert trecho in p, trecho
+        for trecho in ("fato concreto de trama depois da premissa",
+                       "quem morre, quem vence, o que o personagem faz no clímax ou no final",
+                       "a frase conta O QUE ACONTECE ou só COMO O FILME É?"):
+            assert trecho in regua, f"a régua versionada mudou: {trecho}"
+        for filme in ("Dobby", "Kim Novak", "elfo", "segredo"):
+            assert filme not in p

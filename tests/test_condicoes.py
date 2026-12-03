@@ -9,6 +9,7 @@ Os casos que reprovam são REAIS: saíram da auditoria manual do mockup do
 `napoleon-2023` e das rodadas 1 e 2 do estudo.
 """
 import json
+import re
 from pathlib import Path
 
 import pytest
@@ -1412,3 +1413,62 @@ def test_par_nao_consolidado_e_inconsistencia(nap):
     cru = _bloco_do_par(p, p["base"])           # o forçado ainda na coluna
     assert any("par não consolidado" in x
                for x in C.inconsistencias_de_recusa(cru, nap))
+
+
+# ===========================================================================
+# [2026-12-03] CONDIÇÃO INVERTIDA — "Talvez evite se você… tolera X"
+# ===========================================================================
+# A regra é a `mecanico_v1` congelada do revisor de defeitos (ramo `finetune`). Casos de calibração reais.
+
+NAP_NEG_C_LIMPA = "rejeita narrativas fragmentadas que pulam eventos históricos sem oferecer contexto suficiente"
+NAP_NEG_C_INVERTIDA = "tolera narrativas fragmentadas que pulam eventos históricos sem oferecer contexto suficiente"
+
+
+def test_condicao_invertida_so_em_talvez_evite_e_a_negacao_nao_conta():
+    inv = C.condicao_invertida
+    assert inv(_cond("talvez_evite", "aceita um final fraco, embora goste do elenco", "NEG-A")) == "aceita"
+    assert inv(_cond("talvez_evite", "não se importa com um roteiro previsível", "NEG-A")) == "não se importa"
+    assert inv(_cond("talvez_evite", "releva furos de roteiro", "NEG-A")) == "releva"
+    # negação = motivo para evitar (calibração: the-pursuit-of-happyness NEG-B "tolera mal")
+    assert inv(_cond("talvez_evite", "não tolera personagens artificiais", "NEG-A")) is None
+    assert inv(_cond("talvez_evite", "tolera mal uma narrativa vagarosa", "NEG-A")) is None
+    assert inv(_cond("talvez_evite", "se incomoda com um ritmo arrastado", "NEG-A")) is None
+    # em "Vale a pena" tolerar é legítimo ("…embora tolere um terceiro ato apressado")
+    assert inv(_cond("vale_a_pena", "aprecia diálogos afiados, embora tolere um terceiro ato apressado", "POS-A")) is None
+    assert inv(_cond("vale_a_pena", "tolera um ritmo lento", "POS-A")) is None
+
+
+def test_condicao_invertida_e_flag_de_trava_com_explicacao_para_o_retry():
+    idx = C.indexar(json.loads((RESULTADO / "napoleon-2023.json").read_text(encoding="utf-8")))
+    assert "condicao_invertida" in C.validar(_cond("talvez_evite", NAP_NEG_C_INVERTIDA, "NEG-C"), idx)
+    assert "condicao_invertida" not in C.validar(_cond("talvez_evite", NAP_NEG_C_LIMPA, "NEG-C"), idx)
+    assert "condicao_invertida" in C._EXPLICACAO
+    assert not re.search(r"\d", C._EXPLICACAO["condicao_invertida"])     # o retry vai na mensagem sem algarismo
+
+
+def _resp_evite(texto, tema="NEG-C"):
+    return json.dumps({"vale_a_pena": [], "talvez_evite": [{"texto": texto, "tema_origem": tema}],
+                       "sem_condicao": []})
+
+
+def test_gerar_regera_a_invertida_e_publica_a_corrigida():
+    d = json.loads((RESULTADO / "napoleon-2023.json").read_text(encoding="utf-8"))
+    vistos = []
+
+    def gerar(system, user):
+        vistos.append(user)
+        r = _resp_evite(NAP_NEG_C_INVERTIDA if len(vistos) == 1 else NAP_NEG_C_LIMPA)
+        return r, {"prompt_tokens": 1, "completion_tokens": 1, "cache_hit_tokens": 0, "cache_miss_tokens": 0}, 0.01
+
+    out = C.gerar(d, n=1, gerar=gerar)
+    assert len(vistos) == 2 and "condicao_invertida" in vistos[1]          # o retry diz o que reprovou
+    assert [c["texto"] for c in out["talvez_evite"]] == [NAP_NEG_C_LIMPA]
+    assert out["descartadas"] == [] and out["retry"]["n_aplicadas"] == 1
+
+
+def test_gerar_retira_a_que_continua_invertida_e_registra():
+    d = json.loads((RESULTADO / "napoleon-2023.json").read_text(encoding="utf-8"))
+    out = C.gerar(d, n=1, gerar=_fake([_resp_evite(NAP_NEG_C_INVERTIDA), _resp_evite(NAP_NEG_C_INVERTIDA)]))
+    assert out["talvez_evite"] == []                                        # não vai ao ar
+    assert [(x["tema_origem"], "condicao_invertida" in x["flags"]) for x in out["descartadas"]] == [("NEG-C", True)]
+    assert out["retry"]["n_descartadas"] == 1
