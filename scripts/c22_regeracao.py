@@ -216,7 +216,7 @@ def marcar_revisor(texto: str, defeitos: list[dict]) -> str:
     import re
     for d in defeitos:
         for parte in [p.strip() for p in re.split(r"…|\.\.\.", d["citacao"]) if p.strip()]:
-            m = re.search(re.escape(parte).replace(r"\ ", r"\s+"), texto, flags=re.IGNORECASE)
+            m = re.search(r"(?<!\w)" + re.escape(parte).replace(r"\ ", r"\s+") + r"(?!\w)", texto, flags=re.IGNORECASE)
             if m and "⟨" not in m.group(0):
                 texto = f"{texto[:m.start()]}⟨{m.group(0)}⟩{texto[m.end():]}"
     return texto
@@ -234,7 +234,7 @@ def cmd_leitura(a) -> None:
     Lh = LA.cabecalho("regeração dos 8 N com a correção na origem", csv_nome)
     Lh[0] = "# Leitura do dono — regeração dos 8 N (síntese pela API com a régua no prompt)"
     Lh[-2:-2] = [
-        "**⟨assim⟩** = trecho que o revisor LLM congelado apontou (tipo entre colchetes). **Ele só destaca:** foi "
+        "**⟨assim⟩** = trecho que o revisor LLM congelado apontou; o tipo vem no fim da linha, em ⟨revisor: …⟩. **Ele só destaca:** foi "
         "NEGATIVO na validação (spoiler: achou metade; condição invertida: 1 acerto para cada 3 marcas), então "
         "trecho sem ⟨⟩ pode ter defeito e trecho com ⟨⟩ pode estar certo. Quem decide é a sua leitura.", "",
         "**O que mudou nesta rodada:** a régua de spoiler entrou no prompt de síntese, e condição de \"Talvez evite\" "
