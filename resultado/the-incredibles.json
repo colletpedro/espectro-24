@@ -1,0 +1,1863 @@
+{
+  "slug": "the-incredibles",
+  "data_coleta": "2026-12-03T12:36:13",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 2647891,
+  "reviews_url": "https://letterboxd.com/film/the-incredibles/reviews/",
+  "ficha": {
+    "titulo": "Os Incríveis",
+    "sinopse_oficial": "Beto Pêra e sua mulher Helena estavam entre os maiores super-heróis do mundo, salvando inúmeras vidas e combatendo o mal diariamente. Quinze anos depois, eles foram forçados a adotar novas identidades e a mudar-se para o subúrbio, onde vivem como cidadãos comuns com seus três filhos, Violeta, Flecha e Zezé. Louco para voltar à ação, Beto tem a sua chance quando uma misteriosa ligação o intima a comparecer a uma ilha distante para receber uma missão ultra-secreta. Ele logo descobre que só uma família inteira de super-heróis será capaz de salvar o mundo e impedir sua total destruição.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Ação",
+      "Aventura",
+      "Animação",
+      "Família"
+    ],
+    "duracao_min": 115,
+    "diretor": "Brad Bird",
+    "diretor_transliterado": false,
+    "ano": 2004,
+    "data_estreia": "2004-10-27",
+    "fonte": "tmdb",
+    "tmdb_id": 9806,
+    "tmdb_fetched_at": "2026-12-06T18:27:44+00:00",
+    "poster_path": "/z8k5EhZZTLsCRF8NWjSe6snWNZg.jpg",
+    "poster_largura": 1600,
+    "poster_altura": 2400,
+    "backdrop_paths": [
+      "/lxwzY9vNwjDgxWKt3zZ6zcU6rEJ.jpg",
+      "/se5Hxz7PArQZOG3Nx2bpfOhLhtV.jpg",
+      "/7bQNyDNvnBMAkRw5Hq9An0CUh0r.jpg",
+      "/AtXtk99bZQb4L3oxNjpC3u9HzQw.jpg",
+      "/s9mdsiIl9PpMd2JJwbJtGAHWBUQ.jpg",
+      "/h138DP62gGqPV7sxCnIPbTMh3a6.jpg",
+      "/1wgJIfxabXiRH7PJWk2UzoT53RG.jpg",
+      "/oj5aJQ29VB8SWljB5dhgeztDz3d.jpg",
+      "/qQRfIjYKLRiUMr6Lngrxq7rH1Zk.jpg",
+      "/9Y5sqtqB3byC67qh7xxVlU2ROem.jpg"
+    ],
+    "backdrop_path": "/lxwzY9vNwjDgxWKt3zZ6zcU6rEJ.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160,
+    "poster_sem_texto_path": "/1LWx4KZ152fpxciioPaR2vRsisO.jpg",
+    "poster_sem_texto_largura": 2000,
+    "poster_sem_texto_altura": 3000,
+    "galeria_stills": [
+      {
+        "still_path": "/lxwzY9vNwjDgxWKt3zZ6zcU6rEJ.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/se5Hxz7PArQZOG3Nx2bpfOhLhtV.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/3BzsK5fa6QF9m4p7SSV6DaaRmxx.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/qEqrnYQWxHFBss0ugQsLORAI6aL.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/tDtryMfBdUQUj704IpPeij3LOG0.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/4hTBgQ9eoZzB5ERcjKSyiUH075d.jpg",
+        "still_largura": 1780,
+        "still_altura": 1000
+      },
+      {
+        "still_path": "/9reWEg9GZ4jP6mIcKtd1nbYynUK.jpg",
+        "still_largura": 1780,
+        "still_altura": 1000
+      },
+      {
+        "still_path": "/asOaeKUYl47bwMckaZnKD63gudO.jpg",
+        "still_largura": 2838,
+        "still_altura": 1596
+      },
+      {
+        "still_path": "/facryRub86fqVt6je2W2XLotkcQ.jpg",
+        "still_largura": 2838,
+        "still_altura": 1596
+      },
+      {
+        "still_path": "/l5Ra1apT17XVMzpteguzcLpsdJg.jpg",
+        "still_largura": 2844,
+        "still_altura": 1600
+      },
+      {
+        "still_path": "/qHbXlw9BSFwr26Mxjif2PhlZfkS.jpg",
+        "still_largura": 1780,
+        "still_altura": 1000
+      },
+      {
+        "still_path": "/v3qX2lKSG0dtDM6oSW72r3g09B6.jpg",
+        "still_largura": 1780,
+        "still_altura": 1000
+      }
+    ],
+    "ano_fonte": null,
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "the-incredibles",
+      "titulo_letterboxd": "The Incredibles",
+      "ano_letterboxd": 2004,
+      "tmdb_id_letterboxd": 9806,
+      "tmdb_id_escolhido": 9806,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "original_title",
+      "titulo_tmdb_correspondente": "The Incredibles",
+      "ano_tmdb": 2004,
+      "ano_divergente": false
+    },
+    "paises": [
+      "US"
+    ]
+  },
+  "distribuicao": {
+    "n_notas_total": 2647891,
+    "por_nivel": {
+      "0.5": 2437,
+      "1.0": 9560,
+      "1.5": 7003,
+      "2.0": 54385,
+      "2.5": 55023,
+      "3.0": 345067,
+      "3.5": 329511,
+      "4.0": 857865,
+      "4.5": 324227,
+      "5.0": 662813
+    },
+    "por_bucket": {
+      "negativas": 3,
+      "medianas": 15,
+      "positivas": 82
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "the-incredibles",
+    "coletado_em": "2026-12-03T12:36:13",
+    "versao_coletor": "importacao_manual",
+    "ordenacao_usada": "importacao_manual",
+    "histograma_bruto": {
+      "0.5": 2437,
+      "1.0": 9560,
+      "1.5": 7003,
+      "2.0": 54385,
+      "2.5": 55023,
+      "3.0": 345067,
+      "3.5": 329511,
+      "4.0": 857865,
+      "4.5": 324227,
+      "5.0": 662813
+    },
+    "total_notas": 2647891,
+    "contagem_bruta_por_nivel": {
+      "0.5": 36,
+      "1.0": 36,
+      "1.5": 36,
+      "2.0": 36,
+      "2.5": 108,
+      "3.0": 108,
+      "3.5": 36,
+      "4.0": 36,
+      "4.5": 36,
+      "5.0": 36
+    },
+    "ano_lancamento": 2004,
+    "ano_fonte": "importacao_manual",
+    "identidade_letterboxd": {
+      "slug": "the-incredibles",
+      "titulo": "The Incredibles",
+      "ano": 2004,
+      "tmdb_id_letterboxd": 9806,
+      "fonte": "importacao_manual"
+    },
+    "importacao_manual": {
+      "origem": "importacao_manual",
+      "importado_em": "2026-12-06T18:29:27+00:00",
+      "arquivos": {
+        "meta": {
+          "nome": "the-incredibles.json",
+          "sha256": "49662422f6c4aee60db18a47eac06d295c460f902320423a66353c84a4fa816f"
+        },
+        "reviews": {
+          "nome": "the-incredibles.jsonl",
+          "sha256": "685412b32b96bd6950d7fb27298223af5b2005899b84a2222ef599e2605a4c8b"
+        }
+      },
+      "n_linhas_arquivo": 504,
+      "n_linhas_descartadas": 0,
+      "linhas_descartadas": [],
+      "n_duplicadas_no_arquivo": 0,
+      "n_ja_existentes_por_id": 0,
+      "n_ja_existentes_por_url": 0,
+      "n_novas": 504,
+      "review_id": "derivado da url (o exportador trouxe outro id)",
+      "review_ids_exportados": {
+        "/amaaladaptive/film/the-incredibles/": 1613565781,
+        "/c5dence/film/the-incredibles/": 1609756727,
+        "/mrskeery/film/the-incredibles/": 1600887420,
+        "/noah44000022/film/the-incredibles/": 1587063276,
+        "/ramyapriya_14/film/the-incredibles/": 1580887240,
+        "/raamr/film/the-incredibles/": 1542001270,
+        "/juanpabbll/film/the-incredibles/": 1511072273,
+        "/b4hn_in_ikea/film/the-incredibles/": 1509962694,
+        "/akarihope/film/the-incredibles/": 1508492994,
+        "/samconlon111/film/the-incredibles/": 1466561979,
+        "/vicsll/film/the-incredibles/": 1462256111,
+        "/candiedsheep/film/the-incredibles/1/": 1453487112,
+        "/candiedsheep/film/the-incredibles/": 1453486816,
+        "/daphnekento/film/the-incredibles/": 1414441488,
+        "/spaghettiosrule/film/the-incredibles/": 1412917988,
+        "/gianbartorillo/film/the-incredibles/": 1405734426,
+        "/sitomagus/film/the-incredibles/": 1390999089,
+        "/lobocinz/film/the-incredibles/": 1368842501,
+        "/liliagrce/film/the-incredibles/": 1367523365,
+        "/lainless/film/the-incredibles/": 1359699587,
+        "/fiatopete/film/the-incredibles/": 1342752847,
+        "/widowofaghost/film/the-incredibles/": 1340590945,
+        "/yuvalzak/film/the-incredibles/": 1331246142,
+        "/udjvfkc/film/the-incredibles/": 1330519151,
+        "/aaliyahj3/film/the-incredibles/": 1322232350,
+        "/coolcatfunhouse/film/the-incredibles/1/": 1297196402,
+        "/isagoat123/film/the-incredibles/": 1297153276,
+        "/gabriel0film/film/the-incredibles/": 1288536840,
+        "/alespar/film/the-incredibles/": 1279032915,
+        "/saninica/film/the-incredibles/": 1268645589,
+        "/deleetius/film/the-incredibles/": 1262713246,
+        "/dylanbriscoe/film/the-incredibles/": 1262365320,
+        "/pepalfano/film/the-incredibles/": 1251627444,
+        "/martajvilaro/film/the-incredibles/": 1246000271,
+        "/jtcherkezian/film/the-incredibles/": 1235490586,
+        "/nessrinezahra/film/the-incredibles/": 1230716095,
+        "/kelisnavidad/film/the-incredibles/": 1593333805,
+        "/_monika_/film/the-incredibles/": 1586657159,
+        "/s_hark/film/the-incredibles/": 1582822086,
+        "/bydawayitselvis/film/the-incredibles/": 1576157398,
+        "/adriqrl/film/the-incredibles/": 1575765966,
+        "/gowderba/film/the-incredibles/4/": 1560452506,
+        "/rogah/film/the-incredibles/": 1560121381,
+        "/1lf/film/the-incredibles/": 1546141846,
+        "/anderershauplaz/film/the-incredibles/": 1545969936,
+        "/mariiahworst/film/the-incredibles/": 1543302206,
+        "/uli03/film/the-incredibles/": 1540894902,
+        "/markharris1989/film/the-incredibles/": 1531326267,
+        "/jgpimentel77/film/the-incredibles/": 1527134170,
+        "/petazeta00/film/the-incredibles/": 1495864907,
+        "/annebcorrea/film/the-incredibles/": 1490140517,
+        "/purpleyula/film/the-incredibles/": 1483063025,
+        "/hartyg/film/the-incredibles/": 1481298586,
+        "/anastasiakllapi/film/the-incredibles/": 1480251744,
+        "/lis9t/film/the-incredibles/": 1471595401,
+        "/baebecat/film/the-incredibles/": 1471423512,
+        "/113fix/film/the-incredibles/": 1463541950,
+        "/schmidt____/film/the-incredibles/": 1454528409,
+        "/s0uvlak1sn/film/the-incredibles/": 1453173123,
+        "/hibbbich/film/the-incredibles/": 1440249166,
+        "/andreea_5/film/the-incredibles/": 1433262813,
+        "/katycl/film/the-incredibles/": 1422653377,
+        "/sarunha_tsd/film/the-incredibles/": 1418703201,
+        "/9ycui/film/the-incredibles/": 1411981402,
+        "/ireneceip/film/the-incredibles/": 1410982737,
+        "/minatable_/film/the-incredibles/": 1410500692,
+        "/gooberticious/film/the-incredibles/": 1410203929,
+        "/emik_111/film/the-incredibles/": 1409107798,
+        "/sophia_issocool/film/the-incredibles/": 1408371263,
+        "/jjanteros/film/the-incredibles/": 1387461617,
+        "/oatmealpackets/film/the-incredibles/1/": 1379147155,
+        "/theater4therapy/film/the-incredibles/": 1374906134,
+        "/wpaesds/film/the-incredibles/": 1609933818,
+        "/kadip/film/the-incredibles/": 1253757057,
+        "/t0xic_jupit3r/film/the-incredibles/": 1602406548,
+        "/whyistils/film/the-incredibles/": 1600550773,
+        "/igor_mitii/film/the-incredibles/": 1571968750,
+        "/hopes_dreams/film/the-incredibles/1/": 1567394762,
+        "/cian624/film/the-incredibles/": 1550537192,
+        "/loaevzf/film/the-incredibles/": 1544306854,
+        "/sjbradley/film/the-incredibles/": 1523064835,
+        "/wyhisa/film/the-incredibles/": 1522530380,
+        "/endermax5597/film/the-incredibles/": 1513789388,
+        "/larperhatlas/film/the-incredibles/": 1500725195,
+        "/taskeen02/film/the-incredibles/": 1490966302,
+        "/starrbvtterfly/film/the-incredibles/": 1482424040,
+        "/orphismx/film/the-incredibles/": 1476425205,
+        "/cantuwantu/film/the-incredibles/": 1475517567,
+        "/eli32/film/the-incredibles/": 1466219713,
+        "/xel_zuda/film/the-incredibles/": 1459788114,
+        "/arthurlini/film/the-incredibles/": 1456416999,
+        "/aurorarayment/film/the-incredibles/": 1454227430,
+        "/cinemagoth/film/the-incredibles/": 1452620855,
+        "/anabiat/film/the-incredibles/": 1449054853,
+        "/its_sarando/film/the-incredibles/": 1446274323,
+        "/0hlp/film/the-incredibles/": 1441367602,
+        "/beetoven120/film/the-incredibles/": 1428350872,
+        "/gijs1234/film/the-incredibles/": 1421713058,
+        "/shahad202/film/the-incredibles/": 1419386336,
+        "/lolo119011/film/the-incredibles/": 1398840766,
+        "/dookiepookie90/film/the-incredibles/": 1393065537,
+        "/kwynwit/film/the-incredibles/": 1391932250,
+        "/bumblebria/film/the-incredibles/": 1390607824,
+        "/martynuvka/film/the-incredibles/": 1383292552,
+        "/vamp_maduxz/film/the-incredibles/": 1377003460,
+        "/ren_shu/film/the-incredibles/": 1374681446,
+        "/becca00/film/the-incredibles/1/": 1369105086,
+        "/ipann08/film/the-incredibles/": 1358630358,
+        "/77arty/film/the-incredibles/": 1613057804,
+        "/isesey/film/the-incredibles/": 1612182241,
+        "/scorp267/film/the-incredibles/": 1611999469,
+        "/jeremgs/film/the-incredibles/": 1608064000,
+        "/neener2trappy/film/the-incredibles/": 1607771202,
+        "/alfreddoog/film/the-incredibles/": 1607250199,
+        "/souffcine/film/the-incredibles/": 1606394578,
+        "/sillybella/film/the-incredibles/": 1605391469,
+        "/maggiepaoli/film/the-incredibles/": 1604795222,
+        "/hadri3/film/the-incredibles/": 1604682887,
+        "/pawikann/film/the-incredibles/": 1602528989,
+        "/samboy6/film/the-incredibles/": 1598634141,
+        "/cleohumbertt/film/the-incredibles/": 1594770537,
+        "/rod_r1c/film/the-incredibles/": 1592800239,
+        "/raneem99/film/the-incredibles/": 1589978267,
+        "/soulfoodtruck/film/the-incredibles/": 1589013164,
+        "/sincerelydotti/film/the-incredibles/": 1587488741,
+        "/jwaesax/film/the-incredibles/": 1585277694,
+        "/mahhcine/film/the-incredibles/": 1584783503,
+        "/mxrshmovies/film/the-incredibles/": 1581568701,
+        "/yeyy/film/the-incredibles/": 1581468447,
+        "/damla13/film/the-incredibles/": 1581064111,
+        "/ornel_mte/film/the-incredibles/": 1580974573,
+        "/evilgrrandpa/film/the-incredibles/": 1579993543,
+        "/zooozooozoooz/film/the-incredibles/": 1579910059,
+        "/ophlikescookies/film/the-incredibles/": 1577561458,
+        "/luciemiltooooww/film/the-incredibles/": 1576582525,
+        "/joseph_jensen/film/the-incredibles/": 1575437358,
+        "/majujuss/film/the-incredibles/": 1575425366,
+        "/fruitqrl/film/the-incredibles/": 1574185885,
+        "/moaml111/film/the-incredibles/": 1573995905,
+        "/zxfernandes/film/the-incredibles/": 1573862799,
+        "/nier_123/film/the-incredibles/": 1572553342,
+        "/joseph1273/film/the-incredibles/": 1571107767,
+        "/srhmurphy/film/the-incredibles/": 1569335490,
+        "/nickson13/film/the-incredibles/": 1568957846,
+        "/nakali/film/the-incredibles/": 1567748936,
+        "/siviman/film/the-incredibles/": 1567657708,
+        "/half2moooon/film/the-incredibles/": 1566433276,
+        "/nazynn/film/the-incredibles/": 1562089020,
+        "/catboylover21/film/the-incredibles/": 1560288905,
+        "/dripopm/film/the-incredibles/": 1559997933,
+        "/stormsignals/film/the-incredibles/": 1553852848,
+        "/ajs_bestie/film/the-incredibles/": 1550115661,
+        "/jake_f1lms/film/the-incredibles/": 1547729480,
+        "/ulhothot/film/the-incredibles/": 1547526469,
+        "/charquavius/film/the-incredibles/": 1546057430,
+        "/p_ale_bluedot/film/the-incredibles/": 1542904621,
+        "/ernestine04/film/the-incredibles/": 1541891684,
+        "/driveraargudo/film/the-incredibles/": 1540931505,
+        "/kishothscrimnal/film/the-incredibles/": 1538146790,
+        "/chainsaw_cream/film/the-incredibles/": 1535625586,
+        "/timmytoothbrush/film/the-incredibles/": 1535155207,
+        "/almostcompetent/film/the-incredibles/": 1534085103,
+        "/glarita/film/the-incredibles/": 1533622630,
+        "/olivevia02/film/the-incredibles/": 1532794837,
+        "/euhgege/film/the-incredibles/": 1532791953,
+        "/gigifields/film/the-incredibles/": 1532494486,
+        "/incurious_oranj/film/the-incredibles/": 1531922908,
+        "/vik_g/film/the-incredibles/": 1530659490,
+        "/catatonicnali/film/the-incredibles/": 1530199623,
+        "/we11we/film/the-incredibles/": 1530075949,
+        "/neelannn/film/the-incredibles/": 1529767272,
+        "/guirtler/film/the-incredibles/": 1529720286,
+        "/b_eelyna/film/the-incredibles/": 1529333516,
+        "/andresmanuelmm/film/the-incredibles/": 1528259472,
+        "/tangly/film/the-incredibles/1/": 1527198201,
+        "/efswia/film/the-incredibles/": 1526323604,
+        "/actozolt/film/the-incredibles/": 1523827981,
+        "/pastaboy2/film/the-incredibles/": 1521866748,
+        "/alanisjoelysr/film/the-incredibles/": 1520688952,
+        "/ehmercevinocap/film/the-incredibles/": 1518667383,
+        "/linaaaa7/film/the-incredibles/": 1518261114,
+        "/yurizveibil/film/the-incredibles/": 1517037194,
+        "/pindeee/film/the-incredibles/": 1516419001,
+        "/chlocantfocus/film/the-incredibles/": 1513832579,
+        "/mobbdeepjunkie/film/the-incredibles/": 1513639128,
+        "/nardiyara/film/the-incredibles/": 1512382873,
+        "/lavendrioss/film/the-incredibles/": 1510537466,
+        "/raquell_mv/film/the-incredibles/": 1510363596,
+        "/pissbabytakes/film/the-incredibles/": 1510038418,
+        "/tibysmoth/film/the-incredibles/": 1509094749,
+        "/leclercless/film/the-incredibles/": 1508948830,
+        "/jolai/film/the-incredibles/": 1507100506,
+        "/luizdm/film/the-incredibles/": 1504193330,
+        "/earay_aa/film/the-incredibles/": 1503866358,
+        "/selimw/film/the-incredibles/": 1500274487,
+        "/grayman714/film/the-incredibles/": 1499317566,
+        "/sonumenia/film/the-incredibles/": 1498111748,
+        "/arxik/film/the-incredibles/": 1497837466,
+        "/astrochef1604/film/the-incredibles/": 1497068574,
+        "/fordy1k/film/the-incredibles/": 1496168051,
+        "/rabha_hr/film/the-incredibles/": 1495984651,
+        "/godzilla2021/film/the-incredibles/": 1495157015,
+        "/mariaz_/film/the-incredibles/": 1493599571,
+        "/imanoob123/film/the-incredibles/": 1492232313,
+        "/aaaaaaaaaahahha/film/the-incredibles/": 1489579492,
+        "/sacha_srb/film/the-incredibles/": 1485701061,
+        "/fwknbr3356/film/the-incredibles/": 1483305581,
+        "/juliaa088/film/the-incredibles/": 1483235117,
+        "/pauloota/film/the-incredibles/": 1483193054,
+        "/gabby457/film/the-incredibles/": 1482108943,
+        "/kikibunny15/film/the-incredibles/": 1481478827,
+        "/limjim/film/the-incredibles/": 1480296513,
+        "/cyprienrp/film/the-incredibles/": 1480074173,
+        "/mimimi22/film/the-incredibles/": 1477983073,
+        "/panda2005/film/the-incredibles/": 1477133131,
+        "/akbarabara/film/the-incredibles/": 1476493525,
+        "/mathhlg/film/the-incredibles/": 1613086496,
+        "/lougth/film/the-incredibles/": 1611209417,
+        "/wayway1/film/the-incredibles/": 1610720887,
+        "/bhaskar_teja/film/the-incredibles/": 1609510489,
+        "/jasonderchef/film/the-incredibles/": 1607019937,
+        "/honeymyshelly/film/the-incredibles/": 1515792737,
+        "/gabbrusco/film/the-incredibles/": 1605051404,
+        "/evacanavan/film/the-incredibles/": 1604172642,
+        "/philemon_clx/film/the-incredibles/": 1601610549,
+        "/kairadner/film/the-incredibles/": 1598600210,
+        "/kyounika/film/the-incredibles/": 1597737170,
+        "/hatefully/film/the-incredibles/1/": 1593789347,
+        "/alicebtn/film/the-incredibles/": 1593452293,
+        "/sxapwee/film/the-incredibles/": 1589399428,
+        "/chainsmokerz/film/the-incredibles/": 1589390177,
+        "/arktaeris/film/the-incredibles/": 1588963592,
+        "/moon_11/film/the-incredibles/": 1588488496,
+        "/radep/film/the-incredibles/": 1584897432,
+        "/uxcine/film/the-incredibles/": 1583374969,
+        "/alimece/film/the-incredibles/": 1582658092,
+        "/rooommmaaaneee/film/the-incredibles/": 1582508095,
+        "/tskurisky/film/the-incredibles/": 1580386743,
+        "/matteustheone/film/the-incredibles/": 1579750874,
+        "/jossqz/film/the-incredibles/": 1577684833,
+        "/esterpihl1234/film/the-incredibles/": 1576291818,
+        "/lamporsmthn/film/the-incredibles/": 1575647335,
+        "/kennedygx/film/the-incredibles/": 1575176141,
+        "/saffron444/film/the-incredibles/": 1574620643,
+        "/louannesmovies/film/the-incredibles/": 1564378133,
+        "/keremimm/film/the-incredibles/": 1559992483,
+        "/camelianyd/film/the-incredibles/": 1559418235,
+        "/heathclit67/film/the-incredibles/": 1559374936,
+        "/loukatus/film/the-incredibles/": 1554986459,
+        "/itsempash/film/the-incredibles/": 1553249207,
+        "/sofizzz__/film/the-incredibles/": 1551507201,
+        "/tatxmi/film/the-incredibles/": 1551275676,
+        "/harryainslie/film/the-incredibles/": 1613719067,
+        "/nldnoemie/film/the-incredibles/1/": 1613712031,
+        "/mitsuki47/film/the-incredibles/": 1613684410,
+        "/missginger222/film/the-incredibles/": 1613315424,
+        "/midnightmari/film/the-incredibles/": 1613284563,
+        "/imwonderwoman/film/the-incredibles/": 1613043017,
+        "/ohmrpickle121/film/the-incredibles/": 1612752978,
+        "/ethant1yson/film/the-incredibles/": 1612695574,
+        "/umarhafis/film/the-incredibles/": 1612246280,
+        "/johnny_dryz/film/the-incredibles/": 1611958840,
+        "/dan1_f1lth09/film/the-incredibles/": 1611907818,
+        "/el1zachr1st1neb/film/the-incredibles/": 1611826235,
+        "/yumcookz/film/the-incredibles/": 1611438636,
+        "/mellybelly6769/film/the-incredibles/": 1611381841,
+        "/reeceeds/film/the-incredibles/1/": 1611305502,
+        "/bagellikesfilms/film/the-incredibles/": 1611174479,
+        "/taediumii/film/the-incredibles/": 1602330436,
+        "/kay_onah/film/the-incredibles/": 1610919929,
+        "/sam_w7/film/the-incredibles/": 1610644525,
+        "/15_lucas_15/film/the-incredibles/": 1610287991,
+        "/maialerosier/film/the-incredibles/": 1610100409,
+        "/naju_13/film/the-incredibles/": 1610022089,
+        "/jk0055/film/the-incredibles/": 1466037646,
+        "/brooketheduckie/film/the-incredibles/": 1609352293,
+        "/nairiadjemian/film/the-incredibles/": 1609250113,
+        "/kingkhan777/film/the-incredibles/": 1609235991,
+        "/oldman9657/film/the-incredibles/": 1609161888,
+        "/annaheartsu/film/the-incredibles/": 1554529351,
+        "/parker_010/film/the-incredibles/": 1608559847,
+        "/brenodosfilme/film/the-incredibles/": 1608434012,
+        "/ellistupid/film/the-incredibles/": 1608225027,
+        "/_loganroy02_/film/the-incredibles/": 1608169176,
+        "/spacemutt/film/the-incredibles/": 1607915486,
+        "/consistence/film/the-incredibles/": 1607811212,
+        "/rococokt/film/the-incredibles/": 1607652214,
+        "/caio2244/film/the-incredibles/": 1607275960,
+        "/memooo2811/film/the-incredibles/": 1613583262,
+        "/fishinotters/film/the-incredibles/": 1613489130,
+        "/4dhistya/film/the-incredibles/": 1613421759,
+        "/chanquijote/film/the-incredibles/": 1613409046,
+        "/aleenar_xx/film/the-incredibles/": 1613150740,
+        "/jiffylovesfilms/film/the-incredibles/": 1613101086,
+        "/loopylulu/film/the-incredibles/": 1612972989,
+        "/snorahborah/film/the-incredibles/": 1612491758,
+        "/estertwo/film/the-incredibles/": 1612440508,
+        "/g1lantern/film/the-incredibles/": 1611980831,
+        "/yuriswt/film/the-incredibles/": 1611957238,
+        "/mmaaannnuuu/film/the-incredibles/": 1611579386,
+        "/babylon_fan_acc/film/the-incredibles/": 1609870448,
+        "/bsoulue/film/the-incredibles/": 1610777734,
+        "/rtengra/film/the-incredibles/": 1610527812,
+        "/sliachticas/film/the-incredibles/": 1609821638,
+        "/goodph770/film/the-incredibles/": 1609034624,
+        "/annahuttxn/film/the-incredibles/": 1608987018,
+        "/bepmagalhaes/film/the-incredibles/1/": 1608811541,
+        "/alixxxd/film/the-incredibles/": 1608392304,
+        "/shoelessjoe/film/the-incredibles/": 1608205353,
+        "/lilbeezus34987/film/the-incredibles/": 1607851449,
+        "/worryworttt/film/the-incredibles/": 1607548968,
+        "/ndawwg/film/the-incredibles/": 1607493629,
+        "/mel_trg/film/the-incredibles/": 1606713406,
+        "/mkareem/film/the-incredibles/": 1606224426,
+        "/chloesita/film/the-incredibles/": 1606006260,
+        "/qttips/film/the-incredibles/": 1605920669,
+        "/crochan/film/the-incredibles/": 1605480005,
+        "/gybellezz/film/the-incredibles/": 1605433624,
+        "/enes_mehmetoglu/film/the-incredibles/": 1605087525,
+        "/rapmanee/film/the-incredibles/": 1604813660,
+        "/elsamo/film/the-incredibles/": 1604683079,
+        "/fahdaalassmi/film/the-incredibles/": 1604656453,
+        "/ryukvian/film/the-incredibles/": 1604651738,
+        "/crystaldelmoral/film/the-incredibles/": 1604568713,
+        "/raysay18/film/the-incredibles/": 1603922520,
+        "/cywgabriela/film/the-incredibles/": 1603878355,
+        "/merter23/film/the-incredibles/": 1603867924,
+        "/darealomega/film/the-incredibles/": 1603558966,
+        "/joe_miller/film/the-incredibles/": 1603087008,
+        "/cl0verwatches/film/the-incredibles/": 1603048889,
+        "/sossolcp/film/the-incredibles/": 1602940231,
+        "/todaymay/film/the-incredibles/": 1602613632,
+        "/bubbamaster/film/the-incredibles/": 1602382737,
+        "/moviewatcherail/film/the-incredibles/": 1601126064,
+        "/thejoaoarthur/film/the-incredibles/": 1600300257,
+        "/leehstk/film/the-incredibles/": 1600175389,
+        "/matz_wil_friet/film/the-incredibles/": 1600103079,
+        "/ascott0505/film/the-incredibles/": 1600059329,
+        "/sofialagvik/film/the-incredibles/": 1599618492,
+        "/palmer_c22/film/the-incredibles/": 1599549178,
+        "/martaaeffe/film/the-incredibles/": 1599410068,
+        "/neoooooos/film/the-incredibles/": 1599142209,
+        "/torcofv/film/the-incredibles/": 1599118276,
+        "/mckibby/film/the-incredibles/": 1599020018,
+        "/zdrive/film/the-incredibles/": 1598916620,
+        "/kalista29/film/the-incredibles/": 1598604629,
+        "/bellawarnerr/film/the-incredibles/": 1598589190,
+        "/vanilafanwed/film/the-incredibles/": 1598181941,
+        "/gabyyvei_/film/the-incredibles/": 1598042620,
+        "/zeit_valentina/film/the-incredibles/1/": 1597924231,
+        "/liliesunicorn/film/the-incredibles/": 1597607687,
+        "/caitlynleung/film/the-incredibles/": 1597297099,
+        "/bonnieblue02/film/the-incredibles/": 1597295098,
+        "/ithaques/film/the-incredibles/": 1596882934,
+        "/sophie_sage/film/the-incredibles/": 1596847804,
+        "/angiedltr/film/the-incredibles/": 1596756708,
+        "/jmbreche/film/the-incredibles/": 1595863757,
+        "/lllelolla/film/the-incredibles/": 1595505570,
+        "/badfellas_/film/the-incredibles/": 1595405272,
+        "/melissaaa_74000/film/the-incredibles/": 1595225262,
+        "/noajordens/film/the-incredibles/": 1595216806,
+        "/crushdtinboxes/film/the-incredibles/1/": 1594863369,
+        "/maatildakl/film/the-incredibles/": 1594745081,
+        "/emilylsst/film/the-incredibles/": 1594667602,
+        "/marlene_alm/film/the-incredibles/": 1593890862,
+        "/zebkelly/film/the-incredibles/": 1593258375,
+        "/lalalalaladj/film/the-incredibles/": 1593166325,
+        "/matmaya18/film/the-incredibles/": 1592601548,
+        "/killokitom/film/the-incredibles/": 1592177343,
+        "/luvsmaggie/film/the-incredibles/": 1592164290,
+        "/awwab_aq/film/the-incredibles/": 1591596159,
+        "/just_lusha/film/the-incredibles/": 1591276289,
+        "/caorloen/film/the-incredibles/": 1590608455,
+        "/lalie_jud/film/the-incredibles/": 1590201799,
+        "/grod08/film/the-incredibles/": 1589814297,
+        "/unconsistent/film/the-incredibles/": 1589584036,
+        "/laurenlauu/film/the-incredibles/": 1589089364,
+        "/gaioso/film/the-incredibles/": 1588980918,
+        "/ptindall17/film/the-incredibles/": 1588911781,
+        "/dilwosnqpm/film/the-incredibles/": 1588909818,
+        "/filmedwithgrace/film/the-incredibles/": 1241520092,
+        "/kochamplacki66/film/the-incredibles/": 1587822718,
+        "/hfarnham2001/film/the-incredibles/": 1587315111,
+        "/hgferbs/film/the-incredibles/": 1587306403,
+        "/elgimli/film/the-incredibles/": 1587067809,
+        "/vinnylach/film/the-incredibles/": 1586937068,
+        "/sammm_dob05/film/the-incredibles/": 1586719799,
+        "/victor1004/film/the-incredibles/": 1586510185,
+        "/jenna_3lli3_/film/the-incredibles/": 1586312223,
+        "/rfkzc/film/the-incredibles/": 1586231850,
+        "/1nine136/film/the-incredibles/": 1586200639,
+        "/toriwic/film/the-incredibles/": 1585884212,
+        "/au_cbs/film/the-incredibles/": 1585222256,
+        "/superdad124/film/the-incredibles/": 1585004871,
+        "/violemirapelis/film/the-incredibles/": 1584696191,
+        "/saebomsi/film/the-incredibles/": 1584616737,
+        "/brady_immel/film/the-incredibles/1/": 1613479342,
+        "/abhorrenth/film/the-incredibles/": 1613445094,
+        "/jacobstown/film/the-incredibles/": 1613400104,
+        "/gocelot/film/the-incredibles/": 1613372196,
+        "/amazingraccoon/film/the-incredibles/": 1613342665,
+        "/domxoxo/film/the-incredibles/": 1613233893,
+        "/leezyyy/film/the-incredibles/": 1613172492,
+        "/diogo_parente/film/the-incredibles/6/": 1613068401,
+        "/yanisplr/film/the-incredibles/": 1612960330,
+        "/whatinthewoods/film/the-incredibles/3/": 1612841987,
+        "/lrledin/film/the-incredibles/": 1612840961,
+        "/adam_owens/film/the-incredibles/": 1602485531,
+        "/sina222/film/the-incredibles/3/": 1612598353,
+        "/a1egz/film/the-incredibles/": 1612305699,
+        "/daily101/film/the-incredibles/": 1612262089,
+        "/sceaf21/film/the-incredibles/": 1612092778,
+        "/paparyreels/film/the-incredibles/": 1612046002,
+        "/zfons/film/the-incredibles/": 1611900462,
+        "/egabeva/film/the-incredibles/": 1611895519,
+        "/bloopzero/film/the-incredibles/": 1611818890,
+        "/chicolip47/film/the-incredibles/": 1611775396,
+        "/elya_xx/film/the-incredibles/": 1611754074,
+        "/tailorstx/film/the-incredibles/": 1611572556,
+        "/minimidget/film/the-incredibles/1/": 1611520025,
+        "/alleesii/film/the-incredibles/": 1611471553,
+        "/whoistyger/film/the-incredibles/6/": 1611444930,
+        "/j0t0ny/film/the-incredibles/": 1611418880,
+        "/brocko06/film/the-incredibles/1/": 1611418484,
+        "/brocko06/film/the-incredibles/": 1611417636,
+        "/ellierashid/film/the-incredibles/": 1611318552,
+        "/bsaksham/film/the-incredibles/": 1611285180,
+        "/brnd7/film/the-incredibles/": 1607609689,
+        "/sadpotaters/film/the-incredibles/": 1611263433,
+        "/tvmekk/film/the-incredibles/": 1611185788,
+        "/robbieakx/film/the-incredibles/1/": 1611102100,
+        "/wallynotwest/film/the-incredibles/": 1610846830,
+        "/naveen25/film/the-incredibles/": 1613698188,
+        "/theryancut/film/the-incredibles/": 1613557092,
+        "/thxtjinxmain/film/the-incredibles/": 1613544137,
+        "/tavoalceda/film/the-incredibles/": 1613475331,
+        "/im_mrbrightside/film/the-incredibles/": 1613352046,
+        "/bubbleguumfairy/film/the-incredibles/": 1613279313,
+        "/rjohnstonthree/film/the-incredibles/": 1613269532,
+        "/bazaga/film/the-incredibles/": 1613208272,
+        "/anilson1969/film/the-incredibles/": 1612944722,
+        "/banana_bean24/film/the-incredibles/": 1612842486,
+        "/drewlipp/film/the-incredibles/1/": 1612109246,
+        "/ozzif12/film/the-incredibles/": 1612747445,
+        "/beritr/film/the-incredibles/": 1612604365,
+        "/tennley5211/film/the-incredibles/": 1612521605,
+        "/lukerizzo2001/film/the-incredibles/": 1612520211,
+        "/cimitin/film/the-incredibles/": 1612502827,
+        "/mo_mclovin/film/the-incredibles/": 1612402578,
+        "/squaiie/film/the-incredibles/": 1612304822,
+        "/rcksnz/film/the-incredibles/": 1612264240,
+        "/j11hearn/film/the-incredibles/": 1612187807,
+        "/fgkp3/film/the-incredibles/": 1612170584,
+        "/sarah_peralt/film/the-incredibles/": 1612153169,
+        "/jvprevi/film/the-incredibles/": 1612027909,
+        "/fersantosz/film/the-incredibles/": 1612022368,
+        "/joshfitzgerald/film/the-incredibles/": 1611980689,
+        "/alexpoet/film/the-incredibles/": 1611838924,
+        "/aharris33/film/the-incredibles/": 1611780497,
+        "/lucilla0812/film/the-incredibles/": 1611756679,
+        "/_emten_/film/the-incredibles/": 1611523098,
+        "/wallen31/film/the-incredibles/": 1611485170,
+        "/mrboombastic1/film/the-incredibles/": 1611480509,
+        "/dustblue_m/film/the-incredibles/": 1611477256,
+        "/brandonriv/film/the-incredibles/": 1611373118,
+        "/yoyoismo/film/the-incredibles/": 1611363277,
+        "/aevnee/film/the-incredibles/": 1611342029,
+        "/soniabrito/film/the-incredibles/": 1611257468,
+        "/mariaclara6_/film/the-incredibles/": 1613680392,
+        "/avaf333/film/the-incredibles/3/": 1613635946,
+        "/chrysta1/film/the-incredibles/": 1613615796,
+        "/smh_hayden/film/the-incredibles/6/": 1613587597,
+        "/sliferslacker/film/the-incredibles/": 1613555425,
+        "/jaydenmathewss/film/the-incredibles/": 1613546743,
+        "/_neo101/film/the-incredibles/": 1613497918,
+        "/soapyysophiee/film/the-incredibles/": 1613486076,
+        "/cabrerini/film/the-incredibles/": 1613461087,
+        "/acjuat/film/the-incredibles/": 1613456332,
+        "/ayydencantsleep/film/the-incredibles/": 1613450993,
+        "/theyhatetamalu/film/the-incredibles/": 1613446478,
+        "/artmaricic/film/the-incredibles/": 1613441078,
+        "/intothelaiverse/film/the-incredibles/": 1613409265,
+        "/st_rlights/film/the-incredibles/": 1613400912,
+        "/piscesangel98/film/the-incredibles/": 1613398030,
+        "/gamerphobe/film/the-incredibles/": 1613399703,
+        "/bultime/film/the-incredibles/": 1613341267,
+        "/synxlw/film/the-incredibles/": 1613326095,
+        "/tommywillits/film/the-incredibles/": 1613314605,
+        "/hwtheo/film/the-incredibles/": 1613300385,
+        "/thisisnotalmi/film/the-incredibles/": 1613266226,
+        "/nicksager__/film/the-incredibles/": 1613246204,
+        "/joaosagau/film/the-incredibles/": 1613211417,
+        "/joaolago99/film/the-incredibles/": 1613200439,
+        "/chulea/film/the-incredibles/1/": 1613189695,
+        "/ljay2oo2/film/the-incredibles/1/": 1613180601,
+        "/oskarirekola/film/the-incredibles/": 1613167059,
+        "/joelskiii/film/the-incredibles/": 1613162737,
+        "/amohajeri/film/the-incredibles/": 1613157713,
+        "/sarbear11/film/the-incredibles/": 1613150016,
+        "/cmogren/film/the-incredibles/3/": 1613139365,
+        "/nico9i/film/the-incredibles/": 1609870480,
+        "/brxxxxxx/film/the-incredibles/": 1613127006,
+        "/gemmanettle/film/the-incredibles/1/": 1613012041,
+        "/eneareviews/film/the-incredibles/": 1612983951
+      },
+      "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+      "reviews_sem_data": 0,
+      "janela_temporal": "nao_calculada (depende de data)",
+      "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+      "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+      "texto": "integral declarado pelo exportador (truncada=false)",
+      "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+      "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+    },
+    "paises_tmdb": [
+      "US"
+    ]
+  },
+  "origem_paginas": {},
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 24,
+      "composicao_alvo": {
+        "0.5": 2,
+        "1.0": 5,
+        "1.5": 4,
+        "2.0": 29
+      },
+      "composicao_atingida": {
+        "0.5": 7,
+        "1.0": 6,
+        "1.5": 7,
+        "2.0": 4
+      },
+      "cascata_por_degrau": {
+        "150": 24
+      },
+      "deficit_redistribuido": 9,
+      "distribuicao_pagina_origem": {
+        "n": 24,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 24,
+        "min": "2026-03-17",
+        "max": "2026-11-30",
+        "p5": "2026-04-12",
+        "p50": "2026-09-27",
+        "p95": "2026-11-30"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 7,
+          "n_alvo": 2,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 29,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 29,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 6,
+          "n_alvo": 5,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 30,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 30,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 7,
+          "n_alvo": 4,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 28,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 28,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 4,
+          "n_alvo": 29,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 31,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 31,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "mensagem política conservadora e meritocrática",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 24,
+          "exemplo_parafraseado": "Este grupo enxerga no filme uma defesa de valores conservadores e meritocráticos, notando diálogos que naturalizam privilégios e uma visão de mundo que trata desigualdades como algo inerente, além de identificar um saudosismo conservador em certas passagens.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews acusam o filme de defender meritocracia e hierarquia natural, com vilão que quer igualar poderes e herói que não reflete sobre seus privilégios, soando como propaganda política."
+        },
+        {
+          "tema": "comportamento tóxico do protagonista e dinâmica familiar",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 24,
+          "exemplo_parafraseado": "O Sr. Incrível é descrito como um homem que mente para a esposa, negligencia os filhos e coloca a família em risco, gerando frustração em quem assiste.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "roteiro raso e ritmo arrastado",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 24,
+          "exemplo_parafraseado": "As reviews apontam história preguiçosa, falta de sutileza, cenas explicativas demais e um segundo terço que se arrasta, tornando a experiência entediante.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "animação feia e datada",
+          "mencoes_aproximadas": 3,
+          "n_reviews_analisadas": 24,
+          "exemplo_parafraseado": "A qualidade visual é criticada como feia e datada, com modelos de personagens vazios e direção de arte que incomoda, sendo considerada inferior a outros filmes da Pixar.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "personagens infantis irritantes e subtramas fracas",
+          "mencoes_aproximadas": 3,
+          "n_reviews_analisadas": 24,
+          "exemplo_parafraseado": "Os filhos do casal são vistos como insuportáveis e suas subtramas soam rasas ou resolvidas de forma conveniente, enquanto o foco poderia ter sido no conflito entre os adultos.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "tom pessimista e visão de mundo",
+          "mencoes_aproximadas": 3,
+          "n_reviews_analisadas": 24,
+          "exemplo_parafraseado": "O filme é acusado de transmitir uma mensagem depreciativa sobre a vida comum, como se ela fosse frustrante e indigna, o que incomoda parte do público.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_pendente": true
+        }
+      ],
+      "observacao_geral": "Este grupo de reviews negativas destaca principalmente uma mensagem política conservadora, o comportamento tóxico do protagonista e problemas de roteiro e ritmo, com críticas pontuais à animação e aos personagens infantis. A insatisfação é dirigida à abordagem do filme e à visão de mundo que ele parece defender.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "quantidade_fallback": "recusado_sem_ganho",
+      "share_real": 3
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 30,
+      "composicao_alvo": {
+        "2.5": 6,
+        "3.0": 34
+      },
+      "composicao_atingida": {
+        "2.5": 11,
+        "3.0": 19
+      },
+      "cascata_por_degrau": {
+        "150": 30
+      },
+      "deficit_redistribuido": 5,
+      "distribuicao_pagina_origem": {
+        "n": 30,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 30,
+        "min": "2024-10-18",
+        "max": "2026-12-02",
+        "p5": "2026-09-09",
+        "p50": "2026-11-19",
+        "p95": "2026-12-01"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 11,
+          "n_alvo": 6,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 96,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 96,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 19,
+          "n_alvo": 34,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 89,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 89,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Nostalgia e reavaliação",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 30,
+          "exemplo_parafraseado": "Reviews medianas mencionam que a experiência de reassistir na vida adulta trouxe uma nova perspectiva, às vezes menos empolgada do que a memória de infância.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews medianas mencionam que a experiência de reassistir na vida adulta trouxe uma nova perspectiva, às vezes menos empolgada do que a memória de infância."
+        },
+        {
+          "tema": "Ritmo e duração",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 30,
+          "exemplo_parafraseado": "Este grupo destaca que o filme tem momentos arrastados e uma duração longa para uma animação, com partes que poderiam ser mais bem aproveitadas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Vilão previsível ou decepcionante",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 30,
+          "exemplo_parafraseado": "As reviews medianas apontam que o antagonista é fácil de prever e não gera muito interesse, sendo considerado um ponto fraco da narrativa.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Personagens e relacionamentos",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 30,
+          "exemplo_parafraseado": "Críticas mediana focam na dinâmica familiar, elogiando a química entre os personagens, mas questionando o comportamento de certos protagonistas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas críticas mediana focam na dinâmica familiar, elogiando a química entre os personagens, mas questionando o comportamento de certos protagonistas."
+        },
+        {
+          "tema": "Animação e aspectos técnicos",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 30,
+          "exemplo_parafraseado": "Comentários mencionam que a animação é competente para a época, mas certos efeitos visuais envelheceram e podem parecer datados.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Comentários mencionam que a animação é competente para a época, mas alguns efeitos visuais envelheceram e podem parecer datados."
+        },
+        {
+          "tema": "Comparação com outras obras",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 30,
+          "exemplo_parafraseado": "Este grupo faz comparações com outras animações da Pixar, super-heróis e até filmes da Marvel, notando semelhanças e diferenças que afetam a percepção do filme.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews medianas destacam uma mistura de nostalgia e reavaliação crítica, apontando que o filme tem qualidades, mas também problemas como ritmo lento e vilão previsível. Este grupo específico tende a considerá-lo bom, porém superestimado, sem o entusiasmo de fãs mais fervorosos.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 15
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 23,
+      "composicao_alvo": {
+        "3.5": 6,
+        "4.0": 16,
+        "4.5": 6,
+        "5.0": 12
+      },
+      "composicao_atingida": {
+        "3.5": 4,
+        "4.0": 5,
+        "4.5": 6,
+        "5.0": 8
+      },
+      "cascata_por_degrau": {
+        "150": 23
+      },
+      "deficit_redistribuido": 0,
+      "distribuicao_pagina_origem": {
+        "n": 23,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 23,
+        "min": "2010-04-04",
+        "max": "2026-12-03",
+        "p5": "2026-11-20",
+        "p50": "2026-12-01",
+        "p95": "2026-12-02"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 4,
+          "n_alvo": 6,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 31,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 31,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 5,
+          "n_alvo": 16,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 31,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 31,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 6,
+          "n_alvo": 6,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 29,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 29,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 8,
+          "n_alvo": 12,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 28,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 28,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Personagens carismáticos e bem desenvolvidos",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 23,
+          "exemplo_parafraseado": "O grupo elogia a construção dos personagens, destacando o carisma e a profundidade deles, especialmente a família Parr e a Edna Mode.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Temas adultos e maturidade da trama",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 23,
+          "exemplo_parafraseado": "As reviews positivas apontam que o filme aborda temas maduros como crise de meia-idade, infidelidade e questões familiares, sendo mais profundo do que parece para uma animação infantil.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Humor e frases icônicas",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 23,
+          "exemplo_parafraseado": "Este grupo destaca o humor do filme e a presença de diálogos memoráveis, com citações que continuam engraçadas mesmo para adultos.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Este grupo destaca o humor do filme e a presença de diálogos memoráveis, com várias citações que continuam engraçadas mesmo para adultos."
+        },
+        {
+          "tema": "Nostalgia e conexão afetiva",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 23,
+          "exemplo_parafraseado": "As reviews positivas mencionam a nostalgia, com espectadores relembrando a infância e se sentindo transportados ao assistir novamente.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "As reviews positivas frequentemente mencionam a nostalgia, com espectadores relembrando a infância e se sentindo transportados ao assistir novamente."
+        },
+        {
+          "tema": "Design de produção e estilo visual",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 23,
+          "exemplo_parafraseado": "O grupo elogia o design de produção retrô-futurista, a trilha sonora e a estética visual única, considerada à frente de seu tempo.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Vilão marcante",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 23,
+          "exemplo_parafraseado": "As reviews positivas destacam o vilão Syndrome como carismático e eficaz, sendo lembrado como um dos melhores da Pixar.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews positivas apontam para uma forte apreciação da maturidade temática, do humor e dos personagens carismáticos, com muitos elogios à nostalgia e ao design visual. Este grupo destaca o filme como uma obra que equilibra entretenimento e profundidade emocional.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "quantidade_fallback": "aceito",
+      "share_real": 82
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 23,
+      "limiar_pp": 30.11
+    },
+    "margem_lift_pp": 30.11,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 3,
+            "de_n": 24,
+            "freq_pct": 12.5,
+            "lift_pp": -0.8,
+            "acima_da_margem": false,
+            "tema": "roteiro raso e ritmo arrastado",
+            "exemplo_parafraseado": "As reviews apontam história preguiçosa, falta de sutileza, cenas explicativas demais e um segundo terço que se arrasta, tornando a experiência entediante.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 4,
+            "de_n": 30,
+            "freq_pct": 13.3,
+            "lift_pp": 0.8,
+            "acima_da_margem": false,
+            "tema": "Ritmo e duração",
+            "exemplo_parafraseado": "Este grupo destaca que o filme tem momentos arrastados e uma duração longa para uma animação, com partes que poderiam ser mais bem aproveitadas.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 2,
+            "de_n": 23,
+            "freq_pct": 8.7,
+            "lift_pp": -4.6,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 1,
+            "de_n": 24,
+            "freq_pct": 4.2,
+            "lift_pp": -29.2,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 10,
+            "de_n": 30,
+            "freq_pct": 33.3,
+            "lift_pp": 20.3,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 3,
+            "de_n": 23,
+            "freq_pct": 13.0,
+            "lift_pp": -20.3,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 6,
+            "de_n": 24,
+            "freq_pct": 25.0,
+            "lift_pp": 5.0,
+            "acima_da_margem": false,
+            "tema": "animação feia e datada",
+            "exemplo_parafraseado": "A qualidade visual é criticada como feia e datada, com modelos de personagens vazios e direção de arte que incomoda, sendo considerada inferior a outros filmes da Pixar.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 6,
+            "de_n": 30,
+            "freq_pct": 20.0,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": "Animação e aspectos técnicos",
+            "exemplo_parafraseado": "Comentários mencionam que a animação é competente para a época, mas certos efeitos visuais envelheceram e podem parecer datados.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 3,
+            "de_n": 23,
+            "freq_pct": 13.0,
+            "lift_pp": -12.0,
+            "acima_da_margem": false,
+            "tema": "Design de produção e estilo visual",
+            "exemplo_parafraseado": "O grupo elogia o design de produção retrô-futurista, a trilha sonora e a estética visual única, considerada à frente de seu tempo.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 19,
+            "de_n": 24,
+            "freq_pct": 79.2,
+            "lift_pp": 9.6,
+            "acima_da_margem": false,
+            "tema": "comportamento tóxico do protagonista e dinâmica familiar",
+            "exemplo_parafraseado": "O Sr. Incrível é descrito como um homem que mente para a esposa, negligencia os filhos e coloca a família em risco, gerando frustração em quem assiste.",
+            "temas_no_mesmo_eixo": [
+              "personagens infantis irritantes e subtramas fracas"
+            ]
+          },
+          "medianas": {
+            "mencoes": 19,
+            "de_n": 30,
+            "freq_pct": 63.3,
+            "lift_pp": -15.8,
+            "acima_da_margem": false,
+            "tema": "Vilão previsível ou decepcionante",
+            "exemplo_parafraseado": "As reviews medianas apontam que o antagonista é fácil de prever e não gera muito interesse, sendo considerado um ponto fraco da narrativa.",
+            "temas_no_mesmo_eixo": [
+              "Personagens e relacionamentos"
+            ]
+          },
+          "positivas": {
+            "mencoes": 16,
+            "de_n": 23,
+            "freq_pct": 69.6,
+            "lift_pp": -9.6,
+            "acima_da_margem": false,
+            "tema": "Personagens carismáticos e bem desenvolvidos",
+            "exemplo_parafraseado": "O grupo elogia a construção dos personagens, destacando o carisma e a profundidade deles, especialmente a família Parr e a Edna Mode.",
+            "temas_no_mesmo_eixo": [
+              "Temas adultos e maturidade da trama",
+              "Humor e frases icônicas",
+              "Vilão marcante"
+            ]
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 1,
+            "de_n": 24,
+            "freq_pct": 4.2,
+            "lift_pp": -4.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 2,
+            "de_n": 30,
+            "freq_pct": 6.7,
+            "lift_pp": -2.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 2,
+            "de_n": 23,
+            "freq_pct": 8.7,
+            "lift_pp": 2.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 4,
+            "de_n": 24,
+            "freq_pct": 16.7,
+            "lift_pp": -22.5,
+            "acima_da_margem": false,
+            "tema": "tom pessimista e visão de mundo",
+            "exemplo_parafraseado": "O filme é acusado de transmitir uma mensagem depreciativa sobre a vida comum, como se ela fosse frustrante e indigna, o que incomoda parte do público.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 8,
+            "de_n": 30,
+            "freq_pct": 26.7,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 9,
+            "de_n": 23,
+            "freq_pct": 39.1,
+            "lift_pp": 12.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 8,
+            "de_n": 24,
+            "freq_pct": 33.3,
+            "lift_pp": 10.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 7,
+            "de_n": 30,
+            "freq_pct": 23.3,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": "Nostalgia e reavaliação",
+            "exemplo_parafraseado": "Reviews medianas mencionam que a experiência de reassistir na vida adulta trouxe uma nova perspectiva, às vezes menos empolgada do que a memória de infância.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 4,
+            "de_n": 23,
+            "freq_pct": 17.4,
+            "lift_pp": -15.9,
+            "acima_da_margem": false,
+            "tema": "Nostalgia e conexão afetiva",
+            "exemplo_parafraseado": "As reviews positivas mencionam a nostalgia, com espectadores relembrando a infância e se sentindo transportados ao assistir novamente.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 9,
+            "de_n": 24,
+            "freq_pct": 37.5,
+            "lift_pp": -32.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 17,
+            "de_n": 30,
+            "freq_pct": 56.7,
+            "lift_pp": -12.9,
+            "acima_da_margem": false,
+            "tema": "Comparação com outras obras",
+            "exemplo_parafraseado": "Este grupo faz comparações com outras animações da Pixar, super-heróis e até filmes da Marvel, notando semelhanças e diferenças que afetam a percepção do filme.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 16,
+            "de_n": 23,
+            "freq_pct": 69.6,
+            "lift_pp": 12.9,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 7,
+            "de_n": 24,
+            "freq_pct": 29.2,
+            "lift_pp": -14.2,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 13,
+            "de_n": 30,
+            "freq_pct": 43.3,
+            "lift_pp": 8.6,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 8,
+            "de_n": 23,
+            "freq_pct": 34.8,
+            "lift_pp": -8.6,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 11,
+            "de_n": 24,
+            "freq_pct": 45.8,
+            "lift_pp": 24.1,
+            "acima_da_margem": false,
+            "tema": "mensagem política conservadora e meritocrática",
+            "exemplo_parafraseado": "Este grupo enxerga no filme uma defesa de valores conservadores e meritocráticos, notando diálogos que naturalizam privilégios e uma visão de mundo que trata desigualdades como algo inerente, além de identificar um saudosismo conservador em certas passagens.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 5,
+            "de_n": 30,
+            "freq_pct": 16.7,
+            "lift_pp": -29.2,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 5,
+            "de_n": 23,
+            "freq_pct": 21.7,
+            "lift_pp": -24.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": null,
+          "positivas": null
+        }
+      }
+    ],
+    "contraste": "valorativo",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "execucoes/lotes/8-9-2026-12-06/the-incredibles/classificacao/consenso_verificado.jsonl",
+      "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  },
+  "proveniencia_llm": {
+    "sintese": {
+      "provider": "featherless",
+      "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "rotulagem": {
+      "provider": "featherless",
+      "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "classificacao": {
+      "fonte": "execucoes/lotes/8-9-2026-12-06/the-incredibles/classificacao/consenso_verificado.jsonl",
+      "sha256": "6a953cfba23c4b8c0f0d3f1d0b1b010554bdfa41e7de907eea34b0fe8f5d32f4"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "aprecia personagens carismáticos e com profundidade, inclusive os coadjuvantes",
+        "tema_origem": "POS-A",
+        "bucket_origem": "positivas",
+        "tema_texto": "Personagens carismáticos e bem desenvolvidos",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "procura temas adultos como crise de meia-idade e questões familiares sob a superfície infantil",
+        "tema_origem": "POS-B",
+        "bucket_origem": "positivas",
+        "tema_texto": "Temas adultos e maturidade da trama",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "busca humor e diálogos memoráveis que continuam engraçados para adultos",
+        "tema_origem": "POS-C",
+        "bucket_origem": "positivas",
+        "tema_texto": "Humor e frases icônicas",
+        "rotulo_forca": "muitos"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "se incomoda com uma mensagem que soa como defesa de meritocracia e hierarquia natural",
+        "tema_origem": "NEG-A",
+        "bucket_origem": "negativas",
+        "tema_texto": "mensagem política conservadora e meritocrática",
+        "rotulo_forca": "alguns"
+      },
+      {
+        "texto": "evita roteiro preguiçoso, cenas explicativas demais e um trecho que se arrasta",
+        "tema_origem": "NEG-C",
+        "bucket_origem": "negativas",
+        "tema_texto": "roteiro raso e ritmo arrastado",
+        "rotulo_forca": "alguns"
+      },
+      {
+        "texto": "se irrita com personagens infantis insuportáveis e subtramas rasas ou convenientes",
+        "tema_origem": "NEG-E",
+        "bucket_origem": "negativas",
+        "tema_texto": "personagens infantis irritantes e subtramas fracas",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 82,
+        "peso_texto": "~82% das notas",
+        "nota_de_amostra": "amostra pequena"
+      },
+      "talvez_evite": {
+        "peso_pct": 3,
+        "peso_texto": "~3% das notas",
+        "nota_de_amostra": "amostra pequena"
+      }
+    },
+    "peso_meio": null,
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C",
+        "NEG-E"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [],
+      "talvez_evite": [
+        "NEG-B"
+      ]
+    },
+    "descartadas": [
+      {
+        "texto": "se incomoda com um pai que engana a esposa e põe a família em perigo",
+        "tema_origem": "NEG-B",
+        "lado": "talvez_evite",
+        "flags": [
+          "comprimento"
+        ]
+      }
+    ],
+    "sem_condicao_publicavel": [],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": {
+      "n_reprovadas": 1,
+      "n_aplicadas": 1,
+      "n_saltadas_pelo_modelo": 0,
+      "n_descartadas": 0,
+      "n_recusadas_pelo_modelo": 0
+    },
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 4,
+    "indice_escolhido": 1,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 7,
+        "n_flags": 9,
+        "flags": [
+          "comprimento",
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 7,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 7
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 7,
+        "n_flags": 2,
+        "flags": [
+          "comprimento",
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 7,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 7
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 7,
+        "n_flags": 2,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 7,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 7
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 16683,
+      "completion_tokens": 983,
+      "cache_hit_tokens": 14978,
+      "cache_miss_tokens": 1705
+    },
+    "latencia_s": 5.9,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

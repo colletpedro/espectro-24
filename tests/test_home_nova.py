@@ -404,8 +404,10 @@ def test_recem_chegados_reais_e_link_para_filmes_filtrado():
     # [2026-12-02] + 12 dos lotes 5-7 importados à mão: a leva de 02/12 tem 12 filmes >= PISO_RECEM sozinha, e a
     # leva de 01/12 deixa de completar a lista -> 12, só 02/12
     # [2026-12-02] + 11 do C22 pelo gate revisado (também 02/12) -> 23, só 02/12
-    assert out["r"]["total"] == 23 and len(out["r"]["filmes"]) == 23
-    assert (out["r"]["desde"], out["r"]["ate"]) == ("2026-12-02", "2026-12-02")
+    # [2026-12-06] + 6 dos lotes 8-9 importados à mão: a leva de 06/12 tem 6 filmes < PISO_RECEM, e a leva de
+    # 02/12 (23) completa a lista -> 29, de 02/12 a 06/12
+    assert out["r"]["total"] == 29 and len(out["r"]["filmes"]) == 29
+    assert (out["r"]["desde"], out["r"]["ate"]) == ("2026-12-02", "2026-12-06")
     assert len(out["hoje"]["filmes"]) == 3
     assert {f["slug"] for f in out["hoje"]["filmes"]} <= {f["slug"] for f in out["r"]["filmes"]}
     fonte = (JS / "inicio.js").read_text(encoding="utf-8")

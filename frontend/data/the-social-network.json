@@ -1,0 +1,1858 @@
+{
+  "slug": "the-social-network",
+  "data_coleta": "2026-12-03T13:45:00",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 2972370,
+  "reviews_url": "https://letterboxd.com/film/the-social-network/reviews/",
+  "ficha": {
+    "titulo": "A Rede Social",
+    "sinopse_oficial": "Em uma noite de outono, Mark Zuckerberg, um brilhante estudante de Harvard, começa a trabalhar em um novo conceito que acaba se transformando em uma rede social global conhecida como Facebook. Seis anos e 500 milhões de amigos mais tarde, Zuckerberg se torna o mais jovem bilionário da história com o sucesso de sua rede social. No entanto, a sua ascensão sem precedentes traz complicações legais e pessoais.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Drama"
+    ],
+    "duracao_min": 121,
+    "diretor": "David Fincher",
+    "diretor_transliterado": false,
+    "ano": 2010,
+    "data_estreia": "2010-10-01",
+    "fonte": "tmdb",
+    "tmdb_id": 37799,
+    "tmdb_fetched_at": "2026-12-06T18:29:13+00:00",
+    "poster_path": "/3FULGtzNuDSYkc4Ndopn21UC3M9.jpg",
+    "poster_largura": 2000,
+    "poster_altura": 3000,
+    "backdrop_paths": [
+      "/1PXwh3nJzgRkkYnqfWInJNypeL4.jpg",
+      "/2BNKxbq4muNcwTjSDNCYnvr1dM8.jpg",
+      "/65D7t8wgZFpjOTvIp1HQvHFY0fC.jpg",
+      "/1GlZNA9L5trst3ItgRiyQTUH1uf.jpg",
+      "/cq9N64ucEtfIc3eMxNr1VzY9LH9.jpg",
+      "/A253NZXXvAC0u7tdkeMGlSX0LBj.jpg",
+      "/c21XxHcTOWHKbjvPuGm7Kk5tfZY.jpg",
+      "/ji8uutSOXwqnI4LcvixMnMFvaMU.jpg",
+      "/8XUxi4q7Dm3CAu3cToZ9a5LDcLy.jpg",
+      "/eFR9ddrPU3ZmwsqbJwxWZxNEMgo.jpg"
+    ],
+    "backdrop_path": "/1PXwh3nJzgRkkYnqfWInJNypeL4.jpg",
+    "backdrop_largura": 1920,
+    "backdrop_altura": 1080,
+    "poster_sem_texto_path": "/WKflfO27I5lSNCmH4aSGkPcZZ0.jpg",
+    "poster_sem_texto_largura": 2000,
+    "poster_sem_texto_altura": 3000,
+    "galeria_stills": [
+      {
+        "still_path": "/1PXwh3nJzgRkkYnqfWInJNypeL4.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/2BNKxbq4muNcwTjSDNCYnvr1dM8.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/8XUxi4q7Dm3CAu3cToZ9a5LDcLy.jpg",
+        "still_largura": 3840,
+        "still_altura": 2158
+      },
+      {
+        "still_path": "/treFxfsOLKT3p5lvyOgwcLLMknf.jpg",
+        "still_largura": 1500,
+        "still_altura": 844
+      },
+      {
+        "still_path": "/yGJASRCr02OXLg51nwRM2SD16Rn.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/557TzKLleUNnFPSBgYcgIqHXzOM.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/kQ3ogBL4OXaNx0ZZOqOaO7iBNTw.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/rYIKth5HTItMX7KLwsOsNPHdqsZ.jpg",
+        "still_largura": 1920,
+        "still_altura": 1079
+      },
+      {
+        "still_path": "/a5BjAWdqpB0x4iiHHyn316MKrxT.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/gHygWRn65AKekOJOrRq89zXVwWF.jpg",
+        "still_largura": 2133,
+        "still_altura": 1200
+      },
+      {
+        "still_path": "/lttryiJmSqsc97x93mqJ1JFV3eA.jpg",
+        "still_largura": 1419,
+        "still_altura": 797
+      },
+      {
+        "still_path": "/siLkv6FLUKEruZtkA4I7YcZGD5C.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      }
+    ],
+    "ano_fonte": null,
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "the-social-network",
+      "titulo_letterboxd": "The Social Network",
+      "ano_letterboxd": 2010,
+      "tmdb_id_letterboxd": 37799,
+      "tmdb_id_escolhido": 37799,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "original_title",
+      "titulo_tmdb_correspondente": "The Social Network",
+      "ano_tmdb": 2010,
+      "ano_divergente": false
+    },
+    "paises": [
+      "US"
+    ],
+    "logo": null,
+    "titulo_difere_do_logo": false
+  },
+  "distribuicao": {
+    "n_notas_total": 2972370,
+    "por_nivel": {
+      "0.5": 5141,
+      "1.0": 16898,
+      "1.5": 10509,
+      "2.0": 83978,
+      "2.5": 78348,
+      "3.0": 454595,
+      "3.5": 446515,
+      "4.0": 974211,
+      "4.5": 382070,
+      "5.0": 520105
+    },
+    "por_bucket": {
+      "negativas": 4,
+      "medianas": 18,
+      "positivas": 78
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "the-social-network",
+    "coletado_em": "2026-12-03T13:45:00",
+    "versao_coletor": "importacao_manual",
+    "ordenacao_usada": "importacao_manual",
+    "histograma_bruto": {
+      "0.5": 5141,
+      "1.0": 16898,
+      "1.5": 10509,
+      "2.0": 83978,
+      "2.5": 78348,
+      "3.0": 454595,
+      "3.5": 446515,
+      "4.0": 974211,
+      "4.5": 382070,
+      "5.0": 520105
+    },
+    "total_notas": 2972370,
+    "contagem_bruta_por_nivel": {
+      "0.5": 36,
+      "1.0": 36,
+      "1.5": 36,
+      "2.0": 36,
+      "2.5": 108,
+      "3.0": 108,
+      "3.5": 36,
+      "4.0": 36,
+      "4.5": 36,
+      "5.0": 36
+    },
+    "ano_lancamento": 2010,
+    "ano_fonte": "importacao_manual",
+    "identidade_letterboxd": {
+      "slug": "the-social-network",
+      "titulo": "The Social Network",
+      "ano": 2010,
+      "tmdb_id_letterboxd": 37799,
+      "fonte": "importacao_manual"
+    },
+    "importacao_manual": {
+      "origem": "importacao_manual",
+      "importado_em": "2026-12-06T18:29:27+00:00",
+      "arquivos": {
+        "meta": {
+          "nome": "the-social-network.json",
+          "sha256": "e2b7554b59c1269f29ce426bcab2c7603f182544d21768ccb504351c5a1c2b60"
+        },
+        "reviews": {
+          "nome": "the-social-network.jsonl",
+          "sha256": "aecb4848ec5be44ff15bc666b728aaefcb8d90fbae4fc582b386aa346cbdd988"
+        }
+      },
+      "n_linhas_arquivo": 504,
+      "n_linhas_descartadas": 0,
+      "linhas_descartadas": [],
+      "n_duplicadas_no_arquivo": 0,
+      "n_ja_existentes_por_id": 0,
+      "n_ja_existentes_por_url": 0,
+      "n_novas": 504,
+      "review_id": "derivado da url (o exportador trouxe outro id)",
+      "review_ids_exportados": {
+        "/gustaresenhudo/film/the-social-network/": "gustaresenhudo/film/the-social-network/",
+        "/carcalhe/film/the-social-network/": "carcalhe/film/the-social-network/",
+        "/jdidy/film/the-social-network/": "jdidy/film/the-social-network/",
+        "/shahaddd9/film/the-social-network/": "shahaddd9/film/the-social-network/",
+        "/asbeater0/film/the-social-network/": "asbeater0/film/the-social-network/",
+        "/ferbonnnel/film/the-social-network/": "ferbonnnel/film/the-social-network/",
+        "/nurma/film/the-social-network/": "nurma/film/the-social-network/",
+        "/noahrahimi/film/the-social-network/": "noahrahimi/film/the-social-network/",
+        "/aadi444/film/the-social-network/": "aadi444/film/the-social-network/",
+        "/maktrivette/film/the-social-network/": "maktrivette/film/the-social-network/",
+        "/meanprinter4454/film/the-social-network/": "meanprinter4454/film/the-social-network/",
+        "/tristoff/film/the-social-network/": "tristoff/film/the-social-network/",
+        "/ayden_tash/film/the-social-network/": "ayden_tash/film/the-social-network/",
+        "/mumia444/film/the-social-network/": "mumia444/film/the-social-network/",
+        "/zero_willtolive/film/the-social-network/": "zero_willtolive/film/the-social-network/",
+        "/denjilovver/film/the-social-network/": "denjilovver/film/the-social-network/",
+        "/just4pepper/film/the-social-network/": "just4pepper/film/the-social-network/",
+        "/eustaquio9/film/the-social-network/": "eustaquio9/film/the-social-network/",
+        "/sanin564/film/the-social-network/": "sanin564/film/the-social-network/",
+        "/esthelath/film/the-social-network/": "esthelath/film/the-social-network/",
+        "/myrtlecat/film/the-social-network/": "myrtlecat/film/the-social-network/",
+        "/ocenane/film/the-social-network/": "ocenane/film/the-social-network/",
+        "/aidanxsg/film/the-social-network/": "aidanxsg/film/the-social-network/",
+        "/unicornshy/film/the-social-network/": "unicornshy/film/the-social-network/",
+        "/jamesarcentales/film/the-social-network/": "jamesarcentales/film/the-social-network/",
+        "/addyyzz/film/the-social-network/": "addyyzz/film/the-social-network/",
+        "/loutastic25/film/the-social-network/": "loutastic25/film/the-social-network/",
+        "/kyntasia/film/the-social-network/": "kyntasia/film/the-social-network/",
+        "/anthophilicmaya/film/the-social-network/": "anthophilicmaya/film/the-social-network/",
+        "/dbarrosr/film/the-social-network/": "dbarrosr/film/the-social-network/",
+        "/sxgar/film/the-social-network/": "sxgar/film/the-social-network/",
+        "/bobi65/film/the-social-network/": "bobi65/film/the-social-network/",
+        "/adriarte/film/the-social-network/": "adriarte/film/the-social-network/",
+        "/cheesyfilm/film/the-social-network/": "cheesyfilm/film/the-social-network/",
+        "/bougainvilleaa/film/the-social-network/": "bougainvilleaa/film/the-social-network/",
+        "/miwcy/film/the-social-network/": "miwcy/film/the-social-network/",
+        "/camiii99/film/the-social-network/": "camiii99/film/the-social-network/",
+        "/emre96/film/the-social-network/": "emre96/film/the-social-network/",
+        "/closetomen/film/the-social-network/": "closetomen/film/the-social-network/",
+        "/gladysbizi/film/the-social-network/": "gladysbizi/film/the-social-network/",
+        "/choline_sauce/film/the-social-network/": "choline_sauce/film/the-social-network/",
+        "/the3oheartz/film/the-social-network/": "the3oheartz/film/the-social-network/",
+        "/manuelreyes999/film/the-social-network/": "manuelreyes999/film/the-social-network/",
+        "/inoqent/film/the-social-network/": "inoqent/film/the-social-network/",
+        "/mandyassiste/film/the-social-network/": "mandyassiste/film/the-social-network/",
+        "/klaralbert/film/the-social-network/": "klaralbert/film/the-social-network/",
+        "/linnyvanille/film/the-social-network/": "linnyvanille/film/the-social-network/",
+        "/madspres/film/the-social-network/": "madspres/film/the-social-network/",
+        "/semnomeee/film/the-social-network/": "semnomeee/film/the-social-network/",
+        "/takxopnj/film/the-social-network/": "takxopnj/film/the-social-network/",
+        "/sky_bladez/film/the-social-network/": "sky_bladez/film/the-social-network/",
+        "/olaiba/film/the-social-network/": "olaiba/film/the-social-network/",
+        "/ainhoaputilla/film/the-social-network/": "ainhoaputilla/film/the-social-network/",
+        "/manesli/film/the-social-network/": "manesli/film/the-social-network/",
+        "/clebcinestats/film/the-social-network/": "clebcinestats/film/the-social-network/",
+        "/kamilila/film/the-social-network/": "kamilila/film/the-social-network/",
+        "/phantomlullaby/film/the-social-network/": "phantomlullaby/film/the-social-network/",
+        "/vivickwiki/film/the-social-network/": "vivickwiki/film/the-social-network/",
+        "/giza_groppo/film/the-social-network/1/": "giza_groppo/film/the-social-network/1/",
+        "/riles043/film/the-social-network/": "riles043/film/the-social-network/",
+        "/ririonthebloc/film/the-social-network/": "ririonthebloc/film/the-social-network/",
+        "/feeky_/film/the-social-network/": "feeky_/film/the-social-network/",
+        "/renyaceituna/film/the-social-network/": "renyaceituna/film/the-social-network/",
+        "/turntupfs/film/the-social-network/": "turntupfs/film/the-social-network/",
+        "/liacouve/film/the-social-network/": "liacouve/film/the-social-network/",
+        "/juancitomangost/film/the-social-network/": "juancitomangost/film/the-social-network/",
+        "/annaayck/film/the-social-network/": "annaayck/film/the-social-network/",
+        "/jeannelamartine/film/the-social-network/": "jeannelamartine/film/the-social-network/",
+        "/bloopiesusu/film/the-social-network/": "bloopiesusu/film/the-social-network/",
+        "/rckmndts/film/the-social-network/": "rckmndts/film/the-social-network/",
+        "/ziva0/film/the-social-network/": "ziva0/film/the-social-network/",
+        "/zanestephens/film/the-social-network/": "zanestephens/film/the-social-network/",
+        "/linehh/film/the-social-network/": "linehh/film/the-social-network/",
+        "/meipk/film/the-social-network/": "meipk/film/the-social-network/",
+        "/triunes/film/the-social-network/": "triunes/film/the-social-network/",
+        "/cacapinho/film/the-social-network/": "cacapinho/film/the-social-network/",
+        "/shoeviews/film/the-social-network/": "shoeviews/film/the-social-network/",
+        "/nasserrabadi13/film/the-social-network/": "nasserrabadi13/film/the-social-network/",
+        "/just_checking75/film/the-social-network/": "just_checking75/film/the-social-network/",
+        "/lalizou/film/the-social-network/": "lalizou/film/the-social-network/",
+        "/flamschimm/film/the-social-network/": "flamschimm/film/the-social-network/",
+        "/tatothepotato/film/the-social-network/": "tatothepotato/film/the-social-network/",
+        "/beratokg/film/the-social-network/": "beratokg/film/the-social-network/",
+        "/jovianbrun/film/the-social-network/": "jovianbrun/film/the-social-network/",
+        "/ferlaya/film/the-social-network/": "ferlaya/film/the-social-network/",
+        "/melodie888/film/the-social-network/": "melodie888/film/the-social-network/",
+        "/sarahgornatti/film/the-social-network/": "sarahgornatti/film/the-social-network/",
+        "/fernantoste/film/the-social-network/": "fernantoste/film/the-social-network/",
+        "/thatamoon/film/the-social-network/": "thatamoon/film/the-social-network/",
+        "/manugarciad/film/the-social-network/": "manugarciad/film/the-social-network/",
+        "/sasquatchulous/film/the-social-network/": "sasquatchulous/film/the-social-network/",
+        "/howleenwolf/film/the-social-network/": "howleenwolf/film/the-social-network/",
+        "/chrisvrgh/film/the-social-network/": "chrisvrgh/film/the-social-network/",
+        "/strikefeild/film/the-social-network/": "strikefeild/film/the-social-network/",
+        "/roybump/film/the-social-network/": "roybump/film/the-social-network/",
+        "/0kaq/film/the-social-network/": "0kaq/film/the-social-network/",
+        "/ladragonneroyal/film/the-social-network/": "ladragonneroyal/film/the-social-network/",
+        "/lobotomyjesus/film/the-social-network/": "lobotomyjesus/film/the-social-network/",
+        "/sky_lovesmilo/film/the-social-network/": "sky_lovesmilo/film/the-social-network/",
+        "/mongoose07/film/the-social-network/": "mongoose07/film/the-social-network/",
+        "/sou_tatable/film/the-social-network/": "sou_tatable/film/the-social-network/",
+        "/sedefbt/film/the-social-network/": "sedefbt/film/the-social-network/",
+        "/ninetimesblue/film/the-social-network/": "ninetimesblue/film/the-social-network/",
+        "/hawa2fyaa/film/the-social-network/": "hawa2fyaa/film/the-social-network/",
+        "/redasilx/film/the-social-network/": "redasilx/film/the-social-network/",
+        "/evelyn_2026/film/the-social-network/": "evelyn_2026/film/the-social-network/",
+        "/rivriviriv/film/the-social-network/": "rivriviriv/film/the-social-network/",
+        "/arcturusxyz/film/the-social-network/": "arcturusxyz/film/the-social-network/",
+        "/lagon1009/film/the-social-network/": "lagon1009/film/the-social-network/",
+        "/itsnotconnor/film/the-social-network/": "itsnotconnor/film/the-social-network/",
+        "/yasminop/film/the-social-network/": "yasminop/film/the-social-network/",
+        "/daf0e/film/the-social-network/": "daf0e/film/the-social-network/",
+        "/elijahdcone/film/the-social-network/": "elijahdcone/film/the-social-network/",
+        "/anthoptrc/film/the-social-network/": "anthoptrc/film/the-social-network/",
+        "/dqm1n1k4/film/the-social-network/": "dqm1n1k4/film/the-social-network/",
+        "/robel0224/film/the-social-network/": "robel0224/film/the-social-network/",
+        "/yjngch/film/the-social-network/": "yjngch/film/the-social-network/",
+        "/diecoolenati/film/the-social-network/": "diecoolenati/film/the-social-network/",
+        "/ufwine/film/the-social-network/": "ufwine/film/the-social-network/",
+        "/m_log109/film/the-social-network/": "m_log109/film/the-social-network/",
+        "/macquill/film/the-social-network/": "macquill/film/the-social-network/",
+        "/elpatronde/film/the-social-network/": "elpatronde/film/the-social-network/",
+        "/sosnovaliza/film/the-social-network/": "sosnovaliza/film/the-social-network/",
+        "/dtoami/film/the-social-network/": "dtoami/film/the-social-network/",
+        "/sassmk/film/the-social-network/": "sassmk/film/the-social-network/",
+        "/xxlovis/film/the-social-network/": "xxlovis/film/the-social-network/",
+        "/goulvenbnvl/film/the-social-network/": "goulvenbnvl/film/the-social-network/",
+        "/lydia1304/film/the-social-network/": "lydia1304/film/the-social-network/",
+        "/lisellrs/film/the-social-network/": "lisellrs/film/the-social-network/",
+        "/alyseisawesome/film/the-social-network/": "alyseisawesome/film/the-social-network/",
+        "/pleasefireme/film/the-social-network/": "pleasefireme/film/the-social-network/",
+        "/alextrebekistan/film/the-social-network/1/": "alextrebekistan/film/the-social-network/1/",
+        "/jackdayak/film/the-social-network/": "jackdayak/film/the-social-network/",
+        "/jacoblepley/film/the-social-network/": "jacoblepley/film/the-social-network/",
+        "/lucylovescoke0/film/the-social-network/": "lucylovescoke0/film/the-social-network/",
+        "/mc_04/film/the-social-network/": "mc_04/film/the-social-network/",
+        "/lilpeep1978/film/the-social-network/": "lilpeep1978/film/the-social-network/",
+        "/ebontempi/film/the-social-network/": "ebontempi/film/the-social-network/",
+        "/omarchyk/film/the-social-network/": "omarchyk/film/the-social-network/",
+        "/limylu/film/the-social-network/": "limylu/film/the-social-network/",
+        "/clareneedsalife/film/the-social-network/": "clareneedsalife/film/the-social-network/",
+        "/anyafutebol/film/the-social-network/": "anyafutebol/film/the-social-network/",
+        "/cranmary/film/the-social-network/": "cranmary/film/the-social-network/",
+        "/nothinganddwell/film/the-social-network/": "nothinganddwell/film/the-social-network/",
+        "/kje11/film/the-social-network/": "kje11/film/the-social-network/",
+        "/veloelo1/film/the-social-network/": "veloelo1/film/the-social-network/",
+        "/zobar089/film/the-social-network/": "zobar089/film/the-social-network/",
+        "/iam_mrfox/film/the-social-network/": "iam_mrfox/film/the-social-network/",
+        "/arianadlr/film/the-social-network/": "arianadlr/film/the-social-network/",
+        "/coolneenz/film/the-social-network/": "coolneenz/film/the-social-network/",
+        "/notmilo/film/the-social-network/": "notmilo/film/the-social-network/",
+        "/bentley333/film/the-social-network/": "bentley333/film/the-social-network/",
+        "/wyvey/film/the-social-network/": "wyvey/film/the-social-network/",
+        "/oreqyi/film/the-social-network/": "oreqyi/film/the-social-network/",
+        "/notnoteh/film/the-social-network/": "notnoteh/film/the-social-network/",
+        "/am3li3_/film/the-social-network/": "am3li3_/film/the-social-network/",
+        "/gellaoirie/film/the-social-network/": "gellaoirie/film/the-social-network/",
+        "/omalleyparkerr/film/the-social-network/": "omalleyparkerr/film/the-social-network/",
+        "/rubesmilli/film/the-social-network/": "rubesmilli/film/the-social-network/",
+        "/imviictory/film/the-social-network/": "imviictory/film/the-social-network/",
+        "/schernin/film/the-social-network/": "schernin/film/the-social-network/",
+        "/paurzc/film/the-social-network/": "paurzc/film/the-social-network/",
+        "/mjuicebox/film/the-social-network/": "mjuicebox/film/the-social-network/",
+        "/pinchy742/film/the-social-network/": "pinchy742/film/the-social-network/",
+        "/stormxix/film/the-social-network/": "stormxix/film/the-social-network/",
+        "/izzyy2046/film/the-social-network/": "izzyy2046/film/the-social-network/",
+        "/oceanneaa/film/the-social-network/": "oceanneaa/film/the-social-network/",
+        "/m3lz_v/film/the-social-network/": "m3lz_v/film/the-social-network/",
+        "/rev_garf/film/the-social-network/": "rev_garf/film/the-social-network/",
+        "/jaimeh919/film/the-social-network/": "jaimeh919/film/the-social-network/",
+        "/daanwienbelt/film/the-social-network/": "daanwienbelt/film/the-social-network/",
+        "/kalin_pavlov/film/the-social-network/": "kalin_pavlov/film/the-social-network/",
+        "/parrishmuehlenb/film/the-social-network/": "parrishmuehlenb/film/the-social-network/",
+        "/bancalblanes/film/the-social-network/": "bancalblanes/film/the-social-network/",
+        "/bibona/film/the-social-network/": "bibona/film/the-social-network/",
+        "/yannisacred/film/the-social-network/": "yannisacred/film/the-social-network/",
+        "/sousoukos/film/the-social-network/": "sousoukos/film/the-social-network/",
+        "/yukifilms/film/the-social-network/": "yukifilms/film/the-social-network/",
+        "/ananistar/film/the-social-network/": "ananistar/film/the-social-network/",
+        "/alexmat14/film/the-social-network/": "alexmat14/film/the-social-network/",
+        "/teh3ze/film/the-social-network/": "teh3ze/film/the-social-network/",
+        "/lillianslibrary/film/the-social-network/": "lillianslibrary/film/the-social-network/",
+        "/chlo_e11/film/the-social-network/": "chlo_e11/film/the-social-network/",
+        "/rosie_c06/film/the-social-network/": "rosie_c06/film/the-social-network/",
+        "/balle/film/the-social-network/": "balle/film/the-social-network/",
+        "/eloiselebrun/film/the-social-network/": "eloiselebrun/film/the-social-network/",
+        "/toebeans222/film/the-social-network/": "toebeans222/film/the-social-network/",
+        "/estalactitera/film/the-social-network/": "estalactitera/film/the-social-network/",
+        "/hunsters/film/the-social-network/": "hunsters/film/the-social-network/",
+        "/direwolf1453/film/the-social-network/": "direwolf1453/film/the-social-network/",
+        "/skibidifilmm/film/the-social-network/": "skibidifilmm/film/the-social-network/",
+        "/dibosaur/film/the-social-network/": "dibosaur/film/the-social-network/",
+        "/elliexisted/film/the-social-network/": "elliexisted/film/the-social-network/",
+        "/fatherethereal/film/the-social-network/": "fatherethereal/film/the-social-network/",
+        "/larakatarina/film/the-social-network/": "larakatarina/film/the-social-network/",
+        "/soso04/film/the-social-network/": "soso04/film/the-social-network/",
+        "/gracie0319/film/the-social-network/": "gracie0319/film/the-social-network/",
+        "/sofifacup/film/the-social-network/": "sofifacup/film/the-social-network/",
+        "/ahalfwaydown/film/the-social-network/": "ahalfwaydown/film/the-social-network/",
+        "/giu333/film/the-social-network/": "giu333/film/the-social-network/",
+        "/luxcie/film/the-social-network/": "luxcie/film/the-social-network/",
+        "/liptozavrr/film/the-social-network/": "liptozavrr/film/the-social-network/",
+        "/mebiusqil/film/the-social-network/": "mebiusqil/film/the-social-network/",
+        "/cjcorneau27/film/the-social-network/": "cjcorneau27/film/the-social-network/",
+        "/crux013/film/the-social-network/": "crux013/film/the-social-network/",
+        "/jwhale19/film/the-social-network/": "jwhale19/film/the-social-network/",
+        "/vinifeba/film/the-social-network/": "vinifeba/film/the-social-network/",
+        "/entom13ed/film/the-social-network/": "entom13ed/film/the-social-network/",
+        "/amandamaille/film/the-social-network/": "amandamaille/film/the-social-network/",
+        "/ramurahman/film/the-social-network/": "ramurahman/film/the-social-network/",
+        "/ticohaha/film/the-social-network/": "ticohaha/film/the-social-network/",
+        "/clarasferreira/film/the-social-network/": "clarasferreira/film/the-social-network/",
+        "/kookadoo/film/the-social-network/1/": "kookadoo/film/the-social-network/1/",
+        "/elmayfieldss/film/the-social-network/": "elmayfieldss/film/the-social-network/",
+        "/bober1111/film/the-social-network/": "bober1111/film/the-social-network/",
+        "/claywmz/film/the-social-network/": "claywmz/film/the-social-network/",
+        "/fatimyu/film/the-social-network/": "fatimyu/film/the-social-network/",
+        "/santibruno__/film/the-social-network/": "santibruno__/film/the-social-network/",
+        "/romeapocock/film/the-social-network/": "romeapocock/film/the-social-network/",
+        "/leoklee/film/the-social-network/": "leoklee/film/the-social-network/",
+        "/mariiaclarita/film/the-social-network/": "mariiaclarita/film/the-social-network/",
+        "/barbz_a/film/the-social-network/": "barbz_a/film/the-social-network/",
+        "/fredhein/film/the-social-network/": "fredhein/film/the-social-network/",
+        "/forgettingmovie/film/the-social-network/": "forgettingmovie/film/the-social-network/",
+        "/esteljiyu/film/the-social-network/": "esteljiyu/film/the-social-network/",
+        "/cadburyforever/film/the-social-network/": "cadburyforever/film/the-social-network/",
+        "/carriee_/film/the-social-network/": "carriee_/film/the-social-network/",
+        "/jarvowarvo29/film/the-social-network/": "jarvowarvo29/film/the-social-network/",
+        "/kdcinema/film/the-social-network/": "kdcinema/film/the-social-network/",
+        "/user12561012/film/the-social-network/": "user12561012/film/the-social-network/",
+        "/paulinee1811/film/the-social-network/": "paulinee1811/film/the-social-network/",
+        "/filha_unica/film/the-social-network/": "filha_unica/film/the-social-network/",
+        "/ursuisntme/film/the-social-network/": "ursuisntme/film/the-social-network/",
+        "/rousrous/film/the-social-network/": "rousrous/film/the-social-network/",
+        "/baecorn/film/the-social-network/": "baecorn/film/the-social-network/",
+        "/telewx_x/film/the-social-network/": "telewx_x/film/the-social-network/",
+        "/justunknowngirl/film/the-social-network/": "justunknowngirl/film/the-social-network/",
+        "/sofiam747/film/the-social-network/": "sofiam747/film/the-social-network/",
+        "/katsvngel/film/the-social-network/": "katsvngel/film/the-social-network/",
+        "/johnfreakkenndy/film/the-social-network/": "johnfreakkenndy/film/the-social-network/",
+        "/octhason/film/the-social-network/": "octhason/film/the-social-network/",
+        "/evajl/film/the-social-network/": "evajl/film/the-social-network/",
+        "/olivianadori67/film/the-social-network/": "olivianadori67/film/the-social-network/",
+        "/reshraem/film/the-social-network/": "reshraem/film/the-social-network/",
+        "/kanye808x/film/the-social-network/": "kanye808x/film/the-social-network/",
+        "/ihatechessb/film/the-social-network/": "ihatechessb/film/the-social-network/",
+        "/creepy_emma/film/the-social-network/": "creepy_emma/film/the-social-network/",
+        "/manar123e2/film/the-social-network/": "manar123e2/film/the-social-network/",
+        "/32rs/film/the-social-network/": "32rs/film/the-social-network/",
+        "/monsieur_q/film/the-social-network/": "monsieur_q/film/the-social-network/",
+        "/lilasen4/film/the-social-network/": "lilasen4/film/the-social-network/",
+        "/trufales/film/the-social-network/": "trufales/film/the-social-network/",
+        "/mer0sh/film/the-social-network/": "mer0sh/film/the-social-network/",
+        "/arganehbn/film/the-social-network/": "arganehbn/film/the-social-network/",
+        "/zakariiii/film/the-social-network/": "zakariiii/film/the-social-network/",
+        "/tankleplot/film/the-social-network/1/": "tankleplot/film/the-social-network/1/",
+        "/tankleplot/film/the-social-network/": "tankleplot/film/the-social-network/",
+        "/petajebuh/film/the-social-network/": "petajebuh/film/the-social-network/",
+        "/gicol/film/the-social-network/": "gicol/film/the-social-network/",
+        "/therealcrizz/film/the-social-network/": "therealcrizz/film/the-social-network/",
+        "/edwardssxavier/film/the-social-network/": "edwardssxavier/film/the-social-network/",
+        "/noirnoor7/film/the-social-network/": "noirnoor7/film/the-social-network/",
+        "/kyokusanagi/film/the-social-network/": "kyokusanagi/film/the-social-network/",
+        "/carter_verse/film/the-social-network/": "carter_verse/film/the-social-network/",
+        "/mollieturdpile/film/the-social-network/": "mollieturdpile/film/the-social-network/",
+        "/aoma/film/the-social-network/": "aoma/film/the-social-network/",
+        "/keithc97/film/the-social-network/": "keithc97/film/the-social-network/",
+        "/sophiemuessel09/film/the-social-network/": "sophiemuessel09/film/the-social-network/",
+        "/itslo_06/film/the-social-network/": "itslo_06/film/the-social-network/",
+        "/angrydorito909/film/the-social-network/": "angrydorito909/film/the-social-network/",
+        "/floressssecas/film/the-social-network/1/": "floressssecas/film/the-social-network/1/",
+        "/joanfenoll/film/the-social-network/": "joanfenoll/film/the-social-network/",
+        "/mmelissaaaa/film/the-social-network/": "mmelissaaaa/film/the-social-network/",
+        "/leilaa161/film/the-social-network/": "leilaa161/film/the-social-network/",
+        "/daviddd_8/film/the-social-network/": "daviddd_8/film/the-social-network/",
+        "/montelipton/film/the-social-network/": "montelipton/film/the-social-network/",
+        "/matheusnuness/film/the-social-network/": "matheusnuness/film/the-social-network/",
+        "/trener_mihail/film/the-social-network/": "trener_mihail/film/the-social-network/",
+        "/arxujozz/film/the-social-network/": "arxujozz/film/the-social-network/",
+        "/emuliik/film/the-social-network/1/": "emuliik/film/the-social-network/1/",
+        "/paulaa235/film/the-social-network/7/": "paulaa235/film/the-social-network/7/",
+        "/louisesvh333/film/the-social-network/": "louisesvh333/film/the-social-network/",
+        "/aik0_dst/film/the-social-network/": "aik0_dst/film/the-social-network/",
+        "/willlbaker/film/the-social-network/": "willlbaker/film/the-social-network/",
+        "/arnfinn_/film/the-social-network/": "arnfinn_/film/the-social-network/",
+        "/ghostmelk/film/the-social-network/": "ghostmelk/film/the-social-network/",
+        "/haydleton/film/the-social-network/": "haydleton/film/the-social-network/",
+        "/giulio_0705/film/the-social-network/": "giulio_0705/film/the-social-network/",
+        "/zsomiprincess/film/the-social-network/": "zsomiprincess/film/the-social-network/",
+        "/walterwhite2912/film/the-social-network/": "walterwhite2912/film/the-social-network/",
+        "/melitacruces/film/the-social-network/": "melitacruces/film/the-social-network/",
+        "/vindrazel/film/the-social-network/": "vindrazel/film/the-social-network/",
+        "/elisasayuri/film/the-social-network/": "elisasayuri/film/the-social-network/",
+        "/noahdelaney17/film/the-social-network/": "noahdelaney17/film/the-social-network/",
+        "/chl0e_isabella/film/the-social-network/": "chl0e_isabella/film/the-social-network/",
+        "/zayris/film/the-social-network/": "zayris/film/the-social-network/",
+        "/leezyyy/film/the-social-network/": "leezyyy/film/the-social-network/",
+        "/arthurbitten/film/the-social-network/": "arthurbitten/film/the-social-network/",
+        "/emilyvictor9763/film/the-social-network/": "emilyvictor9763/film/the-social-network/",
+        "/martinagaj/film/the-social-network/": "martinagaj/film/the-social-network/",
+        "/theresa_bat/film/the-social-network/": "theresa_bat/film/the-social-network/",
+        "/noperk/film/the-social-network/": "noperk/film/the-social-network/",
+        "/jaiett/film/the-social-network/": "jaiett/film/the-social-network/",
+        "/loaff_6737/film/the-social-network/": "loaff_6737/film/the-social-network/",
+        "/maupsd/film/the-social-network/": "maupsd/film/the-social-network/",
+        "/tanishtha/film/the-social-network/": "tanishtha/film/the-social-network/",
+        "/justinbe/film/the-social-network/": "justinbe/film/the-social-network/",
+        "/pinkpeachtea/film/the-social-network/": "pinkpeachtea/film/the-social-network/",
+        "/dclank/film/the-social-network/1/": "dclank/film/the-social-network/1/",
+        "/dariow05/film/the-social-network/": "dariow05/film/the-social-network/",
+        "/st4rman1989/film/the-social-network/": "st4rman1989/film/the-social-network/",
+        "/not_paulux/film/the-social-network/": "not_paulux/film/the-social-network/",
+        "/satvir/film/the-social-network/": "satvir/film/the-social-network/",
+        "/qwxzcv/film/the-social-network/": "qwxzcv/film/the-social-network/",
+        "/rgcrgc/film/the-social-network/": "rgcrgc/film/the-social-network/",
+        "/loafofbreadbun/film/the-social-network/": "loafofbreadbun/film/the-social-network/",
+        "/miltsakouli/film/the-social-network/": "miltsakouli/film/the-social-network/",
+        "/ailst/film/the-social-network/": "ailst/film/the-social-network/",
+        "/julianotizy/film/the-social-network/": "julianotizy/film/the-social-network/",
+        "/gabriel200828/film/the-social-network/": "gabriel200828/film/the-social-network/",
+        "/xave_2010/film/the-social-network/": "xave_2010/film/the-social-network/",
+        "/davidlistheking/film/the-social-network/": "davidlistheking/film/the-social-network/",
+        "/jonapddddddd/film/the-social-network/": "jonapddddddd/film/the-social-network/",
+        "/veeveekehto/film/the-social-network/": "veeveekehto/film/the-social-network/",
+        "/77rye/film/the-social-network/": "77rye/film/the-social-network/",
+        "/kumo_10/film/the-social-network/": "kumo_10/film/the-social-network/",
+        "/inesdmy/film/the-social-network/": "inesdmy/film/the-social-network/",
+        "/jbecahappy/film/the-social-network/": "jbecahappy/film/the-social-network/",
+        "/masolivagant/film/the-social-network/": "masolivagant/film/the-social-network/",
+        "/dan_k/film/the-social-network/": "dan_k/film/the-social-network/",
+        "/666canon/film/the-social-network/": "666canon/film/the-social-network/",
+        "/avelagrima/film/the-social-network/": "avelagrima/film/the-social-network/",
+        "/maxomaxn/film/the-social-network/": "maxomaxn/film/the-social-network/",
+        "/mateo296/film/the-social-network/": "mateo296/film/the-social-network/",
+        "/cormaccc/film/the-social-network/": "cormaccc/film/the-social-network/",
+        "/hashtagneeddat/film/the-social-network/": "hashtagneeddat/film/the-social-network/",
+        "/magom_/film/the-social-network/": "magom_/film/the-social-network/",
+        "/addison_cb/film/the-social-network/1/": "addison_cb/film/the-social-network/1/",
+        "/amytisss/film/the-social-network/": "amytisss/film/the-social-network/",
+        "/b3nt03768/film/the-social-network/": "b3nt03768/film/the-social-network/",
+        "/akariiiii/film/the-social-network/": "akariiiii/film/the-social-network/",
+        "/emmertjeee/film/the-social-network/": "emmertjeee/film/the-social-network/",
+        "/juancgo/film/the-social-network/": "juancgo/film/the-social-network/",
+        "/israsall/film/the-social-network/": "israsall/film/the-social-network/",
+        "/offtherrecord/film/the-social-network/": "offtherrecord/film/the-social-network/",
+        "/seywow/film/the-social-network/": "seywow/film/the-social-network/",
+        "/makaroon432/film/the-social-network/": "makaroon432/film/the-social-network/",
+        "/mathewstones/film/the-social-network/": "mathewstones/film/the-social-network/",
+        "/badjunerising/film/the-social-network/1/": "badjunerising/film/the-social-network/1/",
+        "/maxb21/film/the-social-network/": "maxb21/film/the-social-network/",
+        "/dxsalvatore/film/the-social-network/": "dxsalvatore/film/the-social-network/",
+        "/444sese/film/the-social-network/": "444sese/film/the-social-network/",
+        "/aging_broad/film/the-social-network/": "aging_broad/film/the-social-network/",
+        "/crableggednoah/film/the-social-network/": "crableggednoah/film/the-social-network/",
+        "/uerdem/film/the-social-network/": "uerdem/film/the-social-network/",
+        "/lilou_vglt/film/the-social-network/": "lilou_vglt/film/the-social-network/",
+        "/yektapapi64/film/the-social-network/": "yektapapi64/film/the-social-network/",
+        "/cadburyforever/film/the-social-network/1/": "cadburyforever/film/the-social-network/1/",
+        "/past_l/film/the-social-network/": "past_l/film/the-social-network/",
+        "/naturecat/film/the-social-network/": "naturecat/film/the-social-network/",
+        "/destluvseobi/film/the-social-network/": "destluvseobi/film/the-social-network/",
+        "/m4hey/film/the-social-network/": "m4hey/film/the-social-network/",
+        "/lorenabertuci/film/the-social-network/": "lorenabertuci/film/the-social-network/",
+        "/norovy/film/the-social-network/": "norovy/film/the-social-network/",
+        "/arleysobased/film/the-social-network/": "arleysobased/film/the-social-network/",
+        "/pancakes67/film/the-social-network/": "pancakes67/film/the-social-network/",
+        "/elmcup/film/the-social-network/": "elmcup/film/the-social-network/",
+        "/aaapetersen/film/the-social-network/": "aaapetersen/film/the-social-network/",
+        "/becabritinho/film/the-social-network/": "becabritinho/film/the-social-network/",
+        "/feliumn/film/the-social-network/": "feliumn/film/the-social-network/",
+        "/yawiz45/film/the-social-network/": "yawiz45/film/the-social-network/",
+        "/yseniabee/film/the-social-network/": "yseniabee/film/the-social-network/",
+        "/danielabr15/film/the-social-network/1/": "danielabr15/film/the-social-network/1/",
+        "/c00lrat69/film/the-social-network/": "c00lrat69/film/the-social-network/",
+        "/charley_14/film/the-social-network/": "charley_14/film/the-social-network/",
+        "/imdarpo/film/the-social-network/": "imdarpo/film/the-social-network/",
+        "/biancatttt/film/the-social-network/": "biancatttt/film/the-social-network/",
+        "/nelly_htgs/film/the-social-network/": "nelly_htgs/film/the-social-network/",
+        "/thenutellalover/film/the-social-network/": "thenutellalover/film/the-social-network/",
+        "/savnut/film/the-social-network/": "savnut/film/the-social-network/",
+        "/joaquinsfilth/film/the-social-network/": "joaquinsfilth/film/the-social-network/",
+        "/livethecha0s/film/the-social-network/": "livethecha0s/film/the-social-network/",
+        "/futur3put0/film/the-social-network/": "futur3put0/film/the-social-network/",
+        "/lrkpotter/film/the-social-network/": "lrkpotter/film/the-social-network/",
+        "/damned_darlings/film/the-social-network/": "damned_darlings/film/the-social-network/",
+        "/zwian/film/the-social-network/": "zwian/film/the-social-network/",
+        "/consteladita/film/the-social-network/": "consteladita/film/the-social-network/",
+        "/arlesitap/film/the-social-network/": "arlesitap/film/the-social-network/",
+        "/xdkl/film/the-social-network/": "xdkl/film/the-social-network/",
+        "/emilyschuster/film/the-social-network/": "emilyschuster/film/the-social-network/",
+        "/rgann/film/the-social-network/": "rgann/film/the-social-network/",
+        "/ttkmax/film/the-social-network/": "ttkmax/film/the-social-network/",
+        "/oliver_thompson/film/the-social-network/": "oliver_thompson/film/the-social-network/",
+        "/emmanouelap/film/the-social-network/": "emmanouelap/film/the-social-network/",
+        "/jimibee/film/the-social-network/": "jimibee/film/the-social-network/",
+        "/crackkrown/film/the-social-network/": "crackkrown/film/the-social-network/",
+        "/abootrs/film/the-social-network/": "abootrs/film/the-social-network/",
+        "/izbirds/film/the-social-network/": "izbirds/film/the-social-network/",
+        "/jchaodubs/film/the-social-network/": "jchaodubs/film/the-social-network/",
+        "/graham10/film/the-social-network/": "graham10/film/the-social-network/",
+        "/avoidlogan/film/the-social-network/": "avoidlogan/film/the-social-network/",
+        "/mbbstt/film/the-social-network/1/": "mbbstt/film/the-social-network/1/",
+        "/jacksimpson333/film/the-social-network/": "jacksimpson333/film/the-social-network/",
+        "/ennegrete/film/the-social-network/": "ennegrete/film/the-social-network/",
+        "/lamingtonyum/film/the-social-network/": "lamingtonyum/film/the-social-network/",
+        "/sebasquin23/film/the-social-network/": "sebasquin23/film/the-social-network/",
+        "/derekm18/film/the-social-network/": "derekm18/film/the-social-network/",
+        "/sverve/film/the-social-network/": "sverve/film/the-social-network/",
+        "/lynewill/film/the-social-network/": "lynewill/film/the-social-network/",
+        "/realslimlizzie/film/the-social-network/": "realslimlizzie/film/the-social-network/",
+        "/iwuvtheminions/film/the-social-network/": "iwuvtheminions/film/the-social-network/",
+        "/mrodri6/film/the-social-network/": "mrodri6/film/the-social-network/",
+        "/hunter221/film/the-social-network/": "hunter221/film/the-social-network/",
+        "/bell2210/film/the-social-network/": "bell2210/film/the-social-network/",
+        "/andrewpass/film/the-social-network/": "andrewpass/film/the-social-network/",
+        "/pysics/film/the-social-network/": "pysics/film/the-social-network/",
+        "/vicrpompeo/film/the-social-network/1/": "vicrpompeo/film/the-social-network/1/",
+        "/jairoo/film/the-social-network/": "jairoo/film/the-social-network/",
+        "/chodi/film/the-social-network/": "chodi/film/the-social-network/",
+        "/promisesnotkept/film/the-social-network/1/": "promisesnotkept/film/the-social-network/1/",
+        "/promisesnotkept/film/the-social-network/": "promisesnotkept/film/the-social-network/",
+        "/moviewatcher229/film/the-social-network/1/": "moviewatcher229/film/the-social-network/1/",
+        "/papian/film/the-social-network/": "papian/film/the-social-network/",
+        "/griffco3/film/the-social-network/": "griffco3/film/the-social-network/",
+        "/junin_sccp/film/the-social-network/": "junin_sccp/film/the-social-network/",
+        "/mad2line/film/the-social-network/": "mad2line/film/the-social-network/",
+        "/lugoboss/film/the-social-network/": "lugoboss/film/the-social-network/",
+        "/wcarruthers06/film/the-social-network/": "wcarruthers06/film/the-social-network/",
+        "/elijah_fw05/film/the-social-network/": "elijah_fw05/film/the-social-network/",
+        "/euijypoo/film/the-social-network/": "euijypoo/film/the-social-network/",
+        "/hudsonporter/film/the-social-network/": "hudsonporter/film/the-social-network/",
+        "/kg91/film/the-social-network/": "kg91/film/the-social-network/",
+        "/abhi_shenoy/film/the-social-network/": "abhi_shenoy/film/the-social-network/",
+        "/makin/film/the-social-network/": "makin/film/the-social-network/",
+        "/ghalasdairy/film/the-social-network/": "ghalasdairy/film/the-social-network/",
+        "/goddessdivine11/film/the-social-network/": "goddessdivine11/film/the-social-network/",
+        "/nandanaa_/film/the-social-network/": "nandanaa_/film/the-social-network/",
+        "/blurpsy/film/the-social-network/": "blurpsy/film/the-social-network/",
+        "/chemicalmiracle/film/the-social-network/": "chemicalmiracle/film/the-social-network/",
+        "/jack_oc44/film/the-social-network/": "jack_oc44/film/the-social-network/",
+        "/sonny_23/film/the-social-network/": "sonny_23/film/the-social-network/",
+        "/marcelodg/film/the-social-network/1/": "marcelodg/film/the-social-network/1/",
+        "/miolybiwllsf/film/the-social-network/": "miolybiwllsf/film/the-social-network/",
+        "/tbretl/film/the-social-network/": "tbretl/film/the-social-network/",
+        "/baylenslansky/film/the-social-network/": "baylenslansky/film/the-social-network/",
+        "/revanthearbiter/film/the-social-network/": "revanthearbiter/film/the-social-network/",
+        "/corey_lee/film/the-social-network/": "corey_lee/film/the-social-network/",
+        "/milicailic27/film/the-social-network/": "milicailic27/film/the-social-network/",
+        "/narutouzuyeet/film/the-social-network/": "narutouzuyeet/film/the-social-network/",
+        "/1consci0usd34th/film/the-social-network/": "1consci0usd34th/film/the-social-network/",
+        "/jason_noel/film/the-social-network/": "jason_noel/film/the-social-network/",
+        "/derniereseance/film/the-social-network/": "derniereseance/film/the-social-network/",
+        "/yilmayo/film/the-social-network/": "yilmayo/film/the-social-network/",
+        "/alomr/film/the-social-network/": "alomr/film/the-social-network/",
+        "/maxise/film/the-social-network/": "maxise/film/the-social-network/",
+        "/hamzaortaoglan/film/the-social-network/": "hamzaortaoglan/film/the-social-network/",
+        "/fouad20/film/the-social-network/1/": "fouad20/film/the-social-network/1/",
+        "/b4xt3rr/film/the-social-network/": "b4xt3rr/film/the-social-network/",
+        "/janerbaner13/film/the-social-network/": "janerbaner13/film/the-social-network/",
+        "/anaeu22_/film/the-social-network/": "anaeu22_/film/the-social-network/",
+        "/stefanobravas/film/the-social-network/": "stefanobravas/film/the-social-network/",
+        "/danthepa/film/the-social-network/": "danthepa/film/the-social-network/",
+        "/jdanielatlas/film/the-social-network/2/": "jdanielatlas/film/the-social-network/2/",
+        "/mariatoa_kf/film/the-social-network/": "mariatoa_kf/film/the-social-network/",
+        "/ultraminertron/film/the-social-network/": "ultraminertron/film/the-social-network/",
+        "/polsenn/film/the-social-network/": "polsenn/film/the-social-network/",
+        "/curahee/film/the-social-network/": "curahee/film/the-social-network/",
+        "/doodle890/film/the-social-network/": "doodle890/film/the-social-network/",
+        "/aparsons/film/the-social-network/1/": "aparsons/film/the-social-network/1/",
+        "/jgravey/film/the-social-network/": "jgravey/film/the-social-network/",
+        "/allendammit/film/the-social-network/": "allendammit/film/the-social-network/",
+        "/vid30tape/film/the-social-network/": "vid30tape/film/the-social-network/",
+        "/libbiie/film/the-social-network/": "libbiie/film/the-social-network/",
+        "/geosoto/film/the-social-network/": "geosoto/film/the-social-network/",
+        "/lilshatzie/film/the-social-network/1/": "lilshatzie/film/the-social-network/1/",
+        "/brbemvlvr/film/the-social-network/": "brbemvlvr/film/the-social-network/",
+        "/cregwalker/film/the-social-network/": "cregwalker/film/the-social-network/",
+        "/ngkottury/film/the-social-network/": "ngkottury/film/the-social-network/",
+        "/nickadezmo/film/the-social-network/": "nickadezmo/film/the-social-network/",
+        "/gracemarzo/film/the-social-network/": "gracemarzo/film/the-social-network/",
+        "/harrisonkrebs/film/the-social-network/5/": "harrisonkrebs/film/the-social-network/5/",
+        "/vsqz_vicente07/film/the-social-network/": "vsqz_vicente07/film/the-social-network/",
+        "/diferal1926/film/the-social-network/": "diferal1926/film/the-social-network/",
+        "/agent_orange796/film/the-social-network/": "agent_orange796/film/the-social-network/",
+        "/kittentraps/film/the-social-network/3/": "kittentraps/film/the-social-network/3/",
+        "/jbliix/film/the-social-network/": "jbliix/film/the-social-network/",
+        "/enzocosenza/film/the-social-network/": "enzocosenza/film/the-social-network/",
+        "/miyinao/film/the-social-network/3/": "miyinao/film/the-social-network/3/",
+        "/dhiia/film/the-social-network/": "dhiia/film/the-social-network/",
+        "/natazha2345678/film/the-social-network/": "natazha2345678/film/the-social-network/",
+        "/finabin/film/the-social-network/5/": "finabin/film/the-social-network/5/",
+        "/thebowencasino/film/the-social-network/": "thebowencasino/film/the-social-network/",
+        "/allennnnnnn/film/the-social-network/1/": "allennnnnnn/film/the-social-network/1/",
+        "/allennnnnnn/film/the-social-network/": "allennnnnnn/film/the-social-network/",
+        "/taylorala04/film/the-social-network/": "taylorala04/film/the-social-network/",
+        "/pochitt/film/the-social-network/": "pochitt/film/the-social-network/",
+        "/rosx2/film/the-social-network/": "rosx2/film/the-social-network/",
+        "/gouflix/film/the-social-network/": "gouflix/film/the-social-network/",
+        "/vitor_tivor/film/the-social-network/": "vitor_tivor/film/the-social-network/",
+        "/reasfilmstudio/film/the-social-network/4/": "reasfilmstudio/film/the-social-network/4/",
+        "/maggieeee03/film/the-social-network/": "maggieeee03/film/the-social-network/",
+        "/taytayokocha/film/the-social-network/": "taytayokocha/film/the-social-network/",
+        "/musannif9/film/the-social-network/": "musannif9/film/the-social-network/",
+        "/rs76/film/the-social-network/2/": "rs76/film/the-social-network/2/"
+      },
+      "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+      "reviews_sem_data": 0,
+      "janela_temporal": "nao_calculada (depende de data)",
+      "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+      "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+      "texto": "integral declarado pelo exportador (truncada=false)",
+      "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+      "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+    },
+    "paises_tmdb": [
+      "US"
+    ]
+  },
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 32,
+      "composicao_alvo": {
+        "0.5": 2,
+        "1.0": 6,
+        "1.5": 3,
+        "2.0": 29
+      },
+      "composicao_atingida": {
+        "0.5": 11,
+        "1.0": 3,
+        "1.5": 10,
+        "2.0": 8
+      },
+      "cascata_por_degrau": {
+        "150": 32
+      },
+      "deficit_redistribuido": 16,
+      "distribuicao_pagina_origem": {
+        "n": 32,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 32,
+        "min": "2026-10-14",
+        "max": "2026-12-01",
+        "p5": "2026-10-26",
+        "p50": "2026-11-22",
+        "p95": "2026-11-29"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 11,
+          "n_alvo": 2,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 25,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 25,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 3,
+          "n_alvo": 6,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 32,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 32,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 10,
+          "n_alvo": 3,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 25,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 25,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0,
+            "resumo_de_trama": 1
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 8,
+          "n_alvo": 29,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 27,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 27,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Personagem principal detestável e misógino",
+          "mencoes_aproximadas": 14,
+          "n_reviews_analisadas": 32,
+          "exemplo_parafraseado": "Reviews criticam que o protagonista é retratado como uma pessoa desprezível, egoísta e misógina, e que o filme não oferece nuances ou consequências para esse comportamento, tornando a experiência desagradável.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias reviews criticam que o protagonista é retratado como uma pessoa desprezível, egoísta e misógina, e que o filme não oferece nuances ou consequências para esse comportamento, tornando a experiência desagradável."
+        },
+        {
+          "tema": "Ritmo lento e tédio",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 32,
+          "exemplo_parafraseado": "Espectadores descrevem o filme como entediante e arrastado, com dificuldade em manter o interesse ao longo da projeção.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Alguns espectadores descrevem o filme como entediante e arrastado, com dificuldade em manter o interesse ao longo da projeção."
+        },
+        {
+          "tema": "Retrato estereotipado e sexista de mulheres",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 32,
+          "exemplo_parafraseado": "Há críticas de que as personagens femininas são reduzidas a objetos ou estereótipos, sem profundidade, e que o filme reproduz uma visão de mundo misógina.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Tratamento superficial de temas complexos",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 32,
+          "exemplo_parafraseado": "O filme é acusado de não aprofundar questões como a criação do Facebook, os processos judiciais ou as relações pessoais, soando artificial e sem empatia.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Roteiro e montagem fracos",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 32,
+          "exemplo_parafraseado": "Reviews apontam que os diálogos soam artificiais e que a montagem, com idas e vindas, não funciona, prejudicando o envolvimento com a história.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews apontam que os diálogos soam artificiais e que a montagem, com idas e vindas, não funciona, prejudicando o envolvimento com a história."
+        },
+        {
+          "tema": "Desconexão com a realidade e glamourização",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 32,
+          "exemplo_parafraseado": "Espectadores sentem que o filme romantiza a vida de ricos em Harvard ou falha em retratar a real personalidade de Mark Zuckerberg, gerando incômodo.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Certos espectadores sentem que o filme romantiza a vida de ricos em Harvard ou falha em retratar a real personalidade de Mark Zuckerberg, gerando incômodo."
+        }
+      ],
+      "observacao_geral": "As reviews negativas destacam principalmente o protagonista detestável e misógino, o ritmo lento e o retrato estereotipado de mulheres, resultando em uma experiência considerada entediante e superficial.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 4
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "2.5": 6,
+        "3.0": 34
+      },
+      "composicao_atingida": {
+        "2.5": 15,
+        "3.0": 25
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 9,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2026-06-18",
+        "max": "2026-12-03",
+        "p5": "2026-11-06",
+        "p50": "2026-11-28",
+        "p95": "2026-12-02"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 15,
+          "n_alvo": 6,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 86,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 86,
+            "excedente_cota": 7,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 25,
+          "n_alvo": 34,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 81,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 81,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Personagens antipáticos e difícil de torcer",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews medianas relatam que nenhum personagem desperta simpatia, o que torna a experiência mais árdua, embora isso evidencie a qualidade das atuações.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias reviews medianas relatam que nenhum personagem desperta simpatia, o que torna a experiência mais árdua, embora isso evidencie a qualidade das atuações."
+        },
+        {
+          "tema": "Expectativa frustrada pelo hype",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Este grupo destaca que o filme não correspondeu ao enorme prestígio que recebeu, soando apenas razoável em vez de excepcional.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Ritmo irregular e tédio",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As reviews medianas apontam que, após um início envolvente, a narrativa perde fôlego e se arrasta, causando tédio em certos momentos.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "As reviews medianas apontam que, após um início envolvente, a narrativa perde fôlego e se arrasta, causando tédio em vários momentos."
+        },
+        {
+          "tema": "Atuações elogiadas",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O elenco é exaltado, com destaque para a dupla principal, cujas performances são consideradas o ponto alto do longa.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "O elenco é frequentemente exaltado, com destaque para a dupla principal, cujas performances são consideradas o ponto alto do longa."
+        },
+        {
+          "tema": "Roteiro artificial e superficial",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Críticas medianas consideram que a trama soa fabricada e simplifica demais os acontecimentos, deixando de lado aspectos essenciais.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas críticas medianas consideram que a trama soa fabricada e simplifica demais os acontecimentos, deixando de lado aspectos essenciais."
+        },
+        {
+          "tema": "Direção e fotografia eficientes",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A realização de David Fincher é elogiada pela competência técnica, mas tais qualidades não bastam para empolgar este grupo.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews medianas apontam para uma recepção morna: reconhecem a qualidade das atuações e da direção, mas criticam o ritmo arrastado, a falta de carisma dos personagens e a expectativa não correspondida. Este grupo não se mostra entusiasmado com o conjunto da obra.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 18
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 34,
+      "composicao_alvo": {
+        "3.5": 8,
+        "4.0": 17,
+        "4.5": 6,
+        "5.0": 9
+      },
+      "composicao_atingida": {
+        "3.5": 6,
+        "4.0": 11,
+        "4.5": 8,
+        "5.0": 9
+      },
+      "cascata_por_degrau": {
+        "150": 34
+      },
+      "deficit_redistribuido": 2,
+      "distribuicao_pagina_origem": {
+        "n": 34,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 34,
+        "min": "2021-09-18",
+        "max": "2026-12-03",
+        "p5": "2026-10-01",
+        "p50": "2026-12-02",
+        "p95": "2026-12-03"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 6,
+          "n_alvo": 8,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 29,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 29,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 11,
+          "n_alvo": 17,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 25,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 25,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 8,
+          "n_alvo": 6,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 28,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 28,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 9,
+          "n_alvo": 9,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 26,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 26,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Atuações e elenco",
+          "mencoes_aproximadas": 20,
+          "n_reviews_analisadas": 34,
+          "exemplo_parafraseado": "O elenco é exaltado por sua qualidade, com destaque para a atuação de Jesse Eisenberg como uma figura desagradável e para a presença carismática de Andrew Garfield, que conquista a simpatia do público.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Direção de David Fincher",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 34,
+          "exemplo_parafraseado": "A direção de Fincher é elogiada por sua precisão, ritmo envolvente e capacidade de transformar uma história aparentemente burocrática em algo tenso e cinematograficamente elegante.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Roteiro e diálogos",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 34,
+          "exemplo_parafraseado": "O roteiro de Aaron Sorkin é destacado pela inteligência e pela agilidade dos diálogos, que mantêm o interesse mesmo em cenas de tribunal ou de discussões corporativas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Trilha sonora e som",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 34,
+          "exemplo_parafraseado": "A trilha sonora de Trent Reznor e Atticus Ross é lembrada como marcante, e o desenho de som é elogiado por detalhes sutis que reforçam a atmosfera.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Tensão e entretenimento",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 34,
+          "exemplo_parafraseado": "O filme é descrito como surpreendentemente tenso e envolvente, capaz de prender a atenção do início ao fim, mesmo para quem já conhece a história.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Crítica ao universo das startups",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 34,
+          "exemplo_parafraseado": "Reviews refletem sobre como o filme retrata a ambição, a traição e a competitividade no mundo das empresas de tecnologia, com uma visão crítica das relações pessoais em meio ao sucesso.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews refletem sobre como o filme retrata a ambição, a traição e a competitividade no mundo das empresas de tecnologia, com uma visão crítica das relações pessoais em meio ao sucesso."
+        }
+      ],
+      "observacao_geral": "As reviews positivas destacam especialmente as atuações, a direção de Fincher e o roteiro afiado, valorizando a capacidade do filme de tornar envolvente uma história sobre a criação de uma rede social. Este grupo também elogia a trilha sonora e a tensão construída, ainda que alguns apontem ressalvas pontuais.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 78
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 32,
+      "limiar_pp": 25.53
+    },
+    "margem_lift_pp": 25.53,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 11,
+            "de_n": 32,
+            "freq_pct": 34.4,
+            "lift_pp": 11.9,
+            "acima_da_margem": false,
+            "tema": "Ritmo lento e tédio",
+            "exemplo_parafraseado": "Espectadores descrevem o filme como entediante e arrastado, com dificuldade em manter o interesse ao longo da projeção.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 9,
+            "de_n": 40,
+            "freq_pct": 22.5,
+            "lift_pp": -11.9,
+            "acima_da_margem": false,
+            "tema": "Ritmo irregular e tédio",
+            "exemplo_parafraseado": "As reviews medianas apontam que, após um início envolvente, a narrativa perde fôlego e se arrasta, causando tédio em certos momentos.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 4,
+            "de_n": 34,
+            "freq_pct": 11.8,
+            "lift_pp": -22.6,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 13,
+            "de_n": 32,
+            "freq_pct": 40.6,
+            "lift_pp": -21.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 14,
+            "de_n": 40,
+            "freq_pct": 35.0,
+            "lift_pp": -26.8,
+            "acima_da_margem": false,
+            "tema": "Atuações elogiadas",
+            "exemplo_parafraseado": "O elenco é exaltado, com destaque para a dupla principal, cujas performances são consideradas o ponto alto do longa.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 21,
+            "de_n": 34,
+            "freq_pct": 61.8,
+            "lift_pp": 21.1,
+            "acima_da_margem": false,
+            "tema": "Atuações e elenco",
+            "exemplo_parafraseado": "O elenco é exaltado por sua qualidade, com destaque para a atuação de Jesse Eisenberg como uma figura desagradável e para a presença carismática de Andrew Garfield, que conquista a simpatia do público.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 1,
+            "de_n": 32,
+            "freq_pct": 3.1,
+            "lift_pp": -20.4,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 6,
+            "de_n": 40,
+            "freq_pct": 15.0,
+            "lift_pp": -8.5,
+            "acima_da_margem": false,
+            "tema": "Direção e fotografia eficientes",
+            "exemplo_parafraseado": "A realização de David Fincher é elogiada pela competência técnica, mas tais qualidades não bastam para empolgar este grupo.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 8,
+            "de_n": 34,
+            "freq_pct": 23.5,
+            "lift_pp": 8.5,
+            "acima_da_margem": false,
+            "tema": "Direção de David Fincher",
+            "exemplo_parafraseado": "A direção de Fincher é elogiada por sua precisão, ritmo envolvente e capacidade de transformar uma história aparentemente burocrática em algo tenso e cinematograficamente elegante.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 18,
+            "de_n": 32,
+            "freq_pct": 56.2,
+            "lift_pp": -8.5,
+            "acima_da_margem": false,
+            "tema": "Tratamento superficial de temas complexos",
+            "exemplo_parafraseado": "O filme é acusado de não aprofundar questões como a criação do Facebook, os processos judiciais ou as relações pessoais, soando artificial e sem empatia.",
+            "temas_no_mesmo_eixo": [
+              "Roteiro e montagem fracos"
+            ]
+          },
+          "medianas": {
+            "mencoes": 23,
+            "de_n": 40,
+            "freq_pct": 57.5,
+            "lift_pp": -7.2,
+            "acima_da_margem": false,
+            "tema": "Personagens antipáticos e difícil de torcer",
+            "exemplo_parafraseado": "Reviews medianas relatam que nenhum personagem desperta simpatia, o que torna a experiência mais árdua, embora isso evidencie a qualidade das atuações.",
+            "temas_no_mesmo_eixo": [
+              "Roteiro artificial e superficial"
+            ]
+          },
+          "positivas": {
+            "mencoes": 22,
+            "de_n": 34,
+            "freq_pct": 64.7,
+            "lift_pp": 7.2,
+            "acima_da_margem": false,
+            "tema": "Roteiro e diálogos",
+            "exemplo_parafraseado": "O roteiro de Aaron Sorkin é destacado pela inteligência e pela agilidade dos diálogos, que mantêm o interesse mesmo em cenas de tribunal ou de discussões corporativas.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 3,
+            "de_n": 32,
+            "freq_pct": 9.4,
+            "lift_pp": -5.3,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 1,
+            "de_n": 40,
+            "freq_pct": 2.5,
+            "lift_pp": -12.2,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 5,
+            "de_n": 34,
+            "freq_pct": 14.7,
+            "lift_pp": 5.3,
+            "acima_da_margem": false,
+            "tema": "Trilha sonora e som",
+            "exemplo_parafraseado": "A trilha sonora de Trent Reznor e Atticus Ross é lembrada como marcante, e o desenho de som é elogiado por detalhes sutis que reforçam a atmosfera.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 4,
+            "de_n": 32,
+            "freq_pct": 12.5,
+            "lift_pp": 5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 3,
+            "de_n": 40,
+            "freq_pct": 7.5,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 2,
+            "de_n": 34,
+            "freq_pct": 5.9,
+            "lift_pp": -6.6,
+            "acima_da_margem": false,
+            "tema": "Tensão e entretenimento",
+            "exemplo_parafraseado": "O filme é descrito como surpreendentemente tenso e envolvente, capaz de prender a atenção do início ao fim, mesmo para quem já conhece a história.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 16,
+            "de_n": 32,
+            "freq_pct": 50.0,
+            "lift_pp": 20.6,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 10,
+            "de_n": 40,
+            "freq_pct": 25.0,
+            "lift_pp": -25.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 10,
+            "de_n": 34,
+            "freq_pct": 29.4,
+            "lift_pp": -20.6,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 11,
+            "de_n": 32,
+            "freq_pct": 34.4,
+            "lift_pp": -3.9,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 12,
+            "de_n": 40,
+            "freq_pct": 30.0,
+            "lift_pp": -8.2,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 13,
+            "de_n": 34,
+            "freq_pct": 38.2,
+            "lift_pp": 3.9,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 13,
+            "de_n": 32,
+            "freq_pct": 40.6,
+            "lift_pp": -0.6,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 16,
+            "de_n": 40,
+            "freq_pct": 40.0,
+            "lift_pp": -1.2,
+            "acima_da_margem": false,
+            "tema": "Expectativa frustrada pelo hype",
+            "exemplo_parafraseado": "Este grupo destaca que o filme não correspondeu ao enorme prestígio que recebeu, soando apenas razoável em vez de excepcional.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 14,
+            "de_n": 34,
+            "freq_pct": 41.2,
+            "lift_pp": 0.6,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": "frequencia",
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 19,
+            "de_n": 32,
+            "freq_pct": 59.4,
+            "lift_pp": 19.4,
+            "acima_da_margem": false,
+            "tema": "Personagem principal detestável e misógino",
+            "exemplo_parafraseado": "Reviews criticam que o protagonista é retratado como uma pessoa desprezível, egoísta e misógina, e que o filme não oferece nuances ou consequências para esse comportamento, tornando a experiência desagradável.",
+            "temas_no_mesmo_eixo": [
+              "Retrato estereotipado e sexista de mulheres",
+              "Desconexão com a realidade e glamourização"
+            ]
+          },
+          "medianas": {
+            "mencoes": 16,
+            "de_n": 40,
+            "freq_pct": 40.0,
+            "lift_pp": -19.4,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 12,
+            "de_n": 34,
+            "freq_pct": 35.3,
+            "lift_pp": -24.1,
+            "acima_da_margem": false,
+            "tema": "Crítica ao universo das startups",
+            "exemplo_parafraseado": "Reviews refletem sobre como o filme retrata a ambição, a traição e a competitividade no mundo das empresas de tecnologia, com uma visão crítica das relações pessoais em meio ao sucesso.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": null,
+          "positivas": null
+        }
+      }
+    ],
+    "contraste": "valorativo",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "execucoes/lotes/8-9-2026-12-06/the-social-network/classificacao/consenso_verificado.jsonl",
+      "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "se atrai por um elenco forte, com um protagonista desagradável e outro carismático",
+        "tema_origem": "POS-A",
+        "bucket_origem": "positivas",
+        "tema_texto": "Atuações e elenco",
+        "rotulo_forca": "cerca de metade"
+      },
+      {
+        "texto": "aprecia uma direção precisa que transforma o burocrático em tensão elegante",
+        "tema_origem": "POS-B",
+        "bucket_origem": "positivas",
+        "tema_texto": "Direção de David Fincher",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "valoriza diálogos ágeis e inteligentes que sustentam cenas de tribunal e corporativas",
+        "tema_origem": "POS-C",
+        "bucket_origem": "positivas",
+        "tema_texto": "Roteiro e diálogos",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "busca um retrato crítico da ambição e competitividade no mundo das startups",
+        "tema_origem": "POS-F",
+        "bucket_origem": "positivas",
+        "tema_texto": "Crítica ao universo das startups",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "se incomoda com um protagonista desprezível e misógino sem nuances ou consequências",
+        "tema_origem": "NEG-A",
+        "bucket_origem": "negativas",
+        "tema_texto": "Personagem principal detestável e misógino",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "evita um ritmo arrastado que dificulta manter o interesse pela projeção",
+        "tema_origem": "NEG-B",
+        "bucket_origem": "negativas",
+        "tema_texto": "Ritmo lento e tédio",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "se incomoda com personagens femininas reduzidas a estereótipos e visão misógina",
+        "tema_origem": "NEG-C",
+        "bucket_origem": "negativas",
+        "tema_texto": "Retrato estereotipado e sexista de mulheres",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 78,
+        "peso_texto": "~78% das notas",
+        "nota_de_amostra": "amostra pequena"
+      },
+      "talvez_evite": {
+        "peso_pct": 4,
+        "peso_texto": "~4% das notas",
+        "nota_de_amostra": "amostra pequena"
+      }
+    },
+    "peso_meio": null,
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C",
+        "POS-F"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C",
+        "NEG-E"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [],
+      "talvez_evite": [
+        "NEG-E"
+      ]
+    },
+    "descartadas": [
+      {
+        "texto": "se irrita com diálogos artificiais e montagem com idas e vindas que atrapalham",
+        "tema_origem": "NEG-E",
+        "lado": "talvez_evite",
+        "flags": [
+          "exemplo_verbatim"
+        ]
+      }
+    ],
+    "sem_condicao_publicavel": [],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": {
+      "n_reprovadas": 1,
+      "n_aplicadas": 0,
+      "n_saltadas_pelo_modelo": 0,
+      "n_descartadas": 1,
+      "n_recusadas_pelo_modelo": 0
+    },
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 4,
+    "indice_escolhido": 1,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 8,
+        "n_flags": 4,
+        "flags": [
+          "comprimento",
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 8,
+        "n_flags": 1,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 8,
+        "n_flags": 4,
+        "flags": [
+          "comprimento",
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 17032,
+      "completion_tokens": 1068,
+      "cache_hit_tokens": 15166,
+      "cache_miss_tokens": 1866
+    },
+    "latencia_s": 7.0,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

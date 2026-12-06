@@ -3,7 +3,7 @@
  "passada": 1,
  "eixo": "impacto_emocional",
  "fonte": "resultado/votacao-3/consenso.jsonl",
- "fonte_n_linhas": 22978,
+ "fonte_n_linhas": 23507,
  "n_candidatas": 11825,
  "n_verificadas": 11798,
  "n_falharam": 37,
@@ -617,6 +617,71 @@
     "consenso_verificado": "execucoes/lotes/5-6-7-2026-12-01/sessao_b/elite-squad/classificacao/consenso_verificado.jsonl",
     "consenso_verificado_sha256": "f5ead0645d022be8feeccb10812d9b4adb21319aff51c1702e339f79edd2eb13",
     "n_linhas": 120,
+    "n_removidas": 0
+   }
+  ]
+ },
+ "incorporacao_importacao_8-9-2026-12-06": {
+  "descricao": "Filmes importados à mão (8-9-2026-12-06), classificados por filme com DeepSeek-V4.1-Flash-1017 via Featherless (3 passadas + verificador); linhas ACRESCENTADAS aos dois consensos.",
+  "filmes": [
+   {
+    "origem": "importacao_manual",
+    "slug": "eternal-sunshine-of-the-spotless-mind",
+    "consenso": "execucoes/lotes/8-9-2026-12-06/eternal-sunshine-of-the-spotless-mind/classificacao/consenso.jsonl",
+    "consenso_sha256": "0e224fe620070579cca038a24bc6964c57d3074b7c6c946364bb25d3fccf15b9",
+    "consenso_verificado": "execucoes/lotes/8-9-2026-12-06/eternal-sunshine-of-the-spotless-mind/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "51eef1bfd057e750b4f581b0331f8ee58d54dc06c5514683f80d78de7e576b92",
+    "n_linhas": 115,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "finding-nemo",
+    "consenso": "execucoes/lotes/8-9-2026-12-06/finding-nemo/classificacao/consenso.jsonl",
+    "consenso_sha256": "59ec6643363faffaf5302ad70ca820a934327c1c78f31c17dae37fc1154feefc",
+    "consenso_verificado": "execucoes/lotes/8-9-2026-12-06/finding-nemo/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "d3a30cfc86b2b0e837854660a1f7822f0aa1f300a79d713a03f9f0fbd9a81c53",
+    "n_linhas": 71,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "ratatouille",
+    "consenso": "execucoes/lotes/8-9-2026-12-06/ratatouille/classificacao/consenso.jsonl",
+    "consenso_sha256": "a38eb1dab53bf6943d8988c57967a9f0d5fa1289581d5c55d0d854960a00cbd7",
+    "consenso_verificado": "execucoes/lotes/8-9-2026-12-06/ratatouille/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "0a4032d85d632cb0c15079f2c038c3bffa090043f8a9a9189b724a7ec87b4339",
+    "n_linhas": 58,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "the-incredibles",
+    "consenso": "execucoes/lotes/8-9-2026-12-06/the-incredibles/classificacao/consenso.jsonl",
+    "consenso_sha256": "802aca8f2399ced19c5b494e82d772f17f5015657c27bb07233fe7b6bb685029",
+    "consenso_verificado": "execucoes/lotes/8-9-2026-12-06/the-incredibles/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "6a953cfba23c4b8c0f0d3f1d0b1b010554bdfa41e7de907eea34b0fe8f5d32f4",
+    "n_linhas": 77,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "no-country-for-old-men",
+    "consenso": "execucoes/lotes/8-9-2026-12-06/no-country-for-old-men/classificacao/consenso.jsonl",
+    "consenso_sha256": "dc6efeeb217ccd8707780da1d78d22717e9a013e5e7d36bdec340d0e187ce5b3",
+    "consenso_verificado": "execucoes/lotes/8-9-2026-12-06/no-country-for-old-men/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "9ea29466aa68875e513d3f07331a6c93244c3e3e332dad5568b16b1bc147fc46",
+    "n_linhas": 102,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "the-social-network",
+    "consenso": "execucoes/lotes/8-9-2026-12-06/the-social-network/classificacao/consenso.jsonl",
+    "consenso_sha256": "d3f0ab695a4a6662c3756e752bd94dd75dd045667f2d1d9e2a447feb38448783",
+    "consenso_verificado": "execucoes/lotes/8-9-2026-12-06/the-social-network/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "f26d7f1e2c7fc4224f9f946a42a0f8cb235d08cb44cd927e6e3e72b0f4319a21",
+    "n_linhas": 106,
     "n_removidas": 0
    }
   ]

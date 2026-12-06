@@ -1,0 +1,1885 @@
+{
+  "slug": "no-country-for-old-men",
+  "data_coleta": "2026-12-03T13:45:00",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 2522696,
+  "reviews_url": "https://letterboxd.com/film/no-country-for-old-men/reviews/",
+  "ficha": {
+    "titulo": "Onde os Fracos Não Têm Vez",
+    "sinopse_oficial": "Quando um homem se depara com a sangrenta cena de um crime, uma caminhonete carregada de heroína e irresistíveis dois milhões de dólares, sua decisão de levar o dinheiro deflagra uma interminável e violenta reação em cadeia, que nem a lei do Oeste do Texas pode deter.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Crime",
+      "Thriller",
+      "Faroeste"
+    ],
+    "duracao_min": 122,
+    "diretor": "Joel Coen",
+    "diretor_transliterado": false,
+    "ano": 2007,
+    "data_estreia": "2007-11-09",
+    "fonte": "tmdb",
+    "tmdb_id": 6977,
+    "tmdb_fetched_at": "2026-12-06T18:28:55+00:00",
+    "poster_path": "/jdlY8Bhcb4Qzfldr1JaexYBgyW3.jpg",
+    "poster_largura": 1708,
+    "poster_altura": 2562,
+    "backdrop_paths": [
+      "/fTMNn9uQdLXtTxvaiw8xC28CJxJ.jpg",
+      "/fCCvn3xsG29TGKJPvZgTRppsDgk.jpg",
+      "/mkXwF7FFWpf2dkOGCzQoeWX7M6R.jpg",
+      "/gddUsvfyySrM5k8B8wwJy2VRlBx.jpg",
+      "/aFZZrbHkv5j0KxJ2sfRXv9AuyJ3.jpg",
+      "/n7LXYfhGS89ZRMj8YaB9vRtQTpu.jpg",
+      "/kd9jFTTabg4xJpHDgxY0h8F9BzG.jpg",
+      "/hlYpKv36juHwX52nHjf6ozkFNlN.jpg",
+      "/vtWuSWf9CTK1TjiUmMhexz2TCDa.jpg",
+      "/nI0hGTD9Z0w3RsmhYvxKqkol3kj.jpg"
+    ],
+    "backdrop_path": "/fCCvn3xsG29TGKJPvZgTRppsDgk.jpg",
+    "backdrop_largura": 1920,
+    "backdrop_altura": 1080,
+    "poster_sem_texto_path": "/am76cL1p8oqzPZBWu1XTdILvVyc.jpg",
+    "poster_sem_texto_largura": 2000,
+    "poster_sem_texto_altura": 3000,
+    "galeria_stills": [
+      {
+        "still_path": "/fCCvn3xsG29TGKJPvZgTRppsDgk.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/mkXwF7FFWpf2dkOGCzQoeWX7M6R.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/hlYpKv36juHwX52nHjf6ozkFNlN.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/hZdE6rCJ1xO0AAC0Rpg9mr4NH8a.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/8RmwM9JEm0UvhTxfZuWruRgXDMN.jpg",
+        "still_largura": 1600,
+        "still_altura": 900
+      },
+      {
+        "still_path": "/pr0RZ0s5PyHGMLZ34xNiO7F2UID.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/1ZKBEoPM5Mv7QBoBvhPROb8L72x.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/7VjD2TlwvIuasOPWGHNKPsh5xXn.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/e16HmEMTBhRMWoZXZhhkalWYoRf.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/htViFWxLenhmeuPm8Yed6iWAmFU.jpg",
+        "still_largura": 1280,
+        "still_altura": 720
+      },
+      {
+        "still_path": "/ou1IrMkVf2YkN0xf46thOXkjDin.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/qGf2qv9MxmKlKD1NykNJDZagGf.jpg",
+        "still_largura": 2115,
+        "still_altura": 1190
+      }
+    ],
+    "ano_fonte": null,
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "no-country-for-old-men",
+      "titulo_letterboxd": "No Country for Old Men",
+      "ano_letterboxd": 2007,
+      "tmdb_id_letterboxd": 6977,
+      "tmdb_id_escolhido": 6977,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "original_title",
+      "titulo_tmdb_correspondente": "No Country for Old Men",
+      "ano_tmdb": 2007,
+      "ano_divergente": false
+    },
+    "paises": [
+      "US"
+    ]
+  },
+  "distribuicao": {
+    "n_notas_total": 2522696,
+    "por_nivel": {
+      "0.5": 3314,
+      "1.0": 8233,
+      "1.5": 5731,
+      "2.0": 29972,
+      "2.5": 33930,
+      "3.0": 159089,
+      "3.5": 238886,
+      "4.0": 732352,
+      "4.5": 530495,
+      "5.0": 780694
+    },
+    "por_bucket": {
+      "negativas": 2,
+      "medianas": 8,
+      "positivas": 90
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "no-country-for-old-men",
+    "coletado_em": "2026-12-03T13:45:00",
+    "versao_coletor": "importacao_manual",
+    "ordenacao_usada": "importacao_manual",
+    "histograma_bruto": {
+      "0.5": 3314,
+      "1.0": 8233,
+      "1.5": 5731,
+      "2.0": 29972,
+      "2.5": 33930,
+      "3.0": 159089,
+      "3.5": 238886,
+      "4.0": 732352,
+      "4.5": 530495,
+      "5.0": 780694
+    },
+    "total_notas": 2522696,
+    "contagem_bruta_por_nivel": {
+      "0.5": 36,
+      "1.0": 36,
+      "1.5": 36,
+      "2.0": 36,
+      "2.5": 108,
+      "3.0": 108,
+      "3.5": 36,
+      "4.0": 36,
+      "4.5": 36,
+      "5.0": 36
+    },
+    "ano_lancamento": 2007,
+    "ano_fonte": "importacao_manual",
+    "identidade_letterboxd": {
+      "slug": "no-country-for-old-men",
+      "titulo": "No Country for Old Men",
+      "ano": 2007,
+      "tmdb_id_letterboxd": 6977,
+      "fonte": "importacao_manual"
+    },
+    "importacao_manual": {
+      "origem": "importacao_manual",
+      "importado_em": "2026-12-06T18:29:27+00:00",
+      "arquivos": {
+        "meta": {
+          "nome": "no-country-for-old-men.json",
+          "sha256": "647bdbfea9b78507f99c52ca6ec562e49fa3c630d8f443f28ad3b995733c5e2f"
+        },
+        "reviews": {
+          "nome": "no-country-for-old-men.jsonl",
+          "sha256": "8f48d3acfebbc5de55e517e1c839730f614b3f2a3f80119f7c03ed6877b56363"
+        }
+      },
+      "n_linhas_arquivo": 504,
+      "n_linhas_descartadas": 0,
+      "linhas_descartadas": [],
+      "n_duplicadas_no_arquivo": 0,
+      "n_ja_existentes_por_id": 0,
+      "n_ja_existentes_por_url": 0,
+      "n_novas": 504,
+      "review_id": "derivado da url (o exportador trouxe outro id)",
+      "review_ids_exportados": {
+        "/milo_0281/film/no-country-for-old-men/": "milo_0281/film/no-country-for-old-men/",
+        "/evsky/film/no-country-for-old-men/": "evsky/film/no-country-for-old-men/",
+        "/rahaf_alk/film/no-country-for-old-men/": "rahaf_alk/film/no-country-for-old-men/",
+        "/ezikeralp/film/no-country-for-old-men/": "ezikeralp/film/no-country-for-old-men/",
+        "/killersatcry/film/no-country-for-old-men/": "killersatcry/film/no-country-for-old-men/",
+        "/denuch/film/no-country-for-old-men/": "denuch/film/no-country-for-old-men/",
+        "/imightbeduende/film/no-country-for-old-men/": "imightbeduende/film/no-country-for-old-men/",
+        "/startrashh/film/no-country-for-old-men/": "startrashh/film/no-country-for-old-men/",
+        "/myheadhurts11/film/no-country-for-old-men/": "myheadhurts11/film/no-country-for-old-men/",
+        "/btwdevilman/film/no-country-for-old-men/": "btwdevilman/film/no-country-for-old-men/",
+        "/sukisco/film/no-country-for-old-men/": "sukisco/film/no-country-for-old-men/",
+        "/sajtoslecso/film/no-country-for-old-men/": "sajtoslecso/film/no-country-for-old-men/",
+        "/jamesabella/film/no-country-for-old-men/": "jamesabella/film/no-country-for-old-men/",
+        "/bunny77_/film/no-country-for-old-men/": "bunny77_/film/no-country-for-old-men/",
+        "/anilsbs/film/no-country-for-old-men/": "anilsbs/film/no-country-for-old-men/",
+        "/jambisbay/film/no-country-for-old-men/": "jambisbay/film/no-country-for-old-men/",
+        "/sofijamackica/film/no-country-for-old-men/": "sofijamackica/film/no-country-for-old-men/",
+        "/cg1209/film/no-country-for-old-men/": "cg1209/film/no-country-for-old-men/",
+        "/jeykell/film/no-country-for-old-men/": "jeykell/film/no-country-for-old-men/",
+        "/nolanindayioglu/film/no-country-for-old-men/": "nolanindayioglu/film/no-country-for-old-men/",
+        "/lazizoz/film/no-country-for-old-men/": "lazizoz/film/no-country-for-old-men/",
+        "/alexander4040/film/no-country-for-old-men/": "alexander4040/film/no-country-for-old-men/",
+        "/janiwild/film/no-country-for-old-men/": "janiwild/film/no-country-for-old-men/",
+        "/snolangsmith5/film/no-country-for-old-men/": "snolangsmith5/film/no-country-for-old-men/",
+        "/ra_ch25/film/no-country-for-old-men/": "ra_ch25/film/no-country-for-old-men/",
+        "/anotherorphan/film/no-country-for-old-men/": "anotherorphan/film/no-country-for-old-men/",
+        "/chaosagent78/film/no-country-for-old-men/": "chaosagent78/film/no-country-for-old-men/",
+        "/iarawatches/film/no-country-for-old-men/": "iarawatches/film/no-country-for-old-men/",
+        "/briekingmvp/film/no-country-for-old-men/": "briekingmvp/film/no-country-for-old-men/",
+        "/wolfmiester/film/no-country-for-old-men/": "wolfmiester/film/no-country-for-old-men/",
+        "/s1syphus/film/no-country-for-old-men/": "s1syphus/film/no-country-for-old-men/",
+        "/makaraaa/film/no-country-for-old-men/": "makaraaa/film/no-country-for-old-men/",
+        "/indietilidie/film/no-country-for-old-men/": "indietilidie/film/no-country-for-old-men/",
+        "/philippti/film/no-country-for-old-men/": "philippti/film/no-country-for-old-men/",
+        "/keysgrave/film/no-country-for-old-men/": "keysgrave/film/no-country-for-old-men/",
+        "/littleweirdboy/film/no-country-for-old-men/": "littleweirdboy/film/no-country-for-old-men/",
+        "/spacedoggydog/film/no-country-for-old-men/": "spacedoggydog/film/no-country-for-old-men/",
+        "/h3lterskelt/film/no-country-for-old-men/": "h3lterskelt/film/no-country-for-old-men/",
+        "/hnnyd/film/no-country-for-old-men/": "hnnyd/film/no-country-for-old-men/",
+        "/najigori/film/no-country-for-old-men/": "najigori/film/no-country-for-old-men/",
+        "/gsilvazzs/film/no-country-for-old-men/": "gsilvazzs/film/no-country-for-old-men/",
+        "/artintirazis/film/no-country-for-old-men/": "artintirazis/film/no-country-for-old-men/",
+        "/busegul/film/no-country-for-old-men/": "busegul/film/no-country-for-old-men/",
+        "/thenarrator4567/film/no-country-for-old-men/": "thenarrator4567/film/no-country-for-old-men/",
+        "/mdddxx/film/no-country-for-old-men/": "mdddxx/film/no-country-for-old-men/",
+        "/steedcox/film/no-country-for-old-men/": "steedcox/film/no-country-for-old-men/",
+        "/tinyaster/film/no-country-for-old-men/": "tinyaster/film/no-country-for-old-men/",
+        "/talge77/film/no-country-for-old-men/": "talge77/film/no-country-for-old-men/",
+        "/esmeeoo/film/no-country-for-old-men/": "esmeeoo/film/no-country-for-old-men/",
+        "/sofmeow/film/no-country-for-old-men/": "sofmeow/film/no-country-for-old-men/",
+        "/tnvo/film/no-country-for-old-men/": "tnvo/film/no-country-for-old-men/",
+        "/baservil/film/no-country-for-old-men/": "baservil/film/no-country-for-old-men/",
+        "/haseeth/film/no-country-for-old-men/": "haseeth/film/no-country-for-old-men/",
+        "/gracemovies23/film/no-country-for-old-men/": "gracemovies23/film/no-country-for-old-men/",
+        "/bowermeme/film/no-country-for-old-men/": "bowermeme/film/no-country-for-old-men/",
+        "/aurelienf_/film/no-country-for-old-men/": "aurelienf_/film/no-country-for-old-men/",
+        "/sra02/film/no-country-for-old-men/": "sra02/film/no-country-for-old-men/",
+        "/livoborn/film/no-country-for-old-men/": "livoborn/film/no-country-for-old-men/",
+        "/alicedlvv/film/no-country-for-old-men/": "alicedlvv/film/no-country-for-old-men/",
+        "/kyleupnorth/film/no-country-for-old-men/": "kyleupnorth/film/no-country-for-old-men/",
+        "/pmonroys/film/no-country-for-old-men/": "pmonroys/film/no-country-for-old-men/",
+        "/jacklynnyan/film/no-country-for-old-men/": "jacklynnyan/film/no-country-for-old-men/",
+        "/ellabuzek/film/no-country-for-old-men/": "ellabuzek/film/no-country-for-old-men/",
+        "/arnerdts/film/no-country-for-old-men/": "arnerdts/film/no-country-for-old-men/",
+        "/insomniac69/film/no-country-for-old-men/1/": "insomniac69/film/no-country-for-old-men/1/",
+        "/jerry214/film/no-country-for-old-men/": "jerry214/film/no-country-for-old-men/",
+        "/lilzhao06/film/no-country-for-old-men/": "lilzhao06/film/no-country-for-old-men/",
+        "/marcelereis/film/no-country-for-old-men/1/": "marcelereis/film/no-country-for-old-men/1/",
+        "/elianecool/film/no-country-for-old-men/": "elianecool/film/no-country-for-old-men/",
+        "/pienmuilerman/film/no-country-for-old-men/": "pienmuilerman/film/no-country-for-old-men/",
+        "/melis42/film/no-country-for-old-men/": "melis42/film/no-country-for-old-men/",
+        "/tutturuu/film/no-country-for-old-men/": "tutturuu/film/no-country-for-old-men/",
+        "/filthyyoda/film/no-country-for-old-men/": "filthyyoda/film/no-country-for-old-men/",
+        "/valeespais/film/no-country-for-old-men/": "valeespais/film/no-country-for-old-men/",
+        "/lowktired8/film/no-country-for-old-men/": "lowktired8/film/no-country-for-old-men/",
+        "/abedmaxxing/film/no-country-for-old-men/": "abedmaxxing/film/no-country-for-old-men/",
+        "/melmocito/film/no-country-for-old-men/": "melmocito/film/no-country-for-old-men/",
+        "/rick_and_morty/film/no-country-for-old-men/": "rick_and_morty/film/no-country-for-old-men/",
+        "/lluis_/film/no-country-for-old-men/": "lluis_/film/no-country-for-old-men/",
+        "/charliebexon/film/no-country-for-old-men/": "charliebexon/film/no-country-for-old-men/",
+        "/eliissocool/film/no-country-for-old-men/": "eliissocool/film/no-country-for-old-men/",
+        "/hecate3/film/no-country-for-old-men/": "hecate3/film/no-country-for-old-men/",
+        "/galifofo/film/no-country-for-old-men/": "galifofo/film/no-country-for-old-men/",
+        "/benitogoloko/film/no-country-for-old-men/1/": "benitogoloko/film/no-country-for-old-men/1/",
+        "/emilyalincoln/film/no-country-for-old-men/": "emilyalincoln/film/no-country-for-old-men/",
+        "/luvaubreey/film/no-country-for-old-men/": "luvaubreey/film/no-country-for-old-men/",
+        "/chelsearuddock1/film/no-country-for-old-men/": "chelsearuddock1/film/no-country-for-old-men/",
+        "/seherondr/film/no-country-for-old-men/1/": "seherondr/film/no-country-for-old-men/1/",
+        "/lamf_12tw/film/no-country-for-old-men/": "lamf_12tw/film/no-country-for-old-men/",
+        "/vitrias/film/no-country-for-old-men/": "vitrias/film/no-country-for-old-men/",
+        "/blazingcat/film/no-country-for-old-men/": "blazingcat/film/no-country-for-old-men/",
+        "/vijesh_arasu/film/no-country-for-old-men/": "vijesh_arasu/film/no-country-for-old-men/",
+        "/rafejacobi/film/no-country-for-old-men/": "rafejacobi/film/no-country-for-old-men/",
+        "/xcvs/film/no-country-for-old-men/": "xcvs/film/no-country-for-old-men/",
+        "/fruitsaladd/film/no-country-for-old-men/": "fruitsaladd/film/no-country-for-old-men/",
+        "/pleadded/film/no-country-for-old-men/": "pleadded/film/no-country-for-old-men/",
+        "/gabrielmanzi/film/no-country-for-old-men/": "gabrielmanzi/film/no-country-for-old-men/",
+        "/gi8_/film/no-country-for-old-men/": "gi8_/film/no-country-for-old-men/",
+        "/infameeeee/film/no-country-for-old-men/": "infameeeee/film/no-country-for-old-men/",
+        "/johnnajoint/film/no-country-for-old-men/": "johnnajoint/film/no-country-for-old-men/",
+        "/missybruv/film/no-country-for-old-men/": "missybruv/film/no-country-for-old-men/",
+        "/k3ssh/film/no-country-for-old-men/": "k3ssh/film/no-country-for-old-men/",
+        "/gagreco/film/no-country-for-old-men/": "gagreco/film/no-country-for-old-men/",
+        "/wendsuo/film/no-country-for-old-men/": "wendsuo/film/no-country-for-old-men/",
+        "/t3dd33/film/no-country-for-old-men/": "t3dd33/film/no-country-for-old-men/",
+        "/tash_t4u/film/no-country-for-old-men/": "tash_t4u/film/no-country-for-old-men/",
+        "/betulgaliba/film/no-country-for-old-men/": "betulgaliba/film/no-country-for-old-men/",
+        "/betulrbb/film/no-country-for-old-men/": "betulrbb/film/no-country-for-old-men/",
+        "/ladiesgirlie217/film/no-country-for-old-men/": "ladiesgirlie217/film/no-country-for-old-men/",
+        "/molly_en_scene/film/no-country-for-old-men/": "molly_en_scene/film/no-country-for-old-men/",
+        "/morena_chan/film/no-country-for-old-men/": "morena_chan/film/no-country-for-old-men/",
+        "/tadeusiis/film/no-country-for-old-men/": "tadeusiis/film/no-country-for-old-men/",
+        "/nashteapots/film/no-country-for-old-men/": "nashteapots/film/no-country-for-old-men/",
+        "/taytay04210/film/no-country-for-old-men/": "taytay04210/film/no-country-for-old-men/",
+        "/inanepik/film/no-country-for-old-men/": "inanepik/film/no-country-for-old-men/",
+        "/alexisbetter545/film/no-country-for-old-men/": "alexisbetter545/film/no-country-for-old-men/",
+        "/fishnemo/film/no-country-for-old-men/": "fishnemo/film/no-country-for-old-men/",
+        "/farmzes/film/no-country-for-old-men/": "farmzes/film/no-country-for-old-men/",
+        "/yacxnx_sh/film/no-country-for-old-men/": "yacxnx_sh/film/no-country-for-old-men/",
+        "/amabriic/film/no-country-for-old-men/": "amabriic/film/no-country-for-old-men/",
+        "/arnoldredux/film/no-country-for-old-men/": "arnoldredux/film/no-country-for-old-men/",
+        "/maximuzzzztang/film/no-country-for-old-men/": "maximuzzzztang/film/no-country-for-old-men/",
+        "/momsspaghetti51/film/no-country-for-old-men/": "momsspaghetti51/film/no-country-for-old-men/",
+        "/wobblierduck463/film/no-country-for-old-men/": "wobblierduck463/film/no-country-for-old-men/",
+        "/wickremasinghe/film/no-country-for-old-men/": "wickremasinghe/film/no-country-for-old-men/",
+        "/cazadorian/film/no-country-for-old-men/": "cazadorian/film/no-country-for-old-men/",
+        "/lannshaull/film/no-country-for-old-men/": "lannshaull/film/no-country-for-old-men/",
+        "/flovvly/film/no-country-for-old-men/": "flovvly/film/no-country-for-old-men/",
+        "/wigansaviour/film/no-country-for-old-men/": "wigansaviour/film/no-country-for-old-men/",
+        "/sergiocuel/film/no-country-for-old-men/": "sergiocuel/film/no-country-for-old-men/",
+        "/gvinz/film/no-country-for-old-men/": "gvinz/film/no-country-for-old-men/",
+        "/_sofiasticated_/film/no-country-for-old-men/": "_sofiasticated_/film/no-country-for-old-men/",
+        "/ivsdii/film/no-country-for-old-men/": "ivsdii/film/no-country-for-old-men/",
+        "/katiesorrentino/film/no-country-for-old-men/": "katiesorrentino/film/no-country-for-old-men/",
+        "/zmeei/film/no-country-for-old-men/": "zmeei/film/no-country-for-old-men/",
+        "/psychopunk/film/no-country-for-old-men/": "psychopunk/film/no-country-for-old-men/",
+        "/dddwayne/film/no-country-for-old-men/": "dddwayne/film/no-country-for-old-men/",
+        "/valenngonzza/film/no-country-for-old-men/": "valenngonzza/film/no-country-for-old-men/",
+        "/moritatts/film/no-country-for-old-men/": "moritatts/film/no-country-for-old-men/",
+        "/lison_d/film/no-country-for-old-men/": "lison_d/film/no-country-for-old-men/",
+        "/isbellas2/film/no-country-for-old-men/": "isbellas2/film/no-country-for-old-men/",
+        "/bhaudown/film/no-country-for-old-men/": "bhaudown/film/no-country-for-old-men/",
+        "/millyface/film/no-country-for-old-men/": "millyface/film/no-country-for-old-men/",
+        "/bebelle11/film/no-country-for-old-men/": "bebelle11/film/no-country-for-old-men/",
+        "/etansillo/film/no-country-for-old-men/": "etansillo/film/no-country-for-old-men/",
+        "/sid_t/film/no-country-for-old-men/": "sid_t/film/no-country-for-old-men/",
+        "/zacmilner/film/no-country-for-old-men/": "zacmilner/film/no-country-for-old-men/",
+        "/lilyb8808/film/no-country-for-old-men/": "lilyb8808/film/no-country-for-old-men/",
+        "/nadia2209/film/no-country-for-old-men/": "nadia2209/film/no-country-for-old-men/",
+        "/kaikely/film/no-country-for-old-men/": "kaikely/film/no-country-for-old-men/",
+        "/eutanasianosus/film/no-country-for-old-men/": "eutanasianosus/film/no-country-for-old-men/",
+        "/bernkarstel/film/no-country-for-old-men/": "bernkarstel/film/no-country-for-old-men/",
+        "/publicpressure/film/no-country-for-old-men/": "publicpressure/film/no-country-for-old-men/",
+        "/txppl/film/no-country-for-old-men/": "txppl/film/no-country-for-old-men/",
+        "/catalina333/film/no-country-for-old-men/": "catalina333/film/no-country-for-old-men/",
+        "/jessehu4/film/no-country-for-old-men/": "jessehu4/film/no-country-for-old-men/",
+        "/margo_owo/film/no-country-for-old-men/": "margo_owo/film/no-country-for-old-men/",
+        "/fredhein/film/no-country-for-old-men/2/": "fredhein/film/no-country-for-old-men/2/",
+        "/alizino/film/no-country-for-old-men/": "alizino/film/no-country-for-old-men/",
+        "/pe_vadl/film/no-country-for-old-men/": "pe_vadl/film/no-country-for-old-men/",
+        "/flagelososegado/film/no-country-for-old-men/": "flagelososegado/film/no-country-for-old-men/",
+        "/colejoudrey/film/no-country-for-old-men/": "colejoudrey/film/no-country-for-old-men/",
+        "/tinayundube/film/no-country-for-old-men/": "tinayundube/film/no-country-for-old-men/",
+        "/visuradesilva/film/no-country-for-old-men/": "visuradesilva/film/no-country-for-old-men/",
+        "/yvesef/film/no-country-for-old-men/": "yvesef/film/no-country-for-old-men/",
+        "/schik331/film/no-country-for-old-men/": "schik331/film/no-country-for-old-men/",
+        "/thed_rob1/film/no-country-for-old-men/": "thed_rob1/film/no-country-for-old-men/",
+        "/deisyellen/film/no-country-for-old-men/": "deisyellen/film/no-country-for-old-men/",
+        "/jheimsy/film/no-country-for-old-men/": "jheimsy/film/no-country-for-old-men/",
+        "/gvrooo/film/no-country-for-old-men/": "gvrooo/film/no-country-for-old-men/",
+        "/sebitoo/film/no-country-for-old-men/": "sebitoo/film/no-country-for-old-men/",
+        "/kilka_ra/film/no-country-for-old-men/": "kilka_ra/film/no-country-for-old-men/",
+        "/mattheoishere/film/no-country-for-old-men/": "mattheoishere/film/no-country-for-old-men/",
+        "/vinixz0914/film/no-country-for-old-men/": "vinixz0914/film/no-country-for-old-men/",
+        "/candido2glock/film/no-country-for-old-men/": "candido2glock/film/no-country-for-old-men/",
+        "/niahge/film/no-country-for-old-men/": "niahge/film/no-country-for-old-men/",
+        "/kerembehappy/film/no-country-for-old-men/": "kerembehappy/film/no-country-for-old-men/",
+        "/iendas/film/no-country-for-old-men/": "iendas/film/no-country-for-old-men/",
+        "/mreu/film/no-country-for-old-men/": "mreu/film/no-country-for-old-men/",
+        "/nanaentreflores/film/no-country-for-old-men/": "nanaentreflores/film/no-country-for-old-men/",
+        "/mysticalawb/film/no-country-for-old-men/": "mysticalawb/film/no-country-for-old-men/",
+        "/iaraaz/film/no-country-for-old-men/": "iaraaz/film/no-country-for-old-men/",
+        "/tiagomvlopes/film/no-country-for-old-men/": "tiagomvlopes/film/no-country-for-old-men/",
+        "/kkemer/film/no-country-for-old-men/": "kkemer/film/no-country-for-old-men/",
+        "/lizzierileyy/film/no-country-for-old-men/": "lizzierileyy/film/no-country-for-old-men/",
+        "/soppphhhhia/film/no-country-for-old-men/": "soppphhhhia/film/no-country-for-old-men/",
+        "/jopnini/film/no-country-for-old-men/": "jopnini/film/no-country-for-old-men/",
+        "/aggressivehyena/film/no-country-for-old-men/": "aggressivehyena/film/no-country-for-old-men/",
+        "/vxcxnt/film/no-country-for-old-men/": "vxcxnt/film/no-country-for-old-men/",
+        "/nnnando13/film/no-country-for-old-men/": "nnnando13/film/no-country-for-old-men/",
+        "/d0rrian/film/no-country-for-old-men/": "d0rrian/film/no-country-for-old-men/",
+        "/enzofilmes52/film/no-country-for-old-men/": "enzofilmes52/film/no-country-for-old-men/",
+        "/dalilahsbroette/film/no-country-for-old-men/": "dalilahsbroette/film/no-country-for-old-men/",
+        "/lavend3rx/film/no-country-for-old-men/": "lavend3rx/film/no-country-for-old-men/",
+        "/andrea_grg/film/no-country-for-old-men/": "andrea_grg/film/no-country-for-old-men/",
+        "/iwantthingstobe/film/no-country-for-old-men/": "iwantthingstobe/film/no-country-for-old-men/",
+        "/rodrigodb1992/film/no-country-for-old-men/": "rodrigodb1992/film/no-country-for-old-men/",
+        "/henri_h7/film/no-country-for-old-men/": "henri_h7/film/no-country-for-old-men/",
+        "/lacyclarke/film/no-country-for-old-men/": "lacyclarke/film/no-country-for-old-men/",
+        "/alysonjvance/film/no-country-for-old-men/": "alysonjvance/film/no-country-for-old-men/",
+        "/w1ther_namith/film/no-country-for-old-men/": "w1ther_namith/film/no-country-for-old-men/",
+        "/knowetzquie/film/no-country-for-old-men/": "knowetzquie/film/no-country-for-old-men/",
+        "/kaibl/film/no-country-for-old-men/": "kaibl/film/no-country-for-old-men/",
+        "/jackielyng/film/no-country-for-old-men/": "jackielyng/film/no-country-for-old-men/",
+        "/sarw3lla_vmp/film/no-country-for-old-men/": "sarw3lla_vmp/film/no-country-for-old-men/",
+        "/johh21/film/no-country-for-old-men/": "johh21/film/no-country-for-old-men/",
+        "/daltonneto/film/no-country-for-old-men/": "daltonneto/film/no-country-for-old-men/",
+        "/eminygt/film/no-country-for-old-men/1/": "eminygt/film/no-country-for-old-men/1/",
+        "/rubyredrabbit/film/no-country-for-old-men/": "rubyredrabbit/film/no-country-for-old-men/",
+        "/vkauana0/film/no-country-for-old-men/": "vkauana0/film/no-country-for-old-men/",
+        "/lizzym1/film/no-country-for-old-men/": "lizzym1/film/no-country-for-old-men/",
+        "/comxnder/film/no-country-for-old-men/": "comxnder/film/no-country-for-old-men/",
+        "/rosewild/film/no-country-for-old-men/": "rosewild/film/no-country-for-old-men/",
+        "/americandadfan/film/no-country-for-old-men/": "americandadfan/film/no-country-for-old-men/",
+        "/comicengineer/film/no-country-for-old-men/": "comicengineer/film/no-country-for-old-men/",
+        "/rxsjedi/film/no-country-for-old-men/": "rxsjedi/film/no-country-for-old-men/",
+        "/cassgamm/film/no-country-for-old-men/": "cassgamm/film/no-country-for-old-men/",
+        "/lucasreina1910/film/no-country-for-old-men/": "lucasreina1910/film/no-country-for-old-men/",
+        "/leezyyy/film/no-country-for-old-men/": "leezyyy/film/no-country-for-old-men/",
+        "/elirusso13/film/no-country-for-old-men/": "elirusso13/film/no-country-for-old-men/",
+        "/d_nique_xd/film/no-country-for-old-men/": "d_nique_xd/film/no-country-for-old-men/",
+        "/iaradennise/film/no-country-for-old-men/": "iaradennise/film/no-country-for-old-men/",
+        "/avani_seema_jha/film/no-country-for-old-men/": "avani_seema_jha/film/no-country-for-old-men/",
+        "/marianoguevaraa/film/no-country-for-old-men/": "marianoguevaraa/film/no-country-for-old-men/",
+        "/nicktywang/film/no-country-for-old-men/": "nicktywang/film/no-country-for-old-men/",
+        "/magikan/film/no-country-for-old-men/": "magikan/film/no-country-for-old-men/",
+        "/simalozers/film/no-country-for-old-men/": "simalozers/film/no-country-for-old-men/",
+        "/mlauraw/film/no-country-for-old-men/": "mlauraw/film/no-country-for-old-men/",
+        "/grackoul/film/no-country-for-old-men/": "grackoul/film/no-country-for-old-men/",
+        "/red_little_fox/film/no-country-for-old-men/": "red_little_fox/film/no-country-for-old-men/",
+        "/happpylexi/film/no-country-for-old-men/": "happpylexi/film/no-country-for-old-men/",
+        "/dinhawz/film/no-country-for-old-men/": "dinhawz/film/no-country-for-old-men/",
+        "/mayurr17/film/no-country-for-old-men/": "mayurr17/film/no-country-for-old-men/",
+        "/emmaokeke/film/no-country-for-old-men/1/": "emmaokeke/film/no-country-for-old-men/1/",
+        "/danieltsvok/film/no-country-for-old-men/": "danieltsvok/film/no-country-for-old-men/",
+        "/sjym/film/no-country-for-old-men/": "sjym/film/no-country-for-old-men/",
+        "/giacomoaprile/film/no-country-for-old-men/": "giacomoaprile/film/no-country-for-old-men/",
+        "/sameer91/film/no-country-for-old-men/": "sameer91/film/no-country-for-old-men/",
+        "/ashtonps/film/no-country-for-old-men/1/": "ashtonps/film/no-country-for-old-men/1/",
+        "/danizca/film/no-country-for-old-men/": "danizca/film/no-country-for-old-men/",
+        "/ahmetqprr/film/no-country-for-old-men/": "ahmetqprr/film/no-country-for-old-men/",
+        "/antwane__/film/no-country-for-old-men/": "antwane__/film/no-country-for-old-men/",
+        "/lws0ft/film/no-country-for-old-men/": "lws0ft/film/no-country-for-old-men/",
+        "/lupiperez/film/no-country-for-old-men/": "lupiperez/film/no-country-for-old-men/",
+        "/fleshyjigsaw/film/no-country-for-old-men/": "fleshyjigsaw/film/no-country-for-old-men/",
+        "/karz_67/film/no-country-for-old-men/": "karz_67/film/no-country-for-old-men/",
+        "/flatsix36turbo/film/no-country-for-old-men/": "flatsix36turbo/film/no-country-for-old-men/",
+        "/rofilmaker/film/no-country-for-old-men/": "rofilmaker/film/no-country-for-old-men/",
+        "/fionlyone/film/no-country-for-old-men/": "fionlyone/film/no-country-for-old-men/",
+        "/pak250309/film/no-country-for-old-men/": "pak250309/film/no-country-for-old-men/",
+        "/natsioo/film/no-country-for-old-men/": "natsioo/film/no-country-for-old-men/",
+        "/liliyof/film/no-country-for-old-men/": "liliyof/film/no-country-for-old-men/",
+        "/carvlhoyl/film/no-country-for-old-men/": "carvlhoyl/film/no-country-for-old-men/",
+        "/ssuic_/film/no-country-for-old-men/": "ssuic_/film/no-country-for-old-men/",
+        "/aymensdiary/film/no-country-for-old-men/": "aymensdiary/film/no-country-for-old-men/",
+        "/mcotay/film/no-country-for-old-men/": "mcotay/film/no-country-for-old-men/",
+        "/mikiku/film/no-country-for-old-men/": "mikiku/film/no-country-for-old-men/",
+        "/ulissesabrita/film/no-country-for-old-men/": "ulissesabrita/film/no-country-for-old-men/",
+        "/baaleentina/film/no-country-for-old-men/": "baaleentina/film/no-country-for-old-men/",
+        "/tigerbbq/film/no-country-for-old-men/": "tigerbbq/film/no-country-for-old-men/",
+        "/alessandroipson/film/no-country-for-old-men/": "alessandroipson/film/no-country-for-old-men/",
+        "/futiledevice5/film/no-country-for-old-men/": "futiledevice5/film/no-country-for-old-men/",
+        "/ilovecats7779/film/no-country-for-old-men/": "ilovecats7779/film/no-country-for-old-men/",
+        "/leletiiciaa/film/no-country-for-old-men/": "leletiiciaa/film/no-country-for-old-men/",
+        "/jassanam/film/no-country-for-old-men/": "jassanam/film/no-country-for-old-men/",
+        "/gehrigmiller/film/no-country-for-old-men/": "gehrigmiller/film/no-country-for-old-men/",
+        "/escalades/film/no-country-for-old-men/": "escalades/film/no-country-for-old-men/",
+        "/mirandajohnsonn/film/no-country-for-old-men/": "mirandajohnsonn/film/no-country-for-old-men/",
+        "/taomartin2809/film/no-country-for-old-men/": "taomartin2809/film/no-country-for-old-men/",
+        "/finndiesel4/film/no-country-for-old-men/": "finndiesel4/film/no-country-for-old-men/",
+        "/ines_mthh/film/no-country-for-old-men/1/": "ines_mthh/film/no-country-for-old-men/1/",
+        "/zozolezozio/film/no-country-for-old-men/": "zozolezozio/film/no-country-for-old-men/",
+        "/juanitatelle/film/no-country-for-old-men/": "juanitatelle/film/no-country-for-old-men/",
+        "/mmino/film/no-country-for-old-men/": "mmino/film/no-country-for-old-men/",
+        "/leoznc/film/no-country-for-old-men/": "leoznc/film/no-country-for-old-men/",
+        "/tmailliard/film/no-country-for-old-men/": "tmailliard/film/no-country-for-old-men/",
+        "/hendrikdecook/film/no-country-for-old-men/": "hendrikdecook/film/no-country-for-old-men/",
+        "/saulbignon_/film/no-country-for-old-men/": "saulbignon_/film/no-country-for-old-men/",
+        "/safiya123/film/no-country-for-old-men/": "safiya123/film/no-country-for-old-men/",
+        "/mias_movie/film/no-country-for-old-men/": "mias_movie/film/no-country-for-old-men/",
+        "/thiagofernandes/film/no-country-for-old-men/": "thiagofernandes/film/no-country-for-old-men/",
+        "/harunkaryagdi/film/no-country-for-old-men/": "harunkaryagdi/film/no-country-for-old-men/",
+        "/rielly_morgan/film/no-country-for-old-men/": "rielly_morgan/film/no-country-for-old-men/",
+        "/qianhaha/film/no-country-for-old-men/": "qianhaha/film/no-country-for-old-men/",
+        "/cerizette/film/no-country-for-old-men/": "cerizette/film/no-country-for-old-men/",
+        "/robret/film/no-country-for-old-men/": "robret/film/no-country-for-old-men/",
+        "/fagazss/film/no-country-for-old-men/": "fagazss/film/no-country-for-old-men/",
+        "/bilemiyorum0/film/no-country-for-old-men/": "bilemiyorum0/film/no-country-for-old-men/",
+        "/grc_titouan/film/no-country-for-old-men/": "grc_titouan/film/no-country-for-old-men/",
+        "/mazzocoeu/film/no-country-for-old-men/": "mazzocoeu/film/no-country-for-old-men/",
+        "/bnukbk/film/no-country-for-old-men/": "bnukbk/film/no-country-for-old-men/",
+        "/nankaina/film/no-country-for-old-men/": "nankaina/film/no-country-for-old-men/",
+        "/linejones/film/no-country-for-old-men/": "linejones/film/no-country-for-old-men/",
+        "/chocochou/film/no-country-for-old-men/": "chocochou/film/no-country-for-old-men/",
+        "/ryanjah/film/no-country-for-old-men/": "ryanjah/film/no-country-for-old-men/",
+        "/miss_miau/film/no-country-for-old-men/": "miss_miau/film/no-country-for-old-men/",
+        "/camithomas09/film/no-country-for-old-men/": "camithomas09/film/no-country-for-old-men/",
+        "/claraflorentino/film/no-country-for-old-men/": "claraflorentino/film/no-country-for-old-men/",
+        "/manurllamp/film/no-country-for-old-men/": "manurllamp/film/no-country-for-old-men/",
+        "/vionerena/film/no-country-for-old-men/": "vionerena/film/no-country-for-old-men/",
+        "/neowanaa/film/no-country-for-old-men/1/": "neowanaa/film/no-country-for-old-men/1/",
+        "/rikke010/film/no-country-for-old-men/": "rikke010/film/no-country-for-old-men/",
+        "/fred_altmann/film/no-country-for-old-men/": "fred_altmann/film/no-country-for-old-men/",
+        "/nolifeflexei/film/no-country-for-old-men/": "nolifeflexei/film/no-country-for-old-men/",
+        "/bruniusboins/film/no-country-for-old-men/": "bruniusboins/film/no-country-for-old-men/",
+        "/ichigopedro/film/no-country-for-old-men/": "ichigopedro/film/no-country-for-old-men/",
+        "/dupduppp/film/no-country-for-old-men/": "dupduppp/film/no-country-for-old-men/",
+        "/kiurax/film/no-country-for-old-men/": "kiurax/film/no-country-for-old-men/",
+        "/kdyforecast/film/no-country-for-old-men/": "kdyforecast/film/no-country-for-old-men/",
+        "/maddiemovie4/film/no-country-for-old-men/": "maddiemovie4/film/no-country-for-old-men/",
+        "/priestthebeast/film/no-country-for-old-men/": "priestthebeast/film/no-country-for-old-men/",
+        "/donny22/film/no-country-for-old-men/": "donny22/film/no-country-for-old-men/",
+        "/balakai_/film/no-country-for-old-men/": "balakai_/film/no-country-for-old-men/",
+        "/lejudah/film/no-country-for-old-men/": "lejudah/film/no-country-for-old-men/",
+        "/antharfig/film/no-country-for-old-men/": "antharfig/film/no-country-for-old-men/",
+        "/duduherdy/film/no-country-for-old-men/": "duduherdy/film/no-country-for-old-men/",
+        "/francescz11/film/no-country-for-old-men/": "francescz11/film/no-country-for-old-men/",
+        "/noodle_socc/film/no-country-for-old-men/": "noodle_socc/film/no-country-for-old-men/",
+        "/vanlaurent/film/no-country-for-old-men/": "vanlaurent/film/no-country-for-old-men/",
+        "/kallenj1/film/no-country-for-old-men/": "kallenj1/film/no-country-for-old-men/",
+        "/varma99/film/no-country-for-old-men/": "varma99/film/no-country-for-old-men/",
+        "/helevoievdca/film/no-country-for-old-men/": "helevoievdca/film/no-country-for-old-men/",
+        "/adnanjunior/film/no-country-for-old-men/": "adnanjunior/film/no-country-for-old-men/",
+        "/evavava17/film/no-country-for-old-men/": "evavava17/film/no-country-for-old-men/",
+        "/weadams/film/no-country-for-old-men/": "weadams/film/no-country-for-old-men/",
+        "/ciarrated/film/no-country-for-old-men/": "ciarrated/film/no-country-for-old-men/",
+        "/medeirex00/film/no-country-for-old-men/": "medeirex00/film/no-country-for-old-men/",
+        "/mcoracari/film/no-country-for-old-men/": "mcoracari/film/no-country-for-old-men/",
+        "/ellie_k_/film/no-country-for-old-men/": "ellie_k_/film/no-country-for-old-men/",
+        "/filip1000/film/no-country-for-old-men/": "filip1000/film/no-country-for-old-men/",
+        "/riichardoxd/film/no-country-for-old-men/": "riichardoxd/film/no-country-for-old-men/",
+        "/taviva/film/no-country-for-old-men/": "taviva/film/no-country-for-old-men/",
+        "/moonvice/film/no-country-for-old-men/": "moonvice/film/no-country-for-old-men/",
+        "/magn0liq/film/no-country-for-old-men/": "magn0liq/film/no-country-for-old-men/",
+        "/reneeramsey/film/no-country-for-old-men/": "reneeramsey/film/no-country-for-old-men/",
+        "/sammysixtyseven/film/no-country-for-old-men/": "sammysixtyseven/film/no-country-for-old-men/",
+        "/wacotacos/film/no-country-for-old-men/": "wacotacos/film/no-country-for-old-men/",
+        "/meganeorcx/film/no-country-for-old-men/": "meganeorcx/film/no-country-for-old-men/",
+        "/knudden/film/no-country-for-old-men/": "knudden/film/no-country-for-old-men/",
+        "/karpouzi/film/no-country-for-old-men/": "karpouzi/film/no-country-for-old-men/",
+        "/mah_review/film/no-country-for-old-men/": "mah_review/film/no-country-for-old-men/",
+        "/rodriugues/film/no-country-for-old-men/": "rodriugues/film/no-country-for-old-men/",
+        "/dunkirkdonuts/film/no-country-for-old-men/": "dunkirkdonuts/film/no-country-for-old-men/",
+        "/bryan_11/film/no-country-for-old-men/": "bryan_11/film/no-country-for-old-men/",
+        "/ah9109/film/no-country-for-old-men/": "ah9109/film/no-country-for-old-men/",
+        "/semrik/film/no-country-for-old-men/": "semrik/film/no-country-for-old-men/",
+        "/eiss7a/film/no-country-for-old-men/": "eiss7a/film/no-country-for-old-men/",
+        "/50singingsnails/film/no-country-for-old-men/": "50singingsnails/film/no-country-for-old-men/",
+        "/cenatcenut/film/no-country-for-old-men/": "cenatcenut/film/no-country-for-old-men/",
+        "/skulduggerydude/film/no-country-for-old-men/": "skulduggerydude/film/no-country-for-old-men/",
+        "/ka3ru/film/no-country-for-old-men/": "ka3ru/film/no-country-for-old-men/",
+        "/derinderin1231/film/no-country-for-old-men/": "derinderin1231/film/no-country-for-old-men/",
+        "/mathewstones/film/no-country-for-old-men/": "mathewstones/film/no-country-for-old-men/",
+        "/nck09/film/no-country-for-old-men/": "nck09/film/no-country-for-old-men/",
+        "/mairs/film/no-country-for-old-men/": "mairs/film/no-country-for-old-men/",
+        "/lviscardi/film/no-country-for-old-men/": "lviscardi/film/no-country-for-old-men/",
+        "/mc_paiva/film/no-country-for-old-men/": "mc_paiva/film/no-country-for-old-men/",
+        "/chacorta/film/no-country-for-old-men/": "chacorta/film/no-country-for-old-men/",
+        "/pltmbanana/film/no-country-for-old-men/": "pltmbanana/film/no-country-for-old-men/",
+        "/thisissatire/film/no-country-for-old-men/": "thisissatire/film/no-country-for-old-men/",
+        "/halivii/film/no-country-for-old-men/": "halivii/film/no-country-for-old-men/",
+        "/erinbosco/film/no-country-for-old-men/": "erinbosco/film/no-country-for-old-men/",
+        "/juancardona92/film/no-country-for-old-men/": "juancardona92/film/no-country-for-old-men/",
+        "/mattbra/film/no-country-for-old-men/": "mattbra/film/no-country-for-old-men/",
+        "/jonypedrosi/film/no-country-for-old-men/": "jonypedrosi/film/no-country-for-old-men/",
+        "/silvcrsprings/film/no-country-for-old-men/": "silvcrsprings/film/no-country-for-old-men/",
+        "/mxhify/film/no-country-for-old-men/": "mxhify/film/no-country-for-old-men/",
+        "/viky2000/film/no-country-for-old-men/": "viky2000/film/no-country-for-old-men/",
+        "/miason13/film/no-country-for-old-men/": "miason13/film/no-country-for-old-men/",
+        "/ingrivd/film/no-country-for-old-men/": "ingrivd/film/no-country-for-old-men/",
+        "/dest033/film/no-country-for-old-men/": "dest033/film/no-country-for-old-men/",
+        "/awang1102/film/no-country-for-old-men/": "awang1102/film/no-country-for-old-men/",
+        "/mybloodyclem/film/no-country-for-old-men/": "mybloodyclem/film/no-country-for-old-men/",
+        "/zodiacal/film/no-country-for-old-men/": "zodiacal/film/no-country-for-old-men/",
+        "/eclipsed_star/film/no-country-for-old-men/": "eclipsed_star/film/no-country-for-old-men/",
+        "/juiceestainn/film/no-country-for-old-men/": "juiceestainn/film/no-country-for-old-men/",
+        "/ordered66pizzas/film/no-country-for-old-men/": "ordered66pizzas/film/no-country-for-old-men/",
+        "/littlebobcat/film/no-country-for-old-men/": "littlebobcat/film/no-country-for-old-men/",
+        "/ilbeback13/film/no-country-for-old-men/": "ilbeback13/film/no-country-for-old-men/",
+        "/duduhsidusudu/film/no-country-for-old-men/": "duduhsidusudu/film/no-country-for-old-men/",
+        "/l3noooo/film/no-country-for-old-men/": "l3noooo/film/no-country-for-old-men/",
+        "/philltatos/film/no-country-for-old-men/": "philltatos/film/no-country-for-old-men/",
+        "/joelasecas/film/no-country-for-old-men/": "joelasecas/film/no-country-for-old-men/",
+        "/soulshifter/film/no-country-for-old-men/": "soulshifter/film/no-country-for-old-men/",
+        "/mahalthoff/film/no-country-for-old-men/": "mahalthoff/film/no-country-for-old-men/",
+        "/ijennies/film/no-country-for-old-men/": "ijennies/film/no-country-for-old-men/",
+        "/alexelbogoss/film/no-country-for-old-men/": "alexelbogoss/film/no-country-for-old-men/",
+        "/runtimerambler/film/no-country-for-old-men/": "runtimerambler/film/no-country-for-old-men/",
+        "/sevvalsencer/film/no-country-for-old-men/": "sevvalsencer/film/no-country-for-old-men/",
+        "/dvape/film/no-country-for-old-men/": "dvape/film/no-country-for-old-men/",
+        "/0omi/film/no-country-for-old-men/": "0omi/film/no-country-for-old-men/",
+        "/learna/film/no-country-for-old-men/": "learna/film/no-country-for-old-men/",
+        "/modi2007/film/no-country-for-old-men/": "modi2007/film/no-country-for-old-men/",
+        "/__3ll1s__/film/no-country-for-old-men/": "__3ll1s__/film/no-country-for-old-men/",
+        "/alex_w15/film/no-country-for-old-men/": "alex_w15/film/no-country-for-old-men/",
+        "/iekscidks/film/no-country-for-old-men/": "iekscidks/film/no-country-for-old-men/",
+        "/yamin07/film/no-country-for-old-men/": "yamin07/film/no-country-for-old-men/",
+        "/modorei/film/no-country-for-old-men/1/": "modorei/film/no-country-for-old-men/1/",
+        "/voyageurr/film/no-country-for-old-men/": "voyageurr/film/no-country-for-old-men/",
+        "/anarchagayly/film/no-country-for-old-men/": "anarchagayly/film/no-country-for-old-men/",
+        "/qaissou/film/no-country-for-old-men/": "qaissou/film/no-country-for-old-men/",
+        "/bytrajj/film/no-country-for-old-men/": "bytrajj/film/no-country-for-old-men/",
+        "/imatelevision/film/no-country-for-old-men/": "imatelevision/film/no-country-for-old-men/",
+        "/nate_adams04/film/no-country-for-old-men/2/": "nate_adams04/film/no-country-for-old-men/2/",
+        "/colinharris/film/no-country-for-old-men/2/": "colinharris/film/no-country-for-old-men/2/",
+        "/nolenpetty/film/no-country-for-old-men/": "nolenpetty/film/no-country-for-old-men/",
+        "/hirzhub/film/no-country-for-old-men/": "hirzhub/film/no-country-for-old-men/",
+        "/suitedcake/film/no-country-for-old-men/": "suitedcake/film/no-country-for-old-men/",
+        "/h0nkycat/film/no-country-for-old-men/": "h0nkycat/film/no-country-for-old-men/",
+        "/mrtakozs/film/no-country-for-old-men/1/": "mrtakozs/film/no-country-for-old-men/1/",
+        "/gabrosmafra/film/no-country-for-old-men/": "gabrosmafra/film/no-country-for-old-men/",
+        "/thespence/film/no-country-for-old-men/": "thespence/film/no-country-for-old-men/",
+        "/sadev12/film/no-country-for-old-men/": "sadev12/film/no-country-for-old-men/",
+        "/lucianatmct/film/no-country-for-old-men/": "lucianatmct/film/no-country-for-old-men/",
+        "/stumacher1996/film/no-country-for-old-men/": "stumacher1996/film/no-country-for-old-men/",
+        "/colbeykring/film/no-country-for-old-men/": "colbeykring/film/no-country-for-old-men/",
+        "/jmarmar1/film/no-country-for-old-men/": "jmarmar1/film/no-country-for-old-men/",
+        "/dclarko/film/no-country-for-old-men/": "dclarko/film/no-country-for-old-men/",
+        "/diorsrenataa/film/no-country-for-old-men/": "diorsrenataa/film/no-country-for-old-men/",
+        "/credulite/film/no-country-for-old-men/": "credulite/film/no-country-for-old-men/",
+        "/lipiwest/film/no-country-for-old-men/": "lipiwest/film/no-country-for-old-men/",
+        "/superboy23/film/no-country-for-old-men/": "superboy23/film/no-country-for-old-men/",
+        "/tomverlen/film/no-country-for-old-men/1/": "tomverlen/film/no-country-for-old-men/1/",
+        "/cumanitoo/film/no-country-for-old-men/": "cumanitoo/film/no-country-for-old-men/",
+        "/venomkonqueso/film/no-country-for-old-men/": "venomkonqueso/film/no-country-for-old-men/",
+        "/levcock/film/no-country-for-old-men/": "levcock/film/no-country-for-old-men/",
+        "/laviicc/film/no-country-for-old-men/1/": "laviicc/film/no-country-for-old-men/1/",
+        "/japeak/film/no-country-for-old-men/": "japeak/film/no-country-for-old-men/",
+        "/luvnaju/film/no-country-for-old-men/": "luvnaju/film/no-country-for-old-men/",
+        "/walidkhezzart/film/no-country-for-old-men/": "walidkhezzart/film/no-country-for-old-men/",
+        "/aanshs/film/no-country-for-old-men/": "aanshs/film/no-country-for-old-men/",
+        "/salden21/film/no-country-for-old-men/": "salden21/film/no-country-for-old-men/",
+        "/qedirov/film/no-country-for-old-men/": "qedirov/film/no-country-for-old-men/",
+        "/macdemari/film/no-country-for-old-men/": "macdemari/film/no-country-for-old-men/",
+        "/itzeb/film/no-country-for-old-men/": "itzeb/film/no-country-for-old-men/",
+        "/maddekito/film/no-country-for-old-men/": "maddekito/film/no-country-for-old-men/",
+        "/myatoughts/film/no-country-for-old-men/": "myatoughts/film/no-country-for-old-men/",
+        "/jchaodubs/film/no-country-for-old-men/": "jchaodubs/film/no-country-for-old-men/",
+        "/anusereh/film/no-country-for-old-men/": "anusereh/film/no-country-for-old-men/",
+        "/ale_maraguil/film/no-country-for-old-men/": "ale_maraguil/film/no-country-for-old-men/",
+        "/benbrott/film/no-country-for-old-men/1/": "benbrott/film/no-country-for-old-men/1/",
+        "/sr4gvii/film/no-country-for-old-men/": "sr4gvii/film/no-country-for-old-men/",
+        "/bricepett/film/no-country-for-old-men/": "bricepett/film/no-country-for-old-men/",
+        "/keepittrill/film/no-country-for-old-men/": "keepittrill/film/no-country-for-old-men/",
+        "/holdent123/film/no-country-for-old-men/": "holdent123/film/no-country-for-old-men/",
+        "/seanfinan/film/no-country-for-old-men/": "seanfinan/film/no-country-for-old-men/",
+        "/vehirsna/film/no-country-for-old-men/": "vehirsna/film/no-country-for-old-men/",
+        "/sofipipipii/film/no-country-for-old-men/": "sofipipipii/film/no-country-for-old-men/",
+        "/meepstar77/film/no-country-for-old-men/": "meepstar77/film/no-country-for-old-men/",
+        "/lewysphipps/film/no-country-for-old-men/": "lewysphipps/film/no-country-for-old-men/",
+        "/t7studios/film/no-country-for-old-men/": "t7studios/film/no-country-for-old-men/",
+        "/tishkasan/film/no-country-for-old-men/": "tishkasan/film/no-country-for-old-men/",
+        "/ohmilla/film/no-country-for-old-men/": "ohmilla/film/no-country-for-old-men/",
+        "/birdeatmollusc/film/no-country-for-old-men/": "birdeatmollusc/film/no-country-for-old-men/",
+        "/enriquesoo/film/no-country-for-old-men/": "enriquesoo/film/no-country-for-old-men/",
+        "/saintb0y/film/no-country-for-old-men/1/": "saintb0y/film/no-country-for-old-men/1/",
+        "/lbroadway/film/no-country-for-old-men/": "lbroadway/film/no-country-for-old-men/",
+        "/ddevilz/film/no-country-for-old-men/": "ddevilz/film/no-country-for-old-men/",
+        "/antonelareis/film/no-country-for-old-men/": "antonelareis/film/no-country-for-old-men/",
+        "/totally_bogus/film/no-country-for-old-men/": "totally_bogus/film/no-country-for-old-men/",
+        "/camilaonaplain/film/no-country-for-old-men/": "camilaonaplain/film/no-country-for-old-men/",
+        "/az23469/film/no-country-for-old-men/": "az23469/film/no-country-for-old-men/",
+        "/lilana_l/film/no-country-for-old-men/": "lilana_l/film/no-country-for-old-men/",
+        "/aylasc/film/no-country-for-old-men/": "aylasc/film/no-country-for-old-men/",
+        "/lelewaals/film/no-country-for-old-men/": "lelewaals/film/no-country-for-old-men/",
+        "/st4ll/film/no-country-for-old-men/": "st4ll/film/no-country-for-old-men/",
+        "/juanpixz/film/no-country-for-old-men/": "juanpixz/film/no-country-for-old-men/",
+        "/marobele/film/no-country-for-old-men/": "marobele/film/no-country-for-old-men/",
+        "/ezudemg/film/no-country-for-old-men/": "ezudemg/film/no-country-for-old-men/",
+        "/wanabejasontodd/film/no-country-for-old-men/": "wanabejasontodd/film/no-country-for-old-men/",
+        "/cnaqs/film/no-country-for-old-men/": "cnaqs/film/no-country-for-old-men/",
+        "/sorvvv/film/no-country-for-old-men/": "sorvvv/film/no-country-for-old-men/",
+        "/kivamcben/film/no-country-for-old-men/": "kivamcben/film/no-country-for-old-men/",
+        "/meskandes/film/no-country-for-old-men/": "meskandes/film/no-country-for-old-men/",
+        "/walterwhite2912/film/no-country-for-old-men/": "walterwhite2912/film/no-country-for-old-men/",
+        "/malachiland/film/no-country-for-old-men/": "malachiland/film/no-country-for-old-men/",
+        "/georgeroutledge/film/no-country-for-old-men/1/": "georgeroutledge/film/no-country-for-old-men/1/",
+        "/niccolo00/film/no-country-for-old-men/": "niccolo00/film/no-country-for-old-men/",
+        "/jacksande/film/no-country-for-old-men/": "jacksande/film/no-country-for-old-men/",
+        "/vaporbabe/film/no-country-for-old-men/": "vaporbabe/film/no-country-for-old-men/",
+        "/nickw44/film/no-country-for-old-men/": "nickw44/film/no-country-for-old-men/",
+        "/jjohnston17/film/no-country-for-old-men/": "jjohnston17/film/no-country-for-old-men/",
+        "/kah___/film/no-country-for-old-men/": "kah___/film/no-country-for-old-men/",
+        "/osruks/film/no-country-for-old-men/": "osruks/film/no-country-for-old-men/",
+        "/mofomurray/film/no-country-for-old-men/": "mofomurray/film/no-country-for-old-men/",
+        "/austinfry/film/no-country-for-old-men/": "austinfry/film/no-country-for-old-men/",
+        "/henryflix8/film/no-country-for-old-men/": "henryflix8/film/no-country-for-old-men/",
+        "/abudullah/film/no-country-for-old-men/1/": "abudullah/film/no-country-for-old-men/1/",
+        "/gala_windi/film/no-country-for-old-men/": "gala_windi/film/no-country-for-old-men/",
+        "/picklewaterluvr/film/no-country-for-old-men/": "picklewaterluvr/film/no-country-for-old-men/",
+        "/vinsonfilm04/film/no-country-for-old-men/3/": "vinsonfilm04/film/no-country-for-old-men/3/",
+        "/illmatic_/film/no-country-for-old-men/": "illmatic_/film/no-country-for-old-men/",
+        "/ernestodfz/film/no-country-for-old-men/": "ernestodfz/film/no-country-for-old-men/",
+        "/naseelah/film/no-country-for-old-men/": "naseelah/film/no-country-for-old-men/",
+        "/ledifvcking/film/no-country-for-old-men/": "ledifvcking/film/no-country-for-old-men/",
+        "/leonardosuazo15/film/no-country-for-old-men/": "leonardosuazo15/film/no-country-for-old-men/",
+        "/koff1nz/film/no-country-for-old-men/": "koff1nz/film/no-country-for-old-men/",
+        "/gigona_/film/no-country-for-old-men/2/": "gigona_/film/no-country-for-old-men/2/",
+        "/jmills13/film/no-country-for-old-men/": "jmills13/film/no-country-for-old-men/",
+        "/dannyev005/film/no-country-for-old-men/1/": "dannyev005/film/no-country-for-old-men/1/",
+        "/lanacobain/film/no-country-for-old-men/": "lanacobain/film/no-country-for-old-men/",
+        "/javiermaza/film/no-country-for-old-men/": "javiermaza/film/no-country-for-old-men/",
+        "/guacckin/film/no-country-for-old-men/1/": "guacckin/film/no-country-for-old-men/1/",
+        "/mowowow/film/no-country-for-old-men/": "mowowow/film/no-country-for-old-men/"
+      },
+      "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+      "reviews_sem_data": 0,
+      "janela_temporal": "nao_calculada (depende de data)",
+      "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+      "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+      "texto": "integral declarado pelo exportador (truncada=false)",
+      "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+      "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+    },
+    "paises_tmdb": [
+      "US"
+    ]
+  },
+  "origem_paginas": {},
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 22,
+      "composicao_alvo": {
+        "0.5": 3,
+        "1.0": 7,
+        "1.5": 5,
+        "2.0": 25
+      },
+      "composicao_atingida": {
+        "0.5": 5,
+        "1.0": 6,
+        "1.5": 5,
+        "2.0": 6
+      },
+      "cascata_por_degrau": {
+        "150": 22
+      },
+      "deficit_redistribuido": 2,
+      "distribuicao_pagina_origem": {
+        "n": 22,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 22,
+        "min": "2026-02-13",
+        "max": "2026-11-30",
+        "p5": "2026-10-30",
+        "p50": "2026-11-20",
+        "p95": "2026-11-29"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 5,
+          "n_alvo": 3,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 31,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 31,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 6,
+          "n_alvo": 7,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 30,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 30,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 5,
+          "n_alvo": 5,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 31,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 31,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 6,
+          "n_alvo": 25,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 30,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 30,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Ritmo lento e arrastado",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 22,
+          "exemplo_parafraseado": "Reviews reclamam que o filme é lento, com diálogos longos e uma sensação de arrasto que torna a experiência cansativa ou entediante.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias reviews reclamam que o filme é lento, com diálogos longos e uma sensação de arrasto que torna a experiência cansativa ou entediante."
+        },
+        {
+          "tema": "Duração excessiva e tédio",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 22,
+          "exemplo_parafraseado": "Espectadores consideram o filme longo demais e monótono, chegando a cochilar ou desistir antes do final.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Alguns espectadores consideram o filme longo demais e monótono, chegando a cochilar ou desistir antes do final."
+        },
+        {
+          "tema": "Enredo confuso ou mal explicado",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 22,
+          "exemplo_parafraseado": "Há críticas sobre a falta de clareza na narrativa, com saltos temporais e personagens pouco desenvolvidos que dificultam o acompanhamento da história.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Vilão unidimensional ou sem motivação",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 22,
+          "exemplo_parafraseado": "Reviews negativas consideram o antagonista vazio, apontando que ele age de forma brutal sem um propósito que o sustente, e comparam esse traço aos vilões mais bem construídos de outras obras.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Final decepcionante ou anticlimático",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 22,
+          "exemplo_parafraseado": "Reviews mencionam que o desfecho não compensa a construção da trama, deixando a sensação de que faltou um clímax satisfatório.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews mencionam que o desfecho não compensa a construção da trama, deixando a sensação de que faltou um clímax satisfatório."
+        },
+        {
+          "tema": "Personagens vazios ou sem emoção",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 22,
+          "exemplo_parafraseado": "Espectadores apontam que os personagens são secos, sem expressão emocional, e que isso torna difícil se importar com o que acontece.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews negativas destacam principalmente o ritmo lento, a duração excessiva e a falta de envolvimento emocional, com críticas à clareza do enredo e ao desenvolvimento do vilão. Este grupo considera o filme superestimado e tedioso, apesar de reconhecer qualidades técnicas isoladas.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 2
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "2.5": 7,
+        "3.0": 33
+      },
+      "composicao_atingida": {
+        "2.5": 9,
+        "3.0": 31
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 2,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2026-11-11",
+        "max": "2026-12-02",
+        "p5": "2026-11-24",
+        "p50": "2026-11-30",
+        "p95": "2026-12-01"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 9,
+          "n_alvo": 7,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 6,
+          "n_descartadas_curtas": 77,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 6,
+            "abaixo_min_chars": 77,
+            "excedente_cota": 16,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 31,
+          "n_alvo": 33,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 4,
+          "n_descartadas_curtas": 73,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 4,
+            "abaixo_min_chars": 73,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Desfecho anticlimático ou aberto",
+          "mencoes_aproximadas": 15,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews medianas reclamam que o final deixa a desejar, sem uma conclusão narrativa satisfatória, e que a proposta filosófica não compensa a falta de um desfecho mais fechado.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias reviews medianas reclamam que o final deixa a desejar, sem uma conclusão narrativa satisfatória, e que a proposta filosófica não compensa a falta de um desfecho mais fechado."
+        },
+        {
+          "tema": "Atuação de Javier Bardem",
+          "mencoes_aproximadas": 13,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Este grupo destaca a performance de Javier Bardem como o ponto alto, descrevendo seu personagem como assustador e memorável, às vezes ofuscando todo o resto.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Ritmo lento ou arrastado",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As reviews medianas mencionam que o filme se arrasta, com uma trama que não prende ou que parece se perder no meio do caminho.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "As reviews medianas frequentemente mencionam que o filme se arrasta, com uma trama que não prende ou que parece se perder no meio do caminho."
+        },
+        {
+          "tema": "Roteiro confuso ou mal explicado",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Comentários apontam que a história não é bem explicada, deixando o espectador confuso sobre o que está acontecendo e qual o propósito de certos eventos.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Alguns comentários apontam que a história não é bem explicada, deixando o espectador confuso sobre o que está acontecendo e qual o propósito de certos eventos."
+        },
+        {
+          "tema": "Falta de envolvimento emocional",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Este grupo relata não ter se conectado com os personagens ou se importado com o que acontecia, sentindo o filme como frio ou distante.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Fotografia e direção elogiadas",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Apesar das ressalvas, reviews medianas reconhecem a qualidade técnica, com elogios à fotografia, às paisagens e à direção dos irmãos Coen.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Apesar das ressalvas, várias reviews medianas reconhecem a qualidade técnica, com elogios à fotografia, às paisagens e à direção dos irmãos Coen."
+        }
+      ],
+      "observacao_geral": "As reviews medianas destacam a atuação de Javier Bardem e a qualidade técnica, mas criticam o ritmo lento, o roteiro pouco explicativo e, principalmente, o desfecho anticlimático. Este grupo parece dividido entre reconhecer os méritos e sentir-se emocionalmente distante da história.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 8
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "3.5": 4,
+        "4.0": 13,
+        "4.5": 9,
+        "5.0": 14
+      },
+      "composicao_atingida": {
+        "3.5": 9,
+        "4.0": 7,
+        "4.5": 11,
+        "5.0": 13
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 7,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2026-11-24",
+        "max": "2026-12-03",
+        "p5": "2026-11-29",
+        "p50": "2026-12-02",
+        "p95": "2026-12-03"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 9,
+          "n_alvo": 4,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 25,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 25,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 7,
+          "n_alvo": 13,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 29,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 29,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 11,
+          "n_alvo": 9,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 24,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 24,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 13,
+          "n_alvo": 14,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 23,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 23,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Atuação de Javier Bardem como Anton Chigurh",
+          "mencoes_aproximadas": 18,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As reviews positivas destacam a performance de Javier Bardem como Anton Chigurh, descrevendo o personagem como aterrorizante, memorável e o melhor aspecto do filme. Espectadores consideram essa uma das maiores interpretações de vilão do cinema.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "As reviews positivas frequentemente destacam a performance de Javier Bardem como Anton Chigurh, descrevendo o personagem como aterrorizante, memorável e o melhor aspecto do filme. Muitos consideram essa uma das maiores interpretações de vilão do cinema."
+        },
+        {
+          "tema": "Atmosfera e tensão sem trilha sonora",
+          "mencoes_aproximadas": 15,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Este grupo elogia a ausência de trilha sonora e o uso do silêncio para criar uma atmosfera intimidadora e tensa. As reviews mencionam que essa escolha torna o filme mais angustiante e prende a atenção do espectador.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Fotografia e direção",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As reviews positivas enaltecem a fotografia de Roger Deakins, com composições marcantes e uso eficaz de luz e sombra. A direção dos irmãos Coen é elogiada pela precisão e pela construção de cenas de suspense.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Final ambíguo e reflexivo",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews comentam que o desfecho é ambíguo e deixa questões em aberto, o que gera reflexão após o término do filme. Pessoas inicialmente estranham, mas depois passam a apreciar a ousadia da abordagem.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitas reviews comentam que o desfecho é ambíguo e deixa questões em aberto, o que gera reflexão após o término do filme. Algumas pessoas inicialmente estranham, mas depois passam a apreciar a ousadia da abordagem."
+        },
+        {
+          "tema": "Ritmo lento e contemplativo",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Este grupo observa que o filme tem um ritmo deliberadamente lento, com cenas longas e silenciosas que contribuem para a tensão. Para pessoas isso é positivo, criando uma experiência meditativa; para outras, pode tornar certos trechos menos interessantes.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Este grupo observa que o filme tem um ritmo deliberadamente lento, com cenas longas e silenciosas que contribuem para a tensão. Para algumas pessoas isso é positivo, criando uma experiência meditativa; para outras, pode tornar certos trechos menos interessantes."
+        },
+        {
+          "tema": "Violência brutal e realista",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As reviews positivas destacam a violência crua e chocante, bem coreografada e integrada à narrativa. A brutalidade é vista como um elemento que reforça o desconforto e a seriedade da história.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews positivas apontam para uma forte apreciação da atuação de Javier Bardem, da atmosfera tensa construída pelo som e pela fotografia, e da ousadia do final ambíguo. Este grupo valoriza a abordagem contemplativa e a violência realista como elementos que tornam o filme marcante.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 90
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 22,
+      "limiar_pp": 30.79
+    },
+    "margem_lift_pp": 30.79,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 13,
+            "de_n": 22,
+            "freq_pct": 59.1,
+            "lift_pp": 31.6,
+            "acima_da_margem": true,
+            "tema": "Ritmo lento e arrastado",
+            "exemplo_parafraseado": "Reviews reclamam que o filme é lento, com diálogos longos e uma sensação de arrasto que torna a experiência cansativa ou entediante.",
+            "temas_no_mesmo_eixo": [
+              "Duração excessiva e tédio"
+            ]
+          },
+          "medianas": {
+            "mencoes": 11,
+            "de_n": 40,
+            "freq_pct": 27.5,
+            "lift_pp": -31.6,
+            "acima_da_margem": false,
+            "tema": "Ritmo lento ou arrastado",
+            "exemplo_parafraseado": "As reviews medianas mencionam que o filme se arrasta, com uma trama que não prende ou que parece se perder no meio do caminho.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 10,
+            "de_n": 40,
+            "freq_pct": 25.0,
+            "lift_pp": -34.1,
+            "acima_da_margem": false,
+            "tema": "Ritmo lento e contemplativo",
+            "exemplo_parafraseado": "Este grupo observa que o filme tem um ritmo deliberadamente lento, com cenas longas e silenciosas que contribuem para a tensão. Para pessoas isso é positivo, criando uma experiência meditativa; para outras, pode tornar certos trechos menos interessantes.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "contraste",
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 9,
+            "de_n": 22,
+            "freq_pct": 40.9,
+            "lift_pp": -4.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 16,
+            "de_n": 40,
+            "freq_pct": 40.0,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": "Atuação de Javier Bardem",
+            "exemplo_parafraseado": "Este grupo destaca a performance de Javier Bardem como o ponto alto, descrevendo seu personagem como assustador e memorável, às vezes ofuscando todo o resto.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 18,
+            "de_n": 40,
+            "freq_pct": 45.0,
+            "lift_pp": 4.1,
+            "acima_da_margem": false,
+            "tema": "Atuação de Javier Bardem como Anton Chigurh",
+            "exemplo_parafraseado": "As reviews positivas destacam a performance de Javier Bardem como Anton Chigurh, descrevendo o personagem como aterrorizante, memorável e o melhor aspecto do filme. Espectadores consideram essa uma das maiores interpretações de vilão do cinema.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 6,
+            "de_n": 22,
+            "freq_pct": 27.3,
+            "lift_pp": 14.8,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 4,
+            "de_n": 40,
+            "freq_pct": 10.0,
+            "lift_pp": -17.3,
+            "acima_da_margem": false,
+            "tema": "Fotografia e direção elogiadas",
+            "exemplo_parafraseado": "Apesar das ressalvas, reviews medianas reconhecem a qualidade técnica, com elogios à fotografia, às paisagens e à direção dos irmãos Coen.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 5,
+            "de_n": 40,
+            "freq_pct": 12.5,
+            "lift_pp": -14.8,
+            "acima_da_margem": false,
+            "tema": "Fotografia e direção",
+            "exemplo_parafraseado": "As reviews positivas enaltecem a fotografia de Roger Deakins, com composições marcantes e uso eficaz de luz e sombra. A direção dos irmãos Coen é elogiada pela precisão e pela construção de cenas de suspense.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 17,
+            "de_n": 22,
+            "freq_pct": 77.3,
+            "lift_pp": -5.2,
+            "acima_da_margem": false,
+            "tema": "Enredo confuso ou mal explicado",
+            "exemplo_parafraseado": "Há críticas sobre a falta de clareza na narrativa, com saltos temporais e personagens pouco desenvolvidos que dificultam o acompanhamento da história.",
+            "temas_no_mesmo_eixo": [
+              "Vilão unidimensional ou sem motivação",
+              "Final decepcionante ou anticlimático",
+              "Personagens vazios ou sem emoção"
+            ]
+          },
+          "medianas": {
+            "mencoes": 33,
+            "de_n": 40,
+            "freq_pct": 82.5,
+            "lift_pp": 5.2,
+            "acima_da_margem": false,
+            "tema": "Desfecho anticlimático ou aberto",
+            "exemplo_parafraseado": "Reviews medianas reclamam que o final deixa a desejar, sem uma conclusão narrativa satisfatória, e que a proposta filosófica não compensa a falta de um desfecho mais fechado.",
+            "temas_no_mesmo_eixo": [
+              "Roteiro confuso ou mal explicado"
+            ]
+          },
+          "positivas": {
+            "mencoes": 29,
+            "de_n": 40,
+            "freq_pct": 72.5,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": "Final ambíguo e reflexivo",
+            "exemplo_parafraseado": "Reviews comentam que o desfecho é ambíguo e deixa questões em aberto, o que gera reflexão após o término do filme. Pessoas inicialmente estranham, mas depois passam a apreciar a ousadia da abordagem.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 2,
+            "de_n": 22,
+            "freq_pct": 9.1,
+            "lift_pp": -8.4,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 4,
+            "de_n": 40,
+            "freq_pct": 10.0,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 7,
+            "de_n": 40,
+            "freq_pct": 17.5,
+            "lift_pp": 7.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 3,
+            "de_n": 22,
+            "freq_pct": 13.6,
+            "lift_pp": -33.9,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 7,
+            "de_n": 40,
+            "freq_pct": 17.5,
+            "lift_pp": -30.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 19,
+            "de_n": 40,
+            "freq_pct": 47.5,
+            "lift_pp": 30.0,
+            "acima_da_margem": false,
+            "tema": "Atmosfera e tensão sem trilha sonora",
+            "exemplo_parafraseado": "Este grupo elogia a ausência de trilha sonora e o uso do silêncio para criar uma atmosfera intimidadora e tensa. As reviews mencionam que essa escolha torna o filme mais angustiante e prende a atenção do espectador.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 14,
+            "de_n": 22,
+            "freq_pct": 63.6,
+            "lift_pp": 11.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 21,
+            "de_n": 40,
+            "freq_pct": 52.5,
+            "lift_pp": -11.1,
+            "acima_da_margem": false,
+            "tema": "Falta de envolvimento emocional",
+            "exemplo_parafraseado": "Este grupo relata não ter se conectado com os personagens ou se importado com o que acontecia, sentindo o filme como frio ou distante.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 20,
+            "de_n": 40,
+            "freq_pct": 50.0,
+            "lift_pp": -13.6,
+            "acima_da_margem": false,
+            "tema": "Violência brutal e realista",
+            "exemplo_parafraseado": "As reviews positivas destacam a violência crua e chocante, bem coreografada e integrada à narrativa. A brutalidade é vista como um elemento que reforça o desconforto e a seriedade da história.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": null,
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 8,
+            "de_n": 22,
+            "freq_pct": 36.4,
+            "lift_pp": 3.9,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 13,
+            "de_n": 40,
+            "freq_pct": 32.5,
+            "lift_pp": -3.9,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 10,
+            "de_n": 40,
+            "freq_pct": 25.0,
+            "lift_pp": -11.4,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 13,
+            "de_n": 22,
+            "freq_pct": 59.1,
+            "lift_pp": 4.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 22,
+            "de_n": 40,
+            "freq_pct": 55.0,
+            "lift_pp": -4.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 11,
+            "de_n": 40,
+            "freq_pct": 27.5,
+            "lift_pp": -31.6,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": "frequencia",
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 3,
+            "de_n": 22,
+            "freq_pct": 13.6,
+            "lift_pp": 6.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 2,
+            "de_n": 40,
+            "freq_pct": 5.0,
+            "lift_pp": -8.6,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 3,
+            "de_n": 40,
+            "freq_pct": 7.5,
+            "lift_pp": -6.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      }
+    ],
+    "contraste": "tematico",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "execucoes/lotes/8-9-2026-12-06/no-country-for-old-men/classificacao/consenso_verificado.jsonl",
+      "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  },
+  "proveniencia_llm": {
+    "sintese": {
+      "provider": "featherless",
+      "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "rotulagem": {
+      "provider": "featherless",
+      "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "classificacao": {
+      "fonte": "execucoes/lotes/8-9-2026-12-06/no-country-for-old-men/classificacao/consenso_verificado.jsonl",
+      "sha256": "9ea29466aa68875e513d3f07331a6c93244c3e3e332dad5568b16b1bc147fc46"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "procura uma performance de vilão aterrorizante e memorável",
+        "tema_origem": "POS-A",
+        "bucket_origem": "positivas",
+        "tema_texto": "Atuação de Javier Bardem como Anton Chigurh",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "aprecia o silêncio e a ausência de trilha como recurso de tensão",
+        "tema_origem": "POS-B",
+        "bucket_origem": "positivas",
+        "tema_texto": "Atmosfera e tensão sem trilha sonora",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "valoriza fotografia marcante e encenação precisa de suspense",
+        "tema_origem": "POS-C",
+        "bucket_origem": "positivas",
+        "tema_texto": "Fotografia e direção",
+        "rotulo_forca": "alguns"
+      },
+      {
+        "texto": "busca uma experiência meditativa e aceita cenas longas e silenciosas",
+        "tema_origem": "POS-E",
+        "bucket_origem": "positivas",
+        "tema_texto": "Ritmo lento e contemplativo",
+        "rotulo_forca": "alguns"
+      },
+      {
+        "texto": "tolera violência crua quando integrada e bem coreografada",
+        "tema_origem": "POS-F",
+        "bucket_origem": "positivas",
+        "tema_texto": "Violência brutal e realista",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "se frustra com um vilão que mata sem propósito ou profundidade",
+        "tema_origem": "NEG-D",
+        "bucket_origem": "negativas",
+        "tema_texto": "Vilão unidimensional ou sem motivação",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 90,
+        "peso_texto": "~90% das notas",
+        "nota_de_amostra": null
+      },
+      "talvez_evite": {
+        "peso_pct": 2,
+        "peso_texto": "~2% das notas",
+        "nota_de_amostra": "amostra pequena"
+      }
+    },
+    "peso_meio": null,
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C",
+        "POS-E",
+        "POS-F"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C",
+        "NEG-D"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-C"
+      ]
+    },
+    "descartadas": [
+      {
+        "texto": "se incomoda com diálogos longos e uma sensação de arrasto",
+        "tema_origem": "NEG-A",
+        "lado": "talvez_evite",
+        "flags": [
+          "exemplo_verbatim"
+        ]
+      },
+      {
+        "texto": "se impacienta com narrativa de saltos temporais e personagens pouco desenvolvidos",
+        "tema_origem": "NEG-C",
+        "lado": "talvez_evite",
+        "flags": [
+          "exemplo_verbatim"
+        ]
+      }
+    ],
+    "sem_condicao_publicavel": [
+      {
+        "tema_origem": "NEG-B",
+        "lado": "talvez_evite",
+        "regra": "R6/R12",
+        "motivo": "Só com desfecho ou abandono antes do fim; sem formulação com lastro que evite spoiler.",
+        "origem": "modelo"
+      }
+    ],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": {
+      "n_reprovadas": 2,
+      "n_aplicadas": 0,
+      "n_saltadas_pelo_modelo": 0,
+      "n_descartadas": 2,
+      "n_recusadas_pelo_modelo": 0
+    },
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 4,
+    "indice_escolhido": 0,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 8,
+        "n_flags": 2,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 1,
+        "n_temas_resolvidos": 9
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 8,
+        "n_flags": 3,
+        "flags": [
+          "comprimento",
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 1,
+        "n_temas_resolvidos": 9
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 8,
+        "n_flags": 3,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 1,
+        "n_temas_resolvidos": 9
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 17500,
+      "completion_tokens": 1216,
+      "cache_hit_tokens": 15361,
+      "cache_miss_tokens": 2139
+    },
+    "latencia_s": 7.63,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

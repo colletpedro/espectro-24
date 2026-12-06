@@ -1,0 +1,1839 @@
+{
+  "slug": "finding-nemo",
+  "data_coleta": "2026-12-03T12:29:19",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 2707822,
+  "reviews_url": "https://letterboxd.com/film/finding-nemo/reviews/",
+  "ficha": {
+    "titulo": "Procurando Nemo",
+    "sinopse_oficial": "Nemo, um jovem peixe-palhaço aventureiro, é inesperadamente levado de sua casa na Grande Barreira de Corais para o aquário do consultório de um dentista. Cabe ao seu preocupado pai Marlin e à simpática mas esquecida peixe Dory trazer Nemo para casa - encontrando tubarões vegetarianos, tartarugas surfistas, medusas hipnóticas, gaivotas esfomeadas e muito mais pelo caminho.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Animação",
+      "Família",
+      "Aventura"
+    ],
+    "duracao_min": 100,
+    "diretor": "Andrew Stanton",
+    "diretor_transliterado": false,
+    "ano": 2003,
+    "data_estreia": "2003-05-30",
+    "fonte": "tmdb",
+    "tmdb_id": 12,
+    "tmdb_fetched_at": "2026-12-06T18:26:24+00:00",
+    "poster_path": "/djbivExXSZb0sTO8uYaaQC5vMRM.jpg",
+    "poster_largura": 1000,
+    "poster_altura": 1500,
+    "backdrop_paths": [
+      "/eCynaAOgYYiw5yN5lBwz3IxqvaW.jpg",
+      "/pDMndR1yj7WHZmLTwzLxMu16xxD.jpg",
+      "/h3uqFk7sZRJvLZDdLiFB9qwbL07.jpg",
+      "/dFYguAfeVt19qAbzJ5mArn7DEJw.jpg",
+      "/bvpI11RJbE6lHSWCrhvNC1S1MtO.jpg",
+      "/rSGmnKoHuxyjbYY0zIML7NVRy8o.jpg",
+      "/dA9uKIrqQ5Qjamm9Z0ljE2bDJ9K.jpg",
+      "/jpnwNUmph2nFzLYXhD91Xe8DYhd.jpg",
+      "/yHYl1lYhm4B1QFnLjHy6RnoryOP.jpg",
+      "/hp9xwBjFOEndoM2QBfr3kmeQuS4.jpg"
+    ],
+    "backdrop_path": "/eCynaAOgYYiw5yN5lBwz3IxqvaW.jpg",
+    "backdrop_largura": 1920,
+    "backdrop_altura": 1080,
+    "poster_sem_texto_path": "/1Ib0NO5ys46MXnnqvKSmLJjL4SU.jpg",
+    "poster_sem_texto_largura": 2000,
+    "poster_sem_texto_altura": 3000,
+    "galeria_stills": [
+      {
+        "still_path": "/eCynaAOgYYiw5yN5lBwz3IxqvaW.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/pDMndR1yj7WHZmLTwzLxMu16xxD.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/dFYguAfeVt19qAbzJ5mArn7DEJw.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/dA9uKIrqQ5Qjamm9Z0ljE2bDJ9K.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/hJngpMbprCsTyJkwmOJMefH2E1r.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/nRgg9xfhcIoHxPAqH09vSnRwnXW.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/6AASwDhTzI0V0JWZS8hVu6b9086.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/21PRjBo7ma7m4EtCkolEVve6wHT.jpg",
+        "still_largura": 1280,
+        "still_altura": 720
+      },
+      {
+        "still_path": "/AgoOcm54NYUpHq3QgwLzAOByj8m.jpg",
+        "still_largura": 1800,
+        "still_altura": 1011
+      },
+      {
+        "still_path": "/5m44U8Sogk1XcYgHnmoPsWFYDz6.jpg",
+        "still_largura": 1280,
+        "still_altura": 720
+      },
+      {
+        "still_path": "/adRz9esIbHO2lQPCGsFlZKNosPx.jpg",
+        "still_largura": 1280,
+        "still_altura": 720
+      },
+      {
+        "still_path": "/mLDtrEwDWzw2BUwmScWS6iEkEc7.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      }
+    ],
+    "ano_fonte": null,
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "finding-nemo",
+      "titulo_letterboxd": "Finding Nemo",
+      "ano_letterboxd": 2003,
+      "tmdb_id_letterboxd": 12,
+      "tmdb_id_escolhido": 12,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "original_title",
+      "titulo_tmdb_correspondente": "Finding Nemo",
+      "ano_tmdb": 2003,
+      "ano_divergente": false
+    },
+    "paises": [
+      "US"
+    ],
+    "logo": null,
+    "titulo_difere_do_logo": false
+  },
+  "distribuicao": {
+    "n_notas_total": 2707822,
+    "por_nivel": {
+      "0.5": 2844,
+      "1.0": 9464,
+      "1.5": 6586,
+      "2.0": 50451,
+      "2.5": 54621,
+      "3.0": 357726,
+      "3.5": 361511,
+      "4.0": 940529,
+      "4.5": 289345,
+      "5.0": 634745
+    },
+    "por_bucket": {
+      "negativas": 3,
+      "medianas": 15,
+      "positivas": 82
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "finding-nemo",
+    "coletado_em": "2026-12-03T12:29:19",
+    "versao_coletor": "importacao_manual",
+    "ordenacao_usada": "importacao_manual",
+    "histograma_bruto": {
+      "0.5": 2844,
+      "1.0": 9464,
+      "1.5": 6586,
+      "2.0": 50451,
+      "2.5": 54621,
+      "3.0": 357726,
+      "3.5": 361511,
+      "4.0": 940529,
+      "4.5": 289345,
+      "5.0": 634745
+    },
+    "total_notas": 2707822,
+    "contagem_bruta_por_nivel": {
+      "0.5": 36,
+      "1.0": 36,
+      "1.5": 36,
+      "2.0": 36,
+      "2.5": 108,
+      "3.0": 108,
+      "3.5": 36,
+      "4.0": 36,
+      "4.5": 36,
+      "5.0": 36
+    },
+    "ano_lancamento": 2003,
+    "ano_fonte": "importacao_manual",
+    "identidade_letterboxd": {
+      "slug": "finding-nemo",
+      "titulo": "Finding Nemo",
+      "ano": 2003,
+      "tmdb_id_letterboxd": 12,
+      "fonte": "importacao_manual"
+    },
+    "importacao_manual": {
+      "origem": "importacao_manual",
+      "importado_em": "2026-12-06T18:29:26+00:00",
+      "arquivos": {
+        "meta": {
+          "nome": "finding-nemo.json",
+          "sha256": "bf8c61211fe09c3cee62bad841adef55119fae3a67f350ea4212392f989e6db9"
+        },
+        "reviews": {
+          "nome": "finding-nemo.jsonl",
+          "sha256": "616f167953509098f0845b1263ae5626dc32c9fc6fb68a4c2b218d7b97214a6f"
+        }
+      },
+      "n_linhas_arquivo": 504,
+      "n_linhas_descartadas": 0,
+      "linhas_descartadas": [],
+      "n_duplicadas_no_arquivo": 0,
+      "n_ja_existentes_por_id": 0,
+      "n_ja_existentes_por_url": 0,
+      "n_novas": 504,
+      "review_id": "derivado da url (o exportador trouxe outro id)",
+      "review_ids_exportados": {
+        "/ranamakine/film/finding-nemo/": 1605384379,
+        "/pinklexi/film/finding-nemo/1/": 1552058726,
+        "/bibidodoi/film/finding-nemo/": 1571867851,
+        "/ikshor/film/finding-nemo/": 1568205596,
+        "/dornelassktx/film/finding-nemo/": 1567445476,
+        "/theaterbacon/film/finding-nemo/": 1562297386,
+        "/rhysthebesast/film/finding-nemo/": 1547520129,
+        "/anthonyg1003/film/finding-nemo/": 1542356373,
+        "/nissiro/film/finding-nemo/": 1539987033,
+        "/kiriet/film/finding-nemo/": 1537579487,
+        "/hhhomesickalien/film/finding-nemo/": 1535652328,
+        "/movieboner0/film/finding-nemo/": 1528379887,
+        "/nkgz/film/finding-nemo/": 1522388878,
+        "/fatihz1/film/finding-nemo/": 1520282310,
+        "/berniesandersss/film/finding-nemo/": 1514560039,
+        "/yepocx/film/finding-nemo/": 1461703810,
+        "/ryoba_chan/film/finding-nemo/": 1456782183,
+        "/arthurlini/film/finding-nemo/": 1456418527,
+        "/naibrits/film/finding-nemo/": 1452201597,
+        "/kar_tanemm/film/finding-nemo/": 1452198237,
+        "/lupii__/film/finding-nemo/": 1450608439,
+        "/anabiat/film/finding-nemo/": 1449049397,
+        "/graceelightning/film/finding-nemo/": 1448163626,
+        "/tradgoth/film/finding-nemo/": 1447535073,
+        "/luckytwentyfour/film/finding-nemo/": 1447391725,
+        "/michaelglad/film/finding-nemo/": 1446899852,
+        "/il_dilettante/film/finding-nemo/": 1441643170,
+        "/maryamlyn/film/finding-nemo/": 1438590061,
+        "/fkamg/film/finding-nemo/": 1419704855,
+        "/ymqc/film/finding-nemo/": 1419543917,
+        "/gonzoscrub/film/finding-nemo/": 1411762303,
+        "/evelynfilmed/film/finding-nemo/": 1408573256,
+        "/coolkoala8/film/finding-nemo/": 1399058167,
+        "/d4yv11/film/finding-nemo/": 1388601930,
+        "/kong773/film/finding-nemo/": 1388514093,
+        "/lino_lfg/film/finding-nemo/": 1377012304,
+        "/aractis/film/finding-nemo/": 1613178489,
+        "/haryad07/film/finding-nemo/": 1612967767,
+        "/airworthymeteor/film/finding-nemo/": 1612192865,
+        "/lulxox/film/finding-nemo/": 1611500487,
+        "/furkanfk122/film/finding-nemo/": 1608772158,
+        "/mistertiplex/film/finding-nemo/": 1595390939,
+        "/godspeedv/film/finding-nemo/": 1592724011,
+        "/mickey_r007/film/finding-nemo/": 1590492865,
+        "/dimetrodon8/film/finding-nemo/": 1582122218,
+        "/hopes_dreams/film/finding-nemo/1/": 1567396513,
+        "/beastfirefox/film/finding-nemo/": 1566870475,
+        "/oddestmans/film/finding-nemo/": 1564712977,
+        "/blackice107/film/finding-nemo/": 1555703084,
+        "/viviiocean/film/finding-nemo/": 1545562754,
+        "/majo2011/film/finding-nemo/1/": 1532698781,
+        "/nazarakusok/film/finding-nemo/": 1527324909,
+        "/addymose/film/finding-nemo/": 875918951,
+        "/isa_ayalla/film/finding-nemo/": 1526347770,
+        "/hyrox_/film/finding-nemo/": 1525195218,
+        "/kak_3/film/finding-nemo/": 1521214207,
+        "/yasmincoutinho_/film/finding-nemo/": 1516330243,
+        "/tesfesses/film/finding-nemo/": 1505084216,
+        "/zngy_alqabo/film/finding-nemo/": 1501223299,
+        "/calisuki/film/finding-nemo/1/": 1498304097,
+        "/sandyluhus/film/finding-nemo/": 1494091169,
+        "/petrikceyn/film/finding-nemo/": 1490857699,
+        "/ievk/film/finding-nemo/": 1484798768,
+        "/yqvuzzz/film/finding-nemo/": 1478715347,
+        "/ianmedina092/film/finding-nemo/": 1476130242,
+        "/vibstar1536/film/finding-nemo/": 1471778149,
+        "/lis9t/film/finding-nemo/": 1470299140,
+        "/liomacedonico/film/finding-nemo/": 1464044866,
+        "/likeabulbul/film/finding-nemo/": 1462046277,
+        "/samilapeuf/film/finding-nemo/": 1460545246,
+        "/jakethedogg/film/finding-nemo/": 1443308538,
+        "/notnrake/film/finding-nemo/": 1439391854,
+        "/igotimebutnot4u/film/finding-nemo/": 1611393589,
+        "/kliitz/film/finding-nemo/": 1607861505,
+        "/dur21/film/finding-nemo/": 1607789819,
+        "/_sakurac/film/finding-nemo/": 1606065577,
+        "/thamesmcd/film/finding-nemo/": 1605099806,
+        "/zeyenpisko/film/finding-nemo/": 1598120376,
+        "/nievesazverin/film/finding-nemo/": 1596073209,
+        "/aprilsnow1/film/finding-nemo/": 1594778221,
+        "/stonedolgin/film/finding-nemo/": 1581491719,
+        "/patty5000/film/finding-nemo/": 1577859944,
+        "/mcblingbb/film/finding-nemo/": 1577318708,
+        "/alicecosta_/film/finding-nemo/": 1576749872,
+        "/koto_uwu/film/finding-nemo/": 1574494429,
+        "/islacat/film/finding-nemo/": 1573262097,
+        "/jucavalcantii/film/finding-nemo/": 1572707881,
+        "/igor_mitii/film/finding-nemo/": 1571962492,
+        "/alexrubin/film/finding-nemo/": 1565589605,
+        "/mmelocyzy/film/finding-nemo/": 1558956718,
+        "/mxriiy/film/finding-nemo/": 1553804253,
+        "/campstop/film/finding-nemo/": 1548861498,
+        "/gingivitis88/film/finding-nemo/": 1548597340,
+        "/dreamyggyu/film/finding-nemo/": 1548370547,
+        "/nemocrozon/film/finding-nemo/": 1543668747,
+        "/montserraptor/film/finding-nemo/": 1543358500,
+        "/dottie1/film/finding-nemo/": 1538219963,
+        "/clarasinventory/film/finding-nemo/": 1529179105,
+        "/athenakaraiskou/film/finding-nemo/": 1527818774,
+        "/angeelblanco/film/finding-nemo/": 1523917068,
+        "/critico_master/film/finding-nemo/": 1523590309,
+        "/dennismax/film/finding-nemo/": 1521424855,
+        "/rasta_rat/film/finding-nemo/": 1521022322,
+        "/schmucy/film/finding-nemo/": 1513965269,
+        "/jo4arcd/film/finding-nemo/": 1508269570,
+        "/skelliemellie/film/finding-nemo/": 1507263472,
+        "/yokooo_/film/finding-nemo/": 1507205536,
+        "/valulittta/film/finding-nemo/": 1505719931,
+        "/briiseisu/film/finding-nemo/": 1611557495,
+        "/aboubakar38/film/finding-nemo/": 1611168621,
+        "/llzzna/film/finding-nemo/": 1609802230,
+        "/comradechrome/film/finding-nemo/": 1609613987,
+        "/riullirubi/film/finding-nemo/": 1608520015,
+        "/achiyu_/film/finding-nemo/": 1608223579,
+        "/moviewatcherail/film/finding-nemo/": 1602206595,
+        "/starsovermee/film/finding-nemo/": 1600236244,
+        "/louis1989stinky/film/finding-nemo/": 1599885309,
+        "/berryhibiskus/film/finding-nemo/": 1598283773,
+        "/pottersueda/film/finding-nemo/": 1596826569,
+        "/taty_only/film/finding-nemo/": 1596465971,
+        "/fraser120/film/finding-nemo/": 1595853545,
+        "/cans4inthehouse/film/finding-nemo/": 1593711686,
+        "/ultravqlence/film/finding-nemo/": 1592931889,
+        "/wh0is_luno/film/finding-nemo/": 1592090169,
+        "/lena2000/film/finding-nemo/": 1589770021,
+        "/soulfoodtruck/film/finding-nemo/": 1589024994,
+        "/vinnylach/film/finding-nemo/": 1586941715,
+        "/rinnie7/film/finding-nemo/": 1584925315,
+        "/radep/film/finding-nemo/": 1584897881,
+        "/tonairy/film/finding-nemo/": 1584024673,
+        "/lxxszn/film/finding-nemo/1/": 1582786824,
+        "/aleeee161/film/finding-nemo/": 1580778031,
+        "/moramo0r/film/finding-nemo/": 1580494288,
+        "/lamporsmthn/film/finding-nemo/": 1577157656,
+        "/gnomishclover/film/finding-nemo/": 1577097550,
+        "/llukka/film/finding-nemo/": 1576275093,
+        "/adriqrl/film/finding-nemo/": 1575766339,
+        "/aalkz/film/finding-nemo/": 1574542790,
+        "/lightknight92/film/finding-nemo/": 1574439204,
+        "/alonso74/film/finding-nemo/3/": 1574409208,
+        "/kimparkyoong/film/finding-nemo/": 1574036778,
+        "/3millyy/film/finding-nemo/": 1572928265,
+        "/lucascholfe/film/finding-nemo/": 1572144342,
+        "/rrxsy/film/finding-nemo/": 1571880947,
+        "/scp1762/film/finding-nemo/": 1570652902,
+        "/soxendanso/film/finding-nemo/": 1569572562,
+        "/stewiespielberg/film/finding-nemo/": 1569080882,
+        "/kennyvogan/film/finding-nemo/": 1568757072,
+        "/maxxammaxxam/film/finding-nemo/": 1566774804,
+        "/stubarao/film/finding-nemo/": 1565352709,
+        "/xaltar/film/finding-nemo/": 1559351144,
+        "/gevasz/film/finding-nemo/": 1558772205,
+        "/bolibrzuszek/film/finding-nemo/": 1558487639,
+        "/doughmaster/film/finding-nemo/": 1555794741,
+        "/al3ta_/film/finding-nemo/": 1555650939,
+        "/basicbih1/film/finding-nemo/": 1554405701,
+        "/koralikesmovies/film/finding-nemo/": 1550220805,
+        "/tomtonella/film/finding-nemo/": 1550160910,
+        "/neelannn/film/finding-nemo/": 1549465954,
+        "/pearl_44/film/finding-nemo/": 1548070103,
+        "/averageab/film/finding-nemo/": 1543298677,
+        "/letsgaara/film/finding-nemo/": 1543113112,
+        "/cnmhos/film/finding-nemo/": 1542714187,
+        "/s_xy/film/finding-nemo/": 1540587590,
+        "/lizmutton/film/finding-nemo/": 1540383442,
+        "/xaver3012/film/finding-nemo/": 1540038146,
+        "/moonginm/film/finding-nemo/": 1539187514,
+        "/urti246/film/finding-nemo/": 1537022834,
+        "/colbynewt3/film/finding-nemo/": 1536135180,
+        "/elenebena/film/finding-nemo/": 1534897319,
+        "/euhgege/film/finding-nemo/": 1532792292,
+        "/hab33n/film/finding-nemo/": 1530948234,
+        "/b_eelyna/film/finding-nemo/": 1529333767,
+        "/patty_f4tty/film/finding-nemo/": 1526016586,
+        "/xomarsbar/film/finding-nemo/": 1522385834,
+        "/death077/film/finding-nemo/": 1521781152,
+        "/leane_8539/film/finding-nemo/": 1521506082,
+        "/fahejasscsiga/film/finding-nemo/": 1519122056,
+        "/batipelis/film/finding-nemo/1/": 1518934500,
+        "/reegisd/film/finding-nemo/": 1518291222,
+        "/pilarzinha/film/finding-nemo/": 1518116954,
+        "/oskvlt/film/finding-nemo/": 1517777957,
+        "/narges_1/film/finding-nemo/": 1517678092,
+        "/alixm7/film/finding-nemo/": 1517363001,
+        "/taymicah/film/finding-nemo/": 1517298680,
+        "/dinaosaro/film/finding-nemo/": 1516419400,
+        "/sid_hyuweng/film/finding-nemo/": 1514615734,
+        "/mathiasmarten/film/finding-nemo/": 1514475919,
+        "/purewaw/film/finding-nemo/": 1513163863,
+        "/mrcineflick/film/finding-nemo/": 1510776258,
+        "/krisneltanoy/film/finding-nemo/": 1510300624,
+        "/freddie3/film/finding-nemo/": 1509357075,
+        "/akarihope/film/finding-nemo/": 1507948175,
+        "/andy131033/film/finding-nemo/": 1506453163,
+        "/anna120v/film/finding-nemo/": 1505250615,
+        "/vmmcoelho/film/finding-nemo/": 1504832053,
+        "/borisbalkan/film/finding-nemo/": 1503760774,
+        "/joplay8/film/finding-nemo/": 1501572062,
+        "/oliviaberg23/film/finding-nemo/": 1500143255,
+        "/gatoespecial/film/finding-nemo/": 1499742730,
+        "/notaweeaboo/film/finding-nemo/": 1499011755,
+        "/amazingcroc76/film/finding-nemo/": 1497566629,
+        "/aravind11052002/film/finding-nemo/": 1495813517,
+        "/rilim/film/finding-nemo/": 1492648339,
+        "/natathehov/film/finding-nemo/": 1492368986,
+        "/astoriaxt/film/finding-nemo/": 1492160344,
+        "/ladybugsrcool/film/finding-nemo/": 1491306607,
+        "/framedbri/film/finding-nemo/": 1491050668,
+        "/leonfeldman/film/finding-nemo/": 1489950319,
+        "/dudafleuri/film/finding-nemo/": 1488743562,
+        "/venusbeloved/film/finding-nemo/": 1488521989,
+        "/mangofandango98/film/finding-nemo/": 1487037803,
+        "/golfguy27/film/finding-nemo/": 1486709222,
+        "/vayamalito/film/finding-nemo/": 1486608932,
+        "/jjustsrena/film/finding-nemo/": 1484788014,
+        "/beatriiizlu4/film/finding-nemo/": 1483169164,
+        "/mmaaannnuuu/film/finding-nemo/": 1611581908,
+        "/bethanyeleanorx/film/finding-nemo/": 1611374720,
+        "/wayway1/film/finding-nemo/": 1610679572,
+        "/kadip/film/finding-nemo/": 1253757690,
+        "/emmmmmmmmaaa/film/finding-nemo/": 1607343937,
+        "/amandin0saure/film/finding-nemo/": 1607137972,
+        "/nina261/film/finding-nemo/": 1605765404,
+        "/amirahhutch05/film/finding-nemo/": 1603988439,
+        "/sossolcp/film/finding-nemo/": 1602934932,
+        "/karu_kastis/film/finding-nemo/": 1602530517,
+        "/flammablerat/film/finding-nemo/": 1601520090,
+        "/lukecardeaux/film/finding-nemo/": 1598894347,
+        "/samboy6/film/finding-nemo/": 1598634767,
+        "/mervetnc/film/finding-nemo/": 1598520760,
+        "/angelsafk/film/finding-nemo/": 1597535455,
+        "/romyfncp/film/finding-nemo/": 1596960383,
+        "/itsnonijas/film/finding-nemo/": 1596373976,
+        "/levan7er/film/finding-nemo/": 1595944618,
+        "/sundaecmglitter/film/finding-nemo/": 1594651971,
+        "/asya_pptx/film/finding-nemo/": 1592099217,
+        "/teague192/film/finding-nemo/": 1590806023,
+        "/ochinha/film/finding-nemo/": 1588514562,
+        "/mawirts/film/finding-nemo/": 1587253429,
+        "/emma_ammz/film/finding-nemo/": 1584802102,
+        "/lordedox/film/finding-nemo/": 1584760915,
+        "/mayyras24/film/finding-nemo/": 1582610024,
+        "/laurasinaura/film/finding-nemo/": 1582537638,
+        "/betty__notbea/film/finding-nemo/": 1580838317,
+        "/icouldbematilda/film/finding-nemo/": 1579658696,
+        "/melipanda_/film/finding-nemo/": 1578692251,
+        "/secretlyanika/film/finding-nemo/": 1578120744,
+        "/aiif/film/finding-nemo/": 1577672978,
+        "/finnsisjon/film/finding-nemo/1/": 1577398668,
+        "/duinemerwen/film/finding-nemo/": 1577086217,
+        "/esterpihl1234/film/finding-nemo/": 1576292665,
+        "/rosinalalala/film/finding-nemo/": 1572442292,
+        "/samanali7/film/finding-nemo/": 1613644437,
+        "/frankocians/film/finding-nemo/": 1613159947,
+        "/vkk04/film/finding-nemo/": 1613125844,
+        "/coltonfiki/film/finding-nemo/": 1613069889,
+        "/thiazka/film/finding-nemo/": 1612945052,
+        "/liamwilliams700/film/finding-nemo/": 1612748729,
+        "/soysocks/film/finding-nemo/": 1612532060,
+        "/moviecarolina/film/finding-nemo/": 1612475169,
+        "/julviej/film/finding-nemo/": 1612376027,
+        "/gfc237/film/finding-nemo/": 1612284703,
+        "/movielover911_/film/finding-nemo/": 1612282931,
+        "/immrprince/film/finding-nemo/": 1612168723,
+        "/g1lantern/film/finding-nemo/": 1611981358,
+        "/aharris33/film/finding-nemo/": 1611780955,
+        "/fiona1009/film/finding-nemo/": 1611627241,
+        "/lauuu_03/film/finding-nemo/": 1611599354,
+        "/haveyametligma/film/finding-nemo/": 1611480552,
+        "/rango_74/film/finding-nemo/": 1611341275,
+        "/90sh6rror/film/finding-nemo/": 1611132975,
+        "/xavier_loades/film/finding-nemo/": 1610928501,
+        "/gunpla/film/finding-nemo/": 1610902061,
+        "/scrade/film/finding-nemo/": 1610809769,
+        "/goodph770/film/finding-nemo/": 1609836420,
+        "/dumpoo/film/finding-nemo/": 1609548689,
+        "/jaywaik/film/finding-nemo/": 1609519158,
+        "/thecaptain09/film/finding-nemo/1/": 1609384184,
+        "/kkzart/film/finding-nemo/": 1609144781,
+        "/sahilchinoy/film/finding-nemo/": 1607795301,
+        "/mf_star_girl/film/finding-nemo/": 1608775816,
+        "/shenz109/film/finding-nemo/": 1608318701,
+        "/jeremgs/film/finding-nemo/": 1608064623,
+        "/shaiiiii_/film/finding-nemo/": 1607569924,
+        "/ignis22/film/finding-nemo/": 1606806059,
+        "/carolinereview/film/finding-nemo/": 1606546123,
+        "/1scarzzz/film/finding-nemo/": 1605699955,
+        "/vellfarre/film/finding-nemo/": 1605601552,
+        "/jaydenmathewss/film/finding-nemo/": 1613549337,
+        "/thxtjinxmain/film/finding-nemo/": 1613544490,
+        "/crossaffliction/film/finding-nemo/": 1613424545,
+        "/imwonderwoman/film/finding-nemo/": 1613045952,
+        "/mirandaconsut/film/finding-nemo/": 1612778973,
+        "/ohmrpickle121/film/finding-nemo/": 1612753846,
+        "/bunbun1111/film/finding-nemo/": 1612321499,
+        "/hoihnuuu/film/finding-nemo/": 1611972336,
+        "/just1n_a8/film/finding-nemo/": 1611589074,
+        "/ar_living_guy/film/finding-nemo/": 1611400441,
+        "/aevnee/film/finding-nemo/": 1611343858,
+        "/18c4s/film/finding-nemo/": 1611290688,
+        "/babylon_fan_acc/film/finding-nemo/": 1609870318,
+        "/woodzvnea/film/finding-nemo/": 1611082376,
+        "/beatrixxx1/film/finding-nemo/": 1610629060,
+        "/lieslisasadhoe/film/finding-nemo/": 1610377913,
+        "/stinkyfilmlover/film/finding-nemo/": 1610315299,
+        "/hyrelia_/film/finding-nemo/": 1610067427,
+        "/deimanteslep/film/finding-nemo/": 1610002151,
+        "/50singingsnails/film/finding-nemo/": 1609865633,
+        "/bhaskar_teja/film/finding-nemo/": 1609510747,
+        "/yhejcjwjx333/film/finding-nemo/": 1609239779,
+        "/alth0ugh/film/finding-nemo/": 1609069137,
+        "/pampers09/film/finding-nemo/": 1608882139,
+        "/tessadekker/film/finding-nemo/": 1608763175,
+        "/blazefilms_1188/film/finding-nemo/": 1607370129,
+        "/marsimus/film/finding-nemo/": 1607065704,
+        "/jreeyana/film/finding-nemo/": 1606232400,
+        "/brinkogotball67/film/finding-nemo/": 1606065309,
+        "/benthedude/film/finding-nemo/": 1605412121,
+        "/diddy_shovel/film/finding-nemo/": 1605353835,
+        "/glxssfrog/film/finding-nemo/": 1605217633,
+        "/enes_mehmetoglu/film/finding-nemo/": 1605088678,
+        "/gustavocosta_/film/finding-nemo/": 1605042507,
+        "/fungoolbungool/film/finding-nemo/": 1605017842,
+        "/bellazcoquette/film/finding-nemo/1/": 1604972544,
+        "/jjasss3/film/finding-nemo/": 1604902583,
+        "/stevepennock/film/finding-nemo/": 1505004549,
+        "/ryukvian/film/finding-nemo/": 1604747115,
+        "/samstratton22/film/finding-nemo/": 1604427038,
+        "/nikkitan916/film/finding-nemo/": 1604411836,
+        "/stardollxz/film/finding-nemo/": 1604309199,
+        "/jodio_xo/film/finding-nemo/": 1604078316,
+        "/hassanhightower/film/finding-nemo/": 1603887521,
+        "/le_wolff/film/finding-nemo/": 1603560029,
+        "/igotchewinggum/film/finding-nemo/": 1603504406,
+        "/pieto_tarantino/film/finding-nemo/": 1603002422,
+        "/noahoreo/film/finding-nemo/": 1602705462,
+        "/natouwp/film/finding-nemo/": 1602478040,
+        "/reeeeeeeebs/film/finding-nemo/": 1602388255,
+        "/deviradharma_/film/finding-nemo/": 1602205413,
+        "/shariffnabhil/film/finding-nemo/": 1602040256,
+        "/aixacorbacho/film/finding-nemo/": 1601833100,
+        "/bellazarenta/film/finding-nemo/": 1601830424,
+        "/yasmeloo/film/finding-nemo/": 1601737704,
+        "/fridaaalop/film/finding-nemo/": 1601695211,
+        "/me_mustache/film/finding-nemo/": 1601653218,
+        "/kingspy007/film/finding-nemo/": 1601477243,
+        "/tales2040/film/finding-nemo/": 1601405029,
+        "/nicocc0/film/finding-nemo/": 1600945077,
+        "/jackl6392/film/finding-nemo/1/": 1600614662,
+        "/liviy789/film/finding-nemo/": 1600610499,
+        "/raimephraim/film/finding-nemo/": 1600441153,
+        "/airlieemc/film/finding-nemo/": 1600419903,
+        "/yagrennn/film/finding-nemo/": 1600224930,
+        "/matz_wil_friet/film/finding-nemo/": 1600103478,
+        "/atticusgh/film/finding-nemo/": 1599852052,
+        "/jqrcv/film/finding-nemo/": 1599507247,
+        "/djvarma/film/finding-nemo/": 1599473338,
+        "/maf2007/film/finding-nemo/": 1599164707,
+        "/fyymauh/film/finding-nemo/": 1599149207,
+        "/zdrive/film/finding-nemo/": 1598918482,
+        "/dantemercado/film/finding-nemo/": 1598836843,
+        "/akxxm/film/finding-nemo/": 1598536251,
+        "/andyag/film/finding-nemo/": 1598352423,
+        "/vanilafanwed/film/finding-nemo/": 1598180545,
+        "/rebenga94/film/finding-nemo/": 1598091268,
+        "/senatsci/film/finding-nemo/": 1597703096,
+        "/kanyeeatsbeans/film/finding-nemo/": 1597627102,
+        "/wine_popcorn/film/finding-nemo/": 1597511989,
+        "/weskerling/film/finding-nemo/": 1597244727,
+        "/nat_the_cat20/film/finding-nemo/": 1597057458,
+        "/ktlynn01/film/finding-nemo/1/": 1596874248,
+        "/toxicdorito/film/finding-nemo/": 1595639991,
+        "/dylanswifee/film/finding-nemo/": 1595250712,
+        "/bananabuaya/film/finding-nemo/": 1594068044,
+        "/sv4mp/film/finding-nemo/": 1593843569,
+        "/lilithslasheve/film/finding-nemo/": 1593807269,
+        "/maybornsept/film/finding-nemo/": 1593804714,
+        "/zaidsaiyed_/film/finding-nemo/": 1593650169,
+        "/fredweasleystoe/film/finding-nemo/": 1593433910,
+        "/scottcheggvi/film/finding-nemo/": 1593343390,
+        "/dried__blossoms/film/finding-nemo/": 1592948736,
+        "/oi1ver/film/finding-nemo/": 1592098392,
+        "/trishahay/film/finding-nemo/": 1592022179,
+        "/guidothebomber/film/finding-nemo/": 1592012238,
+        "/chr1s_rom3r0/film/finding-nemo/": 1591204241,
+        "/javikii/film/finding-nemo/": 1591118485,
+        "/bigfannywoo/film/finding-nemo/": 1591028777,
+        "/perkat/film/finding-nemo/": 1590866998,
+        "/avanicholas/film/finding-nemo/": 1590862872,
+        "/reuben123456789/film/finding-nemo/": 1590734444,
+        "/oligoant/film/finding-nemo/": 1590707392,
+        "/goldilox88/film/finding-nemo/": 1590456997,
+        "/feeln/film/finding-nemo/": 1590260192,
+        "/isixtiger/film/finding-nemo/": 1589838314,
+        "/1909jm/film/finding-nemo/": 1589735168,
+        "/eloisefrst/film/finding-nemo/": 1589519681,
+        "/lachlangordon/film/finding-nemo/1/": 1613540878,
+        "/mahipemasani/film/finding-nemo/": 1613449510,
+        "/shemayahroyal/film/finding-nemo/": 1613434353,
+        "/valesabogal/film/finding-nemo/": 1613393175,
+        "/nalstrawberry/film/finding-nemo/": 1604758213,
+        "/fjevers/film/finding-nemo/": 1613346154,
+        "/radann_/film/finding-nemo/": 1613026214,
+        "/jellevd/film/finding-nemo/1/": 1612983397,
+        "/harrison_e3/film/finding-nemo/": 1612886335,
+        "/lowraabcd/film/finding-nemo/": 1612311631,
+        "/neighborlytanky/film/finding-nemo/": 1612289386,
+        "/danamerlima/film/finding-nemo/": 1612119275,
+        "/gourdefantom/film/finding-nemo/": 1612040588,
+        "/lucilla0812/film/finding-nemo/": 1611754234,
+        "/natalyareneem/film/finding-nemo/": 1611507411,
+        "/yoyoismo/film/finding-nemo/": 1611356560,
+        "/mira_de_vos/film/finding-nemo/": 1611344563,
+        "/mex_weebiews/film/finding-nemo/": 1611281062,
+        "/next2/film/finding-nemo/1/": 1611221796,
+        "/glkeats/film/finding-nemo/": 1610919490,
+        "/pearl_red/film/finding-nemo/": 1610857328,
+        "/felipe0018/film/finding-nemo/": 1610646241,
+        "/scre4minggh0sts/film/finding-nemo/": 1610584105,
+        "/jaxtondavis/film/finding-nemo/": 1610572469,
+        "/toni0612/film/finding-nemo/": 1610533460,
+        "/neylira/film/finding-nemo/": 1610526336,
+        "/allthatcandy/film/finding-nemo/": 1610409959,
+        "/peakerguy/film/finding-nemo/": 1610350275,
+        "/tessutofilmoso/film/finding-nemo/": 1610341604,
+        "/foulqueskerjan/film/finding-nemo/": 1610277644,
+        "/luluzinha19/film/finding-nemo/": 1610013451,
+        "/webofpiss/film/finding-nemo/": 1609831271,
+        "/jujunnbolekah/film/finding-nemo/": 1609795016,
+        "/esko0/film/finding-nemo/": 1609766468,
+        "/toiletpotluck/film/finding-nemo/": 1609588780,
+        "/tremane/film/finding-nemo/": 1609574407,
+        "/mitsuki47/film/finding-nemo/": 1613666242,
+        "/qeelabrnthy/film/finding-nemo/": 1613661843,
+        "/boxchocolate/film/finding-nemo/": 1613597294,
+        "/cablesalad/film/finding-nemo/": 1613595462,
+        "/memooo2811/film/finding-nemo/": 1613583792,
+        "/theoryis/film/finding-nemo/": 1613463015,
+        "/faithabbs/film/finding-nemo/": 1613462576,
+        "/0_0mrl/film/finding-nemo/": 1613386663,
+        "/im_mrbrightside/film/finding-nemo/": 1613361293,
+        "/hwtheo/film/finding-nemo/1/": 1613301087,
+        "/hwtheo/film/finding-nemo/": 1613301076,
+        "/simonthesun/film/finding-nemo/": 1613258746,
+        "/mellybelly6769/film/finding-nemo/": 1613233440,
+        "/breezky/film/finding-nemo/": 1613209934,
+        "/aleenar_xx/film/finding-nemo/": 1613165570,
+        "/moviesrl/film/finding-nemo/": 1613153193,
+        "/simonegustafson/film/finding-nemo/": 1613148990,
+        "/ilovemia3/film/finding-nemo/": 1613110067,
+        "/angrydorito909/film/finding-nemo/": 1613065282,
+        "/aprildb/film/finding-nemo/": 1612988532,
+        "/asclepios_/film/finding-nemo/": 1612967879,
+        "/stellamoberg/film/finding-nemo/": 1612950275,
+        "/eric_66/film/finding-nemo/": 1612882431,
+        "/jakesprincess/film/finding-nemo/": 1612800740,
+        "/duartemendonca/film/finding-nemo/": 1612765389,
+        "/harunkaryagdi/film/finding-nemo/": 1612727524,
+        "/gabeleo77/film/finding-nemo/": 1612654414,
+        "/luccaalt/film/finding-nemo/": 1612584860,
+        "/franceslota/film/finding-nemo/": 1612512040,
+        "/bigmervin04/film/finding-nemo/": 1612355015,
+        "/jayvikibbi/film/finding-nemo/": 1612259449,
+        "/daily101/film/finding-nemo/": 1612259106,
+        "/bossbabyfan/film/finding-nemo/": 1612137633,
+        "/yuriswt/film/finding-nemo/1/": 1611958724,
+        "/troman18/film/finding-nemo/": 1611934739,
+        "/severalaliens/film/finding-nemo/": 1611842836,
+        "/sophie9873/film/finding-nemo/": 1613583533,
+        "/ericakennedy98/film/finding-nemo/": 1613554482,
+        "/lazzza_/film/finding-nemo/": 1613530341,
+        "/kiizukanone/film/finding-nemo/": 1613462731,
+        "/mariluglugluglu/film/finding-nemo/": 1613384735,
+        "/carlita_fresita/film/finding-nemo/": 1613309089,
+        "/pilsenn/film/finding-nemo/": 1613263005,
+        "/xtremereviews/film/finding-nemo/": 1613176540,
+        "/walkeriscole/film/finding-nemo/": 1613152184,
+        "/_catmarie_/film/finding-nemo/": 1613114275,
+        "/m0tionsickness/film/finding-nemo/": 1613060665,
+        "/nielssie0420/film/finding-nemo/": 1612883264,
+        "/baronbrrrrett/film/finding-nemo/": 1554165524,
+        "/ccciaaraaa/film/finding-nemo/": 1612823994,
+        "/moonys19/film/finding-nemo/": 1612700958,
+        "/adiel774/film/finding-nemo/": 1612695351,
+        "/pietrovargas/film/finding-nemo/": 1612685986,
+        "/azai04/film/finding-nemo/": 1612653364,
+        "/mrsalex/film/finding-nemo/": 1612519245,
+        "/luluuh0049/film/finding-nemo/": 1612495913,
+        "/syah2pm/film/finding-nemo/": 1612484901,
+        "/felixkonig12/film/finding-nemo/": 1612375567,
+        "/qurly_q/film/finding-nemo/": 1612361627,
+        "/ronjatm/film/finding-nemo/": 1612337424,
+        "/borimarky/film/finding-nemo/": 1612334141,
+        "/dreangl/film/finding-nemo/": 1612282227,
+        "/baubraa/film/finding-nemo/1/": 1612269537,
+        "/oliviaborch/film/finding-nemo/": 1612198283,
+        "/ianmatta/film/finding-nemo/": 1612043121,
+        "/tadpowers/film/finding-nemo/": 1611972045,
+        "/norahdeckert/film/finding-nemo/": 1611958270,
+        "/yoyomastuh/film/finding-nemo/": 1611950632,
+        "/martarodriguez7/film/finding-nemo/": 1611943840,
+        "/alisasreviews/film/finding-nemo/2/": 1611779707,
+        "/zachscarroll10/film/finding-nemo/1/": 1611757237,
+        "/elsnotwell/film/finding-nemo/": 1611685073
+      },
+      "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+      "reviews_sem_data": 0,
+      "janela_temporal": "nao_calculada (depende de data)",
+      "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+      "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+      "texto": "integral declarado pelo exportador (truncada=false)",
+      "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+      "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+    },
+    "paises_tmdb": [
+      "US"
+    ]
+  },
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 24,
+      "composicao_alvo": {
+        "0.5": 2,
+        "1.0": 5,
+        "1.5": 4,
+        "2.0": 29
+      },
+      "composicao_atingida": {
+        "0.5": 4,
+        "1.0": 11,
+        "1.5": 4,
+        "2.0": 5
+      },
+      "cascata_por_degrau": {
+        "150": 13,
+        "50": 11
+      },
+      "deficit_redistribuido": 8,
+      "distribuicao_pagina_origem": {
+        "n": 24,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 24,
+        "min": "2012-11-17",
+        "max": "2026-12-01",
+        "p5": "2022-05-16",
+        "p50": "2026-10-21",
+        "p95": "2026-11-29"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 4,
+          "n_alvo": 2,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 32,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 32,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 11,
+          "n_alvo": 5,
+          "n_brutas": 36,
+          "filtro_aplicado": 50,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 25,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 25,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 4,
+          "n_alvo": 4,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 32,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 32,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 5,
+          "n_alvo": 29,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 31,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 31,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Assistido excessivamente, perdendo o encanto",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 24,
+          "exemplo_parafraseado": "Pessoas relatam ter visto o filme tantas vezes que qualquer novidade desapareceu, transformando a experiência em algo desgastante e repetitivo.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas pessoas relatam ter visto o filme tantas vezes que qualquer novidade desapareceu, transformando a experiência em algo desgastante e repetitivo."
+        },
+        {
+          "tema": "Personagens e ritmo irritantes",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 24,
+          "exemplo_parafraseado": "Há críticas à energia caótica e à falta de momentos de contemplação, com personagens descritos como irritantes, especialmente o pai que passa o filme em pânico e a peixe com problemas de memória.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Tédio e duração excessiva",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 24,
+          "exemplo_parafraseado": "O filme é classificado como entediante e longo demais, com pessoas achando que se estende por mais de duas horas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "O filme é classificado como entediante e longo demais, com algumas pessoas achando que se estende por mais de duas horas."
+        },
+        {
+          "tema": "Estética desconfortável",
+          "mencoes_aproximadas": 3,
+          "n_reviews_analisadas": 24,
+          "exemplo_parafraseado": "Reviews mencionam que a aparência do filme causa desconforto ou estranheza, tornando a experiência desagradável.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews mencionam que a aparência do filme causa desconforto ou estranheza, tornando a experiência desagradável."
+        },
+        {
+          "tema": "Conteúdo impróprio para crianças",
+          "mencoes_aproximadas": 2,
+          "n_reviews_analisadas": 24,
+          "exemplo_parafraseado": "Certas opiniões consideram que o filme contém elementos assustadores ou inadequados para o público infantil, gerando preocupação.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Falta de conexão emocional e mensagens forçadas",
+          "mencoes_aproximadas": 2,
+          "n_reviews_analisadas": 24,
+          "exemplo_parafraseado": "Pessoas não se sentiram envolvidas pela história, achando as mensagens artificiais e a narrativa pouco envolvente.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas pessoas não se sentiram envolvidas pela história, achando as mensagens artificiais e a narrativa pouco envolvente."
+        }
+      ],
+      "observacao_geral": "As reviews negativas destacam tédio, repetição excessiva, personagens irritantes e uma estética desconfortável, além de criticarem a falta de conexão emocional e a adequação para crianças.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 3
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 24,
+      "composicao_alvo": {
+        "2.5": 5,
+        "3.0": 35
+      },
+      "composicao_atingida": {
+        "2.5": 14,
+        "3.0": 10
+      },
+      "cascata_por_degrau": {
+        "150": 24
+      },
+      "deficit_redistribuido": 9,
+      "distribuicao_pagina_origem": {
+        "n": 24,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 24,
+        "min": "2014-01-08",
+        "max": "2026-12-02",
+        "p5": "2026-09-07",
+        "p50": "2026-11-05",
+        "p95": "2026-12-01"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 14,
+          "n_alvo": 5,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 93,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 93,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 10,
+          "n_alvo": 35,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 97,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 97,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Personagens e vínculo emocional pouco envolventes",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 24,
+          "exemplo_parafraseado": "Este grupo de reviews medianas relata dificuldade em se conectar com os personagens e em se importar com eles, descrevendo o laço entre os protagonistas como pouco convincente e a dupla central como desequilibrada, com uma figura vista como irritante ao lado de outra mais séria. Pessoas comentam que o filme não desperta a emoção que costumam associar às produções do estúdio, e outras apontam que os personagens não se tornam marcantes nem rendem diálogos memoráveis.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Humor e Dory como ponto de incômodo",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 24,
+          "exemplo_parafraseado": "A atuação de Ellen DeGeneres como Dory é descrita como irritante e cansativa, com as piadas da dupla de amigos (um sério e outro engraçado) sendo consideradas apenas razoáveis.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Ritmo acelerado e passagem episódica",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 24,
+          "exemplo_parafraseado": "O ritmo é visto como excessivamente rápido, fazendo com que momentos-chave da jornada percam peso, e a estrutura de cenas em sequência parece não construir progressão real.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Animação e trilha sonora como pontos fortes",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 24,
+          "exemplo_parafraseado": "A beleza da animação e a qualidade da trilha sonora são elogiadas como destaques, com a parte técnica sendo o que mais se sobressai no filme.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Moral repetitiva e pouco sutil",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 24,
+          "exemplo_parafraseado": "A mensagem sobre deixar os filhos seguirem seu próprio caminho é considerada repetida de forma enfática e sem sutileza, tornando-se pesada em vez de reflexiva.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Comparação desfavorável com outros clássicos Pixar",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 24,
+          "exemplo_parafraseado": "O filme é descrito como esquecível e inferior a outros títulos da Pixar, com uma impressão de que a produtora já entregou obras mais marcantes.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews medianas apontam para uma experiência morna, com elogios à parte técnica, mas reservas quanto ao envolvimento emocional, ao humor e ao desenvolvimento dos personagens. Este grupo destaca uma mistura de qualidades e limitações que resultam em uma obra vista como apenas ok.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "quantidade_fallback": "aceito",
+      "share_real": 15
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 23,
+      "composicao_alvo": {
+        "3.5": 7,
+        "4.0": 17,
+        "4.5": 5,
+        "5.0": 11
+      },
+      "composicao_atingida": {
+        "3.5": 4,
+        "4.0": 7,
+        "4.5": 6,
+        "5.0": 6
+      },
+      "cascata_por_degrau": {
+        "150": 23
+      },
+      "deficit_redistribuido": 1,
+      "distribuicao_pagina_origem": {
+        "n": 23,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 23,
+        "min": "2010-08-12",
+        "max": "2026-12-03",
+        "p5": "2014-08-06",
+        "p50": "2026-12-01",
+        "p95": "2026-12-02"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 4,
+          "n_alvo": 7,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 31,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 31,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 7,
+          "n_alvo": 17,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 29,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 29,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 6,
+          "n_alvo": 5,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 30,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 30,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 6,
+          "n_alvo": 11,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 29,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 29,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Jornada e perseverança do pai (Marlin)",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 23,
+          "exemplo_parafraseado": "Reviews destacam a determinação do pai protagonista, que cruza o oceano inteiro apesar do medo, como o coração emocional da história.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias reviews destacam a determinação do pai protagonista, que cruza o oceano inteiro apesar do medo, como o coração emocional da história."
+        },
+        {
+          "tema": "Animação e visual do fundo do mar",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 23,
+          "exemplo_parafraseado": "O visual submarino é elogiado como impressionante e belo, resistindo bem ao tempo e sendo comparado favoravelmente a filmes atuais.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Emoção e mensagem sobre parentalidade",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 23,
+          "exemplo_parafraseado": "Este grupo ressalta como o filme ganha profundidade ao abordar o medo de um pai de perder o filho e a necessidade de aprender a deixá-lo crescer.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Conexão nostálgica e pessoal",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 23,
+          "exemplo_parafraseado": "Reviews relatam uma forte ligação afetiva com o filme, seja por tê-lo visto na infância ou por ele ressoar de forma diferente na vida adulta.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitas reviews relatam uma forte ligação afetiva com o filme, seja por tê-lo visto na infância ou por ele ressoar de forma diferente na vida adulta."
+        },
+        {
+          "tema": "Personagens carismáticos e secundários",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 23,
+          "exemplo_parafraseado": "As reviews positivas destacam o carisma de Dory e a simpatia de personagens coadjuvantes como os do aquário e as tartarugas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Trilha sonora marcante",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 23,
+          "exemplo_parafraseado": "A score é citada como um dos pontos fortes, ampliando a grandiosidade das cenas oceânicas e o senso de maravilhamento.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews positivas apontam para uma recepção marcada pela emoção e pela nostalgia, destacando a jornada do pai, a beleza visual e a profundidade da mensagem sobre família. Este grupo enaltece especialmente a capacidade do filme de tocar crianças e adultos de formas distintas.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 82
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 23,
+      "limiar_pp": 30.11
+    },
+    "margem_lift_pp": 30.11,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 8,
+            "de_n": 24,
+            "freq_pct": 33.3,
+            "lift_pp": 16.7,
+            "acima_da_margem": false,
+            "tema": "Personagens e ritmo irritantes",
+            "exemplo_parafraseado": "Há críticas à energia caótica e à falta de momentos de contemplação, com personagens descritos como irritantes, especialmente o pai que passa o filme em pânico e a peixe com problemas de memória.",
+            "temas_no_mesmo_eixo": [
+              "Tédio e duração excessiva"
+            ]
+          },
+          "medianas": {
+            "mencoes": 4,
+            "de_n": 24,
+            "freq_pct": 16.7,
+            "lift_pp": -16.7,
+            "acima_da_margem": false,
+            "tema": "Ritmo acelerado e passagem episódica",
+            "exemplo_parafraseado": "O ritmo é visto como excessivamente rápido, fazendo com que momentos-chave da jornada percam peso, e a estrutura de cenas em sequência parece não construir progressão real.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 0,
+            "de_n": 23,
+            "freq_pct": 0.0,
+            "lift_pp": -33.3,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 1,
+            "de_n": 24,
+            "freq_pct": 4.2,
+            "lift_pp": -20.8,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 6,
+            "de_n": 24,
+            "freq_pct": 25.0,
+            "lift_pp": 12.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 3,
+            "de_n": 23,
+            "freq_pct": 13.0,
+            "lift_pp": -12.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 2,
+            "de_n": 24,
+            "freq_pct": 8.3,
+            "lift_pp": -22.1,
+            "acima_da_margem": false,
+            "tema": "Estética desconfortável",
+            "exemplo_parafraseado": "Reviews mencionam que a aparência do filme causa desconforto ou estranheza, tornando a experiência desagradável.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 4,
+            "de_n": 24,
+            "freq_pct": 16.7,
+            "lift_pp": -13.8,
+            "acima_da_margem": false,
+            "tema": "Animação e trilha sonora como pontos fortes",
+            "exemplo_parafraseado": "A beleza da animação e a qualidade da trilha sonora são elogiadas como destaques, com a parte técnica sendo o que mais se sobressai no filme.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 7,
+            "de_n": 23,
+            "freq_pct": 30.4,
+            "lift_pp": 13.8,
+            "acima_da_margem": false,
+            "tema": "Animação e visual do fundo do mar",
+            "exemplo_parafraseado": "O visual submarino é elogiado como impressionante e belo, resistindo bem ao tempo e sendo comparado favoravelmente a filmes atuais.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 12,
+            "de_n": 24,
+            "freq_pct": 50.0,
+            "lift_pp": -28.3,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 15,
+            "de_n": 24,
+            "freq_pct": 62.5,
+            "lift_pp": -15.8,
+            "acima_da_margem": false,
+            "tema": "Personagens e vínculo emocional pouco envolventes",
+            "exemplo_parafraseado": "Este grupo de reviews medianas relata dificuldade em se conectar com os personagens e em se importar com eles, descrevendo o laço entre os protagonistas como pouco convincente e a dupla central como desequilibrada, com uma figura vista como irritante ao lado de outra mais séria. Pessoas comentam que o filme não desperta a emoção que costumam associar às produções do estúdio, e outras apontam que os personagens não se tornam marcantes nem rendem diálogos memoráveis.",
+            "temas_no_mesmo_eixo": [
+              "Moral repetitiva e pouco sutil"
+            ]
+          },
+          "positivas": {
+            "mencoes": 18,
+            "de_n": 23,
+            "freq_pct": 78.3,
+            "lift_pp": 15.8,
+            "acima_da_margem": false,
+            "tema": "Jornada e perseverança do pai (Marlin)",
+            "exemplo_parafraseado": "Reviews destacam a determinação do pai protagonista, que cruza o oceano inteiro apesar do medo, como o coração emocional da história.",
+            "temas_no_mesmo_eixo": [
+              "Personagens carismáticos e secundários"
+            ]
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 0,
+            "de_n": 24,
+            "freq_pct": 0.0,
+            "lift_pp": -8.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 1,
+            "de_n": 24,
+            "freq_pct": 4.2,
+            "lift_pp": -4.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 2,
+            "de_n": 23,
+            "freq_pct": 8.7,
+            "lift_pp": 4.5,
+            "acima_da_margem": false,
+            "tema": "Trilha sonora marcante",
+            "exemplo_parafraseado": "A score é citada como um dos pontos fortes, ampliando a grandiosidade das cenas oceânicas e o senso de maravilhamento.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 2,
+            "de_n": 24,
+            "freq_pct": 8.3,
+            "lift_pp": -9.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 3,
+            "de_n": 24,
+            "freq_pct": 12.5,
+            "lift_pp": -4.9,
+            "acima_da_margem": false,
+            "tema": "Humor e Dory como ponto de incômodo",
+            "exemplo_parafraseado": "A atuação de Ellen DeGeneres como Dory é descrita como irritante e cansativa, com as piadas da dupla de amigos (um sério e outro engraçado) sendo consideradas apenas razoáveis.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 4,
+            "de_n": 23,
+            "freq_pct": 17.4,
+            "lift_pp": 4.9,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 10,
+            "de_n": 24,
+            "freq_pct": 41.7,
+            "lift_pp": -14.9,
+            "acima_da_margem": false,
+            "tema": "Falta de conexão emocional e mensagens forçadas",
+            "exemplo_parafraseado": "Pessoas não se sentiram envolvidas pela história, achando as mensagens artificiais e a narrativa pouco envolvente.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 8,
+            "de_n": 24,
+            "freq_pct": 33.3,
+            "lift_pp": -23.2,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 13,
+            "de_n": 23,
+            "freq_pct": 56.5,
+            "lift_pp": 14.9,
+            "acima_da_margem": false,
+            "tema": "Emoção e mensagem sobre parentalidade",
+            "exemplo_parafraseado": "Este grupo ressalta como o filme ganha profundidade ao abordar o medo de um pai de perder o filho e a necessidade de aprender a deixá-lo crescer.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": null,
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 6,
+            "de_n": 24,
+            "freq_pct": 25.0,
+            "lift_pp": -31.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 13,
+            "de_n": 24,
+            "freq_pct": 54.2,
+            "lift_pp": -2.4,
+            "acima_da_margem": false,
+            "tema": "Comparação desfavorável com outros clássicos Pixar",
+            "exemplo_parafraseado": "O filme é descrito como esquecível e inferior a outros títulos da Pixar, com uma impressão de que a produtora já entregou obras mais marcantes.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 13,
+            "de_n": 23,
+            "freq_pct": 56.5,
+            "lift_pp": 2.4,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": "frequencia",
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 8,
+            "de_n": 24,
+            "freq_pct": 33.3,
+            "lift_pp": -16.7,
+            "acima_da_margem": false,
+            "tema": "Assistido excessivamente, perdendo o encanto",
+            "exemplo_parafraseado": "Pessoas relatam ter visto o filme tantas vezes que qualquer novidade desapareceu, transformando a experiência em algo desgastante e repetitivo.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 12,
+            "de_n": 24,
+            "freq_pct": 50.0,
+            "lift_pp": 16.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 7,
+            "de_n": 23,
+            "freq_pct": 30.4,
+            "lift_pp": -19.6,
+            "acima_da_margem": false,
+            "tema": "Conexão nostálgica e pessoal",
+            "exemplo_parafraseado": "Reviews relatam uma forte ligação afetiva com o filme, seja por tê-lo visto na infância ou por ele ressoar de forma diferente na vida adulta.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 3,
+            "de_n": 24,
+            "freq_pct": 12.5,
+            "lift_pp": -0.5,
+            "acima_da_margem": false,
+            "tema": "Conteúdo impróprio para crianças",
+            "exemplo_parafraseado": "Certas opiniões consideram que o filme contém elementos assustadores ou inadequados para o público infantil, gerando preocupação.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 3,
+            "de_n": 24,
+            "freq_pct": 12.5,
+            "lift_pp": -0.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 3,
+            "de_n": 23,
+            "freq_pct": 13.0,
+            "lift_pp": 0.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      }
+    ],
+    "contraste": "valorativo",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "execucoes/lotes/8-9-2026-12-06/finding-nemo/classificacao/consenso_verificado.jsonl",
+      "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "aprecia um visual submarino impressionante e belo que resiste ao tempo",
+        "tema_origem": "POS-B",
+        "bucket_origem": "positivas",
+        "tema_texto": "Animação e visual do fundo do mar",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "se toca com o medo paterno de perder o filho e de deixá-lo crescer",
+        "tema_origem": "POS-C",
+        "bucket_origem": "positivas",
+        "tema_texto": "Emoção e mensagem sobre parentalidade",
+        "rotulo_forca": "muitos"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "se irrita com energia caótica, personagens em pânico e falta de contemplação",
+        "tema_origem": "NEG-B",
+        "bucket_origem": "negativas",
+        "tema_texto": "Personagens e ritmo irritantes",
+        "rotulo_forca": "alguns"
+      },
+      {
+        "texto": "considera o filme entediante e longo demais para o que oferece",
+        "tema_origem": "NEG-C",
+        "bucket_origem": "negativas",
+        "tema_texto": "Tédio e duração excessiva",
+        "rotulo_forca": "alguns"
+      },
+      {
+        "texto": "não se envolve com narrativas de mensagens artificiais e pouco envolventes",
+        "tema_origem": "NEG-F",
+        "bucket_origem": "negativas",
+        "tema_texto": "Falta de conexão emocional e mensagens forçadas",
+        "rotulo_forca": "poucos"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 82,
+        "peso_texto": "~82% das notas",
+        "nota_de_amostra": "amostra pequena"
+      },
+      "talvez_evite": {
+        "peso_pct": 3,
+        "peso_texto": "~3% das notas",
+        "nota_de_amostra": "amostra pequena"
+      }
+    },
+    "peso_meio": null,
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C",
+        "POS-D"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C",
+        "NEG-F"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [
+        "POS-A"
+      ],
+      "talvez_evite": []
+    },
+    "descartadas": [
+      {
+        "texto": "se comove com a determinação de um pai que atravessa o oceano apesar do medo",
+        "tema_origem": "POS-A",
+        "lado": "vale_a_pena",
+        "flags": [
+          "comprimento"
+        ]
+      }
+    ],
+    "sem_condicao_publicavel": [],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": {
+      "n_reprovadas": 2,
+      "n_aplicadas": 1,
+      "n_saltadas_pelo_modelo": 0,
+      "n_descartadas": 1,
+      "n_recusadas_pelo_modelo": 0
+    },
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 4,
+    "indice_escolhido": 0,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 8,
+        "n_flags": 2,
+        "flags": [
+          "comprimento"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 8,
+        "n_flags": 5,
+        "flags": [
+          "comprimento"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 8,
+        "n_flags": 2,
+        "flags": [
+          "comprimento",
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 17310,
+      "completion_tokens": 1099,
+      "cache_hit_tokens": 15309,
+      "cache_miss_tokens": 2001
+    },
+    "latencia_s": 5.67,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

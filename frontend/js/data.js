@@ -48,9 +48,11 @@ window.ESPECTRO_DATA = {
     "dune-part-two",
     "eighth-grade",
     "elite-squad",
+    "eternal-sunshine-of-the-spotless-mind",
     "everything-everywhere-all-at-once",
     "eyes-wide-shut",
     "fight-club",
+    "finding-nemo",
     "for-a-few-dollars-more",
     "force-majeure-2014",
     "ford-v-ferrari",
@@ -91,6 +93,7 @@ window.ESPECTRO_DATA = {
     "mother-2017",
     "napoleon-2023",
     "neighboring-sounds",
+    "no-country-for-old-men",
     "obsession-2025",
     "once-upon-a-time-in-the-west",
     "one-flew-over-the-cuckoos-nest",
@@ -108,6 +111,7 @@ window.ESPECTRO_DATA = {
     "psycho",
     "pulp-fiction",
     "rango",
+    "ratatouille",
     "rear-window",
     "satantango",
     "schindlers-list",
@@ -136,6 +140,7 @@ window.ESPECTRO_DATA = {
     "the-good-the-bad-and-the-ugly",
     "the-green-mile",
     "the-hateful-eight",
+    "the-incredibles",
     "the-intouchables",
     "the-lion-king",
     "the-lord-of-the-rings-the-fellowship-of-the-ring",
@@ -153,6 +158,7 @@ window.ESPECTRO_DATA = {
     "the-shining",
     "the-silence-of-the-lambs",
     "the-simpsons-movie",
+    "the-social-network",
     "the-spongebob-movie-search-for-squarepants",
     "the-substance",
     "the-swimming-pool",
@@ -70568,6 +70574,1848 @@ window.ESPECTRO_DATA = {
         "variante": "experimento-briefing"
       }
     },
+    "eternal-sunshine-of-the-spotless-mind": {
+      "slug": "eternal-sunshine-of-the-spotless-mind",
+      "data_coleta": "2026-12-03T12:52:35",
+      "spec_version": "1.9.51",
+      "total_reviews_observadas": 3968860,
+      "reviews_url": "https://letterboxd.com/film/eternal-sunshine-of-the-spotless-mind/reviews/",
+      "ficha": {
+        "titulo": "Brilho Eterno de uma Mente sem Lembranças",
+        "sinopse_oficial": "Joel se surpreende ao saber que seu amor verdadeiro, Clementine, o apagou completamente de sua memória. Ele decide fazer o mesmo, mas muda de ideia. Preso dentro da própria mente enquanto os especialistas se mantêm ocupados em seu apartamento, Joel precisa avisá-los para parar.",
+        "sinopse_fallback_en": false,
+        "generos": [
+          "Ficção científica",
+          "Drama",
+          "Romance"
+        ],
+        "duracao_min": 108,
+        "diretor": "Michel Gondry",
+        "diretor_transliterado": false,
+        "ano": 2004,
+        "data_estreia": "2004-03-19",
+        "fonte": "tmdb",
+        "tmdb_id": 38,
+        "tmdb_fetched_at": "2026-12-06T18:26:08+00:00",
+        "poster_path": "/zqbwK2ugTPauBQwzcNAM3PxVoww.jpg",
+        "poster_largura": 2000,
+        "poster_altura": 3000,
+        "backdrop_paths": [
+          "/95qi5TJMIBI5VzWHia88Pbrye7Z.jpg",
+          "/W1ffLQGHoxfAOq0ZYdPtJlvAdb.jpg",
+          "/744ybMaYRry1IQKoDakMc4GEU4L.jpg",
+          "/jzZcW65MZQfAgvbEoX8EWCvlxpk.jpg",
+          "/8AE7M2lMsyvowfT36porzGtmOtI.jpg",
+          "/jz9Kep0xWjiA6QDHSsd43ASxNfj.jpg",
+          "/5VRvACdYlxCeeKiWnN1iSIUoja9.jpg",
+          "/sVdZLjeIZOEjR4ofknEqC3SpERY.jpg",
+          "/tl5qx8sq84lrPkVrksg8LHi1ZhB.jpg",
+          "/cOG5s8XYVeUyMLxR5zWY8so0qht.jpg"
+        ],
+        "backdrop_path": "/95qi5TJMIBI5VzWHia88Pbrye7Z.jpg",
+        "backdrop_largura": 3840,
+        "backdrop_altura": 2160,
+        "poster_sem_texto_path": "/1Si5e6Z9EmHFel2da3Nf9q5nVWS.jpg",
+        "poster_sem_texto_largura": 2000,
+        "poster_sem_texto_altura": 3000,
+        "galeria_stills": [
+          {
+            "still_path": "/95qi5TJMIBI5VzWHia88Pbrye7Z.jpg",
+            "still_largura": 3840,
+            "still_altura": 2160
+          },
+          {
+            "still_path": "/744ybMaYRry1IQKoDakMc4GEU4L.jpg",
+            "still_largura": 3840,
+            "still_altura": 2160
+          },
+          {
+            "still_path": "/8AE7M2lMsyvowfT36porzGtmOtI.jpg",
+            "still_largura": 1920,
+            "still_altura": 1080
+          },
+          {
+            "still_path": "/cOG5s8XYVeUyMLxR5zWY8so0qht.jpg",
+            "still_largura": 2048,
+            "still_altura": 1152
+          },
+          {
+            "still_path": "/87sjcuatBJnM6jJPPnu3n626kI2.jpg",
+            "still_largura": 3840,
+            "still_altura": 2160
+          },
+          {
+            "still_path": "/khRrZAi3WS4562gol3MeW3XtM1A.jpg",
+            "still_largura": 3840,
+            "still_altura": 2160
+          },
+          {
+            "still_path": "/wAPPFkgiG3O5Buott4eZIe3yl0r.jpg",
+            "still_largura": 3000,
+            "still_altura": 1688
+          },
+          {
+            "still_path": "/5Vl3UMAc5hj44Vf110dNzpsAwQV.jpg",
+            "still_largura": 3773,
+            "still_altura": 2120
+          },
+          {
+            "still_path": "/9Rx87kTmgMr1tL8tsQRKhx9YBQc.jpg",
+            "still_largura": 2904,
+            "still_altura": 1633
+          },
+          {
+            "still_path": "/kcQ8oVVJ74ey4ej5PH7qY8rrWR0.jpg",
+            "still_largura": 1712,
+            "still_altura": 962
+          },
+          {
+            "still_path": "/slArnqZv3BTwrqHkdRYafdfHRxI.jpg",
+            "still_largura": 1920,
+            "still_altura": 1080
+          },
+          {
+            "still_path": "/vWE5osuTENvBnFaFWrH6oGrI7c9.jpg",
+            "still_largura": 1280,
+            "still_altura": 720
+          }
+        ],
+        "ano_fonte": null,
+        "identidade": {
+          "versao": 1,
+          "status": "validada",
+          "slug": "eternal-sunshine-of-the-spotless-mind",
+          "titulo_letterboxd": "Eternal Sunshine of the Spotless Mind",
+          "ano_letterboxd": 2004,
+          "tmdb_id_letterboxd": 38,
+          "tmdb_id_escolhido": 38,
+          "fonte_id": "letterboxd",
+          "titulo_tmdb_campo": "original_title",
+          "titulo_tmdb_correspondente": "Eternal Sunshine of the Spotless Mind",
+          "ano_tmdb": 2004,
+          "ano_divergente": false
+        },
+        "paises": [
+          "US"
+        ],
+        "logo": null,
+        "titulo_difere_do_logo": false
+      },
+      "distribuicao": {
+        "n_notas_total": 3968860,
+        "por_nivel": {
+          "0.5": 6365,
+          "1.0": 17546,
+          "1.5": 10516,
+          "2.0": 62651,
+          "2.5": 59067,
+          "3.0": 305619,
+          "3.5": 354727,
+          "4.0": 1078657,
+          "4.5": 619617,
+          "5.0": 1454095
+        },
+        "por_bucket": {
+          "negativas": 2,
+          "medianas": 9,
+          "positivas": 88
+        },
+        "fonte": "letterboxd_histograma"
+      },
+      "coleta": {
+        "slug": "eternal-sunshine-of-the-spotless-mind",
+        "coletado_em": "2026-12-03T12:52:35",
+        "versao_coletor": "importacao_manual",
+        "ordenacao_usada": "importacao_manual",
+        "histograma_bruto": {
+          "0.5": 6365,
+          "1.0": 17546,
+          "1.5": 10516,
+          "2.0": 62651,
+          "2.5": 59067,
+          "3.0": 305619,
+          "3.5": 354727,
+          "4.0": 1078657,
+          "4.5": 619617,
+          "5.0": 1454095
+        },
+        "total_notas": 3968860,
+        "contagem_bruta_por_nivel": {
+          "0.5": 36,
+          "1.0": 36,
+          "1.5": 36,
+          "2.0": 36,
+          "2.5": 108,
+          "3.0": 108,
+          "3.5": 36,
+          "4.0": 36,
+          "4.5": 36,
+          "5.0": 36
+        },
+        "ano_lancamento": 2004,
+        "ano_fonte": "importacao_manual",
+        "identidade_letterboxd": {
+          "slug": "eternal-sunshine-of-the-spotless-mind",
+          "titulo": "Eternal Sunshine of the Spotless Mind",
+          "ano": 2004,
+          "tmdb_id_letterboxd": 38,
+          "fonte": "importacao_manual"
+        },
+        "importacao_manual": {
+          "origem": "importacao_manual",
+          "importado_em": "2026-12-06T18:29:26+00:00",
+          "arquivos": {
+            "meta": {
+              "nome": "eternal-sunshine-of-the-spotless-mind.json",
+              "sha256": "a2d77027d89a87bd467e68fb9dc82af9425e300edf623d32e94c957c30473486"
+            },
+            "reviews": {
+              "nome": "eternal-sunshine-of-the-spotless-mind.jsonl",
+              "sha256": "37c8a04957af652601c4288ee6b07b3f5ff7329e8508faaffe76d691f028debf"
+            }
+          },
+          "n_linhas_arquivo": 504,
+          "n_linhas_descartadas": 0,
+          "linhas_descartadas": [],
+          "n_duplicadas_no_arquivo": 0,
+          "n_ja_existentes_por_id": 0,
+          "n_ja_existentes_por_url": 0,
+          "n_novas": 504,
+          "review_id": "derivado da url (o exportador trouxe outro id)",
+          "review_ids_exportados": {
+            "/6niks3/film/eternal-sunshine-of-the-spotless-mind/3/": 1613592619,
+            "/kiyici29/film/eternal-sunshine-of-the-spotless-mind/": 1613045927,
+            "/ice_wide_shut/film/eternal-sunshine-of-the-spotless-mind/": 1612097634,
+            "/aliencannabis/film/eternal-sunshine-of-the-spotless-mind/": 1611930964,
+            "/zlikurtbamy/film/eternal-sunshine-of-the-spotless-mind/": 1610985230,
+            "/yeminbozan/film/eternal-sunshine-of-the-spotless-mind/": 1160914192,
+            "/filmgirl1e/film/eternal-sunshine-of-the-spotless-mind/": 1609410540,
+            "/zoerv/film/eternal-sunshine-of-the-spotless-mind/": 1609154285,
+            "/ghalaistheone/film/eternal-sunshine-of-the-spotless-mind/": 1609127184,
+            "/gordireviews/film/eternal-sunshine-of-the-spotless-mind/": 1606068157,
+            "/lamelipof/film/eternal-sunshine-of-the-spotless-mind/": 1602742780,
+            "/boycravingpeace/film/eternal-sunshine-of-the-spotless-mind/1/": 1601950209,
+            "/diiamxndfire/film/eternal-sunshine-of-the-spotless-mind/": 1601702633,
+            "/plottwist_____/film/eternal-sunshine-of-the-spotless-mind/": 1601223620,
+            "/didcoted/film/eternal-sunshine-of-the-spotless-mind/": 1601164812,
+            "/autibpd/film/eternal-sunshine-of-the-spotless-mind/": 1600191267,
+            "/vladius10/film/eternal-sunshine-of-the-spotless-mind/": 1596706100,
+            "/levfreshguy/film/eternal-sunshine-of-the-spotless-mind/": 1596567382,
+            "/rotae/film/eternal-sunshine-of-the-spotless-mind/": 1594944588,
+            "/natashafarrhana/film/eternal-sunshine-of-the-spotless-mind/": 1594856298,
+            "/bobbargs/film/eternal-sunshine-of-the-spotless-mind/": 1594174084,
+            "/mitchellblake/film/eternal-sunshine-of-the-spotless-mind/": 1594054413,
+            "/ap21cr7/film/eternal-sunshine-of-the-spotless-mind/": 1593123061,
+            "/evenascmt/film/eternal-sunshine-of-the-spotless-mind/": 1592109059,
+            "/squall2018/film/eternal-sunshine-of-the-spotless-mind/": 1590739154,
+            "/holllovestwice/film/eternal-sunshine-of-the-spotless-mind/": 1589943438,
+            "/haruncansnow/film/eternal-sunshine-of-the-spotless-mind/": 1588352035,
+            "/alg0s_/film/eternal-sunshine-of-the-spotless-mind/": 1588351081,
+            "/xmisac/film/eternal-sunshine-of-the-spotless-mind/": 1587617730,
+            "/mominho/film/eternal-sunshine-of-the-spotless-mind/": 1587215345,
+            "/1unicorngigi/film/eternal-sunshine-of-the-spotless-mind/2/": 1586634081,
+            "/eduardazsa/film/eternal-sunshine-of-the-spotless-mind/": 1586320811,
+            "/sognr/film/eternal-sunshine-of-the-spotless-mind/": 1585660184,
+            "/daloide/film/eternal-sunshine-of-the-spotless-mind/2/": 1585614798,
+            "/clarastefanny12/film/eternal-sunshine-of-the-spotless-mind/": 1577889980,
+            "/dart_goblini/film/eternal-sunshine-of-the-spotless-mind/": 1583357688,
+            "/jyaneaustens/film/eternal-sunshine-of-the-spotless-mind/": 1612911323,
+            "/dolly72_/film/eternal-sunshine-of-the-spotless-mind/": 1611799227,
+            "/grabysees/film/eternal-sunshine-of-the-spotless-mind/": 1611309197,
+            "/retroaish/film/eternal-sunshine-of-the-spotless-mind/": 1611250005,
+            "/louefiii/film/eternal-sunshine-of-the-spotless-mind/": 1611165725,
+            "/enl2e/film/eternal-sunshine-of-the-spotless-mind/": 1609834652,
+            "/whatkevk/film/eternal-sunshine-of-the-spotless-mind/": 1609325346,
+            "/puredebatata69/film/eternal-sunshine-of-the-spotless-mind/": 1609058830,
+            "/donqili/film/eternal-sunshine-of-the-spotless-mind/": 1608979202,
+            "/moshmoosh/film/eternal-sunshine-of-the-spotless-mind/": 1608768918,
+            "/myems/film/eternal-sunshine-of-the-spotless-mind/": 1587684476,
+            "/dnsivann/film/eternal-sunshine-of-the-spotless-mind/2/": 1607071308,
+            "/serendipityfn/film/eternal-sunshine-of-the-spotless-mind/": 1606681600,
+            "/louloudatos/film/eternal-sunshine-of-the-spotless-mind/": 1605645126,
+            "/elofyss/film/eternal-sunshine-of-the-spotless-mind/": 1605298885,
+            "/majahope/film/eternal-sunshine-of-the-spotless-mind/": 1605254813,
+            "/thatblokealex/film/eternal-sunshine-of-the-spotless-mind/": 1604805901,
+            "/pisrf/film/eternal-sunshine-of-the-spotless-mind/": 1604147829,
+            "/liorasz/film/eternal-sunshine-of-the-spotless-mind/": 1602275710,
+            "/leviii77/film/eternal-sunshine-of-the-spotless-mind/": 1602217575,
+            "/evrimqr/film/eternal-sunshine-of-the-spotless-mind/": 1601235630,
+            "/allusionxx_/film/eternal-sunshine-of-the-spotless-mind/": 1599827121,
+            "/zokado/film/eternal-sunshine-of-the-spotless-mind/": 1598936862,
+            "/ezfog/film/eternal-sunshine-of-the-spotless-mind/": 1597627375,
+            "/hellewiss/film/eternal-sunshine-of-the-spotless-mind/": 1596935279,
+            "/meliaph/film/eternal-sunshine-of-the-spotless-mind/": 1596761188,
+            "/gillianbmt/film/eternal-sunshine-of-the-spotless-mind/": 1596540320,
+            "/eeeeee0407/film/eternal-sunshine-of-the-spotless-mind/": 1593246177,
+            "/lordedox/film/eternal-sunshine-of-the-spotless-mind/": 1592418911,
+            "/guihe157/film/eternal-sunshine-of-the-spotless-mind/": 1592313310,
+            "/axemannul/film/eternal-sunshine-of-the-spotless-mind/": 1592220463,
+            "/robbielawsonn/film/eternal-sunshine-of-the-spotless-mind/1/": 1591592600,
+            "/poppyopoliss/film/eternal-sunshine-of-the-spotless-mind/": 1591552923,
+            "/aliyahb08/film/eternal-sunshine-of-the-spotless-mind/": 1591474688,
+            "/finzo16/film/eternal-sunshine-of-the-spotless-mind/": 1591211623,
+            "/notenoughcorn/film/eternal-sunshine-of-the-spotless-mind/": 1591141054,
+            "/searaphines/film/eternal-sunshine-of-the-spotless-mind/": 1613209245,
+            "/paui1234/film/eternal-sunshine-of-the-spotless-mind/": 1612742225,
+            "/ifiw4sarichgirl/film/eternal-sunshine-of-the-spotless-mind/": 1612631801,
+            "/imgwacie/film/eternal-sunshine-of-the-spotless-mind/": 1612264286,
+            "/laurenunrealneu/film/eternal-sunshine-of-the-spotless-mind/": 1611226283,
+            "/lifeisabinge/film/eternal-sunshine-of-the-spotless-mind/": 1611136550,
+            "/facug007/film/eternal-sunshine-of-the-spotless-mind/": 1610922751,
+            "/tolyhitslover/film/eternal-sunshine-of-the-spotless-mind/1/": 1468798988,
+            "/icdodo/film/eternal-sunshine-of-the-spotless-mind/": 1609809214,
+            "/darkness__/film/eternal-sunshine-of-the-spotless-mind/": 1609148703,
+            "/moshmoosh/film/eternal-sunshine-of-the-spotless-mind/1/": 1608775453,
+            "/entelferidunsu/film/eternal-sunshine-of-the-spotless-mind/": 1608376862,
+            "/moolostweekend/film/eternal-sunshine-of-the-spotless-mind/": 1607654852,
+            "/beeelooo/film/eternal-sunshine-of-the-spotless-mind/": 1607054489,
+            "/gemreid/film/eternal-sunshine-of-the-spotless-mind/": 1606992146,
+            "/kiatwooon/film/eternal-sunshine-of-the-spotless-mind/": 1606697352,
+            "/st4rjuno/film/eternal-sunshine-of-the-spotless-mind/": 1606063151,
+            "/tomelzo/film/eternal-sunshine-of-the-spotless-mind/": 1605924298,
+            "/hjang0726/film/eternal-sunshine-of-the-spotless-mind/": 1605629047,
+            "/neurotics/film/eternal-sunshine-of-the-spotless-mind/": 1605530451,
+            "/berryhibiskus/film/eternal-sunshine-of-the-spotless-mind/": 1605339677,
+            "/nehos_/film/eternal-sunshine-of-the-spotless-mind/": 1605297688,
+            "/mazdacx7enjoyer/film/eternal-sunshine-of-the-spotless-mind/": 1604305725,
+            "/thefalloftroy/film/eternal-sunshine-of-the-spotless-mind/": 1603804167,
+            "/garfieldu/film/eternal-sunshine-of-the-spotless-mind/": 1603521116,
+            "/knxzie/film/eternal-sunshine-of-the-spotless-mind/": 1601454285,
+            "/tobiasfehmer/film/eternal-sunshine-of-the-spotless-mind/": 1601007533,
+            "/xt_9/film/eternal-sunshine-of-the-spotless-mind/": 1600478235,
+            "/75emirss/film/eternal-sunshine-of-the-spotless-mind/": 1600269357,
+            "/aaronduffy141/film/eternal-sunshine-of-the-spotless-mind/": 1599507707,
+            "/tsukizita/film/eternal-sunshine-of-the-spotless-mind/": 1599169409,
+            "/milesandovaal_/film/eternal-sunshine-of-the-spotless-mind/": 1599107323,
+            "/lena218/film/eternal-sunshine-of-the-spotless-mind/": 1598434263,
+            "/vespera9/film/eternal-sunshine-of-the-spotless-mind/1/": 1596329928,
+            "/pmgarcia_s/film/eternal-sunshine-of-the-spotless-mind/": 1597078442,
+            "/hewrtss/film/eternal-sunshine-of-the-spotless-mind/": 1596642221,
+            "/ikiiki/film/eternal-sunshine-of-the-spotless-mind/": 1613629753,
+            "/xtalxerces/film/eternal-sunshine-of-the-spotless-mind/1/": 1613379622,
+            "/ibgorkem/film/eternal-sunshine-of-the-spotless-mind/": 1613253686,
+            "/edward777/film/eternal-sunshine-of-the-spotless-mind/": 1613218548,
+            "/vnkvskaa/film/eternal-sunshine-of-the-spotless-mind/": 1612855644,
+            "/hykamoon/film/eternal-sunshine-of-the-spotless-mind/": 1612950313,
+            "/dietomorrow/film/eternal-sunshine-of-the-spotless-mind/": 1612751540,
+            "/westdids/film/eternal-sunshine-of-the-spotless-mind/": 1612679148,
+            "/evanatorfs/film/eternal-sunshine-of-the-spotless-mind/1/": 1612278236,
+            "/dragobflyellie/film/eternal-sunshine-of-the-spotless-mind/": 1612039400,
+            "/sirenjasper/film/eternal-sunshine-of-the-spotless-mind/": 1611798139,
+            "/itsyelina/film/eternal-sunshine-of-the-spotless-mind/1/": 1611177727,
+            "/srbred/film/eternal-sunshine-of-the-spotless-mind/": 1610727309,
+            "/alexseesmovie/film/eternal-sunshine-of-the-spotless-mind/": 1610712967,
+            "/ellisfreenow/film/eternal-sunshine-of-the-spotless-mind/": 1610377468,
+            "/kkishi/film/eternal-sunshine-of-the-spotless-mind/": 1610366182,
+            "/deadpoetshonorr/film/eternal-sunshine-of-the-spotless-mind/": 1609602664,
+            "/r2sie/film/eternal-sunshine-of-the-spotless-mind/": 1583127919,
+            "/withbutter/film/eternal-sunshine-of-the-spotless-mind/": 1609252406,
+            "/manufraga00/film/eternal-sunshine-of-the-spotless-mind/1/": 1609189129,
+            "/odessamaria/film/eternal-sunshine-of-the-spotless-mind/": 1608985714,
+            "/tobylewisevans/film/eternal-sunshine-of-the-spotless-mind/": 1608942095,
+            "/rayssacbjr/film/eternal-sunshine-of-the-spotless-mind/": 1608921745,
+            "/distantsolarsys/film/eternal-sunshine-of-the-spotless-mind/": 1608744885,
+            "/kasoymilk/film/eternal-sunshine-of-the-spotless-mind/": 1608500845,
+            "/esab_ilv/film/eternal-sunshine-of-the-spotless-mind/": 1608401362,
+            "/bennieboyy/film/eternal-sunshine-of-the-spotless-mind/": 1608329601,
+            "/corkdeuxmoi/film/eternal-sunshine-of-the-spotless-mind/": 1608198085,
+            "/elii_smith/film/eternal-sunshine-of-the-spotless-mind/": 1607779922,
+            "/mateussabo/film/eternal-sunshine-of-the-spotless-mind/": 1607690554,
+            "/hamsaui_0801/film/eternal-sunshine-of-the-spotless-mind/": 1607334841,
+            "/w4ntastic/film/eternal-sunshine-of-the-spotless-mind/": 1607304393,
+            "/anna_angelstad/film/eternal-sunshine-of-the-spotless-mind/": 1607221452,
+            "/morganmiller123/film/eternal-sunshine-of-the-spotless-mind/": 1607190982,
+            "/anna_jxn/film/eternal-sunshine-of-the-spotless-mind/": 1607128106,
+            "/hththdhthr/film/eternal-sunshine-of-the-spotless-mind/": 1607045646,
+            "/xslypnos/film/eternal-sunshine-of-the-spotless-mind/": 1606587374,
+            "/absolutelymhaii/film/eternal-sunshine-of-the-spotless-mind/": 1606573612,
+            "/365party/film/eternal-sunshine-of-the-spotless-mind/": 1606528773,
+            "/annajujulia/film/eternal-sunshine-of-the-spotless-mind/": 1606462318,
+            "/kiralucky/film/eternal-sunshine-of-the-spotless-mind/": 1606401530,
+            "/paulineszemro/film/eternal-sunshine-of-the-spotless-mind/": 1606370516,
+            "/allminee/film/eternal-sunshine-of-the-spotless-mind/": 1606136798,
+            "/vrobeel/film/eternal-sunshine-of-the-spotless-mind/": 1605715214,
+            "/3ilidh/film/eternal-sunshine-of-the-spotless-mind/": 1605410023,
+            "/emiliathegood/film/eternal-sunshine-of-the-spotless-mind/": 1605248069,
+            "/tospeakhils/film/eternal-sunshine-of-the-spotless-mind/": 1605050912,
+            "/iqar/film/eternal-sunshine-of-the-spotless-mind/": 1604988029,
+            "/relir/film/eternal-sunshine-of-the-spotless-mind/": 1604970768,
+            "/mealthebear/film/eternal-sunshine-of-the-spotless-mind/": 1604681551,
+            "/gaboequisde/film/eternal-sunshine-of-the-spotless-mind/": 1604492906,
+            "/qryst4l/film/eternal-sunshine-of-the-spotless-mind/": 1604427960,
+            "/maixmaix/film/eternal-sunshine-of-the-spotless-mind/": 1604368994,
+            "/lkcect_/film/eternal-sunshine-of-the-spotless-mind/": 1604243582,
+            "/pmghjlrs/film/eternal-sunshine-of-the-spotless-mind/": 1604103763,
+            "/zahra_h/film/eternal-sunshine-of-the-spotless-mind/": 1603932590,
+            "/tpobme/film/eternal-sunshine-of-the-spotless-mind/": 1603909590,
+            "/kayyoriez/film/eternal-sunshine-of-the-spotless-mind/": 1603848927,
+            "/misoshrimp/film/eternal-sunshine-of-the-spotless-mind/": 1603272490,
+            "/figtree06/film/eternal-sunshine-of-the-spotless-mind/": 1603224399,
+            "/abumalaak/film/eternal-sunshine-of-the-spotless-mind/": 1602844467,
+            "/fennelfunctions/film/eternal-sunshine-of-the-spotless-mind/": 1602771481,
+            "/millie_008/film/eternal-sunshine-of-the-spotless-mind/": 1602743847,
+            "/gabvrysia/film/eternal-sunshine-of-the-spotless-mind/": 1595985883,
+            "/oikawah/film/eternal-sunshine-of-the-spotless-mind/": 1602280314,
+            "/lilsnape43/film/eternal-sunshine-of-the-spotless-mind/": 1602017920,
+            "/k4u4n__/film/eternal-sunshine-of-the-spotless-mind/": 1601768496,
+            "/alp3kici/film/eternal-sunshine-of-the-spotless-mind/": 1601624327,
+            "/shuesraaa/film/eternal-sunshine-of-the-spotless-mind/": 1601455238,
+            "/fascicu/film/eternal-sunshine-of-the-spotless-mind/": 1601412143,
+            "/tom_p77/film/eternal-sunshine-of-the-spotless-mind/": 1601407733,
+            "/selestyal/film/eternal-sunshine-of-the-spotless-mind/": 1600997061,
+            "/thereaper_d/film/eternal-sunshine-of-the-spotless-mind/": 1599662061,
+            "/superluiz/film/eternal-sunshine-of-the-spotless-mind/": 1599473683,
+            "/moonmi7/film/eternal-sunshine-of-the-spotless-mind/": 1599416183,
+            "/oceanarobinson2/film/eternal-sunshine-of-the-spotless-mind/": 1599401344,
+            "/wvaniglia/film/eternal-sunshine-of-the-spotless-mind/": 1599371882,
+            "/eloisaferreira/film/eternal-sunshine-of-the-spotless-mind/1/": 1598794738,
+            "/gabiichou/film/eternal-sunshine-of-the-spotless-mind/": 1598734185,
+            "/qgg1927/film/eternal-sunshine-of-the-spotless-mind/": 1598682167,
+            "/maddieaddys/film/eternal-sunshine-of-the-spotless-mind/": 1598675471,
+            "/aeoliyuu/film/eternal-sunshine-of-the-spotless-mind/": 1598583331,
+            "/wajdiexe/film/eternal-sunshine-of-the-spotless-mind/": 1598581832,
+            "/new_observer/film/eternal-sunshine-of-the-spotless-mind/": 1598306314,
+            "/milkfor2day/film/eternal-sunshine-of-the-spotless-mind/": 1598305286,
+            "/piggypiggypiggy/film/eternal-sunshine-of-the-spotless-mind/": 1597851222,
+            "/omennoir/film/eternal-sunshine-of-the-spotless-mind/": 1597807728,
+            "/sofiibaak/film/eternal-sunshine-of-the-spotless-mind/": 1597785769,
+            "/elifgonca/film/eternal-sunshine-of-the-spotless-mind/1/": 1597746295,
+            "/katherineehw/film/eternal-sunshine-of-the-spotless-mind/": 1597651811,
+            "/roughji/film/eternal-sunshine-of-the-spotless-mind/": 1597634656,
+            "/jucbiet/film/eternal-sunshine-of-the-spotless-mind/": 1277103988,
+            "/audrey_awesome/film/eternal-sunshine-of-the-spotless-mind/": 1597317028,
+            "/wend1go/film/eternal-sunshine-of-the-spotless-mind/": 1597144290,
+            "/thehilaly/film/eternal-sunshine-of-the-spotless-mind/": 1597125583,
+            "/stillwithbeyza/film/eternal-sunshine-of-the-spotless-mind/": 1596594999,
+            "/armorel/film/eternal-sunshine-of-the-spotless-mind/": 1596555684,
+            "/ideolomagia/film/eternal-sunshine-of-the-spotless-mind/": 1596552764,
+            "/korkmazzz/film/eternal-sunshine-of-the-spotless-mind/": 1545496018,
+            "/olallaaaa/film/eternal-sunshine-of-the-spotless-mind/": 1596221082,
+            "/v1csm1/film/eternal-sunshine-of-the-spotless-mind/": 1596060259,
+            "/hwhosayin/film/eternal-sunshine-of-the-spotless-mind/": 1595477526,
+            "/whiteliontv/film/eternal-sunshine-of-the-spotless-mind/": 1594897471,
+            "/romarneo/film/eternal-sunshine-of-the-spotless-mind/": 1594842234,
+            "/honeymoony2k/film/eternal-sunshine-of-the-spotless-mind/1/": 1594591210,
+            "/lulubinos/film/eternal-sunshine-of-the-spotless-mind/": 1594567196,
+            "/caracolesfinge/film/eternal-sunshine-of-the-spotless-mind/": 1594458686,
+            "/jimmyjamesy12/film/eternal-sunshine-of-the-spotless-mind/": 1594382051,
+            "/evyxss/film/eternal-sunshine-of-the-spotless-mind/": 1613654955,
+            "/thxtjinxmain/film/eternal-sunshine-of-the-spotless-mind/": 1613517286,
+            "/selenabanina/film/eternal-sunshine-of-the-spotless-mind/": 1613184240,
+            "/sana_four/film/eternal-sunshine-of-the-spotless-mind/": 1612983937,
+            "/clarividade/film/eternal-sunshine-of-the-spotless-mind/": 1612964851,
+            "/thaisscrt/film/eternal-sunshine-of-the-spotless-mind/": 1612925261,
+            "/marazecevic/film/eternal-sunshine-of-the-spotless-mind/": 1612817919,
+            "/rachelgrenn/film/eternal-sunshine-of-the-spotless-mind/1/": 1612697751,
+            "/mthiahaffh/film/eternal-sunshine-of-the-spotless-mind/": 1612434197,
+            "/kb30/film/eternal-sunshine-of-the-spotless-mind/": 1612379300,
+            "/josiwah/film/eternal-sunshine-of-the-spotless-mind/": 1612229268,
+            "/odysseaspetra/film/eternal-sunshine-of-the-spotless-mind/": 1612100528,
+            "/fi_carroll/film/eternal-sunshine-of-the-spotless-mind/": 1611883660,
+            "/tomb_72/film/eternal-sunshine-of-the-spotless-mind/": 1611837620,
+            "/martaa38/film/eternal-sunshine-of-the-spotless-mind/": 1611569982,
+            "/animekiziwise/film/eternal-sunshine-of-the-spotless-mind/": 1611542843,
+            "/acp_movie/film/eternal-sunshine-of-the-spotless-mind/": 1611391514,
+            "/yummyfries/film/eternal-sunshine-of-the-spotless-mind/": 1611233677,
+            "/xoxokatie_/film/eternal-sunshine-of-the-spotless-mind/": 1610936426,
+            "/xoxawn/film/eternal-sunshine-of-the-spotless-mind/": 1610926706,
+            "/tx99/film/eternal-sunshine-of-the-spotless-mind/": 1610915785,
+            "/wickremasinghe/film/eternal-sunshine-of-the-spotless-mind/": 1610816593,
+            "/yasminbispo/film/eternal-sunshine-of-the-spotless-mind/": 1610717068,
+            "/dallas91806/film/eternal-sunshine-of-the-spotless-mind/": 1610512877,
+            "/bxckysplums/film/eternal-sunshine-of-the-spotless-mind/": 1610394617,
+            "/yeoreobun/film/eternal-sunshine-of-the-spotless-mind/": 1610334842,
+            "/rickgrimes13/film/eternal-sunshine-of-the-spotless-mind/1/": 1610271520,
+            "/cinemilie25/film/eternal-sunshine-of-the-spotless-mind/": 1610247932,
+            "/evataylor11/film/eternal-sunshine-of-the-spotless-mind/": 1610239906,
+            "/eveldxxx/film/eternal-sunshine-of-the-spotless-mind/": 1610236336,
+            "/mathys972/film/eternal-sunshine-of-the-spotless-mind/": 1610212131,
+            "/creeder11/film/eternal-sunshine-of-the-spotless-mind/": 1610193412,
+            "/jaja28/film/eternal-sunshine-of-the-spotless-mind/": 1610097605,
+            "/sinceabebe/film/eternal-sunshine-of-the-spotless-mind/6/": 1609562787,
+            "/ibyibyibyibyiby/film/eternal-sunshine-of-the-spotless-mind/": 1609313513,
+            "/partofmylife/film/eternal-sunshine-of-the-spotless-mind/": 1609256212,
+            "/wefimo/film/eternal-sunshine-of-the-spotless-mind/": 1613679175,
+            "/lil4mrr/film/eternal-sunshine-of-the-spotless-mind/": 1613623927,
+            "/hewasnthere/film/eternal-sunshine-of-the-spotless-mind/": 1613549144,
+            "/babybeys777/film/eternal-sunshine-of-the-spotless-mind/1/": 1613527014,
+            "/ryliejo/film/eternal-sunshine-of-the-spotless-mind/": 1613482630,
+            "/maureenfagan017/film/eternal-sunshine-of-the-spotless-mind/": 1613382278,
+            "/rita_adele/film/eternal-sunshine-of-the-spotless-mind/": 1512557423,
+            "/j000sshhh/film/eternal-sunshine-of-the-spotless-mind/": 1613269492,
+            "/s3o3/film/eternal-sunshine-of-the-spotless-mind/": 1613263773,
+            "/thomascarty/film/eternal-sunshine-of-the-spotless-mind/": 1613240025,
+            "/leugimi/film/eternal-sunshine-of-the-spotless-mind/": 1613201125,
+            "/duffledoos/film/eternal-sunshine-of-the-spotless-mind/": 1613179256,
+            "/ceoari/film/eternal-sunshine-of-the-spotless-mind/": 1613170969,
+            "/ellietootsie/film/eternal-sunshine-of-the-spotless-mind/": 1613170449,
+            "/cowboylikezoe_/film/eternal-sunshine-of-the-spotless-mind/": 1613135902,
+            "/rubenlaird/film/eternal-sunshine-of-the-spotless-mind/": 1613094016,
+            "/joaogchristo/film/eternal-sunshine-of-the-spotless-mind/": 1613064800,
+            "/luzaestrada/film/eternal-sunshine-of-the-spotless-mind/": 1613026311,
+            "/annoca_acgc/film/eternal-sunshine-of-the-spotless-mind/": 1613017244,
+            "/boniibunii/film/eternal-sunshine-of-the-spotless-mind/": 1612987982,
+            "/camargni/film/eternal-sunshine-of-the-spotless-mind/": 1612971697,
+            "/mrsomerset/film/eternal-sunshine-of-the-spotless-mind/": 1612946398,
+            "/isaliwi_/film/eternal-sunshine-of-the-spotless-mind/": 1612944121,
+            "/blxmaverick/film/eternal-sunshine-of-the-spotless-mind/": 1612937488,
+            "/axlairmax/film/eternal-sunshine-of-the-spotless-mind/": 1612927552,
+            "/livlaughcry/film/eternal-sunshine-of-the-spotless-mind/2/": 1612885604,
+            "/lilianaxs/film/eternal-sunshine-of-the-spotless-mind/": 1612838675,
+            "/punkfade/film/eternal-sunshine-of-the-spotless-mind/": 1612778470,
+            "/harunkaryagdi/film/eternal-sunshine-of-the-spotless-mind/": 1612721053,
+            "/hamnut/film/eternal-sunshine-of-the-spotless-mind/": 1612631058,
+            "/isabella_smith1/film/eternal-sunshine-of-the-spotless-mind/": 1612592186,
+            "/imurr/film/eternal-sunshine-of-the-spotless-mind/": 1612569403,
+            "/nickhaag/film/eternal-sunshine-of-the-spotless-mind/": 1612486973,
+            "/meflodlyyy/film/eternal-sunshine-of-the-spotless-mind/": 1612435673,
+            "/vwlentina/film/eternal-sunshine-of-the-spotless-mind/": 1612419437,
+            "/cysn/film/eternal-sunshine-of-the-spotless-mind/": 1612397294,
+            "/kesiacabral/film/eternal-sunshine-of-the-spotless-mind/": 1613659387,
+            "/andyseesmovies/film/eternal-sunshine-of-the-spotless-mind/": 1613633166,
+            "/ladymidnigth/film/eternal-sunshine-of-the-spotless-mind/": 1613600446,
+            "/eylisz/film/eternal-sunshine-of-the-spotless-mind/": 1613273725,
+            "/sparklemotion12/film/eternal-sunshine-of-the-spotless-mind/": 1613249972,
+            "/joshinha_/film/eternal-sunshine-of-the-spotless-mind/": 1613247568,
+            "/sigmarron/film/eternal-sunshine-of-the-spotless-mind/": 1613181406,
+            "/tearapy360/film/eternal-sunshine-of-the-spotless-mind/": 1613135424,
+            "/uklily/film/eternal-sunshine-of-the-spotless-mind/": 1613111563,
+            "/krosas14/film/eternal-sunshine-of-the-spotless-mind/": 1613109902,
+            "/tetecoavalia/film/eternal-sunshine-of-the-spotless-mind/": 1613102687,
+            "/tintarapanont/film/eternal-sunshine-of-the-spotless-mind/": 1613049360,
+            "/aleenar_xx/film/eternal-sunshine-of-the-spotless-mind/": 1613032859,
+            "/iammusic/film/eternal-sunshine-of-the-spotless-mind/": 1612981020,
+            "/aliannamin/film/eternal-sunshine-of-the-spotless-mind/": 1612949352,
+            "/latexreveal/film/eternal-sunshine-of-the-spotless-mind/": 1612942136,
+            "/hewhoknows/film/eternal-sunshine-of-the-spotless-mind/": 1612871190,
+            "/swtrl/film/eternal-sunshine-of-the-spotless-mind/": 1612796889,
+            "/alyshacr4ney/film/eternal-sunshine-of-the-spotless-mind/": 1612742381,
+            "/bobokvadze/film/eternal-sunshine-of-the-spotless-mind/": 1612594163,
+            "/lluucy_/film/eternal-sunshine-of-the-spotless-mind/": 1612510290,
+            "/rata_de_tijuana/film/eternal-sunshine-of-the-spotless-mind/": 1612325442,
+            "/ginakerrero/film/eternal-sunshine-of-the-spotless-mind/": 1610985892,
+            "/jdawgg20/film/eternal-sunshine-of-the-spotless-mind/": 1612151799,
+            "/heitoraapenas/film/eternal-sunshine-of-the-spotless-mind/": 1611954323,
+            "/septica/film/eternal-sunshine-of-the-spotless-mind/": 1611942242,
+            "/ad5rs/film/eternal-sunshine-of-the-spotless-mind/": 1611917978,
+            "/zuzivet/film/eternal-sunshine-of-the-spotless-mind/": 1611780926,
+            "/t2ulipyuri/film/eternal-sunshine-of-the-spotless-mind/": 1611762327,
+            "/tobik1/film/eternal-sunshine-of-the-spotless-mind/": 1611761673,
+            "/sxriina/film/eternal-sunshine-of-the-spotless-mind/": 1611724543,
+            "/gyko/film/eternal-sunshine-of-the-spotless-mind/": 1611719806,
+            "/_ameliaalam/film/eternal-sunshine-of-the-spotless-mind/": 1611644958,
+            "/lucyhindle/film/eternal-sunshine-of-the-spotless-mind/": 1611610273,
+            "/ilaydaddy/film/eternal-sunshine-of-the-spotless-mind/": 1611507467,
+            "/dustblue_m/film/eternal-sunshine-of-the-spotless-mind/": 1611451214,
+            "/tazxr/film/eternal-sunshine-of-the-spotless-mind/": 1611371647,
+            "/microwava0/film/eternal-sunshine-of-the-spotless-mind/": 1611347853,
+            "/um4west0n/film/eternal-sunshine-of-the-spotless-mind/": 1611336839,
+            "/supernovaaas/film/eternal-sunshine-of-the-spotless-mind/1/": 1611329173,
+            "/sheispatria/film/eternal-sunshine-of-the-spotless-mind/": 1611327522,
+            "/shushgaming/film/eternal-sunshine-of-the-spotless-mind/": 1611309207,
+            "/frostedpetals17/film/eternal-sunshine-of-the-spotless-mind/": 1611230147,
+            "/11runka/film/eternal-sunshine-of-the-spotless-mind/": 1611218997,
+            "/_alimomac/film/eternal-sunshine-of-the-spotless-mind/": 1611144095,
+            "/doodooboy/film/eternal-sunshine-of-the-spotless-mind/": 1611125167,
+            "/ayesha_kamran77/film/eternal-sunshine-of-the-spotless-mind/": 1611112923,
+            "/f_watchesfilms/film/eternal-sunshine-of-the-spotless-mind/": 1611110930,
+            "/waffl3monst3r/film/eternal-sunshine-of-the-spotless-mind/": 1611085385,
+            "/dummy_boredom/film/eternal-sunshine-of-the-spotless-mind/": 1608714714,
+            "/inci17/film/eternal-sunshine-of-the-spotless-mind/": 1611007790,
+            "/asma1241/film/eternal-sunshine-of-the-spotless-mind/1/": 1610949775,
+            "/ylaa0/film/eternal-sunshine-of-the-spotless-mind/": 1603466896,
+            "/fhnish1/film/eternal-sunshine-of-the-spotless-mind/": 1610901922,
+            "/vituuuu14/film/eternal-sunshine-of-the-spotless-mind/": 1610767241,
+            "/maddiebourque/film/eternal-sunshine-of-the-spotless-mind/1/": 1610766808,
+            "/pauctrss/film/eternal-sunshine-of-the-spotless-mind/": 1610758855,
+            "/chrishpb/film/eternal-sunshine-of-the-spotless-mind/": 1610512681,
+            "/peppstark/film/eternal-sunshine-of-the-spotless-mind/": 1610449422,
+            "/ceyyyliiin/film/eternal-sunshine-of-the-spotless-mind/": 1610420905,
+            "/chaz_and_lil/film/eternal-sunshine-of-the-spotless-mind/": 1610355212,
+            "/kooverse08/film/eternal-sunshine-of-the-spotless-mind/": 1610353227,
+            "/scintillio/film/eternal-sunshine-of-the-spotless-mind/": 1610319034,
+            "/_httpskor/film/eternal-sunshine-of-the-spotless-mind/": 1610318955,
+            "/beaiea/film/eternal-sunshine-of-the-spotless-mind/": 1610302405,
+            "/figgyz/film/eternal-sunshine-of-the-spotless-mind/": 1610202332,
+            "/cedistic/film/eternal-sunshine-of-the-spotless-mind/": 1610129648,
+            "/silvrfine/film/eternal-sunshine-of-the-spotless-mind/": 1610122856,
+            "/siomai_atbp/film/eternal-sunshine-of-the-spotless-mind/": 1610113833,
+            "/supercoolmila/film/eternal-sunshine-of-the-spotless-mind/": 1610086182,
+            "/_soum/film/eternal-sunshine-of-the-spotless-mind/": 1610082336,
+            "/jrmrnh__/film/eternal-sunshine-of-the-spotless-mind/": 1610058649,
+            "/dyslekiks/film/eternal-sunshine-of-the-spotless-mind/": 1610058609,
+            "/stonesc_ruud/film/eternal-sunshine-of-the-spotless-mind/": 1610052597,
+            "/chimkenborger/film/eternal-sunshine-of-the-spotless-mind/": 1610030812,
+            "/fernandacordei/film/eternal-sunshine-of-the-spotless-mind/": 1609953649,
+            "/jxliqnkq/film/eternal-sunshine-of-the-spotless-mind/": 1609893030,
+            "/danargalaxy0/film/eternal-sunshine-of-the-spotless-mind/": 1609880212,
+            "/funesfilm/film/eternal-sunshine-of-the-spotless-mind/": 1609741274,
+            "/yijinggg/film/eternal-sunshine-of-the-spotless-mind/": 1609672074,
+            "/kadenjoiner/film/eternal-sunshine-of-the-spotless-mind/": 1609668736,
+            "/haydagi/film/eternal-sunshine-of-the-spotless-mind/": 1609655182,
+            "/nat_pp/film/eternal-sunshine-of-the-spotless-mind/": 1609632057,
+            "/candeiita/film/eternal-sunshine-of-the-spotless-mind/": 1609523956,
+            "/yovathegoat/film/eternal-sunshine-of-the-spotless-mind/": 1609482497,
+            "/tiannatenyah/film/eternal-sunshine-of-the-spotless-mind/": 1609476390,
+            "/ogostosa/film/eternal-sunshine-of-the-spotless-mind/": 1609437460,
+            "/user15082007000/film/eternal-sunshine-of-the-spotless-mind/": 1609351263,
+            "/maitelocax/film/eternal-sunshine-of-the-spotless-mind/": 1609245092,
+            "/blindsidebilly/film/eternal-sunshine-of-the-spotless-mind/": 1609176228,
+            "/mitrovicv/film/eternal-sunshine-of-the-spotless-mind/": 1609133909,
+            "/galeon68/film/eternal-sunshine-of-the-spotless-mind/": 1608945804,
+            "/leulal/film/eternal-sunshine-of-the-spotless-mind/": 1608843474,
+            "/niamhlucy07/film/eternal-sunshine-of-the-spotless-mind/": 1608826734,
+            "/malufernands/film/eternal-sunshine-of-the-spotless-mind/": 1608824504,
+            "/scoobydoo__/film/eternal-sunshine-of-the-spotless-mind/": 1608768863,
+            "/maxglen1/film/eternal-sunshine-of-the-spotless-mind/": 1608765492,
+            "/manusbg/film/eternal-sunshine-of-the-spotless-mind/": 1608749659,
+            "/dxlanda/film/eternal-sunshine-of-the-spotless-mind/": 1608740893,
+            "/cvety_ninova04/film/eternal-sunshine-of-the-spotless-mind/": 1608653202,
+            "/eecooosssss/film/eternal-sunshine-of-the-spotless-mind/": 1608534922,
+            "/sare86/film/eternal-sunshine-of-the-spotless-mind/": 1608465789,
+            "/dddelicious/film/eternal-sunshine-of-the-spotless-mind/1/": 1608451735,
+            "/porsiempremilie/film/eternal-sunshine-of-the-spotless-mind/": 1608437835,
+            "/mayrsantos/film/eternal-sunshine-of-the-spotless-mind/": 1608347516,
+            "/georgia483/film/eternal-sunshine-of-the-spotless-mind/": 1608326473,
+            "/hrithikaitis/film/eternal-sunshine-of-the-spotless-mind/": 1608259751,
+            "/sharinho/film/eternal-sunshine-of-the-spotless-mind/": 1608244690,
+            "/pwonie/film/eternal-sunshine-of-the-spotless-mind/": 1613725805,
+            "/cinemapnkfaresi/film/eternal-sunshine-of-the-spotless-mind/": 1613689851,
+            "/autasaurus/film/eternal-sunshine-of-the-spotless-mind/": 1613673531,
+            "/phoevie/film/eternal-sunshine-of-the-spotless-mind/2/": 1613624672,
+            "/nicooolee/film/eternal-sunshine-of-the-spotless-mind/": 1613622938,
+            "/boxchocolate/film/eternal-sunshine-of-the-spotless-mind/": 1613621145,
+            "/whitsmovies/film/eternal-sunshine-of-the-spotless-mind/": 1613615202,
+            "/thakuriaa/film/eternal-sunshine-of-the-spotless-mind/": 1613601262,
+            "/flimlover3000/film/eternal-sunshine-of-the-spotless-mind/": 1613596829,
+            "/wifeofpunisher/film/eternal-sunshine-of-the-spotless-mind/": 1613573819,
+            "/llsmjae_/film/eternal-sunshine-of-the-spotless-mind/": 1613566504,
+            "/ayen_wav/film/eternal-sunshine-of-the-spotless-mind/1/": 1613502983,
+            "/penjaminstrang/film/eternal-sunshine-of-the-spotless-mind/": 1613482356,
+            "/miaaapoo/film/eternal-sunshine-of-the-spotless-mind/": 1613474867,
+            "/johncamp/film/eternal-sunshine-of-the-spotless-mind/1/": 1613461747,
+            "/hannahstone15/film/eternal-sunshine-of-the-spotless-mind/": 1613460833,
+            "/gomessx_/film/eternal-sunshine-of-the-spotless-mind/": 1613447051,
+            "/johnmark19/film/eternal-sunshine-of-the-spotless-mind/": 1613446998,
+            "/baffoon1234/film/eternal-sunshine-of-the-spotless-mind/": 1613446282,
+            "/shayneevans/film/eternal-sunshine-of-the-spotless-mind/1/": 1613428845,
+            "/ifonly1/film/eternal-sunshine-of-the-spotless-mind/": 1613424472,
+            "/treyj33/film/eternal-sunshine-of-the-spotless-mind/": 1613413755,
+            "/alysiagutierrez/film/eternal-sunshine-of-the-spotless-mind/": 1613401214,
+            "/joyebade/film/eternal-sunshine-of-the-spotless-mind/1/": 1613384892,
+            "/p0pcornbutter/film/eternal-sunshine-of-the-spotless-mind/": 1613366072,
+            "/dayana_b/film/eternal-sunshine-of-the-spotless-mind/1/": 1613362263,
+            "/dr1ft2008/film/eternal-sunshine-of-the-spotless-mind/": 1613335190,
+            "/fatherofmovie/film/eternal-sunshine-of-the-spotless-mind/": 1613334458,
+            "/aylwindheryan/film/eternal-sunshine-of-the-spotless-mind/": 1613328061,
+            "/andr6as/film/eternal-sunshine-of-the-spotless-mind/": 1613300812,
+            "/lillianceleste1/film/eternal-sunshine-of-the-spotless-mind/1/": 1613300508,
+            "/w1lliamlii/film/eternal-sunshine-of-the-spotless-mind/1/": 1613289807,
+            "/valdesg/film/eternal-sunshine-of-the-spotless-mind/": 1613240757,
+            "/movieepicsauce/film/eternal-sunshine-of-the-spotless-mind/": 1613239903,
+            "/leopadiii/film/eternal-sunshine-of-the-spotless-mind/": 1613224732,
+            "/homogenika/film/eternal-sunshine-of-the-spotless-mind/": 1613211657,
+            "/s0ulx2/film/eternal-sunshine-of-the-spotless-mind/": 1613713778,
+            "/uveys21/film/eternal-sunshine-of-the-spotless-mind/": 1613704042,
+            "/pinterestwh0re/film/eternal-sunshine-of-the-spotless-mind/": 1613694860,
+            "/martinbias/film/eternal-sunshine-of-the-spotless-mind/": 1613683546,
+            "/baharstark/film/eternal-sunshine-of-the-spotless-mind/": 1613643178,
+            "/danielledelt/film/eternal-sunshine-of-the-spotless-mind/": 1613612706,
+            "/mxaryanaz/film/eternal-sunshine-of-the-spotless-mind/": 1613590499,
+            "/wnnandi/film/eternal-sunshine-of-the-spotless-mind/": 1613571911,
+            "/mirna0/film/eternal-sunshine-of-the-spotless-mind/": 1613568788,
+            "/hughtdoge/film/eternal-sunshine-of-the-spotless-mind/": 1613554998,
+            "/jaeyoung15/film/eternal-sunshine-of-the-spotless-mind/": 1613523910,
+            "/pirate_smile/film/eternal-sunshine-of-the-spotless-mind/": 1613513495,
+            "/sofidopey/film/eternal-sunshine-of-the-spotless-mind/1/": 1613506094,
+            "/eldondabeast/film/eternal-sunshine-of-the-spotless-mind/": 1613503155,
+            "/akeiueo/film/eternal-sunshine-of-the-spotless-mind/": 1613493155,
+            "/onlyfanssanxo/film/eternal-sunshine-of-the-spotless-mind/": 1613489527,
+            "/drivetyler/film/eternal-sunshine-of-the-spotless-mind/": 1613466359,
+            "/nyjss_x/film/eternal-sunshine-of-the-spotless-mind/1/": 1613464194,
+            "/pondlilypip/film/eternal-sunshine-of-the-spotless-mind/": 1613460416,
+            "/orngieee/film/eternal-sunshine-of-the-spotless-mind/": 1613454695,
+            "/martooe/film/eternal-sunshine-of-the-spotless-mind/": 1613438746,
+            "/iitzjulia/film/eternal-sunshine-of-the-spotless-mind/": 1613440828,
+            "/sebastiansz/film/eternal-sunshine-of-the-spotless-mind/": 1613426994,
+            "/alexeii64/film/eternal-sunshine-of-the-spotless-mind/": 1613402932,
+            "/grubyseba17/film/eternal-sunshine-of-the-spotless-mind/": 1613392973,
+            "/mazzuca_anthony/film/eternal-sunshine-of-the-spotless-mind/": 1613388389,
+            "/tbretl/film/eternal-sunshine-of-the-spotless-mind/": 1613382228,
+            "/ollipi/film/eternal-sunshine-of-the-spotless-mind/": 1613361915,
+            "/siladybirdto/film/eternal-sunshine-of-the-spotless-mind/": 1613350053,
+            "/jcarson03/film/eternal-sunshine-of-the-spotless-mind/": 1613349051,
+            "/luke_1214/film/eternal-sunshine-of-the-spotless-mind/": 1613347259,
+            "/g2jota/film/eternal-sunshine-of-the-spotless-mind/": 1613331139,
+            "/mcmento/film/eternal-sunshine-of-the-spotless-mind/": 1613326236,
+            "/lesyxdemi/film/eternal-sunshine-of-the-spotless-mind/1/": 1613315273,
+            "/haiiryethniic/film/eternal-sunshine-of-the-spotless-mind/": 1613307073,
+            "/anavarro15/film/eternal-sunshine-of-the-spotless-mind/": 1613305270,
+            "/cooperjtaylor/film/eternal-sunshine-of-the-spotless-mind/": 1613727888,
+            "/tommywiseau2/film/eternal-sunshine-of-the-spotless-mind/": 1613727884,
+            "/migstell/film/eternal-sunshine-of-the-spotless-mind/1/": 1613724874,
+            "/everyjoalatonce/film/eternal-sunshine-of-the-spotless-mind/": 1613719827,
+            "/chiksimo3/film/eternal-sunshine-of-the-spotless-mind/": 1613718697,
+            "/afriawan/film/eternal-sunshine-of-the-spotless-mind/": 1590595201,
+            "/ishiiika/film/eternal-sunshine-of-the-spotless-mind/": 1613685301,
+            "/antoniorami/film/eternal-sunshine-of-the-spotless-mind/": 1613678809,
+            "/anajaqz/film/eternal-sunshine-of-the-spotless-mind/2/": 1613673995,
+            "/hirthick_24/film/eternal-sunshine-of-the-spotless-mind/": 1613668177,
+            "/driscollgwen_/film/eternal-sunshine-of-the-spotless-mind/": 1613649919,
+            "/sierrasavior/film/eternal-sunshine-of-the-spotless-mind/": 1613649637,
+            "/lauu53/film/eternal-sunshine-of-the-spotless-mind/": 1613649508,
+            "/wanabejasontodd/film/eternal-sunshine-of-the-spotless-mind/": 1613640539,
+            "/chayanhudait/film/eternal-sunshine-of-the-spotless-mind/": 1613635128,
+            "/entity1611/film/eternal-sunshine-of-the-spotless-mind/1/": 1613632995,
+            "/alexpskd/film/eternal-sunshine-of-the-spotless-mind/": 1613620834,
+            "/flapadoodlepood/film/eternal-sunshine-of-the-spotless-mind/": 1613605101,
+            "/buugleem/film/eternal-sunshine-of-the-spotless-mind/1/": 1613604020,
+            "/jeidzuh/film/eternal-sunshine-of-the-spotless-mind/1/": 1613594008,
+            "/skrlelapunke/film/eternal-sunshine-of-the-spotless-mind/": 1613573893,
+            "/doomlord420/film/eternal-sunshine-of-the-spotless-mind/1/": 1613573779,
+            "/idilgnselii/film/eternal-sunshine-of-the-spotless-mind/": 1613573678,
+            "/girlslikecakes/film/eternal-sunshine-of-the-spotless-mind/": 1613573586,
+            "/emma_hm/film/eternal-sunshine-of-the-spotless-mind/": 1613569392,
+            "/aris29/film/eternal-sunshine-of-the-spotless-mind/1/": 1613566455,
+            "/bluebanistersbb/film/eternal-sunshine-of-the-spotless-mind/": 1613561681,
+            "/2greasy4u/film/eternal-sunshine-of-the-spotless-mind/1/": 1613560555,
+            "/m3lzlyx/film/eternal-sunshine-of-the-spotless-mind/": 1613547713,
+            "/chaseperll/film/eternal-sunshine-of-the-spotless-mind/": 1613546509,
+            "/andrikxd/film/eternal-sunshine-of-the-spotless-mind/": 1613530692,
+            "/jjaycykva/film/eternal-sunshine-of-the-spotless-mind/": 1613526183,
+            "/aubsgryglewicz/film/eternal-sunshine-of-the-spotless-mind/": 1613498098,
+            "/janemdn/film/eternal-sunshine-of-the-spotless-mind/": 1613496091,
+            "/genzeeee/film/eternal-sunshine-of-the-spotless-mind/": 1613486406,
+            "/minavye/film/eternal-sunshine-of-the-spotless-mind/1/": 1613483303
+          },
+          "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+          "reviews_sem_data": 0,
+          "janela_temporal": "nao_calculada (depende de data)",
+          "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+          "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+          "texto": "integral declarado pelo exportador (truncada=false)",
+          "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+          "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+        },
+        "paises_tmdb": [
+          "US"
+        ]
+      },
+      "buckets": [
+        {
+          "bucket": "negativas",
+          "alvo": 40,
+          "modo": "reduzido",
+          "estado_piso": "completa",
+          "n_validas": 35,
+          "composicao_alvo": {
+            "0.5": 3,
+            "1.0": 7,
+            "1.5": 4,
+            "2.0": 26
+          },
+          "composicao_atingida": {
+            "0.5": 9,
+            "1.0": 6,
+            "1.5": 6,
+            "2.0": 14
+          },
+          "cascata_por_degrau": {
+            "150": 35
+          },
+          "deficit_redistribuido": 8,
+          "distribuicao_pagina_origem": {
+            "n": 35,
+            "min": 1,
+            "max": 1,
+            "p5": 1,
+            "p50": 1,
+            "p95": 1,
+            "fracao_profunda": null
+          },
+          "janela_amostra": {
+            "n": 35,
+            "min": "2025-09-09",
+            "max": "2026-12-03",
+            "p5": "2026-11-14",
+            "p50": "2026-11-29",
+            "p95": "2026-12-02"
+          },
+          "niveis": [
+            {
+              "nivel": 0.5,
+              "n_validas": 9,
+              "n_alvo": 3,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 0,
+              "n_descartadas_curtas": 27,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 0,
+                "abaixo_min_chars": 27,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            },
+            {
+              "nivel": 1.0,
+              "n_validas": 6,
+              "n_alvo": 7,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 2,
+              "n_descartadas_curtas": 28,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 2,
+                "abaixo_min_chars": 28,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            },
+            {
+              "nivel": 1.5,
+              "n_validas": 6,
+              "n_alvo": 4,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 0,
+              "n_descartadas_curtas": 30,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 0,
+                "abaixo_min_chars": 30,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            },
+            {
+              "nivel": 2.0,
+              "n_validas": 14,
+              "n_alvo": 26,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 1,
+              "n_descartadas_curtas": 21,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 1,
+                "abaixo_min_chars": 21,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            }
+          ],
+          "temas": [
+            {
+              "tema": "Personagens sem química e desinteressantes",
+              "mencoes_aproximadas": 12,
+              "n_reviews_analisadas": 35,
+              "exemplo_parafraseado": "A química entre os protagonistas é inexistente e os personagens soam rasos, tornando impossível se importar com o relacionamento ou torcer por eles.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Ritmo lento e entediante",
+              "mencoes_aproximadas": 10,
+              "n_reviews_analisadas": 35,
+              "exemplo_parafraseado": "O filme é arrastado e repetitivo, com pessoas relatando sono ou vontade de desistir antes do final.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "O filme é arrastado e repetitivo, com várias pessoas relatando sono ou vontade de desistir antes do final."
+            },
+            {
+              "tema": "Narrativa confusa",
+              "mencoes_aproximadas": 8,
+              "n_reviews_analisadas": 35,
+              "exemplo_parafraseado": "A história é difícil de acompanhar, com uma estrutura que confunde e detalhes que não fazem sentido para espectadores.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "A história é difícil de acompanhar, com uma estrutura que confunde e detalhes que não fazem sentido para parte do público."
+            },
+            {
+              "tema": "Conceito melhor que a execução",
+              "mencoes_aproximadas": 7,
+              "n_reviews_analisadas": 35,
+              "exemplo_parafraseado": "A premissa é interessante, mas a forma como foi desenvolvida decepciona e não explora todo o potencial da ideia.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Personagens e relacionamento problemáticos",
+              "mencoes_aproximadas": 6,
+              "n_reviews_analisadas": 35,
+              "exemplo_parafraseado": "O casal central é visto como tóxico e o filme romantiza comportamentos questionáveis, com figuras femininas reduzidas a estereótipos.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Expectativa frustrada e hype excessivo",
+              "mencoes_aproximadas": 5,
+              "n_reviews_analisadas": 35,
+              "exemplo_parafraseado": "A obra não corresponde à fama que tem, e pessoas saíram decepcionadas por não sentir o impacto emocional prometido.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "A obra não corresponde à fama que tem, e muitas pessoas saíram decepcionadas por não sentir o impacto emocional prometido."
+            }
+          ],
+          "observacao_geral": "As reviews negativas apontam principalmente para a falta de conexão com os personagens e o ritmo arrastado, além de uma execução que não faz jus ao conceito. Este grupo também critica a romantização de relações problemáticas e a confusão narrativa.",
+          "idioma_invalido": false,
+          "escopo_suspeito": false,
+          "share_real": 2
+        },
+        {
+          "bucket": "medianas",
+          "alvo": 40,
+          "modo": "completo",
+          "estado_piso": "completa",
+          "n_validas": 40,
+          "composicao_alvo": {
+            "2.5": 6,
+            "3.0": 34
+          },
+          "composicao_atingida": {
+            "2.5": 17,
+            "3.0": 23
+          },
+          "cascata_por_degrau": {
+            "150": 40
+          },
+          "deficit_redistribuido": 11,
+          "distribuicao_pagina_origem": {
+            "n": 40,
+            "min": 1,
+            "max": 1,
+            "p5": 1,
+            "p50": 1,
+            "p95": 1,
+            "fracao_profunda": null
+          },
+          "janela_amostra": {
+            "n": 40,
+            "min": "2026-07-25",
+            "max": "2026-12-03",
+            "p5": "2026-11-25",
+            "p50": "2026-11-30",
+            "p95": "2026-12-02"
+          },
+          "niveis": [
+            {
+              "nivel": 2.5,
+              "n_validas": 17,
+              "n_alvo": 6,
+              "n_brutas": 108,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 3,
+              "n_descartadas_curtas": 77,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 3,
+                "abaixo_min_chars": 77,
+                "excedente_cota": 11,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            },
+            {
+              "nivel": 3.0,
+              "n_validas": 23,
+              "n_alvo": 34,
+              "n_brutas": 108,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 1,
+              "n_descartadas_curtas": 84,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 1,
+                "abaixo_min_chars": 84,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            }
+          ],
+          "temas": [
+            {
+              "tema": "Conexão emocional limitada",
+              "mencoes_aproximadas": 15,
+              "n_reviews_analisadas": 40,
+              "exemplo_parafraseado": "Reviews medianas relatam que, apesar de reconhecerem qualidades na obra, não conseguiram se envolver afetivamente com o casal nem se identificar com a história, descrevendo o filme como tecnicamente competente e ainda assim distante do ponto de vista sentimental.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Ritmo lento e partes arrastadas",
+              "mencoes_aproximadas": 9,
+              "n_reviews_analisadas": 40,
+              "exemplo_parafraseado": "O ritmo é percebido como lento e certas sequências soam prolongadas, o que prejudica o interesse de quem assiste.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "O ritmo é percebido como lento e algumas sequências soam prolongadas, o que prejudica o interesse de quem assiste."
+            },
+            {
+              "tema": "Relação central tóxica ou problemática",
+              "mencoes_aproximadas": 8,
+              "n_reviews_analisadas": 40,
+              "exemplo_parafraseado": "A dinâmica do casal é vista como disfuncional e pouco saudável, com comportamentos que geram desconforto em vez de identificação.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Roteiro confuso e pouco claro",
+              "mencoes_aproximadas": 7,
+              "n_reviews_analisadas": 40,
+              "exemplo_parafraseado": "A narrativa é considerada confusa em certos momentos, dificultando o entendimento do que está acontecendo na tela.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "A narrativa é considerada confusa em vários momentos, dificultando o entendimento do que está acontecendo na tela."
+            },
+            {
+              "tema": "Expectativa alta frustrada",
+              "mencoes_aproximadas": 6,
+              "n_reviews_analisadas": 40,
+              "exemplo_parafraseado": "A expectativa criada antes de assistir não se confirma, gerando decepção para quem esperava uma experiência mais marcante.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Qualidades técnicas e conceito interessante",
+              "mencoes_aproximadas": 5,
+              "n_reviews_analisadas": 40,
+              "exemplo_parafraseado": "A fotografia, a edição e os efeitos especiais são elogiados, assim como a premissa original, mesmo quando o resultado geral não agrada.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            }
+          ],
+          "observacao_geral": "As reviews medianas destacam uma experiência morna: reconhecem o conceito e a qualidade técnica, mas apontam falta de conexão emocional, ritmo lento e relação central problemática como os principais motivos para a nota intermediária.",
+          "idioma_invalido": false,
+          "escopo_suspeito": false,
+          "quantidade_fallback": "aceito",
+          "share_real": 9
+        },
+        {
+          "bucket": "positivas",
+          "alvo": 40,
+          "modo": "completo",
+          "estado_piso": "completa",
+          "n_validas": 40,
+          "composicao_alvo": {
+            "3.5": 4,
+            "4.0": 12,
+            "4.5": 7,
+            "5.0": 17
+          },
+          "composicao_atingida": {
+            "3.5": 10,
+            "4.0": 12,
+            "4.5": 7,
+            "5.0": 11
+          },
+          "cascata_por_degrau": {
+            "150": 40
+          },
+          "deficit_redistribuido": 6,
+          "distribuicao_pagina_origem": {
+            "n": 40,
+            "min": 1,
+            "max": 1,
+            "p5": 1,
+            "p50": 1,
+            "p95": 1,
+            "fracao_profunda": null
+          },
+          "janela_amostra": {
+            "n": 40,
+            "min": "2023-12-13",
+            "max": "2026-12-03",
+            "p5": "2026-09-26",
+            "p50": "2026-12-02",
+            "p95": "2026-12-03"
+          },
+          "niveis": [
+            {
+              "nivel": 3.5,
+              "n_validas": 10,
+              "n_alvo": 4,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 0,
+              "n_descartadas_curtas": 21,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 0,
+                "abaixo_min_chars": 21,
+                "excedente_cota": 5,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            },
+            {
+              "nivel": 4.0,
+              "n_validas": 12,
+              "n_alvo": 12,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 1,
+              "n_descartadas_curtas": 23,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 1,
+                "abaixo_min_chars": 23,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            },
+            {
+              "nivel": 4.5,
+              "n_validas": 7,
+              "n_alvo": 7,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 0,
+              "n_descartadas_curtas": 28,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 0,
+                "abaixo_min_chars": 28,
+                "excedente_cota": 1,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            },
+            {
+              "nivel": 5.0,
+              "n_validas": 11,
+              "n_alvo": 17,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 3,
+              "n_descartadas_curtas": 22,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 3,
+                "abaixo_min_chars": 22,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            }
+          ],
+          "temas": [
+            {
+              "tema": "Impacto emocional e choro",
+              "mencoes_aproximadas": 18,
+              "n_reviews_analisadas": 40,
+              "exemplo_parafraseado": "Pessoas relatam que o filme as fez chorar ou se emocionar profundamente, com reviews dizendo que a história as tocou de forma intensa e duradoura.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "Várias pessoas relatam que o filme as fez chorar ou se emocionar profundamente, com algumas dizendo que a história as tocou de forma intensa e duradoura."
+            },
+            {
+              "tema": "Memória e apagamento",
+              "mencoes_aproximadas": 15,
+              "n_reviews_analisadas": 40,
+              "exemplo_parafraseado": "O tema central do filme, sobre apagar memórias, é bastante discutido, com espectadores refletindo sobre se valeria a pena esquecer certas lembranças ou não.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Atuações e elenco",
+              "mencoes_aproximadas": 10,
+              "n_reviews_analisadas": 40,
+              "exemplo_parafraseado": "Espectadores elogiam as atuações, especialmente a de Jim Carrey em um papel sério, e a química entre os protagonistas.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "Muitos elogiam as atuações, especialmente a de Jim Carrey em um papel sério, e a química entre os protagonistas."
+            },
+            {
+              "tema": "Roteiro e estrutura narrativa",
+              "mencoes_aproximadas": 9,
+              "n_reviews_analisadas": 40,
+              "exemplo_parafraseado": "A forma como a história é contada, com idas e vindas no tempo e exploração das memórias, é destacada como criativa e envolvente, embora espectadores achem confusa no início.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "A forma como a história é contada, com idas e vindas no tempo e exploração das memórias, é destacada como criativa e envolvente, embora alguns achem confusa no início."
+            },
+            {
+              "tema": "Identificação com os personagens",
+              "mencoes_aproximadas": 8,
+              "n_reviews_analisadas": 40,
+              "exemplo_parafraseado": "Espectadores se identificam com os personagens, especialmente com Clementine, e relatam que a história espelha suas próprias experiências amorosas ou emocionais.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "Vários espectadores se identificam com os personagens, especialmente com Clementine, e relatam que a história espelha suas próprias experiências amorosas ou emocionais."
+            },
+            {
+              "tema": "Reflexão sobre relacionamentos",
+              "mencoes_aproximadas": 7,
+              "n_reviews_analisadas": 40,
+              "exemplo_parafraseado": "O filme provoca reflexões sobre amor, dor e a complexidade dos relacionamentos, com espectadores considerando a relação retratada tóxica, mas ainda assim válida por sua profundidade.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "O filme provoca reflexões sobre amor, dor e a complexidade dos relacionamentos, com alguns considerando a relação retratada tóxica, mas ainda assim válida por sua profundidade."
+            }
+          ],
+          "observacao_geral": "As reviews positivas destacam o forte impacto emocional do filme, elogiando as atuações, a estrutura narrativa e a forma como aborda memória e relacionamentos. Este grupo demonstra grande identificação com os personagens e valoriza a capacidade da obra de provocar reflexão e emoção.",
+          "idioma_invalido": false,
+          "escopo_suspeito": false,
+          "share_real": 88
+        }
+      ],
+      "eixos": {
+        "taxonomia_id": "ebab2667de74",
+        "margem": {
+          "lei": "lift^2 * n >= 2085136/1000000",
+          "constante_quadrada": [
+            2085136,
+            1000000
+          ],
+          "n": 35,
+          "limiar_pp": 24.41
+        },
+        "margem_lift_pp": 24.41,
+        "linhas": [
+          {
+            "eixo": "ritmo",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 5,
+                "de_n": 35,
+                "freq_pct": 14.3,
+                "lift_pp": -3.2,
+                "acima_da_margem": false,
+                "tema": "Ritmo lento e entediante",
+                "exemplo_parafraseado": "O filme é arrastado e repetitivo, com pessoas relatando sono ou vontade de desistir antes do final.",
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 7,
+                "de_n": 40,
+                "freq_pct": 17.5,
+                "lift_pp": 3.2,
+                "acima_da_margem": false,
+                "tema": "Ritmo lento e partes arrastadas",
+                "exemplo_parafraseado": "O ritmo é percebido como lento e certas sequências soam prolongadas, o que prejudica o interesse de quem assiste.",
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 2,
+                "de_n": 40,
+                "freq_pct": 5.0,
+                "lift_pp": -12.5,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": null,
+              "medianas": null,
+              "positivas": null
+            }
+          },
+          {
+            "eixo": "atuacao",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 8,
+                "de_n": 35,
+                "freq_pct": 22.9,
+                "lift_pp": 0.4,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 4,
+                "de_n": 40,
+                "freq_pct": 10.0,
+                "lift_pp": -12.9,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 9,
+                "de_n": 40,
+                "freq_pct": 22.5,
+                "lift_pp": -0.4,
+                "acima_da_margem": false,
+                "tema": "Atuações e elenco",
+                "exemplo_parafraseado": "Espectadores elogiam as atuações, especialmente a de Jim Carrey em um papel sério, e a química entre os protagonistas.",
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": null,
+              "medianas": null,
+              "positivas": null
+            }
+          },
+          {
+            "eixo": "direcao_imagem",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 7,
+                "de_n": 35,
+                "freq_pct": 20.0,
+                "lift_pp": 5.0,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 6,
+                "de_n": 40,
+                "freq_pct": 15.0,
+                "lift_pp": -5.0,
+                "acima_da_margem": false,
+                "tema": "Qualidades técnicas e conceito interessante",
+                "exemplo_parafraseado": "A fotografia, a edição e os efeitos especiais são elogiados, assim como a premissa original, mesmo quando o resultado geral não agrada.",
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 4,
+                "de_n": 40,
+                "freq_pct": 10.0,
+                "lift_pp": -10.0,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": null,
+              "medianas": null,
+              "positivas": null
+            }
+          },
+          {
+            "eixo": "roteiro_estrutura",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 28,
+                "de_n": 35,
+                "freq_pct": 80.0,
+                "lift_pp": -5.0,
+                "acima_da_margem": false,
+                "tema": "Personagens sem química e desinteressantes",
+                "exemplo_parafraseado": "A química entre os protagonistas é inexistente e os personagens soam rasos, tornando impossível se importar com o relacionamento ou torcer por eles.",
+                "temas_no_mesmo_eixo": [
+                  "Narrativa confusa",
+                  "Conceito melhor que a execução",
+                  "Personagens e relacionamento problemáticos"
+                ]
+              },
+              "medianas": {
+                "mencoes": 34,
+                "de_n": 40,
+                "freq_pct": 85.0,
+                "lift_pp": 5.0,
+                "acima_da_margem": false,
+                "tema": "Relação central tóxica ou problemática",
+                "exemplo_parafraseado": "A dinâmica do casal é vista como disfuncional e pouco saudável, com comportamentos que geram desconforto em vez de identificação.",
+                "temas_no_mesmo_eixo": [
+                  "Roteiro confuso e pouco claro"
+                ]
+              },
+              "positivas": {
+                "mencoes": 29,
+                "de_n": 40,
+                "freq_pct": 72.5,
+                "lift_pp": -12.5,
+                "acima_da_margem": false,
+                "tema": "Memória e apagamento",
+                "exemplo_parafraseado": "O tema central do filme, sobre apagar memórias, é bastante discutido, com espectadores refletindo sobre se valeria a pena esquecer certas lembranças ou não.",
+                "temas_no_mesmo_eixo": [
+                  "Roteiro e estrutura narrativa"
+                ]
+              }
+            },
+            "bullet_de": {
+              "negativas": "frequencia",
+              "medianas": "frequencia",
+              "positivas": "frequencia"
+            }
+          },
+          {
+            "eixo": "som_trilha",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 4,
+                "de_n": 35,
+                "freq_pct": 11.4,
+                "lift_pp": 1.4,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 1,
+                "de_n": 40,
+                "freq_pct": 2.5,
+                "lift_pp": -8.9,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 4,
+                "de_n": 40,
+                "freq_pct": 10.0,
+                "lift_pp": -1.4,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": null,
+              "medianas": null,
+              "positivas": null
+            }
+          },
+          {
+            "eixo": "tom_atmosfera",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 6,
+                "de_n": 35,
+                "freq_pct": 17.1,
+                "lift_pp": 4.6,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 5,
+                "de_n": 40,
+                "freq_pct": 12.5,
+                "lift_pp": -4.6,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 5,
+                "de_n": 40,
+                "freq_pct": 12.5,
+                "lift_pp": -4.6,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": null,
+              "medianas": null,
+              "positivas": null
+            }
+          },
+          {
+            "eixo": "impacto_emocional",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 23,
+                "de_n": 35,
+                "freq_pct": 65.7,
+                "lift_pp": -11.8,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 24,
+                "de_n": 40,
+                "freq_pct": 60.0,
+                "lift_pp": -17.5,
+                "acima_da_margem": false,
+                "tema": "Conexão emocional limitada",
+                "exemplo_parafraseado": "Reviews medianas relatam que, apesar de reconhecerem qualidades na obra, não conseguiram se envolver afetivamente com o casal nem se identificar com a história, descrevendo o filme como tecnicamente competente e ainda assim distante do ponto de vista sentimental.",
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 31,
+                "de_n": 40,
+                "freq_pct": 77.5,
+                "lift_pp": 11.8,
+                "acima_da_margem": false,
+                "tema": "Impacto emocional e choro",
+                "exemplo_parafraseado": "Pessoas relatam que o filme as fez chorar ou se emocionar profundamente, com reviews dizendo que a história as tocou de forma intensa e duradoura.",
+                "temas_no_mesmo_eixo": [
+                  "Identificação com os personagens"
+                ]
+              }
+            },
+            "bullet_de": {
+              "negativas": "frequencia",
+              "medianas": "frequencia",
+              "positivas": "frequencia"
+            }
+          },
+          {
+            "eixo": "comparacoes",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 9,
+                "de_n": 35,
+                "freq_pct": 25.7,
+                "lift_pp": -16.8,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 9,
+                "de_n": 40,
+                "freq_pct": 22.5,
+                "lift_pp": -20.0,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 17,
+                "de_n": 40,
+                "freq_pct": 42.5,
+                "lift_pp": 16.8,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": null,
+              "medianas": null,
+              "positivas": null
+            }
+          },
+          {
+            "eixo": "expectativa",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 21,
+                "de_n": 35,
+                "freq_pct": 60.0,
+                "lift_pp": 20.0,
+                "acima_da_margem": false,
+                "tema": "Expectativa frustrada e hype excessivo",
+                "exemplo_parafraseado": "A obra não corresponde à fama que tem, e pessoas saíram decepcionadas por não sentir o impacto emocional prometido.",
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 16,
+                "de_n": 40,
+                "freq_pct": 40.0,
+                "lift_pp": -20.0,
+                "acima_da_margem": false,
+                "tema": "Expectativa alta frustrada",
+                "exemplo_parafraseado": "A expectativa criada antes de assistir não se confirma, gerando decepção para quem esperava uma experiência mais marcante.",
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 13,
+                "de_n": 40,
+                "freq_pct": 32.5,
+                "lift_pp": -27.5,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": null,
+              "medianas": null,
+              "positivas": null
+            }
+          },
+          {
+            "eixo": "critica_social",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 6,
+                "de_n": 35,
+                "freq_pct": 17.1,
+                "lift_pp": -0.4,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 7,
+                "de_n": 40,
+                "freq_pct": 17.5,
+                "lift_pp": 0.4,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 2,
+                "de_n": 40,
+                "freq_pct": 5.0,
+                "lift_pp": -12.5,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": null,
+              "medianas": null,
+              "positivas": null
+            }
+          }
+        ],
+        "contraste": "valorativo",
+        "rotulagem": {
+          "n_chamadas": 3,
+          "falharam": [],
+          "fora_da_taxonomia": {},
+          "houve_retentativa": []
+        },
+        "spec_version": "1.9.51",
+        "verificador": {
+          "aplicado": true,
+          "fonte": "execucoes/lotes/8-9-2026-12-06/eternal-sunshine-of-the-spotless-mind/classificacao/consenso_verificado.jsonl",
+          "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+        }
+      },
+      "condicoes": {
+        "vale_a_pena": [
+          {
+            "texto": "busca uma história que emocione profundamente e permaneça com você",
+            "tema_origem": "POS-A",
+            "bucket_origem": "positivas",
+            "tema_texto": "Impacto emocional e choro",
+            "rotulo_forca": "muitos"
+          },
+          {
+            "texto": "gosta de refletir sobre se apagar certas lembranças valeria a pena",
+            "tema_origem": "POS-B",
+            "bucket_origem": "positivas",
+            "tema_texto": "Memória e apagamento",
+            "rotulo_forca": "muitos"
+          },
+          {
+            "texto": "valoriza atuações sérias de Jim Carrey e a química entre os protagonistas",
+            "tema_origem": "POS-C",
+            "bucket_origem": "positivas",
+            "tema_texto": "Atuações e elenco",
+            "rotulo_forca": "alguns"
+          },
+          {
+            "texto": "aprecia uma narrativa criativa com idas e vindas no tempo, embora confusa no início",
+            "tema_origem": "POS-D",
+            "bucket_origem": "positivas",
+            "tema_texto": "Roteiro e estrutura narrativa",
+            "rotulo_forca": "alguns"
+          }
+        ],
+        "talvez_evite": [
+          {
+            "texto": "se incomoda com protagonistas de química inexistente e personagens rasos",
+            "tema_origem": "NEG-A",
+            "bucket_origem": "negativas",
+            "tema_texto": "Personagens sem química e desinteressantes",
+            "rotulo_forca": "muitos"
+          },
+          {
+            "texto": "evita um filme arrastado e repetitivo que dá sono",
+            "tema_origem": "NEG-B",
+            "bucket_origem": "negativas",
+            "tema_texto": "Ritmo lento e entediante",
+            "rotulo_forca": "muitos"
+          },
+          {
+            "texto": "se perde com uma estrutura narrativa difícil de acompanhar",
+            "tema_origem": "NEG-C",
+            "bucket_origem": "negativas",
+            "tema_texto": "Narrativa confusa",
+            "rotulo_forca": "alguns"
+          }
+        ],
+        "ordem_colunas": [
+          "vale_a_pena",
+          "talvez_evite"
+        ],
+        "peso": {
+          "vale_a_pena": {
+            "peso_pct": 88,
+            "peso_texto": "~88% das notas",
+            "nota_de_amostra": null
+          },
+          "talvez_evite": {
+            "peso_pct": 2,
+            "peso_texto": "~2% das notas",
+            "nota_de_amostra": "amostra pequena"
+          }
+        },
+        "peso_meio": null,
+        "origem": "llm",
+        "temas_pedidos": {
+          "vale_a_pena": [
+            "POS-A",
+            "POS-B",
+            "POS-C",
+            "POS-D"
+          ],
+          "talvez_evite": [
+            "NEG-A",
+            "NEG-B",
+            "NEG-C",
+            "NEG-F"
+          ]
+        },
+        "temas_saltados": {
+          "vale_a_pena": [],
+          "talvez_evite": []
+        },
+        "descartadas": [],
+        "sem_condicao_publicavel": [],
+        "par_desfeito": [],
+        "recusas_invalidas": [],
+        "retry": null,
+        "provider": "featherless",
+        "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "n_candidatos": 3,
+        "n_chamadas": 3,
+        "indice_escolhido": 0,
+        "candidatos": [
+          {
+            "indice": 0,
+            "n_condicoes": 8,
+            "n_flags": 0,
+            "flags": [],
+            "n_temas_cobertos": 8,
+            "n_temas_recusados": 0,
+            "n_temas_resolvidos": 8
+          },
+          {
+            "indice": 1,
+            "n_condicoes": 8,
+            "n_flags": 2,
+            "flags": [
+              "exemplo_verbatim"
+            ],
+            "n_temas_cobertos": 8,
+            "n_temas_recusados": 0,
+            "n_temas_resolvidos": 8
+          },
+          {
+            "indice": 2,
+            "n_condicoes": 8,
+            "n_flags": 0,
+            "flags": [],
+            "n_temas_cobertos": 8,
+            "n_temas_recusados": 0,
+            "n_temas_resolvidos": 8
+          }
+        ],
+        "uso": {
+          "prompt_tokens": 12756,
+          "completion_tokens": 938,
+          "cache_hit_tokens": 8504,
+          "cache_miss_tokens": 4252
+        },
+        "latencia_s": 4.61,
+        "spec_version": "1.9.51",
+        "variante": "experimento-briefing"
+      }
+    },
     "everything-everywhere-all-at-once": {
       "slug": "everything-everywhere-all-at-once",
       "data_coleta": "2026-08-23T00:49:52.724155+00:00",
@@ -75338,6 +77186,1845 @@ window.ESPECTRO_DATA = {
         },
         "latencia_s": 31.3,
         "spec_version": "1.9.50",
+        "variante": "experimento-briefing"
+      }
+    },
+    "finding-nemo": {
+      "slug": "finding-nemo",
+      "data_coleta": "2026-12-03T12:29:19",
+      "spec_version": "1.9.51",
+      "total_reviews_observadas": 2707822,
+      "reviews_url": "https://letterboxd.com/film/finding-nemo/reviews/",
+      "ficha": {
+        "titulo": "Procurando Nemo",
+        "sinopse_oficial": "Nemo, um jovem peixe-palhaço aventureiro, é inesperadamente levado de sua casa na Grande Barreira de Corais para o aquário do consultório de um dentista. Cabe ao seu preocupado pai Marlin e à simpática mas esquecida peixe Dory trazer Nemo para casa - encontrando tubarões vegetarianos, tartarugas surfistas, medusas hipnóticas, gaivotas esfomeadas e muito mais pelo caminho.",
+        "sinopse_fallback_en": false,
+        "generos": [
+          "Animação",
+          "Família",
+          "Aventura"
+        ],
+        "duracao_min": 100,
+        "diretor": "Andrew Stanton",
+        "diretor_transliterado": false,
+        "ano": 2003,
+        "data_estreia": "2003-05-30",
+        "fonte": "tmdb",
+        "tmdb_id": 12,
+        "tmdb_fetched_at": "2026-12-06T18:26:24+00:00",
+        "poster_path": "/djbivExXSZb0sTO8uYaaQC5vMRM.jpg",
+        "poster_largura": 1000,
+        "poster_altura": 1500,
+        "backdrop_paths": [
+          "/eCynaAOgYYiw5yN5lBwz3IxqvaW.jpg",
+          "/pDMndR1yj7WHZmLTwzLxMu16xxD.jpg",
+          "/h3uqFk7sZRJvLZDdLiFB9qwbL07.jpg",
+          "/dFYguAfeVt19qAbzJ5mArn7DEJw.jpg",
+          "/bvpI11RJbE6lHSWCrhvNC1S1MtO.jpg",
+          "/rSGmnKoHuxyjbYY0zIML7NVRy8o.jpg",
+          "/dA9uKIrqQ5Qjamm9Z0ljE2bDJ9K.jpg",
+          "/jpnwNUmph2nFzLYXhD91Xe8DYhd.jpg",
+          "/yHYl1lYhm4B1QFnLjHy6RnoryOP.jpg",
+          "/hp9xwBjFOEndoM2QBfr3kmeQuS4.jpg"
+        ],
+        "backdrop_path": "/eCynaAOgYYiw5yN5lBwz3IxqvaW.jpg",
+        "backdrop_largura": 1920,
+        "backdrop_altura": 1080,
+        "poster_sem_texto_path": "/1Ib0NO5ys46MXnnqvKSmLJjL4SU.jpg",
+        "poster_sem_texto_largura": 2000,
+        "poster_sem_texto_altura": 3000,
+        "galeria_stills": [
+          {
+            "still_path": "/eCynaAOgYYiw5yN5lBwz3IxqvaW.jpg",
+            "still_largura": 1920,
+            "still_altura": 1080
+          },
+          {
+            "still_path": "/pDMndR1yj7WHZmLTwzLxMu16xxD.jpg",
+            "still_largura": 3840,
+            "still_altura": 2160
+          },
+          {
+            "still_path": "/dFYguAfeVt19qAbzJ5mArn7DEJw.jpg",
+            "still_largura": 1920,
+            "still_altura": 1080
+          },
+          {
+            "still_path": "/dA9uKIrqQ5Qjamm9Z0ljE2bDJ9K.jpg",
+            "still_largura": 1920,
+            "still_altura": 1080
+          },
+          {
+            "still_path": "/hJngpMbprCsTyJkwmOJMefH2E1r.jpg",
+            "still_largura": 1920,
+            "still_altura": 1080
+          },
+          {
+            "still_path": "/nRgg9xfhcIoHxPAqH09vSnRwnXW.jpg",
+            "still_largura": 3840,
+            "still_altura": 2160
+          },
+          {
+            "still_path": "/6AASwDhTzI0V0JWZS8hVu6b9086.jpg",
+            "still_largura": 1920,
+            "still_altura": 1080
+          },
+          {
+            "still_path": "/21PRjBo7ma7m4EtCkolEVve6wHT.jpg",
+            "still_largura": 1280,
+            "still_altura": 720
+          },
+          {
+            "still_path": "/AgoOcm54NYUpHq3QgwLzAOByj8m.jpg",
+            "still_largura": 1800,
+            "still_altura": 1011
+          },
+          {
+            "still_path": "/5m44U8Sogk1XcYgHnmoPsWFYDz6.jpg",
+            "still_largura": 1280,
+            "still_altura": 720
+          },
+          {
+            "still_path": "/adRz9esIbHO2lQPCGsFlZKNosPx.jpg",
+            "still_largura": 1280,
+            "still_altura": 720
+          },
+          {
+            "still_path": "/mLDtrEwDWzw2BUwmScWS6iEkEc7.jpg",
+            "still_largura": 3840,
+            "still_altura": 2160
+          }
+        ],
+        "ano_fonte": null,
+        "identidade": {
+          "versao": 1,
+          "status": "validada",
+          "slug": "finding-nemo",
+          "titulo_letterboxd": "Finding Nemo",
+          "ano_letterboxd": 2003,
+          "tmdb_id_letterboxd": 12,
+          "tmdb_id_escolhido": 12,
+          "fonte_id": "letterboxd",
+          "titulo_tmdb_campo": "original_title",
+          "titulo_tmdb_correspondente": "Finding Nemo",
+          "ano_tmdb": 2003,
+          "ano_divergente": false
+        },
+        "paises": [
+          "US"
+        ],
+        "logo": null,
+        "titulo_difere_do_logo": false
+      },
+      "distribuicao": {
+        "n_notas_total": 2707822,
+        "por_nivel": {
+          "0.5": 2844,
+          "1.0": 9464,
+          "1.5": 6586,
+          "2.0": 50451,
+          "2.5": 54621,
+          "3.0": 357726,
+          "3.5": 361511,
+          "4.0": 940529,
+          "4.5": 289345,
+          "5.0": 634745
+        },
+        "por_bucket": {
+          "negativas": 3,
+          "medianas": 15,
+          "positivas": 82
+        },
+        "fonte": "letterboxd_histograma"
+      },
+      "coleta": {
+        "slug": "finding-nemo",
+        "coletado_em": "2026-12-03T12:29:19",
+        "versao_coletor": "importacao_manual",
+        "ordenacao_usada": "importacao_manual",
+        "histograma_bruto": {
+          "0.5": 2844,
+          "1.0": 9464,
+          "1.5": 6586,
+          "2.0": 50451,
+          "2.5": 54621,
+          "3.0": 357726,
+          "3.5": 361511,
+          "4.0": 940529,
+          "4.5": 289345,
+          "5.0": 634745
+        },
+        "total_notas": 2707822,
+        "contagem_bruta_por_nivel": {
+          "0.5": 36,
+          "1.0": 36,
+          "1.5": 36,
+          "2.0": 36,
+          "2.5": 108,
+          "3.0": 108,
+          "3.5": 36,
+          "4.0": 36,
+          "4.5": 36,
+          "5.0": 36
+        },
+        "ano_lancamento": 2003,
+        "ano_fonte": "importacao_manual",
+        "identidade_letterboxd": {
+          "slug": "finding-nemo",
+          "titulo": "Finding Nemo",
+          "ano": 2003,
+          "tmdb_id_letterboxd": 12,
+          "fonte": "importacao_manual"
+        },
+        "importacao_manual": {
+          "origem": "importacao_manual",
+          "importado_em": "2026-12-06T18:29:26+00:00",
+          "arquivos": {
+            "meta": {
+              "nome": "finding-nemo.json",
+              "sha256": "bf8c61211fe09c3cee62bad841adef55119fae3a67f350ea4212392f989e6db9"
+            },
+            "reviews": {
+              "nome": "finding-nemo.jsonl",
+              "sha256": "616f167953509098f0845b1263ae5626dc32c9fc6fb68a4c2b218d7b97214a6f"
+            }
+          },
+          "n_linhas_arquivo": 504,
+          "n_linhas_descartadas": 0,
+          "linhas_descartadas": [],
+          "n_duplicadas_no_arquivo": 0,
+          "n_ja_existentes_por_id": 0,
+          "n_ja_existentes_por_url": 0,
+          "n_novas": 504,
+          "review_id": "derivado da url (o exportador trouxe outro id)",
+          "review_ids_exportados": {
+            "/ranamakine/film/finding-nemo/": 1605384379,
+            "/pinklexi/film/finding-nemo/1/": 1552058726,
+            "/bibidodoi/film/finding-nemo/": 1571867851,
+            "/ikshor/film/finding-nemo/": 1568205596,
+            "/dornelassktx/film/finding-nemo/": 1567445476,
+            "/theaterbacon/film/finding-nemo/": 1562297386,
+            "/rhysthebesast/film/finding-nemo/": 1547520129,
+            "/anthonyg1003/film/finding-nemo/": 1542356373,
+            "/nissiro/film/finding-nemo/": 1539987033,
+            "/kiriet/film/finding-nemo/": 1537579487,
+            "/hhhomesickalien/film/finding-nemo/": 1535652328,
+            "/movieboner0/film/finding-nemo/": 1528379887,
+            "/nkgz/film/finding-nemo/": 1522388878,
+            "/fatihz1/film/finding-nemo/": 1520282310,
+            "/berniesandersss/film/finding-nemo/": 1514560039,
+            "/yepocx/film/finding-nemo/": 1461703810,
+            "/ryoba_chan/film/finding-nemo/": 1456782183,
+            "/arthurlini/film/finding-nemo/": 1456418527,
+            "/naibrits/film/finding-nemo/": 1452201597,
+            "/kar_tanemm/film/finding-nemo/": 1452198237,
+            "/lupii__/film/finding-nemo/": 1450608439,
+            "/anabiat/film/finding-nemo/": 1449049397,
+            "/graceelightning/film/finding-nemo/": 1448163626,
+            "/tradgoth/film/finding-nemo/": 1447535073,
+            "/luckytwentyfour/film/finding-nemo/": 1447391725,
+            "/michaelglad/film/finding-nemo/": 1446899852,
+            "/il_dilettante/film/finding-nemo/": 1441643170,
+            "/maryamlyn/film/finding-nemo/": 1438590061,
+            "/fkamg/film/finding-nemo/": 1419704855,
+            "/ymqc/film/finding-nemo/": 1419543917,
+            "/gonzoscrub/film/finding-nemo/": 1411762303,
+            "/evelynfilmed/film/finding-nemo/": 1408573256,
+            "/coolkoala8/film/finding-nemo/": 1399058167,
+            "/d4yv11/film/finding-nemo/": 1388601930,
+            "/kong773/film/finding-nemo/": 1388514093,
+            "/lino_lfg/film/finding-nemo/": 1377012304,
+            "/aractis/film/finding-nemo/": 1613178489,
+            "/haryad07/film/finding-nemo/": 1612967767,
+            "/airworthymeteor/film/finding-nemo/": 1612192865,
+            "/lulxox/film/finding-nemo/": 1611500487,
+            "/furkanfk122/film/finding-nemo/": 1608772158,
+            "/mistertiplex/film/finding-nemo/": 1595390939,
+            "/godspeedv/film/finding-nemo/": 1592724011,
+            "/mickey_r007/film/finding-nemo/": 1590492865,
+            "/dimetrodon8/film/finding-nemo/": 1582122218,
+            "/hopes_dreams/film/finding-nemo/1/": 1567396513,
+            "/beastfirefox/film/finding-nemo/": 1566870475,
+            "/oddestmans/film/finding-nemo/": 1564712977,
+            "/blackice107/film/finding-nemo/": 1555703084,
+            "/viviiocean/film/finding-nemo/": 1545562754,
+            "/majo2011/film/finding-nemo/1/": 1532698781,
+            "/nazarakusok/film/finding-nemo/": 1527324909,
+            "/addymose/film/finding-nemo/": 875918951,
+            "/isa_ayalla/film/finding-nemo/": 1526347770,
+            "/hyrox_/film/finding-nemo/": 1525195218,
+            "/kak_3/film/finding-nemo/": 1521214207,
+            "/yasmincoutinho_/film/finding-nemo/": 1516330243,
+            "/tesfesses/film/finding-nemo/": 1505084216,
+            "/zngy_alqabo/film/finding-nemo/": 1501223299,
+            "/calisuki/film/finding-nemo/1/": 1498304097,
+            "/sandyluhus/film/finding-nemo/": 1494091169,
+            "/petrikceyn/film/finding-nemo/": 1490857699,
+            "/ievk/film/finding-nemo/": 1484798768,
+            "/yqvuzzz/film/finding-nemo/": 1478715347,
+            "/ianmedina092/film/finding-nemo/": 1476130242,
+            "/vibstar1536/film/finding-nemo/": 1471778149,
+            "/lis9t/film/finding-nemo/": 1470299140,
+            "/liomacedonico/film/finding-nemo/": 1464044866,
+            "/likeabulbul/film/finding-nemo/": 1462046277,
+            "/samilapeuf/film/finding-nemo/": 1460545246,
+            "/jakethedogg/film/finding-nemo/": 1443308538,
+            "/notnrake/film/finding-nemo/": 1439391854,
+            "/igotimebutnot4u/film/finding-nemo/": 1611393589,
+            "/kliitz/film/finding-nemo/": 1607861505,
+            "/dur21/film/finding-nemo/": 1607789819,
+            "/_sakurac/film/finding-nemo/": 1606065577,
+            "/thamesmcd/film/finding-nemo/": 1605099806,
+            "/zeyenpisko/film/finding-nemo/": 1598120376,
+            "/nievesazverin/film/finding-nemo/": 1596073209,
+            "/aprilsnow1/film/finding-nemo/": 1594778221,
+            "/stonedolgin/film/finding-nemo/": 1581491719,
+            "/patty5000/film/finding-nemo/": 1577859944,
+            "/mcblingbb/film/finding-nemo/": 1577318708,
+            "/alicecosta_/film/finding-nemo/": 1576749872,
+            "/koto_uwu/film/finding-nemo/": 1574494429,
+            "/islacat/film/finding-nemo/": 1573262097,
+            "/jucavalcantii/film/finding-nemo/": 1572707881,
+            "/igor_mitii/film/finding-nemo/": 1571962492,
+            "/alexrubin/film/finding-nemo/": 1565589605,
+            "/mmelocyzy/film/finding-nemo/": 1558956718,
+            "/mxriiy/film/finding-nemo/": 1553804253,
+            "/campstop/film/finding-nemo/": 1548861498,
+            "/gingivitis88/film/finding-nemo/": 1548597340,
+            "/dreamyggyu/film/finding-nemo/": 1548370547,
+            "/nemocrozon/film/finding-nemo/": 1543668747,
+            "/montserraptor/film/finding-nemo/": 1543358500,
+            "/dottie1/film/finding-nemo/": 1538219963,
+            "/clarasinventory/film/finding-nemo/": 1529179105,
+            "/athenakaraiskou/film/finding-nemo/": 1527818774,
+            "/angeelblanco/film/finding-nemo/": 1523917068,
+            "/critico_master/film/finding-nemo/": 1523590309,
+            "/dennismax/film/finding-nemo/": 1521424855,
+            "/rasta_rat/film/finding-nemo/": 1521022322,
+            "/schmucy/film/finding-nemo/": 1513965269,
+            "/jo4arcd/film/finding-nemo/": 1508269570,
+            "/skelliemellie/film/finding-nemo/": 1507263472,
+            "/yokooo_/film/finding-nemo/": 1507205536,
+            "/valulittta/film/finding-nemo/": 1505719931,
+            "/briiseisu/film/finding-nemo/": 1611557495,
+            "/aboubakar38/film/finding-nemo/": 1611168621,
+            "/llzzna/film/finding-nemo/": 1609802230,
+            "/comradechrome/film/finding-nemo/": 1609613987,
+            "/riullirubi/film/finding-nemo/": 1608520015,
+            "/achiyu_/film/finding-nemo/": 1608223579,
+            "/moviewatcherail/film/finding-nemo/": 1602206595,
+            "/starsovermee/film/finding-nemo/": 1600236244,
+            "/louis1989stinky/film/finding-nemo/": 1599885309,
+            "/berryhibiskus/film/finding-nemo/": 1598283773,
+            "/pottersueda/film/finding-nemo/": 1596826569,
+            "/taty_only/film/finding-nemo/": 1596465971,
+            "/fraser120/film/finding-nemo/": 1595853545,
+            "/cans4inthehouse/film/finding-nemo/": 1593711686,
+            "/ultravqlence/film/finding-nemo/": 1592931889,
+            "/wh0is_luno/film/finding-nemo/": 1592090169,
+            "/lena2000/film/finding-nemo/": 1589770021,
+            "/soulfoodtruck/film/finding-nemo/": 1589024994,
+            "/vinnylach/film/finding-nemo/": 1586941715,
+            "/rinnie7/film/finding-nemo/": 1584925315,
+            "/radep/film/finding-nemo/": 1584897881,
+            "/tonairy/film/finding-nemo/": 1584024673,
+            "/lxxszn/film/finding-nemo/1/": 1582786824,
+            "/aleeee161/film/finding-nemo/": 1580778031,
+            "/moramo0r/film/finding-nemo/": 1580494288,
+            "/lamporsmthn/film/finding-nemo/": 1577157656,
+            "/gnomishclover/film/finding-nemo/": 1577097550,
+            "/llukka/film/finding-nemo/": 1576275093,
+            "/adriqrl/film/finding-nemo/": 1575766339,
+            "/aalkz/film/finding-nemo/": 1574542790,
+            "/lightknight92/film/finding-nemo/": 1574439204,
+            "/alonso74/film/finding-nemo/3/": 1574409208,
+            "/kimparkyoong/film/finding-nemo/": 1574036778,
+            "/3millyy/film/finding-nemo/": 1572928265,
+            "/lucascholfe/film/finding-nemo/": 1572144342,
+            "/rrxsy/film/finding-nemo/": 1571880947,
+            "/scp1762/film/finding-nemo/": 1570652902,
+            "/soxendanso/film/finding-nemo/": 1569572562,
+            "/stewiespielberg/film/finding-nemo/": 1569080882,
+            "/kennyvogan/film/finding-nemo/": 1568757072,
+            "/maxxammaxxam/film/finding-nemo/": 1566774804,
+            "/stubarao/film/finding-nemo/": 1565352709,
+            "/xaltar/film/finding-nemo/": 1559351144,
+            "/gevasz/film/finding-nemo/": 1558772205,
+            "/bolibrzuszek/film/finding-nemo/": 1558487639,
+            "/doughmaster/film/finding-nemo/": 1555794741,
+            "/al3ta_/film/finding-nemo/": 1555650939,
+            "/basicbih1/film/finding-nemo/": 1554405701,
+            "/koralikesmovies/film/finding-nemo/": 1550220805,
+            "/tomtonella/film/finding-nemo/": 1550160910,
+            "/neelannn/film/finding-nemo/": 1549465954,
+            "/pearl_44/film/finding-nemo/": 1548070103,
+            "/averageab/film/finding-nemo/": 1543298677,
+            "/letsgaara/film/finding-nemo/": 1543113112,
+            "/cnmhos/film/finding-nemo/": 1542714187,
+            "/s_xy/film/finding-nemo/": 1540587590,
+            "/lizmutton/film/finding-nemo/": 1540383442,
+            "/xaver3012/film/finding-nemo/": 1540038146,
+            "/moonginm/film/finding-nemo/": 1539187514,
+            "/urti246/film/finding-nemo/": 1537022834,
+            "/colbynewt3/film/finding-nemo/": 1536135180,
+            "/elenebena/film/finding-nemo/": 1534897319,
+            "/euhgege/film/finding-nemo/": 1532792292,
+            "/hab33n/film/finding-nemo/": 1530948234,
+            "/b_eelyna/film/finding-nemo/": 1529333767,
+            "/patty_f4tty/film/finding-nemo/": 1526016586,
+            "/xomarsbar/film/finding-nemo/": 1522385834,
+            "/death077/film/finding-nemo/": 1521781152,
+            "/leane_8539/film/finding-nemo/": 1521506082,
+            "/fahejasscsiga/film/finding-nemo/": 1519122056,
+            "/batipelis/film/finding-nemo/1/": 1518934500,
+            "/reegisd/film/finding-nemo/": 1518291222,
+            "/pilarzinha/film/finding-nemo/": 1518116954,
+            "/oskvlt/film/finding-nemo/": 1517777957,
+            "/narges_1/film/finding-nemo/": 1517678092,
+            "/alixm7/film/finding-nemo/": 1517363001,
+            "/taymicah/film/finding-nemo/": 1517298680,
+            "/dinaosaro/film/finding-nemo/": 1516419400,
+            "/sid_hyuweng/film/finding-nemo/": 1514615734,
+            "/mathiasmarten/film/finding-nemo/": 1514475919,
+            "/purewaw/film/finding-nemo/": 1513163863,
+            "/mrcineflick/film/finding-nemo/": 1510776258,
+            "/krisneltanoy/film/finding-nemo/": 1510300624,
+            "/freddie3/film/finding-nemo/": 1509357075,
+            "/akarihope/film/finding-nemo/": 1507948175,
+            "/andy131033/film/finding-nemo/": 1506453163,
+            "/anna120v/film/finding-nemo/": 1505250615,
+            "/vmmcoelho/film/finding-nemo/": 1504832053,
+            "/borisbalkan/film/finding-nemo/": 1503760774,
+            "/joplay8/film/finding-nemo/": 1501572062,
+            "/oliviaberg23/film/finding-nemo/": 1500143255,
+            "/gatoespecial/film/finding-nemo/": 1499742730,
+            "/notaweeaboo/film/finding-nemo/": 1499011755,
+            "/amazingcroc76/film/finding-nemo/": 1497566629,
+            "/aravind11052002/film/finding-nemo/": 1495813517,
+            "/rilim/film/finding-nemo/": 1492648339,
+            "/natathehov/film/finding-nemo/": 1492368986,
+            "/astoriaxt/film/finding-nemo/": 1492160344,
+            "/ladybugsrcool/film/finding-nemo/": 1491306607,
+            "/framedbri/film/finding-nemo/": 1491050668,
+            "/leonfeldman/film/finding-nemo/": 1489950319,
+            "/dudafleuri/film/finding-nemo/": 1488743562,
+            "/venusbeloved/film/finding-nemo/": 1488521989,
+            "/mangofandango98/film/finding-nemo/": 1487037803,
+            "/golfguy27/film/finding-nemo/": 1486709222,
+            "/vayamalito/film/finding-nemo/": 1486608932,
+            "/jjustsrena/film/finding-nemo/": 1484788014,
+            "/beatriiizlu4/film/finding-nemo/": 1483169164,
+            "/mmaaannnuuu/film/finding-nemo/": 1611581908,
+            "/bethanyeleanorx/film/finding-nemo/": 1611374720,
+            "/wayway1/film/finding-nemo/": 1610679572,
+            "/kadip/film/finding-nemo/": 1253757690,
+            "/emmmmmmmmaaa/film/finding-nemo/": 1607343937,
+            "/amandin0saure/film/finding-nemo/": 1607137972,
+            "/nina261/film/finding-nemo/": 1605765404,
+            "/amirahhutch05/film/finding-nemo/": 1603988439,
+            "/sossolcp/film/finding-nemo/": 1602934932,
+            "/karu_kastis/film/finding-nemo/": 1602530517,
+            "/flammablerat/film/finding-nemo/": 1601520090,
+            "/lukecardeaux/film/finding-nemo/": 1598894347,
+            "/samboy6/film/finding-nemo/": 1598634767,
+            "/mervetnc/film/finding-nemo/": 1598520760,
+            "/angelsafk/film/finding-nemo/": 1597535455,
+            "/romyfncp/film/finding-nemo/": 1596960383,
+            "/itsnonijas/film/finding-nemo/": 1596373976,
+            "/levan7er/film/finding-nemo/": 1595944618,
+            "/sundaecmglitter/film/finding-nemo/": 1594651971,
+            "/asya_pptx/film/finding-nemo/": 1592099217,
+            "/teague192/film/finding-nemo/": 1590806023,
+            "/ochinha/film/finding-nemo/": 1588514562,
+            "/mawirts/film/finding-nemo/": 1587253429,
+            "/emma_ammz/film/finding-nemo/": 1584802102,
+            "/lordedox/film/finding-nemo/": 1584760915,
+            "/mayyras24/film/finding-nemo/": 1582610024,
+            "/laurasinaura/film/finding-nemo/": 1582537638,
+            "/betty__notbea/film/finding-nemo/": 1580838317,
+            "/icouldbematilda/film/finding-nemo/": 1579658696,
+            "/melipanda_/film/finding-nemo/": 1578692251,
+            "/secretlyanika/film/finding-nemo/": 1578120744,
+            "/aiif/film/finding-nemo/": 1577672978,
+            "/finnsisjon/film/finding-nemo/1/": 1577398668,
+            "/duinemerwen/film/finding-nemo/": 1577086217,
+            "/esterpihl1234/film/finding-nemo/": 1576292665,
+            "/rosinalalala/film/finding-nemo/": 1572442292,
+            "/samanali7/film/finding-nemo/": 1613644437,
+            "/frankocians/film/finding-nemo/": 1613159947,
+            "/vkk04/film/finding-nemo/": 1613125844,
+            "/coltonfiki/film/finding-nemo/": 1613069889,
+            "/thiazka/film/finding-nemo/": 1612945052,
+            "/liamwilliams700/film/finding-nemo/": 1612748729,
+            "/soysocks/film/finding-nemo/": 1612532060,
+            "/moviecarolina/film/finding-nemo/": 1612475169,
+            "/julviej/film/finding-nemo/": 1612376027,
+            "/gfc237/film/finding-nemo/": 1612284703,
+            "/movielover911_/film/finding-nemo/": 1612282931,
+            "/immrprince/film/finding-nemo/": 1612168723,
+            "/g1lantern/film/finding-nemo/": 1611981358,
+            "/aharris33/film/finding-nemo/": 1611780955,
+            "/fiona1009/film/finding-nemo/": 1611627241,
+            "/lauuu_03/film/finding-nemo/": 1611599354,
+            "/haveyametligma/film/finding-nemo/": 1611480552,
+            "/rango_74/film/finding-nemo/": 1611341275,
+            "/90sh6rror/film/finding-nemo/": 1611132975,
+            "/xavier_loades/film/finding-nemo/": 1610928501,
+            "/gunpla/film/finding-nemo/": 1610902061,
+            "/scrade/film/finding-nemo/": 1610809769,
+            "/goodph770/film/finding-nemo/": 1609836420,
+            "/dumpoo/film/finding-nemo/": 1609548689,
+            "/jaywaik/film/finding-nemo/": 1609519158,
+            "/thecaptain09/film/finding-nemo/1/": 1609384184,
+            "/kkzart/film/finding-nemo/": 1609144781,
+            "/sahilchinoy/film/finding-nemo/": 1607795301,
+            "/mf_star_girl/film/finding-nemo/": 1608775816,
+            "/shenz109/film/finding-nemo/": 1608318701,
+            "/jeremgs/film/finding-nemo/": 1608064623,
+            "/shaiiiii_/film/finding-nemo/": 1607569924,
+            "/ignis22/film/finding-nemo/": 1606806059,
+            "/carolinereview/film/finding-nemo/": 1606546123,
+            "/1scarzzz/film/finding-nemo/": 1605699955,
+            "/vellfarre/film/finding-nemo/": 1605601552,
+            "/jaydenmathewss/film/finding-nemo/": 1613549337,
+            "/thxtjinxmain/film/finding-nemo/": 1613544490,
+            "/crossaffliction/film/finding-nemo/": 1613424545,
+            "/imwonderwoman/film/finding-nemo/": 1613045952,
+            "/mirandaconsut/film/finding-nemo/": 1612778973,
+            "/ohmrpickle121/film/finding-nemo/": 1612753846,
+            "/bunbun1111/film/finding-nemo/": 1612321499,
+            "/hoihnuuu/film/finding-nemo/": 1611972336,
+            "/just1n_a8/film/finding-nemo/": 1611589074,
+            "/ar_living_guy/film/finding-nemo/": 1611400441,
+            "/aevnee/film/finding-nemo/": 1611343858,
+            "/18c4s/film/finding-nemo/": 1611290688,
+            "/babylon_fan_acc/film/finding-nemo/": 1609870318,
+            "/woodzvnea/film/finding-nemo/": 1611082376,
+            "/beatrixxx1/film/finding-nemo/": 1610629060,
+            "/lieslisasadhoe/film/finding-nemo/": 1610377913,
+            "/stinkyfilmlover/film/finding-nemo/": 1610315299,
+            "/hyrelia_/film/finding-nemo/": 1610067427,
+            "/deimanteslep/film/finding-nemo/": 1610002151,
+            "/50singingsnails/film/finding-nemo/": 1609865633,
+            "/bhaskar_teja/film/finding-nemo/": 1609510747,
+            "/yhejcjwjx333/film/finding-nemo/": 1609239779,
+            "/alth0ugh/film/finding-nemo/": 1609069137,
+            "/pampers09/film/finding-nemo/": 1608882139,
+            "/tessadekker/film/finding-nemo/": 1608763175,
+            "/blazefilms_1188/film/finding-nemo/": 1607370129,
+            "/marsimus/film/finding-nemo/": 1607065704,
+            "/jreeyana/film/finding-nemo/": 1606232400,
+            "/brinkogotball67/film/finding-nemo/": 1606065309,
+            "/benthedude/film/finding-nemo/": 1605412121,
+            "/diddy_shovel/film/finding-nemo/": 1605353835,
+            "/glxssfrog/film/finding-nemo/": 1605217633,
+            "/enes_mehmetoglu/film/finding-nemo/": 1605088678,
+            "/gustavocosta_/film/finding-nemo/": 1605042507,
+            "/fungoolbungool/film/finding-nemo/": 1605017842,
+            "/bellazcoquette/film/finding-nemo/1/": 1604972544,
+            "/jjasss3/film/finding-nemo/": 1604902583,
+            "/stevepennock/film/finding-nemo/": 1505004549,
+            "/ryukvian/film/finding-nemo/": 1604747115,
+            "/samstratton22/film/finding-nemo/": 1604427038,
+            "/nikkitan916/film/finding-nemo/": 1604411836,
+            "/stardollxz/film/finding-nemo/": 1604309199,
+            "/jodio_xo/film/finding-nemo/": 1604078316,
+            "/hassanhightower/film/finding-nemo/": 1603887521,
+            "/le_wolff/film/finding-nemo/": 1603560029,
+            "/igotchewinggum/film/finding-nemo/": 1603504406,
+            "/pieto_tarantino/film/finding-nemo/": 1603002422,
+            "/noahoreo/film/finding-nemo/": 1602705462,
+            "/natouwp/film/finding-nemo/": 1602478040,
+            "/reeeeeeeebs/film/finding-nemo/": 1602388255,
+            "/deviradharma_/film/finding-nemo/": 1602205413,
+            "/shariffnabhil/film/finding-nemo/": 1602040256,
+            "/aixacorbacho/film/finding-nemo/": 1601833100,
+            "/bellazarenta/film/finding-nemo/": 1601830424,
+            "/yasmeloo/film/finding-nemo/": 1601737704,
+            "/fridaaalop/film/finding-nemo/": 1601695211,
+            "/me_mustache/film/finding-nemo/": 1601653218,
+            "/kingspy007/film/finding-nemo/": 1601477243,
+            "/tales2040/film/finding-nemo/": 1601405029,
+            "/nicocc0/film/finding-nemo/": 1600945077,
+            "/jackl6392/film/finding-nemo/1/": 1600614662,
+            "/liviy789/film/finding-nemo/": 1600610499,
+            "/raimephraim/film/finding-nemo/": 1600441153,
+            "/airlieemc/film/finding-nemo/": 1600419903,
+            "/yagrennn/film/finding-nemo/": 1600224930,
+            "/matz_wil_friet/film/finding-nemo/": 1600103478,
+            "/atticusgh/film/finding-nemo/": 1599852052,
+            "/jqrcv/film/finding-nemo/": 1599507247,
+            "/djvarma/film/finding-nemo/": 1599473338,
+            "/maf2007/film/finding-nemo/": 1599164707,
+            "/fyymauh/film/finding-nemo/": 1599149207,
+            "/zdrive/film/finding-nemo/": 1598918482,
+            "/dantemercado/film/finding-nemo/": 1598836843,
+            "/akxxm/film/finding-nemo/": 1598536251,
+            "/andyag/film/finding-nemo/": 1598352423,
+            "/vanilafanwed/film/finding-nemo/": 1598180545,
+            "/rebenga94/film/finding-nemo/": 1598091268,
+            "/senatsci/film/finding-nemo/": 1597703096,
+            "/kanyeeatsbeans/film/finding-nemo/": 1597627102,
+            "/wine_popcorn/film/finding-nemo/": 1597511989,
+            "/weskerling/film/finding-nemo/": 1597244727,
+            "/nat_the_cat20/film/finding-nemo/": 1597057458,
+            "/ktlynn01/film/finding-nemo/1/": 1596874248,
+            "/toxicdorito/film/finding-nemo/": 1595639991,
+            "/dylanswifee/film/finding-nemo/": 1595250712,
+            "/bananabuaya/film/finding-nemo/": 1594068044,
+            "/sv4mp/film/finding-nemo/": 1593843569,
+            "/lilithslasheve/film/finding-nemo/": 1593807269,
+            "/maybornsept/film/finding-nemo/": 1593804714,
+            "/zaidsaiyed_/film/finding-nemo/": 1593650169,
+            "/fredweasleystoe/film/finding-nemo/": 1593433910,
+            "/scottcheggvi/film/finding-nemo/": 1593343390,
+            "/dried__blossoms/film/finding-nemo/": 1592948736,
+            "/oi1ver/film/finding-nemo/": 1592098392,
+            "/trishahay/film/finding-nemo/": 1592022179,
+            "/guidothebomber/film/finding-nemo/": 1592012238,
+            "/chr1s_rom3r0/film/finding-nemo/": 1591204241,
+            "/javikii/film/finding-nemo/": 1591118485,
+            "/bigfannywoo/film/finding-nemo/": 1591028777,
+            "/perkat/film/finding-nemo/": 1590866998,
+            "/avanicholas/film/finding-nemo/": 1590862872,
+            "/reuben123456789/film/finding-nemo/": 1590734444,
+            "/oligoant/film/finding-nemo/": 1590707392,
+            "/goldilox88/film/finding-nemo/": 1590456997,
+            "/feeln/film/finding-nemo/": 1590260192,
+            "/isixtiger/film/finding-nemo/": 1589838314,
+            "/1909jm/film/finding-nemo/": 1589735168,
+            "/eloisefrst/film/finding-nemo/": 1589519681,
+            "/lachlangordon/film/finding-nemo/1/": 1613540878,
+            "/mahipemasani/film/finding-nemo/": 1613449510,
+            "/shemayahroyal/film/finding-nemo/": 1613434353,
+            "/valesabogal/film/finding-nemo/": 1613393175,
+            "/nalstrawberry/film/finding-nemo/": 1604758213,
+            "/fjevers/film/finding-nemo/": 1613346154,
+            "/radann_/film/finding-nemo/": 1613026214,
+            "/jellevd/film/finding-nemo/1/": 1612983397,
+            "/harrison_e3/film/finding-nemo/": 1612886335,
+            "/lowraabcd/film/finding-nemo/": 1612311631,
+            "/neighborlytanky/film/finding-nemo/": 1612289386,
+            "/danamerlima/film/finding-nemo/": 1612119275,
+            "/gourdefantom/film/finding-nemo/": 1612040588,
+            "/lucilla0812/film/finding-nemo/": 1611754234,
+            "/natalyareneem/film/finding-nemo/": 1611507411,
+            "/yoyoismo/film/finding-nemo/": 1611356560,
+            "/mira_de_vos/film/finding-nemo/": 1611344563,
+            "/mex_weebiews/film/finding-nemo/": 1611281062,
+            "/next2/film/finding-nemo/1/": 1611221796,
+            "/glkeats/film/finding-nemo/": 1610919490,
+            "/pearl_red/film/finding-nemo/": 1610857328,
+            "/felipe0018/film/finding-nemo/": 1610646241,
+            "/scre4minggh0sts/film/finding-nemo/": 1610584105,
+            "/jaxtondavis/film/finding-nemo/": 1610572469,
+            "/toni0612/film/finding-nemo/": 1610533460,
+            "/neylira/film/finding-nemo/": 1610526336,
+            "/allthatcandy/film/finding-nemo/": 1610409959,
+            "/peakerguy/film/finding-nemo/": 1610350275,
+            "/tessutofilmoso/film/finding-nemo/": 1610341604,
+            "/foulqueskerjan/film/finding-nemo/": 1610277644,
+            "/luluzinha19/film/finding-nemo/": 1610013451,
+            "/webofpiss/film/finding-nemo/": 1609831271,
+            "/jujunnbolekah/film/finding-nemo/": 1609795016,
+            "/esko0/film/finding-nemo/": 1609766468,
+            "/toiletpotluck/film/finding-nemo/": 1609588780,
+            "/tremane/film/finding-nemo/": 1609574407,
+            "/mitsuki47/film/finding-nemo/": 1613666242,
+            "/qeelabrnthy/film/finding-nemo/": 1613661843,
+            "/boxchocolate/film/finding-nemo/": 1613597294,
+            "/cablesalad/film/finding-nemo/": 1613595462,
+            "/memooo2811/film/finding-nemo/": 1613583792,
+            "/theoryis/film/finding-nemo/": 1613463015,
+            "/faithabbs/film/finding-nemo/": 1613462576,
+            "/0_0mrl/film/finding-nemo/": 1613386663,
+            "/im_mrbrightside/film/finding-nemo/": 1613361293,
+            "/hwtheo/film/finding-nemo/1/": 1613301087,
+            "/hwtheo/film/finding-nemo/": 1613301076,
+            "/simonthesun/film/finding-nemo/": 1613258746,
+            "/mellybelly6769/film/finding-nemo/": 1613233440,
+            "/breezky/film/finding-nemo/": 1613209934,
+            "/aleenar_xx/film/finding-nemo/": 1613165570,
+            "/moviesrl/film/finding-nemo/": 1613153193,
+            "/simonegustafson/film/finding-nemo/": 1613148990,
+            "/ilovemia3/film/finding-nemo/": 1613110067,
+            "/angrydorito909/film/finding-nemo/": 1613065282,
+            "/aprildb/film/finding-nemo/": 1612988532,
+            "/asclepios_/film/finding-nemo/": 1612967879,
+            "/stellamoberg/film/finding-nemo/": 1612950275,
+            "/eric_66/film/finding-nemo/": 1612882431,
+            "/jakesprincess/film/finding-nemo/": 1612800740,
+            "/duartemendonca/film/finding-nemo/": 1612765389,
+            "/harunkaryagdi/film/finding-nemo/": 1612727524,
+            "/gabeleo77/film/finding-nemo/": 1612654414,
+            "/luccaalt/film/finding-nemo/": 1612584860,
+            "/franceslota/film/finding-nemo/": 1612512040,
+            "/bigmervin04/film/finding-nemo/": 1612355015,
+            "/jayvikibbi/film/finding-nemo/": 1612259449,
+            "/daily101/film/finding-nemo/": 1612259106,
+            "/bossbabyfan/film/finding-nemo/": 1612137633,
+            "/yuriswt/film/finding-nemo/1/": 1611958724,
+            "/troman18/film/finding-nemo/": 1611934739,
+            "/severalaliens/film/finding-nemo/": 1611842836,
+            "/sophie9873/film/finding-nemo/": 1613583533,
+            "/ericakennedy98/film/finding-nemo/": 1613554482,
+            "/lazzza_/film/finding-nemo/": 1613530341,
+            "/kiizukanone/film/finding-nemo/": 1613462731,
+            "/mariluglugluglu/film/finding-nemo/": 1613384735,
+            "/carlita_fresita/film/finding-nemo/": 1613309089,
+            "/pilsenn/film/finding-nemo/": 1613263005,
+            "/xtremereviews/film/finding-nemo/": 1613176540,
+            "/walkeriscole/film/finding-nemo/": 1613152184,
+            "/_catmarie_/film/finding-nemo/": 1613114275,
+            "/m0tionsickness/film/finding-nemo/": 1613060665,
+            "/nielssie0420/film/finding-nemo/": 1612883264,
+            "/baronbrrrrett/film/finding-nemo/": 1554165524,
+            "/ccciaaraaa/film/finding-nemo/": 1612823994,
+            "/moonys19/film/finding-nemo/": 1612700958,
+            "/adiel774/film/finding-nemo/": 1612695351,
+            "/pietrovargas/film/finding-nemo/": 1612685986,
+            "/azai04/film/finding-nemo/": 1612653364,
+            "/mrsalex/film/finding-nemo/": 1612519245,
+            "/luluuh0049/film/finding-nemo/": 1612495913,
+            "/syah2pm/film/finding-nemo/": 1612484901,
+            "/felixkonig12/film/finding-nemo/": 1612375567,
+            "/qurly_q/film/finding-nemo/": 1612361627,
+            "/ronjatm/film/finding-nemo/": 1612337424,
+            "/borimarky/film/finding-nemo/": 1612334141,
+            "/dreangl/film/finding-nemo/": 1612282227,
+            "/baubraa/film/finding-nemo/1/": 1612269537,
+            "/oliviaborch/film/finding-nemo/": 1612198283,
+            "/ianmatta/film/finding-nemo/": 1612043121,
+            "/tadpowers/film/finding-nemo/": 1611972045,
+            "/norahdeckert/film/finding-nemo/": 1611958270,
+            "/yoyomastuh/film/finding-nemo/": 1611950632,
+            "/martarodriguez7/film/finding-nemo/": 1611943840,
+            "/alisasreviews/film/finding-nemo/2/": 1611779707,
+            "/zachscarroll10/film/finding-nemo/1/": 1611757237,
+            "/elsnotwell/film/finding-nemo/": 1611685073
+          },
+          "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+          "reviews_sem_data": 0,
+          "janela_temporal": "nao_calculada (depende de data)",
+          "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+          "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+          "texto": "integral declarado pelo exportador (truncada=false)",
+          "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+          "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+        },
+        "paises_tmdb": [
+          "US"
+        ]
+      },
+      "buckets": [
+        {
+          "bucket": "negativas",
+          "alvo": 40,
+          "modo": "reduzido",
+          "estado_piso": "completa",
+          "n_validas": 24,
+          "composicao_alvo": {
+            "0.5": 2,
+            "1.0": 5,
+            "1.5": 4,
+            "2.0": 29
+          },
+          "composicao_atingida": {
+            "0.5": 4,
+            "1.0": 11,
+            "1.5": 4,
+            "2.0": 5
+          },
+          "cascata_por_degrau": {
+            "150": 13,
+            "50": 11
+          },
+          "deficit_redistribuido": 8,
+          "distribuicao_pagina_origem": {
+            "n": 24,
+            "min": 1,
+            "max": 1,
+            "p5": 1,
+            "p50": 1,
+            "p95": 1,
+            "fracao_profunda": null
+          },
+          "janela_amostra": {
+            "n": 24,
+            "min": "2012-11-17",
+            "max": "2026-12-01",
+            "p5": "2022-05-16",
+            "p50": "2026-10-21",
+            "p95": "2026-11-29"
+          },
+          "niveis": [
+            {
+              "nivel": 0.5,
+              "n_validas": 4,
+              "n_alvo": 2,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 0,
+              "n_descartadas_curtas": 32,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 0,
+                "abaixo_min_chars": 32,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            },
+            {
+              "nivel": 1.0,
+              "n_validas": 11,
+              "n_alvo": 5,
+              "n_brutas": 36,
+              "filtro_aplicado": 50,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 0,
+              "n_descartadas_curtas": 25,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 0,
+                "abaixo_min_chars": 25,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            },
+            {
+              "nivel": 1.5,
+              "n_validas": 4,
+              "n_alvo": 4,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 0,
+              "n_descartadas_curtas": 32,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 0,
+                "abaixo_min_chars": 32,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            },
+            {
+              "nivel": 2.0,
+              "n_validas": 5,
+              "n_alvo": 29,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 0,
+              "n_descartadas_curtas": 31,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 0,
+                "abaixo_min_chars": 31,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            }
+          ],
+          "temas": [
+            {
+              "tema": "Assistido excessivamente, perdendo o encanto",
+              "mencoes_aproximadas": 4,
+              "n_reviews_analisadas": 24,
+              "exemplo_parafraseado": "Pessoas relatam ter visto o filme tantas vezes que qualquer novidade desapareceu, transformando a experiência em algo desgastante e repetitivo.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "Algumas pessoas relatam ter visto o filme tantas vezes que qualquer novidade desapareceu, transformando a experiência em algo desgastante e repetitivo."
+            },
+            {
+              "tema": "Personagens e ritmo irritantes",
+              "mencoes_aproximadas": 4,
+              "n_reviews_analisadas": 24,
+              "exemplo_parafraseado": "Há críticas à energia caótica e à falta de momentos de contemplação, com personagens descritos como irritantes, especialmente o pai que passa o filme em pânico e a peixe com problemas de memória.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Tédio e duração excessiva",
+              "mencoes_aproximadas": 4,
+              "n_reviews_analisadas": 24,
+              "exemplo_parafraseado": "O filme é classificado como entediante e longo demais, com pessoas achando que se estende por mais de duas horas.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "O filme é classificado como entediante e longo demais, com algumas pessoas achando que se estende por mais de duas horas."
+            },
+            {
+              "tema": "Estética desconfortável",
+              "mencoes_aproximadas": 3,
+              "n_reviews_analisadas": 24,
+              "exemplo_parafraseado": "Reviews mencionam que a aparência do filme causa desconforto ou estranheza, tornando a experiência desagradável.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "Algumas reviews mencionam que a aparência do filme causa desconforto ou estranheza, tornando a experiência desagradável."
+            },
+            {
+              "tema": "Conteúdo impróprio para crianças",
+              "mencoes_aproximadas": 2,
+              "n_reviews_analisadas": 24,
+              "exemplo_parafraseado": "Certas opiniões consideram que o filme contém elementos assustadores ou inadequados para o público infantil, gerando preocupação.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Falta de conexão emocional e mensagens forçadas",
+              "mencoes_aproximadas": 2,
+              "n_reviews_analisadas": 24,
+              "exemplo_parafraseado": "Pessoas não se sentiram envolvidas pela história, achando as mensagens artificiais e a narrativa pouco envolvente.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "Algumas pessoas não se sentiram envolvidas pela história, achando as mensagens artificiais e a narrativa pouco envolvente."
+            }
+          ],
+          "observacao_geral": "As reviews negativas destacam tédio, repetição excessiva, personagens irritantes e uma estética desconfortável, além de criticarem a falta de conexão emocional e a adequação para crianças.",
+          "idioma_invalido": false,
+          "escopo_suspeito": false,
+          "share_real": 3
+        },
+        {
+          "bucket": "medianas",
+          "alvo": 40,
+          "modo": "reduzido",
+          "estado_piso": "completa",
+          "n_validas": 24,
+          "composicao_alvo": {
+            "2.5": 5,
+            "3.0": 35
+          },
+          "composicao_atingida": {
+            "2.5": 14,
+            "3.0": 10
+          },
+          "cascata_por_degrau": {
+            "150": 24
+          },
+          "deficit_redistribuido": 9,
+          "distribuicao_pagina_origem": {
+            "n": 24,
+            "min": 1,
+            "max": 1,
+            "p5": 1,
+            "p50": 1,
+            "p95": 1,
+            "fracao_profunda": null
+          },
+          "janela_amostra": {
+            "n": 24,
+            "min": "2014-01-08",
+            "max": "2026-12-02",
+            "p5": "2026-09-07",
+            "p50": "2026-11-05",
+            "p95": "2026-12-01"
+          },
+          "niveis": [
+            {
+              "nivel": 2.5,
+              "n_validas": 14,
+              "n_alvo": 5,
+              "n_brutas": 108,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 1,
+              "n_descartadas_curtas": 93,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 1,
+                "abaixo_min_chars": 93,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            },
+            {
+              "nivel": 3.0,
+              "n_validas": 10,
+              "n_alvo": 35,
+              "n_brutas": 108,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 1,
+              "n_descartadas_curtas": 97,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 1,
+                "abaixo_min_chars": 97,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            }
+          ],
+          "temas": [
+            {
+              "tema": "Personagens e vínculo emocional pouco envolventes",
+              "mencoes_aproximadas": 9,
+              "n_reviews_analisadas": 24,
+              "exemplo_parafraseado": "Este grupo de reviews medianas relata dificuldade em se conectar com os personagens e em se importar com eles, descrevendo o laço entre os protagonistas como pouco convincente e a dupla central como desequilibrada, com uma figura vista como irritante ao lado de outra mais séria. Pessoas comentam que o filme não desperta a emoção que costumam associar às produções do estúdio, e outras apontam que os personagens não se tornam marcantes nem rendem diálogos memoráveis.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Humor e Dory como ponto de incômodo",
+              "mencoes_aproximadas": 8,
+              "n_reviews_analisadas": 24,
+              "exemplo_parafraseado": "A atuação de Ellen DeGeneres como Dory é descrita como irritante e cansativa, com as piadas da dupla de amigos (um sério e outro engraçado) sendo consideradas apenas razoáveis.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Ritmo acelerado e passagem episódica",
+              "mencoes_aproximadas": 5,
+              "n_reviews_analisadas": 24,
+              "exemplo_parafraseado": "O ritmo é visto como excessivamente rápido, fazendo com que momentos-chave da jornada percam peso, e a estrutura de cenas em sequência parece não construir progressão real.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Animação e trilha sonora como pontos fortes",
+              "mencoes_aproximadas": 5,
+              "n_reviews_analisadas": 24,
+              "exemplo_parafraseado": "A beleza da animação e a qualidade da trilha sonora são elogiadas como destaques, com a parte técnica sendo o que mais se sobressai no filme.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Moral repetitiva e pouco sutil",
+              "mencoes_aproximadas": 4,
+              "n_reviews_analisadas": 24,
+              "exemplo_parafraseado": "A mensagem sobre deixar os filhos seguirem seu próprio caminho é considerada repetida de forma enfática e sem sutileza, tornando-se pesada em vez de reflexiva.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Comparação desfavorável com outros clássicos Pixar",
+              "mencoes_aproximadas": 4,
+              "n_reviews_analisadas": 24,
+              "exemplo_parafraseado": "O filme é descrito como esquecível e inferior a outros títulos da Pixar, com uma impressão de que a produtora já entregou obras mais marcantes.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            }
+          ],
+          "observacao_geral": "As reviews medianas apontam para uma experiência morna, com elogios à parte técnica, mas reservas quanto ao envolvimento emocional, ao humor e ao desenvolvimento dos personagens. Este grupo destaca uma mistura de qualidades e limitações que resultam em uma obra vista como apenas ok.",
+          "idioma_invalido": false,
+          "escopo_suspeito": false,
+          "quantidade_fallback": "aceito",
+          "share_real": 15
+        },
+        {
+          "bucket": "positivas",
+          "alvo": 40,
+          "modo": "reduzido",
+          "estado_piso": "completa",
+          "n_validas": 23,
+          "composicao_alvo": {
+            "3.5": 7,
+            "4.0": 17,
+            "4.5": 5,
+            "5.0": 11
+          },
+          "composicao_atingida": {
+            "3.5": 4,
+            "4.0": 7,
+            "4.5": 6,
+            "5.0": 6
+          },
+          "cascata_por_degrau": {
+            "150": 23
+          },
+          "deficit_redistribuido": 1,
+          "distribuicao_pagina_origem": {
+            "n": 23,
+            "min": 1,
+            "max": 1,
+            "p5": 1,
+            "p50": 1,
+            "p95": 1,
+            "fracao_profunda": null
+          },
+          "janela_amostra": {
+            "n": 23,
+            "min": "2010-08-12",
+            "max": "2026-12-03",
+            "p5": "2014-08-06",
+            "p50": "2026-12-01",
+            "p95": "2026-12-02"
+          },
+          "niveis": [
+            {
+              "nivel": 3.5,
+              "n_validas": 4,
+              "n_alvo": 7,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 1,
+              "n_descartadas_curtas": 31,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 1,
+                "abaixo_min_chars": 31,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            },
+            {
+              "nivel": 4.0,
+              "n_validas": 7,
+              "n_alvo": 17,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 0,
+              "n_descartadas_curtas": 29,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 0,
+                "abaixo_min_chars": 29,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            },
+            {
+              "nivel": 4.5,
+              "n_validas": 6,
+              "n_alvo": 5,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 0,
+              "n_descartadas_curtas": 30,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 0,
+                "abaixo_min_chars": 30,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            },
+            {
+              "nivel": 5.0,
+              "n_validas": 6,
+              "n_alvo": 11,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 1,
+              "n_descartadas_curtas": 29,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 1,
+                "abaixo_min_chars": 29,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            }
+          ],
+          "temas": [
+            {
+              "tema": "Jornada e perseverança do pai (Marlin)",
+              "mencoes_aproximadas": 9,
+              "n_reviews_analisadas": 23,
+              "exemplo_parafraseado": "Reviews destacam a determinação do pai protagonista, que cruza o oceano inteiro apesar do medo, como o coração emocional da história.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "Várias reviews destacam a determinação do pai protagonista, que cruza o oceano inteiro apesar do medo, como o coração emocional da história."
+            },
+            {
+              "tema": "Animação e visual do fundo do mar",
+              "mencoes_aproximadas": 7,
+              "n_reviews_analisadas": 23,
+              "exemplo_parafraseado": "O visual submarino é elogiado como impressionante e belo, resistindo bem ao tempo e sendo comparado favoravelmente a filmes atuais.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Emoção e mensagem sobre parentalidade",
+              "mencoes_aproximadas": 7,
+              "n_reviews_analisadas": 23,
+              "exemplo_parafraseado": "Este grupo ressalta como o filme ganha profundidade ao abordar o medo de um pai de perder o filho e a necessidade de aprender a deixá-lo crescer.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Conexão nostálgica e pessoal",
+              "mencoes_aproximadas": 6,
+              "n_reviews_analisadas": 23,
+              "exemplo_parafraseado": "Reviews relatam uma forte ligação afetiva com o filme, seja por tê-lo visto na infância ou por ele ressoar de forma diferente na vida adulta.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "Muitas reviews relatam uma forte ligação afetiva com o filme, seja por tê-lo visto na infância ou por ele ressoar de forma diferente na vida adulta."
+            },
+            {
+              "tema": "Personagens carismáticos e secundários",
+              "mencoes_aproximadas": 5,
+              "n_reviews_analisadas": 23,
+              "exemplo_parafraseado": "As reviews positivas destacam o carisma de Dory e a simpatia de personagens coadjuvantes como os do aquário e as tartarugas.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Trilha sonora marcante",
+              "mencoes_aproximadas": 4,
+              "n_reviews_analisadas": 23,
+              "exemplo_parafraseado": "A score é citada como um dos pontos fortes, ampliando a grandiosidade das cenas oceânicas e o senso de maravilhamento.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            }
+          ],
+          "observacao_geral": "As reviews positivas apontam para uma recepção marcada pela emoção e pela nostalgia, destacando a jornada do pai, a beleza visual e a profundidade da mensagem sobre família. Este grupo enaltece especialmente a capacidade do filme de tocar crianças e adultos de formas distintas.",
+          "idioma_invalido": false,
+          "escopo_suspeito": false,
+          "share_real": 82
+        }
+      ],
+      "eixos": {
+        "taxonomia_id": "ebab2667de74",
+        "margem": {
+          "lei": "lift^2 * n >= 2085136/1000000",
+          "constante_quadrada": [
+            2085136,
+            1000000
+          ],
+          "n": 23,
+          "limiar_pp": 30.11
+        },
+        "margem_lift_pp": 30.11,
+        "linhas": [
+          {
+            "eixo": "ritmo",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 8,
+                "de_n": 24,
+                "freq_pct": 33.3,
+                "lift_pp": 16.7,
+                "acima_da_margem": false,
+                "tema": "Personagens e ritmo irritantes",
+                "exemplo_parafraseado": "Há críticas à energia caótica e à falta de momentos de contemplação, com personagens descritos como irritantes, especialmente o pai que passa o filme em pânico e a peixe com problemas de memória.",
+                "temas_no_mesmo_eixo": [
+                  "Tédio e duração excessiva"
+                ]
+              },
+              "medianas": {
+                "mencoes": 4,
+                "de_n": 24,
+                "freq_pct": 16.7,
+                "lift_pp": -16.7,
+                "acima_da_margem": false,
+                "tema": "Ritmo acelerado e passagem episódica",
+                "exemplo_parafraseado": "O ritmo é visto como excessivamente rápido, fazendo com que momentos-chave da jornada percam peso, e a estrutura de cenas em sequência parece não construir progressão real.",
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 0,
+                "de_n": 23,
+                "freq_pct": 0.0,
+                "lift_pp": -33.3,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": null,
+              "medianas": null,
+              "positivas": null
+            }
+          },
+          {
+            "eixo": "atuacao",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 1,
+                "de_n": 24,
+                "freq_pct": 4.2,
+                "lift_pp": -20.8,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 6,
+                "de_n": 24,
+                "freq_pct": 25.0,
+                "lift_pp": 12.0,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 3,
+                "de_n": 23,
+                "freq_pct": 13.0,
+                "lift_pp": -12.0,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": null,
+              "medianas": null,
+              "positivas": null
+            }
+          },
+          {
+            "eixo": "direcao_imagem",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 2,
+                "de_n": 24,
+                "freq_pct": 8.3,
+                "lift_pp": -22.1,
+                "acima_da_margem": false,
+                "tema": "Estética desconfortável",
+                "exemplo_parafraseado": "Reviews mencionam que a aparência do filme causa desconforto ou estranheza, tornando a experiência desagradável.",
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 4,
+                "de_n": 24,
+                "freq_pct": 16.7,
+                "lift_pp": -13.8,
+                "acima_da_margem": false,
+                "tema": "Animação e trilha sonora como pontos fortes",
+                "exemplo_parafraseado": "A beleza da animação e a qualidade da trilha sonora são elogiadas como destaques, com a parte técnica sendo o que mais se sobressai no filme.",
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 7,
+                "de_n": 23,
+                "freq_pct": 30.4,
+                "lift_pp": 13.8,
+                "acima_da_margem": false,
+                "tema": "Animação e visual do fundo do mar",
+                "exemplo_parafraseado": "O visual submarino é elogiado como impressionante e belo, resistindo bem ao tempo e sendo comparado favoravelmente a filmes atuais.",
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": null,
+              "medianas": null,
+              "positivas": null
+            }
+          },
+          {
+            "eixo": "roteiro_estrutura",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 12,
+                "de_n": 24,
+                "freq_pct": 50.0,
+                "lift_pp": -28.3,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 15,
+                "de_n": 24,
+                "freq_pct": 62.5,
+                "lift_pp": -15.8,
+                "acima_da_margem": false,
+                "tema": "Personagens e vínculo emocional pouco envolventes",
+                "exemplo_parafraseado": "Este grupo de reviews medianas relata dificuldade em se conectar com os personagens e em se importar com eles, descrevendo o laço entre os protagonistas como pouco convincente e a dupla central como desequilibrada, com uma figura vista como irritante ao lado de outra mais séria. Pessoas comentam que o filme não desperta a emoção que costumam associar às produções do estúdio, e outras apontam que os personagens não se tornam marcantes nem rendem diálogos memoráveis.",
+                "temas_no_mesmo_eixo": [
+                  "Moral repetitiva e pouco sutil"
+                ]
+              },
+              "positivas": {
+                "mencoes": 18,
+                "de_n": 23,
+                "freq_pct": 78.3,
+                "lift_pp": 15.8,
+                "acima_da_margem": false,
+                "tema": "Jornada e perseverança do pai (Marlin)",
+                "exemplo_parafraseado": "Reviews destacam a determinação do pai protagonista, que cruza o oceano inteiro apesar do medo, como o coração emocional da história.",
+                "temas_no_mesmo_eixo": [
+                  "Personagens carismáticos e secundários"
+                ]
+              }
+            },
+            "bullet_de": {
+              "negativas": "frequencia",
+              "medianas": "frequencia",
+              "positivas": "frequencia"
+            }
+          },
+          {
+            "eixo": "som_trilha",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 0,
+                "de_n": 24,
+                "freq_pct": 0.0,
+                "lift_pp": -8.7,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 1,
+                "de_n": 24,
+                "freq_pct": 4.2,
+                "lift_pp": -4.5,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 2,
+                "de_n": 23,
+                "freq_pct": 8.7,
+                "lift_pp": 4.5,
+                "acima_da_margem": false,
+                "tema": "Trilha sonora marcante",
+                "exemplo_parafraseado": "A score é citada como um dos pontos fortes, ampliando a grandiosidade das cenas oceânicas e o senso de maravilhamento.",
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": null,
+              "medianas": null,
+              "positivas": null
+            }
+          },
+          {
+            "eixo": "tom_atmosfera",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 2,
+                "de_n": 24,
+                "freq_pct": 8.3,
+                "lift_pp": -9.1,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 3,
+                "de_n": 24,
+                "freq_pct": 12.5,
+                "lift_pp": -4.9,
+                "acima_da_margem": false,
+                "tema": "Humor e Dory como ponto de incômodo",
+                "exemplo_parafraseado": "A atuação de Ellen DeGeneres como Dory é descrita como irritante e cansativa, com as piadas da dupla de amigos (um sério e outro engraçado) sendo consideradas apenas razoáveis.",
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 4,
+                "de_n": 23,
+                "freq_pct": 17.4,
+                "lift_pp": 4.9,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": null,
+              "medianas": null,
+              "positivas": null
+            }
+          },
+          {
+            "eixo": "impacto_emocional",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 10,
+                "de_n": 24,
+                "freq_pct": 41.7,
+                "lift_pp": -14.9,
+                "acima_da_margem": false,
+                "tema": "Falta de conexão emocional e mensagens forçadas",
+                "exemplo_parafraseado": "Pessoas não se sentiram envolvidas pela história, achando as mensagens artificiais e a narrativa pouco envolvente.",
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 8,
+                "de_n": 24,
+                "freq_pct": 33.3,
+                "lift_pp": -23.2,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 13,
+                "de_n": 23,
+                "freq_pct": 56.5,
+                "lift_pp": 14.9,
+                "acima_da_margem": false,
+                "tema": "Emoção e mensagem sobre parentalidade",
+                "exemplo_parafraseado": "Este grupo ressalta como o filme ganha profundidade ao abordar o medo de um pai de perder o filho e a necessidade de aprender a deixá-lo crescer.",
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": "frequencia",
+              "medianas": null,
+              "positivas": "frequencia"
+            }
+          },
+          {
+            "eixo": "comparacoes",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 6,
+                "de_n": 24,
+                "freq_pct": 25.0,
+                "lift_pp": -31.5,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 13,
+                "de_n": 24,
+                "freq_pct": 54.2,
+                "lift_pp": -2.4,
+                "acima_da_margem": false,
+                "tema": "Comparação desfavorável com outros clássicos Pixar",
+                "exemplo_parafraseado": "O filme é descrito como esquecível e inferior a outros títulos da Pixar, com uma impressão de que a produtora já entregou obras mais marcantes.",
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 13,
+                "de_n": 23,
+                "freq_pct": 56.5,
+                "lift_pp": 2.4,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": null,
+              "medianas": "frequencia",
+              "positivas": null
+            }
+          },
+          {
+            "eixo": "expectativa",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 8,
+                "de_n": 24,
+                "freq_pct": 33.3,
+                "lift_pp": -16.7,
+                "acima_da_margem": false,
+                "tema": "Assistido excessivamente, perdendo o encanto",
+                "exemplo_parafraseado": "Pessoas relatam ter visto o filme tantas vezes que qualquer novidade desapareceu, transformando a experiência em algo desgastante e repetitivo.",
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 12,
+                "de_n": 24,
+                "freq_pct": 50.0,
+                "lift_pp": 16.7,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 7,
+                "de_n": 23,
+                "freq_pct": 30.4,
+                "lift_pp": -19.6,
+                "acima_da_margem": false,
+                "tema": "Conexão nostálgica e pessoal",
+                "exemplo_parafraseado": "Reviews relatam uma forte ligação afetiva com o filme, seja por tê-lo visto na infância ou por ele ressoar de forma diferente na vida adulta.",
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": null,
+              "medianas": null,
+              "positivas": null
+            }
+          },
+          {
+            "eixo": "critica_social",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 3,
+                "de_n": 24,
+                "freq_pct": 12.5,
+                "lift_pp": -0.5,
+                "acima_da_margem": false,
+                "tema": "Conteúdo impróprio para crianças",
+                "exemplo_parafraseado": "Certas opiniões consideram que o filme contém elementos assustadores ou inadequados para o público infantil, gerando preocupação.",
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 3,
+                "de_n": 24,
+                "freq_pct": 12.5,
+                "lift_pp": -0.5,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 3,
+                "de_n": 23,
+                "freq_pct": 13.0,
+                "lift_pp": 0.5,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": null,
+              "medianas": null,
+              "positivas": null
+            }
+          }
+        ],
+        "contraste": "valorativo",
+        "rotulagem": {
+          "n_chamadas": 3,
+          "falharam": [],
+          "fora_da_taxonomia": {},
+          "houve_retentativa": []
+        },
+        "spec_version": "1.9.51",
+        "verificador": {
+          "aplicado": true,
+          "fonte": "execucoes/lotes/8-9-2026-12-06/finding-nemo/classificacao/consenso_verificado.jsonl",
+          "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+        }
+      },
+      "condicoes": {
+        "vale_a_pena": [
+          {
+            "texto": "aprecia um visual submarino impressionante e belo que resiste ao tempo",
+            "tema_origem": "POS-B",
+            "bucket_origem": "positivas",
+            "tema_texto": "Animação e visual do fundo do mar",
+            "rotulo_forca": "muitos"
+          },
+          {
+            "texto": "se toca com o medo paterno de perder o filho e de deixá-lo crescer",
+            "tema_origem": "POS-C",
+            "bucket_origem": "positivas",
+            "tema_texto": "Emoção e mensagem sobre parentalidade",
+            "rotulo_forca": "muitos"
+          }
+        ],
+        "talvez_evite": [
+          {
+            "texto": "se irrita com energia caótica, personagens em pânico e falta de contemplação",
+            "tema_origem": "NEG-B",
+            "bucket_origem": "negativas",
+            "tema_texto": "Personagens e ritmo irritantes",
+            "rotulo_forca": "alguns"
+          },
+          {
+            "texto": "considera o filme entediante e longo demais para o que oferece",
+            "tema_origem": "NEG-C",
+            "bucket_origem": "negativas",
+            "tema_texto": "Tédio e duração excessiva",
+            "rotulo_forca": "alguns"
+          },
+          {
+            "texto": "não se envolve com narrativas de mensagens artificiais e pouco envolventes",
+            "tema_origem": "NEG-F",
+            "bucket_origem": "negativas",
+            "tema_texto": "Falta de conexão emocional e mensagens forçadas",
+            "rotulo_forca": "poucos"
+          }
+        ],
+        "ordem_colunas": [
+          "vale_a_pena",
+          "talvez_evite"
+        ],
+        "peso": {
+          "vale_a_pena": {
+            "peso_pct": 82,
+            "peso_texto": "~82% das notas",
+            "nota_de_amostra": "amostra pequena"
+          },
+          "talvez_evite": {
+            "peso_pct": 3,
+            "peso_texto": "~3% das notas",
+            "nota_de_amostra": "amostra pequena"
+          }
+        },
+        "peso_meio": null,
+        "origem": "llm",
+        "temas_pedidos": {
+          "vale_a_pena": [
+            "POS-A",
+            "POS-B",
+            "POS-C",
+            "POS-D"
+          ],
+          "talvez_evite": [
+            "NEG-A",
+            "NEG-B",
+            "NEG-C",
+            "NEG-F"
+          ]
+        },
+        "temas_saltados": {
+          "vale_a_pena": [
+            "POS-A"
+          ],
+          "talvez_evite": []
+        },
+        "descartadas": [
+          {
+            "texto": "se comove com a determinação de um pai que atravessa o oceano apesar do medo",
+            "tema_origem": "POS-A",
+            "lado": "vale_a_pena",
+            "flags": [
+              "comprimento"
+            ]
+          }
+        ],
+        "sem_condicao_publicavel": [],
+        "par_desfeito": [],
+        "recusas_invalidas": [],
+        "retry": {
+          "n_reprovadas": 2,
+          "n_aplicadas": 1,
+          "n_saltadas_pelo_modelo": 0,
+          "n_descartadas": 1,
+          "n_recusadas_pelo_modelo": 0
+        },
+        "provider": "featherless",
+        "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "n_candidatos": 3,
+        "n_chamadas": 4,
+        "indice_escolhido": 0,
+        "candidatos": [
+          {
+            "indice": 0,
+            "n_condicoes": 8,
+            "n_flags": 2,
+            "flags": [
+              "comprimento"
+            ],
+            "n_temas_cobertos": 8,
+            "n_temas_recusados": 0,
+            "n_temas_resolvidos": 8
+          },
+          {
+            "indice": 1,
+            "n_condicoes": 8,
+            "n_flags": 5,
+            "flags": [
+              "comprimento"
+            ],
+            "n_temas_cobertos": 8,
+            "n_temas_recusados": 0,
+            "n_temas_resolvidos": 8
+          },
+          {
+            "indice": 2,
+            "n_condicoes": 8,
+            "n_flags": 2,
+            "flags": [
+              "comprimento",
+              "exemplo_verbatim"
+            ],
+            "n_temas_cobertos": 8,
+            "n_temas_recusados": 0,
+            "n_temas_resolvidos": 8
+          }
+        ],
+        "uso": {
+          "prompt_tokens": 17310,
+          "completion_tokens": 1099,
+          "cache_hit_tokens": 15309,
+          "cache_miss_tokens": 2001
+        },
+        "latencia_s": 5.67,
+        "spec_version": "1.9.51",
         "variante": "experimento-briefing"
       }
     },
@@ -137967,6 +141654,1877 @@ window.ESPECTRO_DATA = {
         "spec_version": "1.9.50"
       }
     },
+    "no-country-for-old-men": {
+      "slug": "no-country-for-old-men",
+      "data_coleta": "2026-12-03T13:45:00",
+      "spec_version": "1.9.51",
+      "total_reviews_observadas": 2522696,
+      "reviews_url": "https://letterboxd.com/film/no-country-for-old-men/reviews/",
+      "ficha": {
+        "titulo": "Onde os Fracos Não Têm Vez",
+        "sinopse_oficial": "Quando um homem se depara com a sangrenta cena de um crime, uma caminhonete carregada de heroína e irresistíveis dois milhões de dólares, sua decisão de levar o dinheiro deflagra uma interminável e violenta reação em cadeia, que nem a lei do Oeste do Texas pode deter.",
+        "sinopse_fallback_en": false,
+        "generos": [
+          "Crime",
+          "Thriller",
+          "Faroeste"
+        ],
+        "duracao_min": 122,
+        "diretor": "Joel Coen",
+        "diretor_transliterado": false,
+        "ano": 2007,
+        "data_estreia": "2007-11-09",
+        "fonte": "tmdb",
+        "tmdb_id": 6977,
+        "tmdb_fetched_at": "2026-12-06T18:28:55+00:00",
+        "poster_path": "/jdlY8Bhcb4Qzfldr1JaexYBgyW3.jpg",
+        "poster_largura": 1708,
+        "poster_altura": 2562,
+        "backdrop_paths": [
+          "/fTMNn9uQdLXtTxvaiw8xC28CJxJ.jpg",
+          "/fCCvn3xsG29TGKJPvZgTRppsDgk.jpg",
+          "/mkXwF7FFWpf2dkOGCzQoeWX7M6R.jpg",
+          "/gddUsvfyySrM5k8B8wwJy2VRlBx.jpg",
+          "/aFZZrbHkv5j0KxJ2sfRXv9AuyJ3.jpg",
+          "/n7LXYfhGS89ZRMj8YaB9vRtQTpu.jpg",
+          "/kd9jFTTabg4xJpHDgxY0h8F9BzG.jpg",
+          "/hlYpKv36juHwX52nHjf6ozkFNlN.jpg",
+          "/vtWuSWf9CTK1TjiUmMhexz2TCDa.jpg",
+          "/nI0hGTD9Z0w3RsmhYvxKqkol3kj.jpg"
+        ],
+        "backdrop_path": "/fCCvn3xsG29TGKJPvZgTRppsDgk.jpg",
+        "backdrop_largura": 1920,
+        "backdrop_altura": 1080,
+        "poster_sem_texto_path": "/am76cL1p8oqzPZBWu1XTdILvVyc.jpg",
+        "poster_sem_texto_largura": 2000,
+        "poster_sem_texto_altura": 3000,
+        "galeria_stills": [
+          {
+            "still_path": "/fCCvn3xsG29TGKJPvZgTRppsDgk.jpg",
+            "still_largura": 1920,
+            "still_altura": 1080
+          },
+          {
+            "still_path": "/mkXwF7FFWpf2dkOGCzQoeWX7M6R.jpg",
+            "still_largura": 1920,
+            "still_altura": 1080
+          },
+          {
+            "still_path": "/hlYpKv36juHwX52nHjf6ozkFNlN.jpg",
+            "still_largura": 1920,
+            "still_altura": 1080
+          },
+          {
+            "still_path": "/hZdE6rCJ1xO0AAC0Rpg9mr4NH8a.jpg",
+            "still_largura": 1920,
+            "still_altura": 1080
+          },
+          {
+            "still_path": "/8RmwM9JEm0UvhTxfZuWruRgXDMN.jpg",
+            "still_largura": 1600,
+            "still_altura": 900
+          },
+          {
+            "still_path": "/pr0RZ0s5PyHGMLZ34xNiO7F2UID.jpg",
+            "still_largura": 3840,
+            "still_altura": 2160
+          },
+          {
+            "still_path": "/1ZKBEoPM5Mv7QBoBvhPROb8L72x.jpg",
+            "still_largura": 1920,
+            "still_altura": 1080
+          },
+          {
+            "still_path": "/7VjD2TlwvIuasOPWGHNKPsh5xXn.jpg",
+            "still_largura": 3840,
+            "still_altura": 2160
+          },
+          {
+            "still_path": "/e16HmEMTBhRMWoZXZhhkalWYoRf.jpg",
+            "still_largura": 1920,
+            "still_altura": 1080
+          },
+          {
+            "still_path": "/htViFWxLenhmeuPm8Yed6iWAmFU.jpg",
+            "still_largura": 1280,
+            "still_altura": 720
+          },
+          {
+            "still_path": "/ou1IrMkVf2YkN0xf46thOXkjDin.jpg",
+            "still_largura": 3840,
+            "still_altura": 2160
+          },
+          {
+            "still_path": "/qGf2qv9MxmKlKD1NykNJDZagGf.jpg",
+            "still_largura": 2115,
+            "still_altura": 1190
+          }
+        ],
+        "ano_fonte": null,
+        "identidade": {
+          "versao": 1,
+          "status": "validada",
+          "slug": "no-country-for-old-men",
+          "titulo_letterboxd": "No Country for Old Men",
+          "ano_letterboxd": 2007,
+          "tmdb_id_letterboxd": 6977,
+          "tmdb_id_escolhido": 6977,
+          "fonte_id": "letterboxd",
+          "titulo_tmdb_campo": "original_title",
+          "titulo_tmdb_correspondente": "No Country for Old Men",
+          "ano_tmdb": 2007,
+          "ano_divergente": false
+        },
+        "paises": [
+          "US"
+        ],
+        "logo": null,
+        "titulo_difere_do_logo": false
+      },
+      "distribuicao": {
+        "n_notas_total": 2522696,
+        "por_nivel": {
+          "0.5": 3314,
+          "1.0": 8233,
+          "1.5": 5731,
+          "2.0": 29972,
+          "2.5": 33930,
+          "3.0": 159089,
+          "3.5": 238886,
+          "4.0": 732352,
+          "4.5": 530495,
+          "5.0": 780694
+        },
+        "por_bucket": {
+          "negativas": 2,
+          "medianas": 8,
+          "positivas": 90
+        },
+        "fonte": "letterboxd_histograma"
+      },
+      "coleta": {
+        "slug": "no-country-for-old-men",
+        "coletado_em": "2026-12-03T13:45:00",
+        "versao_coletor": "importacao_manual",
+        "ordenacao_usada": "importacao_manual",
+        "histograma_bruto": {
+          "0.5": 3314,
+          "1.0": 8233,
+          "1.5": 5731,
+          "2.0": 29972,
+          "2.5": 33930,
+          "3.0": 159089,
+          "3.5": 238886,
+          "4.0": 732352,
+          "4.5": 530495,
+          "5.0": 780694
+        },
+        "total_notas": 2522696,
+        "contagem_bruta_por_nivel": {
+          "0.5": 36,
+          "1.0": 36,
+          "1.5": 36,
+          "2.0": 36,
+          "2.5": 108,
+          "3.0": 108,
+          "3.5": 36,
+          "4.0": 36,
+          "4.5": 36,
+          "5.0": 36
+        },
+        "ano_lancamento": 2007,
+        "ano_fonte": "importacao_manual",
+        "identidade_letterboxd": {
+          "slug": "no-country-for-old-men",
+          "titulo": "No Country for Old Men",
+          "ano": 2007,
+          "tmdb_id_letterboxd": 6977,
+          "fonte": "importacao_manual"
+        },
+        "importacao_manual": {
+          "origem": "importacao_manual",
+          "importado_em": "2026-12-06T18:29:27+00:00",
+          "arquivos": {
+            "meta": {
+              "nome": "no-country-for-old-men.json",
+              "sha256": "647bdbfea9b78507f99c52ca6ec562e49fa3c630d8f443f28ad3b995733c5e2f"
+            },
+            "reviews": {
+              "nome": "no-country-for-old-men.jsonl",
+              "sha256": "8f48d3acfebbc5de55e517e1c839730f614b3f2a3f80119f7c03ed6877b56363"
+            }
+          },
+          "n_linhas_arquivo": 504,
+          "n_linhas_descartadas": 0,
+          "linhas_descartadas": [],
+          "n_duplicadas_no_arquivo": 0,
+          "n_ja_existentes_por_id": 0,
+          "n_ja_existentes_por_url": 0,
+          "n_novas": 504,
+          "review_id": "derivado da url (o exportador trouxe outro id)",
+          "review_ids_exportados": {
+            "/milo_0281/film/no-country-for-old-men/": "milo_0281/film/no-country-for-old-men/",
+            "/evsky/film/no-country-for-old-men/": "evsky/film/no-country-for-old-men/",
+            "/rahaf_alk/film/no-country-for-old-men/": "rahaf_alk/film/no-country-for-old-men/",
+            "/ezikeralp/film/no-country-for-old-men/": "ezikeralp/film/no-country-for-old-men/",
+            "/killersatcry/film/no-country-for-old-men/": "killersatcry/film/no-country-for-old-men/",
+            "/denuch/film/no-country-for-old-men/": "denuch/film/no-country-for-old-men/",
+            "/imightbeduende/film/no-country-for-old-men/": "imightbeduende/film/no-country-for-old-men/",
+            "/startrashh/film/no-country-for-old-men/": "startrashh/film/no-country-for-old-men/",
+            "/myheadhurts11/film/no-country-for-old-men/": "myheadhurts11/film/no-country-for-old-men/",
+            "/btwdevilman/film/no-country-for-old-men/": "btwdevilman/film/no-country-for-old-men/",
+            "/sukisco/film/no-country-for-old-men/": "sukisco/film/no-country-for-old-men/",
+            "/sajtoslecso/film/no-country-for-old-men/": "sajtoslecso/film/no-country-for-old-men/",
+            "/jamesabella/film/no-country-for-old-men/": "jamesabella/film/no-country-for-old-men/",
+            "/bunny77_/film/no-country-for-old-men/": "bunny77_/film/no-country-for-old-men/",
+            "/anilsbs/film/no-country-for-old-men/": "anilsbs/film/no-country-for-old-men/",
+            "/jambisbay/film/no-country-for-old-men/": "jambisbay/film/no-country-for-old-men/",
+            "/sofijamackica/film/no-country-for-old-men/": "sofijamackica/film/no-country-for-old-men/",
+            "/cg1209/film/no-country-for-old-men/": "cg1209/film/no-country-for-old-men/",
+            "/jeykell/film/no-country-for-old-men/": "jeykell/film/no-country-for-old-men/",
+            "/nolanindayioglu/film/no-country-for-old-men/": "nolanindayioglu/film/no-country-for-old-men/",
+            "/lazizoz/film/no-country-for-old-men/": "lazizoz/film/no-country-for-old-men/",
+            "/alexander4040/film/no-country-for-old-men/": "alexander4040/film/no-country-for-old-men/",
+            "/janiwild/film/no-country-for-old-men/": "janiwild/film/no-country-for-old-men/",
+            "/snolangsmith5/film/no-country-for-old-men/": "snolangsmith5/film/no-country-for-old-men/",
+            "/ra_ch25/film/no-country-for-old-men/": "ra_ch25/film/no-country-for-old-men/",
+            "/anotherorphan/film/no-country-for-old-men/": "anotherorphan/film/no-country-for-old-men/",
+            "/chaosagent78/film/no-country-for-old-men/": "chaosagent78/film/no-country-for-old-men/",
+            "/iarawatches/film/no-country-for-old-men/": "iarawatches/film/no-country-for-old-men/",
+            "/briekingmvp/film/no-country-for-old-men/": "briekingmvp/film/no-country-for-old-men/",
+            "/wolfmiester/film/no-country-for-old-men/": "wolfmiester/film/no-country-for-old-men/",
+            "/s1syphus/film/no-country-for-old-men/": "s1syphus/film/no-country-for-old-men/",
+            "/makaraaa/film/no-country-for-old-men/": "makaraaa/film/no-country-for-old-men/",
+            "/indietilidie/film/no-country-for-old-men/": "indietilidie/film/no-country-for-old-men/",
+            "/philippti/film/no-country-for-old-men/": "philippti/film/no-country-for-old-men/",
+            "/keysgrave/film/no-country-for-old-men/": "keysgrave/film/no-country-for-old-men/",
+            "/littleweirdboy/film/no-country-for-old-men/": "littleweirdboy/film/no-country-for-old-men/",
+            "/spacedoggydog/film/no-country-for-old-men/": "spacedoggydog/film/no-country-for-old-men/",
+            "/h3lterskelt/film/no-country-for-old-men/": "h3lterskelt/film/no-country-for-old-men/",
+            "/hnnyd/film/no-country-for-old-men/": "hnnyd/film/no-country-for-old-men/",
+            "/najigori/film/no-country-for-old-men/": "najigori/film/no-country-for-old-men/",
+            "/gsilvazzs/film/no-country-for-old-men/": "gsilvazzs/film/no-country-for-old-men/",
+            "/artintirazis/film/no-country-for-old-men/": "artintirazis/film/no-country-for-old-men/",
+            "/busegul/film/no-country-for-old-men/": "busegul/film/no-country-for-old-men/",
+            "/thenarrator4567/film/no-country-for-old-men/": "thenarrator4567/film/no-country-for-old-men/",
+            "/mdddxx/film/no-country-for-old-men/": "mdddxx/film/no-country-for-old-men/",
+            "/steedcox/film/no-country-for-old-men/": "steedcox/film/no-country-for-old-men/",
+            "/tinyaster/film/no-country-for-old-men/": "tinyaster/film/no-country-for-old-men/",
+            "/talge77/film/no-country-for-old-men/": "talge77/film/no-country-for-old-men/",
+            "/esmeeoo/film/no-country-for-old-men/": "esmeeoo/film/no-country-for-old-men/",
+            "/sofmeow/film/no-country-for-old-men/": "sofmeow/film/no-country-for-old-men/",
+            "/tnvo/film/no-country-for-old-men/": "tnvo/film/no-country-for-old-men/",
+            "/baservil/film/no-country-for-old-men/": "baservil/film/no-country-for-old-men/",
+            "/haseeth/film/no-country-for-old-men/": "haseeth/film/no-country-for-old-men/",
+            "/gracemovies23/film/no-country-for-old-men/": "gracemovies23/film/no-country-for-old-men/",
+            "/bowermeme/film/no-country-for-old-men/": "bowermeme/film/no-country-for-old-men/",
+            "/aurelienf_/film/no-country-for-old-men/": "aurelienf_/film/no-country-for-old-men/",
+            "/sra02/film/no-country-for-old-men/": "sra02/film/no-country-for-old-men/",
+            "/livoborn/film/no-country-for-old-men/": "livoborn/film/no-country-for-old-men/",
+            "/alicedlvv/film/no-country-for-old-men/": "alicedlvv/film/no-country-for-old-men/",
+            "/kyleupnorth/film/no-country-for-old-men/": "kyleupnorth/film/no-country-for-old-men/",
+            "/pmonroys/film/no-country-for-old-men/": "pmonroys/film/no-country-for-old-men/",
+            "/jacklynnyan/film/no-country-for-old-men/": "jacklynnyan/film/no-country-for-old-men/",
+            "/ellabuzek/film/no-country-for-old-men/": "ellabuzek/film/no-country-for-old-men/",
+            "/arnerdts/film/no-country-for-old-men/": "arnerdts/film/no-country-for-old-men/",
+            "/insomniac69/film/no-country-for-old-men/1/": "insomniac69/film/no-country-for-old-men/1/",
+            "/jerry214/film/no-country-for-old-men/": "jerry214/film/no-country-for-old-men/",
+            "/lilzhao06/film/no-country-for-old-men/": "lilzhao06/film/no-country-for-old-men/",
+            "/marcelereis/film/no-country-for-old-men/1/": "marcelereis/film/no-country-for-old-men/1/",
+            "/elianecool/film/no-country-for-old-men/": "elianecool/film/no-country-for-old-men/",
+            "/pienmuilerman/film/no-country-for-old-men/": "pienmuilerman/film/no-country-for-old-men/",
+            "/melis42/film/no-country-for-old-men/": "melis42/film/no-country-for-old-men/",
+            "/tutturuu/film/no-country-for-old-men/": "tutturuu/film/no-country-for-old-men/",
+            "/filthyyoda/film/no-country-for-old-men/": "filthyyoda/film/no-country-for-old-men/",
+            "/valeespais/film/no-country-for-old-men/": "valeespais/film/no-country-for-old-men/",
+            "/lowktired8/film/no-country-for-old-men/": "lowktired8/film/no-country-for-old-men/",
+            "/abedmaxxing/film/no-country-for-old-men/": "abedmaxxing/film/no-country-for-old-men/",
+            "/melmocito/film/no-country-for-old-men/": "melmocito/film/no-country-for-old-men/",
+            "/rick_and_morty/film/no-country-for-old-men/": "rick_and_morty/film/no-country-for-old-men/",
+            "/lluis_/film/no-country-for-old-men/": "lluis_/film/no-country-for-old-men/",
+            "/charliebexon/film/no-country-for-old-men/": "charliebexon/film/no-country-for-old-men/",
+            "/eliissocool/film/no-country-for-old-men/": "eliissocool/film/no-country-for-old-men/",
+            "/hecate3/film/no-country-for-old-men/": "hecate3/film/no-country-for-old-men/",
+            "/galifofo/film/no-country-for-old-men/": "galifofo/film/no-country-for-old-men/",
+            "/benitogoloko/film/no-country-for-old-men/1/": "benitogoloko/film/no-country-for-old-men/1/",
+            "/emilyalincoln/film/no-country-for-old-men/": "emilyalincoln/film/no-country-for-old-men/",
+            "/luvaubreey/film/no-country-for-old-men/": "luvaubreey/film/no-country-for-old-men/",
+            "/chelsearuddock1/film/no-country-for-old-men/": "chelsearuddock1/film/no-country-for-old-men/",
+            "/seherondr/film/no-country-for-old-men/1/": "seherondr/film/no-country-for-old-men/1/",
+            "/lamf_12tw/film/no-country-for-old-men/": "lamf_12tw/film/no-country-for-old-men/",
+            "/vitrias/film/no-country-for-old-men/": "vitrias/film/no-country-for-old-men/",
+            "/blazingcat/film/no-country-for-old-men/": "blazingcat/film/no-country-for-old-men/",
+            "/vijesh_arasu/film/no-country-for-old-men/": "vijesh_arasu/film/no-country-for-old-men/",
+            "/rafejacobi/film/no-country-for-old-men/": "rafejacobi/film/no-country-for-old-men/",
+            "/xcvs/film/no-country-for-old-men/": "xcvs/film/no-country-for-old-men/",
+            "/fruitsaladd/film/no-country-for-old-men/": "fruitsaladd/film/no-country-for-old-men/",
+            "/pleadded/film/no-country-for-old-men/": "pleadded/film/no-country-for-old-men/",
+            "/gabrielmanzi/film/no-country-for-old-men/": "gabrielmanzi/film/no-country-for-old-men/",
+            "/gi8_/film/no-country-for-old-men/": "gi8_/film/no-country-for-old-men/",
+            "/infameeeee/film/no-country-for-old-men/": "infameeeee/film/no-country-for-old-men/",
+            "/johnnajoint/film/no-country-for-old-men/": "johnnajoint/film/no-country-for-old-men/",
+            "/missybruv/film/no-country-for-old-men/": "missybruv/film/no-country-for-old-men/",
+            "/k3ssh/film/no-country-for-old-men/": "k3ssh/film/no-country-for-old-men/",
+            "/gagreco/film/no-country-for-old-men/": "gagreco/film/no-country-for-old-men/",
+            "/wendsuo/film/no-country-for-old-men/": "wendsuo/film/no-country-for-old-men/",
+            "/t3dd33/film/no-country-for-old-men/": "t3dd33/film/no-country-for-old-men/",
+            "/tash_t4u/film/no-country-for-old-men/": "tash_t4u/film/no-country-for-old-men/",
+            "/betulgaliba/film/no-country-for-old-men/": "betulgaliba/film/no-country-for-old-men/",
+            "/betulrbb/film/no-country-for-old-men/": "betulrbb/film/no-country-for-old-men/",
+            "/ladiesgirlie217/film/no-country-for-old-men/": "ladiesgirlie217/film/no-country-for-old-men/",
+            "/molly_en_scene/film/no-country-for-old-men/": "molly_en_scene/film/no-country-for-old-men/",
+            "/morena_chan/film/no-country-for-old-men/": "morena_chan/film/no-country-for-old-men/",
+            "/tadeusiis/film/no-country-for-old-men/": "tadeusiis/film/no-country-for-old-men/",
+            "/nashteapots/film/no-country-for-old-men/": "nashteapots/film/no-country-for-old-men/",
+            "/taytay04210/film/no-country-for-old-men/": "taytay04210/film/no-country-for-old-men/",
+            "/inanepik/film/no-country-for-old-men/": "inanepik/film/no-country-for-old-men/",
+            "/alexisbetter545/film/no-country-for-old-men/": "alexisbetter545/film/no-country-for-old-men/",
+            "/fishnemo/film/no-country-for-old-men/": "fishnemo/film/no-country-for-old-men/",
+            "/farmzes/film/no-country-for-old-men/": "farmzes/film/no-country-for-old-men/",
+            "/yacxnx_sh/film/no-country-for-old-men/": "yacxnx_sh/film/no-country-for-old-men/",
+            "/amabriic/film/no-country-for-old-men/": "amabriic/film/no-country-for-old-men/",
+            "/arnoldredux/film/no-country-for-old-men/": "arnoldredux/film/no-country-for-old-men/",
+            "/maximuzzzztang/film/no-country-for-old-men/": "maximuzzzztang/film/no-country-for-old-men/",
+            "/momsspaghetti51/film/no-country-for-old-men/": "momsspaghetti51/film/no-country-for-old-men/",
+            "/wobblierduck463/film/no-country-for-old-men/": "wobblierduck463/film/no-country-for-old-men/",
+            "/wickremasinghe/film/no-country-for-old-men/": "wickremasinghe/film/no-country-for-old-men/",
+            "/cazadorian/film/no-country-for-old-men/": "cazadorian/film/no-country-for-old-men/",
+            "/lannshaull/film/no-country-for-old-men/": "lannshaull/film/no-country-for-old-men/",
+            "/flovvly/film/no-country-for-old-men/": "flovvly/film/no-country-for-old-men/",
+            "/wigansaviour/film/no-country-for-old-men/": "wigansaviour/film/no-country-for-old-men/",
+            "/sergiocuel/film/no-country-for-old-men/": "sergiocuel/film/no-country-for-old-men/",
+            "/gvinz/film/no-country-for-old-men/": "gvinz/film/no-country-for-old-men/",
+            "/_sofiasticated_/film/no-country-for-old-men/": "_sofiasticated_/film/no-country-for-old-men/",
+            "/ivsdii/film/no-country-for-old-men/": "ivsdii/film/no-country-for-old-men/",
+            "/katiesorrentino/film/no-country-for-old-men/": "katiesorrentino/film/no-country-for-old-men/",
+            "/zmeei/film/no-country-for-old-men/": "zmeei/film/no-country-for-old-men/",
+            "/psychopunk/film/no-country-for-old-men/": "psychopunk/film/no-country-for-old-men/",
+            "/dddwayne/film/no-country-for-old-men/": "dddwayne/film/no-country-for-old-men/",
+            "/valenngonzza/film/no-country-for-old-men/": "valenngonzza/film/no-country-for-old-men/",
+            "/moritatts/film/no-country-for-old-men/": "moritatts/film/no-country-for-old-men/",
+            "/lison_d/film/no-country-for-old-men/": "lison_d/film/no-country-for-old-men/",
+            "/isbellas2/film/no-country-for-old-men/": "isbellas2/film/no-country-for-old-men/",
+            "/bhaudown/film/no-country-for-old-men/": "bhaudown/film/no-country-for-old-men/",
+            "/millyface/film/no-country-for-old-men/": "millyface/film/no-country-for-old-men/",
+            "/bebelle11/film/no-country-for-old-men/": "bebelle11/film/no-country-for-old-men/",
+            "/etansillo/film/no-country-for-old-men/": "etansillo/film/no-country-for-old-men/",
+            "/sid_t/film/no-country-for-old-men/": "sid_t/film/no-country-for-old-men/",
+            "/zacmilner/film/no-country-for-old-men/": "zacmilner/film/no-country-for-old-men/",
+            "/lilyb8808/film/no-country-for-old-men/": "lilyb8808/film/no-country-for-old-men/",
+            "/nadia2209/film/no-country-for-old-men/": "nadia2209/film/no-country-for-old-men/",
+            "/kaikely/film/no-country-for-old-men/": "kaikely/film/no-country-for-old-men/",
+            "/eutanasianosus/film/no-country-for-old-men/": "eutanasianosus/film/no-country-for-old-men/",
+            "/bernkarstel/film/no-country-for-old-men/": "bernkarstel/film/no-country-for-old-men/",
+            "/publicpressure/film/no-country-for-old-men/": "publicpressure/film/no-country-for-old-men/",
+            "/txppl/film/no-country-for-old-men/": "txppl/film/no-country-for-old-men/",
+            "/catalina333/film/no-country-for-old-men/": "catalina333/film/no-country-for-old-men/",
+            "/jessehu4/film/no-country-for-old-men/": "jessehu4/film/no-country-for-old-men/",
+            "/margo_owo/film/no-country-for-old-men/": "margo_owo/film/no-country-for-old-men/",
+            "/fredhein/film/no-country-for-old-men/2/": "fredhein/film/no-country-for-old-men/2/",
+            "/alizino/film/no-country-for-old-men/": "alizino/film/no-country-for-old-men/",
+            "/pe_vadl/film/no-country-for-old-men/": "pe_vadl/film/no-country-for-old-men/",
+            "/flagelososegado/film/no-country-for-old-men/": "flagelososegado/film/no-country-for-old-men/",
+            "/colejoudrey/film/no-country-for-old-men/": "colejoudrey/film/no-country-for-old-men/",
+            "/tinayundube/film/no-country-for-old-men/": "tinayundube/film/no-country-for-old-men/",
+            "/visuradesilva/film/no-country-for-old-men/": "visuradesilva/film/no-country-for-old-men/",
+            "/yvesef/film/no-country-for-old-men/": "yvesef/film/no-country-for-old-men/",
+            "/schik331/film/no-country-for-old-men/": "schik331/film/no-country-for-old-men/",
+            "/thed_rob1/film/no-country-for-old-men/": "thed_rob1/film/no-country-for-old-men/",
+            "/deisyellen/film/no-country-for-old-men/": "deisyellen/film/no-country-for-old-men/",
+            "/jheimsy/film/no-country-for-old-men/": "jheimsy/film/no-country-for-old-men/",
+            "/gvrooo/film/no-country-for-old-men/": "gvrooo/film/no-country-for-old-men/",
+            "/sebitoo/film/no-country-for-old-men/": "sebitoo/film/no-country-for-old-men/",
+            "/kilka_ra/film/no-country-for-old-men/": "kilka_ra/film/no-country-for-old-men/",
+            "/mattheoishere/film/no-country-for-old-men/": "mattheoishere/film/no-country-for-old-men/",
+            "/vinixz0914/film/no-country-for-old-men/": "vinixz0914/film/no-country-for-old-men/",
+            "/candido2glock/film/no-country-for-old-men/": "candido2glock/film/no-country-for-old-men/",
+            "/niahge/film/no-country-for-old-men/": "niahge/film/no-country-for-old-men/",
+            "/kerembehappy/film/no-country-for-old-men/": "kerembehappy/film/no-country-for-old-men/",
+            "/iendas/film/no-country-for-old-men/": "iendas/film/no-country-for-old-men/",
+            "/mreu/film/no-country-for-old-men/": "mreu/film/no-country-for-old-men/",
+            "/nanaentreflores/film/no-country-for-old-men/": "nanaentreflores/film/no-country-for-old-men/",
+            "/mysticalawb/film/no-country-for-old-men/": "mysticalawb/film/no-country-for-old-men/",
+            "/iaraaz/film/no-country-for-old-men/": "iaraaz/film/no-country-for-old-men/",
+            "/tiagomvlopes/film/no-country-for-old-men/": "tiagomvlopes/film/no-country-for-old-men/",
+            "/kkemer/film/no-country-for-old-men/": "kkemer/film/no-country-for-old-men/",
+            "/lizzierileyy/film/no-country-for-old-men/": "lizzierileyy/film/no-country-for-old-men/",
+            "/soppphhhhia/film/no-country-for-old-men/": "soppphhhhia/film/no-country-for-old-men/",
+            "/jopnini/film/no-country-for-old-men/": "jopnini/film/no-country-for-old-men/",
+            "/aggressivehyena/film/no-country-for-old-men/": "aggressivehyena/film/no-country-for-old-men/",
+            "/vxcxnt/film/no-country-for-old-men/": "vxcxnt/film/no-country-for-old-men/",
+            "/nnnando13/film/no-country-for-old-men/": "nnnando13/film/no-country-for-old-men/",
+            "/d0rrian/film/no-country-for-old-men/": "d0rrian/film/no-country-for-old-men/",
+            "/enzofilmes52/film/no-country-for-old-men/": "enzofilmes52/film/no-country-for-old-men/",
+            "/dalilahsbroette/film/no-country-for-old-men/": "dalilahsbroette/film/no-country-for-old-men/",
+            "/lavend3rx/film/no-country-for-old-men/": "lavend3rx/film/no-country-for-old-men/",
+            "/andrea_grg/film/no-country-for-old-men/": "andrea_grg/film/no-country-for-old-men/",
+            "/iwantthingstobe/film/no-country-for-old-men/": "iwantthingstobe/film/no-country-for-old-men/",
+            "/rodrigodb1992/film/no-country-for-old-men/": "rodrigodb1992/film/no-country-for-old-men/",
+            "/henri_h7/film/no-country-for-old-men/": "henri_h7/film/no-country-for-old-men/",
+            "/lacyclarke/film/no-country-for-old-men/": "lacyclarke/film/no-country-for-old-men/",
+            "/alysonjvance/film/no-country-for-old-men/": "alysonjvance/film/no-country-for-old-men/",
+            "/w1ther_namith/film/no-country-for-old-men/": "w1ther_namith/film/no-country-for-old-men/",
+            "/knowetzquie/film/no-country-for-old-men/": "knowetzquie/film/no-country-for-old-men/",
+            "/kaibl/film/no-country-for-old-men/": "kaibl/film/no-country-for-old-men/",
+            "/jackielyng/film/no-country-for-old-men/": "jackielyng/film/no-country-for-old-men/",
+            "/sarw3lla_vmp/film/no-country-for-old-men/": "sarw3lla_vmp/film/no-country-for-old-men/",
+            "/johh21/film/no-country-for-old-men/": "johh21/film/no-country-for-old-men/",
+            "/daltonneto/film/no-country-for-old-men/": "daltonneto/film/no-country-for-old-men/",
+            "/eminygt/film/no-country-for-old-men/1/": "eminygt/film/no-country-for-old-men/1/",
+            "/rubyredrabbit/film/no-country-for-old-men/": "rubyredrabbit/film/no-country-for-old-men/",
+            "/vkauana0/film/no-country-for-old-men/": "vkauana0/film/no-country-for-old-men/",
+            "/lizzym1/film/no-country-for-old-men/": "lizzym1/film/no-country-for-old-men/",
+            "/comxnder/film/no-country-for-old-men/": "comxnder/film/no-country-for-old-men/",
+            "/rosewild/film/no-country-for-old-men/": "rosewild/film/no-country-for-old-men/",
+            "/americandadfan/film/no-country-for-old-men/": "americandadfan/film/no-country-for-old-men/",
+            "/comicengineer/film/no-country-for-old-men/": "comicengineer/film/no-country-for-old-men/",
+            "/rxsjedi/film/no-country-for-old-men/": "rxsjedi/film/no-country-for-old-men/",
+            "/cassgamm/film/no-country-for-old-men/": "cassgamm/film/no-country-for-old-men/",
+            "/lucasreina1910/film/no-country-for-old-men/": "lucasreina1910/film/no-country-for-old-men/",
+            "/leezyyy/film/no-country-for-old-men/": "leezyyy/film/no-country-for-old-men/",
+            "/elirusso13/film/no-country-for-old-men/": "elirusso13/film/no-country-for-old-men/",
+            "/d_nique_xd/film/no-country-for-old-men/": "d_nique_xd/film/no-country-for-old-men/",
+            "/iaradennise/film/no-country-for-old-men/": "iaradennise/film/no-country-for-old-men/",
+            "/avani_seema_jha/film/no-country-for-old-men/": "avani_seema_jha/film/no-country-for-old-men/",
+            "/marianoguevaraa/film/no-country-for-old-men/": "marianoguevaraa/film/no-country-for-old-men/",
+            "/nicktywang/film/no-country-for-old-men/": "nicktywang/film/no-country-for-old-men/",
+            "/magikan/film/no-country-for-old-men/": "magikan/film/no-country-for-old-men/",
+            "/simalozers/film/no-country-for-old-men/": "simalozers/film/no-country-for-old-men/",
+            "/mlauraw/film/no-country-for-old-men/": "mlauraw/film/no-country-for-old-men/",
+            "/grackoul/film/no-country-for-old-men/": "grackoul/film/no-country-for-old-men/",
+            "/red_little_fox/film/no-country-for-old-men/": "red_little_fox/film/no-country-for-old-men/",
+            "/happpylexi/film/no-country-for-old-men/": "happpylexi/film/no-country-for-old-men/",
+            "/dinhawz/film/no-country-for-old-men/": "dinhawz/film/no-country-for-old-men/",
+            "/mayurr17/film/no-country-for-old-men/": "mayurr17/film/no-country-for-old-men/",
+            "/emmaokeke/film/no-country-for-old-men/1/": "emmaokeke/film/no-country-for-old-men/1/",
+            "/danieltsvok/film/no-country-for-old-men/": "danieltsvok/film/no-country-for-old-men/",
+            "/sjym/film/no-country-for-old-men/": "sjym/film/no-country-for-old-men/",
+            "/giacomoaprile/film/no-country-for-old-men/": "giacomoaprile/film/no-country-for-old-men/",
+            "/sameer91/film/no-country-for-old-men/": "sameer91/film/no-country-for-old-men/",
+            "/ashtonps/film/no-country-for-old-men/1/": "ashtonps/film/no-country-for-old-men/1/",
+            "/danizca/film/no-country-for-old-men/": "danizca/film/no-country-for-old-men/",
+            "/ahmetqprr/film/no-country-for-old-men/": "ahmetqprr/film/no-country-for-old-men/",
+            "/antwane__/film/no-country-for-old-men/": "antwane__/film/no-country-for-old-men/",
+            "/lws0ft/film/no-country-for-old-men/": "lws0ft/film/no-country-for-old-men/",
+            "/lupiperez/film/no-country-for-old-men/": "lupiperez/film/no-country-for-old-men/",
+            "/fleshyjigsaw/film/no-country-for-old-men/": "fleshyjigsaw/film/no-country-for-old-men/",
+            "/karz_67/film/no-country-for-old-men/": "karz_67/film/no-country-for-old-men/",
+            "/flatsix36turbo/film/no-country-for-old-men/": "flatsix36turbo/film/no-country-for-old-men/",
+            "/rofilmaker/film/no-country-for-old-men/": "rofilmaker/film/no-country-for-old-men/",
+            "/fionlyone/film/no-country-for-old-men/": "fionlyone/film/no-country-for-old-men/",
+            "/pak250309/film/no-country-for-old-men/": "pak250309/film/no-country-for-old-men/",
+            "/natsioo/film/no-country-for-old-men/": "natsioo/film/no-country-for-old-men/",
+            "/liliyof/film/no-country-for-old-men/": "liliyof/film/no-country-for-old-men/",
+            "/carvlhoyl/film/no-country-for-old-men/": "carvlhoyl/film/no-country-for-old-men/",
+            "/ssuic_/film/no-country-for-old-men/": "ssuic_/film/no-country-for-old-men/",
+            "/aymensdiary/film/no-country-for-old-men/": "aymensdiary/film/no-country-for-old-men/",
+            "/mcotay/film/no-country-for-old-men/": "mcotay/film/no-country-for-old-men/",
+            "/mikiku/film/no-country-for-old-men/": "mikiku/film/no-country-for-old-men/",
+            "/ulissesabrita/film/no-country-for-old-men/": "ulissesabrita/film/no-country-for-old-men/",
+            "/baaleentina/film/no-country-for-old-men/": "baaleentina/film/no-country-for-old-men/",
+            "/tigerbbq/film/no-country-for-old-men/": "tigerbbq/film/no-country-for-old-men/",
+            "/alessandroipson/film/no-country-for-old-men/": "alessandroipson/film/no-country-for-old-men/",
+            "/futiledevice5/film/no-country-for-old-men/": "futiledevice5/film/no-country-for-old-men/",
+            "/ilovecats7779/film/no-country-for-old-men/": "ilovecats7779/film/no-country-for-old-men/",
+            "/leletiiciaa/film/no-country-for-old-men/": "leletiiciaa/film/no-country-for-old-men/",
+            "/jassanam/film/no-country-for-old-men/": "jassanam/film/no-country-for-old-men/",
+            "/gehrigmiller/film/no-country-for-old-men/": "gehrigmiller/film/no-country-for-old-men/",
+            "/escalades/film/no-country-for-old-men/": "escalades/film/no-country-for-old-men/",
+            "/mirandajohnsonn/film/no-country-for-old-men/": "mirandajohnsonn/film/no-country-for-old-men/",
+            "/taomartin2809/film/no-country-for-old-men/": "taomartin2809/film/no-country-for-old-men/",
+            "/finndiesel4/film/no-country-for-old-men/": "finndiesel4/film/no-country-for-old-men/",
+            "/ines_mthh/film/no-country-for-old-men/1/": "ines_mthh/film/no-country-for-old-men/1/",
+            "/zozolezozio/film/no-country-for-old-men/": "zozolezozio/film/no-country-for-old-men/",
+            "/juanitatelle/film/no-country-for-old-men/": "juanitatelle/film/no-country-for-old-men/",
+            "/mmino/film/no-country-for-old-men/": "mmino/film/no-country-for-old-men/",
+            "/leoznc/film/no-country-for-old-men/": "leoznc/film/no-country-for-old-men/",
+            "/tmailliard/film/no-country-for-old-men/": "tmailliard/film/no-country-for-old-men/",
+            "/hendrikdecook/film/no-country-for-old-men/": "hendrikdecook/film/no-country-for-old-men/",
+            "/saulbignon_/film/no-country-for-old-men/": "saulbignon_/film/no-country-for-old-men/",
+            "/safiya123/film/no-country-for-old-men/": "safiya123/film/no-country-for-old-men/",
+            "/mias_movie/film/no-country-for-old-men/": "mias_movie/film/no-country-for-old-men/",
+            "/thiagofernandes/film/no-country-for-old-men/": "thiagofernandes/film/no-country-for-old-men/",
+            "/harunkaryagdi/film/no-country-for-old-men/": "harunkaryagdi/film/no-country-for-old-men/",
+            "/rielly_morgan/film/no-country-for-old-men/": "rielly_morgan/film/no-country-for-old-men/",
+            "/qianhaha/film/no-country-for-old-men/": "qianhaha/film/no-country-for-old-men/",
+            "/cerizette/film/no-country-for-old-men/": "cerizette/film/no-country-for-old-men/",
+            "/robret/film/no-country-for-old-men/": "robret/film/no-country-for-old-men/",
+            "/fagazss/film/no-country-for-old-men/": "fagazss/film/no-country-for-old-men/",
+            "/bilemiyorum0/film/no-country-for-old-men/": "bilemiyorum0/film/no-country-for-old-men/",
+            "/grc_titouan/film/no-country-for-old-men/": "grc_titouan/film/no-country-for-old-men/",
+            "/mazzocoeu/film/no-country-for-old-men/": "mazzocoeu/film/no-country-for-old-men/",
+            "/bnukbk/film/no-country-for-old-men/": "bnukbk/film/no-country-for-old-men/",
+            "/nankaina/film/no-country-for-old-men/": "nankaina/film/no-country-for-old-men/",
+            "/linejones/film/no-country-for-old-men/": "linejones/film/no-country-for-old-men/",
+            "/chocochou/film/no-country-for-old-men/": "chocochou/film/no-country-for-old-men/",
+            "/ryanjah/film/no-country-for-old-men/": "ryanjah/film/no-country-for-old-men/",
+            "/miss_miau/film/no-country-for-old-men/": "miss_miau/film/no-country-for-old-men/",
+            "/camithomas09/film/no-country-for-old-men/": "camithomas09/film/no-country-for-old-men/",
+            "/claraflorentino/film/no-country-for-old-men/": "claraflorentino/film/no-country-for-old-men/",
+            "/manurllamp/film/no-country-for-old-men/": "manurllamp/film/no-country-for-old-men/",
+            "/vionerena/film/no-country-for-old-men/": "vionerena/film/no-country-for-old-men/",
+            "/neowanaa/film/no-country-for-old-men/1/": "neowanaa/film/no-country-for-old-men/1/",
+            "/rikke010/film/no-country-for-old-men/": "rikke010/film/no-country-for-old-men/",
+            "/fred_altmann/film/no-country-for-old-men/": "fred_altmann/film/no-country-for-old-men/",
+            "/nolifeflexei/film/no-country-for-old-men/": "nolifeflexei/film/no-country-for-old-men/",
+            "/bruniusboins/film/no-country-for-old-men/": "bruniusboins/film/no-country-for-old-men/",
+            "/ichigopedro/film/no-country-for-old-men/": "ichigopedro/film/no-country-for-old-men/",
+            "/dupduppp/film/no-country-for-old-men/": "dupduppp/film/no-country-for-old-men/",
+            "/kiurax/film/no-country-for-old-men/": "kiurax/film/no-country-for-old-men/",
+            "/kdyforecast/film/no-country-for-old-men/": "kdyforecast/film/no-country-for-old-men/",
+            "/maddiemovie4/film/no-country-for-old-men/": "maddiemovie4/film/no-country-for-old-men/",
+            "/priestthebeast/film/no-country-for-old-men/": "priestthebeast/film/no-country-for-old-men/",
+            "/donny22/film/no-country-for-old-men/": "donny22/film/no-country-for-old-men/",
+            "/balakai_/film/no-country-for-old-men/": "balakai_/film/no-country-for-old-men/",
+            "/lejudah/film/no-country-for-old-men/": "lejudah/film/no-country-for-old-men/",
+            "/antharfig/film/no-country-for-old-men/": "antharfig/film/no-country-for-old-men/",
+            "/duduherdy/film/no-country-for-old-men/": "duduherdy/film/no-country-for-old-men/",
+            "/francescz11/film/no-country-for-old-men/": "francescz11/film/no-country-for-old-men/",
+            "/noodle_socc/film/no-country-for-old-men/": "noodle_socc/film/no-country-for-old-men/",
+            "/vanlaurent/film/no-country-for-old-men/": "vanlaurent/film/no-country-for-old-men/",
+            "/kallenj1/film/no-country-for-old-men/": "kallenj1/film/no-country-for-old-men/",
+            "/varma99/film/no-country-for-old-men/": "varma99/film/no-country-for-old-men/",
+            "/helevoievdca/film/no-country-for-old-men/": "helevoievdca/film/no-country-for-old-men/",
+            "/adnanjunior/film/no-country-for-old-men/": "adnanjunior/film/no-country-for-old-men/",
+            "/evavava17/film/no-country-for-old-men/": "evavava17/film/no-country-for-old-men/",
+            "/weadams/film/no-country-for-old-men/": "weadams/film/no-country-for-old-men/",
+            "/ciarrated/film/no-country-for-old-men/": "ciarrated/film/no-country-for-old-men/",
+            "/medeirex00/film/no-country-for-old-men/": "medeirex00/film/no-country-for-old-men/",
+            "/mcoracari/film/no-country-for-old-men/": "mcoracari/film/no-country-for-old-men/",
+            "/ellie_k_/film/no-country-for-old-men/": "ellie_k_/film/no-country-for-old-men/",
+            "/filip1000/film/no-country-for-old-men/": "filip1000/film/no-country-for-old-men/",
+            "/riichardoxd/film/no-country-for-old-men/": "riichardoxd/film/no-country-for-old-men/",
+            "/taviva/film/no-country-for-old-men/": "taviva/film/no-country-for-old-men/",
+            "/moonvice/film/no-country-for-old-men/": "moonvice/film/no-country-for-old-men/",
+            "/magn0liq/film/no-country-for-old-men/": "magn0liq/film/no-country-for-old-men/",
+            "/reneeramsey/film/no-country-for-old-men/": "reneeramsey/film/no-country-for-old-men/",
+            "/sammysixtyseven/film/no-country-for-old-men/": "sammysixtyseven/film/no-country-for-old-men/",
+            "/wacotacos/film/no-country-for-old-men/": "wacotacos/film/no-country-for-old-men/",
+            "/meganeorcx/film/no-country-for-old-men/": "meganeorcx/film/no-country-for-old-men/",
+            "/knudden/film/no-country-for-old-men/": "knudden/film/no-country-for-old-men/",
+            "/karpouzi/film/no-country-for-old-men/": "karpouzi/film/no-country-for-old-men/",
+            "/mah_review/film/no-country-for-old-men/": "mah_review/film/no-country-for-old-men/",
+            "/rodriugues/film/no-country-for-old-men/": "rodriugues/film/no-country-for-old-men/",
+            "/dunkirkdonuts/film/no-country-for-old-men/": "dunkirkdonuts/film/no-country-for-old-men/",
+            "/bryan_11/film/no-country-for-old-men/": "bryan_11/film/no-country-for-old-men/",
+            "/ah9109/film/no-country-for-old-men/": "ah9109/film/no-country-for-old-men/",
+            "/semrik/film/no-country-for-old-men/": "semrik/film/no-country-for-old-men/",
+            "/eiss7a/film/no-country-for-old-men/": "eiss7a/film/no-country-for-old-men/",
+            "/50singingsnails/film/no-country-for-old-men/": "50singingsnails/film/no-country-for-old-men/",
+            "/cenatcenut/film/no-country-for-old-men/": "cenatcenut/film/no-country-for-old-men/",
+            "/skulduggerydude/film/no-country-for-old-men/": "skulduggerydude/film/no-country-for-old-men/",
+            "/ka3ru/film/no-country-for-old-men/": "ka3ru/film/no-country-for-old-men/",
+            "/derinderin1231/film/no-country-for-old-men/": "derinderin1231/film/no-country-for-old-men/",
+            "/mathewstones/film/no-country-for-old-men/": "mathewstones/film/no-country-for-old-men/",
+            "/nck09/film/no-country-for-old-men/": "nck09/film/no-country-for-old-men/",
+            "/mairs/film/no-country-for-old-men/": "mairs/film/no-country-for-old-men/",
+            "/lviscardi/film/no-country-for-old-men/": "lviscardi/film/no-country-for-old-men/",
+            "/mc_paiva/film/no-country-for-old-men/": "mc_paiva/film/no-country-for-old-men/",
+            "/chacorta/film/no-country-for-old-men/": "chacorta/film/no-country-for-old-men/",
+            "/pltmbanana/film/no-country-for-old-men/": "pltmbanana/film/no-country-for-old-men/",
+            "/thisissatire/film/no-country-for-old-men/": "thisissatire/film/no-country-for-old-men/",
+            "/halivii/film/no-country-for-old-men/": "halivii/film/no-country-for-old-men/",
+            "/erinbosco/film/no-country-for-old-men/": "erinbosco/film/no-country-for-old-men/",
+            "/juancardona92/film/no-country-for-old-men/": "juancardona92/film/no-country-for-old-men/",
+            "/mattbra/film/no-country-for-old-men/": "mattbra/film/no-country-for-old-men/",
+            "/jonypedrosi/film/no-country-for-old-men/": "jonypedrosi/film/no-country-for-old-men/",
+            "/silvcrsprings/film/no-country-for-old-men/": "silvcrsprings/film/no-country-for-old-men/",
+            "/mxhify/film/no-country-for-old-men/": "mxhify/film/no-country-for-old-men/",
+            "/viky2000/film/no-country-for-old-men/": "viky2000/film/no-country-for-old-men/",
+            "/miason13/film/no-country-for-old-men/": "miason13/film/no-country-for-old-men/",
+            "/ingrivd/film/no-country-for-old-men/": "ingrivd/film/no-country-for-old-men/",
+            "/dest033/film/no-country-for-old-men/": "dest033/film/no-country-for-old-men/",
+            "/awang1102/film/no-country-for-old-men/": "awang1102/film/no-country-for-old-men/",
+            "/mybloodyclem/film/no-country-for-old-men/": "mybloodyclem/film/no-country-for-old-men/",
+            "/zodiacal/film/no-country-for-old-men/": "zodiacal/film/no-country-for-old-men/",
+            "/eclipsed_star/film/no-country-for-old-men/": "eclipsed_star/film/no-country-for-old-men/",
+            "/juiceestainn/film/no-country-for-old-men/": "juiceestainn/film/no-country-for-old-men/",
+            "/ordered66pizzas/film/no-country-for-old-men/": "ordered66pizzas/film/no-country-for-old-men/",
+            "/littlebobcat/film/no-country-for-old-men/": "littlebobcat/film/no-country-for-old-men/",
+            "/ilbeback13/film/no-country-for-old-men/": "ilbeback13/film/no-country-for-old-men/",
+            "/duduhsidusudu/film/no-country-for-old-men/": "duduhsidusudu/film/no-country-for-old-men/",
+            "/l3noooo/film/no-country-for-old-men/": "l3noooo/film/no-country-for-old-men/",
+            "/philltatos/film/no-country-for-old-men/": "philltatos/film/no-country-for-old-men/",
+            "/joelasecas/film/no-country-for-old-men/": "joelasecas/film/no-country-for-old-men/",
+            "/soulshifter/film/no-country-for-old-men/": "soulshifter/film/no-country-for-old-men/",
+            "/mahalthoff/film/no-country-for-old-men/": "mahalthoff/film/no-country-for-old-men/",
+            "/ijennies/film/no-country-for-old-men/": "ijennies/film/no-country-for-old-men/",
+            "/alexelbogoss/film/no-country-for-old-men/": "alexelbogoss/film/no-country-for-old-men/",
+            "/runtimerambler/film/no-country-for-old-men/": "runtimerambler/film/no-country-for-old-men/",
+            "/sevvalsencer/film/no-country-for-old-men/": "sevvalsencer/film/no-country-for-old-men/",
+            "/dvape/film/no-country-for-old-men/": "dvape/film/no-country-for-old-men/",
+            "/0omi/film/no-country-for-old-men/": "0omi/film/no-country-for-old-men/",
+            "/learna/film/no-country-for-old-men/": "learna/film/no-country-for-old-men/",
+            "/modi2007/film/no-country-for-old-men/": "modi2007/film/no-country-for-old-men/",
+            "/__3ll1s__/film/no-country-for-old-men/": "__3ll1s__/film/no-country-for-old-men/",
+            "/alex_w15/film/no-country-for-old-men/": "alex_w15/film/no-country-for-old-men/",
+            "/iekscidks/film/no-country-for-old-men/": "iekscidks/film/no-country-for-old-men/",
+            "/yamin07/film/no-country-for-old-men/": "yamin07/film/no-country-for-old-men/",
+            "/modorei/film/no-country-for-old-men/1/": "modorei/film/no-country-for-old-men/1/",
+            "/voyageurr/film/no-country-for-old-men/": "voyageurr/film/no-country-for-old-men/",
+            "/anarchagayly/film/no-country-for-old-men/": "anarchagayly/film/no-country-for-old-men/",
+            "/qaissou/film/no-country-for-old-men/": "qaissou/film/no-country-for-old-men/",
+            "/bytrajj/film/no-country-for-old-men/": "bytrajj/film/no-country-for-old-men/",
+            "/imatelevision/film/no-country-for-old-men/": "imatelevision/film/no-country-for-old-men/",
+            "/nate_adams04/film/no-country-for-old-men/2/": "nate_adams04/film/no-country-for-old-men/2/",
+            "/colinharris/film/no-country-for-old-men/2/": "colinharris/film/no-country-for-old-men/2/",
+            "/nolenpetty/film/no-country-for-old-men/": "nolenpetty/film/no-country-for-old-men/",
+            "/hirzhub/film/no-country-for-old-men/": "hirzhub/film/no-country-for-old-men/",
+            "/suitedcake/film/no-country-for-old-men/": "suitedcake/film/no-country-for-old-men/",
+            "/h0nkycat/film/no-country-for-old-men/": "h0nkycat/film/no-country-for-old-men/",
+            "/mrtakozs/film/no-country-for-old-men/1/": "mrtakozs/film/no-country-for-old-men/1/",
+            "/gabrosmafra/film/no-country-for-old-men/": "gabrosmafra/film/no-country-for-old-men/",
+            "/thespence/film/no-country-for-old-men/": "thespence/film/no-country-for-old-men/",
+            "/sadev12/film/no-country-for-old-men/": "sadev12/film/no-country-for-old-men/",
+            "/lucianatmct/film/no-country-for-old-men/": "lucianatmct/film/no-country-for-old-men/",
+            "/stumacher1996/film/no-country-for-old-men/": "stumacher1996/film/no-country-for-old-men/",
+            "/colbeykring/film/no-country-for-old-men/": "colbeykring/film/no-country-for-old-men/",
+            "/jmarmar1/film/no-country-for-old-men/": "jmarmar1/film/no-country-for-old-men/",
+            "/dclarko/film/no-country-for-old-men/": "dclarko/film/no-country-for-old-men/",
+            "/diorsrenataa/film/no-country-for-old-men/": "diorsrenataa/film/no-country-for-old-men/",
+            "/credulite/film/no-country-for-old-men/": "credulite/film/no-country-for-old-men/",
+            "/lipiwest/film/no-country-for-old-men/": "lipiwest/film/no-country-for-old-men/",
+            "/superboy23/film/no-country-for-old-men/": "superboy23/film/no-country-for-old-men/",
+            "/tomverlen/film/no-country-for-old-men/1/": "tomverlen/film/no-country-for-old-men/1/",
+            "/cumanitoo/film/no-country-for-old-men/": "cumanitoo/film/no-country-for-old-men/",
+            "/venomkonqueso/film/no-country-for-old-men/": "venomkonqueso/film/no-country-for-old-men/",
+            "/levcock/film/no-country-for-old-men/": "levcock/film/no-country-for-old-men/",
+            "/laviicc/film/no-country-for-old-men/1/": "laviicc/film/no-country-for-old-men/1/",
+            "/japeak/film/no-country-for-old-men/": "japeak/film/no-country-for-old-men/",
+            "/luvnaju/film/no-country-for-old-men/": "luvnaju/film/no-country-for-old-men/",
+            "/walidkhezzart/film/no-country-for-old-men/": "walidkhezzart/film/no-country-for-old-men/",
+            "/aanshs/film/no-country-for-old-men/": "aanshs/film/no-country-for-old-men/",
+            "/salden21/film/no-country-for-old-men/": "salden21/film/no-country-for-old-men/",
+            "/qedirov/film/no-country-for-old-men/": "qedirov/film/no-country-for-old-men/",
+            "/macdemari/film/no-country-for-old-men/": "macdemari/film/no-country-for-old-men/",
+            "/itzeb/film/no-country-for-old-men/": "itzeb/film/no-country-for-old-men/",
+            "/maddekito/film/no-country-for-old-men/": "maddekito/film/no-country-for-old-men/",
+            "/myatoughts/film/no-country-for-old-men/": "myatoughts/film/no-country-for-old-men/",
+            "/jchaodubs/film/no-country-for-old-men/": "jchaodubs/film/no-country-for-old-men/",
+            "/anusereh/film/no-country-for-old-men/": "anusereh/film/no-country-for-old-men/",
+            "/ale_maraguil/film/no-country-for-old-men/": "ale_maraguil/film/no-country-for-old-men/",
+            "/benbrott/film/no-country-for-old-men/1/": "benbrott/film/no-country-for-old-men/1/",
+            "/sr4gvii/film/no-country-for-old-men/": "sr4gvii/film/no-country-for-old-men/",
+            "/bricepett/film/no-country-for-old-men/": "bricepett/film/no-country-for-old-men/",
+            "/keepittrill/film/no-country-for-old-men/": "keepittrill/film/no-country-for-old-men/",
+            "/holdent123/film/no-country-for-old-men/": "holdent123/film/no-country-for-old-men/",
+            "/seanfinan/film/no-country-for-old-men/": "seanfinan/film/no-country-for-old-men/",
+            "/vehirsna/film/no-country-for-old-men/": "vehirsna/film/no-country-for-old-men/",
+            "/sofipipipii/film/no-country-for-old-men/": "sofipipipii/film/no-country-for-old-men/",
+            "/meepstar77/film/no-country-for-old-men/": "meepstar77/film/no-country-for-old-men/",
+            "/lewysphipps/film/no-country-for-old-men/": "lewysphipps/film/no-country-for-old-men/",
+            "/t7studios/film/no-country-for-old-men/": "t7studios/film/no-country-for-old-men/",
+            "/tishkasan/film/no-country-for-old-men/": "tishkasan/film/no-country-for-old-men/",
+            "/ohmilla/film/no-country-for-old-men/": "ohmilla/film/no-country-for-old-men/",
+            "/birdeatmollusc/film/no-country-for-old-men/": "birdeatmollusc/film/no-country-for-old-men/",
+            "/enriquesoo/film/no-country-for-old-men/": "enriquesoo/film/no-country-for-old-men/",
+            "/saintb0y/film/no-country-for-old-men/1/": "saintb0y/film/no-country-for-old-men/1/",
+            "/lbroadway/film/no-country-for-old-men/": "lbroadway/film/no-country-for-old-men/",
+            "/ddevilz/film/no-country-for-old-men/": "ddevilz/film/no-country-for-old-men/",
+            "/antonelareis/film/no-country-for-old-men/": "antonelareis/film/no-country-for-old-men/",
+            "/totally_bogus/film/no-country-for-old-men/": "totally_bogus/film/no-country-for-old-men/",
+            "/camilaonaplain/film/no-country-for-old-men/": "camilaonaplain/film/no-country-for-old-men/",
+            "/az23469/film/no-country-for-old-men/": "az23469/film/no-country-for-old-men/",
+            "/lilana_l/film/no-country-for-old-men/": "lilana_l/film/no-country-for-old-men/",
+            "/aylasc/film/no-country-for-old-men/": "aylasc/film/no-country-for-old-men/",
+            "/lelewaals/film/no-country-for-old-men/": "lelewaals/film/no-country-for-old-men/",
+            "/st4ll/film/no-country-for-old-men/": "st4ll/film/no-country-for-old-men/",
+            "/juanpixz/film/no-country-for-old-men/": "juanpixz/film/no-country-for-old-men/",
+            "/marobele/film/no-country-for-old-men/": "marobele/film/no-country-for-old-men/",
+            "/ezudemg/film/no-country-for-old-men/": "ezudemg/film/no-country-for-old-men/",
+            "/wanabejasontodd/film/no-country-for-old-men/": "wanabejasontodd/film/no-country-for-old-men/",
+            "/cnaqs/film/no-country-for-old-men/": "cnaqs/film/no-country-for-old-men/",
+            "/sorvvv/film/no-country-for-old-men/": "sorvvv/film/no-country-for-old-men/",
+            "/kivamcben/film/no-country-for-old-men/": "kivamcben/film/no-country-for-old-men/",
+            "/meskandes/film/no-country-for-old-men/": "meskandes/film/no-country-for-old-men/",
+            "/walterwhite2912/film/no-country-for-old-men/": "walterwhite2912/film/no-country-for-old-men/",
+            "/malachiland/film/no-country-for-old-men/": "malachiland/film/no-country-for-old-men/",
+            "/georgeroutledge/film/no-country-for-old-men/1/": "georgeroutledge/film/no-country-for-old-men/1/",
+            "/niccolo00/film/no-country-for-old-men/": "niccolo00/film/no-country-for-old-men/",
+            "/jacksande/film/no-country-for-old-men/": "jacksande/film/no-country-for-old-men/",
+            "/vaporbabe/film/no-country-for-old-men/": "vaporbabe/film/no-country-for-old-men/",
+            "/nickw44/film/no-country-for-old-men/": "nickw44/film/no-country-for-old-men/",
+            "/jjohnston17/film/no-country-for-old-men/": "jjohnston17/film/no-country-for-old-men/",
+            "/kah___/film/no-country-for-old-men/": "kah___/film/no-country-for-old-men/",
+            "/osruks/film/no-country-for-old-men/": "osruks/film/no-country-for-old-men/",
+            "/mofomurray/film/no-country-for-old-men/": "mofomurray/film/no-country-for-old-men/",
+            "/austinfry/film/no-country-for-old-men/": "austinfry/film/no-country-for-old-men/",
+            "/henryflix8/film/no-country-for-old-men/": "henryflix8/film/no-country-for-old-men/",
+            "/abudullah/film/no-country-for-old-men/1/": "abudullah/film/no-country-for-old-men/1/",
+            "/gala_windi/film/no-country-for-old-men/": "gala_windi/film/no-country-for-old-men/",
+            "/picklewaterluvr/film/no-country-for-old-men/": "picklewaterluvr/film/no-country-for-old-men/",
+            "/vinsonfilm04/film/no-country-for-old-men/3/": "vinsonfilm04/film/no-country-for-old-men/3/",
+            "/illmatic_/film/no-country-for-old-men/": "illmatic_/film/no-country-for-old-men/",
+            "/ernestodfz/film/no-country-for-old-men/": "ernestodfz/film/no-country-for-old-men/",
+            "/naseelah/film/no-country-for-old-men/": "naseelah/film/no-country-for-old-men/",
+            "/ledifvcking/film/no-country-for-old-men/": "ledifvcking/film/no-country-for-old-men/",
+            "/leonardosuazo15/film/no-country-for-old-men/": "leonardosuazo15/film/no-country-for-old-men/",
+            "/koff1nz/film/no-country-for-old-men/": "koff1nz/film/no-country-for-old-men/",
+            "/gigona_/film/no-country-for-old-men/2/": "gigona_/film/no-country-for-old-men/2/",
+            "/jmills13/film/no-country-for-old-men/": "jmills13/film/no-country-for-old-men/",
+            "/dannyev005/film/no-country-for-old-men/1/": "dannyev005/film/no-country-for-old-men/1/",
+            "/lanacobain/film/no-country-for-old-men/": "lanacobain/film/no-country-for-old-men/",
+            "/javiermaza/film/no-country-for-old-men/": "javiermaza/film/no-country-for-old-men/",
+            "/guacckin/film/no-country-for-old-men/1/": "guacckin/film/no-country-for-old-men/1/",
+            "/mowowow/film/no-country-for-old-men/": "mowowow/film/no-country-for-old-men/"
+          },
+          "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+          "reviews_sem_data": 0,
+          "janela_temporal": "nao_calculada (depende de data)",
+          "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+          "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+          "texto": "integral declarado pelo exportador (truncada=false)",
+          "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+          "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+        },
+        "paises_tmdb": [
+          "US"
+        ]
+      },
+      "buckets": [
+        {
+          "bucket": "negativas",
+          "alvo": 40,
+          "modo": "reduzido",
+          "estado_piso": "completa",
+          "n_validas": 22,
+          "composicao_alvo": {
+            "0.5": 3,
+            "1.0": 7,
+            "1.5": 5,
+            "2.0": 25
+          },
+          "composicao_atingida": {
+            "0.5": 5,
+            "1.0": 6,
+            "1.5": 5,
+            "2.0": 6
+          },
+          "cascata_por_degrau": {
+            "150": 22
+          },
+          "deficit_redistribuido": 2,
+          "distribuicao_pagina_origem": {
+            "n": 22,
+            "min": 1,
+            "max": 1,
+            "p5": 1,
+            "p50": 1,
+            "p95": 1,
+            "fracao_profunda": null
+          },
+          "janela_amostra": {
+            "n": 22,
+            "min": "2026-02-13",
+            "max": "2026-11-30",
+            "p5": "2026-10-30",
+            "p50": "2026-11-20",
+            "p95": "2026-11-29"
+          },
+          "niveis": [
+            {
+              "nivel": 0.5,
+              "n_validas": 5,
+              "n_alvo": 3,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 0,
+              "n_descartadas_curtas": 31,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 0,
+                "abaixo_min_chars": 31,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            },
+            {
+              "nivel": 1.0,
+              "n_validas": 6,
+              "n_alvo": 7,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 0,
+              "n_descartadas_curtas": 30,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 0,
+                "abaixo_min_chars": 30,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            },
+            {
+              "nivel": 1.5,
+              "n_validas": 5,
+              "n_alvo": 5,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 0,
+              "n_descartadas_curtas": 31,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 0,
+                "abaixo_min_chars": 31,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            },
+            {
+              "nivel": 2.0,
+              "n_validas": 6,
+              "n_alvo": 25,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 0,
+              "n_descartadas_curtas": 30,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 0,
+                "abaixo_min_chars": 30,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            }
+          ],
+          "temas": [
+            {
+              "tema": "Ritmo lento e arrastado",
+              "mencoes_aproximadas": 10,
+              "n_reviews_analisadas": 22,
+              "exemplo_parafraseado": "Reviews reclamam que o filme é lento, com diálogos longos e uma sensação de arrasto que torna a experiência cansativa ou entediante.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "Várias reviews reclamam que o filme é lento, com diálogos longos e uma sensação de arrasto que torna a experiência cansativa ou entediante."
+            },
+            {
+              "tema": "Duração excessiva e tédio",
+              "mencoes_aproximadas": 8,
+              "n_reviews_analisadas": 22,
+              "exemplo_parafraseado": "Espectadores consideram o filme longo demais e monótono, chegando a cochilar ou desistir antes do final.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "Alguns espectadores consideram o filme longo demais e monótono, chegando a cochilar ou desistir antes do final."
+            },
+            {
+              "tema": "Enredo confuso ou mal explicado",
+              "mencoes_aproximadas": 6,
+              "n_reviews_analisadas": 22,
+              "exemplo_parafraseado": "Há críticas sobre a falta de clareza na narrativa, com saltos temporais e personagens pouco desenvolvidos que dificultam o acompanhamento da história.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Vilão unidimensional ou sem motivação",
+              "mencoes_aproximadas": 5,
+              "n_reviews_analisadas": 22,
+              "exemplo_parafraseado": "Reviews negativas consideram o antagonista vazio, apontando que ele age de forma brutal sem um propósito que o sustente, e comparam esse traço aos vilões mais bem construídos de outras obras.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Final decepcionante ou anticlimático",
+              "mencoes_aproximadas": 4,
+              "n_reviews_analisadas": 22,
+              "exemplo_parafraseado": "Reviews mencionam que o desfecho não compensa a construção da trama, deixando a sensação de que faltou um clímax satisfatório.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "Algumas reviews mencionam que o desfecho não compensa a construção da trama, deixando a sensação de que faltou um clímax satisfatório."
+            },
+            {
+              "tema": "Personagens vazios ou sem emoção",
+              "mencoes_aproximadas": 4,
+              "n_reviews_analisadas": 22,
+              "exemplo_parafraseado": "Espectadores apontam que os personagens são secos, sem expressão emocional, e que isso torna difícil se importar com o que acontece.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            }
+          ],
+          "observacao_geral": "As reviews negativas destacam principalmente o ritmo lento, a duração excessiva e a falta de envolvimento emocional, com críticas à clareza do enredo e ao desenvolvimento do vilão. Este grupo considera o filme superestimado e tedioso, apesar de reconhecer qualidades técnicas isoladas.",
+          "idioma_invalido": false,
+          "escopo_suspeito": false,
+          "share_real": 2
+        },
+        {
+          "bucket": "medianas",
+          "alvo": 40,
+          "modo": "completo",
+          "estado_piso": "completa",
+          "n_validas": 40,
+          "composicao_alvo": {
+            "2.5": 7,
+            "3.0": 33
+          },
+          "composicao_atingida": {
+            "2.5": 9,
+            "3.0": 31
+          },
+          "cascata_por_degrau": {
+            "150": 40
+          },
+          "deficit_redistribuido": 2,
+          "distribuicao_pagina_origem": {
+            "n": 40,
+            "min": 1,
+            "max": 1,
+            "p5": 1,
+            "p50": 1,
+            "p95": 1,
+            "fracao_profunda": null
+          },
+          "janela_amostra": {
+            "n": 40,
+            "min": "2026-11-11",
+            "max": "2026-12-02",
+            "p5": "2026-11-24",
+            "p50": "2026-11-30",
+            "p95": "2026-12-01"
+          },
+          "niveis": [
+            {
+              "nivel": 2.5,
+              "n_validas": 9,
+              "n_alvo": 7,
+              "n_brutas": 108,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 6,
+              "n_descartadas_curtas": 77,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 6,
+                "abaixo_min_chars": 77,
+                "excedente_cota": 16,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            },
+            {
+              "nivel": 3.0,
+              "n_validas": 31,
+              "n_alvo": 33,
+              "n_brutas": 108,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 4,
+              "n_descartadas_curtas": 73,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 4,
+                "abaixo_min_chars": 73,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            }
+          ],
+          "temas": [
+            {
+              "tema": "Desfecho anticlimático ou aberto",
+              "mencoes_aproximadas": 15,
+              "n_reviews_analisadas": 40,
+              "exemplo_parafraseado": "Reviews medianas reclamam que o final deixa a desejar, sem uma conclusão narrativa satisfatória, e que a proposta filosófica não compensa a falta de um desfecho mais fechado.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "Várias reviews medianas reclamam que o final deixa a desejar, sem uma conclusão narrativa satisfatória, e que a proposta filosófica não compensa a falta de um desfecho mais fechado."
+            },
+            {
+              "tema": "Atuação de Javier Bardem",
+              "mencoes_aproximadas": 13,
+              "n_reviews_analisadas": 40,
+              "exemplo_parafraseado": "Este grupo destaca a performance de Javier Bardem como o ponto alto, descrevendo seu personagem como assustador e memorável, às vezes ofuscando todo o resto.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Ritmo lento ou arrastado",
+              "mencoes_aproximadas": 10,
+              "n_reviews_analisadas": 40,
+              "exemplo_parafraseado": "As reviews medianas mencionam que o filme se arrasta, com uma trama que não prende ou que parece se perder no meio do caminho.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "As reviews medianas frequentemente mencionam que o filme se arrasta, com uma trama que não prende ou que parece se perder no meio do caminho."
+            },
+            {
+              "tema": "Roteiro confuso ou mal explicado",
+              "mencoes_aproximadas": 8,
+              "n_reviews_analisadas": 40,
+              "exemplo_parafraseado": "Comentários apontam que a história não é bem explicada, deixando o espectador confuso sobre o que está acontecendo e qual o propósito de certos eventos.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "Alguns comentários apontam que a história não é bem explicada, deixando o espectador confuso sobre o que está acontecendo e qual o propósito de certos eventos."
+            },
+            {
+              "tema": "Falta de envolvimento emocional",
+              "mencoes_aproximadas": 7,
+              "n_reviews_analisadas": 40,
+              "exemplo_parafraseado": "Este grupo relata não ter se conectado com os personagens ou se importado com o que acontecia, sentindo o filme como frio ou distante.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Fotografia e direção elogiadas",
+              "mencoes_aproximadas": 6,
+              "n_reviews_analisadas": 40,
+              "exemplo_parafraseado": "Apesar das ressalvas, reviews medianas reconhecem a qualidade técnica, com elogios à fotografia, às paisagens e à direção dos irmãos Coen.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "Apesar das ressalvas, várias reviews medianas reconhecem a qualidade técnica, com elogios à fotografia, às paisagens e à direção dos irmãos Coen."
+            }
+          ],
+          "observacao_geral": "As reviews medianas destacam a atuação de Javier Bardem e a qualidade técnica, mas criticam o ritmo lento, o roteiro pouco explicativo e, principalmente, o desfecho anticlimático. Este grupo parece dividido entre reconhecer os méritos e sentir-se emocionalmente distante da história.",
+          "idioma_invalido": false,
+          "escopo_suspeito": false,
+          "share_real": 8
+        },
+        {
+          "bucket": "positivas",
+          "alvo": 40,
+          "modo": "completo",
+          "estado_piso": "completa",
+          "n_validas": 40,
+          "composicao_alvo": {
+            "3.5": 4,
+            "4.0": 13,
+            "4.5": 9,
+            "5.0": 14
+          },
+          "composicao_atingida": {
+            "3.5": 9,
+            "4.0": 7,
+            "4.5": 11,
+            "5.0": 13
+          },
+          "cascata_por_degrau": {
+            "150": 40
+          },
+          "deficit_redistribuido": 7,
+          "distribuicao_pagina_origem": {
+            "n": 40,
+            "min": 1,
+            "max": 1,
+            "p5": 1,
+            "p50": 1,
+            "p95": 1,
+            "fracao_profunda": null
+          },
+          "janela_amostra": {
+            "n": 40,
+            "min": "2026-11-24",
+            "max": "2026-12-03",
+            "p5": "2026-11-29",
+            "p50": "2026-12-02",
+            "p95": "2026-12-03"
+          },
+          "niveis": [
+            {
+              "nivel": 3.5,
+              "n_validas": 9,
+              "n_alvo": 4,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 2,
+              "n_descartadas_curtas": 25,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 2,
+                "abaixo_min_chars": 25,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            },
+            {
+              "nivel": 4.0,
+              "n_validas": 7,
+              "n_alvo": 13,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 0,
+              "n_descartadas_curtas": 29,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 0,
+                "abaixo_min_chars": 29,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            },
+            {
+              "nivel": 4.5,
+              "n_validas": 11,
+              "n_alvo": 9,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 1,
+              "n_descartadas_curtas": 24,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 1,
+                "abaixo_min_chars": 24,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            },
+            {
+              "nivel": 5.0,
+              "n_validas": 13,
+              "n_alvo": 14,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 0,
+              "n_descartadas_curtas": 23,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 0,
+                "abaixo_min_chars": 23,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            }
+          ],
+          "temas": [
+            {
+              "tema": "Atuação de Javier Bardem como Anton Chigurh",
+              "mencoes_aproximadas": 18,
+              "n_reviews_analisadas": 40,
+              "exemplo_parafraseado": "As reviews positivas destacam a performance de Javier Bardem como Anton Chigurh, descrevendo o personagem como aterrorizante, memorável e o melhor aspecto do filme. Espectadores consideram essa uma das maiores interpretações de vilão do cinema.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "As reviews positivas frequentemente destacam a performance de Javier Bardem como Anton Chigurh, descrevendo o personagem como aterrorizante, memorável e o melhor aspecto do filme. Muitos consideram essa uma das maiores interpretações de vilão do cinema."
+            },
+            {
+              "tema": "Atmosfera e tensão sem trilha sonora",
+              "mencoes_aproximadas": 15,
+              "n_reviews_analisadas": 40,
+              "exemplo_parafraseado": "Este grupo elogia a ausência de trilha sonora e o uso do silêncio para criar uma atmosfera intimidadora e tensa. As reviews mencionam que essa escolha torna o filme mais angustiante e prende a atenção do espectador.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Fotografia e direção",
+              "mencoes_aproximadas": 10,
+              "n_reviews_analisadas": 40,
+              "exemplo_parafraseado": "As reviews positivas enaltecem a fotografia de Roger Deakins, com composições marcantes e uso eficaz de luz e sombra. A direção dos irmãos Coen é elogiada pela precisão e pela construção de cenas de suspense.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Final ambíguo e reflexivo",
+              "mencoes_aproximadas": 10,
+              "n_reviews_analisadas": 40,
+              "exemplo_parafraseado": "Reviews comentam que o desfecho é ambíguo e deixa questões em aberto, o que gera reflexão após o término do filme. Pessoas inicialmente estranham, mas depois passam a apreciar a ousadia da abordagem.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "Muitas reviews comentam que o desfecho é ambíguo e deixa questões em aberto, o que gera reflexão após o término do filme. Algumas pessoas inicialmente estranham, mas depois passam a apreciar a ousadia da abordagem."
+            },
+            {
+              "tema": "Ritmo lento e contemplativo",
+              "mencoes_aproximadas": 8,
+              "n_reviews_analisadas": 40,
+              "exemplo_parafraseado": "Este grupo observa que o filme tem um ritmo deliberadamente lento, com cenas longas e silenciosas que contribuem para a tensão. Para pessoas isso é positivo, criando uma experiência meditativa; para outras, pode tornar certos trechos menos interessantes.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "Este grupo observa que o filme tem um ritmo deliberadamente lento, com cenas longas e silenciosas que contribuem para a tensão. Para algumas pessoas isso é positivo, criando uma experiência meditativa; para outras, pode tornar certos trechos menos interessantes."
+            },
+            {
+              "tema": "Violência brutal e realista",
+              "mencoes_aproximadas": 7,
+              "n_reviews_analisadas": 40,
+              "exemplo_parafraseado": "As reviews positivas destacam a violência crua e chocante, bem coreografada e integrada à narrativa. A brutalidade é vista como um elemento que reforça o desconforto e a seriedade da história.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            }
+          ],
+          "observacao_geral": "As reviews positivas apontam para uma forte apreciação da atuação de Javier Bardem, da atmosfera tensa construída pelo som e pela fotografia, e da ousadia do final ambíguo. Este grupo valoriza a abordagem contemplativa e a violência realista como elementos que tornam o filme marcante.",
+          "idioma_invalido": false,
+          "escopo_suspeito": false,
+          "share_real": 90
+        }
+      ],
+      "eixos": {
+        "taxonomia_id": "ebab2667de74",
+        "margem": {
+          "lei": "lift^2 * n >= 2085136/1000000",
+          "constante_quadrada": [
+            2085136,
+            1000000
+          ],
+          "n": 22,
+          "limiar_pp": 30.79
+        },
+        "margem_lift_pp": 30.79,
+        "linhas": [
+          {
+            "eixo": "ritmo",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 13,
+                "de_n": 22,
+                "freq_pct": 59.1,
+                "lift_pp": 31.6,
+                "acima_da_margem": true,
+                "tema": "Ritmo lento e arrastado",
+                "exemplo_parafraseado": "Reviews reclamam que o filme é lento, com diálogos longos e uma sensação de arrasto que torna a experiência cansativa ou entediante.",
+                "temas_no_mesmo_eixo": [
+                  "Duração excessiva e tédio"
+                ]
+              },
+              "medianas": {
+                "mencoes": 11,
+                "de_n": 40,
+                "freq_pct": 27.5,
+                "lift_pp": -31.6,
+                "acima_da_margem": false,
+                "tema": "Ritmo lento ou arrastado",
+                "exemplo_parafraseado": "As reviews medianas mencionam que o filme se arrasta, com uma trama que não prende ou que parece se perder no meio do caminho.",
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 10,
+                "de_n": 40,
+                "freq_pct": 25.0,
+                "lift_pp": -34.1,
+                "acima_da_margem": false,
+                "tema": "Ritmo lento e contemplativo",
+                "exemplo_parafraseado": "Este grupo observa que o filme tem um ritmo deliberadamente lento, com cenas longas e silenciosas que contribuem para a tensão. Para pessoas isso é positivo, criando uma experiência meditativa; para outras, pode tornar certos trechos menos interessantes.",
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": "contraste",
+              "medianas": null,
+              "positivas": null
+            }
+          },
+          {
+            "eixo": "atuacao",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 9,
+                "de_n": 22,
+                "freq_pct": 40.9,
+                "lift_pp": -4.1,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 16,
+                "de_n": 40,
+                "freq_pct": 40.0,
+                "lift_pp": -5.0,
+                "acima_da_margem": false,
+                "tema": "Atuação de Javier Bardem",
+                "exemplo_parafraseado": "Este grupo destaca a performance de Javier Bardem como o ponto alto, descrevendo seu personagem como assustador e memorável, às vezes ofuscando todo o resto.",
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 18,
+                "de_n": 40,
+                "freq_pct": 45.0,
+                "lift_pp": 4.1,
+                "acima_da_margem": false,
+                "tema": "Atuação de Javier Bardem como Anton Chigurh",
+                "exemplo_parafraseado": "As reviews positivas destacam a performance de Javier Bardem como Anton Chigurh, descrevendo o personagem como aterrorizante, memorável e o melhor aspecto do filme. Espectadores consideram essa uma das maiores interpretações de vilão do cinema.",
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": null,
+              "medianas": null,
+              "positivas": null
+            }
+          },
+          {
+            "eixo": "direcao_imagem",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 6,
+                "de_n": 22,
+                "freq_pct": 27.3,
+                "lift_pp": 14.8,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 4,
+                "de_n": 40,
+                "freq_pct": 10.0,
+                "lift_pp": -17.3,
+                "acima_da_margem": false,
+                "tema": "Fotografia e direção elogiadas",
+                "exemplo_parafraseado": "Apesar das ressalvas, reviews medianas reconhecem a qualidade técnica, com elogios à fotografia, às paisagens e à direção dos irmãos Coen.",
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 5,
+                "de_n": 40,
+                "freq_pct": 12.5,
+                "lift_pp": -14.8,
+                "acima_da_margem": false,
+                "tema": "Fotografia e direção",
+                "exemplo_parafraseado": "As reviews positivas enaltecem a fotografia de Roger Deakins, com composições marcantes e uso eficaz de luz e sombra. A direção dos irmãos Coen é elogiada pela precisão e pela construção de cenas de suspense.",
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": null,
+              "medianas": null,
+              "positivas": null
+            }
+          },
+          {
+            "eixo": "roteiro_estrutura",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 17,
+                "de_n": 22,
+                "freq_pct": 77.3,
+                "lift_pp": -5.2,
+                "acima_da_margem": false,
+                "tema": "Enredo confuso ou mal explicado",
+                "exemplo_parafraseado": "Há críticas sobre a falta de clareza na narrativa, com saltos temporais e personagens pouco desenvolvidos que dificultam o acompanhamento da história.",
+                "temas_no_mesmo_eixo": [
+                  "Vilão unidimensional ou sem motivação",
+                  "Final decepcionante ou anticlimático",
+                  "Personagens vazios ou sem emoção"
+                ]
+              },
+              "medianas": {
+                "mencoes": 33,
+                "de_n": 40,
+                "freq_pct": 82.5,
+                "lift_pp": 5.2,
+                "acima_da_margem": false,
+                "tema": "Desfecho anticlimático ou aberto",
+                "exemplo_parafraseado": "Reviews medianas reclamam que o final deixa a desejar, sem uma conclusão narrativa satisfatória, e que a proposta filosófica não compensa a falta de um desfecho mais fechado.",
+                "temas_no_mesmo_eixo": [
+                  "Roteiro confuso ou mal explicado"
+                ]
+              },
+              "positivas": {
+                "mencoes": 29,
+                "de_n": 40,
+                "freq_pct": 72.5,
+                "lift_pp": -10.0,
+                "acima_da_margem": false,
+                "tema": "Final ambíguo e reflexivo",
+                "exemplo_parafraseado": "Reviews comentam que o desfecho é ambíguo e deixa questões em aberto, o que gera reflexão após o término do filme. Pessoas inicialmente estranham, mas depois passam a apreciar a ousadia da abordagem.",
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": "frequencia",
+              "medianas": "frequencia",
+              "positivas": "frequencia"
+            }
+          },
+          {
+            "eixo": "som_trilha",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 2,
+                "de_n": 22,
+                "freq_pct": 9.1,
+                "lift_pp": -8.4,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 4,
+                "de_n": 40,
+                "freq_pct": 10.0,
+                "lift_pp": -7.5,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 7,
+                "de_n": 40,
+                "freq_pct": 17.5,
+                "lift_pp": 7.5,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": null,
+              "medianas": null,
+              "positivas": null
+            }
+          },
+          {
+            "eixo": "tom_atmosfera",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 3,
+                "de_n": 22,
+                "freq_pct": 13.6,
+                "lift_pp": -33.9,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 7,
+                "de_n": 40,
+                "freq_pct": 17.5,
+                "lift_pp": -30.0,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 19,
+                "de_n": 40,
+                "freq_pct": 47.5,
+                "lift_pp": 30.0,
+                "acima_da_margem": false,
+                "tema": "Atmosfera e tensão sem trilha sonora",
+                "exemplo_parafraseado": "Este grupo elogia a ausência de trilha sonora e o uso do silêncio para criar uma atmosfera intimidadora e tensa. As reviews mencionam que essa escolha torna o filme mais angustiante e prende a atenção do espectador.",
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": null,
+              "medianas": null,
+              "positivas": null
+            }
+          },
+          {
+            "eixo": "impacto_emocional",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 14,
+                "de_n": 22,
+                "freq_pct": 63.6,
+                "lift_pp": 11.1,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 21,
+                "de_n": 40,
+                "freq_pct": 52.5,
+                "lift_pp": -11.1,
+                "acima_da_margem": false,
+                "tema": "Falta de envolvimento emocional",
+                "exemplo_parafraseado": "Este grupo relata não ter se conectado com os personagens ou se importado com o que acontecia, sentindo o filme como frio ou distante.",
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 20,
+                "de_n": 40,
+                "freq_pct": 50.0,
+                "lift_pp": -13.6,
+                "acima_da_margem": false,
+                "tema": "Violência brutal e realista",
+                "exemplo_parafraseado": "As reviews positivas destacam a violência crua e chocante, bem coreografada e integrada à narrativa. A brutalidade é vista como um elemento que reforça o desconforto e a seriedade da história.",
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": "frequencia",
+              "medianas": null,
+              "positivas": "frequencia"
+            }
+          },
+          {
+            "eixo": "comparacoes",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 8,
+                "de_n": 22,
+                "freq_pct": 36.4,
+                "lift_pp": 3.9,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 13,
+                "de_n": 40,
+                "freq_pct": 32.5,
+                "lift_pp": -3.9,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 10,
+                "de_n": 40,
+                "freq_pct": 25.0,
+                "lift_pp": -11.4,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": null,
+              "medianas": null,
+              "positivas": null
+            }
+          },
+          {
+            "eixo": "expectativa",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 13,
+                "de_n": 22,
+                "freq_pct": 59.1,
+                "lift_pp": 4.1,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 22,
+                "de_n": 40,
+                "freq_pct": 55.0,
+                "lift_pp": -4.1,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 11,
+                "de_n": 40,
+                "freq_pct": 27.5,
+                "lift_pp": -31.6,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": null,
+              "medianas": "frequencia",
+              "positivas": null
+            }
+          },
+          {
+            "eixo": "critica_social",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 3,
+                "de_n": 22,
+                "freq_pct": 13.6,
+                "lift_pp": 6.1,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 2,
+                "de_n": 40,
+                "freq_pct": 5.0,
+                "lift_pp": -8.6,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 3,
+                "de_n": 40,
+                "freq_pct": 7.5,
+                "lift_pp": -6.1,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": null,
+              "medianas": null,
+              "positivas": null
+            }
+          }
+        ],
+        "contraste": "tematico",
+        "rotulagem": {
+          "n_chamadas": 3,
+          "falharam": [],
+          "fora_da_taxonomia": {},
+          "houve_retentativa": []
+        },
+        "spec_version": "1.9.51",
+        "verificador": {
+          "aplicado": true,
+          "fonte": "execucoes/lotes/8-9-2026-12-06/no-country-for-old-men/classificacao/consenso_verificado.jsonl",
+          "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+        }
+      },
+      "condicoes": {
+        "vale_a_pena": [
+          {
+            "texto": "procura uma performance de vilão aterrorizante e memorável",
+            "tema_origem": "POS-A",
+            "bucket_origem": "positivas",
+            "tema_texto": "Atuação de Javier Bardem como Anton Chigurh",
+            "rotulo_forca": "muitos"
+          },
+          {
+            "texto": "aprecia o silêncio e a ausência de trilha como recurso de tensão",
+            "tema_origem": "POS-B",
+            "bucket_origem": "positivas",
+            "tema_texto": "Atmosfera e tensão sem trilha sonora",
+            "rotulo_forca": "muitos"
+          },
+          {
+            "texto": "valoriza fotografia marcante e encenação precisa de suspense",
+            "tema_origem": "POS-C",
+            "bucket_origem": "positivas",
+            "tema_texto": "Fotografia e direção",
+            "rotulo_forca": "alguns"
+          },
+          {
+            "texto": "busca uma experiência meditativa e aceita cenas longas e silenciosas",
+            "tema_origem": "POS-E",
+            "bucket_origem": "positivas",
+            "tema_texto": "Ritmo lento e contemplativo",
+            "rotulo_forca": "alguns"
+          },
+          {
+            "texto": "tolera violência crua quando integrada e bem coreografada",
+            "tema_origem": "POS-F",
+            "bucket_origem": "positivas",
+            "tema_texto": "Violência brutal e realista",
+            "rotulo_forca": "alguns"
+          }
+        ],
+        "talvez_evite": [
+          {
+            "texto": "se frustra com um vilão que mata sem propósito ou profundidade",
+            "tema_origem": "NEG-D",
+            "bucket_origem": "negativas",
+            "tema_texto": "Vilão unidimensional ou sem motivação",
+            "rotulo_forca": "alguns"
+          }
+        ],
+        "ordem_colunas": [
+          "vale_a_pena",
+          "talvez_evite"
+        ],
+        "peso": {
+          "vale_a_pena": {
+            "peso_pct": 90,
+            "peso_texto": "~90% das notas",
+            "nota_de_amostra": null
+          },
+          "talvez_evite": {
+            "peso_pct": 2,
+            "peso_texto": "~2% das notas",
+            "nota_de_amostra": "amostra pequena"
+          }
+        },
+        "peso_meio": null,
+        "origem": "llm",
+        "temas_pedidos": {
+          "vale_a_pena": [
+            "POS-A",
+            "POS-B",
+            "POS-C",
+            "POS-E",
+            "POS-F"
+          ],
+          "talvez_evite": [
+            "NEG-A",
+            "NEG-B",
+            "NEG-C",
+            "NEG-D"
+          ]
+        },
+        "temas_saltados": {
+          "vale_a_pena": [],
+          "talvez_evite": [
+            "NEG-A",
+            "NEG-C"
+          ]
+        },
+        "descartadas": [
+          {
+            "texto": "se incomoda com diálogos longos e uma sensação de arrasto",
+            "tema_origem": "NEG-A",
+            "lado": "talvez_evite",
+            "flags": [
+              "exemplo_verbatim"
+            ]
+          },
+          {
+            "texto": "se impacienta com narrativa de saltos temporais e personagens pouco desenvolvidos",
+            "tema_origem": "NEG-C",
+            "lado": "talvez_evite",
+            "flags": [
+              "exemplo_verbatim"
+            ]
+          }
+        ],
+        "sem_condicao_publicavel": [
+          {
+            "tema_origem": "NEG-B",
+            "lado": "talvez_evite",
+            "regra": "R6/R12",
+            "origem": "modelo"
+          }
+        ],
+        "par_desfeito": [],
+        "recusas_invalidas": [],
+        "retry": {
+          "n_reprovadas": 2,
+          "n_aplicadas": 0,
+          "n_saltadas_pelo_modelo": 0,
+          "n_descartadas": 2,
+          "n_recusadas_pelo_modelo": 0
+        },
+        "provider": "featherless",
+        "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "n_candidatos": 3,
+        "n_chamadas": 4,
+        "indice_escolhido": 0,
+        "candidatos": [
+          {
+            "indice": 0,
+            "n_condicoes": 8,
+            "n_flags": 2,
+            "flags": [
+              "exemplo_verbatim"
+            ],
+            "n_temas_cobertos": 8,
+            "n_temas_recusados": 1,
+            "n_temas_resolvidos": 9
+          },
+          {
+            "indice": 1,
+            "n_condicoes": 8,
+            "n_flags": 3,
+            "flags": [
+              "comprimento",
+              "exemplo_verbatim"
+            ],
+            "n_temas_cobertos": 8,
+            "n_temas_recusados": 1,
+            "n_temas_resolvidos": 9
+          },
+          {
+            "indice": 2,
+            "n_condicoes": 8,
+            "n_flags": 3,
+            "flags": [
+              "exemplo_verbatim"
+            ],
+            "n_temas_cobertos": 8,
+            "n_temas_recusados": 1,
+            "n_temas_resolvidos": 9
+          }
+        ],
+        "uso": {
+          "prompt_tokens": 17500,
+          "completion_tokens": 1216,
+          "cache_hit_tokens": 15361,
+          "cache_miss_tokens": 2139
+        },
+        "latencia_s": 7.63,
+        "spec_version": "1.9.51",
+        "variante": "experimento-briefing"
+      }
+    },
     "obsession-2025": {
       "slug": "obsession-2025",
       "data_coleta": "2026-09-08T15:36:52.072476+00:00",
@@ -164586,6 +170144,1847 @@ window.ESPECTRO_DATA = {
           "cache_miss_tokens": 1576
         },
         "latencia_s": 7.43,
+        "spec_version": "1.9.51",
+        "variante": "experimento-briefing"
+      }
+    },
+    "ratatouille": {
+      "slug": "ratatouille",
+      "data_coleta": "2026-12-03T12:42:03",
+      "spec_version": "1.9.51",
+      "total_reviews_observadas": 4230898,
+      "reviews_url": "https://letterboxd.com/film/ratatouille/reviews/",
+      "ficha": {
+        "titulo": "Ratatouille",
+        "sinopse_oficial": "Remy, morador de Paris, aprecia boa comida e tem um paladar bastante sofisticado. Ele adoraria se tornar um chef para poder criar e desfrutar de obras-primas culinárias para o deleite de seu coração. O único problema é que Remy é um rato. Quando acaba no esgoto debaixo de um dos melhores restaurantes de Paris, o roedor gourmet encontra-se na posição ideal para realizar o seu sonho.",
+        "sinopse_fallback_en": false,
+        "generos": [
+          "Animação",
+          "Comédia",
+          "Família",
+          "Fantasia"
+        ],
+        "duracao_min": 110,
+        "diretor": "Brad Bird",
+        "diretor_transliterado": false,
+        "ano": 2007,
+        "data_estreia": "2007-06-28",
+        "fonte": "tmdb",
+        "tmdb_id": 2062,
+        "tmdb_fetched_at": "2026-12-06T18:26:52+00:00",
+        "poster_path": "/41Co0TRUJNyvjr2vHBEcAKAEFpX.jpg",
+        "poster_largura": 1333,
+        "poster_altura": 2000,
+        "backdrop_paths": [
+          "/zeoaHdXRDd5IoUiMVsNhwTZm78B.jpg",
+          "/qxGmHvmjlBlH5WZOhdHEHAjHaMB.jpg",
+          "/xgDj56UWyeWQcxQ44f5A3RTWuSs.jpg",
+          "/jQ6Vuxe1CEPMXTF7d0fZgdIBY8U.jpg",
+          "/45JVC6EwChv7VfFJ3g5V665pdT6.jpg",
+          "/yZm1BDlGYeUTimeFQWpbuFKxvga.jpg",
+          "/9E0vCgASNRVuhGAk7xlxkzMcNXp.jpg",
+          "/huz44hwQeMRdSPZCc0QWMIbd7ew.jpg",
+          "/cZOD8UCE5UP25rUHGmed3oRQaQN.jpg",
+          "/nMYpw5h7TGvluj0krUhANU7no8M.jpg"
+        ],
+        "backdrop_path": "/zeoaHdXRDd5IoUiMVsNhwTZm78B.jpg",
+        "backdrop_largura": 3840,
+        "backdrop_altura": 2160,
+        "poster_sem_texto_path": "/cyrfS4wDshBaeZER6L1QPDTf7Sp.jpg",
+        "poster_sem_texto_largura": 2000,
+        "poster_sem_texto_altura": 3000,
+        "galeria_stills": [
+          {
+            "still_path": "/zeoaHdXRDd5IoUiMVsNhwTZm78B.jpg",
+            "still_largura": 3840,
+            "still_altura": 2160
+          },
+          {
+            "still_path": "/qxGmHvmjlBlH5WZOhdHEHAjHaMB.jpg",
+            "still_largura": 1920,
+            "still_altura": 1080
+          },
+          {
+            "still_path": "/yZm1BDlGYeUTimeFQWpbuFKxvga.jpg",
+            "still_largura": 1780,
+            "still_altura": 1000
+          },
+          {
+            "still_path": "/dmkp9IoWaPQMrXBtUspxvrWD0cq.jpg",
+            "still_largura": 1422,
+            "still_altura": 800
+          },
+          {
+            "still_path": "/XPJ4B88IjfWEfitwMFglh3eQ33.jpg",
+            "still_largura": 3840,
+            "still_altura": 2160
+          },
+          {
+            "still_path": "/rpgNpXn02ivV5KLQjQHnFVWyOgU.jpg",
+            "still_largura": 1920,
+            "still_altura": 1080
+          },
+          {
+            "still_path": "/xwelCM0ttrQ2tEQHGH5BsjNxONv.jpg",
+            "still_largura": 3840,
+            "still_altura": 2160
+          },
+          {
+            "still_path": "/5E45zJ4qUxgUF1QvPIXQFEEaX2A.jpg",
+            "still_largura": 1374,
+            "still_altura": 773
+          },
+          {
+            "still_path": "/gETJPLnhTluDyQYzEteq6ZRWNFc.jpg",
+            "still_largura": 2016,
+            "still_altura": 1134
+          },
+          {
+            "still_path": "/qKRrjNxfgJnJ3VOI0x7mIwPgoPC.jpg",
+            "still_largura": 1780,
+            "still_altura": 1000
+          },
+          {
+            "still_path": "/9FbXsiWULJxzwgZXtwGgeoS7XMC.jpg",
+            "still_largura": 1422,
+            "still_altura": 800
+          },
+          {
+            "still_path": "/ylmtDW3waBus84xVVINoMqjQzB1.jpg",
+            "still_largura": 2960,
+            "still_altura": 1665
+          }
+        ],
+        "ano_fonte": null,
+        "identidade": {
+          "versao": 1,
+          "status": "validada",
+          "slug": "ratatouille",
+          "titulo_letterboxd": "Ratatouille",
+          "ano_letterboxd": 2007,
+          "tmdb_id_letterboxd": 2062,
+          "tmdb_id_escolhido": 2062,
+          "fonte_id": "letterboxd",
+          "titulo_tmdb_campo": "original_title",
+          "titulo_tmdb_correspondente": "Ratatouille",
+          "ano_tmdb": 2007,
+          "ano_divergente": false
+        },
+        "paises": [
+          "US"
+        ],
+        "logo": null,
+        "titulo_difere_do_logo": false
+      },
+      "distribuicao": {
+        "n_notas_total": 4230898,
+        "por_nivel": {
+          "0.5": 2754,
+          "1.0": 8354,
+          "1.5": 5340,
+          "2.0": 46030,
+          "2.5": 49218,
+          "3.0": 399205,
+          "3.5": 405531,
+          "4.0": 1288893,
+          "4.5": 522178,
+          "5.0": 1503395
+        },
+        "por_bucket": {
+          "negativas": 1,
+          "medianas": 11,
+          "positivas": 88
+        },
+        "fonte": "letterboxd_histograma"
+      },
+      "coleta": {
+        "slug": "ratatouille",
+        "coletado_em": "2026-12-03T12:42:03",
+        "versao_coletor": "importacao_manual",
+        "ordenacao_usada": "importacao_manual",
+        "histograma_bruto": {
+          "0.5": 2754,
+          "1.0": 8354,
+          "1.5": 5340,
+          "2.0": 46030,
+          "2.5": 49218,
+          "3.0": 399205,
+          "3.5": 405531,
+          "4.0": 1288893,
+          "4.5": 522178,
+          "5.0": 1503395
+        },
+        "total_notas": 4230898,
+        "contagem_bruta_por_nivel": {
+          "0.5": 36,
+          "1.0": 36,
+          "1.5": 36,
+          "2.0": 36,
+          "2.5": 108,
+          "3.0": 108,
+          "3.5": 36,
+          "4.0": 36,
+          "4.5": 36,
+          "5.0": 36
+        },
+        "ano_lancamento": 2007,
+        "ano_fonte": "importacao_manual",
+        "identidade_letterboxd": {
+          "slug": "ratatouille",
+          "titulo": "Ratatouille",
+          "ano": 2007,
+          "tmdb_id_letterboxd": 2062,
+          "fonte": "importacao_manual"
+        },
+        "importacao_manual": {
+          "origem": "importacao_manual",
+          "importado_em": "2026-12-06T18:29:27+00:00",
+          "arquivos": {
+            "meta": {
+              "nome": "ratatouille.json",
+              "sha256": "e6ecee345e5d3932c562db2a1f44f00c2d02a9026cb4b1bcd5ea7a610d8d9c38"
+            },
+            "reviews": {
+              "nome": "ratatouille.jsonl",
+              "sha256": "fde83736da12214a73206540f163ba2675e2f814074363259c7f0167bc6f22e9"
+            }
+          },
+          "n_linhas_arquivo": 504,
+          "n_linhas_descartadas": 0,
+          "linhas_descartadas": [],
+          "n_duplicadas_no_arquivo": 0,
+          "n_ja_existentes_por_id": 0,
+          "n_ja_existentes_por_url": 0,
+          "n_novas": 504,
+          "review_id": "derivado da url (o exportador trouxe outro id)",
+          "review_ids_exportados": {
+            "/lilfreakyeve/film/ratatouille/": 1611457784,
+            "/rynmoviereviews/film/ratatouille/": 1608932215,
+            "/presleyisnotfun/film/ratatouille/": 1607683128,
+            "/mellbll/film/ratatouille/": 1607364280,
+            "/autum_nom/film/ratatouille/": 1605085609,
+            "/bixeo/film/ratatouille/": 1603369186,
+            "/cartolasvodka/film/ratatouille/": 1601097521,
+            "/sammypepsi/film/ratatouille/": 1599802120,
+            "/anna_crsl/film/ratatouille/": 1598545525,
+            "/rusomoskuso/film/ratatouille/": 1597367822,
+            "/wetmouse/film/ratatouille/": 1597288664,
+            "/itsnonijas/film/ratatouille/": 1596384610,
+            "/aurora120/film/ratatouille/": 1594878931,
+            "/jeremybuxton/film/ratatouille/": 1587820464,
+            "/eddie864/film/ratatouille/": 1571144642,
+            "/stumpig/film/ratatouille/": 1570597655,
+            "/haloids/film/ratatouille/": 1567935419,
+            "/chloekarnas/film/ratatouille/": 1564059140,
+            "/sharkcool/film/ratatouille/": 1560674452,
+            "/badoelnino/film/ratatouille/": 1559909978,
+            "/peanutchikki/film/ratatouille/": 1558465531,
+            "/notspeltwally/film/ratatouille/": 1554113454,
+            "/ahayl1/film/ratatouille/": 1536102028,
+            "/bellastarss/film/ratatouille/": 1512652827,
+            "/uhyenn/film/ratatouille/1/": 1533289319,
+            "/elephantfrien/film/ratatouille/": 1532022287,
+            "/moonhorn/film/ratatouille/": 1521040665,
+            "/ghoulsaplenty/film/ratatouille/": 1517674389,
+            "/_jason123/film/ratatouille/": 1513187535,
+            "/ibrah765/film/ratatouille/": 1504644164,
+            "/thebechdel_test/film/ratatouille/": 1499601828,
+            "/manyzzxqi/film/ratatouille/": 1498345515,
+            "/jessicaeo6/film/ratatouille/": 1496370656,
+            "/scarlzxx/film/ratatouille/": 1492760259,
+            "/hussyheins/film/ratatouille/": 1487850066,
+            "/eeile/film/ratatouille/": 1482321850,
+            "/blackforest_ham/film/ratatouille/": 1612144562,
+            "/manwithahalberd/film/ratatouille/": 1611310403,
+            "/bonvieuxbastos/film/ratatouille/": 1610828984,
+            "/justinechvel/film/ratatouille/": 1610364358,
+            "/lilpo_o/film/ratatouille/": 1602993569,
+            "/sayubunnie/film/ratatouille/": 1601105627,
+            "/dogmatism0/film/ratatouille/": 1600571722,
+            "/aizo_67/film/ratatouille/": 1599557911,
+            "/sofiawind/film/ratatouille/": 1583189201,
+            "/spoooooner/film/ratatouille/": 1581381116,
+            "/jurassicchick/film/ratatouille/": 1579859967,
+            "/me_m4gg/film/ratatouille/": 1578565087,
+            "/w0nderofyou/film/ratatouille/": 1578278916,
+            "/joseph_jensen/film/ratatouille/": 1576602397,
+            "/umut0720/film/ratatouille/": 1572094115,
+            "/ladyyydi/film/ratatouille/": 1566583610,
+            "/gabrysk/film/ratatouille/": 1562233337,
+            "/forgivenlies/film/ratatouille/": 1560200318,
+            "/idallyana/film/ratatouille/": 1550274825,
+            "/livingshed/film/ratatouille/": 1534183451,
+            "/shape22/film/ratatouille/": 1523203978,
+            "/axiome_axioms/film/ratatouille/": 1522502065,
+            "/4n0ukk/film/ratatouille/": 1515880799,
+            "/uzuui/film/ratatouille/": 1514626207,
+            "/jorjao_/film/ratatouille/": 1512131981,
+            "/soophss_/film/ratatouille/": 1510760321,
+            "/jeilybean/film/ratatouille/": 1506756963,
+            "/the_symphonist/film/ratatouille/": 1499827709,
+            "/kayleexdenise/film/ratatouille/": 1498933531,
+            "/paulitaas/film/ratatouille/": 1496018577,
+            "/naomiij/film/ratatouille/": 1491055188,
+            "/rogah/film/ratatouille/": 1488044500,
+            "/mohamedanna/film/ratatouille/1/": 1487510754,
+            "/hafsahussain/film/ratatouille/": 1482783467,
+            "/gigeff/film/ratatouille/": 1480538624,
+            "/erva____/film/ratatouille/": 1479826292,
+            "/oceanlovr/film/ratatouille/1/": 1611938211,
+            "/freaklobotomy/film/ratatouille/": 1609062838,
+            "/drogonxninix/film/ratatouille/": 1605202213,
+            "/capricatz/film/ratatouille/": 1597853266,
+            "/dylwithi/film/ratatouille/": 1594378066,
+            "/jose_ashhh/film/ratatouille/": 1593080339,
+            "/blabla_bla/film/ratatouille/": 1592120189,
+            "/nursinaxon/film/ratatouille/": 1589780354,
+            "/frenchboy303/film/ratatouille/": 1589324700,
+            "/highonjarpad/film/ratatouille/": 1589141506,
+            "/herrykinkle/film/ratatouille/": 1587860334,
+            "/jasper_d/film/ratatouille/1/": 1587693299,
+            "/artemissideeye/film/ratatouille/": 1585874449,
+            "/ediefar/film/ratatouille/": 1585813783,
+            "/soggyslopsterr/film/ratatouille/": 1583706727,
+            "/defjul/film/ratatouille/": 1583059084,
+            "/libbertymutual/film/ratatouille/": 1582827867,
+            "/scarlathequeen/film/ratatouille/": 1580311196,
+            "/livelaughlils/film/ratatouille/": 1579515535,
+            "/logdogmillion/film/ratatouille/": 1575978294,
+            "/misk12/film/ratatouille/": 1573137911,
+            "/kertar/film/ratatouille/": 1571975948,
+            "/archelles/film/ratatouille/": 1570342131,
+            "/eduzinh/film/ratatouille/": 1570023770,
+            "/digozaoo/film/ratatouille/": 1568346472,
+            "/fxmrie/film/ratatouille/": 1564135172,
+            "/mk2030/film/ratatouille/": 1555846169,
+            "/aiden_09/film/ratatouille/": 1555772780,
+            "/markosaurus/film/ratatouille/": 1554819647,
+            "/jigglybunz/film/ratatouille/": 1549170882,
+            "/thomas_maximoff/film/ratatouille/": 1548844685,
+            "/bigpoppa30/film/ratatouille/": 1548489206,
+            "/one_morro/film/ratatouille/": 1547724289,
+            "/arkidyx/film/ratatouille/": 1539562237,
+            "/kishothscrimnal/film/ratatouille/": 1538142693,
+            "/bookeiiiii/film/ratatouille/": 1536164295,
+            "/tomatita0_20/film/ratatouille/": 1610256004,
+            "/naju_13/film/ratatouille/": 1609917604,
+            "/valsootlss/film/ratatouille/": 1609654723,
+            "/loveinapainful/film/ratatouille/": 1608351367,
+            "/maiizcy/film/ratatouille/": 1607759606,
+            "/sydbrightwood/film/ratatouille/": 1607558036,
+            "/rkreutz/film/ratatouille/": 1607373890,
+            "/muiw16/film/ratatouille/": 1604984463,
+            "/clarakxx/film/ratatouille/": 1603684712,
+            "/vissen/film/ratatouille/": 1603287835,
+            "/rarathy/film/ratatouille/": 1602265274,
+            "/nick_chris/film/ratatouille/": 1600747035,
+            "/louis1989stinky/film/ratatouille/": 1599895798,
+            "/sweeftiezerr/film/ratatouille/": 1595765818,
+            "/ymoin16/film/ratatouille/": 1594142293,
+            "/nomit6401/film/ratatouille/": 1592496065,
+            "/william_hall/film/ratatouille/": 1591623724,
+            "/gunpla/film/ratatouille/": 1588646688,
+            "/ddamr1l/film/ratatouille/": 1588430856,
+            "/kaworufan/film/ratatouille/": 1586800082,
+            "/bassani7/film/ratatouille/": 1586164340,
+            "/strawberryyroll/film/ratatouille/": 1586128332,
+            "/_joqnna/film/ratatouille/": 1585487897,
+            "/carmeeenbz/film/ratatouille/": 1585365880,
+            "/malukapopeskuda/film/ratatouille/": 1585328522,
+            "/celulardbarriga/film/ratatouille/": 1585107454,
+            "/whothefisviolet/film/ratatouille/": 1584781100,
+            "/lucaslovestv/film/ratatouille/": 1584557864,
+            "/elijahwilk/film/ratatouille/": 1581732884,
+            "/mascabely/film/ratatouille/": 1581512117,
+            "/jigs__/film/ratatouille/": 1575793625,
+            "/tinydiamonds/film/ratatouille/": 1580790283,
+            "/rayahsvision/film/ratatouille/": 1580407035,
+            "/talastars/film/ratatouille/": 1446997954,
+            "/matchaalligator/film/ratatouille/": 1579397411,
+            "/viviett/film/ratatouille/": 1578181326,
+            "/amazaim/film/ratatouille/": 1577998921,
+            "/lamporsmthn/film/ratatouille/": 1577149310,
+            "/badorasmovies/film/ratatouille/": 1576101468,
+            "/pienicide/film/ratatouille/": 1575588134,
+            "/atumpety/film/ratatouille/": 1575435186,
+            "/helenagzfr/film/ratatouille/": 1575167175,
+            "/mariaeduardasss/film/ratatouille/": 1573435324,
+            "/__claunochee/film/ratatouille/": 1573292774,
+            "/3millyy/film/ratatouille/": 1573174573,
+            "/martiismovies/film/ratatouille/": 1573106534,
+            "/math_foo/film/ratatouille/": 1571003882,
+            "/leonibuki/film/ratatouille/": 1570608618,
+            "/fillywashout/film/ratatouille/": 1569671116,
+            "/thiessenf/film/ratatouille/": 1569481137,
+            "/mflira/film/ratatouille/": 1569187392,
+            "/eneskurttt/film/ratatouille/": 1569067043,
+            "/dudanuneslima/film/ratatouille/": 1568987695,
+            "/chloeng09/film/ratatouille/": 1568867786,
+            "/danielbrrs/film/ratatouille/": 1568463154,
+            "/cadurfe/film/ratatouille/": 1567922041,
+            "/nicksquatch/film/ratatouille/": 1567779768,
+            "/elisekiran/film/ratatouille/": 1567665931,
+            "/hopes_dreams/film/ratatouille/1/": 1567389618,
+            "/_vcr17/film/ratatouille/": 1567070103,
+            "/jaxle2631/film/ratatouille/": 1566950131,
+            "/misato_21/film/ratatouille/": 1566216610,
+            "/tamartzipan/film/ratatouille/": 1565666551,
+            "/moodywriter/film/ratatouille/": 1564134509,
+            "/bakagojo/film/ratatouille/": 1562652206,
+            "/q0vop/film/ratatouille/": 1562599924,
+            "/i_am_revachol/film/ratatouille/": 1562519664,
+            "/fer_nandi23/film/ratatouille/": 1559559505,
+            "/addiee527/film/ratatouille/": 1558374004,
+            "/analuiza_1/film/ratatouille/": 1558200197,
+            "/janankmr/film/ratatouille/": 1556249058,
+            "/jocesino/film/ratatouille/": 1556179453,
+            "/saezthye/film/ratatouille/": 1554081397,
+            "/aybuk5418/film/ratatouille/": 1553729452,
+            "/jottahc/film/ratatouille/": 1553334550,
+            "/melancolia_exe/film/ratatouille/": 1553333481,
+            "/anabea_triz/film/ratatouille/": 1552989284,
+            "/nelsherinton/film/ratatouille/": 1552454264,
+            "/krashelfg/film/ratatouille/": 1551777709,
+            "/dogzombe/film/ratatouille/": 1551432454,
+            "/tuanahanim/film/ratatouille/": 1551407075,
+            "/margaux_gbr/film/ratatouille/": 1550880173,
+            "/b0cmwq/film/ratatouille/": 1550802968,
+            "/sam_e_s/film/ratatouille/": 1548822971,
+            "/angelicsorrow/film/ratatouille/": 1548119227,
+            "/lounlylove/film/ratatouille/1/": 1547984939,
+            "/moxyne/film/ratatouille/": 1546943438,
+            "/davielias1708/film/ratatouille/": 1546270529,
+            "/norarm/film/ratatouille/": 1545773411,
+            "/aleypaluk/film/ratatouille/": 1545231985,
+            "/elluler/film/ratatouille/": 1544319301,
+            "/taigaaraujo/film/ratatouille/": 1543693336,
+            "/marz_vz/film/ratatouille/": 1542899771,
+            "/arianim/film/ratatouille/": 1542641512,
+            "/loverpeace_g/film/ratatouille/": 1542513232,
+            "/knxw_143/film/ratatouille/": 1542261614,
+            "/savyikes/film/ratatouille/": 1542120759,
+            "/fortnite1234/film/ratatouille/": 1541275548,
+            "/nicolinha009/film/ratatouille/": 1539992033,
+            "/camivk/film/ratatouille/": 1537749928,
+            "/bekelze/film/ratatouille/": 1536844911,
+            "/mariagherman/film/ratatouille/": 1536669386,
+            "/yasanana/film/ratatouille/": 1536076040,
+            "/kelseyval/film/ratatouille/": 1536022995,
+            "/peperinaaa/film/ratatouille/": 1535752580,
+            "/jerg0va/film/ratatouille/": 1535003999,
+            "/riribrokovitch/film/ratatouille/": 1533558958,
+            "/moongx/film/ratatouille/": 1533452156,
+            "/ashwatchedfilm/film/ratatouille/": 1612461999,
+            "/yeverynametaken/film/ratatouille/": 1609252099,
+            "/fr_qt7/film/ratatouille/": 1608465873,
+            "/thelma_gdfd/film/ratatouille/": 1607251992,
+            "/gaspard_321/film/ratatouille/": 1606455389,
+            "/chikkiflare/film/ratatouille/": 1606421338,
+            "/ggarayevaaa/film/ratatouille/": 1606406747,
+            "/sebselftakes/film/ratatouille/": 1604429565,
+            "/plane_t/film/ratatouille/": 1603625646,
+            "/seabrindoo/film/ratatouille/": 1602719689,
+            "/farida_t123/film/ratatouille/": 1602620837,
+            "/realjamesrussel/film/ratatouille/": 1601041156,
+            "/ichbinjulide/film/ratatouille/": 1598705384,
+            "/lena218/film/ratatouille/": 1598480384,
+            "/luizayvs/film/ratatouille/": 1597301688,
+            "/n3xpapieater/film/ratatouille/": 1596798405,
+            "/colleq/film/ratatouille/": 1595458070,
+            "/candeirt/film/ratatouille/": 1594281559,
+            "/julgonzz/film/ratatouille/": 1594972020,
+            "/mafezocamorsch/film/ratatouille/": 1594893210,
+            "/ellaebea/film/ratatouille/": 1591853468,
+            "/lynx_8970/film/ratatouille/": 1590823566,
+            "/angelwhx/film/ratatouille/": 1589213833,
+            "/alvarxcarrillo/film/ratatouille/": 1586992906,
+            "/vlnnchia/film/ratatouille/": 1585072368,
+            "/alxahwrd17/film/ratatouille/": 1584506875,
+            "/famfacat/film/ratatouille/": 1584487962,
+            "/ttette11/film/ratatouille/": 1584415025,
+            "/radep/film/ratatouille/": 1583572398,
+            "/zoeagneray/film/ratatouille/": 1583504471,
+            "/boyolom/film/ratatouille/": 1582991347,
+            "/athz1ry/film/ratatouille/": 1582719450,
+            "/rourouxx/film/ratatouille/": 1582278460,
+            "/chlovrs/film/ratatouille/": 1579876271,
+            "/tomcha11/film/ratatouille/": 1579811913,
+            "/l7z1i/film/ratatouille/": 1579101160,
+            "/boxchocolate/film/ratatouille/": 1613589470,
+            "/justalittlefrog/film/ratatouille/": 1613516398,
+            "/natymovielover/film/ratatouille/": 1613466147,
+            "/lanasfalsegod/film/ratatouille/": 1613385242,
+            "/frankocians/film/ratatouille/": 1613153361,
+            "/calronhunt/film/ratatouille/": 1612610209,
+            "/harryinfinite/film/ratatouille/": 1612587985,
+            "/caineffect/film/ratatouille/": 1612463508,
+            "/sqpezi/film/ratatouille/": 1612307831,
+            "/damn_punk/film/ratatouille/": 1612288360,
+            "/soph_but_movies/film/ratatouille/": 1612190344,
+            "/reised/film/ratatouille/": 1612135182,
+            "/baron___/film/ratatouille/": 1612084834,
+            "/nonnerb/film/ratatouille/": 1611979517,
+            "/brookalenhudson/film/ratatouille/": 1611944279,
+            "/santiohi/film/ratatouille/": 1611893681,
+            "/charltonhh/film/ratatouille/": 1611884592,
+            "/rebss_82/film/ratatouille/": 1611857768,
+            "/rcola/film/ratatouille/1/": 1611847652,
+            "/twwenty_cent/film/ratatouille/": 1611819682,
+            "/sucuzx/film/ratatouille/": 1611723347,
+            "/jhonnylarper/film/ratatouille/": 1611715325,
+            "/ozzif12/film/ratatouille/": 1611531720,
+            "/igotimebutnot4u/film/ratatouille/": 1611402474,
+            "/stlab/film/ratatouille/": 1611371106,
+            "/dkwl/film/ratatouille/": 1611275256,
+            "/roddinna/film/ratatouille/": 1611234099,
+            "/next2/film/ratatouille/": 1611222499,
+            "/acolytefou/film/ratatouille/": 1611142508,
+            "/1lom1lo/film/ratatouille/": 1611140788,
+            "/socialistparent/film/ratatouille/": 1610995446,
+            "/hireli/film/ratatouille/": 1610917202,
+            "/cosmicfan776/film/ratatouille/": 1610723616,
+            "/cinemabuddy/film/ratatouille/": 1610611667,
+            "/pjmachiatto_/film/ratatouille/": 1610600472,
+            "/lsk93/film/ratatouille/": 1610538824,
+            "/aayu_18/film/ratatouille/1/": 1613601073,
+            "/majestylins/film/ratatouille/": 1613108668,
+            "/aleenar_xx/film/ratatouille/": 1613056572,
+            "/leonwilson28/film/ratatouille/": 1613020081,
+            "/clairndah/film/ratatouille/": 1613001759,
+            "/taeyariri/film/ratatouille/": 1612859406,
+            "/andyygard/film/ratatouille/": 1612841353,
+            "/wishdeniz/film/ratatouille/": 1612754309,
+            "/isaurelfd/film/ratatouille/": 1612641056,
+            "/idkiwatchfilms/film/ratatouille/": 1612461851,
+            "/missworrlds/film/ratatouille/": 1612341936,
+            "/kadip/film/ratatouille/": 1253748698,
+            "/patchstixington/film/ratatouille/1/": 1612173970,
+            "/gr33n_max/film/ratatouille/": 1612075307,
+            "/tinabsk/film/ratatouille/": 1612000016,
+            "/ruilopes01/film/ratatouille/": 1611857687,
+            "/gneyandthebeast/film/ratatouille/": 1611624494,
+            "/aevnee/film/ratatouille/": 1611339463,
+            "/ninaarguello/film/ratatouille/": 1611277426,
+            "/lougth/film/ratatouille/": 1611207910,
+            "/mwndwa/film/ratatouille/": 1611035010,
+            "/mybadgirly/film/ratatouille/": 1610962997,
+            "/bryantymind/film/ratatouille/": 1610814420,
+            "/penatsaran/film/ratatouille/": 1610796641,
+            "/maeeelv/film/ratatouille/": 1610653037,
+            "/ryanatkinson/film/ratatouille/": 1610548457,
+            "/wanimads/film/ratatouille/": 1610348505,
+            "/estumme/film/ratatouille/": 1609909614,
+            "/yayaqwurr/film/ratatouille/": 1609853444,
+            "/glorbbread/film/ratatouille/": 1609773548,
+            "/elissss4/film/ratatouille/": 1609440732,
+            "/tall_man/film/ratatouille/": 1609208511,
+            "/sare86/film/ratatouille/": 1608898937,
+            "/vescus/film/ratatouille/": 1608767822,
+            "/bhaskar_teja/film/ratatouille/": 1608690340,
+            "/banyoelifi/film/ratatouille/": 1608175942,
+            "/jstarbino/film/ratatouille/": 1608353096,
+            "/alegmzn/film/ratatouille/": 1608232529,
+            "/ayumiwbs/film/ratatouille/": 1607997114,
+            "/deercliff/film/ratatouille/": 1607725801,
+            "/cygnusgd/film/ratatouille/": 1607277023,
+            "/markykabarky/film/ratatouille/": 1607187064,
+            "/enamourred/film/ratatouille/": 1607108182,
+            "/violenc3dolores/film/ratatouille/": 1607064700,
+            "/lylo90/film/ratatouille/": 1606983572,
+            "/ceilinxstar/film/ratatouille/": 1606615340,
+            "/archernarr/film/ratatouille/": 1606499015,
+            "/deadlyn1ghtshad/film/ratatouille/": 1606337491,
+            "/elliotpaisleyy/film/ratatouille/": 1606046211,
+            "/meludelaweb/film/ratatouille/": 1605899145,
+            "/adimbenoit/film/ratatouille/": 1605773935,
+            "/madeleybird/film/ratatouille/": 1605548777,
+            "/fun3brio3alaska/film/ratatouille/": 1605335207,
+            "/laladarg/film/ratatouille/": 1605229561,
+            "/emcsquared246/film/ratatouille/": 1605218642,
+            "/cabanibal/film/ratatouille/": 1605192121,
+            "/izadoks/film/ratatouille/": 1605076953,
+            "/enes_mehmetoglu/film/ratatouille/": 1605069073,
+            "/jsherm238/film/ratatouille/": 1604532876,
+            "/nikkitan916/film/ratatouille/": 1604408739,
+            "/ballamalla/film/ratatouille/": 1604218871,
+            "/tmhlls/film/ratatouille/": 1603903434,
+            "/calystegia/film/ratatouille/": 1603846655,
+            "/stargazzlin/film/ratatouille/": 1603791200,
+            "/sigmarizzler127/film/ratatouille/": 1603729028,
+            "/pep31/film/ratatouille/": 1603567368,
+            "/izipeezee/film/ratatouille/": 1603313989,
+            "/maggiewang03/film/ratatouille/": 1603257446,
+            "/lechitadefresa/film/ratatouille/": 1603248175,
+            "/mangoholica/film/ratatouille/": 1603037965,
+            "/lehanes/film/ratatouille/": 1603036334,
+            "/ffloresbrito/film/ratatouille/": 1602932810,
+            "/kzymistral/film/ratatouille/": 1602772061,
+            "/sossolcp/film/ratatouille/": 1602753587,
+            "/perdekilidi/film/ratatouille/": 1602492613,
+            "/arasmetin/film/ratatouille/": 1602475524,
+            "/sofialight/film/ratatouille/": 1602435032,
+            "/elliottsk/film/ratatouille/": 1602415204,
+            "/gazozlulimonata/film/ratatouille/": 1602358902,
+            "/rezous/film/ratatouille/": 1602122930,
+            "/cher2093/film/ratatouille/": 1602074737,
+            "/lylaa151/film/ratatouille/": 1602014639,
+            "/gracewoodgate07/film/ratatouille/": 1601831667,
+            "/rudbergsfilms/film/ratatouille/": 1601786133,
+            "/anaju_178/film/ratatouille/": 1601745288,
+            "/paularx/film/ratatouille/": 1601692282,
+            "/vampirez/film/ratatouille/": 1601562252,
+            "/nightcpher/film/ratatouille/": 1601044441,
+            "/dhember/film/ratatouille/": 1601001523,
+            "/rekiislvy/film/ratatouille/": 1600832734,
+            "/khaledbah1/film/ratatouille/": 1600826778,
+            "/jackl6392/film/ratatouille/1/": 1600613605,
+            "/mckenziehannon/film/ratatouille/": 1600433737,
+            "/ethmurray/film/ratatouille/": 1600270081,
+            "/crlsgoty/film/ratatouille/": 1599938824,
+            "/xsnowangel1/film/ratatouille/": 1599931002,
+            "/chiaramongo/film/ratatouille/": 1599900617,
+            "/lulo_b/film/ratatouille/": 1599810292,
+            "/matt_lmoh/film/ratatouille/": 1599719872,
+            "/infernumastra/film/ratatouille/": 1599718499,
+            "/edriaaaann/film/ratatouille/": 1599716356,
+            "/yousseframy/film/ratatouille/": 1599657478,
+            "/lilash/film/ratatouille/": 1599550444,
+            "/cleanlivi/film/ratatouille/": 1599530827,
+            "/lamondine/film/ratatouille/": 1599302934,
+            "/isrjey/film/ratatouille/": 1598992375,
+            "/ash1ey0/film/ratatouille/": 1598780067,
+            "/sophiedagny/film/ratatouille/": 1598665019,
+            "/larming/film/ratatouille/": 1613711952,
+            "/mol0s/film/ratatouille/": 1613455634,
+            "/quadespennewyn/film/ratatouille/": 1613448978,
+            "/bluejeanbaby1/film/ratatouille/1/": 1613443171,
+            "/charchar_923/film/ratatouille/": 1613413593,
+            "/vinniem123/film/ratatouille/": 1613355052,
+            "/notasdealize/film/ratatouille/": 1491323333,
+            "/nicepie/film/ratatouille/": 1613342689,
+            "/maci_soares/film/ratatouille/1/": 1612162173,
+            "/kailew_/film/ratatouille/": 1613205692,
+            "/carmillamorgana/film/ratatouille/": 1613199032,
+            "/hectorxmovie/film/ratatouille/": 1613136691,
+            "/jstowe/film/ratatouille/": 1613110900,
+            "/robinougue/film/ratatouille/": 1613075238,
+            "/mex_weebiews/film/ratatouille/": 1613043180,
+            "/abvahausbnsjsiw/film/ratatouille/": 1613032983,
+            "/daragrits/film/ratatouille/": 1613003294,
+            "/imwonderwoman/film/ratatouille/": 1612991978,
+            "/rickytozz/film/ratatouille/": 1612979492,
+            "/grinchylynchy/film/ratatouille/": 1612885031,
+            "/chacha____/film/ratatouille/": 1612855877,
+            "/maisamaisa/film/ratatouille/": 1612742479,
+            "/doraventureiraz/film/ratatouille/": 1612724133,
+            "/joshdnkz/film/ratatouille/": 1612679155,
+            "/maxbob1025/film/ratatouille/": 1612639870,
+            "/originaldarryl/film/ratatouille/": 1612639072,
+            "/asheirynn/film/ratatouille/": 1612500347,
+            "/aundo7/film/ratatouille/": 1612499963,
+            "/loicdibisceglie/film/ratatouille/": 1612483936,
+            "/llauradsantos/film/ratatouille/": 1612455878,
+            "/coldpet4ls/film/ratatouille/": 1612363463,
+            "/maddie_chalk/film/ratatouille/": 1612324044,
+            "/trottski_int/film/ratatouille/": 1612320785,
+            "/lvepv/film/ratatouille/": 1612316542,
+            "/trobow/film/ratatouille/": 1612299878,
+            "/brissee/film/ratatouille/": 1612273080,
+            "/ghassan100/film/ratatouille/": 1613717928,
+            "/brokenpictures/film/ratatouille/": 1613698496,
+            "/okaa1210_/film/ratatouille/1/": 1613686042,
+            "/starkflix/film/ratatouille/": 1613668933,
+            "/wanabejasontodd/film/ratatouille/": 1613638128,
+            "/yogurt_gurtyo/film/ratatouille/": 1613630084,
+            "/softhegoat26/film/ratatouille/": 1613621460,
+            "/yeolilgop/film/ratatouille/": 1613619682,
+            "/aishanazar/film/ratatouille/": 1613610868,
+            "/memooo2811/film/ratatouille/": 1613582731,
+            "/bookofdapo/film/ratatouille/": 1613549629,
+            "/jchaodubs/film/ratatouille/": 1613546686,
+            "/chaseperll/film/ratatouille/": 1613543097,
+            "/luorob/film/ratatouille/": 1613517374,
+            "/pablolys/film/ratatouille/": 1158371537,
+            "/abigailagusz/film/ratatouille/": 1613469007,
+            "/derymiese_/film/ratatouille/": 1613468407,
+            "/cvysa/film/ratatouille/": 1613450754,
+            "/ixui/film/ratatouille/": 1613426323,
+            "/notsammw/film/ratatouille/": 1613421483,
+            "/nanasweetgirl/film/ratatouille/": 1613387335,
+            "/princezzjn/film/ratatouille/": 1613312210,
+            "/thalin_/film/ratatouille/": 1613298825,
+            "/mrfinnely/film/ratatouille/": 1613271911,
+            "/hwtheo/film/ratatouille/1/": 1613257499,
+            "/hwtheo/film/ratatouille/": 1613257498,
+            "/davi_laga/film/ratatouille/": 1613189091,
+            "/efelovesmovies/film/ratatouille/": 1613176337,
+            "/moviesrl/film/ratatouille/": 1613153194,
+            "/gabizhyx/film/ratatouille/": 1613151536,
+            "/bbycowgirll/film/ratatouille/": 1613140264,
+            "/aflyingdutchman/film/ratatouille/": 1613137973,
+            "/bettinaayala/film/ratatouille/": 1613078485,
+            "/angrydorito909/film/ratatouille/": 1613059509,
+            "/yyaraahmed/film/ratatouille/": 1613028131,
+            "/jackjarvis135/film/ratatouille/": 1603969280,
+            "/alexandre___/film/ratatouille/": 1613712474,
+            "/ttedmosby/film/ratatouille/": 1613712028,
+            "/nldnoemie/film/ratatouille/1/": 1613699960,
+            "/stelladelarosa/film/ratatouille/": 1613692847,
+            "/austin1222/film/ratatouille/": 1613692814,
+            "/anniexx44/film/ratatouille/1/": 1613678534,
+            "/rrhill/film/ratatouille/": 1613678132,
+            "/20kawa/film/ratatouille/": 1613656923,
+            "/cbrsk8/film/ratatouille/": 1613656619,
+            "/burntbrent/film/ratatouille/": 1613632080,
+            "/tj_008/film/ratatouille/": 1613629088,
+            "/ecoyes/film/ratatouille/": 1613614179,
+            "/cablesalad/film/ratatouille/": 1613591657,
+            "/blondedloverr/film/ratatouille/": 1613588636,
+            "/ashmitrana/film/ratatouille/": 1613568984,
+            "/celinedijon1/film/ratatouille/": 1613562318,
+            "/walterwhite2912/film/ratatouille/": 1613559795,
+            "/nickneal17/film/ratatouille/1/": 1613543824,
+            "/jaydenmathewss/film/ratatouille/": 1613539025,
+            "/natefern/film/ratatouille/": 1613526756,
+            "/thxtjinxmain/film/ratatouille/": 1613525883,
+            "/nezi_bezi/film/ratatouille/": 1613521260,
+            "/juanasayanca/film/ratatouille/": 1613519545,
+            "/lila_hm/film/ratatouille/": 1613517207,
+            "/alwebsta/film/ratatouille/": 1613515623,
+            "/occiso/film/ratatouille/": 1613508564,
+            "/khaaaiii/film/ratatouille/": 1613496233,
+            "/hugoduran/film/ratatouille/": 1613438909,
+            "/ayichouu/film/ratatouille/": 1613427905,
+            "/vivzzzz/film/ratatouille/": 1613420049,
+            "/daewitcha/film/ratatouille/": 1613418433,
+            "/mariluglugluglu/film/ratatouille/": 1613369471,
+            "/lexi_chxse/film/ratatouille/": 1613367613,
+            "/aboutkarson/film/ratatouille/": 1613362942,
+            "/catapomp/film/ratatouille/": 1613353565,
+            "/emmygjo/film/ratatouille/": 1613352346
+          },
+          "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+          "reviews_sem_data": 0,
+          "janela_temporal": "nao_calculada (depende de data)",
+          "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+          "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+          "texto": "integral declarado pelo exportador (truncada=false)",
+          "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+          "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+        },
+        "paises_tmdb": [
+          "US"
+        ]
+      },
+      "buckets": [
+        {
+          "bucket": "negativas",
+          "alvo": 40,
+          "modo": "reduzido",
+          "estado_piso": "completa",
+          "n_validas": 15,
+          "composicao_alvo": {
+            "0.5": 2,
+            "1.0": 5,
+            "1.5": 3,
+            "2.0": 30
+          },
+          "composicao_atingida": {
+            "0.5": 5,
+            "1.0": 5,
+            "1.5": 1,
+            "2.0": 4
+          },
+          "cascata_por_degrau": {
+            "150": 15
+          },
+          "deficit_redistribuido": 3,
+          "distribuicao_pagina_origem": {
+            "n": 15,
+            "min": 1,
+            "max": 1,
+            "p5": 1,
+            "p50": 1,
+            "p95": 1,
+            "fracao_profunda": null
+          },
+          "janela_amostra": {
+            "n": 15,
+            "min": "2007-12-31",
+            "max": "2026-11-28",
+            "p5": "2026-09-14",
+            "p50": "2026-11-09",
+            "p95": "2026-11-23"
+          },
+          "niveis": [
+            {
+              "nivel": 0.5,
+              "n_validas": 5,
+              "n_alvo": 2,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 0,
+              "n_descartadas_curtas": 31,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 0,
+                "abaixo_min_chars": 31,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            },
+            {
+              "nivel": 1.0,
+              "n_validas": 5,
+              "n_alvo": 5,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 0,
+              "n_descartadas_curtas": 31,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 0,
+                "abaixo_min_chars": 31,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            },
+            {
+              "nivel": 1.5,
+              "n_validas": 1,
+              "n_alvo": 3,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 1,
+              "n_descartadas_curtas": 34,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 1,
+                "abaixo_min_chars": 34,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            },
+            {
+              "nivel": 2.0,
+              "n_validas": 4,
+              "n_alvo": 30,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 0,
+              "n_descartadas_curtas": 32,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 0,
+                "abaixo_min_chars": 32,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            }
+          ],
+          "temas": [
+            {
+              "tema": "Repulsa por ratos na cozinha",
+              "mencoes_aproximadas": 8,
+              "n_reviews_analisadas": 15,
+              "exemplo_parafraseado": "O conceito de um rato cozinhando é nojento e irreal; a ideia de pelos caindo na comida ou de um rato saindo do esgoto para manipular alimentos causa repulsa e torna impossível suspender a descrença.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Premissa bizarra e irreal",
+              "mencoes_aproximadas": 6,
+              "n_reviews_analisadas": 15,
+              "exemplo_parafraseado": "A premissa de um rato controlar um humano puxando seus cabelos é absurda e sem noção, e a falta de realismo compromete a experiência.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Tédio e falta de engajamento",
+              "mencoes_aproximadas": 5,
+              "n_reviews_analisadas": 15,
+              "exemplo_parafraseado": "O filme é entediante, com poucos momentos engraçados, e não consegue prender a atenção mesmo para quem o reassiste.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_pendente": true
+            },
+            {
+              "tema": "Superestimado e não é um clássico",
+              "mencoes_aproximadas": 4,
+              "n_reviews_analisadas": 15,
+              "exemplo_parafraseado": "O filme é superestimado e não merece o status de clássico da Pixar; a recepção positiva é incompreensível.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Personagens e narração irritantes",
+              "mencoes_aproximadas": 4,
+              "n_reviews_analisadas": 15,
+              "exemplo_parafraseado": "O protagonista tem uma narração dramática demais e personagens como o Linguini são vistos como inadequados ou irritantes.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Experiência infantil traumática ou forçada",
+              "mencoes_aproximadas": 3,
+              "n_reviews_analisadas": 15,
+              "exemplo_parafraseado": "Assistir ao filme na infância foi traumático ou uma obrigação chata, e a memória negativa persiste na vida adulta.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            }
+          ],
+          "observacao_geral": "As reviews negativas destacam repulsa pela premissa de um rato na cozinha, tédio e a sensação de que o filme é superestimado. Este grupo também critica personagens e narração, e relata experiências infantis negativas.",
+          "idioma_invalido": false,
+          "escopo_suspeito": false,
+          "quantidade_fallback": "aceito",
+          "share_real": 1
+        },
+        {
+          "bucket": "medianas",
+          "alvo": 40,
+          "modo": "reduzido",
+          "estado_piso": "completa",
+          "n_validas": 26,
+          "composicao_alvo": {
+            "2.5": 4,
+            "3.0": 36
+          },
+          "composicao_atingida": {
+            "2.5": 16,
+            "3.0": 10
+          },
+          "cascata_por_degrau": {
+            "150": 26
+          },
+          "deficit_redistribuido": 12,
+          "distribuicao_pagina_origem": {
+            "n": 26,
+            "min": 1,
+            "max": 1,
+            "p5": 1,
+            "p50": 1,
+            "p95": 1,
+            "fracao_profunda": null
+          },
+          "janela_amostra": {
+            "n": 26,
+            "min": "2023-05-11",
+            "max": "2026-12-02",
+            "p5": "2026-10-13",
+            "p50": "2026-11-06",
+            "p95": "2026-12-02"
+          },
+          "niveis": [
+            {
+              "nivel": 2.5,
+              "n_validas": 16,
+              "n_alvo": 4,
+              "n_brutas": 108,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 3,
+              "n_descartadas_curtas": 89,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 3,
+                "abaixo_min_chars": 89,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            },
+            {
+              "nivel": 3.0,
+              "n_validas": 10,
+              "n_alvo": 36,
+              "n_brutas": 108,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 1,
+              "n_descartadas_curtas": 97,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 1,
+                "abaixo_min_chars": 97,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            }
+          ],
+          "temas": [
+            {
+              "tema": "Relação com ratos na cozinha",
+              "mencoes_aproximadas": 10,
+              "n_reviews_analisadas": 26,
+              "exemplo_parafraseado": "A premissa de um rato cozinhando gera desconforto, pois a ideia de roedores perto de alimentos é repulsiva e anti-higiênica.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Ritmo e interesse",
+              "mencoes_aproximadas": 6,
+              "n_reviews_analisadas": 26,
+              "exemplo_parafraseado": "O filme pode soar morno ou arrastado, com momentos de tédio, apesar de um trecho final mais envolvente.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Personagens e desenvolvimento",
+              "mencoes_aproximadas": 6,
+              "n_reviews_analisadas": 26,
+              "exemplo_parafraseado": "Os personagens carecem de profundidade e motivações convincentes, e o relacionamento central é pouco explorado.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Hype e expectativa",
+              "mencoes_aproximadas": 5,
+              "n_reviews_analisadas": 26,
+              "exemplo_parafraseado": "A obra é vista como superestimada, e a experiência fica aquém das altas expectativas criadas em torno dela.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Narrativa e roteiro",
+              "mencoes_aproximadas": 4,
+              "n_reviews_analisadas": 26,
+              "exemplo_parafraseado": "A trama avança por conveniências e ações pouco naturais dos personagens, soando artificial.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Qualidade da animação",
+              "mencoes_aproximadas": 3,
+              "n_reviews_analisadas": 26,
+              "exemplo_parafraseado": "A animação é tecnicamente impressionante para a época, mas não compensa as falhas narrativas.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            }
+          ],
+          "observacao_geral": "As reviews medianas apontam para uma recepção morna, em que o desconforto com a premissa e a falta de envolvimento emocional se sobrepõem aos elogios à animação e a momentos isolados. Este grupo destaca que o filme é divertido, porém aquém do hype e com personagens pouco cativantes.",
+          "idioma_invalido": false,
+          "escopo_suspeito": false,
+          "quantidade_fallback": "aceito",
+          "share_real": 11
+        },
+        {
+          "bucket": "positivas",
+          "alvo": 40,
+          "modo": "reduzido",
+          "estado_piso": "completa",
+          "n_validas": 17,
+          "composicao_alvo": {
+            "3.5": 4,
+            "4.0": 14,
+            "4.5": 6,
+            "5.0": 16
+          },
+          "composicao_atingida": {
+            "3.5": 6,
+            "4.0": 2,
+            "4.5": 5,
+            "5.0": 4
+          },
+          "cascata_por_degrau": {
+            "150": 17
+          },
+          "deficit_redistribuido": 2,
+          "distribuicao_pagina_origem": {
+            "n": 17,
+            "min": 1,
+            "max": 1,
+            "p5": 1,
+            "p50": 1,
+            "p95": 1,
+            "fracao_profunda": null
+          },
+          "janela_amostra": {
+            "n": 17,
+            "min": "2026-11-19",
+            "max": "2026-12-03",
+            "p5": "2026-11-26",
+            "p50": "2026-12-02",
+            "p95": "2026-12-03"
+          },
+          "niveis": [
+            {
+              "nivel": 3.5,
+              "n_validas": 6,
+              "n_alvo": 4,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 2,
+              "n_descartadas_curtas": 28,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 2,
+                "abaixo_min_chars": 28,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            },
+            {
+              "nivel": 4.0,
+              "n_validas": 2,
+              "n_alvo": 14,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 0,
+              "n_descartadas_curtas": 34,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 0,
+                "abaixo_min_chars": 34,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            },
+            {
+              "nivel": 4.5,
+              "n_validas": 5,
+              "n_alvo": 6,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 2,
+              "n_descartadas_curtas": 29,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 2,
+                "abaixo_min_chars": 29,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            },
+            {
+              "nivel": 5.0,
+              "n_validas": 4,
+              "n_alvo": 16,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 0,
+              "n_descartadas_curtas": 32,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 0,
+                "abaixo_min_chars": 32,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            }
+          ],
+          "temas": [
+            {
+              "tema": "Nostalgia e memória afetiva",
+              "mencoes_aproximadas": 5,
+              "n_reviews_analisadas": 17,
+              "exemplo_parafraseado": "Reviews destacam que o filme marcou a infância e evoca lembranças de assistir com familiares, seja em DVD com dublagem ou em reprises, despertando um forte sentimento nostálgico.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "Várias reviews destacam que o filme marcou a infância e evoca lembranças de assistir com familiares, seja em DVD com dublagem ou em reprises, despertando um forte sentimento nostálgico."
+            },
+            {
+              "tema": "Mensagem inspiradora sobre talento e origem",
+              "mencoes_aproximadas": 4,
+              "n_reviews_analisadas": 17,
+              "exemplo_parafraseado": "O filme é elogiado por transmitir a ideia de que o talento pode surgir de lugares inesperados e que as origens não devem limitar os sonhos, com frases que tocam profundamente.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Qualidade da animação e visual",
+              "mencoes_aproximadas": 4,
+              "n_reviews_analisadas": 17,
+              "exemplo_parafraseado": "As reviews positivas enaltecem a beleza visual do filme, com destaque para a representação de Paris e da comida, mesmo em resoluções mais baixas, e a qualidade da animação da Pixar.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Roteiro e estrutura narrativa",
+              "mencoes_aproximadas": 3,
+              "n_reviews_analisadas": 17,
+              "exemplo_parafraseado": "Reviews apontam que o roteiro é envolvente, mas mencionam pequenas falhas na trama; outras elogiam a forma como a história aborda temas maduros e emocionantes.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "Algumas reviews apontam que o roteiro é envolvente, mas mencionam pequenas falhas na trama; outras elogiam a forma como a história aborda temas maduros e emocionantes."
+            },
+            {
+              "tema": "Atuação de voz e personagens",
+              "mencoes_aproximadas": 3,
+              "n_reviews_analisadas": 17,
+              "exemplo_parafraseado": "Comentários destacam a atuação de Patton Oswalt como voz principal e a química entre os personagens, além de elogios ao trabalho de Brad Bird na direção.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Trilha sonora e música",
+              "mencoes_aproximadas": 2,
+              "n_reviews_analisadas": 17,
+              "exemplo_parafraseado": "A música do filme é lembrada de forma positiva, contribuindo para a experiência geral e sendo mencionada como um ponto alto por espectadores.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "A música do filme é lembrada de forma positiva, contribuindo para a experiência geral e sendo mencionada como um ponto alto por alguns espectadores."
+            }
+          ],
+          "observacao_geral": "As reviews positivas destacam a nostalgia, a mensagem inspiradora sobre talento e origem, e a qualidade visual e musical do filme, com elogios à animação e à atuação de voz. Este grupo demonstra forte apego afetivo à obra, frequentemente associando-a a memórias de infância e a valores emocionais.",
+          "idioma_invalido": false,
+          "escopo_suspeito": false,
+          "share_real": 88
+        }
+      ],
+      "eixos": {
+        "taxonomia_id": "ebab2667de74",
+        "margem": {
+          "lei": "lift^2 * n >= 2085136/1000000",
+          "constante_quadrada": [
+            2085136,
+            1000000
+          ],
+          "n": 15,
+          "limiar_pp": 37.28
+        },
+        "margem_lift_pp": 37.28,
+        "linhas": [
+          {
+            "eixo": "ritmo",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 2,
+                "de_n": 15,
+                "freq_pct": 13.3,
+                "lift_pp": 5.6,
+                "acima_da_margem": false,
+                "tema": "Tédio e falta de engajamento",
+                "exemplo_parafraseado": "O filme é entediante, com poucos momentos engraçados, e não consegue prender a atenção mesmo para quem o reassiste.",
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 2,
+                "de_n": 26,
+                "freq_pct": 7.7,
+                "lift_pp": -5.6,
+                "acima_da_margem": false,
+                "tema": "Ritmo e interesse",
+                "exemplo_parafraseado": "O filme pode soar morno ou arrastado, com momentos de tédio, apesar de um trecho final mais envolvente.",
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 0,
+                "de_n": 17,
+                "freq_pct": 0.0,
+                "lift_pp": -13.3,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": null,
+              "medianas": null,
+              "positivas": null
+            }
+          },
+          {
+            "eixo": "atuacao",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 0,
+                "de_n": 15,
+                "freq_pct": 0.0,
+                "lift_pp": -11.8,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 3,
+                "de_n": 26,
+                "freq_pct": 11.5,
+                "lift_pp": -0.2,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 2,
+                "de_n": 17,
+                "freq_pct": 11.8,
+                "lift_pp": 0.2,
+                "acima_da_margem": false,
+                "tema": "Atuação de voz e personagens",
+                "exemplo_parafraseado": "Comentários destacam a atuação de Patton Oswalt como voz principal e a química entre os personagens, além de elogios ao trabalho de Brad Bird na direção.",
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": null,
+              "medianas": null,
+              "positivas": null
+            }
+          },
+          {
+            "eixo": "direcao_imagem",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 1,
+                "de_n": 15,
+                "freq_pct": 6.7,
+                "lift_pp": -11.0,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 3,
+                "de_n": 26,
+                "freq_pct": 11.5,
+                "lift_pp": -6.1,
+                "acima_da_margem": false,
+                "tema": "Qualidade da animação",
+                "exemplo_parafraseado": "A animação é tecnicamente impressionante para a época, mas não compensa as falhas narrativas.",
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 3,
+                "de_n": 17,
+                "freq_pct": 17.6,
+                "lift_pp": 6.1,
+                "acima_da_margem": false,
+                "tema": "Qualidade da animação e visual",
+                "exemplo_parafraseado": "As reviews positivas enaltecem a beleza visual do filme, com destaque para a representação de Paris e da comida, mesmo em resoluções mais baixas, e a qualidade da animação da Pixar.",
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": null,
+              "medianas": null,
+              "positivas": null
+            }
+          },
+          {
+            "eixo": "roteiro_estrutura",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 11,
+                "de_n": 15,
+                "freq_pct": 73.3,
+                "lift_pp": 4.1,
+                "acima_da_margem": false,
+                "tema": "Premissa bizarra e irreal",
+                "exemplo_parafraseado": "A premissa de um rato controlar um humano puxando seus cabelos é absurda e sem noção, e a falta de realismo compromete a experiência.",
+                "temas_no_mesmo_eixo": [
+                  "Personagens e narração irritantes"
+                ]
+              },
+              "medianas": {
+                "mencoes": 18,
+                "de_n": 26,
+                "freq_pct": 69.2,
+                "lift_pp": -4.1,
+                "acima_da_margem": false,
+                "tema": "Relação com ratos na cozinha",
+                "exemplo_parafraseado": "A premissa de um rato cozinhando gera desconforto, pois a ideia de roedores perto de alimentos é repulsiva e anti-higiênica.",
+                "temas_no_mesmo_eixo": [
+                  "Personagens e desenvolvimento",
+                  "Narrativa e roteiro"
+                ]
+              },
+              "positivas": {
+                "mencoes": 9,
+                "de_n": 17,
+                "freq_pct": 52.9,
+                "lift_pp": -20.4,
+                "acima_da_margem": false,
+                "tema": "Roteiro e estrutura narrativa",
+                "exemplo_parafraseado": "Reviews apontam que o roteiro é envolvente, mas mencionam pequenas falhas na trama; outras elogiam a forma como a história aborda temas maduros e emocionantes.",
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": "frequencia",
+              "medianas": "frequencia",
+              "positivas": "frequencia"
+            }
+          },
+          {
+            "eixo": "som_trilha",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 2,
+                "de_n": 15,
+                "freq_pct": 13.3,
+                "lift_pp": 7.5,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 1,
+                "de_n": 26,
+                "freq_pct": 3.8,
+                "lift_pp": -9.5,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 1,
+                "de_n": 17,
+                "freq_pct": 5.9,
+                "lift_pp": -7.5,
+                "acima_da_margem": false,
+                "tema": "Trilha sonora e música",
+                "exemplo_parafraseado": "A música do filme é lembrada de forma positiva, contribuindo para a experiência geral e sendo mencionada como um ponto alto por espectadores.",
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": null,
+              "medianas": null,
+              "positivas": null
+            }
+          },
+          {
+            "eixo": "tom_atmosfera",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 3,
+                "de_n": 15,
+                "freq_pct": 20.0,
+                "lift_pp": 8.2,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 3,
+                "de_n": 26,
+                "freq_pct": 11.5,
+                "lift_pp": -8.5,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 2,
+                "de_n": 17,
+                "freq_pct": 11.8,
+                "lift_pp": -8.2,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": null,
+              "medianas": null,
+              "positivas": null
+            }
+          },
+          {
+            "eixo": "impacto_emocional",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 7,
+                "de_n": 15,
+                "freq_pct": 46.7,
+                "lift_pp": -0.4,
+                "acima_da_margem": false,
+                "tema": "Repulsa por ratos na cozinha",
+                "exemplo_parafraseado": "O conceito de um rato cozinhando é nojento e irreal; a ideia de pelos caindo na comida ou de um rato saindo do esgoto para manipular alimentos causa repulsa e torna impossível suspender a descrença.",
+                "temas_no_mesmo_eixo": [
+                  "Experiência infantil traumática ou forçada"
+                ]
+              },
+              "medianas": {
+                "mencoes": 9,
+                "de_n": 26,
+                "freq_pct": 34.6,
+                "lift_pp": -12.4,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 8,
+                "de_n": 17,
+                "freq_pct": 47.1,
+                "lift_pp": 0.4,
+                "acima_da_margem": false,
+                "tema": "Nostalgia e memória afetiva",
+                "exemplo_parafraseado": "Reviews destacam que o filme marcou a infância e evoca lembranças de assistir com familiares, seja em DVD com dublagem ou em reprises, despertando um forte sentimento nostálgico.",
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": "frequencia",
+              "medianas": null,
+              "positivas": null
+            }
+          },
+          {
+            "eixo": "comparacoes",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 5,
+                "de_n": 15,
+                "freq_pct": 33.3,
+                "lift_pp": -31.4,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 13,
+                "de_n": 26,
+                "freq_pct": 50.0,
+                "lift_pp": -14.7,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 11,
+                "de_n": 17,
+                "freq_pct": 64.7,
+                "lift_pp": 14.7,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": null,
+              "medianas": "frequencia",
+              "positivas": "frequencia"
+            }
+          },
+          {
+            "eixo": "expectativa",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 6,
+                "de_n": 15,
+                "freq_pct": 40.0,
+                "lift_pp": -2.3,
+                "acima_da_margem": false,
+                "tema": "Superestimado e não é um clássico",
+                "exemplo_parafraseado": "O filme é superestimado e não merece o status de clássico da Pixar; a recepção positiva é incompreensível.",
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 11,
+                "de_n": 26,
+                "freq_pct": 42.3,
+                "lift_pp": 2.3,
+                "acima_da_margem": false,
+                "tema": "Hype e expectativa",
+                "exemplo_parafraseado": "A obra é vista como superestimada, e a experiência fica aquém das altas expectativas criadas em torno dela.",
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 6,
+                "de_n": 17,
+                "freq_pct": 35.3,
+                "lift_pp": -7.0,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": null,
+              "medianas": null,
+              "positivas": null
+            }
+          },
+          {
+            "eixo": "critica_social",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 0,
+                "de_n": 15,
+                "freq_pct": 0.0,
+                "lift_pp": -30.8,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 8,
+                "de_n": 26,
+                "freq_pct": 30.8,
+                "lift_pp": 1.4,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 5,
+                "de_n": 17,
+                "freq_pct": 29.4,
+                "lift_pp": -1.4,
+                "acima_da_margem": false,
+                "tema": "Mensagem inspiradora sobre talento e origem",
+                "exemplo_parafraseado": "O filme é elogiado por transmitir a ideia de que o talento pode surgir de lugares inesperados e que as origens não devem limitar os sonhos, com frases que tocam profundamente.",
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": null,
+              "medianas": null,
+              "positivas": null
+            }
+          }
+        ],
+        "contraste": "valorativo",
+        "rotulagem": {
+          "n_chamadas": 3,
+          "falharam": [],
+          "fora_da_taxonomia": {},
+          "houve_retentativa": []
+        },
+        "spec_version": "1.9.51",
+        "verificador": {
+          "aplicado": true,
+          "fonte": "execucoes/lotes/8-9-2026-12-06/ratatouille/classificacao/consenso_verificado.jsonl",
+          "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+        }
+      },
+      "condicoes": {
+        "vale_a_pena": [
+          {
+            "texto": "cresceu com o filme em casa e guarda lembranças afetivas de revê-lo",
+            "tema_origem": "POS-A",
+            "bucket_origem": "positivas",
+            "tema_texto": "Nostalgia e memória afetiva",
+            "rotulo_forca": "muitos"
+          },
+          {
+            "texto": "se toca com a ideia de que talento brota de origens improváveis",
+            "tema_origem": "POS-B",
+            "bucket_origem": "positivas",
+            "tema_texto": "Mensagem inspiradora sobre talento e origem",
+            "rotulo_forca": "alguns"
+          },
+          {
+            "texto": "aprecia animação visualmente bela com Paris e comida bem representadas",
+            "tema_origem": "POS-C",
+            "bucket_origem": "positivas",
+            "tema_texto": "Qualidade da animação e visual",
+            "rotulo_forca": "alguns"
+          },
+          {
+            "texto": "valoriza uma trilha sonora que marca a experiência do filme",
+            "tema_origem": "POS-F",
+            "bucket_origem": "positivas",
+            "tema_texto": "Trilha sonora e música",
+            "rotulo_forca": "alguns"
+          }
+        ],
+        "talvez_evite": [
+          {
+            "texto": "sente repulsa com a ideia de um rato manipulando alimentos",
+            "tema_origem": "NEG-A",
+            "bucket_origem": "negativas",
+            "tema_texto": "Repulsa por ratos na cozinha",
+            "rotulo_forca": "cerca de metade"
+          },
+          {
+            "texto": "não embarca em premissa absurda de um rato controlando um humano",
+            "tema_origem": "NEG-B",
+            "bucket_origem": "negativas",
+            "tema_texto": "Premissa bizarra e irreal",
+            "rotulo_forca": "muitos"
+          },
+          {
+            "texto": "se entedia com um filme que não prende a atenção",
+            "tema_origem": "NEG-C",
+            "bucket_origem": "negativas",
+            "tema_texto": "Tédio e falta de engajamento",
+            "rotulo_forca": "muitos"
+          },
+          {
+            "texto": "guarda memória traumática ou de obrigação chata da infância",
+            "tema_origem": "NEG-F",
+            "bucket_origem": "negativas",
+            "tema_texto": "Experiência infantil traumática ou forçada",
+            "rotulo_forca": "alguns"
+          }
+        ],
+        "ordem_colunas": [
+          "vale_a_pena",
+          "talvez_evite"
+        ],
+        "peso": {
+          "vale_a_pena": {
+            "peso_pct": 88,
+            "peso_texto": "~88% das notas",
+            "nota_de_amostra": "amostra pequena"
+          },
+          "talvez_evite": {
+            "peso_pct": 1,
+            "peso_texto": "~1% das notas",
+            "nota_de_amostra": "amostra pequena"
+          }
+        },
+        "peso_meio": null,
+        "origem": "llm",
+        "temas_pedidos": {
+          "vale_a_pena": [
+            "POS-A",
+            "POS-B",
+            "POS-C",
+            "POS-F"
+          ],
+          "talvez_evite": [
+            "NEG-A",
+            "NEG-B",
+            "NEG-C",
+            "NEG-D",
+            "NEG-F"
+          ]
+        },
+        "temas_saltados": {
+          "vale_a_pena": [],
+          "talvez_evite": []
+        },
+        "descartadas": [],
+        "sem_condicao_publicavel": [],
+        "par_desfeito": [],
+        "recusas_invalidas": [],
+        "retry": null,
+        "provider": "featherless",
+        "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "n_candidatos": 3,
+        "n_chamadas": 3,
+        "indice_escolhido": 0,
+        "candidatos": [
+          {
+            "indice": 0,
+            "n_condicoes": 9,
+            "n_flags": 0,
+            "flags": [],
+            "n_temas_cobertos": 9,
+            "n_temas_recusados": 0,
+            "n_temas_resolvidos": 9
+          },
+          {
+            "indice": 1,
+            "n_condicoes": 8,
+            "n_flags": 2,
+            "flags": [
+              "comprimento",
+              "quantidade_escrita"
+            ],
+            "n_temas_cobertos": 8,
+            "n_temas_recusados": 1,
+            "n_temas_resolvidos": 9
+          },
+          {
+            "indice": 2,
+            "n_condicoes": 9,
+            "n_flags": 3,
+            "flags": [
+              "comprimento",
+              "quantidade_escrita",
+              "tema_verbatim"
+            ],
+            "n_temas_cobertos": 9,
+            "n_temas_recusados": 0,
+            "n_temas_resolvidos": 9
+          }
+        ],
+        "uso": {
+          "prompt_tokens": 12813,
+          "completion_tokens": 1110,
+          "cache_hit_tokens": 11945,
+          "cache_miss_tokens": 868
+        },
+        "latencia_s": 5.3,
         "spec_version": "1.9.51",
         "variante": "experimento-briefing"
       }
@@ -208239,6 +215638,1856 @@ window.ESPECTRO_DATA = {
         "spec_version": "1.9.25"
       }
     },
+    "the-incredibles": {
+      "slug": "the-incredibles",
+      "data_coleta": "2026-12-03T12:36:13",
+      "spec_version": "1.9.51",
+      "total_reviews_observadas": 2647891,
+      "reviews_url": "https://letterboxd.com/film/the-incredibles/reviews/",
+      "ficha": {
+        "titulo": "Os Incríveis",
+        "sinopse_oficial": "Beto Pêra e sua mulher Helena estavam entre os maiores super-heróis do mundo, salvando inúmeras vidas e combatendo o mal diariamente. Quinze anos depois, eles foram forçados a adotar novas identidades e a mudar-se para o subúrbio, onde vivem como cidadãos comuns com seus três filhos, Violeta, Flecha e Zezé. Louco para voltar à ação, Beto tem a sua chance quando uma misteriosa ligação o intima a comparecer a uma ilha distante para receber uma missão ultra-secreta. Ele logo descobre que só uma família inteira de super-heróis será capaz de salvar o mundo e impedir sua total destruição.",
+        "sinopse_fallback_en": false,
+        "generos": [
+          "Ação",
+          "Aventura",
+          "Animação",
+          "Família"
+        ],
+        "duracao_min": 115,
+        "diretor": "Brad Bird",
+        "diretor_transliterado": false,
+        "ano": 2004,
+        "data_estreia": "2004-10-27",
+        "fonte": "tmdb",
+        "tmdb_id": 9806,
+        "tmdb_fetched_at": "2026-12-06T18:27:44+00:00",
+        "poster_path": "/z8k5EhZZTLsCRF8NWjSe6snWNZg.jpg",
+        "poster_largura": 1600,
+        "poster_altura": 2400,
+        "backdrop_paths": [
+          "/lxwzY9vNwjDgxWKt3zZ6zcU6rEJ.jpg",
+          "/se5Hxz7PArQZOG3Nx2bpfOhLhtV.jpg",
+          "/7bQNyDNvnBMAkRw5Hq9An0CUh0r.jpg",
+          "/AtXtk99bZQb4L3oxNjpC3u9HzQw.jpg",
+          "/s9mdsiIl9PpMd2JJwbJtGAHWBUQ.jpg",
+          "/h138DP62gGqPV7sxCnIPbTMh3a6.jpg",
+          "/1wgJIfxabXiRH7PJWk2UzoT53RG.jpg",
+          "/oj5aJQ29VB8SWljB5dhgeztDz3d.jpg",
+          "/qQRfIjYKLRiUMr6Lngrxq7rH1Zk.jpg",
+          "/9Y5sqtqB3byC67qh7xxVlU2ROem.jpg"
+        ],
+        "backdrop_path": "/lxwzY9vNwjDgxWKt3zZ6zcU6rEJ.jpg",
+        "backdrop_largura": 3840,
+        "backdrop_altura": 2160,
+        "poster_sem_texto_path": "/1LWx4KZ152fpxciioPaR2vRsisO.jpg",
+        "poster_sem_texto_largura": 2000,
+        "poster_sem_texto_altura": 3000,
+        "galeria_stills": [
+          {
+            "still_path": "/lxwzY9vNwjDgxWKt3zZ6zcU6rEJ.jpg",
+            "still_largura": 3840,
+            "still_altura": 2160
+          },
+          {
+            "still_path": "/se5Hxz7PArQZOG3Nx2bpfOhLhtV.jpg",
+            "still_largura": 3840,
+            "still_altura": 2160
+          },
+          {
+            "still_path": "/3BzsK5fa6QF9m4p7SSV6DaaRmxx.jpg",
+            "still_largura": 1920,
+            "still_altura": 1080
+          },
+          {
+            "still_path": "/qEqrnYQWxHFBss0ugQsLORAI6aL.jpg",
+            "still_largura": 1920,
+            "still_altura": 1080
+          },
+          {
+            "still_path": "/tDtryMfBdUQUj704IpPeij3LOG0.jpg",
+            "still_largura": 1920,
+            "still_altura": 1080
+          },
+          {
+            "still_path": "/4hTBgQ9eoZzB5ERcjKSyiUH075d.jpg",
+            "still_largura": 1780,
+            "still_altura": 1000
+          },
+          {
+            "still_path": "/9reWEg9GZ4jP6mIcKtd1nbYynUK.jpg",
+            "still_largura": 1780,
+            "still_altura": 1000
+          },
+          {
+            "still_path": "/asOaeKUYl47bwMckaZnKD63gudO.jpg",
+            "still_largura": 2838,
+            "still_altura": 1596
+          },
+          {
+            "still_path": "/facryRub86fqVt6je2W2XLotkcQ.jpg",
+            "still_largura": 2838,
+            "still_altura": 1596
+          },
+          {
+            "still_path": "/l5Ra1apT17XVMzpteguzcLpsdJg.jpg",
+            "still_largura": 2844,
+            "still_altura": 1600
+          },
+          {
+            "still_path": "/qHbXlw9BSFwr26Mxjif2PhlZfkS.jpg",
+            "still_largura": 1780,
+            "still_altura": 1000
+          },
+          {
+            "still_path": "/v3qX2lKSG0dtDM6oSW72r3g09B6.jpg",
+            "still_largura": 1780,
+            "still_altura": 1000
+          }
+        ],
+        "ano_fonte": null,
+        "identidade": {
+          "versao": 1,
+          "status": "validada",
+          "slug": "the-incredibles",
+          "titulo_letterboxd": "The Incredibles",
+          "ano_letterboxd": 2004,
+          "tmdb_id_letterboxd": 9806,
+          "tmdb_id_escolhido": 9806,
+          "fonte_id": "letterboxd",
+          "titulo_tmdb_campo": "original_title",
+          "titulo_tmdb_correspondente": "The Incredibles",
+          "ano_tmdb": 2004,
+          "ano_divergente": false
+        },
+        "paises": [
+          "US"
+        ],
+        "logo": null,
+        "titulo_difere_do_logo": false
+      },
+      "distribuicao": {
+        "n_notas_total": 2647891,
+        "por_nivel": {
+          "0.5": 2437,
+          "1.0": 9560,
+          "1.5": 7003,
+          "2.0": 54385,
+          "2.5": 55023,
+          "3.0": 345067,
+          "3.5": 329511,
+          "4.0": 857865,
+          "4.5": 324227,
+          "5.0": 662813
+        },
+        "por_bucket": {
+          "negativas": 3,
+          "medianas": 15,
+          "positivas": 82
+        },
+        "fonte": "letterboxd_histograma"
+      },
+      "coleta": {
+        "slug": "the-incredibles",
+        "coletado_em": "2026-12-03T12:36:13",
+        "versao_coletor": "importacao_manual",
+        "ordenacao_usada": "importacao_manual",
+        "histograma_bruto": {
+          "0.5": 2437,
+          "1.0": 9560,
+          "1.5": 7003,
+          "2.0": 54385,
+          "2.5": 55023,
+          "3.0": 345067,
+          "3.5": 329511,
+          "4.0": 857865,
+          "4.5": 324227,
+          "5.0": 662813
+        },
+        "total_notas": 2647891,
+        "contagem_bruta_por_nivel": {
+          "0.5": 36,
+          "1.0": 36,
+          "1.5": 36,
+          "2.0": 36,
+          "2.5": 108,
+          "3.0": 108,
+          "3.5": 36,
+          "4.0": 36,
+          "4.5": 36,
+          "5.0": 36
+        },
+        "ano_lancamento": 2004,
+        "ano_fonte": "importacao_manual",
+        "identidade_letterboxd": {
+          "slug": "the-incredibles",
+          "titulo": "The Incredibles",
+          "ano": 2004,
+          "tmdb_id_letterboxd": 9806,
+          "fonte": "importacao_manual"
+        },
+        "importacao_manual": {
+          "origem": "importacao_manual",
+          "importado_em": "2026-12-06T18:29:27+00:00",
+          "arquivos": {
+            "meta": {
+              "nome": "the-incredibles.json",
+              "sha256": "49662422f6c4aee60db18a47eac06d295c460f902320423a66353c84a4fa816f"
+            },
+            "reviews": {
+              "nome": "the-incredibles.jsonl",
+              "sha256": "685412b32b96bd6950d7fb27298223af5b2005899b84a2222ef599e2605a4c8b"
+            }
+          },
+          "n_linhas_arquivo": 504,
+          "n_linhas_descartadas": 0,
+          "linhas_descartadas": [],
+          "n_duplicadas_no_arquivo": 0,
+          "n_ja_existentes_por_id": 0,
+          "n_ja_existentes_por_url": 0,
+          "n_novas": 504,
+          "review_id": "derivado da url (o exportador trouxe outro id)",
+          "review_ids_exportados": {
+            "/amaaladaptive/film/the-incredibles/": 1613565781,
+            "/c5dence/film/the-incredibles/": 1609756727,
+            "/mrskeery/film/the-incredibles/": 1600887420,
+            "/noah44000022/film/the-incredibles/": 1587063276,
+            "/ramyapriya_14/film/the-incredibles/": 1580887240,
+            "/raamr/film/the-incredibles/": 1542001270,
+            "/juanpabbll/film/the-incredibles/": 1511072273,
+            "/b4hn_in_ikea/film/the-incredibles/": 1509962694,
+            "/akarihope/film/the-incredibles/": 1508492994,
+            "/samconlon111/film/the-incredibles/": 1466561979,
+            "/vicsll/film/the-incredibles/": 1462256111,
+            "/candiedsheep/film/the-incredibles/1/": 1453487112,
+            "/candiedsheep/film/the-incredibles/": 1453486816,
+            "/daphnekento/film/the-incredibles/": 1414441488,
+            "/spaghettiosrule/film/the-incredibles/": 1412917988,
+            "/gianbartorillo/film/the-incredibles/": 1405734426,
+            "/sitomagus/film/the-incredibles/": 1390999089,
+            "/lobocinz/film/the-incredibles/": 1368842501,
+            "/liliagrce/film/the-incredibles/": 1367523365,
+            "/lainless/film/the-incredibles/": 1359699587,
+            "/fiatopete/film/the-incredibles/": 1342752847,
+            "/widowofaghost/film/the-incredibles/": 1340590945,
+            "/yuvalzak/film/the-incredibles/": 1331246142,
+            "/udjvfkc/film/the-incredibles/": 1330519151,
+            "/aaliyahj3/film/the-incredibles/": 1322232350,
+            "/coolcatfunhouse/film/the-incredibles/1/": 1297196402,
+            "/isagoat123/film/the-incredibles/": 1297153276,
+            "/gabriel0film/film/the-incredibles/": 1288536840,
+            "/alespar/film/the-incredibles/": 1279032915,
+            "/saninica/film/the-incredibles/": 1268645589,
+            "/deleetius/film/the-incredibles/": 1262713246,
+            "/dylanbriscoe/film/the-incredibles/": 1262365320,
+            "/pepalfano/film/the-incredibles/": 1251627444,
+            "/martajvilaro/film/the-incredibles/": 1246000271,
+            "/jtcherkezian/film/the-incredibles/": 1235490586,
+            "/nessrinezahra/film/the-incredibles/": 1230716095,
+            "/kelisnavidad/film/the-incredibles/": 1593333805,
+            "/_monika_/film/the-incredibles/": 1586657159,
+            "/s_hark/film/the-incredibles/": 1582822086,
+            "/bydawayitselvis/film/the-incredibles/": 1576157398,
+            "/adriqrl/film/the-incredibles/": 1575765966,
+            "/gowderba/film/the-incredibles/4/": 1560452506,
+            "/rogah/film/the-incredibles/": 1560121381,
+            "/1lf/film/the-incredibles/": 1546141846,
+            "/anderershauplaz/film/the-incredibles/": 1545969936,
+            "/mariiahworst/film/the-incredibles/": 1543302206,
+            "/uli03/film/the-incredibles/": 1540894902,
+            "/markharris1989/film/the-incredibles/": 1531326267,
+            "/jgpimentel77/film/the-incredibles/": 1527134170,
+            "/petazeta00/film/the-incredibles/": 1495864907,
+            "/annebcorrea/film/the-incredibles/": 1490140517,
+            "/purpleyula/film/the-incredibles/": 1483063025,
+            "/hartyg/film/the-incredibles/": 1481298586,
+            "/anastasiakllapi/film/the-incredibles/": 1480251744,
+            "/lis9t/film/the-incredibles/": 1471595401,
+            "/baebecat/film/the-incredibles/": 1471423512,
+            "/113fix/film/the-incredibles/": 1463541950,
+            "/schmidt____/film/the-incredibles/": 1454528409,
+            "/s0uvlak1sn/film/the-incredibles/": 1453173123,
+            "/hibbbich/film/the-incredibles/": 1440249166,
+            "/andreea_5/film/the-incredibles/": 1433262813,
+            "/katycl/film/the-incredibles/": 1422653377,
+            "/sarunha_tsd/film/the-incredibles/": 1418703201,
+            "/9ycui/film/the-incredibles/": 1411981402,
+            "/ireneceip/film/the-incredibles/": 1410982737,
+            "/minatable_/film/the-incredibles/": 1410500692,
+            "/gooberticious/film/the-incredibles/": 1410203929,
+            "/emik_111/film/the-incredibles/": 1409107798,
+            "/sophia_issocool/film/the-incredibles/": 1408371263,
+            "/jjanteros/film/the-incredibles/": 1387461617,
+            "/oatmealpackets/film/the-incredibles/1/": 1379147155,
+            "/theater4therapy/film/the-incredibles/": 1374906134,
+            "/wpaesds/film/the-incredibles/": 1609933818,
+            "/kadip/film/the-incredibles/": 1253757057,
+            "/t0xic_jupit3r/film/the-incredibles/": 1602406548,
+            "/whyistils/film/the-incredibles/": 1600550773,
+            "/igor_mitii/film/the-incredibles/": 1571968750,
+            "/hopes_dreams/film/the-incredibles/1/": 1567394762,
+            "/cian624/film/the-incredibles/": 1550537192,
+            "/loaevzf/film/the-incredibles/": 1544306854,
+            "/sjbradley/film/the-incredibles/": 1523064835,
+            "/wyhisa/film/the-incredibles/": 1522530380,
+            "/endermax5597/film/the-incredibles/": 1513789388,
+            "/larperhatlas/film/the-incredibles/": 1500725195,
+            "/taskeen02/film/the-incredibles/": 1490966302,
+            "/starrbvtterfly/film/the-incredibles/": 1482424040,
+            "/orphismx/film/the-incredibles/": 1476425205,
+            "/cantuwantu/film/the-incredibles/": 1475517567,
+            "/eli32/film/the-incredibles/": 1466219713,
+            "/xel_zuda/film/the-incredibles/": 1459788114,
+            "/arthurlini/film/the-incredibles/": 1456416999,
+            "/aurorarayment/film/the-incredibles/": 1454227430,
+            "/cinemagoth/film/the-incredibles/": 1452620855,
+            "/anabiat/film/the-incredibles/": 1449054853,
+            "/its_sarando/film/the-incredibles/": 1446274323,
+            "/0hlp/film/the-incredibles/": 1441367602,
+            "/beetoven120/film/the-incredibles/": 1428350872,
+            "/gijs1234/film/the-incredibles/": 1421713058,
+            "/shahad202/film/the-incredibles/": 1419386336,
+            "/lolo119011/film/the-incredibles/": 1398840766,
+            "/dookiepookie90/film/the-incredibles/": 1393065537,
+            "/kwynwit/film/the-incredibles/": 1391932250,
+            "/bumblebria/film/the-incredibles/": 1390607824,
+            "/martynuvka/film/the-incredibles/": 1383292552,
+            "/vamp_maduxz/film/the-incredibles/": 1377003460,
+            "/ren_shu/film/the-incredibles/": 1374681446,
+            "/becca00/film/the-incredibles/1/": 1369105086,
+            "/ipann08/film/the-incredibles/": 1358630358,
+            "/77arty/film/the-incredibles/": 1613057804,
+            "/isesey/film/the-incredibles/": 1612182241,
+            "/scorp267/film/the-incredibles/": 1611999469,
+            "/jeremgs/film/the-incredibles/": 1608064000,
+            "/neener2trappy/film/the-incredibles/": 1607771202,
+            "/alfreddoog/film/the-incredibles/": 1607250199,
+            "/souffcine/film/the-incredibles/": 1606394578,
+            "/sillybella/film/the-incredibles/": 1605391469,
+            "/maggiepaoli/film/the-incredibles/": 1604795222,
+            "/hadri3/film/the-incredibles/": 1604682887,
+            "/pawikann/film/the-incredibles/": 1602528989,
+            "/samboy6/film/the-incredibles/": 1598634141,
+            "/cleohumbertt/film/the-incredibles/": 1594770537,
+            "/rod_r1c/film/the-incredibles/": 1592800239,
+            "/raneem99/film/the-incredibles/": 1589978267,
+            "/soulfoodtruck/film/the-incredibles/": 1589013164,
+            "/sincerelydotti/film/the-incredibles/": 1587488741,
+            "/jwaesax/film/the-incredibles/": 1585277694,
+            "/mahhcine/film/the-incredibles/": 1584783503,
+            "/mxrshmovies/film/the-incredibles/": 1581568701,
+            "/yeyy/film/the-incredibles/": 1581468447,
+            "/damla13/film/the-incredibles/": 1581064111,
+            "/ornel_mte/film/the-incredibles/": 1580974573,
+            "/evilgrrandpa/film/the-incredibles/": 1579993543,
+            "/zooozooozoooz/film/the-incredibles/": 1579910059,
+            "/ophlikescookies/film/the-incredibles/": 1577561458,
+            "/luciemiltooooww/film/the-incredibles/": 1576582525,
+            "/joseph_jensen/film/the-incredibles/": 1575437358,
+            "/majujuss/film/the-incredibles/": 1575425366,
+            "/fruitqrl/film/the-incredibles/": 1574185885,
+            "/moaml111/film/the-incredibles/": 1573995905,
+            "/zxfernandes/film/the-incredibles/": 1573862799,
+            "/nier_123/film/the-incredibles/": 1572553342,
+            "/joseph1273/film/the-incredibles/": 1571107767,
+            "/srhmurphy/film/the-incredibles/": 1569335490,
+            "/nickson13/film/the-incredibles/": 1568957846,
+            "/nakali/film/the-incredibles/": 1567748936,
+            "/siviman/film/the-incredibles/": 1567657708,
+            "/half2moooon/film/the-incredibles/": 1566433276,
+            "/nazynn/film/the-incredibles/": 1562089020,
+            "/catboylover21/film/the-incredibles/": 1560288905,
+            "/dripopm/film/the-incredibles/": 1559997933,
+            "/stormsignals/film/the-incredibles/": 1553852848,
+            "/ajs_bestie/film/the-incredibles/": 1550115661,
+            "/jake_f1lms/film/the-incredibles/": 1547729480,
+            "/ulhothot/film/the-incredibles/": 1547526469,
+            "/charquavius/film/the-incredibles/": 1546057430,
+            "/p_ale_bluedot/film/the-incredibles/": 1542904621,
+            "/ernestine04/film/the-incredibles/": 1541891684,
+            "/driveraargudo/film/the-incredibles/": 1540931505,
+            "/kishothscrimnal/film/the-incredibles/": 1538146790,
+            "/chainsaw_cream/film/the-incredibles/": 1535625586,
+            "/timmytoothbrush/film/the-incredibles/": 1535155207,
+            "/almostcompetent/film/the-incredibles/": 1534085103,
+            "/glarita/film/the-incredibles/": 1533622630,
+            "/olivevia02/film/the-incredibles/": 1532794837,
+            "/euhgege/film/the-incredibles/": 1532791953,
+            "/gigifields/film/the-incredibles/": 1532494486,
+            "/incurious_oranj/film/the-incredibles/": 1531922908,
+            "/vik_g/film/the-incredibles/": 1530659490,
+            "/catatonicnali/film/the-incredibles/": 1530199623,
+            "/we11we/film/the-incredibles/": 1530075949,
+            "/neelannn/film/the-incredibles/": 1529767272,
+            "/guirtler/film/the-incredibles/": 1529720286,
+            "/b_eelyna/film/the-incredibles/": 1529333516,
+            "/andresmanuelmm/film/the-incredibles/": 1528259472,
+            "/tangly/film/the-incredibles/1/": 1527198201,
+            "/efswia/film/the-incredibles/": 1526323604,
+            "/actozolt/film/the-incredibles/": 1523827981,
+            "/pastaboy2/film/the-incredibles/": 1521866748,
+            "/alanisjoelysr/film/the-incredibles/": 1520688952,
+            "/ehmercevinocap/film/the-incredibles/": 1518667383,
+            "/linaaaa7/film/the-incredibles/": 1518261114,
+            "/yurizveibil/film/the-incredibles/": 1517037194,
+            "/pindeee/film/the-incredibles/": 1516419001,
+            "/chlocantfocus/film/the-incredibles/": 1513832579,
+            "/mobbdeepjunkie/film/the-incredibles/": 1513639128,
+            "/nardiyara/film/the-incredibles/": 1512382873,
+            "/lavendrioss/film/the-incredibles/": 1510537466,
+            "/raquell_mv/film/the-incredibles/": 1510363596,
+            "/pissbabytakes/film/the-incredibles/": 1510038418,
+            "/tibysmoth/film/the-incredibles/": 1509094749,
+            "/leclercless/film/the-incredibles/": 1508948830,
+            "/jolai/film/the-incredibles/": 1507100506,
+            "/luizdm/film/the-incredibles/": 1504193330,
+            "/earay_aa/film/the-incredibles/": 1503866358,
+            "/selimw/film/the-incredibles/": 1500274487,
+            "/grayman714/film/the-incredibles/": 1499317566,
+            "/sonumenia/film/the-incredibles/": 1498111748,
+            "/arxik/film/the-incredibles/": 1497837466,
+            "/astrochef1604/film/the-incredibles/": 1497068574,
+            "/fordy1k/film/the-incredibles/": 1496168051,
+            "/rabha_hr/film/the-incredibles/": 1495984651,
+            "/godzilla2021/film/the-incredibles/": 1495157015,
+            "/mariaz_/film/the-incredibles/": 1493599571,
+            "/imanoob123/film/the-incredibles/": 1492232313,
+            "/aaaaaaaaaahahha/film/the-incredibles/": 1489579492,
+            "/sacha_srb/film/the-incredibles/": 1485701061,
+            "/fwknbr3356/film/the-incredibles/": 1483305581,
+            "/juliaa088/film/the-incredibles/": 1483235117,
+            "/pauloota/film/the-incredibles/": 1483193054,
+            "/gabby457/film/the-incredibles/": 1482108943,
+            "/kikibunny15/film/the-incredibles/": 1481478827,
+            "/limjim/film/the-incredibles/": 1480296513,
+            "/cyprienrp/film/the-incredibles/": 1480074173,
+            "/mimimi22/film/the-incredibles/": 1477983073,
+            "/panda2005/film/the-incredibles/": 1477133131,
+            "/akbarabara/film/the-incredibles/": 1476493525,
+            "/mathhlg/film/the-incredibles/": 1613086496,
+            "/lougth/film/the-incredibles/": 1611209417,
+            "/wayway1/film/the-incredibles/": 1610720887,
+            "/bhaskar_teja/film/the-incredibles/": 1609510489,
+            "/jasonderchef/film/the-incredibles/": 1607019937,
+            "/honeymyshelly/film/the-incredibles/": 1515792737,
+            "/gabbrusco/film/the-incredibles/": 1605051404,
+            "/evacanavan/film/the-incredibles/": 1604172642,
+            "/philemon_clx/film/the-incredibles/": 1601610549,
+            "/kairadner/film/the-incredibles/": 1598600210,
+            "/kyounika/film/the-incredibles/": 1597737170,
+            "/hatefully/film/the-incredibles/1/": 1593789347,
+            "/alicebtn/film/the-incredibles/": 1593452293,
+            "/sxapwee/film/the-incredibles/": 1589399428,
+            "/chainsmokerz/film/the-incredibles/": 1589390177,
+            "/arktaeris/film/the-incredibles/": 1588963592,
+            "/moon_11/film/the-incredibles/": 1588488496,
+            "/radep/film/the-incredibles/": 1584897432,
+            "/uxcine/film/the-incredibles/": 1583374969,
+            "/alimece/film/the-incredibles/": 1582658092,
+            "/rooommmaaaneee/film/the-incredibles/": 1582508095,
+            "/tskurisky/film/the-incredibles/": 1580386743,
+            "/matteustheone/film/the-incredibles/": 1579750874,
+            "/jossqz/film/the-incredibles/": 1577684833,
+            "/esterpihl1234/film/the-incredibles/": 1576291818,
+            "/lamporsmthn/film/the-incredibles/": 1575647335,
+            "/kennedygx/film/the-incredibles/": 1575176141,
+            "/saffron444/film/the-incredibles/": 1574620643,
+            "/louannesmovies/film/the-incredibles/": 1564378133,
+            "/keremimm/film/the-incredibles/": 1559992483,
+            "/camelianyd/film/the-incredibles/": 1559418235,
+            "/heathclit67/film/the-incredibles/": 1559374936,
+            "/loukatus/film/the-incredibles/": 1554986459,
+            "/itsempash/film/the-incredibles/": 1553249207,
+            "/sofizzz__/film/the-incredibles/": 1551507201,
+            "/tatxmi/film/the-incredibles/": 1551275676,
+            "/harryainslie/film/the-incredibles/": 1613719067,
+            "/nldnoemie/film/the-incredibles/1/": 1613712031,
+            "/mitsuki47/film/the-incredibles/": 1613684410,
+            "/missginger222/film/the-incredibles/": 1613315424,
+            "/midnightmari/film/the-incredibles/": 1613284563,
+            "/imwonderwoman/film/the-incredibles/": 1613043017,
+            "/ohmrpickle121/film/the-incredibles/": 1612752978,
+            "/ethant1yson/film/the-incredibles/": 1612695574,
+            "/umarhafis/film/the-incredibles/": 1612246280,
+            "/johnny_dryz/film/the-incredibles/": 1611958840,
+            "/dan1_f1lth09/film/the-incredibles/": 1611907818,
+            "/el1zachr1st1neb/film/the-incredibles/": 1611826235,
+            "/yumcookz/film/the-incredibles/": 1611438636,
+            "/mellybelly6769/film/the-incredibles/": 1611381841,
+            "/reeceeds/film/the-incredibles/1/": 1611305502,
+            "/bagellikesfilms/film/the-incredibles/": 1611174479,
+            "/taediumii/film/the-incredibles/": 1602330436,
+            "/kay_onah/film/the-incredibles/": 1610919929,
+            "/sam_w7/film/the-incredibles/": 1610644525,
+            "/15_lucas_15/film/the-incredibles/": 1610287991,
+            "/maialerosier/film/the-incredibles/": 1610100409,
+            "/naju_13/film/the-incredibles/": 1610022089,
+            "/jk0055/film/the-incredibles/": 1466037646,
+            "/brooketheduckie/film/the-incredibles/": 1609352293,
+            "/nairiadjemian/film/the-incredibles/": 1609250113,
+            "/kingkhan777/film/the-incredibles/": 1609235991,
+            "/oldman9657/film/the-incredibles/": 1609161888,
+            "/annaheartsu/film/the-incredibles/": 1554529351,
+            "/parker_010/film/the-incredibles/": 1608559847,
+            "/brenodosfilme/film/the-incredibles/": 1608434012,
+            "/ellistupid/film/the-incredibles/": 1608225027,
+            "/_loganroy02_/film/the-incredibles/": 1608169176,
+            "/spacemutt/film/the-incredibles/": 1607915486,
+            "/consistence/film/the-incredibles/": 1607811212,
+            "/rococokt/film/the-incredibles/": 1607652214,
+            "/caio2244/film/the-incredibles/": 1607275960,
+            "/memooo2811/film/the-incredibles/": 1613583262,
+            "/fishinotters/film/the-incredibles/": 1613489130,
+            "/4dhistya/film/the-incredibles/": 1613421759,
+            "/chanquijote/film/the-incredibles/": 1613409046,
+            "/aleenar_xx/film/the-incredibles/": 1613150740,
+            "/jiffylovesfilms/film/the-incredibles/": 1613101086,
+            "/loopylulu/film/the-incredibles/": 1612972989,
+            "/snorahborah/film/the-incredibles/": 1612491758,
+            "/estertwo/film/the-incredibles/": 1612440508,
+            "/g1lantern/film/the-incredibles/": 1611980831,
+            "/yuriswt/film/the-incredibles/": 1611957238,
+            "/mmaaannnuuu/film/the-incredibles/": 1611579386,
+            "/babylon_fan_acc/film/the-incredibles/": 1609870448,
+            "/bsoulue/film/the-incredibles/": 1610777734,
+            "/rtengra/film/the-incredibles/": 1610527812,
+            "/sliachticas/film/the-incredibles/": 1609821638,
+            "/goodph770/film/the-incredibles/": 1609034624,
+            "/annahuttxn/film/the-incredibles/": 1608987018,
+            "/bepmagalhaes/film/the-incredibles/1/": 1608811541,
+            "/alixxxd/film/the-incredibles/": 1608392304,
+            "/shoelessjoe/film/the-incredibles/": 1608205353,
+            "/lilbeezus34987/film/the-incredibles/": 1607851449,
+            "/worryworttt/film/the-incredibles/": 1607548968,
+            "/ndawwg/film/the-incredibles/": 1607493629,
+            "/mel_trg/film/the-incredibles/": 1606713406,
+            "/mkareem/film/the-incredibles/": 1606224426,
+            "/chloesita/film/the-incredibles/": 1606006260,
+            "/qttips/film/the-incredibles/": 1605920669,
+            "/crochan/film/the-incredibles/": 1605480005,
+            "/gybellezz/film/the-incredibles/": 1605433624,
+            "/enes_mehmetoglu/film/the-incredibles/": 1605087525,
+            "/rapmanee/film/the-incredibles/": 1604813660,
+            "/elsamo/film/the-incredibles/": 1604683079,
+            "/fahdaalassmi/film/the-incredibles/": 1604656453,
+            "/ryukvian/film/the-incredibles/": 1604651738,
+            "/crystaldelmoral/film/the-incredibles/": 1604568713,
+            "/raysay18/film/the-incredibles/": 1603922520,
+            "/cywgabriela/film/the-incredibles/": 1603878355,
+            "/merter23/film/the-incredibles/": 1603867924,
+            "/darealomega/film/the-incredibles/": 1603558966,
+            "/joe_miller/film/the-incredibles/": 1603087008,
+            "/cl0verwatches/film/the-incredibles/": 1603048889,
+            "/sossolcp/film/the-incredibles/": 1602940231,
+            "/todaymay/film/the-incredibles/": 1602613632,
+            "/bubbamaster/film/the-incredibles/": 1602382737,
+            "/moviewatcherail/film/the-incredibles/": 1601126064,
+            "/thejoaoarthur/film/the-incredibles/": 1600300257,
+            "/leehstk/film/the-incredibles/": 1600175389,
+            "/matz_wil_friet/film/the-incredibles/": 1600103079,
+            "/ascott0505/film/the-incredibles/": 1600059329,
+            "/sofialagvik/film/the-incredibles/": 1599618492,
+            "/palmer_c22/film/the-incredibles/": 1599549178,
+            "/martaaeffe/film/the-incredibles/": 1599410068,
+            "/neoooooos/film/the-incredibles/": 1599142209,
+            "/torcofv/film/the-incredibles/": 1599118276,
+            "/mckibby/film/the-incredibles/": 1599020018,
+            "/zdrive/film/the-incredibles/": 1598916620,
+            "/kalista29/film/the-incredibles/": 1598604629,
+            "/bellawarnerr/film/the-incredibles/": 1598589190,
+            "/vanilafanwed/film/the-incredibles/": 1598181941,
+            "/gabyyvei_/film/the-incredibles/": 1598042620,
+            "/zeit_valentina/film/the-incredibles/1/": 1597924231,
+            "/liliesunicorn/film/the-incredibles/": 1597607687,
+            "/caitlynleung/film/the-incredibles/": 1597297099,
+            "/bonnieblue02/film/the-incredibles/": 1597295098,
+            "/ithaques/film/the-incredibles/": 1596882934,
+            "/sophie_sage/film/the-incredibles/": 1596847804,
+            "/angiedltr/film/the-incredibles/": 1596756708,
+            "/jmbreche/film/the-incredibles/": 1595863757,
+            "/lllelolla/film/the-incredibles/": 1595505570,
+            "/badfellas_/film/the-incredibles/": 1595405272,
+            "/melissaaa_74000/film/the-incredibles/": 1595225262,
+            "/noajordens/film/the-incredibles/": 1595216806,
+            "/crushdtinboxes/film/the-incredibles/1/": 1594863369,
+            "/maatildakl/film/the-incredibles/": 1594745081,
+            "/emilylsst/film/the-incredibles/": 1594667602,
+            "/marlene_alm/film/the-incredibles/": 1593890862,
+            "/zebkelly/film/the-incredibles/": 1593258375,
+            "/lalalalaladj/film/the-incredibles/": 1593166325,
+            "/matmaya18/film/the-incredibles/": 1592601548,
+            "/killokitom/film/the-incredibles/": 1592177343,
+            "/luvsmaggie/film/the-incredibles/": 1592164290,
+            "/awwab_aq/film/the-incredibles/": 1591596159,
+            "/just_lusha/film/the-incredibles/": 1591276289,
+            "/caorloen/film/the-incredibles/": 1590608455,
+            "/lalie_jud/film/the-incredibles/": 1590201799,
+            "/grod08/film/the-incredibles/": 1589814297,
+            "/unconsistent/film/the-incredibles/": 1589584036,
+            "/laurenlauu/film/the-incredibles/": 1589089364,
+            "/gaioso/film/the-incredibles/": 1588980918,
+            "/ptindall17/film/the-incredibles/": 1588911781,
+            "/dilwosnqpm/film/the-incredibles/": 1588909818,
+            "/filmedwithgrace/film/the-incredibles/": 1241520092,
+            "/kochamplacki66/film/the-incredibles/": 1587822718,
+            "/hfarnham2001/film/the-incredibles/": 1587315111,
+            "/hgferbs/film/the-incredibles/": 1587306403,
+            "/elgimli/film/the-incredibles/": 1587067809,
+            "/vinnylach/film/the-incredibles/": 1586937068,
+            "/sammm_dob05/film/the-incredibles/": 1586719799,
+            "/victor1004/film/the-incredibles/": 1586510185,
+            "/jenna_3lli3_/film/the-incredibles/": 1586312223,
+            "/rfkzc/film/the-incredibles/": 1586231850,
+            "/1nine136/film/the-incredibles/": 1586200639,
+            "/toriwic/film/the-incredibles/": 1585884212,
+            "/au_cbs/film/the-incredibles/": 1585222256,
+            "/superdad124/film/the-incredibles/": 1585004871,
+            "/violemirapelis/film/the-incredibles/": 1584696191,
+            "/saebomsi/film/the-incredibles/": 1584616737,
+            "/brady_immel/film/the-incredibles/1/": 1613479342,
+            "/abhorrenth/film/the-incredibles/": 1613445094,
+            "/jacobstown/film/the-incredibles/": 1613400104,
+            "/gocelot/film/the-incredibles/": 1613372196,
+            "/amazingraccoon/film/the-incredibles/": 1613342665,
+            "/domxoxo/film/the-incredibles/": 1613233893,
+            "/leezyyy/film/the-incredibles/": 1613172492,
+            "/diogo_parente/film/the-incredibles/6/": 1613068401,
+            "/yanisplr/film/the-incredibles/": 1612960330,
+            "/whatinthewoods/film/the-incredibles/3/": 1612841987,
+            "/lrledin/film/the-incredibles/": 1612840961,
+            "/adam_owens/film/the-incredibles/": 1602485531,
+            "/sina222/film/the-incredibles/3/": 1612598353,
+            "/a1egz/film/the-incredibles/": 1612305699,
+            "/daily101/film/the-incredibles/": 1612262089,
+            "/sceaf21/film/the-incredibles/": 1612092778,
+            "/paparyreels/film/the-incredibles/": 1612046002,
+            "/zfons/film/the-incredibles/": 1611900462,
+            "/egabeva/film/the-incredibles/": 1611895519,
+            "/bloopzero/film/the-incredibles/": 1611818890,
+            "/chicolip47/film/the-incredibles/": 1611775396,
+            "/elya_xx/film/the-incredibles/": 1611754074,
+            "/tailorstx/film/the-incredibles/": 1611572556,
+            "/minimidget/film/the-incredibles/1/": 1611520025,
+            "/alleesii/film/the-incredibles/": 1611471553,
+            "/whoistyger/film/the-incredibles/6/": 1611444930,
+            "/j0t0ny/film/the-incredibles/": 1611418880,
+            "/brocko06/film/the-incredibles/1/": 1611418484,
+            "/brocko06/film/the-incredibles/": 1611417636,
+            "/ellierashid/film/the-incredibles/": 1611318552,
+            "/bsaksham/film/the-incredibles/": 1611285180,
+            "/brnd7/film/the-incredibles/": 1607609689,
+            "/sadpotaters/film/the-incredibles/": 1611263433,
+            "/tvmekk/film/the-incredibles/": 1611185788,
+            "/robbieakx/film/the-incredibles/1/": 1611102100,
+            "/wallynotwest/film/the-incredibles/": 1610846830,
+            "/naveen25/film/the-incredibles/": 1613698188,
+            "/theryancut/film/the-incredibles/": 1613557092,
+            "/thxtjinxmain/film/the-incredibles/": 1613544137,
+            "/tavoalceda/film/the-incredibles/": 1613475331,
+            "/im_mrbrightside/film/the-incredibles/": 1613352046,
+            "/bubbleguumfairy/film/the-incredibles/": 1613279313,
+            "/rjohnstonthree/film/the-incredibles/": 1613269532,
+            "/bazaga/film/the-incredibles/": 1613208272,
+            "/anilson1969/film/the-incredibles/": 1612944722,
+            "/banana_bean24/film/the-incredibles/": 1612842486,
+            "/drewlipp/film/the-incredibles/1/": 1612109246,
+            "/ozzif12/film/the-incredibles/": 1612747445,
+            "/beritr/film/the-incredibles/": 1612604365,
+            "/tennley5211/film/the-incredibles/": 1612521605,
+            "/lukerizzo2001/film/the-incredibles/": 1612520211,
+            "/cimitin/film/the-incredibles/": 1612502827,
+            "/mo_mclovin/film/the-incredibles/": 1612402578,
+            "/squaiie/film/the-incredibles/": 1612304822,
+            "/rcksnz/film/the-incredibles/": 1612264240,
+            "/j11hearn/film/the-incredibles/": 1612187807,
+            "/fgkp3/film/the-incredibles/": 1612170584,
+            "/sarah_peralt/film/the-incredibles/": 1612153169,
+            "/jvprevi/film/the-incredibles/": 1612027909,
+            "/fersantosz/film/the-incredibles/": 1612022368,
+            "/joshfitzgerald/film/the-incredibles/": 1611980689,
+            "/alexpoet/film/the-incredibles/": 1611838924,
+            "/aharris33/film/the-incredibles/": 1611780497,
+            "/lucilla0812/film/the-incredibles/": 1611756679,
+            "/_emten_/film/the-incredibles/": 1611523098,
+            "/wallen31/film/the-incredibles/": 1611485170,
+            "/mrboombastic1/film/the-incredibles/": 1611480509,
+            "/dustblue_m/film/the-incredibles/": 1611477256,
+            "/brandonriv/film/the-incredibles/": 1611373118,
+            "/yoyoismo/film/the-incredibles/": 1611363277,
+            "/aevnee/film/the-incredibles/": 1611342029,
+            "/soniabrito/film/the-incredibles/": 1611257468,
+            "/mariaclara6_/film/the-incredibles/": 1613680392,
+            "/avaf333/film/the-incredibles/3/": 1613635946,
+            "/chrysta1/film/the-incredibles/": 1613615796,
+            "/smh_hayden/film/the-incredibles/6/": 1613587597,
+            "/sliferslacker/film/the-incredibles/": 1613555425,
+            "/jaydenmathewss/film/the-incredibles/": 1613546743,
+            "/_neo101/film/the-incredibles/": 1613497918,
+            "/soapyysophiee/film/the-incredibles/": 1613486076,
+            "/cabrerini/film/the-incredibles/": 1613461087,
+            "/acjuat/film/the-incredibles/": 1613456332,
+            "/ayydencantsleep/film/the-incredibles/": 1613450993,
+            "/theyhatetamalu/film/the-incredibles/": 1613446478,
+            "/artmaricic/film/the-incredibles/": 1613441078,
+            "/intothelaiverse/film/the-incredibles/": 1613409265,
+            "/st_rlights/film/the-incredibles/": 1613400912,
+            "/piscesangel98/film/the-incredibles/": 1613398030,
+            "/gamerphobe/film/the-incredibles/": 1613399703,
+            "/bultime/film/the-incredibles/": 1613341267,
+            "/synxlw/film/the-incredibles/": 1613326095,
+            "/tommywillits/film/the-incredibles/": 1613314605,
+            "/hwtheo/film/the-incredibles/": 1613300385,
+            "/thisisnotalmi/film/the-incredibles/": 1613266226,
+            "/nicksager__/film/the-incredibles/": 1613246204,
+            "/joaosagau/film/the-incredibles/": 1613211417,
+            "/joaolago99/film/the-incredibles/": 1613200439,
+            "/chulea/film/the-incredibles/1/": 1613189695,
+            "/ljay2oo2/film/the-incredibles/1/": 1613180601,
+            "/oskarirekola/film/the-incredibles/": 1613167059,
+            "/joelskiii/film/the-incredibles/": 1613162737,
+            "/amohajeri/film/the-incredibles/": 1613157713,
+            "/sarbear11/film/the-incredibles/": 1613150016,
+            "/cmogren/film/the-incredibles/3/": 1613139365,
+            "/nico9i/film/the-incredibles/": 1609870480,
+            "/brxxxxxx/film/the-incredibles/": 1613127006,
+            "/gemmanettle/film/the-incredibles/1/": 1613012041,
+            "/eneareviews/film/the-incredibles/": 1612983951
+          },
+          "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+          "reviews_sem_data": 0,
+          "janela_temporal": "nao_calculada (depende de data)",
+          "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+          "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+          "texto": "integral declarado pelo exportador (truncada=false)",
+          "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+          "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+        },
+        "paises_tmdb": [
+          "US"
+        ]
+      },
+      "buckets": [
+        {
+          "bucket": "negativas",
+          "alvo": 40,
+          "modo": "reduzido",
+          "estado_piso": "completa",
+          "n_validas": 24,
+          "composicao_alvo": {
+            "0.5": 2,
+            "1.0": 5,
+            "1.5": 4,
+            "2.0": 29
+          },
+          "composicao_atingida": {
+            "0.5": 7,
+            "1.0": 6,
+            "1.5": 7,
+            "2.0": 4
+          },
+          "cascata_por_degrau": {
+            "150": 24
+          },
+          "deficit_redistribuido": 9,
+          "distribuicao_pagina_origem": {
+            "n": 24,
+            "min": 1,
+            "max": 1,
+            "p5": 1,
+            "p50": 1,
+            "p95": 1,
+            "fracao_profunda": null
+          },
+          "janela_amostra": {
+            "n": 24,
+            "min": "2026-03-17",
+            "max": "2026-11-30",
+            "p5": "2026-04-12",
+            "p50": "2026-09-27",
+            "p95": "2026-11-30"
+          },
+          "niveis": [
+            {
+              "nivel": 0.5,
+              "n_validas": 7,
+              "n_alvo": 2,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 0,
+              "n_descartadas_curtas": 29,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 0,
+                "abaixo_min_chars": 29,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            },
+            {
+              "nivel": 1.0,
+              "n_validas": 6,
+              "n_alvo": 5,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 0,
+              "n_descartadas_curtas": 30,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 0,
+                "abaixo_min_chars": 30,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            },
+            {
+              "nivel": 1.5,
+              "n_validas": 7,
+              "n_alvo": 4,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 1,
+              "n_descartadas_curtas": 28,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 1,
+                "abaixo_min_chars": 28,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            },
+            {
+              "nivel": 2.0,
+              "n_validas": 4,
+              "n_alvo": 29,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 1,
+              "n_descartadas_curtas": 31,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 1,
+                "abaixo_min_chars": 31,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            }
+          ],
+          "temas": [
+            {
+              "tema": "mensagem política conservadora e meritocrática",
+              "mencoes_aproximadas": 5,
+              "n_reviews_analisadas": 24,
+              "exemplo_parafraseado": "Este grupo enxerga no filme uma defesa de valores conservadores e meritocráticos, notando diálogos que naturalizam privilégios e uma visão de mundo que trata desigualdades como algo inerente, além de identificar um saudosismo conservador em certas passagens.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "Algumas reviews acusam o filme de defender meritocracia e hierarquia natural, com vilão que quer igualar poderes e herói que não reflete sobre seus privilégios, soando como propaganda política."
+            },
+            {
+              "tema": "comportamento tóxico do protagonista e dinâmica familiar",
+              "mencoes_aproximadas": 5,
+              "n_reviews_analisadas": 24,
+              "exemplo_parafraseado": "O Sr. Incrível é descrito como um homem que mente para a esposa, negligencia os filhos e coloca a família em risco, gerando frustração em quem assiste.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "roteiro raso e ritmo arrastado",
+              "mencoes_aproximadas": 5,
+              "n_reviews_analisadas": 24,
+              "exemplo_parafraseado": "As reviews apontam história preguiçosa, falta de sutileza, cenas explicativas demais e um segundo terço que se arrasta, tornando a experiência entediante.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "animação feia e datada",
+              "mencoes_aproximadas": 3,
+              "n_reviews_analisadas": 24,
+              "exemplo_parafraseado": "A qualidade visual é criticada como feia e datada, com modelos de personagens vazios e direção de arte que incomoda, sendo considerada inferior a outros filmes da Pixar.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "personagens infantis irritantes e subtramas fracas",
+              "mencoes_aproximadas": 3,
+              "n_reviews_analisadas": 24,
+              "exemplo_parafraseado": "Os filhos do casal são vistos como insuportáveis e suas subtramas soam rasas ou resolvidas de forma conveniente, enquanto o foco poderia ter sido no conflito entre os adultos.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "tom pessimista e visão de mundo",
+              "mencoes_aproximadas": 3,
+              "n_reviews_analisadas": 24,
+              "exemplo_parafraseado": "O filme é acusado de transmitir uma mensagem depreciativa sobre a vida comum, como se ela fosse frustrante e indigna, o que incomoda parte do público.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_pendente": true
+            }
+          ],
+          "observacao_geral": "Este grupo de reviews negativas destaca principalmente uma mensagem política conservadora, o comportamento tóxico do protagonista e problemas de roteiro e ritmo, com críticas pontuais à animação e aos personagens infantis. A insatisfação é dirigida à abordagem do filme e à visão de mundo que ele parece defender.",
+          "idioma_invalido": false,
+          "escopo_suspeito": false,
+          "quantidade_fallback": "recusado_sem_ganho",
+          "share_real": 3
+        },
+        {
+          "bucket": "medianas",
+          "alvo": 40,
+          "modo": "reduzido",
+          "estado_piso": "completa",
+          "n_validas": 30,
+          "composicao_alvo": {
+            "2.5": 6,
+            "3.0": 34
+          },
+          "composicao_atingida": {
+            "2.5": 11,
+            "3.0": 19
+          },
+          "cascata_por_degrau": {
+            "150": 30
+          },
+          "deficit_redistribuido": 5,
+          "distribuicao_pagina_origem": {
+            "n": 30,
+            "min": 1,
+            "max": 1,
+            "p5": 1,
+            "p50": 1,
+            "p95": 1,
+            "fracao_profunda": null
+          },
+          "janela_amostra": {
+            "n": 30,
+            "min": "2024-10-18",
+            "max": "2026-12-02",
+            "p5": "2026-09-09",
+            "p50": "2026-11-19",
+            "p95": "2026-12-01"
+          },
+          "niveis": [
+            {
+              "nivel": 2.5,
+              "n_validas": 11,
+              "n_alvo": 6,
+              "n_brutas": 108,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 1,
+              "n_descartadas_curtas": 96,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 1,
+                "abaixo_min_chars": 96,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            },
+            {
+              "nivel": 3.0,
+              "n_validas": 19,
+              "n_alvo": 34,
+              "n_brutas": 108,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 0,
+              "n_descartadas_curtas": 89,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 0,
+                "abaixo_min_chars": 89,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            }
+          ],
+          "temas": [
+            {
+              "tema": "Nostalgia e reavaliação",
+              "mencoes_aproximadas": 8,
+              "n_reviews_analisadas": 30,
+              "exemplo_parafraseado": "Reviews medianas mencionam que a experiência de reassistir na vida adulta trouxe uma nova perspectiva, às vezes menos empolgada do que a memória de infância.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "Algumas reviews medianas mencionam que a experiência de reassistir na vida adulta trouxe uma nova perspectiva, às vezes menos empolgada do que a memória de infância."
+            },
+            {
+              "tema": "Ritmo e duração",
+              "mencoes_aproximadas": 7,
+              "n_reviews_analisadas": 30,
+              "exemplo_parafraseado": "Este grupo destaca que o filme tem momentos arrastados e uma duração longa para uma animação, com partes que poderiam ser mais bem aproveitadas.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Vilão previsível ou decepcionante",
+              "mencoes_aproximadas": 6,
+              "n_reviews_analisadas": 30,
+              "exemplo_parafraseado": "As reviews medianas apontam que o antagonista é fácil de prever e não gera muito interesse, sendo considerado um ponto fraco da narrativa.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Personagens e relacionamentos",
+              "mencoes_aproximadas": 5,
+              "n_reviews_analisadas": 30,
+              "exemplo_parafraseado": "Críticas mediana focam na dinâmica familiar, elogiando a química entre os personagens, mas questionando o comportamento de certos protagonistas.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "Algumas críticas mediana focam na dinâmica familiar, elogiando a química entre os personagens, mas questionando o comportamento de certos protagonistas."
+            },
+            {
+              "tema": "Animação e aspectos técnicos",
+              "mencoes_aproximadas": 5,
+              "n_reviews_analisadas": 30,
+              "exemplo_parafraseado": "Comentários mencionam que a animação é competente para a época, mas certos efeitos visuais envelheceram e podem parecer datados.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "Comentários mencionam que a animação é competente para a época, mas alguns efeitos visuais envelheceram e podem parecer datados."
+            },
+            {
+              "tema": "Comparação com outras obras",
+              "mencoes_aproximadas": 5,
+              "n_reviews_analisadas": 30,
+              "exemplo_parafraseado": "Este grupo faz comparações com outras animações da Pixar, super-heróis e até filmes da Marvel, notando semelhanças e diferenças que afetam a percepção do filme.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            }
+          ],
+          "observacao_geral": "As reviews medianas destacam uma mistura de nostalgia e reavaliação crítica, apontando que o filme tem qualidades, mas também problemas como ritmo lento e vilão previsível. Este grupo específico tende a considerá-lo bom, porém superestimado, sem o entusiasmo de fãs mais fervorosos.",
+          "idioma_invalido": false,
+          "escopo_suspeito": false,
+          "share_real": 15
+        },
+        {
+          "bucket": "positivas",
+          "alvo": 40,
+          "modo": "reduzido",
+          "estado_piso": "completa",
+          "n_validas": 23,
+          "composicao_alvo": {
+            "3.5": 6,
+            "4.0": 16,
+            "4.5": 6,
+            "5.0": 12
+          },
+          "composicao_atingida": {
+            "3.5": 4,
+            "4.0": 5,
+            "4.5": 6,
+            "5.0": 8
+          },
+          "cascata_por_degrau": {
+            "150": 23
+          },
+          "deficit_redistribuido": 0,
+          "distribuicao_pagina_origem": {
+            "n": 23,
+            "min": 1,
+            "max": 1,
+            "p5": 1,
+            "p50": 1,
+            "p95": 1,
+            "fracao_profunda": null
+          },
+          "janela_amostra": {
+            "n": 23,
+            "min": "2010-04-04",
+            "max": "2026-12-03",
+            "p5": "2026-11-20",
+            "p50": "2026-12-01",
+            "p95": "2026-12-02"
+          },
+          "niveis": [
+            {
+              "nivel": 3.5,
+              "n_validas": 4,
+              "n_alvo": 6,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 1,
+              "n_descartadas_curtas": 31,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 1,
+                "abaixo_min_chars": 31,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            },
+            {
+              "nivel": 4.0,
+              "n_validas": 5,
+              "n_alvo": 16,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 0,
+              "n_descartadas_curtas": 31,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 0,
+                "abaixo_min_chars": 31,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            },
+            {
+              "nivel": 4.5,
+              "n_validas": 6,
+              "n_alvo": 6,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 1,
+              "n_descartadas_curtas": 29,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 1,
+                "abaixo_min_chars": 29,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            },
+            {
+              "nivel": 5.0,
+              "n_validas": 8,
+              "n_alvo": 12,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 0,
+              "n_descartadas_curtas": 28,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 0,
+                "abaixo_min_chars": 28,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            }
+          ],
+          "temas": [
+            {
+              "tema": "Personagens carismáticos e bem desenvolvidos",
+              "mencoes_aproximadas": 8,
+              "n_reviews_analisadas": 23,
+              "exemplo_parafraseado": "O grupo elogia a construção dos personagens, destacando o carisma e a profundidade deles, especialmente a família Parr e a Edna Mode.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Temas adultos e maturidade da trama",
+              "mencoes_aproximadas": 7,
+              "n_reviews_analisadas": 23,
+              "exemplo_parafraseado": "As reviews positivas apontam que o filme aborda temas maduros como crise de meia-idade, infidelidade e questões familiares, sendo mais profundo do que parece para uma animação infantil.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Humor e frases icônicas",
+              "mencoes_aproximadas": 6,
+              "n_reviews_analisadas": 23,
+              "exemplo_parafraseado": "Este grupo destaca o humor do filme e a presença de diálogos memoráveis, com citações que continuam engraçadas mesmo para adultos.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "Este grupo destaca o humor do filme e a presença de diálogos memoráveis, com várias citações que continuam engraçadas mesmo para adultos."
+            },
+            {
+              "tema": "Nostalgia e conexão afetiva",
+              "mencoes_aproximadas": 5,
+              "n_reviews_analisadas": 23,
+              "exemplo_parafraseado": "As reviews positivas mencionam a nostalgia, com espectadores relembrando a infância e se sentindo transportados ao assistir novamente.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "As reviews positivas frequentemente mencionam a nostalgia, com espectadores relembrando a infância e se sentindo transportados ao assistir novamente."
+            },
+            {
+              "tema": "Design de produção e estilo visual",
+              "mencoes_aproximadas": 4,
+              "n_reviews_analisadas": 23,
+              "exemplo_parafraseado": "O grupo elogia o design de produção retrô-futurista, a trilha sonora e a estética visual única, considerada à frente de seu tempo.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Vilão marcante",
+              "mencoes_aproximadas": 4,
+              "n_reviews_analisadas": 23,
+              "exemplo_parafraseado": "As reviews positivas destacam o vilão Syndrome como carismático e eficaz, sendo lembrado como um dos melhores da Pixar.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            }
+          ],
+          "observacao_geral": "As reviews positivas apontam para uma forte apreciação da maturidade temática, do humor e dos personagens carismáticos, com muitos elogios à nostalgia e ao design visual. Este grupo destaca o filme como uma obra que equilibra entretenimento e profundidade emocional.",
+          "idioma_invalido": false,
+          "escopo_suspeito": false,
+          "quantidade_fallback": "aceito",
+          "share_real": 82
+        }
+      ],
+      "eixos": {
+        "taxonomia_id": "ebab2667de74",
+        "margem": {
+          "lei": "lift^2 * n >= 2085136/1000000",
+          "constante_quadrada": [
+            2085136,
+            1000000
+          ],
+          "n": 23,
+          "limiar_pp": 30.11
+        },
+        "margem_lift_pp": 30.11,
+        "linhas": [
+          {
+            "eixo": "ritmo",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 3,
+                "de_n": 24,
+                "freq_pct": 12.5,
+                "lift_pp": -0.8,
+                "acima_da_margem": false,
+                "tema": "roteiro raso e ritmo arrastado",
+                "exemplo_parafraseado": "As reviews apontam história preguiçosa, falta de sutileza, cenas explicativas demais e um segundo terço que se arrasta, tornando a experiência entediante.",
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 4,
+                "de_n": 30,
+                "freq_pct": 13.3,
+                "lift_pp": 0.8,
+                "acima_da_margem": false,
+                "tema": "Ritmo e duração",
+                "exemplo_parafraseado": "Este grupo destaca que o filme tem momentos arrastados e uma duração longa para uma animação, com partes que poderiam ser mais bem aproveitadas.",
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 2,
+                "de_n": 23,
+                "freq_pct": 8.7,
+                "lift_pp": -4.6,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": null,
+              "medianas": null,
+              "positivas": null
+            }
+          },
+          {
+            "eixo": "atuacao",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 1,
+                "de_n": 24,
+                "freq_pct": 4.2,
+                "lift_pp": -29.2,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 10,
+                "de_n": 30,
+                "freq_pct": 33.3,
+                "lift_pp": 20.3,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 3,
+                "de_n": 23,
+                "freq_pct": 13.0,
+                "lift_pp": -20.3,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": null,
+              "medianas": null,
+              "positivas": null
+            }
+          },
+          {
+            "eixo": "direcao_imagem",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 6,
+                "de_n": 24,
+                "freq_pct": 25.0,
+                "lift_pp": 5.0,
+                "acima_da_margem": false,
+                "tema": "animação feia e datada",
+                "exemplo_parafraseado": "A qualidade visual é criticada como feia e datada, com modelos de personagens vazios e direção de arte que incomoda, sendo considerada inferior a outros filmes da Pixar.",
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 6,
+                "de_n": 30,
+                "freq_pct": 20.0,
+                "lift_pp": -5.0,
+                "acima_da_margem": false,
+                "tema": "Animação e aspectos técnicos",
+                "exemplo_parafraseado": "Comentários mencionam que a animação é competente para a época, mas certos efeitos visuais envelheceram e podem parecer datados.",
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 3,
+                "de_n": 23,
+                "freq_pct": 13.0,
+                "lift_pp": -12.0,
+                "acima_da_margem": false,
+                "tema": "Design de produção e estilo visual",
+                "exemplo_parafraseado": "O grupo elogia o design de produção retrô-futurista, a trilha sonora e a estética visual única, considerada à frente de seu tempo.",
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": null,
+              "medianas": null,
+              "positivas": null
+            }
+          },
+          {
+            "eixo": "roteiro_estrutura",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 19,
+                "de_n": 24,
+                "freq_pct": 79.2,
+                "lift_pp": 9.6,
+                "acima_da_margem": false,
+                "tema": "comportamento tóxico do protagonista e dinâmica familiar",
+                "exemplo_parafraseado": "O Sr. Incrível é descrito como um homem que mente para a esposa, negligencia os filhos e coloca a família em risco, gerando frustração em quem assiste.",
+                "temas_no_mesmo_eixo": [
+                  "personagens infantis irritantes e subtramas fracas"
+                ]
+              },
+              "medianas": {
+                "mencoes": 19,
+                "de_n": 30,
+                "freq_pct": 63.3,
+                "lift_pp": -15.8,
+                "acima_da_margem": false,
+                "tema": "Vilão previsível ou decepcionante",
+                "exemplo_parafraseado": "As reviews medianas apontam que o antagonista é fácil de prever e não gera muito interesse, sendo considerado um ponto fraco da narrativa.",
+                "temas_no_mesmo_eixo": [
+                  "Personagens e relacionamentos"
+                ]
+              },
+              "positivas": {
+                "mencoes": 16,
+                "de_n": 23,
+                "freq_pct": 69.6,
+                "lift_pp": -9.6,
+                "acima_da_margem": false,
+                "tema": "Personagens carismáticos e bem desenvolvidos",
+                "exemplo_parafraseado": "O grupo elogia a construção dos personagens, destacando o carisma e a profundidade deles, especialmente a família Parr e a Edna Mode.",
+                "temas_no_mesmo_eixo": [
+                  "Temas adultos e maturidade da trama",
+                  "Humor e frases icônicas",
+                  "Vilão marcante"
+                ]
+              }
+            },
+            "bullet_de": {
+              "negativas": "frequencia",
+              "medianas": "frequencia",
+              "positivas": "frequencia"
+            }
+          },
+          {
+            "eixo": "som_trilha",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 1,
+                "de_n": 24,
+                "freq_pct": 4.2,
+                "lift_pp": -4.5,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 2,
+                "de_n": 30,
+                "freq_pct": 6.7,
+                "lift_pp": -2.0,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 2,
+                "de_n": 23,
+                "freq_pct": 8.7,
+                "lift_pp": 2.0,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": null,
+              "medianas": null,
+              "positivas": null
+            }
+          },
+          {
+            "eixo": "tom_atmosfera",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 4,
+                "de_n": 24,
+                "freq_pct": 16.7,
+                "lift_pp": -22.5,
+                "acima_da_margem": false,
+                "tema": "tom pessimista e visão de mundo",
+                "exemplo_parafraseado": "O filme é acusado de transmitir uma mensagem depreciativa sobre a vida comum, como se ela fosse frustrante e indigna, o que incomoda parte do público.",
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 8,
+                "de_n": 30,
+                "freq_pct": 26.7,
+                "lift_pp": -12.5,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 9,
+                "de_n": 23,
+                "freq_pct": 39.1,
+                "lift_pp": 12.5,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": null,
+              "medianas": null,
+              "positivas": null
+            }
+          },
+          {
+            "eixo": "impacto_emocional",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 8,
+                "de_n": 24,
+                "freq_pct": 33.3,
+                "lift_pp": 10.0,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 7,
+                "de_n": 30,
+                "freq_pct": 23.3,
+                "lift_pp": -10.0,
+                "acima_da_margem": false,
+                "tema": "Nostalgia e reavaliação",
+                "exemplo_parafraseado": "Reviews medianas mencionam que a experiência de reassistir na vida adulta trouxe uma nova perspectiva, às vezes menos empolgada do que a memória de infância.",
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 4,
+                "de_n": 23,
+                "freq_pct": 17.4,
+                "lift_pp": -15.9,
+                "acima_da_margem": false,
+                "tema": "Nostalgia e conexão afetiva",
+                "exemplo_parafraseado": "As reviews positivas mencionam a nostalgia, com espectadores relembrando a infância e se sentindo transportados ao assistir novamente.",
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": null,
+              "medianas": null,
+              "positivas": null
+            }
+          },
+          {
+            "eixo": "comparacoes",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 9,
+                "de_n": 24,
+                "freq_pct": 37.5,
+                "lift_pp": -32.1,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 17,
+                "de_n": 30,
+                "freq_pct": 56.7,
+                "lift_pp": -12.9,
+                "acima_da_margem": false,
+                "tema": "Comparação com outras obras",
+                "exemplo_parafraseado": "Este grupo faz comparações com outras animações da Pixar, super-heróis e até filmes da Marvel, notando semelhanças e diferenças que afetam a percepção do filme.",
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 16,
+                "de_n": 23,
+                "freq_pct": 69.6,
+                "lift_pp": 12.9,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": null,
+              "medianas": "frequencia",
+              "positivas": "frequencia"
+            }
+          },
+          {
+            "eixo": "expectativa",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 7,
+                "de_n": 24,
+                "freq_pct": 29.2,
+                "lift_pp": -14.2,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 13,
+                "de_n": 30,
+                "freq_pct": 43.3,
+                "lift_pp": 8.6,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 8,
+                "de_n": 23,
+                "freq_pct": 34.8,
+                "lift_pp": -8.6,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": null,
+              "medianas": null,
+              "positivas": null
+            }
+          },
+          {
+            "eixo": "critica_social",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 11,
+                "de_n": 24,
+                "freq_pct": 45.8,
+                "lift_pp": 24.1,
+                "acima_da_margem": false,
+                "tema": "mensagem política conservadora e meritocrática",
+                "exemplo_parafraseado": "Este grupo enxerga no filme uma defesa de valores conservadores e meritocráticos, notando diálogos que naturalizam privilégios e uma visão de mundo que trata desigualdades como algo inerente, além de identificar um saudosismo conservador em certas passagens.",
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 5,
+                "de_n": 30,
+                "freq_pct": 16.7,
+                "lift_pp": -29.2,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 5,
+                "de_n": 23,
+                "freq_pct": 21.7,
+                "lift_pp": -24.1,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": "frequencia",
+              "medianas": null,
+              "positivas": null
+            }
+          }
+        ],
+        "contraste": "valorativo",
+        "rotulagem": {
+          "n_chamadas": 3,
+          "falharam": [],
+          "fora_da_taxonomia": {},
+          "houve_retentativa": []
+        },
+        "spec_version": "1.9.51",
+        "verificador": {
+          "aplicado": true,
+          "fonte": "execucoes/lotes/8-9-2026-12-06/the-incredibles/classificacao/consenso_verificado.jsonl",
+          "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+        }
+      },
+      "condicoes": {
+        "vale_a_pena": [
+          {
+            "texto": "aprecia personagens carismáticos e com profundidade, inclusive os coadjuvantes",
+            "tema_origem": "POS-A",
+            "bucket_origem": "positivas",
+            "tema_texto": "Personagens carismáticos e bem desenvolvidos",
+            "rotulo_forca": "muitos"
+          },
+          {
+            "texto": "procura temas adultos como crise de meia-idade e questões familiares sob a superfície infantil",
+            "tema_origem": "POS-B",
+            "bucket_origem": "positivas",
+            "tema_texto": "Temas adultos e maturidade da trama",
+            "rotulo_forca": "muitos"
+          },
+          {
+            "texto": "busca humor e diálogos memoráveis que continuam engraçados para adultos",
+            "tema_origem": "POS-C",
+            "bucket_origem": "positivas",
+            "tema_texto": "Humor e frases icônicas",
+            "rotulo_forca": "muitos"
+          }
+        ],
+        "talvez_evite": [
+          {
+            "texto": "se incomoda com uma mensagem que soa como defesa de meritocracia e hierarquia natural",
+            "tema_origem": "NEG-A",
+            "bucket_origem": "negativas",
+            "tema_texto": "mensagem política conservadora e meritocrática",
+            "rotulo_forca": "alguns"
+          },
+          {
+            "texto": "evita roteiro preguiçoso, cenas explicativas demais e um trecho que se arrasta",
+            "tema_origem": "NEG-C",
+            "bucket_origem": "negativas",
+            "tema_texto": "roteiro raso e ritmo arrastado",
+            "rotulo_forca": "alguns"
+          },
+          {
+            "texto": "se irrita com personagens infantis insuportáveis e subtramas rasas ou convenientes",
+            "tema_origem": "NEG-E",
+            "bucket_origem": "negativas",
+            "tema_texto": "personagens infantis irritantes e subtramas fracas",
+            "rotulo_forca": "alguns"
+          }
+        ],
+        "ordem_colunas": [
+          "vale_a_pena",
+          "talvez_evite"
+        ],
+        "peso": {
+          "vale_a_pena": {
+            "peso_pct": 82,
+            "peso_texto": "~82% das notas",
+            "nota_de_amostra": "amostra pequena"
+          },
+          "talvez_evite": {
+            "peso_pct": 3,
+            "peso_texto": "~3% das notas",
+            "nota_de_amostra": "amostra pequena"
+          }
+        },
+        "peso_meio": null,
+        "origem": "llm",
+        "temas_pedidos": {
+          "vale_a_pena": [
+            "POS-A",
+            "POS-B",
+            "POS-C"
+          ],
+          "talvez_evite": [
+            "NEG-A",
+            "NEG-B",
+            "NEG-C",
+            "NEG-E"
+          ]
+        },
+        "temas_saltados": {
+          "vale_a_pena": [],
+          "talvez_evite": [
+            "NEG-B"
+          ]
+        },
+        "descartadas": [
+          {
+            "texto": "se incomoda com um pai que engana a esposa e põe a família em perigo",
+            "tema_origem": "NEG-B",
+            "lado": "talvez_evite",
+            "flags": [
+              "comprimento"
+            ]
+          }
+        ],
+        "sem_condicao_publicavel": [],
+        "par_desfeito": [],
+        "recusas_invalidas": [],
+        "retry": {
+          "n_reprovadas": 1,
+          "n_aplicadas": 1,
+          "n_saltadas_pelo_modelo": 0,
+          "n_descartadas": 0,
+          "n_recusadas_pelo_modelo": 0
+        },
+        "provider": "featherless",
+        "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "n_candidatos": 3,
+        "n_chamadas": 4,
+        "indice_escolhido": 1,
+        "candidatos": [
+          {
+            "indice": 0,
+            "n_condicoes": 7,
+            "n_flags": 9,
+            "flags": [
+              "comprimento",
+              "exemplo_verbatim"
+            ],
+            "n_temas_cobertos": 7,
+            "n_temas_recusados": 0,
+            "n_temas_resolvidos": 7
+          },
+          {
+            "indice": 1,
+            "n_condicoes": 7,
+            "n_flags": 2,
+            "flags": [
+              "comprimento",
+              "exemplo_verbatim"
+            ],
+            "n_temas_cobertos": 7,
+            "n_temas_recusados": 0,
+            "n_temas_resolvidos": 7
+          },
+          {
+            "indice": 2,
+            "n_condicoes": 7,
+            "n_flags": 2,
+            "flags": [
+              "exemplo_verbatim"
+            ],
+            "n_temas_cobertos": 7,
+            "n_temas_recusados": 0,
+            "n_temas_resolvidos": 7
+          }
+        ],
+        "uso": {
+          "prompt_tokens": 16683,
+          "completion_tokens": 983,
+          "cache_hit_tokens": 14978,
+          "cache_miss_tokens": 1705
+        },
+        "latencia_s": 5.9,
+        "spec_version": "1.9.51",
+        "variante": "experimento-briefing"
+      }
+    },
     "the-intouchables": {
       "slug": "the-intouchables",
       "data_coleta": "2026-11-08T09:19:23.511879+00:00",
@@ -233964,6 +243213,1864 @@ window.ESPECTRO_DATA = {
           "cache_miss_tokens": 2623
         },
         "latencia_s": 20.05,
+        "spec_version": "1.9.51",
+        "variante": "experimento-briefing"
+      }
+    },
+    "the-social-network": {
+      "slug": "the-social-network",
+      "data_coleta": "2026-12-03T13:45:00",
+      "spec_version": "1.9.51",
+      "total_reviews_observadas": 2972370,
+      "reviews_url": "https://letterboxd.com/film/the-social-network/reviews/",
+      "ficha": {
+        "titulo": "A Rede Social",
+        "sinopse_oficial": "Em uma noite de outono, Mark Zuckerberg, um brilhante estudante de Harvard, começa a trabalhar em um novo conceito que acaba se transformando em uma rede social global conhecida como Facebook. Seis anos e 500 milhões de amigos mais tarde, Zuckerberg se torna o mais jovem bilionário da história com o sucesso de sua rede social. No entanto, a sua ascensão sem precedentes traz complicações legais e pessoais.",
+        "sinopse_fallback_en": false,
+        "generos": [
+          "Drama"
+        ],
+        "duracao_min": 121,
+        "diretor": "David Fincher",
+        "diretor_transliterado": false,
+        "ano": 2010,
+        "data_estreia": "2010-10-01",
+        "fonte": "tmdb",
+        "tmdb_id": 37799,
+        "tmdb_fetched_at": "2026-12-06T18:29:13+00:00",
+        "poster_path": "/3FULGtzNuDSYkc4Ndopn21UC3M9.jpg",
+        "poster_largura": 2000,
+        "poster_altura": 3000,
+        "backdrop_paths": [
+          "/1PXwh3nJzgRkkYnqfWInJNypeL4.jpg",
+          "/2BNKxbq4muNcwTjSDNCYnvr1dM8.jpg",
+          "/65D7t8wgZFpjOTvIp1HQvHFY0fC.jpg",
+          "/1GlZNA9L5trst3ItgRiyQTUH1uf.jpg",
+          "/cq9N64ucEtfIc3eMxNr1VzY9LH9.jpg",
+          "/A253NZXXvAC0u7tdkeMGlSX0LBj.jpg",
+          "/c21XxHcTOWHKbjvPuGm7Kk5tfZY.jpg",
+          "/ji8uutSOXwqnI4LcvixMnMFvaMU.jpg",
+          "/8XUxi4q7Dm3CAu3cToZ9a5LDcLy.jpg",
+          "/eFR9ddrPU3ZmwsqbJwxWZxNEMgo.jpg"
+        ],
+        "backdrop_path": "/1PXwh3nJzgRkkYnqfWInJNypeL4.jpg",
+        "backdrop_largura": 1920,
+        "backdrop_altura": 1080,
+        "poster_sem_texto_path": "/WKflfO27I5lSNCmH4aSGkPcZZ0.jpg",
+        "poster_sem_texto_largura": 2000,
+        "poster_sem_texto_altura": 3000,
+        "galeria_stills": [
+          {
+            "still_path": "/1PXwh3nJzgRkkYnqfWInJNypeL4.jpg",
+            "still_largura": 1920,
+            "still_altura": 1080
+          },
+          {
+            "still_path": "/2BNKxbq4muNcwTjSDNCYnvr1dM8.jpg",
+            "still_largura": 1920,
+            "still_altura": 1080
+          },
+          {
+            "still_path": "/8XUxi4q7Dm3CAu3cToZ9a5LDcLy.jpg",
+            "still_largura": 3840,
+            "still_altura": 2158
+          },
+          {
+            "still_path": "/treFxfsOLKT3p5lvyOgwcLLMknf.jpg",
+            "still_largura": 1500,
+            "still_altura": 844
+          },
+          {
+            "still_path": "/yGJASRCr02OXLg51nwRM2SD16Rn.jpg",
+            "still_largura": 1920,
+            "still_altura": 1080
+          },
+          {
+            "still_path": "/557TzKLleUNnFPSBgYcgIqHXzOM.jpg",
+            "still_largura": 1920,
+            "still_altura": 1080
+          },
+          {
+            "still_path": "/kQ3ogBL4OXaNx0ZZOqOaO7iBNTw.jpg",
+            "still_largura": 1920,
+            "still_altura": 1080
+          },
+          {
+            "still_path": "/rYIKth5HTItMX7KLwsOsNPHdqsZ.jpg",
+            "still_largura": 1920,
+            "still_altura": 1079
+          },
+          {
+            "still_path": "/a5BjAWdqpB0x4iiHHyn316MKrxT.jpg",
+            "still_largura": 1920,
+            "still_altura": 1080
+          },
+          {
+            "still_path": "/gHygWRn65AKekOJOrRq89zXVwWF.jpg",
+            "still_largura": 2133,
+            "still_altura": 1200
+          },
+          {
+            "still_path": "/lttryiJmSqsc97x93mqJ1JFV3eA.jpg",
+            "still_largura": 1419,
+            "still_altura": 797
+          },
+          {
+            "still_path": "/siLkv6FLUKEruZtkA4I7YcZGD5C.jpg",
+            "still_largura": 1920,
+            "still_altura": 1080
+          }
+        ],
+        "ano_fonte": null,
+        "identidade": {
+          "versao": 1,
+          "status": "validada",
+          "slug": "the-social-network",
+          "titulo_letterboxd": "The Social Network",
+          "ano_letterboxd": 2010,
+          "tmdb_id_letterboxd": 37799,
+          "tmdb_id_escolhido": 37799,
+          "fonte_id": "letterboxd",
+          "titulo_tmdb_campo": "original_title",
+          "titulo_tmdb_correspondente": "The Social Network",
+          "ano_tmdb": 2010,
+          "ano_divergente": false
+        },
+        "paises": [
+          "US"
+        ],
+        "logo": null,
+        "titulo_difere_do_logo": false
+      },
+      "distribuicao": {
+        "n_notas_total": 2972370,
+        "por_nivel": {
+          "0.5": 5141,
+          "1.0": 16898,
+          "1.5": 10509,
+          "2.0": 83978,
+          "2.5": 78348,
+          "3.0": 454595,
+          "3.5": 446515,
+          "4.0": 974211,
+          "4.5": 382070,
+          "5.0": 520105
+        },
+        "por_bucket": {
+          "negativas": 4,
+          "medianas": 18,
+          "positivas": 78
+        },
+        "fonte": "letterboxd_histograma"
+      },
+      "coleta": {
+        "slug": "the-social-network",
+        "coletado_em": "2026-12-03T13:45:00",
+        "versao_coletor": "importacao_manual",
+        "ordenacao_usada": "importacao_manual",
+        "histograma_bruto": {
+          "0.5": 5141,
+          "1.0": 16898,
+          "1.5": 10509,
+          "2.0": 83978,
+          "2.5": 78348,
+          "3.0": 454595,
+          "3.5": 446515,
+          "4.0": 974211,
+          "4.5": 382070,
+          "5.0": 520105
+        },
+        "total_notas": 2972370,
+        "contagem_bruta_por_nivel": {
+          "0.5": 36,
+          "1.0": 36,
+          "1.5": 36,
+          "2.0": 36,
+          "2.5": 108,
+          "3.0": 108,
+          "3.5": 36,
+          "4.0": 36,
+          "4.5": 36,
+          "5.0": 36
+        },
+        "ano_lancamento": 2010,
+        "ano_fonte": "importacao_manual",
+        "identidade_letterboxd": {
+          "slug": "the-social-network",
+          "titulo": "The Social Network",
+          "ano": 2010,
+          "tmdb_id_letterboxd": 37799,
+          "fonte": "importacao_manual"
+        },
+        "importacao_manual": {
+          "origem": "importacao_manual",
+          "importado_em": "2026-12-06T18:29:27+00:00",
+          "arquivos": {
+            "meta": {
+              "nome": "the-social-network.json",
+              "sha256": "e2b7554b59c1269f29ce426bcab2c7603f182544d21768ccb504351c5a1c2b60"
+            },
+            "reviews": {
+              "nome": "the-social-network.jsonl",
+              "sha256": "aecb4848ec5be44ff15bc666b728aaefcb8d90fbae4fc582b386aa346cbdd988"
+            }
+          },
+          "n_linhas_arquivo": 504,
+          "n_linhas_descartadas": 0,
+          "linhas_descartadas": [],
+          "n_duplicadas_no_arquivo": 0,
+          "n_ja_existentes_por_id": 0,
+          "n_ja_existentes_por_url": 0,
+          "n_novas": 504,
+          "review_id": "derivado da url (o exportador trouxe outro id)",
+          "review_ids_exportados": {
+            "/gustaresenhudo/film/the-social-network/": "gustaresenhudo/film/the-social-network/",
+            "/carcalhe/film/the-social-network/": "carcalhe/film/the-social-network/",
+            "/jdidy/film/the-social-network/": "jdidy/film/the-social-network/",
+            "/shahaddd9/film/the-social-network/": "shahaddd9/film/the-social-network/",
+            "/asbeater0/film/the-social-network/": "asbeater0/film/the-social-network/",
+            "/ferbonnnel/film/the-social-network/": "ferbonnnel/film/the-social-network/",
+            "/nurma/film/the-social-network/": "nurma/film/the-social-network/",
+            "/noahrahimi/film/the-social-network/": "noahrahimi/film/the-social-network/",
+            "/aadi444/film/the-social-network/": "aadi444/film/the-social-network/",
+            "/maktrivette/film/the-social-network/": "maktrivette/film/the-social-network/",
+            "/meanprinter4454/film/the-social-network/": "meanprinter4454/film/the-social-network/",
+            "/tristoff/film/the-social-network/": "tristoff/film/the-social-network/",
+            "/ayden_tash/film/the-social-network/": "ayden_tash/film/the-social-network/",
+            "/mumia444/film/the-social-network/": "mumia444/film/the-social-network/",
+            "/zero_willtolive/film/the-social-network/": "zero_willtolive/film/the-social-network/",
+            "/denjilovver/film/the-social-network/": "denjilovver/film/the-social-network/",
+            "/just4pepper/film/the-social-network/": "just4pepper/film/the-social-network/",
+            "/eustaquio9/film/the-social-network/": "eustaquio9/film/the-social-network/",
+            "/sanin564/film/the-social-network/": "sanin564/film/the-social-network/",
+            "/esthelath/film/the-social-network/": "esthelath/film/the-social-network/",
+            "/myrtlecat/film/the-social-network/": "myrtlecat/film/the-social-network/",
+            "/ocenane/film/the-social-network/": "ocenane/film/the-social-network/",
+            "/aidanxsg/film/the-social-network/": "aidanxsg/film/the-social-network/",
+            "/unicornshy/film/the-social-network/": "unicornshy/film/the-social-network/",
+            "/jamesarcentales/film/the-social-network/": "jamesarcentales/film/the-social-network/",
+            "/addyyzz/film/the-social-network/": "addyyzz/film/the-social-network/",
+            "/loutastic25/film/the-social-network/": "loutastic25/film/the-social-network/",
+            "/kyntasia/film/the-social-network/": "kyntasia/film/the-social-network/",
+            "/anthophilicmaya/film/the-social-network/": "anthophilicmaya/film/the-social-network/",
+            "/dbarrosr/film/the-social-network/": "dbarrosr/film/the-social-network/",
+            "/sxgar/film/the-social-network/": "sxgar/film/the-social-network/",
+            "/bobi65/film/the-social-network/": "bobi65/film/the-social-network/",
+            "/adriarte/film/the-social-network/": "adriarte/film/the-social-network/",
+            "/cheesyfilm/film/the-social-network/": "cheesyfilm/film/the-social-network/",
+            "/bougainvilleaa/film/the-social-network/": "bougainvilleaa/film/the-social-network/",
+            "/miwcy/film/the-social-network/": "miwcy/film/the-social-network/",
+            "/camiii99/film/the-social-network/": "camiii99/film/the-social-network/",
+            "/emre96/film/the-social-network/": "emre96/film/the-social-network/",
+            "/closetomen/film/the-social-network/": "closetomen/film/the-social-network/",
+            "/gladysbizi/film/the-social-network/": "gladysbizi/film/the-social-network/",
+            "/choline_sauce/film/the-social-network/": "choline_sauce/film/the-social-network/",
+            "/the3oheartz/film/the-social-network/": "the3oheartz/film/the-social-network/",
+            "/manuelreyes999/film/the-social-network/": "manuelreyes999/film/the-social-network/",
+            "/inoqent/film/the-social-network/": "inoqent/film/the-social-network/",
+            "/mandyassiste/film/the-social-network/": "mandyassiste/film/the-social-network/",
+            "/klaralbert/film/the-social-network/": "klaralbert/film/the-social-network/",
+            "/linnyvanille/film/the-social-network/": "linnyvanille/film/the-social-network/",
+            "/madspres/film/the-social-network/": "madspres/film/the-social-network/",
+            "/semnomeee/film/the-social-network/": "semnomeee/film/the-social-network/",
+            "/takxopnj/film/the-social-network/": "takxopnj/film/the-social-network/",
+            "/sky_bladez/film/the-social-network/": "sky_bladez/film/the-social-network/",
+            "/olaiba/film/the-social-network/": "olaiba/film/the-social-network/",
+            "/ainhoaputilla/film/the-social-network/": "ainhoaputilla/film/the-social-network/",
+            "/manesli/film/the-social-network/": "manesli/film/the-social-network/",
+            "/clebcinestats/film/the-social-network/": "clebcinestats/film/the-social-network/",
+            "/kamilila/film/the-social-network/": "kamilila/film/the-social-network/",
+            "/phantomlullaby/film/the-social-network/": "phantomlullaby/film/the-social-network/",
+            "/vivickwiki/film/the-social-network/": "vivickwiki/film/the-social-network/",
+            "/giza_groppo/film/the-social-network/1/": "giza_groppo/film/the-social-network/1/",
+            "/riles043/film/the-social-network/": "riles043/film/the-social-network/",
+            "/ririonthebloc/film/the-social-network/": "ririonthebloc/film/the-social-network/",
+            "/feeky_/film/the-social-network/": "feeky_/film/the-social-network/",
+            "/renyaceituna/film/the-social-network/": "renyaceituna/film/the-social-network/",
+            "/turntupfs/film/the-social-network/": "turntupfs/film/the-social-network/",
+            "/liacouve/film/the-social-network/": "liacouve/film/the-social-network/",
+            "/juancitomangost/film/the-social-network/": "juancitomangost/film/the-social-network/",
+            "/annaayck/film/the-social-network/": "annaayck/film/the-social-network/",
+            "/jeannelamartine/film/the-social-network/": "jeannelamartine/film/the-social-network/",
+            "/bloopiesusu/film/the-social-network/": "bloopiesusu/film/the-social-network/",
+            "/rckmndts/film/the-social-network/": "rckmndts/film/the-social-network/",
+            "/ziva0/film/the-social-network/": "ziva0/film/the-social-network/",
+            "/zanestephens/film/the-social-network/": "zanestephens/film/the-social-network/",
+            "/linehh/film/the-social-network/": "linehh/film/the-social-network/",
+            "/meipk/film/the-social-network/": "meipk/film/the-social-network/",
+            "/triunes/film/the-social-network/": "triunes/film/the-social-network/",
+            "/cacapinho/film/the-social-network/": "cacapinho/film/the-social-network/",
+            "/shoeviews/film/the-social-network/": "shoeviews/film/the-social-network/",
+            "/nasserrabadi13/film/the-social-network/": "nasserrabadi13/film/the-social-network/",
+            "/just_checking75/film/the-social-network/": "just_checking75/film/the-social-network/",
+            "/lalizou/film/the-social-network/": "lalizou/film/the-social-network/",
+            "/flamschimm/film/the-social-network/": "flamschimm/film/the-social-network/",
+            "/tatothepotato/film/the-social-network/": "tatothepotato/film/the-social-network/",
+            "/beratokg/film/the-social-network/": "beratokg/film/the-social-network/",
+            "/jovianbrun/film/the-social-network/": "jovianbrun/film/the-social-network/",
+            "/ferlaya/film/the-social-network/": "ferlaya/film/the-social-network/",
+            "/melodie888/film/the-social-network/": "melodie888/film/the-social-network/",
+            "/sarahgornatti/film/the-social-network/": "sarahgornatti/film/the-social-network/",
+            "/fernantoste/film/the-social-network/": "fernantoste/film/the-social-network/",
+            "/thatamoon/film/the-social-network/": "thatamoon/film/the-social-network/",
+            "/manugarciad/film/the-social-network/": "manugarciad/film/the-social-network/",
+            "/sasquatchulous/film/the-social-network/": "sasquatchulous/film/the-social-network/",
+            "/howleenwolf/film/the-social-network/": "howleenwolf/film/the-social-network/",
+            "/chrisvrgh/film/the-social-network/": "chrisvrgh/film/the-social-network/",
+            "/strikefeild/film/the-social-network/": "strikefeild/film/the-social-network/",
+            "/roybump/film/the-social-network/": "roybump/film/the-social-network/",
+            "/0kaq/film/the-social-network/": "0kaq/film/the-social-network/",
+            "/ladragonneroyal/film/the-social-network/": "ladragonneroyal/film/the-social-network/",
+            "/lobotomyjesus/film/the-social-network/": "lobotomyjesus/film/the-social-network/",
+            "/sky_lovesmilo/film/the-social-network/": "sky_lovesmilo/film/the-social-network/",
+            "/mongoose07/film/the-social-network/": "mongoose07/film/the-social-network/",
+            "/sou_tatable/film/the-social-network/": "sou_tatable/film/the-social-network/",
+            "/sedefbt/film/the-social-network/": "sedefbt/film/the-social-network/",
+            "/ninetimesblue/film/the-social-network/": "ninetimesblue/film/the-social-network/",
+            "/hawa2fyaa/film/the-social-network/": "hawa2fyaa/film/the-social-network/",
+            "/redasilx/film/the-social-network/": "redasilx/film/the-social-network/",
+            "/evelyn_2026/film/the-social-network/": "evelyn_2026/film/the-social-network/",
+            "/rivriviriv/film/the-social-network/": "rivriviriv/film/the-social-network/",
+            "/arcturusxyz/film/the-social-network/": "arcturusxyz/film/the-social-network/",
+            "/lagon1009/film/the-social-network/": "lagon1009/film/the-social-network/",
+            "/itsnotconnor/film/the-social-network/": "itsnotconnor/film/the-social-network/",
+            "/yasminop/film/the-social-network/": "yasminop/film/the-social-network/",
+            "/daf0e/film/the-social-network/": "daf0e/film/the-social-network/",
+            "/elijahdcone/film/the-social-network/": "elijahdcone/film/the-social-network/",
+            "/anthoptrc/film/the-social-network/": "anthoptrc/film/the-social-network/",
+            "/dqm1n1k4/film/the-social-network/": "dqm1n1k4/film/the-social-network/",
+            "/robel0224/film/the-social-network/": "robel0224/film/the-social-network/",
+            "/yjngch/film/the-social-network/": "yjngch/film/the-social-network/",
+            "/diecoolenati/film/the-social-network/": "diecoolenati/film/the-social-network/",
+            "/ufwine/film/the-social-network/": "ufwine/film/the-social-network/",
+            "/m_log109/film/the-social-network/": "m_log109/film/the-social-network/",
+            "/macquill/film/the-social-network/": "macquill/film/the-social-network/",
+            "/elpatronde/film/the-social-network/": "elpatronde/film/the-social-network/",
+            "/sosnovaliza/film/the-social-network/": "sosnovaliza/film/the-social-network/",
+            "/dtoami/film/the-social-network/": "dtoami/film/the-social-network/",
+            "/sassmk/film/the-social-network/": "sassmk/film/the-social-network/",
+            "/xxlovis/film/the-social-network/": "xxlovis/film/the-social-network/",
+            "/goulvenbnvl/film/the-social-network/": "goulvenbnvl/film/the-social-network/",
+            "/lydia1304/film/the-social-network/": "lydia1304/film/the-social-network/",
+            "/lisellrs/film/the-social-network/": "lisellrs/film/the-social-network/",
+            "/alyseisawesome/film/the-social-network/": "alyseisawesome/film/the-social-network/",
+            "/pleasefireme/film/the-social-network/": "pleasefireme/film/the-social-network/",
+            "/alextrebekistan/film/the-social-network/1/": "alextrebekistan/film/the-social-network/1/",
+            "/jackdayak/film/the-social-network/": "jackdayak/film/the-social-network/",
+            "/jacoblepley/film/the-social-network/": "jacoblepley/film/the-social-network/",
+            "/lucylovescoke0/film/the-social-network/": "lucylovescoke0/film/the-social-network/",
+            "/mc_04/film/the-social-network/": "mc_04/film/the-social-network/",
+            "/lilpeep1978/film/the-social-network/": "lilpeep1978/film/the-social-network/",
+            "/ebontempi/film/the-social-network/": "ebontempi/film/the-social-network/",
+            "/omarchyk/film/the-social-network/": "omarchyk/film/the-social-network/",
+            "/limylu/film/the-social-network/": "limylu/film/the-social-network/",
+            "/clareneedsalife/film/the-social-network/": "clareneedsalife/film/the-social-network/",
+            "/anyafutebol/film/the-social-network/": "anyafutebol/film/the-social-network/",
+            "/cranmary/film/the-social-network/": "cranmary/film/the-social-network/",
+            "/nothinganddwell/film/the-social-network/": "nothinganddwell/film/the-social-network/",
+            "/kje11/film/the-social-network/": "kje11/film/the-social-network/",
+            "/veloelo1/film/the-social-network/": "veloelo1/film/the-social-network/",
+            "/zobar089/film/the-social-network/": "zobar089/film/the-social-network/",
+            "/iam_mrfox/film/the-social-network/": "iam_mrfox/film/the-social-network/",
+            "/arianadlr/film/the-social-network/": "arianadlr/film/the-social-network/",
+            "/coolneenz/film/the-social-network/": "coolneenz/film/the-social-network/",
+            "/notmilo/film/the-social-network/": "notmilo/film/the-social-network/",
+            "/bentley333/film/the-social-network/": "bentley333/film/the-social-network/",
+            "/wyvey/film/the-social-network/": "wyvey/film/the-social-network/",
+            "/oreqyi/film/the-social-network/": "oreqyi/film/the-social-network/",
+            "/notnoteh/film/the-social-network/": "notnoteh/film/the-social-network/",
+            "/am3li3_/film/the-social-network/": "am3li3_/film/the-social-network/",
+            "/gellaoirie/film/the-social-network/": "gellaoirie/film/the-social-network/",
+            "/omalleyparkerr/film/the-social-network/": "omalleyparkerr/film/the-social-network/",
+            "/rubesmilli/film/the-social-network/": "rubesmilli/film/the-social-network/",
+            "/imviictory/film/the-social-network/": "imviictory/film/the-social-network/",
+            "/schernin/film/the-social-network/": "schernin/film/the-social-network/",
+            "/paurzc/film/the-social-network/": "paurzc/film/the-social-network/",
+            "/mjuicebox/film/the-social-network/": "mjuicebox/film/the-social-network/",
+            "/pinchy742/film/the-social-network/": "pinchy742/film/the-social-network/",
+            "/stormxix/film/the-social-network/": "stormxix/film/the-social-network/",
+            "/izzyy2046/film/the-social-network/": "izzyy2046/film/the-social-network/",
+            "/oceanneaa/film/the-social-network/": "oceanneaa/film/the-social-network/",
+            "/m3lz_v/film/the-social-network/": "m3lz_v/film/the-social-network/",
+            "/rev_garf/film/the-social-network/": "rev_garf/film/the-social-network/",
+            "/jaimeh919/film/the-social-network/": "jaimeh919/film/the-social-network/",
+            "/daanwienbelt/film/the-social-network/": "daanwienbelt/film/the-social-network/",
+            "/kalin_pavlov/film/the-social-network/": "kalin_pavlov/film/the-social-network/",
+            "/parrishmuehlenb/film/the-social-network/": "parrishmuehlenb/film/the-social-network/",
+            "/bancalblanes/film/the-social-network/": "bancalblanes/film/the-social-network/",
+            "/bibona/film/the-social-network/": "bibona/film/the-social-network/",
+            "/yannisacred/film/the-social-network/": "yannisacred/film/the-social-network/",
+            "/sousoukos/film/the-social-network/": "sousoukos/film/the-social-network/",
+            "/yukifilms/film/the-social-network/": "yukifilms/film/the-social-network/",
+            "/ananistar/film/the-social-network/": "ananistar/film/the-social-network/",
+            "/alexmat14/film/the-social-network/": "alexmat14/film/the-social-network/",
+            "/teh3ze/film/the-social-network/": "teh3ze/film/the-social-network/",
+            "/lillianslibrary/film/the-social-network/": "lillianslibrary/film/the-social-network/",
+            "/chlo_e11/film/the-social-network/": "chlo_e11/film/the-social-network/",
+            "/rosie_c06/film/the-social-network/": "rosie_c06/film/the-social-network/",
+            "/balle/film/the-social-network/": "balle/film/the-social-network/",
+            "/eloiselebrun/film/the-social-network/": "eloiselebrun/film/the-social-network/",
+            "/toebeans222/film/the-social-network/": "toebeans222/film/the-social-network/",
+            "/estalactitera/film/the-social-network/": "estalactitera/film/the-social-network/",
+            "/hunsters/film/the-social-network/": "hunsters/film/the-social-network/",
+            "/direwolf1453/film/the-social-network/": "direwolf1453/film/the-social-network/",
+            "/skibidifilmm/film/the-social-network/": "skibidifilmm/film/the-social-network/",
+            "/dibosaur/film/the-social-network/": "dibosaur/film/the-social-network/",
+            "/elliexisted/film/the-social-network/": "elliexisted/film/the-social-network/",
+            "/fatherethereal/film/the-social-network/": "fatherethereal/film/the-social-network/",
+            "/larakatarina/film/the-social-network/": "larakatarina/film/the-social-network/",
+            "/soso04/film/the-social-network/": "soso04/film/the-social-network/",
+            "/gracie0319/film/the-social-network/": "gracie0319/film/the-social-network/",
+            "/sofifacup/film/the-social-network/": "sofifacup/film/the-social-network/",
+            "/ahalfwaydown/film/the-social-network/": "ahalfwaydown/film/the-social-network/",
+            "/giu333/film/the-social-network/": "giu333/film/the-social-network/",
+            "/luxcie/film/the-social-network/": "luxcie/film/the-social-network/",
+            "/liptozavrr/film/the-social-network/": "liptozavrr/film/the-social-network/",
+            "/mebiusqil/film/the-social-network/": "mebiusqil/film/the-social-network/",
+            "/cjcorneau27/film/the-social-network/": "cjcorneau27/film/the-social-network/",
+            "/crux013/film/the-social-network/": "crux013/film/the-social-network/",
+            "/jwhale19/film/the-social-network/": "jwhale19/film/the-social-network/",
+            "/vinifeba/film/the-social-network/": "vinifeba/film/the-social-network/",
+            "/entom13ed/film/the-social-network/": "entom13ed/film/the-social-network/",
+            "/amandamaille/film/the-social-network/": "amandamaille/film/the-social-network/",
+            "/ramurahman/film/the-social-network/": "ramurahman/film/the-social-network/",
+            "/ticohaha/film/the-social-network/": "ticohaha/film/the-social-network/",
+            "/clarasferreira/film/the-social-network/": "clarasferreira/film/the-social-network/",
+            "/kookadoo/film/the-social-network/1/": "kookadoo/film/the-social-network/1/",
+            "/elmayfieldss/film/the-social-network/": "elmayfieldss/film/the-social-network/",
+            "/bober1111/film/the-social-network/": "bober1111/film/the-social-network/",
+            "/claywmz/film/the-social-network/": "claywmz/film/the-social-network/",
+            "/fatimyu/film/the-social-network/": "fatimyu/film/the-social-network/",
+            "/santibruno__/film/the-social-network/": "santibruno__/film/the-social-network/",
+            "/romeapocock/film/the-social-network/": "romeapocock/film/the-social-network/",
+            "/leoklee/film/the-social-network/": "leoklee/film/the-social-network/",
+            "/mariiaclarita/film/the-social-network/": "mariiaclarita/film/the-social-network/",
+            "/barbz_a/film/the-social-network/": "barbz_a/film/the-social-network/",
+            "/fredhein/film/the-social-network/": "fredhein/film/the-social-network/",
+            "/forgettingmovie/film/the-social-network/": "forgettingmovie/film/the-social-network/",
+            "/esteljiyu/film/the-social-network/": "esteljiyu/film/the-social-network/",
+            "/cadburyforever/film/the-social-network/": "cadburyforever/film/the-social-network/",
+            "/carriee_/film/the-social-network/": "carriee_/film/the-social-network/",
+            "/jarvowarvo29/film/the-social-network/": "jarvowarvo29/film/the-social-network/",
+            "/kdcinema/film/the-social-network/": "kdcinema/film/the-social-network/",
+            "/user12561012/film/the-social-network/": "user12561012/film/the-social-network/",
+            "/paulinee1811/film/the-social-network/": "paulinee1811/film/the-social-network/",
+            "/filha_unica/film/the-social-network/": "filha_unica/film/the-social-network/",
+            "/ursuisntme/film/the-social-network/": "ursuisntme/film/the-social-network/",
+            "/rousrous/film/the-social-network/": "rousrous/film/the-social-network/",
+            "/baecorn/film/the-social-network/": "baecorn/film/the-social-network/",
+            "/telewx_x/film/the-social-network/": "telewx_x/film/the-social-network/",
+            "/justunknowngirl/film/the-social-network/": "justunknowngirl/film/the-social-network/",
+            "/sofiam747/film/the-social-network/": "sofiam747/film/the-social-network/",
+            "/katsvngel/film/the-social-network/": "katsvngel/film/the-social-network/",
+            "/johnfreakkenndy/film/the-social-network/": "johnfreakkenndy/film/the-social-network/",
+            "/octhason/film/the-social-network/": "octhason/film/the-social-network/",
+            "/evajl/film/the-social-network/": "evajl/film/the-social-network/",
+            "/olivianadori67/film/the-social-network/": "olivianadori67/film/the-social-network/",
+            "/reshraem/film/the-social-network/": "reshraem/film/the-social-network/",
+            "/kanye808x/film/the-social-network/": "kanye808x/film/the-social-network/",
+            "/ihatechessb/film/the-social-network/": "ihatechessb/film/the-social-network/",
+            "/creepy_emma/film/the-social-network/": "creepy_emma/film/the-social-network/",
+            "/manar123e2/film/the-social-network/": "manar123e2/film/the-social-network/",
+            "/32rs/film/the-social-network/": "32rs/film/the-social-network/",
+            "/monsieur_q/film/the-social-network/": "monsieur_q/film/the-social-network/",
+            "/lilasen4/film/the-social-network/": "lilasen4/film/the-social-network/",
+            "/trufales/film/the-social-network/": "trufales/film/the-social-network/",
+            "/mer0sh/film/the-social-network/": "mer0sh/film/the-social-network/",
+            "/arganehbn/film/the-social-network/": "arganehbn/film/the-social-network/",
+            "/zakariiii/film/the-social-network/": "zakariiii/film/the-social-network/",
+            "/tankleplot/film/the-social-network/1/": "tankleplot/film/the-social-network/1/",
+            "/tankleplot/film/the-social-network/": "tankleplot/film/the-social-network/",
+            "/petajebuh/film/the-social-network/": "petajebuh/film/the-social-network/",
+            "/gicol/film/the-social-network/": "gicol/film/the-social-network/",
+            "/therealcrizz/film/the-social-network/": "therealcrizz/film/the-social-network/",
+            "/edwardssxavier/film/the-social-network/": "edwardssxavier/film/the-social-network/",
+            "/noirnoor7/film/the-social-network/": "noirnoor7/film/the-social-network/",
+            "/kyokusanagi/film/the-social-network/": "kyokusanagi/film/the-social-network/",
+            "/carter_verse/film/the-social-network/": "carter_verse/film/the-social-network/",
+            "/mollieturdpile/film/the-social-network/": "mollieturdpile/film/the-social-network/",
+            "/aoma/film/the-social-network/": "aoma/film/the-social-network/",
+            "/keithc97/film/the-social-network/": "keithc97/film/the-social-network/",
+            "/sophiemuessel09/film/the-social-network/": "sophiemuessel09/film/the-social-network/",
+            "/itslo_06/film/the-social-network/": "itslo_06/film/the-social-network/",
+            "/angrydorito909/film/the-social-network/": "angrydorito909/film/the-social-network/",
+            "/floressssecas/film/the-social-network/1/": "floressssecas/film/the-social-network/1/",
+            "/joanfenoll/film/the-social-network/": "joanfenoll/film/the-social-network/",
+            "/mmelissaaaa/film/the-social-network/": "mmelissaaaa/film/the-social-network/",
+            "/leilaa161/film/the-social-network/": "leilaa161/film/the-social-network/",
+            "/daviddd_8/film/the-social-network/": "daviddd_8/film/the-social-network/",
+            "/montelipton/film/the-social-network/": "montelipton/film/the-social-network/",
+            "/matheusnuness/film/the-social-network/": "matheusnuness/film/the-social-network/",
+            "/trener_mihail/film/the-social-network/": "trener_mihail/film/the-social-network/",
+            "/arxujozz/film/the-social-network/": "arxujozz/film/the-social-network/",
+            "/emuliik/film/the-social-network/1/": "emuliik/film/the-social-network/1/",
+            "/paulaa235/film/the-social-network/7/": "paulaa235/film/the-social-network/7/",
+            "/louisesvh333/film/the-social-network/": "louisesvh333/film/the-social-network/",
+            "/aik0_dst/film/the-social-network/": "aik0_dst/film/the-social-network/",
+            "/willlbaker/film/the-social-network/": "willlbaker/film/the-social-network/",
+            "/arnfinn_/film/the-social-network/": "arnfinn_/film/the-social-network/",
+            "/ghostmelk/film/the-social-network/": "ghostmelk/film/the-social-network/",
+            "/haydleton/film/the-social-network/": "haydleton/film/the-social-network/",
+            "/giulio_0705/film/the-social-network/": "giulio_0705/film/the-social-network/",
+            "/zsomiprincess/film/the-social-network/": "zsomiprincess/film/the-social-network/",
+            "/walterwhite2912/film/the-social-network/": "walterwhite2912/film/the-social-network/",
+            "/melitacruces/film/the-social-network/": "melitacruces/film/the-social-network/",
+            "/vindrazel/film/the-social-network/": "vindrazel/film/the-social-network/",
+            "/elisasayuri/film/the-social-network/": "elisasayuri/film/the-social-network/",
+            "/noahdelaney17/film/the-social-network/": "noahdelaney17/film/the-social-network/",
+            "/chl0e_isabella/film/the-social-network/": "chl0e_isabella/film/the-social-network/",
+            "/zayris/film/the-social-network/": "zayris/film/the-social-network/",
+            "/leezyyy/film/the-social-network/": "leezyyy/film/the-social-network/",
+            "/arthurbitten/film/the-social-network/": "arthurbitten/film/the-social-network/",
+            "/emilyvictor9763/film/the-social-network/": "emilyvictor9763/film/the-social-network/",
+            "/martinagaj/film/the-social-network/": "martinagaj/film/the-social-network/",
+            "/theresa_bat/film/the-social-network/": "theresa_bat/film/the-social-network/",
+            "/noperk/film/the-social-network/": "noperk/film/the-social-network/",
+            "/jaiett/film/the-social-network/": "jaiett/film/the-social-network/",
+            "/loaff_6737/film/the-social-network/": "loaff_6737/film/the-social-network/",
+            "/maupsd/film/the-social-network/": "maupsd/film/the-social-network/",
+            "/tanishtha/film/the-social-network/": "tanishtha/film/the-social-network/",
+            "/justinbe/film/the-social-network/": "justinbe/film/the-social-network/",
+            "/pinkpeachtea/film/the-social-network/": "pinkpeachtea/film/the-social-network/",
+            "/dclank/film/the-social-network/1/": "dclank/film/the-social-network/1/",
+            "/dariow05/film/the-social-network/": "dariow05/film/the-social-network/",
+            "/st4rman1989/film/the-social-network/": "st4rman1989/film/the-social-network/",
+            "/not_paulux/film/the-social-network/": "not_paulux/film/the-social-network/",
+            "/satvir/film/the-social-network/": "satvir/film/the-social-network/",
+            "/qwxzcv/film/the-social-network/": "qwxzcv/film/the-social-network/",
+            "/rgcrgc/film/the-social-network/": "rgcrgc/film/the-social-network/",
+            "/loafofbreadbun/film/the-social-network/": "loafofbreadbun/film/the-social-network/",
+            "/miltsakouli/film/the-social-network/": "miltsakouli/film/the-social-network/",
+            "/ailst/film/the-social-network/": "ailst/film/the-social-network/",
+            "/julianotizy/film/the-social-network/": "julianotizy/film/the-social-network/",
+            "/gabriel200828/film/the-social-network/": "gabriel200828/film/the-social-network/",
+            "/xave_2010/film/the-social-network/": "xave_2010/film/the-social-network/",
+            "/davidlistheking/film/the-social-network/": "davidlistheking/film/the-social-network/",
+            "/jonapddddddd/film/the-social-network/": "jonapddddddd/film/the-social-network/",
+            "/veeveekehto/film/the-social-network/": "veeveekehto/film/the-social-network/",
+            "/77rye/film/the-social-network/": "77rye/film/the-social-network/",
+            "/kumo_10/film/the-social-network/": "kumo_10/film/the-social-network/",
+            "/inesdmy/film/the-social-network/": "inesdmy/film/the-social-network/",
+            "/jbecahappy/film/the-social-network/": "jbecahappy/film/the-social-network/",
+            "/masolivagant/film/the-social-network/": "masolivagant/film/the-social-network/",
+            "/dan_k/film/the-social-network/": "dan_k/film/the-social-network/",
+            "/666canon/film/the-social-network/": "666canon/film/the-social-network/",
+            "/avelagrima/film/the-social-network/": "avelagrima/film/the-social-network/",
+            "/maxomaxn/film/the-social-network/": "maxomaxn/film/the-social-network/",
+            "/mateo296/film/the-social-network/": "mateo296/film/the-social-network/",
+            "/cormaccc/film/the-social-network/": "cormaccc/film/the-social-network/",
+            "/hashtagneeddat/film/the-social-network/": "hashtagneeddat/film/the-social-network/",
+            "/magom_/film/the-social-network/": "magom_/film/the-social-network/",
+            "/addison_cb/film/the-social-network/1/": "addison_cb/film/the-social-network/1/",
+            "/amytisss/film/the-social-network/": "amytisss/film/the-social-network/",
+            "/b3nt03768/film/the-social-network/": "b3nt03768/film/the-social-network/",
+            "/akariiiii/film/the-social-network/": "akariiiii/film/the-social-network/",
+            "/emmertjeee/film/the-social-network/": "emmertjeee/film/the-social-network/",
+            "/juancgo/film/the-social-network/": "juancgo/film/the-social-network/",
+            "/israsall/film/the-social-network/": "israsall/film/the-social-network/",
+            "/offtherrecord/film/the-social-network/": "offtherrecord/film/the-social-network/",
+            "/seywow/film/the-social-network/": "seywow/film/the-social-network/",
+            "/makaroon432/film/the-social-network/": "makaroon432/film/the-social-network/",
+            "/mathewstones/film/the-social-network/": "mathewstones/film/the-social-network/",
+            "/badjunerising/film/the-social-network/1/": "badjunerising/film/the-social-network/1/",
+            "/maxb21/film/the-social-network/": "maxb21/film/the-social-network/",
+            "/dxsalvatore/film/the-social-network/": "dxsalvatore/film/the-social-network/",
+            "/444sese/film/the-social-network/": "444sese/film/the-social-network/",
+            "/aging_broad/film/the-social-network/": "aging_broad/film/the-social-network/",
+            "/crableggednoah/film/the-social-network/": "crableggednoah/film/the-social-network/",
+            "/uerdem/film/the-social-network/": "uerdem/film/the-social-network/",
+            "/lilou_vglt/film/the-social-network/": "lilou_vglt/film/the-social-network/",
+            "/yektapapi64/film/the-social-network/": "yektapapi64/film/the-social-network/",
+            "/cadburyforever/film/the-social-network/1/": "cadburyforever/film/the-social-network/1/",
+            "/past_l/film/the-social-network/": "past_l/film/the-social-network/",
+            "/naturecat/film/the-social-network/": "naturecat/film/the-social-network/",
+            "/destluvseobi/film/the-social-network/": "destluvseobi/film/the-social-network/",
+            "/m4hey/film/the-social-network/": "m4hey/film/the-social-network/",
+            "/lorenabertuci/film/the-social-network/": "lorenabertuci/film/the-social-network/",
+            "/norovy/film/the-social-network/": "norovy/film/the-social-network/",
+            "/arleysobased/film/the-social-network/": "arleysobased/film/the-social-network/",
+            "/pancakes67/film/the-social-network/": "pancakes67/film/the-social-network/",
+            "/elmcup/film/the-social-network/": "elmcup/film/the-social-network/",
+            "/aaapetersen/film/the-social-network/": "aaapetersen/film/the-social-network/",
+            "/becabritinho/film/the-social-network/": "becabritinho/film/the-social-network/",
+            "/feliumn/film/the-social-network/": "feliumn/film/the-social-network/",
+            "/yawiz45/film/the-social-network/": "yawiz45/film/the-social-network/",
+            "/yseniabee/film/the-social-network/": "yseniabee/film/the-social-network/",
+            "/danielabr15/film/the-social-network/1/": "danielabr15/film/the-social-network/1/",
+            "/c00lrat69/film/the-social-network/": "c00lrat69/film/the-social-network/",
+            "/charley_14/film/the-social-network/": "charley_14/film/the-social-network/",
+            "/imdarpo/film/the-social-network/": "imdarpo/film/the-social-network/",
+            "/biancatttt/film/the-social-network/": "biancatttt/film/the-social-network/",
+            "/nelly_htgs/film/the-social-network/": "nelly_htgs/film/the-social-network/",
+            "/thenutellalover/film/the-social-network/": "thenutellalover/film/the-social-network/",
+            "/savnut/film/the-social-network/": "savnut/film/the-social-network/",
+            "/joaquinsfilth/film/the-social-network/": "joaquinsfilth/film/the-social-network/",
+            "/livethecha0s/film/the-social-network/": "livethecha0s/film/the-social-network/",
+            "/futur3put0/film/the-social-network/": "futur3put0/film/the-social-network/",
+            "/lrkpotter/film/the-social-network/": "lrkpotter/film/the-social-network/",
+            "/damned_darlings/film/the-social-network/": "damned_darlings/film/the-social-network/",
+            "/zwian/film/the-social-network/": "zwian/film/the-social-network/",
+            "/consteladita/film/the-social-network/": "consteladita/film/the-social-network/",
+            "/arlesitap/film/the-social-network/": "arlesitap/film/the-social-network/",
+            "/xdkl/film/the-social-network/": "xdkl/film/the-social-network/",
+            "/emilyschuster/film/the-social-network/": "emilyschuster/film/the-social-network/",
+            "/rgann/film/the-social-network/": "rgann/film/the-social-network/",
+            "/ttkmax/film/the-social-network/": "ttkmax/film/the-social-network/",
+            "/oliver_thompson/film/the-social-network/": "oliver_thompson/film/the-social-network/",
+            "/emmanouelap/film/the-social-network/": "emmanouelap/film/the-social-network/",
+            "/jimibee/film/the-social-network/": "jimibee/film/the-social-network/",
+            "/crackkrown/film/the-social-network/": "crackkrown/film/the-social-network/",
+            "/abootrs/film/the-social-network/": "abootrs/film/the-social-network/",
+            "/izbirds/film/the-social-network/": "izbirds/film/the-social-network/",
+            "/jchaodubs/film/the-social-network/": "jchaodubs/film/the-social-network/",
+            "/graham10/film/the-social-network/": "graham10/film/the-social-network/",
+            "/avoidlogan/film/the-social-network/": "avoidlogan/film/the-social-network/",
+            "/mbbstt/film/the-social-network/1/": "mbbstt/film/the-social-network/1/",
+            "/jacksimpson333/film/the-social-network/": "jacksimpson333/film/the-social-network/",
+            "/ennegrete/film/the-social-network/": "ennegrete/film/the-social-network/",
+            "/lamingtonyum/film/the-social-network/": "lamingtonyum/film/the-social-network/",
+            "/sebasquin23/film/the-social-network/": "sebasquin23/film/the-social-network/",
+            "/derekm18/film/the-social-network/": "derekm18/film/the-social-network/",
+            "/sverve/film/the-social-network/": "sverve/film/the-social-network/",
+            "/lynewill/film/the-social-network/": "lynewill/film/the-social-network/",
+            "/realslimlizzie/film/the-social-network/": "realslimlizzie/film/the-social-network/",
+            "/iwuvtheminions/film/the-social-network/": "iwuvtheminions/film/the-social-network/",
+            "/mrodri6/film/the-social-network/": "mrodri6/film/the-social-network/",
+            "/hunter221/film/the-social-network/": "hunter221/film/the-social-network/",
+            "/bell2210/film/the-social-network/": "bell2210/film/the-social-network/",
+            "/andrewpass/film/the-social-network/": "andrewpass/film/the-social-network/",
+            "/pysics/film/the-social-network/": "pysics/film/the-social-network/",
+            "/vicrpompeo/film/the-social-network/1/": "vicrpompeo/film/the-social-network/1/",
+            "/jairoo/film/the-social-network/": "jairoo/film/the-social-network/",
+            "/chodi/film/the-social-network/": "chodi/film/the-social-network/",
+            "/promisesnotkept/film/the-social-network/1/": "promisesnotkept/film/the-social-network/1/",
+            "/promisesnotkept/film/the-social-network/": "promisesnotkept/film/the-social-network/",
+            "/moviewatcher229/film/the-social-network/1/": "moviewatcher229/film/the-social-network/1/",
+            "/papian/film/the-social-network/": "papian/film/the-social-network/",
+            "/griffco3/film/the-social-network/": "griffco3/film/the-social-network/",
+            "/junin_sccp/film/the-social-network/": "junin_sccp/film/the-social-network/",
+            "/mad2line/film/the-social-network/": "mad2line/film/the-social-network/",
+            "/lugoboss/film/the-social-network/": "lugoboss/film/the-social-network/",
+            "/wcarruthers06/film/the-social-network/": "wcarruthers06/film/the-social-network/",
+            "/elijah_fw05/film/the-social-network/": "elijah_fw05/film/the-social-network/",
+            "/euijypoo/film/the-social-network/": "euijypoo/film/the-social-network/",
+            "/hudsonporter/film/the-social-network/": "hudsonporter/film/the-social-network/",
+            "/kg91/film/the-social-network/": "kg91/film/the-social-network/",
+            "/abhi_shenoy/film/the-social-network/": "abhi_shenoy/film/the-social-network/",
+            "/makin/film/the-social-network/": "makin/film/the-social-network/",
+            "/ghalasdairy/film/the-social-network/": "ghalasdairy/film/the-social-network/",
+            "/goddessdivine11/film/the-social-network/": "goddessdivine11/film/the-social-network/",
+            "/nandanaa_/film/the-social-network/": "nandanaa_/film/the-social-network/",
+            "/blurpsy/film/the-social-network/": "blurpsy/film/the-social-network/",
+            "/chemicalmiracle/film/the-social-network/": "chemicalmiracle/film/the-social-network/",
+            "/jack_oc44/film/the-social-network/": "jack_oc44/film/the-social-network/",
+            "/sonny_23/film/the-social-network/": "sonny_23/film/the-social-network/",
+            "/marcelodg/film/the-social-network/1/": "marcelodg/film/the-social-network/1/",
+            "/miolybiwllsf/film/the-social-network/": "miolybiwllsf/film/the-social-network/",
+            "/tbretl/film/the-social-network/": "tbretl/film/the-social-network/",
+            "/baylenslansky/film/the-social-network/": "baylenslansky/film/the-social-network/",
+            "/revanthearbiter/film/the-social-network/": "revanthearbiter/film/the-social-network/",
+            "/corey_lee/film/the-social-network/": "corey_lee/film/the-social-network/",
+            "/milicailic27/film/the-social-network/": "milicailic27/film/the-social-network/",
+            "/narutouzuyeet/film/the-social-network/": "narutouzuyeet/film/the-social-network/",
+            "/1consci0usd34th/film/the-social-network/": "1consci0usd34th/film/the-social-network/",
+            "/jason_noel/film/the-social-network/": "jason_noel/film/the-social-network/",
+            "/derniereseance/film/the-social-network/": "derniereseance/film/the-social-network/",
+            "/yilmayo/film/the-social-network/": "yilmayo/film/the-social-network/",
+            "/alomr/film/the-social-network/": "alomr/film/the-social-network/",
+            "/maxise/film/the-social-network/": "maxise/film/the-social-network/",
+            "/hamzaortaoglan/film/the-social-network/": "hamzaortaoglan/film/the-social-network/",
+            "/fouad20/film/the-social-network/1/": "fouad20/film/the-social-network/1/",
+            "/b4xt3rr/film/the-social-network/": "b4xt3rr/film/the-social-network/",
+            "/janerbaner13/film/the-social-network/": "janerbaner13/film/the-social-network/",
+            "/anaeu22_/film/the-social-network/": "anaeu22_/film/the-social-network/",
+            "/stefanobravas/film/the-social-network/": "stefanobravas/film/the-social-network/",
+            "/danthepa/film/the-social-network/": "danthepa/film/the-social-network/",
+            "/jdanielatlas/film/the-social-network/2/": "jdanielatlas/film/the-social-network/2/",
+            "/mariatoa_kf/film/the-social-network/": "mariatoa_kf/film/the-social-network/",
+            "/ultraminertron/film/the-social-network/": "ultraminertron/film/the-social-network/",
+            "/polsenn/film/the-social-network/": "polsenn/film/the-social-network/",
+            "/curahee/film/the-social-network/": "curahee/film/the-social-network/",
+            "/doodle890/film/the-social-network/": "doodle890/film/the-social-network/",
+            "/aparsons/film/the-social-network/1/": "aparsons/film/the-social-network/1/",
+            "/jgravey/film/the-social-network/": "jgravey/film/the-social-network/",
+            "/allendammit/film/the-social-network/": "allendammit/film/the-social-network/",
+            "/vid30tape/film/the-social-network/": "vid30tape/film/the-social-network/",
+            "/libbiie/film/the-social-network/": "libbiie/film/the-social-network/",
+            "/geosoto/film/the-social-network/": "geosoto/film/the-social-network/",
+            "/lilshatzie/film/the-social-network/1/": "lilshatzie/film/the-social-network/1/",
+            "/brbemvlvr/film/the-social-network/": "brbemvlvr/film/the-social-network/",
+            "/cregwalker/film/the-social-network/": "cregwalker/film/the-social-network/",
+            "/ngkottury/film/the-social-network/": "ngkottury/film/the-social-network/",
+            "/nickadezmo/film/the-social-network/": "nickadezmo/film/the-social-network/",
+            "/gracemarzo/film/the-social-network/": "gracemarzo/film/the-social-network/",
+            "/harrisonkrebs/film/the-social-network/5/": "harrisonkrebs/film/the-social-network/5/",
+            "/vsqz_vicente07/film/the-social-network/": "vsqz_vicente07/film/the-social-network/",
+            "/diferal1926/film/the-social-network/": "diferal1926/film/the-social-network/",
+            "/agent_orange796/film/the-social-network/": "agent_orange796/film/the-social-network/",
+            "/kittentraps/film/the-social-network/3/": "kittentraps/film/the-social-network/3/",
+            "/jbliix/film/the-social-network/": "jbliix/film/the-social-network/",
+            "/enzocosenza/film/the-social-network/": "enzocosenza/film/the-social-network/",
+            "/miyinao/film/the-social-network/3/": "miyinao/film/the-social-network/3/",
+            "/dhiia/film/the-social-network/": "dhiia/film/the-social-network/",
+            "/natazha2345678/film/the-social-network/": "natazha2345678/film/the-social-network/",
+            "/finabin/film/the-social-network/5/": "finabin/film/the-social-network/5/",
+            "/thebowencasino/film/the-social-network/": "thebowencasino/film/the-social-network/",
+            "/allennnnnnn/film/the-social-network/1/": "allennnnnnn/film/the-social-network/1/",
+            "/allennnnnnn/film/the-social-network/": "allennnnnnn/film/the-social-network/",
+            "/taylorala04/film/the-social-network/": "taylorala04/film/the-social-network/",
+            "/pochitt/film/the-social-network/": "pochitt/film/the-social-network/",
+            "/rosx2/film/the-social-network/": "rosx2/film/the-social-network/",
+            "/gouflix/film/the-social-network/": "gouflix/film/the-social-network/",
+            "/vitor_tivor/film/the-social-network/": "vitor_tivor/film/the-social-network/",
+            "/reasfilmstudio/film/the-social-network/4/": "reasfilmstudio/film/the-social-network/4/",
+            "/maggieeee03/film/the-social-network/": "maggieeee03/film/the-social-network/",
+            "/taytayokocha/film/the-social-network/": "taytayokocha/film/the-social-network/",
+            "/musannif9/film/the-social-network/": "musannif9/film/the-social-network/",
+            "/rs76/film/the-social-network/2/": "rs76/film/the-social-network/2/"
+          },
+          "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+          "reviews_sem_data": 0,
+          "janela_temporal": "nao_calculada (depende de data)",
+          "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+          "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+          "texto": "integral declarado pelo exportador (truncada=false)",
+          "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+          "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+        },
+        "paises_tmdb": [
+          "US"
+        ]
+      },
+      "buckets": [
+        {
+          "bucket": "negativas",
+          "alvo": 40,
+          "modo": "reduzido",
+          "estado_piso": "completa",
+          "n_validas": 32,
+          "composicao_alvo": {
+            "0.5": 2,
+            "1.0": 6,
+            "1.5": 3,
+            "2.0": 29
+          },
+          "composicao_atingida": {
+            "0.5": 11,
+            "1.0": 3,
+            "1.5": 10,
+            "2.0": 8
+          },
+          "cascata_por_degrau": {
+            "150": 32
+          },
+          "deficit_redistribuido": 16,
+          "distribuicao_pagina_origem": {
+            "n": 32,
+            "min": 1,
+            "max": 1,
+            "p5": 1,
+            "p50": 1,
+            "p95": 1,
+            "fracao_profunda": null
+          },
+          "janela_amostra": {
+            "n": 32,
+            "min": "2026-10-14",
+            "max": "2026-12-01",
+            "p5": "2026-10-26",
+            "p50": "2026-11-22",
+            "p95": "2026-11-29"
+          },
+          "niveis": [
+            {
+              "nivel": 0.5,
+              "n_validas": 11,
+              "n_alvo": 2,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 0,
+              "n_descartadas_curtas": 25,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 0,
+                "abaixo_min_chars": 25,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            },
+            {
+              "nivel": 1.0,
+              "n_validas": 3,
+              "n_alvo": 6,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 1,
+              "n_descartadas_curtas": 32,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 1,
+                "abaixo_min_chars": 32,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            },
+            {
+              "nivel": 1.5,
+              "n_validas": 10,
+              "n_alvo": 3,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 0,
+              "n_descartadas_curtas": 25,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 0,
+                "abaixo_min_chars": 25,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0,
+                "resumo_de_trama": 1
+              },
+              "paginas_buscadas": 0
+            },
+            {
+              "nivel": 2.0,
+              "n_validas": 8,
+              "n_alvo": 29,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 1,
+              "n_descartadas_curtas": 27,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 1,
+                "abaixo_min_chars": 27,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            }
+          ],
+          "temas": [
+            {
+              "tema": "Personagem principal detestável e misógino",
+              "mencoes_aproximadas": 14,
+              "n_reviews_analisadas": 32,
+              "exemplo_parafraseado": "Reviews criticam que o protagonista é retratado como uma pessoa desprezível, egoísta e misógina, e que o filme não oferece nuances ou consequências para esse comportamento, tornando a experiência desagradável.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "Várias reviews criticam que o protagonista é retratado como uma pessoa desprezível, egoísta e misógina, e que o filme não oferece nuances ou consequências para esse comportamento, tornando a experiência desagradável."
+            },
+            {
+              "tema": "Ritmo lento e tédio",
+              "mencoes_aproximadas": 9,
+              "n_reviews_analisadas": 32,
+              "exemplo_parafraseado": "Espectadores descrevem o filme como entediante e arrastado, com dificuldade em manter o interesse ao longo da projeção.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "Alguns espectadores descrevem o filme como entediante e arrastado, com dificuldade em manter o interesse ao longo da projeção."
+            },
+            {
+              "tema": "Retrato estereotipado e sexista de mulheres",
+              "mencoes_aproximadas": 7,
+              "n_reviews_analisadas": 32,
+              "exemplo_parafraseado": "Há críticas de que as personagens femininas são reduzidas a objetos ou estereótipos, sem profundidade, e que o filme reproduz uma visão de mundo misógina.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Tratamento superficial de temas complexos",
+              "mencoes_aproximadas": 6,
+              "n_reviews_analisadas": 32,
+              "exemplo_parafraseado": "O filme é acusado de não aprofundar questões como a criação do Facebook, os processos judiciais ou as relações pessoais, soando artificial e sem empatia.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Roteiro e montagem fracos",
+              "mencoes_aproximadas": 5,
+              "n_reviews_analisadas": 32,
+              "exemplo_parafraseado": "Reviews apontam que os diálogos soam artificiais e que a montagem, com idas e vindas, não funciona, prejudicando o envolvimento com a história.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "Algumas reviews apontam que os diálogos soam artificiais e que a montagem, com idas e vindas, não funciona, prejudicando o envolvimento com a história."
+            },
+            {
+              "tema": "Desconexão com a realidade e glamourização",
+              "mencoes_aproximadas": 4,
+              "n_reviews_analisadas": 32,
+              "exemplo_parafraseado": "Espectadores sentem que o filme romantiza a vida de ricos em Harvard ou falha em retratar a real personalidade de Mark Zuckerberg, gerando incômodo.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "Certos espectadores sentem que o filme romantiza a vida de ricos em Harvard ou falha em retratar a real personalidade de Mark Zuckerberg, gerando incômodo."
+            }
+          ],
+          "observacao_geral": "As reviews negativas destacam principalmente o protagonista detestável e misógino, o ritmo lento e o retrato estereotipado de mulheres, resultando em uma experiência considerada entediante e superficial.",
+          "idioma_invalido": false,
+          "escopo_suspeito": false,
+          "share_real": 4
+        },
+        {
+          "bucket": "medianas",
+          "alvo": 40,
+          "modo": "completo",
+          "estado_piso": "completa",
+          "n_validas": 40,
+          "composicao_alvo": {
+            "2.5": 6,
+            "3.0": 34
+          },
+          "composicao_atingida": {
+            "2.5": 15,
+            "3.0": 25
+          },
+          "cascata_por_degrau": {
+            "150": 40
+          },
+          "deficit_redistribuido": 9,
+          "distribuicao_pagina_origem": {
+            "n": 40,
+            "min": 1,
+            "max": 1,
+            "p5": 1,
+            "p50": 1,
+            "p95": 1,
+            "fracao_profunda": null
+          },
+          "janela_amostra": {
+            "n": 40,
+            "min": "2026-06-18",
+            "max": "2026-12-03",
+            "p5": "2026-11-06",
+            "p50": "2026-11-28",
+            "p95": "2026-12-02"
+          },
+          "niveis": [
+            {
+              "nivel": 2.5,
+              "n_validas": 15,
+              "n_alvo": 6,
+              "n_brutas": 108,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 0,
+              "n_descartadas_curtas": 86,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 0,
+                "abaixo_min_chars": 86,
+                "excedente_cota": 7,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            },
+            {
+              "nivel": 3.0,
+              "n_validas": 25,
+              "n_alvo": 34,
+              "n_brutas": 108,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 2,
+              "n_descartadas_curtas": 81,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 2,
+                "abaixo_min_chars": 81,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            }
+          ],
+          "temas": [
+            {
+              "tema": "Personagens antipáticos e difícil de torcer",
+              "mencoes_aproximadas": 8,
+              "n_reviews_analisadas": 40,
+              "exemplo_parafraseado": "Reviews medianas relatam que nenhum personagem desperta simpatia, o que torna a experiência mais árdua, embora isso evidencie a qualidade das atuações.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "Várias reviews medianas relatam que nenhum personagem desperta simpatia, o que torna a experiência mais árdua, embora isso evidencie a qualidade das atuações."
+            },
+            {
+              "tema": "Expectativa frustrada pelo hype",
+              "mencoes_aproximadas": 7,
+              "n_reviews_analisadas": 40,
+              "exemplo_parafraseado": "Este grupo destaca que o filme não correspondeu ao enorme prestígio que recebeu, soando apenas razoável em vez de excepcional.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Ritmo irregular e tédio",
+              "mencoes_aproximadas": 7,
+              "n_reviews_analisadas": 40,
+              "exemplo_parafraseado": "As reviews medianas apontam que, após um início envolvente, a narrativa perde fôlego e se arrasta, causando tédio em certos momentos.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "As reviews medianas apontam que, após um início envolvente, a narrativa perde fôlego e se arrasta, causando tédio em vários momentos."
+            },
+            {
+              "tema": "Atuações elogiadas",
+              "mencoes_aproximadas": 6,
+              "n_reviews_analisadas": 40,
+              "exemplo_parafraseado": "O elenco é exaltado, com destaque para a dupla principal, cujas performances são consideradas o ponto alto do longa.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "O elenco é frequentemente exaltado, com destaque para a dupla principal, cujas performances são consideradas o ponto alto do longa."
+            },
+            {
+              "tema": "Roteiro artificial e superficial",
+              "mencoes_aproximadas": 5,
+              "n_reviews_analisadas": 40,
+              "exemplo_parafraseado": "Críticas medianas consideram que a trama soa fabricada e simplifica demais os acontecimentos, deixando de lado aspectos essenciais.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "Algumas críticas medianas consideram que a trama soa fabricada e simplifica demais os acontecimentos, deixando de lado aspectos essenciais."
+            },
+            {
+              "tema": "Direção e fotografia eficientes",
+              "mencoes_aproximadas": 4,
+              "n_reviews_analisadas": 40,
+              "exemplo_parafraseado": "A realização de David Fincher é elogiada pela competência técnica, mas tais qualidades não bastam para empolgar este grupo.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            }
+          ],
+          "observacao_geral": "As reviews medianas apontam para uma recepção morna: reconhecem a qualidade das atuações e da direção, mas criticam o ritmo arrastado, a falta de carisma dos personagens e a expectativa não correspondida. Este grupo não se mostra entusiasmado com o conjunto da obra.",
+          "idioma_invalido": false,
+          "escopo_suspeito": false,
+          "share_real": 18
+        },
+        {
+          "bucket": "positivas",
+          "alvo": 40,
+          "modo": "reduzido",
+          "estado_piso": "completa",
+          "n_validas": 34,
+          "composicao_alvo": {
+            "3.5": 8,
+            "4.0": 17,
+            "4.5": 6,
+            "5.0": 9
+          },
+          "composicao_atingida": {
+            "3.5": 6,
+            "4.0": 11,
+            "4.5": 8,
+            "5.0": 9
+          },
+          "cascata_por_degrau": {
+            "150": 34
+          },
+          "deficit_redistribuido": 2,
+          "distribuicao_pagina_origem": {
+            "n": 34,
+            "min": 1,
+            "max": 1,
+            "p5": 1,
+            "p50": 1,
+            "p95": 1,
+            "fracao_profunda": null
+          },
+          "janela_amostra": {
+            "n": 34,
+            "min": "2021-09-18",
+            "max": "2026-12-03",
+            "p5": "2026-10-01",
+            "p50": "2026-12-02",
+            "p95": "2026-12-03"
+          },
+          "niveis": [
+            {
+              "nivel": 3.5,
+              "n_validas": 6,
+              "n_alvo": 8,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 1,
+              "n_descartadas_curtas": 29,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 1,
+                "abaixo_min_chars": 29,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            },
+            {
+              "nivel": 4.0,
+              "n_validas": 11,
+              "n_alvo": 17,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 0,
+              "n_descartadas_curtas": 25,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 0,
+                "abaixo_min_chars": 25,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            },
+            {
+              "nivel": 4.5,
+              "n_validas": 8,
+              "n_alvo": 6,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 0,
+              "n_descartadas_curtas": 28,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 0,
+                "abaixo_min_chars": 28,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            },
+            {
+              "nivel": 5.0,
+              "n_validas": 9,
+              "n_alvo": 9,
+              "n_brutas": 36,
+              "filtro_aplicado": 150,
+              "n_sem_nota": 0,
+              "n_descartadas_spoiler": 1,
+              "n_descartadas_curtas": 26,
+              "n_descartadas_truncamento": 0,
+              "n_indisponivel_truncamento": 0,
+              "motivos_descarte": {
+                "truncada_sem_texto": 0,
+                "spoiler": 1,
+                "abaixo_min_chars": 26,
+                "excedente_cota": 0,
+                "duplicata": 0,
+                "outros": 0
+              },
+              "paginas_buscadas": 0
+            }
+          ],
+          "temas": [
+            {
+              "tema": "Atuações e elenco",
+              "mencoes_aproximadas": 20,
+              "n_reviews_analisadas": 34,
+              "exemplo_parafraseado": "O elenco é exaltado por sua qualidade, com destaque para a atuação de Jesse Eisenberg como uma figura desagradável e para a presença carismática de Andrew Garfield, que conquista a simpatia do público.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Direção de David Fincher",
+              "mencoes_aproximadas": 10,
+              "n_reviews_analisadas": 34,
+              "exemplo_parafraseado": "A direção de Fincher é elogiada por sua precisão, ritmo envolvente e capacidade de transformar uma história aparentemente burocrática em algo tenso e cinematograficamente elegante.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Roteiro e diálogos",
+              "mencoes_aproximadas": 9,
+              "n_reviews_analisadas": 34,
+              "exemplo_parafraseado": "O roteiro de Aaron Sorkin é destacado pela inteligência e pela agilidade dos diálogos, que mantêm o interesse mesmo em cenas de tribunal ou de discussões corporativas.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Trilha sonora e som",
+              "mencoes_aproximadas": 6,
+              "n_reviews_analisadas": 34,
+              "exemplo_parafraseado": "A trilha sonora de Trent Reznor e Atticus Ross é lembrada como marcante, e o desenho de som é elogiado por detalhes sutis que reforçam a atmosfera.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Tensão e entretenimento",
+              "mencoes_aproximadas": 5,
+              "n_reviews_analisadas": 34,
+              "exemplo_parafraseado": "O filme é descrito como surpreendentemente tenso e envolvente, capaz de prender a atenção do início ao fim, mesmo para quem já conhece a história.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Crítica ao universo das startups",
+              "mencoes_aproximadas": 4,
+              "n_reviews_analisadas": 34,
+              "exemplo_parafraseado": "Reviews refletem sobre como o filme retrata a ambição, a traição e a competitividade no mundo das empresas de tecnologia, com uma visão crítica das relações pessoais em meio ao sucesso.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "Algumas reviews refletem sobre como o filme retrata a ambição, a traição e a competitividade no mundo das empresas de tecnologia, com uma visão crítica das relações pessoais em meio ao sucesso."
+            }
+          ],
+          "observacao_geral": "As reviews positivas destacam especialmente as atuações, a direção de Fincher e o roteiro afiado, valorizando a capacidade do filme de tornar envolvente uma história sobre a criação de uma rede social. Este grupo também elogia a trilha sonora e a tensão construída, ainda que alguns apontem ressalvas pontuais.",
+          "idioma_invalido": false,
+          "escopo_suspeito": false,
+          "share_real": 78
+        }
+      ],
+      "eixos": {
+        "taxonomia_id": "ebab2667de74",
+        "margem": {
+          "lei": "lift^2 * n >= 2085136/1000000",
+          "constante_quadrada": [
+            2085136,
+            1000000
+          ],
+          "n": 32,
+          "limiar_pp": 25.53
+        },
+        "margem_lift_pp": 25.53,
+        "linhas": [
+          {
+            "eixo": "ritmo",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 11,
+                "de_n": 32,
+                "freq_pct": 34.4,
+                "lift_pp": 11.9,
+                "acima_da_margem": false,
+                "tema": "Ritmo lento e tédio",
+                "exemplo_parafraseado": "Espectadores descrevem o filme como entediante e arrastado, com dificuldade em manter o interesse ao longo da projeção.",
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 9,
+                "de_n": 40,
+                "freq_pct": 22.5,
+                "lift_pp": -11.9,
+                "acima_da_margem": false,
+                "tema": "Ritmo irregular e tédio",
+                "exemplo_parafraseado": "As reviews medianas apontam que, após um início envolvente, a narrativa perde fôlego e se arrasta, causando tédio em certos momentos.",
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 4,
+                "de_n": 34,
+                "freq_pct": 11.8,
+                "lift_pp": -22.6,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": null,
+              "medianas": null,
+              "positivas": null
+            }
+          },
+          {
+            "eixo": "atuacao",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 13,
+                "de_n": 32,
+                "freq_pct": 40.6,
+                "lift_pp": -21.1,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 14,
+                "de_n": 40,
+                "freq_pct": 35.0,
+                "lift_pp": -26.8,
+                "acima_da_margem": false,
+                "tema": "Atuações elogiadas",
+                "exemplo_parafraseado": "O elenco é exaltado, com destaque para a dupla principal, cujas performances são consideradas o ponto alto do longa.",
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 21,
+                "de_n": 34,
+                "freq_pct": 61.8,
+                "lift_pp": 21.1,
+                "acima_da_margem": false,
+                "tema": "Atuações e elenco",
+                "exemplo_parafraseado": "O elenco é exaltado por sua qualidade, com destaque para a atuação de Jesse Eisenberg como uma figura desagradável e para a presença carismática de Andrew Garfield, que conquista a simpatia do público.",
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": null,
+              "medianas": null,
+              "positivas": "frequencia"
+            }
+          },
+          {
+            "eixo": "direcao_imagem",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 1,
+                "de_n": 32,
+                "freq_pct": 3.1,
+                "lift_pp": -20.4,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 6,
+                "de_n": 40,
+                "freq_pct": 15.0,
+                "lift_pp": -8.5,
+                "acima_da_margem": false,
+                "tema": "Direção e fotografia eficientes",
+                "exemplo_parafraseado": "A realização de David Fincher é elogiada pela competência técnica, mas tais qualidades não bastam para empolgar este grupo.",
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 8,
+                "de_n": 34,
+                "freq_pct": 23.5,
+                "lift_pp": 8.5,
+                "acima_da_margem": false,
+                "tema": "Direção de David Fincher",
+                "exemplo_parafraseado": "A direção de Fincher é elogiada por sua precisão, ritmo envolvente e capacidade de transformar uma história aparentemente burocrática em algo tenso e cinematograficamente elegante.",
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": null,
+              "medianas": null,
+              "positivas": null
+            }
+          },
+          {
+            "eixo": "roteiro_estrutura",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 18,
+                "de_n": 32,
+                "freq_pct": 56.2,
+                "lift_pp": -8.5,
+                "acima_da_margem": false,
+                "tema": "Tratamento superficial de temas complexos",
+                "exemplo_parafraseado": "O filme é acusado de não aprofundar questões como a criação do Facebook, os processos judiciais ou as relações pessoais, soando artificial e sem empatia.",
+                "temas_no_mesmo_eixo": [
+                  "Roteiro e montagem fracos"
+                ]
+              },
+              "medianas": {
+                "mencoes": 23,
+                "de_n": 40,
+                "freq_pct": 57.5,
+                "lift_pp": -7.2,
+                "acima_da_margem": false,
+                "tema": "Personagens antipáticos e difícil de torcer",
+                "exemplo_parafraseado": "Reviews medianas relatam que nenhum personagem desperta simpatia, o que torna a experiência mais árdua, embora isso evidencie a qualidade das atuações.",
+                "temas_no_mesmo_eixo": [
+                  "Roteiro artificial e superficial"
+                ]
+              },
+              "positivas": {
+                "mencoes": 22,
+                "de_n": 34,
+                "freq_pct": 64.7,
+                "lift_pp": 7.2,
+                "acima_da_margem": false,
+                "tema": "Roteiro e diálogos",
+                "exemplo_parafraseado": "O roteiro de Aaron Sorkin é destacado pela inteligência e pela agilidade dos diálogos, que mantêm o interesse mesmo em cenas de tribunal ou de discussões corporativas.",
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": "frequencia",
+              "medianas": "frequencia",
+              "positivas": "frequencia"
+            }
+          },
+          {
+            "eixo": "som_trilha",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 3,
+                "de_n": 32,
+                "freq_pct": 9.4,
+                "lift_pp": -5.3,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 1,
+                "de_n": 40,
+                "freq_pct": 2.5,
+                "lift_pp": -12.2,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 5,
+                "de_n": 34,
+                "freq_pct": 14.7,
+                "lift_pp": 5.3,
+                "acima_da_margem": false,
+                "tema": "Trilha sonora e som",
+                "exemplo_parafraseado": "A trilha sonora de Trent Reznor e Atticus Ross é lembrada como marcante, e o desenho de som é elogiado por detalhes sutis que reforçam a atmosfera.",
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": null,
+              "medianas": null,
+              "positivas": null
+            }
+          },
+          {
+            "eixo": "tom_atmosfera",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 4,
+                "de_n": 32,
+                "freq_pct": 12.5,
+                "lift_pp": 5.0,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 3,
+                "de_n": 40,
+                "freq_pct": 7.5,
+                "lift_pp": -5.0,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 2,
+                "de_n": 34,
+                "freq_pct": 5.9,
+                "lift_pp": -6.6,
+                "acima_da_margem": false,
+                "tema": "Tensão e entretenimento",
+                "exemplo_parafraseado": "O filme é descrito como surpreendentemente tenso e envolvente, capaz de prender a atenção do início ao fim, mesmo para quem já conhece a história.",
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": null,
+              "medianas": null,
+              "positivas": null
+            }
+          },
+          {
+            "eixo": "impacto_emocional",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 16,
+                "de_n": 32,
+                "freq_pct": 50.0,
+                "lift_pp": 20.6,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 10,
+                "de_n": 40,
+                "freq_pct": 25.0,
+                "lift_pp": -25.0,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 10,
+                "de_n": 34,
+                "freq_pct": 29.4,
+                "lift_pp": -20.6,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": null,
+              "medianas": null,
+              "positivas": null
+            }
+          },
+          {
+            "eixo": "comparacoes",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 11,
+                "de_n": 32,
+                "freq_pct": 34.4,
+                "lift_pp": -3.9,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 12,
+                "de_n": 40,
+                "freq_pct": 30.0,
+                "lift_pp": -8.2,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 13,
+                "de_n": 34,
+                "freq_pct": 38.2,
+                "lift_pp": 3.9,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": null,
+              "medianas": null,
+              "positivas": null
+            }
+          },
+          {
+            "eixo": "expectativa",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 13,
+                "de_n": 32,
+                "freq_pct": 40.6,
+                "lift_pp": -0.6,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "medianas": {
+                "mencoes": 16,
+                "de_n": 40,
+                "freq_pct": 40.0,
+                "lift_pp": -1.2,
+                "acima_da_margem": false,
+                "tema": "Expectativa frustrada pelo hype",
+                "exemplo_parafraseado": "Este grupo destaca que o filme não correspondeu ao enorme prestígio que recebeu, soando apenas razoável em vez de excepcional.",
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 14,
+                "de_n": 34,
+                "freq_pct": 41.2,
+                "lift_pp": 0.6,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": null,
+              "medianas": "frequencia",
+              "positivas": null
+            }
+          },
+          {
+            "eixo": "critica_social",
+            "por_bucket": {
+              "negativas": {
+                "mencoes": 19,
+                "de_n": 32,
+                "freq_pct": 59.4,
+                "lift_pp": 19.4,
+                "acima_da_margem": false,
+                "tema": "Personagem principal detestável e misógino",
+                "exemplo_parafraseado": "Reviews criticam que o protagonista é retratado como uma pessoa desprezível, egoísta e misógina, e que o filme não oferece nuances ou consequências para esse comportamento, tornando a experiência desagradável.",
+                "temas_no_mesmo_eixo": [
+                  "Retrato estereotipado e sexista de mulheres",
+                  "Desconexão com a realidade e glamourização"
+                ]
+              },
+              "medianas": {
+                "mencoes": 16,
+                "de_n": 40,
+                "freq_pct": 40.0,
+                "lift_pp": -19.4,
+                "acima_da_margem": false,
+                "tema": null,
+                "exemplo_parafraseado": null,
+                "temas_no_mesmo_eixo": []
+              },
+              "positivas": {
+                "mencoes": 12,
+                "de_n": 34,
+                "freq_pct": 35.3,
+                "lift_pp": -24.1,
+                "acima_da_margem": false,
+                "tema": "Crítica ao universo das startups",
+                "exemplo_parafraseado": "Reviews refletem sobre como o filme retrata a ambição, a traição e a competitividade no mundo das empresas de tecnologia, com uma visão crítica das relações pessoais em meio ao sucesso.",
+                "temas_no_mesmo_eixo": []
+              }
+            },
+            "bullet_de": {
+              "negativas": "frequencia",
+              "medianas": null,
+              "positivas": null
+            }
+          }
+        ],
+        "contraste": "valorativo",
+        "rotulagem": {
+          "n_chamadas": 3,
+          "falharam": [],
+          "fora_da_taxonomia": {},
+          "houve_retentativa": []
+        },
+        "spec_version": "1.9.51",
+        "verificador": {
+          "aplicado": true,
+          "fonte": "execucoes/lotes/8-9-2026-12-06/the-social-network/classificacao/consenso_verificado.jsonl",
+          "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+        }
+      },
+      "condicoes": {
+        "vale_a_pena": [
+          {
+            "texto": "se atrai por um elenco forte, com um protagonista desagradável e outro carismático",
+            "tema_origem": "POS-A",
+            "bucket_origem": "positivas",
+            "tema_texto": "Atuações e elenco",
+            "rotulo_forca": "cerca de metade"
+          },
+          {
+            "texto": "aprecia uma direção precisa que transforma o burocrático em tensão elegante",
+            "tema_origem": "POS-B",
+            "bucket_origem": "positivas",
+            "tema_texto": "Direção de David Fincher",
+            "rotulo_forca": "muitos"
+          },
+          {
+            "texto": "valoriza diálogos ágeis e inteligentes que sustentam cenas de tribunal e corporativas",
+            "tema_origem": "POS-C",
+            "bucket_origem": "positivas",
+            "tema_texto": "Roteiro e diálogos",
+            "rotulo_forca": "muitos"
+          },
+          {
+            "texto": "busca um retrato crítico da ambição e competitividade no mundo das startups",
+            "tema_origem": "POS-F",
+            "bucket_origem": "positivas",
+            "tema_texto": "Crítica ao universo das startups",
+            "rotulo_forca": "alguns"
+          }
+        ],
+        "talvez_evite": [
+          {
+            "texto": "se incomoda com um protagonista desprezível e misógino sem nuances ou consequências",
+            "tema_origem": "NEG-A",
+            "bucket_origem": "negativas",
+            "tema_texto": "Personagem principal detestável e misógino",
+            "rotulo_forca": "muitos"
+          },
+          {
+            "texto": "evita um ritmo arrastado que dificulta manter o interesse pela projeção",
+            "tema_origem": "NEG-B",
+            "bucket_origem": "negativas",
+            "tema_texto": "Ritmo lento e tédio",
+            "rotulo_forca": "muitos"
+          },
+          {
+            "texto": "se incomoda com personagens femininas reduzidas a estereótipos e visão misógina",
+            "tema_origem": "NEG-C",
+            "bucket_origem": "negativas",
+            "tema_texto": "Retrato estereotipado e sexista de mulheres",
+            "rotulo_forca": "alguns"
+          }
+        ],
+        "ordem_colunas": [
+          "vale_a_pena",
+          "talvez_evite"
+        ],
+        "peso": {
+          "vale_a_pena": {
+            "peso_pct": 78,
+            "peso_texto": "~78% das notas",
+            "nota_de_amostra": "amostra pequena"
+          },
+          "talvez_evite": {
+            "peso_pct": 4,
+            "peso_texto": "~4% das notas",
+            "nota_de_amostra": "amostra pequena"
+          }
+        },
+        "peso_meio": null,
+        "origem": "llm",
+        "temas_pedidos": {
+          "vale_a_pena": [
+            "POS-A",
+            "POS-B",
+            "POS-C",
+            "POS-F"
+          ],
+          "talvez_evite": [
+            "NEG-A",
+            "NEG-B",
+            "NEG-C",
+            "NEG-E"
+          ]
+        },
+        "temas_saltados": {
+          "vale_a_pena": [],
+          "talvez_evite": [
+            "NEG-E"
+          ]
+        },
+        "descartadas": [
+          {
+            "texto": "se irrita com diálogos artificiais e montagem com idas e vindas que atrapalham",
+            "tema_origem": "NEG-E",
+            "lado": "talvez_evite",
+            "flags": [
+              "exemplo_verbatim"
+            ]
+          }
+        ],
+        "sem_condicao_publicavel": [],
+        "par_desfeito": [],
+        "recusas_invalidas": [],
+        "retry": {
+          "n_reprovadas": 1,
+          "n_aplicadas": 0,
+          "n_saltadas_pelo_modelo": 0,
+          "n_descartadas": 1,
+          "n_recusadas_pelo_modelo": 0
+        },
+        "provider": "featherless",
+        "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "n_candidatos": 3,
+        "n_chamadas": 4,
+        "indice_escolhido": 1,
+        "candidatos": [
+          {
+            "indice": 0,
+            "n_condicoes": 8,
+            "n_flags": 4,
+            "flags": [
+              "comprimento",
+              "exemplo_verbatim"
+            ],
+            "n_temas_cobertos": 8,
+            "n_temas_recusados": 0,
+            "n_temas_resolvidos": 8
+          },
+          {
+            "indice": 1,
+            "n_condicoes": 8,
+            "n_flags": 1,
+            "flags": [
+              "exemplo_verbatim"
+            ],
+            "n_temas_cobertos": 8,
+            "n_temas_recusados": 0,
+            "n_temas_resolvidos": 8
+          },
+          {
+            "indice": 2,
+            "n_condicoes": 8,
+            "n_flags": 4,
+            "flags": [
+              "comprimento",
+              "exemplo_verbatim"
+            ],
+            "n_temas_cobertos": 8,
+            "n_temas_recusados": 0,
+            "n_temas_resolvidos": 8
+          }
+        ],
+        "uso": {
+          "prompt_tokens": 17032,
+          "completion_tokens": 1068,
+          "cache_hit_tokens": 15166,
+          "cache_miss_tokens": 1866
+        },
+        "latencia_s": 7.0,
         "spec_version": "1.9.51",
         "variante": "experimento-briefing"
       }

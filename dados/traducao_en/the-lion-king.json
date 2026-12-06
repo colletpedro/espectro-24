@@ -12,7 +12,6 @@
   "A trama é descrita como apressada em certos momentos e arrastada em outros, com transições pouco convincentes e um clímax entediante.": "The plot is described as hurried at some moments and drawn-out at others, with unconvincing transitions and a boring climax.",
   "Nostalgia e superestimação": "Nostalgia and overrating",
   "O status de obra-prima é questionado, atribuindo a alta estima ao apego nostálgico da infância e não à qualidade intrínseca do filme.": "The masterpiece status is questioned, attributing the high esteem to nostalgic childhood attachment rather than to the film's intrinsic quality.",
-  "Animação e aspectos técnicos": "Animation and technical aspects",
   "A animação, embora elogiada por espectadores, é criticada por envelhecida, com composição de planos e profundidade de campo insatisfatórias.": "The animation, although praised by viewers, is criticized as aged, with unsatisfactory shot composition and depth of field.",
   "Desenvolvimento e conexão com a história": "Development and connection with the story",
   "Reviews medianas comentam que, apesar de reconhecerem a qualidade técnica, nunca conseguiram se envolver emocionalmente com a jornada do protagonista ou com a narrativa como um todo.": "Middling reviews comment that, although they recognize the technical quality, they never managed to get emotionally involved with the protagonist's journey or with the narrative as a whole.",
@@ -43,5 +42,7 @@
   "prefere protagonistas carismáticos e uma evolução de história mais desenvolvida": "prefer charismatic protagonists and a more developed story progression",
   "acha músicas irritantes e mal encaixadas, que quebram o ritmo da narrativa": "find songs irritating and ill-fitting, breaking the pace of the narrative"
  },
- "_orfaos": {}
+ "_orfaos": {
+  "Animação e aspectos técnicos": "Animation and technical aspects"
+ }
 }

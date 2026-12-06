@@ -1,0 +1,1842 @@
+{
+  "slug": "eternal-sunshine-of-the-spotless-mind",
+  "data_coleta": "2026-12-03T12:52:35",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 3968860,
+  "reviews_url": "https://letterboxd.com/film/eternal-sunshine-of-the-spotless-mind/reviews/",
+  "ficha": {
+    "titulo": "Brilho Eterno de uma Mente sem Lembranças",
+    "sinopse_oficial": "Joel se surpreende ao saber que seu amor verdadeiro, Clementine, o apagou completamente de sua memória. Ele decide fazer o mesmo, mas muda de ideia. Preso dentro da própria mente enquanto os especialistas se mantêm ocupados em seu apartamento, Joel precisa avisá-los para parar.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Ficção científica",
+      "Drama",
+      "Romance"
+    ],
+    "duracao_min": 108,
+    "diretor": "Michel Gondry",
+    "diretor_transliterado": false,
+    "ano": 2004,
+    "data_estreia": "2004-03-19",
+    "fonte": "tmdb",
+    "tmdb_id": 38,
+    "tmdb_fetched_at": "2026-12-06T18:26:08+00:00",
+    "poster_path": "/zqbwK2ugTPauBQwzcNAM3PxVoww.jpg",
+    "poster_largura": 2000,
+    "poster_altura": 3000,
+    "backdrop_paths": [
+      "/95qi5TJMIBI5VzWHia88Pbrye7Z.jpg",
+      "/W1ffLQGHoxfAOq0ZYdPtJlvAdb.jpg",
+      "/744ybMaYRry1IQKoDakMc4GEU4L.jpg",
+      "/jzZcW65MZQfAgvbEoX8EWCvlxpk.jpg",
+      "/8AE7M2lMsyvowfT36porzGtmOtI.jpg",
+      "/jz9Kep0xWjiA6QDHSsd43ASxNfj.jpg",
+      "/5VRvACdYlxCeeKiWnN1iSIUoja9.jpg",
+      "/sVdZLjeIZOEjR4ofknEqC3SpERY.jpg",
+      "/tl5qx8sq84lrPkVrksg8LHi1ZhB.jpg",
+      "/cOG5s8XYVeUyMLxR5zWY8so0qht.jpg"
+    ],
+    "backdrop_path": "/95qi5TJMIBI5VzWHia88Pbrye7Z.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160,
+    "poster_sem_texto_path": "/1Si5e6Z9EmHFel2da3Nf9q5nVWS.jpg",
+    "poster_sem_texto_largura": 2000,
+    "poster_sem_texto_altura": 3000,
+    "galeria_stills": [
+      {
+        "still_path": "/95qi5TJMIBI5VzWHia88Pbrye7Z.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/744ybMaYRry1IQKoDakMc4GEU4L.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/8AE7M2lMsyvowfT36porzGtmOtI.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/cOG5s8XYVeUyMLxR5zWY8so0qht.jpg",
+        "still_largura": 2048,
+        "still_altura": 1152
+      },
+      {
+        "still_path": "/87sjcuatBJnM6jJPPnu3n626kI2.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/khRrZAi3WS4562gol3MeW3XtM1A.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/wAPPFkgiG3O5Buott4eZIe3yl0r.jpg",
+        "still_largura": 3000,
+        "still_altura": 1688
+      },
+      {
+        "still_path": "/5Vl3UMAc5hj44Vf110dNzpsAwQV.jpg",
+        "still_largura": 3773,
+        "still_altura": 2120
+      },
+      {
+        "still_path": "/9Rx87kTmgMr1tL8tsQRKhx9YBQc.jpg",
+        "still_largura": 2904,
+        "still_altura": 1633
+      },
+      {
+        "still_path": "/kcQ8oVVJ74ey4ej5PH7qY8rrWR0.jpg",
+        "still_largura": 1712,
+        "still_altura": 962
+      },
+      {
+        "still_path": "/slArnqZv3BTwrqHkdRYafdfHRxI.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/vWE5osuTENvBnFaFWrH6oGrI7c9.jpg",
+        "still_largura": 1280,
+        "still_altura": 720
+      }
+    ],
+    "ano_fonte": null,
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "eternal-sunshine-of-the-spotless-mind",
+      "titulo_letterboxd": "Eternal Sunshine of the Spotless Mind",
+      "ano_letterboxd": 2004,
+      "tmdb_id_letterboxd": 38,
+      "tmdb_id_escolhido": 38,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "original_title",
+      "titulo_tmdb_correspondente": "Eternal Sunshine of the Spotless Mind",
+      "ano_tmdb": 2004,
+      "ano_divergente": false
+    },
+    "paises": [
+      "US"
+    ],
+    "logo": null,
+    "titulo_difere_do_logo": false
+  },
+  "distribuicao": {
+    "n_notas_total": 3968860,
+    "por_nivel": {
+      "0.5": 6365,
+      "1.0": 17546,
+      "1.5": 10516,
+      "2.0": 62651,
+      "2.5": 59067,
+      "3.0": 305619,
+      "3.5": 354727,
+      "4.0": 1078657,
+      "4.5": 619617,
+      "5.0": 1454095
+    },
+    "por_bucket": {
+      "negativas": 2,
+      "medianas": 9,
+      "positivas": 88
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "eternal-sunshine-of-the-spotless-mind",
+    "coletado_em": "2026-12-03T12:52:35",
+    "versao_coletor": "importacao_manual",
+    "ordenacao_usada": "importacao_manual",
+    "histograma_bruto": {
+      "0.5": 6365,
+      "1.0": 17546,
+      "1.5": 10516,
+      "2.0": 62651,
+      "2.5": 59067,
+      "3.0": 305619,
+      "3.5": 354727,
+      "4.0": 1078657,
+      "4.5": 619617,
+      "5.0": 1454095
+    },
+    "total_notas": 3968860,
+    "contagem_bruta_por_nivel": {
+      "0.5": 36,
+      "1.0": 36,
+      "1.5": 36,
+      "2.0": 36,
+      "2.5": 108,
+      "3.0": 108,
+      "3.5": 36,
+      "4.0": 36,
+      "4.5": 36,
+      "5.0": 36
+    },
+    "ano_lancamento": 2004,
+    "ano_fonte": "importacao_manual",
+    "identidade_letterboxd": {
+      "slug": "eternal-sunshine-of-the-spotless-mind",
+      "titulo": "Eternal Sunshine of the Spotless Mind",
+      "ano": 2004,
+      "tmdb_id_letterboxd": 38,
+      "fonte": "importacao_manual"
+    },
+    "importacao_manual": {
+      "origem": "importacao_manual",
+      "importado_em": "2026-12-06T18:29:26+00:00",
+      "arquivos": {
+        "meta": {
+          "nome": "eternal-sunshine-of-the-spotless-mind.json",
+          "sha256": "a2d77027d89a87bd467e68fb9dc82af9425e300edf623d32e94c957c30473486"
+        },
+        "reviews": {
+          "nome": "eternal-sunshine-of-the-spotless-mind.jsonl",
+          "sha256": "37c8a04957af652601c4288ee6b07b3f5ff7329e8508faaffe76d691f028debf"
+        }
+      },
+      "n_linhas_arquivo": 504,
+      "n_linhas_descartadas": 0,
+      "linhas_descartadas": [],
+      "n_duplicadas_no_arquivo": 0,
+      "n_ja_existentes_por_id": 0,
+      "n_ja_existentes_por_url": 0,
+      "n_novas": 504,
+      "review_id": "derivado da url (o exportador trouxe outro id)",
+      "review_ids_exportados": {
+        "/6niks3/film/eternal-sunshine-of-the-spotless-mind/3/": 1613592619,
+        "/kiyici29/film/eternal-sunshine-of-the-spotless-mind/": 1613045927,
+        "/ice_wide_shut/film/eternal-sunshine-of-the-spotless-mind/": 1612097634,
+        "/aliencannabis/film/eternal-sunshine-of-the-spotless-mind/": 1611930964,
+        "/zlikurtbamy/film/eternal-sunshine-of-the-spotless-mind/": 1610985230,
+        "/yeminbozan/film/eternal-sunshine-of-the-spotless-mind/": 1160914192,
+        "/filmgirl1e/film/eternal-sunshine-of-the-spotless-mind/": 1609410540,
+        "/zoerv/film/eternal-sunshine-of-the-spotless-mind/": 1609154285,
+        "/ghalaistheone/film/eternal-sunshine-of-the-spotless-mind/": 1609127184,
+        "/gordireviews/film/eternal-sunshine-of-the-spotless-mind/": 1606068157,
+        "/lamelipof/film/eternal-sunshine-of-the-spotless-mind/": 1602742780,
+        "/boycravingpeace/film/eternal-sunshine-of-the-spotless-mind/1/": 1601950209,
+        "/diiamxndfire/film/eternal-sunshine-of-the-spotless-mind/": 1601702633,
+        "/plottwist_____/film/eternal-sunshine-of-the-spotless-mind/": 1601223620,
+        "/didcoted/film/eternal-sunshine-of-the-spotless-mind/": 1601164812,
+        "/autibpd/film/eternal-sunshine-of-the-spotless-mind/": 1600191267,
+        "/vladius10/film/eternal-sunshine-of-the-spotless-mind/": 1596706100,
+        "/levfreshguy/film/eternal-sunshine-of-the-spotless-mind/": 1596567382,
+        "/rotae/film/eternal-sunshine-of-the-spotless-mind/": 1594944588,
+        "/natashafarrhana/film/eternal-sunshine-of-the-spotless-mind/": 1594856298,
+        "/bobbargs/film/eternal-sunshine-of-the-spotless-mind/": 1594174084,
+        "/mitchellblake/film/eternal-sunshine-of-the-spotless-mind/": 1594054413,
+        "/ap21cr7/film/eternal-sunshine-of-the-spotless-mind/": 1593123061,
+        "/evenascmt/film/eternal-sunshine-of-the-spotless-mind/": 1592109059,
+        "/squall2018/film/eternal-sunshine-of-the-spotless-mind/": 1590739154,
+        "/holllovestwice/film/eternal-sunshine-of-the-spotless-mind/": 1589943438,
+        "/haruncansnow/film/eternal-sunshine-of-the-spotless-mind/": 1588352035,
+        "/alg0s_/film/eternal-sunshine-of-the-spotless-mind/": 1588351081,
+        "/xmisac/film/eternal-sunshine-of-the-spotless-mind/": 1587617730,
+        "/mominho/film/eternal-sunshine-of-the-spotless-mind/": 1587215345,
+        "/1unicorngigi/film/eternal-sunshine-of-the-spotless-mind/2/": 1586634081,
+        "/eduardazsa/film/eternal-sunshine-of-the-spotless-mind/": 1586320811,
+        "/sognr/film/eternal-sunshine-of-the-spotless-mind/": 1585660184,
+        "/daloide/film/eternal-sunshine-of-the-spotless-mind/2/": 1585614798,
+        "/clarastefanny12/film/eternal-sunshine-of-the-spotless-mind/": 1577889980,
+        "/dart_goblini/film/eternal-sunshine-of-the-spotless-mind/": 1583357688,
+        "/jyaneaustens/film/eternal-sunshine-of-the-spotless-mind/": 1612911323,
+        "/dolly72_/film/eternal-sunshine-of-the-spotless-mind/": 1611799227,
+        "/grabysees/film/eternal-sunshine-of-the-spotless-mind/": 1611309197,
+        "/retroaish/film/eternal-sunshine-of-the-spotless-mind/": 1611250005,
+        "/louefiii/film/eternal-sunshine-of-the-spotless-mind/": 1611165725,
+        "/enl2e/film/eternal-sunshine-of-the-spotless-mind/": 1609834652,
+        "/whatkevk/film/eternal-sunshine-of-the-spotless-mind/": 1609325346,
+        "/puredebatata69/film/eternal-sunshine-of-the-spotless-mind/": 1609058830,
+        "/donqili/film/eternal-sunshine-of-the-spotless-mind/": 1608979202,
+        "/moshmoosh/film/eternal-sunshine-of-the-spotless-mind/": 1608768918,
+        "/myems/film/eternal-sunshine-of-the-spotless-mind/": 1587684476,
+        "/dnsivann/film/eternal-sunshine-of-the-spotless-mind/2/": 1607071308,
+        "/serendipityfn/film/eternal-sunshine-of-the-spotless-mind/": 1606681600,
+        "/louloudatos/film/eternal-sunshine-of-the-spotless-mind/": 1605645126,
+        "/elofyss/film/eternal-sunshine-of-the-spotless-mind/": 1605298885,
+        "/majahope/film/eternal-sunshine-of-the-spotless-mind/": 1605254813,
+        "/thatblokealex/film/eternal-sunshine-of-the-spotless-mind/": 1604805901,
+        "/pisrf/film/eternal-sunshine-of-the-spotless-mind/": 1604147829,
+        "/liorasz/film/eternal-sunshine-of-the-spotless-mind/": 1602275710,
+        "/leviii77/film/eternal-sunshine-of-the-spotless-mind/": 1602217575,
+        "/evrimqr/film/eternal-sunshine-of-the-spotless-mind/": 1601235630,
+        "/allusionxx_/film/eternal-sunshine-of-the-spotless-mind/": 1599827121,
+        "/zokado/film/eternal-sunshine-of-the-spotless-mind/": 1598936862,
+        "/ezfog/film/eternal-sunshine-of-the-spotless-mind/": 1597627375,
+        "/hellewiss/film/eternal-sunshine-of-the-spotless-mind/": 1596935279,
+        "/meliaph/film/eternal-sunshine-of-the-spotless-mind/": 1596761188,
+        "/gillianbmt/film/eternal-sunshine-of-the-spotless-mind/": 1596540320,
+        "/eeeeee0407/film/eternal-sunshine-of-the-spotless-mind/": 1593246177,
+        "/lordedox/film/eternal-sunshine-of-the-spotless-mind/": 1592418911,
+        "/guihe157/film/eternal-sunshine-of-the-spotless-mind/": 1592313310,
+        "/axemannul/film/eternal-sunshine-of-the-spotless-mind/": 1592220463,
+        "/robbielawsonn/film/eternal-sunshine-of-the-spotless-mind/1/": 1591592600,
+        "/poppyopoliss/film/eternal-sunshine-of-the-spotless-mind/": 1591552923,
+        "/aliyahb08/film/eternal-sunshine-of-the-spotless-mind/": 1591474688,
+        "/finzo16/film/eternal-sunshine-of-the-spotless-mind/": 1591211623,
+        "/notenoughcorn/film/eternal-sunshine-of-the-spotless-mind/": 1591141054,
+        "/searaphines/film/eternal-sunshine-of-the-spotless-mind/": 1613209245,
+        "/paui1234/film/eternal-sunshine-of-the-spotless-mind/": 1612742225,
+        "/ifiw4sarichgirl/film/eternal-sunshine-of-the-spotless-mind/": 1612631801,
+        "/imgwacie/film/eternal-sunshine-of-the-spotless-mind/": 1612264286,
+        "/laurenunrealneu/film/eternal-sunshine-of-the-spotless-mind/": 1611226283,
+        "/lifeisabinge/film/eternal-sunshine-of-the-spotless-mind/": 1611136550,
+        "/facug007/film/eternal-sunshine-of-the-spotless-mind/": 1610922751,
+        "/tolyhitslover/film/eternal-sunshine-of-the-spotless-mind/1/": 1468798988,
+        "/icdodo/film/eternal-sunshine-of-the-spotless-mind/": 1609809214,
+        "/darkness__/film/eternal-sunshine-of-the-spotless-mind/": 1609148703,
+        "/moshmoosh/film/eternal-sunshine-of-the-spotless-mind/1/": 1608775453,
+        "/entelferidunsu/film/eternal-sunshine-of-the-spotless-mind/": 1608376862,
+        "/moolostweekend/film/eternal-sunshine-of-the-spotless-mind/": 1607654852,
+        "/beeelooo/film/eternal-sunshine-of-the-spotless-mind/": 1607054489,
+        "/gemreid/film/eternal-sunshine-of-the-spotless-mind/": 1606992146,
+        "/kiatwooon/film/eternal-sunshine-of-the-spotless-mind/": 1606697352,
+        "/st4rjuno/film/eternal-sunshine-of-the-spotless-mind/": 1606063151,
+        "/tomelzo/film/eternal-sunshine-of-the-spotless-mind/": 1605924298,
+        "/hjang0726/film/eternal-sunshine-of-the-spotless-mind/": 1605629047,
+        "/neurotics/film/eternal-sunshine-of-the-spotless-mind/": 1605530451,
+        "/berryhibiskus/film/eternal-sunshine-of-the-spotless-mind/": 1605339677,
+        "/nehos_/film/eternal-sunshine-of-the-spotless-mind/": 1605297688,
+        "/mazdacx7enjoyer/film/eternal-sunshine-of-the-spotless-mind/": 1604305725,
+        "/thefalloftroy/film/eternal-sunshine-of-the-spotless-mind/": 1603804167,
+        "/garfieldu/film/eternal-sunshine-of-the-spotless-mind/": 1603521116,
+        "/knxzie/film/eternal-sunshine-of-the-spotless-mind/": 1601454285,
+        "/tobiasfehmer/film/eternal-sunshine-of-the-spotless-mind/": 1601007533,
+        "/xt_9/film/eternal-sunshine-of-the-spotless-mind/": 1600478235,
+        "/75emirss/film/eternal-sunshine-of-the-spotless-mind/": 1600269357,
+        "/aaronduffy141/film/eternal-sunshine-of-the-spotless-mind/": 1599507707,
+        "/tsukizita/film/eternal-sunshine-of-the-spotless-mind/": 1599169409,
+        "/milesandovaal_/film/eternal-sunshine-of-the-spotless-mind/": 1599107323,
+        "/lena218/film/eternal-sunshine-of-the-spotless-mind/": 1598434263,
+        "/vespera9/film/eternal-sunshine-of-the-spotless-mind/1/": 1596329928,
+        "/pmgarcia_s/film/eternal-sunshine-of-the-spotless-mind/": 1597078442,
+        "/hewrtss/film/eternal-sunshine-of-the-spotless-mind/": 1596642221,
+        "/ikiiki/film/eternal-sunshine-of-the-spotless-mind/": 1613629753,
+        "/xtalxerces/film/eternal-sunshine-of-the-spotless-mind/1/": 1613379622,
+        "/ibgorkem/film/eternal-sunshine-of-the-spotless-mind/": 1613253686,
+        "/edward777/film/eternal-sunshine-of-the-spotless-mind/": 1613218548,
+        "/vnkvskaa/film/eternal-sunshine-of-the-spotless-mind/": 1612855644,
+        "/hykamoon/film/eternal-sunshine-of-the-spotless-mind/": 1612950313,
+        "/dietomorrow/film/eternal-sunshine-of-the-spotless-mind/": 1612751540,
+        "/westdids/film/eternal-sunshine-of-the-spotless-mind/": 1612679148,
+        "/evanatorfs/film/eternal-sunshine-of-the-spotless-mind/1/": 1612278236,
+        "/dragobflyellie/film/eternal-sunshine-of-the-spotless-mind/": 1612039400,
+        "/sirenjasper/film/eternal-sunshine-of-the-spotless-mind/": 1611798139,
+        "/itsyelina/film/eternal-sunshine-of-the-spotless-mind/1/": 1611177727,
+        "/srbred/film/eternal-sunshine-of-the-spotless-mind/": 1610727309,
+        "/alexseesmovie/film/eternal-sunshine-of-the-spotless-mind/": 1610712967,
+        "/ellisfreenow/film/eternal-sunshine-of-the-spotless-mind/": 1610377468,
+        "/kkishi/film/eternal-sunshine-of-the-spotless-mind/": 1610366182,
+        "/deadpoetshonorr/film/eternal-sunshine-of-the-spotless-mind/": 1609602664,
+        "/r2sie/film/eternal-sunshine-of-the-spotless-mind/": 1583127919,
+        "/withbutter/film/eternal-sunshine-of-the-spotless-mind/": 1609252406,
+        "/manufraga00/film/eternal-sunshine-of-the-spotless-mind/1/": 1609189129,
+        "/odessamaria/film/eternal-sunshine-of-the-spotless-mind/": 1608985714,
+        "/tobylewisevans/film/eternal-sunshine-of-the-spotless-mind/": 1608942095,
+        "/rayssacbjr/film/eternal-sunshine-of-the-spotless-mind/": 1608921745,
+        "/distantsolarsys/film/eternal-sunshine-of-the-spotless-mind/": 1608744885,
+        "/kasoymilk/film/eternal-sunshine-of-the-spotless-mind/": 1608500845,
+        "/esab_ilv/film/eternal-sunshine-of-the-spotless-mind/": 1608401362,
+        "/bennieboyy/film/eternal-sunshine-of-the-spotless-mind/": 1608329601,
+        "/corkdeuxmoi/film/eternal-sunshine-of-the-spotless-mind/": 1608198085,
+        "/elii_smith/film/eternal-sunshine-of-the-spotless-mind/": 1607779922,
+        "/mateussabo/film/eternal-sunshine-of-the-spotless-mind/": 1607690554,
+        "/hamsaui_0801/film/eternal-sunshine-of-the-spotless-mind/": 1607334841,
+        "/w4ntastic/film/eternal-sunshine-of-the-spotless-mind/": 1607304393,
+        "/anna_angelstad/film/eternal-sunshine-of-the-spotless-mind/": 1607221452,
+        "/morganmiller123/film/eternal-sunshine-of-the-spotless-mind/": 1607190982,
+        "/anna_jxn/film/eternal-sunshine-of-the-spotless-mind/": 1607128106,
+        "/hththdhthr/film/eternal-sunshine-of-the-spotless-mind/": 1607045646,
+        "/xslypnos/film/eternal-sunshine-of-the-spotless-mind/": 1606587374,
+        "/absolutelymhaii/film/eternal-sunshine-of-the-spotless-mind/": 1606573612,
+        "/365party/film/eternal-sunshine-of-the-spotless-mind/": 1606528773,
+        "/annajujulia/film/eternal-sunshine-of-the-spotless-mind/": 1606462318,
+        "/kiralucky/film/eternal-sunshine-of-the-spotless-mind/": 1606401530,
+        "/paulineszemro/film/eternal-sunshine-of-the-spotless-mind/": 1606370516,
+        "/allminee/film/eternal-sunshine-of-the-spotless-mind/": 1606136798,
+        "/vrobeel/film/eternal-sunshine-of-the-spotless-mind/": 1605715214,
+        "/3ilidh/film/eternal-sunshine-of-the-spotless-mind/": 1605410023,
+        "/emiliathegood/film/eternal-sunshine-of-the-spotless-mind/": 1605248069,
+        "/tospeakhils/film/eternal-sunshine-of-the-spotless-mind/": 1605050912,
+        "/iqar/film/eternal-sunshine-of-the-spotless-mind/": 1604988029,
+        "/relir/film/eternal-sunshine-of-the-spotless-mind/": 1604970768,
+        "/mealthebear/film/eternal-sunshine-of-the-spotless-mind/": 1604681551,
+        "/gaboequisde/film/eternal-sunshine-of-the-spotless-mind/": 1604492906,
+        "/qryst4l/film/eternal-sunshine-of-the-spotless-mind/": 1604427960,
+        "/maixmaix/film/eternal-sunshine-of-the-spotless-mind/": 1604368994,
+        "/lkcect_/film/eternal-sunshine-of-the-spotless-mind/": 1604243582,
+        "/pmghjlrs/film/eternal-sunshine-of-the-spotless-mind/": 1604103763,
+        "/zahra_h/film/eternal-sunshine-of-the-spotless-mind/": 1603932590,
+        "/tpobme/film/eternal-sunshine-of-the-spotless-mind/": 1603909590,
+        "/kayyoriez/film/eternal-sunshine-of-the-spotless-mind/": 1603848927,
+        "/misoshrimp/film/eternal-sunshine-of-the-spotless-mind/": 1603272490,
+        "/figtree06/film/eternal-sunshine-of-the-spotless-mind/": 1603224399,
+        "/abumalaak/film/eternal-sunshine-of-the-spotless-mind/": 1602844467,
+        "/fennelfunctions/film/eternal-sunshine-of-the-spotless-mind/": 1602771481,
+        "/millie_008/film/eternal-sunshine-of-the-spotless-mind/": 1602743847,
+        "/gabvrysia/film/eternal-sunshine-of-the-spotless-mind/": 1595985883,
+        "/oikawah/film/eternal-sunshine-of-the-spotless-mind/": 1602280314,
+        "/lilsnape43/film/eternal-sunshine-of-the-spotless-mind/": 1602017920,
+        "/k4u4n__/film/eternal-sunshine-of-the-spotless-mind/": 1601768496,
+        "/alp3kici/film/eternal-sunshine-of-the-spotless-mind/": 1601624327,
+        "/shuesraaa/film/eternal-sunshine-of-the-spotless-mind/": 1601455238,
+        "/fascicu/film/eternal-sunshine-of-the-spotless-mind/": 1601412143,
+        "/tom_p77/film/eternal-sunshine-of-the-spotless-mind/": 1601407733,
+        "/selestyal/film/eternal-sunshine-of-the-spotless-mind/": 1600997061,
+        "/thereaper_d/film/eternal-sunshine-of-the-spotless-mind/": 1599662061,
+        "/superluiz/film/eternal-sunshine-of-the-spotless-mind/": 1599473683,
+        "/moonmi7/film/eternal-sunshine-of-the-spotless-mind/": 1599416183,
+        "/oceanarobinson2/film/eternal-sunshine-of-the-spotless-mind/": 1599401344,
+        "/wvaniglia/film/eternal-sunshine-of-the-spotless-mind/": 1599371882,
+        "/eloisaferreira/film/eternal-sunshine-of-the-spotless-mind/1/": 1598794738,
+        "/gabiichou/film/eternal-sunshine-of-the-spotless-mind/": 1598734185,
+        "/qgg1927/film/eternal-sunshine-of-the-spotless-mind/": 1598682167,
+        "/maddieaddys/film/eternal-sunshine-of-the-spotless-mind/": 1598675471,
+        "/aeoliyuu/film/eternal-sunshine-of-the-spotless-mind/": 1598583331,
+        "/wajdiexe/film/eternal-sunshine-of-the-spotless-mind/": 1598581832,
+        "/new_observer/film/eternal-sunshine-of-the-spotless-mind/": 1598306314,
+        "/milkfor2day/film/eternal-sunshine-of-the-spotless-mind/": 1598305286,
+        "/piggypiggypiggy/film/eternal-sunshine-of-the-spotless-mind/": 1597851222,
+        "/omennoir/film/eternal-sunshine-of-the-spotless-mind/": 1597807728,
+        "/sofiibaak/film/eternal-sunshine-of-the-spotless-mind/": 1597785769,
+        "/elifgonca/film/eternal-sunshine-of-the-spotless-mind/1/": 1597746295,
+        "/katherineehw/film/eternal-sunshine-of-the-spotless-mind/": 1597651811,
+        "/roughji/film/eternal-sunshine-of-the-spotless-mind/": 1597634656,
+        "/jucbiet/film/eternal-sunshine-of-the-spotless-mind/": 1277103988,
+        "/audrey_awesome/film/eternal-sunshine-of-the-spotless-mind/": 1597317028,
+        "/wend1go/film/eternal-sunshine-of-the-spotless-mind/": 1597144290,
+        "/thehilaly/film/eternal-sunshine-of-the-spotless-mind/": 1597125583,
+        "/stillwithbeyza/film/eternal-sunshine-of-the-spotless-mind/": 1596594999,
+        "/armorel/film/eternal-sunshine-of-the-spotless-mind/": 1596555684,
+        "/ideolomagia/film/eternal-sunshine-of-the-spotless-mind/": 1596552764,
+        "/korkmazzz/film/eternal-sunshine-of-the-spotless-mind/": 1545496018,
+        "/olallaaaa/film/eternal-sunshine-of-the-spotless-mind/": 1596221082,
+        "/v1csm1/film/eternal-sunshine-of-the-spotless-mind/": 1596060259,
+        "/hwhosayin/film/eternal-sunshine-of-the-spotless-mind/": 1595477526,
+        "/whiteliontv/film/eternal-sunshine-of-the-spotless-mind/": 1594897471,
+        "/romarneo/film/eternal-sunshine-of-the-spotless-mind/": 1594842234,
+        "/honeymoony2k/film/eternal-sunshine-of-the-spotless-mind/1/": 1594591210,
+        "/lulubinos/film/eternal-sunshine-of-the-spotless-mind/": 1594567196,
+        "/caracolesfinge/film/eternal-sunshine-of-the-spotless-mind/": 1594458686,
+        "/jimmyjamesy12/film/eternal-sunshine-of-the-spotless-mind/": 1594382051,
+        "/evyxss/film/eternal-sunshine-of-the-spotless-mind/": 1613654955,
+        "/thxtjinxmain/film/eternal-sunshine-of-the-spotless-mind/": 1613517286,
+        "/selenabanina/film/eternal-sunshine-of-the-spotless-mind/": 1613184240,
+        "/sana_four/film/eternal-sunshine-of-the-spotless-mind/": 1612983937,
+        "/clarividade/film/eternal-sunshine-of-the-spotless-mind/": 1612964851,
+        "/thaisscrt/film/eternal-sunshine-of-the-spotless-mind/": 1612925261,
+        "/marazecevic/film/eternal-sunshine-of-the-spotless-mind/": 1612817919,
+        "/rachelgrenn/film/eternal-sunshine-of-the-spotless-mind/1/": 1612697751,
+        "/mthiahaffh/film/eternal-sunshine-of-the-spotless-mind/": 1612434197,
+        "/kb30/film/eternal-sunshine-of-the-spotless-mind/": 1612379300,
+        "/josiwah/film/eternal-sunshine-of-the-spotless-mind/": 1612229268,
+        "/odysseaspetra/film/eternal-sunshine-of-the-spotless-mind/": 1612100528,
+        "/fi_carroll/film/eternal-sunshine-of-the-spotless-mind/": 1611883660,
+        "/tomb_72/film/eternal-sunshine-of-the-spotless-mind/": 1611837620,
+        "/martaa38/film/eternal-sunshine-of-the-spotless-mind/": 1611569982,
+        "/animekiziwise/film/eternal-sunshine-of-the-spotless-mind/": 1611542843,
+        "/acp_movie/film/eternal-sunshine-of-the-spotless-mind/": 1611391514,
+        "/yummyfries/film/eternal-sunshine-of-the-spotless-mind/": 1611233677,
+        "/xoxokatie_/film/eternal-sunshine-of-the-spotless-mind/": 1610936426,
+        "/xoxawn/film/eternal-sunshine-of-the-spotless-mind/": 1610926706,
+        "/tx99/film/eternal-sunshine-of-the-spotless-mind/": 1610915785,
+        "/wickremasinghe/film/eternal-sunshine-of-the-spotless-mind/": 1610816593,
+        "/yasminbispo/film/eternal-sunshine-of-the-spotless-mind/": 1610717068,
+        "/dallas91806/film/eternal-sunshine-of-the-spotless-mind/": 1610512877,
+        "/bxckysplums/film/eternal-sunshine-of-the-spotless-mind/": 1610394617,
+        "/yeoreobun/film/eternal-sunshine-of-the-spotless-mind/": 1610334842,
+        "/rickgrimes13/film/eternal-sunshine-of-the-spotless-mind/1/": 1610271520,
+        "/cinemilie25/film/eternal-sunshine-of-the-spotless-mind/": 1610247932,
+        "/evataylor11/film/eternal-sunshine-of-the-spotless-mind/": 1610239906,
+        "/eveldxxx/film/eternal-sunshine-of-the-spotless-mind/": 1610236336,
+        "/mathys972/film/eternal-sunshine-of-the-spotless-mind/": 1610212131,
+        "/creeder11/film/eternal-sunshine-of-the-spotless-mind/": 1610193412,
+        "/jaja28/film/eternal-sunshine-of-the-spotless-mind/": 1610097605,
+        "/sinceabebe/film/eternal-sunshine-of-the-spotless-mind/6/": 1609562787,
+        "/ibyibyibyibyiby/film/eternal-sunshine-of-the-spotless-mind/": 1609313513,
+        "/partofmylife/film/eternal-sunshine-of-the-spotless-mind/": 1609256212,
+        "/wefimo/film/eternal-sunshine-of-the-spotless-mind/": 1613679175,
+        "/lil4mrr/film/eternal-sunshine-of-the-spotless-mind/": 1613623927,
+        "/hewasnthere/film/eternal-sunshine-of-the-spotless-mind/": 1613549144,
+        "/babybeys777/film/eternal-sunshine-of-the-spotless-mind/1/": 1613527014,
+        "/ryliejo/film/eternal-sunshine-of-the-spotless-mind/": 1613482630,
+        "/maureenfagan017/film/eternal-sunshine-of-the-spotless-mind/": 1613382278,
+        "/rita_adele/film/eternal-sunshine-of-the-spotless-mind/": 1512557423,
+        "/j000sshhh/film/eternal-sunshine-of-the-spotless-mind/": 1613269492,
+        "/s3o3/film/eternal-sunshine-of-the-spotless-mind/": 1613263773,
+        "/thomascarty/film/eternal-sunshine-of-the-spotless-mind/": 1613240025,
+        "/leugimi/film/eternal-sunshine-of-the-spotless-mind/": 1613201125,
+        "/duffledoos/film/eternal-sunshine-of-the-spotless-mind/": 1613179256,
+        "/ceoari/film/eternal-sunshine-of-the-spotless-mind/": 1613170969,
+        "/ellietootsie/film/eternal-sunshine-of-the-spotless-mind/": 1613170449,
+        "/cowboylikezoe_/film/eternal-sunshine-of-the-spotless-mind/": 1613135902,
+        "/rubenlaird/film/eternal-sunshine-of-the-spotless-mind/": 1613094016,
+        "/joaogchristo/film/eternal-sunshine-of-the-spotless-mind/": 1613064800,
+        "/luzaestrada/film/eternal-sunshine-of-the-spotless-mind/": 1613026311,
+        "/annoca_acgc/film/eternal-sunshine-of-the-spotless-mind/": 1613017244,
+        "/boniibunii/film/eternal-sunshine-of-the-spotless-mind/": 1612987982,
+        "/camargni/film/eternal-sunshine-of-the-spotless-mind/": 1612971697,
+        "/mrsomerset/film/eternal-sunshine-of-the-spotless-mind/": 1612946398,
+        "/isaliwi_/film/eternal-sunshine-of-the-spotless-mind/": 1612944121,
+        "/blxmaverick/film/eternal-sunshine-of-the-spotless-mind/": 1612937488,
+        "/axlairmax/film/eternal-sunshine-of-the-spotless-mind/": 1612927552,
+        "/livlaughcry/film/eternal-sunshine-of-the-spotless-mind/2/": 1612885604,
+        "/lilianaxs/film/eternal-sunshine-of-the-spotless-mind/": 1612838675,
+        "/punkfade/film/eternal-sunshine-of-the-spotless-mind/": 1612778470,
+        "/harunkaryagdi/film/eternal-sunshine-of-the-spotless-mind/": 1612721053,
+        "/hamnut/film/eternal-sunshine-of-the-spotless-mind/": 1612631058,
+        "/isabella_smith1/film/eternal-sunshine-of-the-spotless-mind/": 1612592186,
+        "/imurr/film/eternal-sunshine-of-the-spotless-mind/": 1612569403,
+        "/nickhaag/film/eternal-sunshine-of-the-spotless-mind/": 1612486973,
+        "/meflodlyyy/film/eternal-sunshine-of-the-spotless-mind/": 1612435673,
+        "/vwlentina/film/eternal-sunshine-of-the-spotless-mind/": 1612419437,
+        "/cysn/film/eternal-sunshine-of-the-spotless-mind/": 1612397294,
+        "/kesiacabral/film/eternal-sunshine-of-the-spotless-mind/": 1613659387,
+        "/andyseesmovies/film/eternal-sunshine-of-the-spotless-mind/": 1613633166,
+        "/ladymidnigth/film/eternal-sunshine-of-the-spotless-mind/": 1613600446,
+        "/eylisz/film/eternal-sunshine-of-the-spotless-mind/": 1613273725,
+        "/sparklemotion12/film/eternal-sunshine-of-the-spotless-mind/": 1613249972,
+        "/joshinha_/film/eternal-sunshine-of-the-spotless-mind/": 1613247568,
+        "/sigmarron/film/eternal-sunshine-of-the-spotless-mind/": 1613181406,
+        "/tearapy360/film/eternal-sunshine-of-the-spotless-mind/": 1613135424,
+        "/uklily/film/eternal-sunshine-of-the-spotless-mind/": 1613111563,
+        "/krosas14/film/eternal-sunshine-of-the-spotless-mind/": 1613109902,
+        "/tetecoavalia/film/eternal-sunshine-of-the-spotless-mind/": 1613102687,
+        "/tintarapanont/film/eternal-sunshine-of-the-spotless-mind/": 1613049360,
+        "/aleenar_xx/film/eternal-sunshine-of-the-spotless-mind/": 1613032859,
+        "/iammusic/film/eternal-sunshine-of-the-spotless-mind/": 1612981020,
+        "/aliannamin/film/eternal-sunshine-of-the-spotless-mind/": 1612949352,
+        "/latexreveal/film/eternal-sunshine-of-the-spotless-mind/": 1612942136,
+        "/hewhoknows/film/eternal-sunshine-of-the-spotless-mind/": 1612871190,
+        "/swtrl/film/eternal-sunshine-of-the-spotless-mind/": 1612796889,
+        "/alyshacr4ney/film/eternal-sunshine-of-the-spotless-mind/": 1612742381,
+        "/bobokvadze/film/eternal-sunshine-of-the-spotless-mind/": 1612594163,
+        "/lluucy_/film/eternal-sunshine-of-the-spotless-mind/": 1612510290,
+        "/rata_de_tijuana/film/eternal-sunshine-of-the-spotless-mind/": 1612325442,
+        "/ginakerrero/film/eternal-sunshine-of-the-spotless-mind/": 1610985892,
+        "/jdawgg20/film/eternal-sunshine-of-the-spotless-mind/": 1612151799,
+        "/heitoraapenas/film/eternal-sunshine-of-the-spotless-mind/": 1611954323,
+        "/septica/film/eternal-sunshine-of-the-spotless-mind/": 1611942242,
+        "/ad5rs/film/eternal-sunshine-of-the-spotless-mind/": 1611917978,
+        "/zuzivet/film/eternal-sunshine-of-the-spotless-mind/": 1611780926,
+        "/t2ulipyuri/film/eternal-sunshine-of-the-spotless-mind/": 1611762327,
+        "/tobik1/film/eternal-sunshine-of-the-spotless-mind/": 1611761673,
+        "/sxriina/film/eternal-sunshine-of-the-spotless-mind/": 1611724543,
+        "/gyko/film/eternal-sunshine-of-the-spotless-mind/": 1611719806,
+        "/_ameliaalam/film/eternal-sunshine-of-the-spotless-mind/": 1611644958,
+        "/lucyhindle/film/eternal-sunshine-of-the-spotless-mind/": 1611610273,
+        "/ilaydaddy/film/eternal-sunshine-of-the-spotless-mind/": 1611507467,
+        "/dustblue_m/film/eternal-sunshine-of-the-spotless-mind/": 1611451214,
+        "/tazxr/film/eternal-sunshine-of-the-spotless-mind/": 1611371647,
+        "/microwava0/film/eternal-sunshine-of-the-spotless-mind/": 1611347853,
+        "/um4west0n/film/eternal-sunshine-of-the-spotless-mind/": 1611336839,
+        "/supernovaaas/film/eternal-sunshine-of-the-spotless-mind/1/": 1611329173,
+        "/sheispatria/film/eternal-sunshine-of-the-spotless-mind/": 1611327522,
+        "/shushgaming/film/eternal-sunshine-of-the-spotless-mind/": 1611309207,
+        "/frostedpetals17/film/eternal-sunshine-of-the-spotless-mind/": 1611230147,
+        "/11runka/film/eternal-sunshine-of-the-spotless-mind/": 1611218997,
+        "/_alimomac/film/eternal-sunshine-of-the-spotless-mind/": 1611144095,
+        "/doodooboy/film/eternal-sunshine-of-the-spotless-mind/": 1611125167,
+        "/ayesha_kamran77/film/eternal-sunshine-of-the-spotless-mind/": 1611112923,
+        "/f_watchesfilms/film/eternal-sunshine-of-the-spotless-mind/": 1611110930,
+        "/waffl3monst3r/film/eternal-sunshine-of-the-spotless-mind/": 1611085385,
+        "/dummy_boredom/film/eternal-sunshine-of-the-spotless-mind/": 1608714714,
+        "/inci17/film/eternal-sunshine-of-the-spotless-mind/": 1611007790,
+        "/asma1241/film/eternal-sunshine-of-the-spotless-mind/1/": 1610949775,
+        "/ylaa0/film/eternal-sunshine-of-the-spotless-mind/": 1603466896,
+        "/fhnish1/film/eternal-sunshine-of-the-spotless-mind/": 1610901922,
+        "/vituuuu14/film/eternal-sunshine-of-the-spotless-mind/": 1610767241,
+        "/maddiebourque/film/eternal-sunshine-of-the-spotless-mind/1/": 1610766808,
+        "/pauctrss/film/eternal-sunshine-of-the-spotless-mind/": 1610758855,
+        "/chrishpb/film/eternal-sunshine-of-the-spotless-mind/": 1610512681,
+        "/peppstark/film/eternal-sunshine-of-the-spotless-mind/": 1610449422,
+        "/ceyyyliiin/film/eternal-sunshine-of-the-spotless-mind/": 1610420905,
+        "/chaz_and_lil/film/eternal-sunshine-of-the-spotless-mind/": 1610355212,
+        "/kooverse08/film/eternal-sunshine-of-the-spotless-mind/": 1610353227,
+        "/scintillio/film/eternal-sunshine-of-the-spotless-mind/": 1610319034,
+        "/_httpskor/film/eternal-sunshine-of-the-spotless-mind/": 1610318955,
+        "/beaiea/film/eternal-sunshine-of-the-spotless-mind/": 1610302405,
+        "/figgyz/film/eternal-sunshine-of-the-spotless-mind/": 1610202332,
+        "/cedistic/film/eternal-sunshine-of-the-spotless-mind/": 1610129648,
+        "/silvrfine/film/eternal-sunshine-of-the-spotless-mind/": 1610122856,
+        "/siomai_atbp/film/eternal-sunshine-of-the-spotless-mind/": 1610113833,
+        "/supercoolmila/film/eternal-sunshine-of-the-spotless-mind/": 1610086182,
+        "/_soum/film/eternal-sunshine-of-the-spotless-mind/": 1610082336,
+        "/jrmrnh__/film/eternal-sunshine-of-the-spotless-mind/": 1610058649,
+        "/dyslekiks/film/eternal-sunshine-of-the-spotless-mind/": 1610058609,
+        "/stonesc_ruud/film/eternal-sunshine-of-the-spotless-mind/": 1610052597,
+        "/chimkenborger/film/eternal-sunshine-of-the-spotless-mind/": 1610030812,
+        "/fernandacordei/film/eternal-sunshine-of-the-spotless-mind/": 1609953649,
+        "/jxliqnkq/film/eternal-sunshine-of-the-spotless-mind/": 1609893030,
+        "/danargalaxy0/film/eternal-sunshine-of-the-spotless-mind/": 1609880212,
+        "/funesfilm/film/eternal-sunshine-of-the-spotless-mind/": 1609741274,
+        "/yijinggg/film/eternal-sunshine-of-the-spotless-mind/": 1609672074,
+        "/kadenjoiner/film/eternal-sunshine-of-the-spotless-mind/": 1609668736,
+        "/haydagi/film/eternal-sunshine-of-the-spotless-mind/": 1609655182,
+        "/nat_pp/film/eternal-sunshine-of-the-spotless-mind/": 1609632057,
+        "/candeiita/film/eternal-sunshine-of-the-spotless-mind/": 1609523956,
+        "/yovathegoat/film/eternal-sunshine-of-the-spotless-mind/": 1609482497,
+        "/tiannatenyah/film/eternal-sunshine-of-the-spotless-mind/": 1609476390,
+        "/ogostosa/film/eternal-sunshine-of-the-spotless-mind/": 1609437460,
+        "/user15082007000/film/eternal-sunshine-of-the-spotless-mind/": 1609351263,
+        "/maitelocax/film/eternal-sunshine-of-the-spotless-mind/": 1609245092,
+        "/blindsidebilly/film/eternal-sunshine-of-the-spotless-mind/": 1609176228,
+        "/mitrovicv/film/eternal-sunshine-of-the-spotless-mind/": 1609133909,
+        "/galeon68/film/eternal-sunshine-of-the-spotless-mind/": 1608945804,
+        "/leulal/film/eternal-sunshine-of-the-spotless-mind/": 1608843474,
+        "/niamhlucy07/film/eternal-sunshine-of-the-spotless-mind/": 1608826734,
+        "/malufernands/film/eternal-sunshine-of-the-spotless-mind/": 1608824504,
+        "/scoobydoo__/film/eternal-sunshine-of-the-spotless-mind/": 1608768863,
+        "/maxglen1/film/eternal-sunshine-of-the-spotless-mind/": 1608765492,
+        "/manusbg/film/eternal-sunshine-of-the-spotless-mind/": 1608749659,
+        "/dxlanda/film/eternal-sunshine-of-the-spotless-mind/": 1608740893,
+        "/cvety_ninova04/film/eternal-sunshine-of-the-spotless-mind/": 1608653202,
+        "/eecooosssss/film/eternal-sunshine-of-the-spotless-mind/": 1608534922,
+        "/sare86/film/eternal-sunshine-of-the-spotless-mind/": 1608465789,
+        "/dddelicious/film/eternal-sunshine-of-the-spotless-mind/1/": 1608451735,
+        "/porsiempremilie/film/eternal-sunshine-of-the-spotless-mind/": 1608437835,
+        "/mayrsantos/film/eternal-sunshine-of-the-spotless-mind/": 1608347516,
+        "/georgia483/film/eternal-sunshine-of-the-spotless-mind/": 1608326473,
+        "/hrithikaitis/film/eternal-sunshine-of-the-spotless-mind/": 1608259751,
+        "/sharinho/film/eternal-sunshine-of-the-spotless-mind/": 1608244690,
+        "/pwonie/film/eternal-sunshine-of-the-spotless-mind/": 1613725805,
+        "/cinemapnkfaresi/film/eternal-sunshine-of-the-spotless-mind/": 1613689851,
+        "/autasaurus/film/eternal-sunshine-of-the-spotless-mind/": 1613673531,
+        "/phoevie/film/eternal-sunshine-of-the-spotless-mind/2/": 1613624672,
+        "/nicooolee/film/eternal-sunshine-of-the-spotless-mind/": 1613622938,
+        "/boxchocolate/film/eternal-sunshine-of-the-spotless-mind/": 1613621145,
+        "/whitsmovies/film/eternal-sunshine-of-the-spotless-mind/": 1613615202,
+        "/thakuriaa/film/eternal-sunshine-of-the-spotless-mind/": 1613601262,
+        "/flimlover3000/film/eternal-sunshine-of-the-spotless-mind/": 1613596829,
+        "/wifeofpunisher/film/eternal-sunshine-of-the-spotless-mind/": 1613573819,
+        "/llsmjae_/film/eternal-sunshine-of-the-spotless-mind/": 1613566504,
+        "/ayen_wav/film/eternal-sunshine-of-the-spotless-mind/1/": 1613502983,
+        "/penjaminstrang/film/eternal-sunshine-of-the-spotless-mind/": 1613482356,
+        "/miaaapoo/film/eternal-sunshine-of-the-spotless-mind/": 1613474867,
+        "/johncamp/film/eternal-sunshine-of-the-spotless-mind/1/": 1613461747,
+        "/hannahstone15/film/eternal-sunshine-of-the-spotless-mind/": 1613460833,
+        "/gomessx_/film/eternal-sunshine-of-the-spotless-mind/": 1613447051,
+        "/johnmark19/film/eternal-sunshine-of-the-spotless-mind/": 1613446998,
+        "/baffoon1234/film/eternal-sunshine-of-the-spotless-mind/": 1613446282,
+        "/shayneevans/film/eternal-sunshine-of-the-spotless-mind/1/": 1613428845,
+        "/ifonly1/film/eternal-sunshine-of-the-spotless-mind/": 1613424472,
+        "/treyj33/film/eternal-sunshine-of-the-spotless-mind/": 1613413755,
+        "/alysiagutierrez/film/eternal-sunshine-of-the-spotless-mind/": 1613401214,
+        "/joyebade/film/eternal-sunshine-of-the-spotless-mind/1/": 1613384892,
+        "/p0pcornbutter/film/eternal-sunshine-of-the-spotless-mind/": 1613366072,
+        "/dayana_b/film/eternal-sunshine-of-the-spotless-mind/1/": 1613362263,
+        "/dr1ft2008/film/eternal-sunshine-of-the-spotless-mind/": 1613335190,
+        "/fatherofmovie/film/eternal-sunshine-of-the-spotless-mind/": 1613334458,
+        "/aylwindheryan/film/eternal-sunshine-of-the-spotless-mind/": 1613328061,
+        "/andr6as/film/eternal-sunshine-of-the-spotless-mind/": 1613300812,
+        "/lillianceleste1/film/eternal-sunshine-of-the-spotless-mind/1/": 1613300508,
+        "/w1lliamlii/film/eternal-sunshine-of-the-spotless-mind/1/": 1613289807,
+        "/valdesg/film/eternal-sunshine-of-the-spotless-mind/": 1613240757,
+        "/movieepicsauce/film/eternal-sunshine-of-the-spotless-mind/": 1613239903,
+        "/leopadiii/film/eternal-sunshine-of-the-spotless-mind/": 1613224732,
+        "/homogenika/film/eternal-sunshine-of-the-spotless-mind/": 1613211657,
+        "/s0ulx2/film/eternal-sunshine-of-the-spotless-mind/": 1613713778,
+        "/uveys21/film/eternal-sunshine-of-the-spotless-mind/": 1613704042,
+        "/pinterestwh0re/film/eternal-sunshine-of-the-spotless-mind/": 1613694860,
+        "/martinbias/film/eternal-sunshine-of-the-spotless-mind/": 1613683546,
+        "/baharstark/film/eternal-sunshine-of-the-spotless-mind/": 1613643178,
+        "/danielledelt/film/eternal-sunshine-of-the-spotless-mind/": 1613612706,
+        "/mxaryanaz/film/eternal-sunshine-of-the-spotless-mind/": 1613590499,
+        "/wnnandi/film/eternal-sunshine-of-the-spotless-mind/": 1613571911,
+        "/mirna0/film/eternal-sunshine-of-the-spotless-mind/": 1613568788,
+        "/hughtdoge/film/eternal-sunshine-of-the-spotless-mind/": 1613554998,
+        "/jaeyoung15/film/eternal-sunshine-of-the-spotless-mind/": 1613523910,
+        "/pirate_smile/film/eternal-sunshine-of-the-spotless-mind/": 1613513495,
+        "/sofidopey/film/eternal-sunshine-of-the-spotless-mind/1/": 1613506094,
+        "/eldondabeast/film/eternal-sunshine-of-the-spotless-mind/": 1613503155,
+        "/akeiueo/film/eternal-sunshine-of-the-spotless-mind/": 1613493155,
+        "/onlyfanssanxo/film/eternal-sunshine-of-the-spotless-mind/": 1613489527,
+        "/drivetyler/film/eternal-sunshine-of-the-spotless-mind/": 1613466359,
+        "/nyjss_x/film/eternal-sunshine-of-the-spotless-mind/1/": 1613464194,
+        "/pondlilypip/film/eternal-sunshine-of-the-spotless-mind/": 1613460416,
+        "/orngieee/film/eternal-sunshine-of-the-spotless-mind/": 1613454695,
+        "/martooe/film/eternal-sunshine-of-the-spotless-mind/": 1613438746,
+        "/iitzjulia/film/eternal-sunshine-of-the-spotless-mind/": 1613440828,
+        "/sebastiansz/film/eternal-sunshine-of-the-spotless-mind/": 1613426994,
+        "/alexeii64/film/eternal-sunshine-of-the-spotless-mind/": 1613402932,
+        "/grubyseba17/film/eternal-sunshine-of-the-spotless-mind/": 1613392973,
+        "/mazzuca_anthony/film/eternal-sunshine-of-the-spotless-mind/": 1613388389,
+        "/tbretl/film/eternal-sunshine-of-the-spotless-mind/": 1613382228,
+        "/ollipi/film/eternal-sunshine-of-the-spotless-mind/": 1613361915,
+        "/siladybirdto/film/eternal-sunshine-of-the-spotless-mind/": 1613350053,
+        "/jcarson03/film/eternal-sunshine-of-the-spotless-mind/": 1613349051,
+        "/luke_1214/film/eternal-sunshine-of-the-spotless-mind/": 1613347259,
+        "/g2jota/film/eternal-sunshine-of-the-spotless-mind/": 1613331139,
+        "/mcmento/film/eternal-sunshine-of-the-spotless-mind/": 1613326236,
+        "/lesyxdemi/film/eternal-sunshine-of-the-spotless-mind/1/": 1613315273,
+        "/haiiryethniic/film/eternal-sunshine-of-the-spotless-mind/": 1613307073,
+        "/anavarro15/film/eternal-sunshine-of-the-spotless-mind/": 1613305270,
+        "/cooperjtaylor/film/eternal-sunshine-of-the-spotless-mind/": 1613727888,
+        "/tommywiseau2/film/eternal-sunshine-of-the-spotless-mind/": 1613727884,
+        "/migstell/film/eternal-sunshine-of-the-spotless-mind/1/": 1613724874,
+        "/everyjoalatonce/film/eternal-sunshine-of-the-spotless-mind/": 1613719827,
+        "/chiksimo3/film/eternal-sunshine-of-the-spotless-mind/": 1613718697,
+        "/afriawan/film/eternal-sunshine-of-the-spotless-mind/": 1590595201,
+        "/ishiiika/film/eternal-sunshine-of-the-spotless-mind/": 1613685301,
+        "/antoniorami/film/eternal-sunshine-of-the-spotless-mind/": 1613678809,
+        "/anajaqz/film/eternal-sunshine-of-the-spotless-mind/2/": 1613673995,
+        "/hirthick_24/film/eternal-sunshine-of-the-spotless-mind/": 1613668177,
+        "/driscollgwen_/film/eternal-sunshine-of-the-spotless-mind/": 1613649919,
+        "/sierrasavior/film/eternal-sunshine-of-the-spotless-mind/": 1613649637,
+        "/lauu53/film/eternal-sunshine-of-the-spotless-mind/": 1613649508,
+        "/wanabejasontodd/film/eternal-sunshine-of-the-spotless-mind/": 1613640539,
+        "/chayanhudait/film/eternal-sunshine-of-the-spotless-mind/": 1613635128,
+        "/entity1611/film/eternal-sunshine-of-the-spotless-mind/1/": 1613632995,
+        "/alexpskd/film/eternal-sunshine-of-the-spotless-mind/": 1613620834,
+        "/flapadoodlepood/film/eternal-sunshine-of-the-spotless-mind/": 1613605101,
+        "/buugleem/film/eternal-sunshine-of-the-spotless-mind/1/": 1613604020,
+        "/jeidzuh/film/eternal-sunshine-of-the-spotless-mind/1/": 1613594008,
+        "/skrlelapunke/film/eternal-sunshine-of-the-spotless-mind/": 1613573893,
+        "/doomlord420/film/eternal-sunshine-of-the-spotless-mind/1/": 1613573779,
+        "/idilgnselii/film/eternal-sunshine-of-the-spotless-mind/": 1613573678,
+        "/girlslikecakes/film/eternal-sunshine-of-the-spotless-mind/": 1613573586,
+        "/emma_hm/film/eternal-sunshine-of-the-spotless-mind/": 1613569392,
+        "/aris29/film/eternal-sunshine-of-the-spotless-mind/1/": 1613566455,
+        "/bluebanistersbb/film/eternal-sunshine-of-the-spotless-mind/": 1613561681,
+        "/2greasy4u/film/eternal-sunshine-of-the-spotless-mind/1/": 1613560555,
+        "/m3lzlyx/film/eternal-sunshine-of-the-spotless-mind/": 1613547713,
+        "/chaseperll/film/eternal-sunshine-of-the-spotless-mind/": 1613546509,
+        "/andrikxd/film/eternal-sunshine-of-the-spotless-mind/": 1613530692,
+        "/jjaycykva/film/eternal-sunshine-of-the-spotless-mind/": 1613526183,
+        "/aubsgryglewicz/film/eternal-sunshine-of-the-spotless-mind/": 1613498098,
+        "/janemdn/film/eternal-sunshine-of-the-spotless-mind/": 1613496091,
+        "/genzeeee/film/eternal-sunshine-of-the-spotless-mind/": 1613486406,
+        "/minavye/film/eternal-sunshine-of-the-spotless-mind/1/": 1613483303
+      },
+      "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+      "reviews_sem_data": 0,
+      "janela_temporal": "nao_calculada (depende de data)",
+      "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+      "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+      "texto": "integral declarado pelo exportador (truncada=false)",
+      "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+      "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+    },
+    "paises_tmdb": [
+      "US"
+    ]
+  },
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 35,
+      "composicao_alvo": {
+        "0.5": 3,
+        "1.0": 7,
+        "1.5": 4,
+        "2.0": 26
+      },
+      "composicao_atingida": {
+        "0.5": 9,
+        "1.0": 6,
+        "1.5": 6,
+        "2.0": 14
+      },
+      "cascata_por_degrau": {
+        "150": 35
+      },
+      "deficit_redistribuido": 8,
+      "distribuicao_pagina_origem": {
+        "n": 35,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 35,
+        "min": "2025-09-09",
+        "max": "2026-12-03",
+        "p5": "2026-11-14",
+        "p50": "2026-11-29",
+        "p95": "2026-12-02"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 9,
+          "n_alvo": 3,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 27,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 27,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 6,
+          "n_alvo": 7,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 28,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 28,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 6,
+          "n_alvo": 4,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 30,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 30,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 14,
+          "n_alvo": 26,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 21,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 21,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Personagens sem química e desinteressantes",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 35,
+          "exemplo_parafraseado": "A química entre os protagonistas é inexistente e os personagens soam rasos, tornando impossível se importar com o relacionamento ou torcer por eles.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Ritmo lento e entediante",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 35,
+          "exemplo_parafraseado": "O filme é arrastado e repetitivo, com pessoas relatando sono ou vontade de desistir antes do final.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "O filme é arrastado e repetitivo, com várias pessoas relatando sono ou vontade de desistir antes do final."
+        },
+        {
+          "tema": "Narrativa confusa",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 35,
+          "exemplo_parafraseado": "A história é difícil de acompanhar, com uma estrutura que confunde e detalhes que não fazem sentido para espectadores.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A história é difícil de acompanhar, com uma estrutura que confunde e detalhes que não fazem sentido para parte do público."
+        },
+        {
+          "tema": "Conceito melhor que a execução",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 35,
+          "exemplo_parafraseado": "A premissa é interessante, mas a forma como foi desenvolvida decepciona e não explora todo o potencial da ideia.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Personagens e relacionamento problemáticos",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 35,
+          "exemplo_parafraseado": "O casal central é visto como tóxico e o filme romantiza comportamentos questionáveis, com figuras femininas reduzidas a estereótipos.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Expectativa frustrada e hype excessivo",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 35,
+          "exemplo_parafraseado": "A obra não corresponde à fama que tem, e pessoas saíram decepcionadas por não sentir o impacto emocional prometido.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A obra não corresponde à fama que tem, e muitas pessoas saíram decepcionadas por não sentir o impacto emocional prometido."
+        }
+      ],
+      "observacao_geral": "As reviews negativas apontam principalmente para a falta de conexão com os personagens e o ritmo arrastado, além de uma execução que não faz jus ao conceito. Este grupo também critica a romantização de relações problemáticas e a confusão narrativa.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 2
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "2.5": 6,
+        "3.0": 34
+      },
+      "composicao_atingida": {
+        "2.5": 17,
+        "3.0": 23
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 11,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2026-07-25",
+        "max": "2026-12-03",
+        "p5": "2026-11-25",
+        "p50": "2026-11-30",
+        "p95": "2026-12-02"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 17,
+          "n_alvo": 6,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 3,
+          "n_descartadas_curtas": 77,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 3,
+            "abaixo_min_chars": 77,
+            "excedente_cota": 11,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 23,
+          "n_alvo": 34,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 84,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 84,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Conexão emocional limitada",
+          "mencoes_aproximadas": 15,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews medianas relatam que, apesar de reconhecerem qualidades na obra, não conseguiram se envolver afetivamente com o casal nem se identificar com a história, descrevendo o filme como tecnicamente competente e ainda assim distante do ponto de vista sentimental.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Ritmo lento e partes arrastadas",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O ritmo é percebido como lento e certas sequências soam prolongadas, o que prejudica o interesse de quem assiste.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "O ritmo é percebido como lento e algumas sequências soam prolongadas, o que prejudica o interesse de quem assiste."
+        },
+        {
+          "tema": "Relação central tóxica ou problemática",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A dinâmica do casal é vista como disfuncional e pouco saudável, com comportamentos que geram desconforto em vez de identificação.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Roteiro confuso e pouco claro",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A narrativa é considerada confusa em certos momentos, dificultando o entendimento do que está acontecendo na tela.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A narrativa é considerada confusa em vários momentos, dificultando o entendimento do que está acontecendo na tela."
+        },
+        {
+          "tema": "Expectativa alta frustrada",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A expectativa criada antes de assistir não se confirma, gerando decepção para quem esperava uma experiência mais marcante.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Qualidades técnicas e conceito interessante",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A fotografia, a edição e os efeitos especiais são elogiados, assim como a premissa original, mesmo quando o resultado geral não agrada.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews medianas destacam uma experiência morna: reconhecem o conceito e a qualidade técnica, mas apontam falta de conexão emocional, ritmo lento e relação central problemática como os principais motivos para a nota intermediária.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "quantidade_fallback": "aceito",
+      "share_real": 9
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "3.5": 4,
+        "4.0": 12,
+        "4.5": 7,
+        "5.0": 17
+      },
+      "composicao_atingida": {
+        "3.5": 10,
+        "4.0": 12,
+        "4.5": 7,
+        "5.0": 11
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 6,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2023-12-13",
+        "max": "2026-12-03",
+        "p5": "2026-09-26",
+        "p50": "2026-12-02",
+        "p95": "2026-12-03"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 10,
+          "n_alvo": 4,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 21,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 21,
+            "excedente_cota": 5,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 12,
+          "n_alvo": 12,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 23,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 23,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 7,
+          "n_alvo": 7,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 28,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 28,
+            "excedente_cota": 1,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 11,
+          "n_alvo": 17,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 3,
+          "n_descartadas_curtas": 22,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 3,
+            "abaixo_min_chars": 22,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Impacto emocional e choro",
+          "mencoes_aproximadas": 18,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Pessoas relatam que o filme as fez chorar ou se emocionar profundamente, com reviews dizendo que a história as tocou de forma intensa e duradoura.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias pessoas relatam que o filme as fez chorar ou se emocionar profundamente, com algumas dizendo que a história as tocou de forma intensa e duradoura."
+        },
+        {
+          "tema": "Memória e apagamento",
+          "mencoes_aproximadas": 15,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O tema central do filme, sobre apagar memórias, é bastante discutido, com espectadores refletindo sobre se valeria a pena esquecer certas lembranças ou não.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Atuações e elenco",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Espectadores elogiam as atuações, especialmente a de Jim Carrey em um papel sério, e a química entre os protagonistas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitos elogiam as atuações, especialmente a de Jim Carrey em um papel sério, e a química entre os protagonistas."
+        },
+        {
+          "tema": "Roteiro e estrutura narrativa",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A forma como a história é contada, com idas e vindas no tempo e exploração das memórias, é destacada como criativa e envolvente, embora espectadores achem confusa no início.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A forma como a história é contada, com idas e vindas no tempo e exploração das memórias, é destacada como criativa e envolvente, embora alguns achem confusa no início."
+        },
+        {
+          "tema": "Identificação com os personagens",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Espectadores se identificam com os personagens, especialmente com Clementine, e relatam que a história espelha suas próprias experiências amorosas ou emocionais.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Vários espectadores se identificam com os personagens, especialmente com Clementine, e relatam que a história espelha suas próprias experiências amorosas ou emocionais."
+        },
+        {
+          "tema": "Reflexão sobre relacionamentos",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O filme provoca reflexões sobre amor, dor e a complexidade dos relacionamentos, com espectadores considerando a relação retratada tóxica, mas ainda assim válida por sua profundidade.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "O filme provoca reflexões sobre amor, dor e a complexidade dos relacionamentos, com alguns considerando a relação retratada tóxica, mas ainda assim válida por sua profundidade."
+        }
+      ],
+      "observacao_geral": "As reviews positivas destacam o forte impacto emocional do filme, elogiando as atuações, a estrutura narrativa e a forma como aborda memória e relacionamentos. Este grupo demonstra grande identificação com os personagens e valoriza a capacidade da obra de provocar reflexão e emoção.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 88
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 35,
+      "limiar_pp": 24.41
+    },
+    "margem_lift_pp": 24.41,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 5,
+            "de_n": 35,
+            "freq_pct": 14.3,
+            "lift_pp": -3.2,
+            "acima_da_margem": false,
+            "tema": "Ritmo lento e entediante",
+            "exemplo_parafraseado": "O filme é arrastado e repetitivo, com pessoas relatando sono ou vontade de desistir antes do final.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 7,
+            "de_n": 40,
+            "freq_pct": 17.5,
+            "lift_pp": 3.2,
+            "acima_da_margem": false,
+            "tema": "Ritmo lento e partes arrastadas",
+            "exemplo_parafraseado": "O ritmo é percebido como lento e certas sequências soam prolongadas, o que prejudica o interesse de quem assiste.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 2,
+            "de_n": 40,
+            "freq_pct": 5.0,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 8,
+            "de_n": 35,
+            "freq_pct": 22.9,
+            "lift_pp": 0.4,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 4,
+            "de_n": 40,
+            "freq_pct": 10.0,
+            "lift_pp": -12.9,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 9,
+            "de_n": 40,
+            "freq_pct": 22.5,
+            "lift_pp": -0.4,
+            "acima_da_margem": false,
+            "tema": "Atuações e elenco",
+            "exemplo_parafraseado": "Espectadores elogiam as atuações, especialmente a de Jim Carrey em um papel sério, e a química entre os protagonistas.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 7,
+            "de_n": 35,
+            "freq_pct": 20.0,
+            "lift_pp": 5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 6,
+            "de_n": 40,
+            "freq_pct": 15.0,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": "Qualidades técnicas e conceito interessante",
+            "exemplo_parafraseado": "A fotografia, a edição e os efeitos especiais são elogiados, assim como a premissa original, mesmo quando o resultado geral não agrada.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 4,
+            "de_n": 40,
+            "freq_pct": 10.0,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 28,
+            "de_n": 35,
+            "freq_pct": 80.0,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": "Personagens sem química e desinteressantes",
+            "exemplo_parafraseado": "A química entre os protagonistas é inexistente e os personagens soam rasos, tornando impossível se importar com o relacionamento ou torcer por eles.",
+            "temas_no_mesmo_eixo": [
+              "Narrativa confusa",
+              "Conceito melhor que a execução",
+              "Personagens e relacionamento problemáticos"
+            ]
+          },
+          "medianas": {
+            "mencoes": 34,
+            "de_n": 40,
+            "freq_pct": 85.0,
+            "lift_pp": 5.0,
+            "acima_da_margem": false,
+            "tema": "Relação central tóxica ou problemática",
+            "exemplo_parafraseado": "A dinâmica do casal é vista como disfuncional e pouco saudável, com comportamentos que geram desconforto em vez de identificação.",
+            "temas_no_mesmo_eixo": [
+              "Roteiro confuso e pouco claro"
+            ]
+          },
+          "positivas": {
+            "mencoes": 29,
+            "de_n": 40,
+            "freq_pct": 72.5,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": "Memória e apagamento",
+            "exemplo_parafraseado": "O tema central do filme, sobre apagar memórias, é bastante discutido, com espectadores refletindo sobre se valeria a pena esquecer certas lembranças ou não.",
+            "temas_no_mesmo_eixo": [
+              "Roteiro e estrutura narrativa"
+            ]
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 4,
+            "de_n": 35,
+            "freq_pct": 11.4,
+            "lift_pp": 1.4,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 1,
+            "de_n": 40,
+            "freq_pct": 2.5,
+            "lift_pp": -8.9,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 4,
+            "de_n": 40,
+            "freq_pct": 10.0,
+            "lift_pp": -1.4,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 6,
+            "de_n": 35,
+            "freq_pct": 17.1,
+            "lift_pp": 4.6,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 5,
+            "de_n": 40,
+            "freq_pct": 12.5,
+            "lift_pp": -4.6,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 5,
+            "de_n": 40,
+            "freq_pct": 12.5,
+            "lift_pp": -4.6,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 23,
+            "de_n": 35,
+            "freq_pct": 65.7,
+            "lift_pp": -11.8,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 24,
+            "de_n": 40,
+            "freq_pct": 60.0,
+            "lift_pp": -17.5,
+            "acima_da_margem": false,
+            "tema": "Conexão emocional limitada",
+            "exemplo_parafraseado": "Reviews medianas relatam que, apesar de reconhecerem qualidades na obra, não conseguiram se envolver afetivamente com o casal nem se identificar com a história, descrevendo o filme como tecnicamente competente e ainda assim distante do ponto de vista sentimental.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 31,
+            "de_n": 40,
+            "freq_pct": 77.5,
+            "lift_pp": 11.8,
+            "acima_da_margem": false,
+            "tema": "Impacto emocional e choro",
+            "exemplo_parafraseado": "Pessoas relatam que o filme as fez chorar ou se emocionar profundamente, com reviews dizendo que a história as tocou de forma intensa e duradoura.",
+            "temas_no_mesmo_eixo": [
+              "Identificação com os personagens"
+            ]
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 9,
+            "de_n": 35,
+            "freq_pct": 25.7,
+            "lift_pp": -16.8,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 9,
+            "de_n": 40,
+            "freq_pct": 22.5,
+            "lift_pp": -20.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 17,
+            "de_n": 40,
+            "freq_pct": 42.5,
+            "lift_pp": 16.8,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 21,
+            "de_n": 35,
+            "freq_pct": 60.0,
+            "lift_pp": 20.0,
+            "acima_da_margem": false,
+            "tema": "Expectativa frustrada e hype excessivo",
+            "exemplo_parafraseado": "A obra não corresponde à fama que tem, e pessoas saíram decepcionadas por não sentir o impacto emocional prometido.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 16,
+            "de_n": 40,
+            "freq_pct": 40.0,
+            "lift_pp": -20.0,
+            "acima_da_margem": false,
+            "tema": "Expectativa alta frustrada",
+            "exemplo_parafraseado": "A expectativa criada antes de assistir não se confirma, gerando decepção para quem esperava uma experiência mais marcante.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 13,
+            "de_n": 40,
+            "freq_pct": 32.5,
+            "lift_pp": -27.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 6,
+            "de_n": 35,
+            "freq_pct": 17.1,
+            "lift_pp": -0.4,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 7,
+            "de_n": 40,
+            "freq_pct": 17.5,
+            "lift_pp": 0.4,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 2,
+            "de_n": 40,
+            "freq_pct": 5.0,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      }
+    ],
+    "contraste": "valorativo",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "execucoes/lotes/8-9-2026-12-06/eternal-sunshine-of-the-spotless-mind/classificacao/consenso_verificado.jsonl",
+      "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "busca uma história que emocione profundamente e permaneça com você",
+        "tema_origem": "POS-A",
+        "bucket_origem": "positivas",
+        "tema_texto": "Impacto emocional e choro",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "gosta de refletir sobre se apagar certas lembranças valeria a pena",
+        "tema_origem": "POS-B",
+        "bucket_origem": "positivas",
+        "tema_texto": "Memória e apagamento",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "valoriza atuações sérias de Jim Carrey e a química entre os protagonistas",
+        "tema_origem": "POS-C",
+        "bucket_origem": "positivas",
+        "tema_texto": "Atuações e elenco",
+        "rotulo_forca": "alguns"
+      },
+      {
+        "texto": "aprecia uma narrativa criativa com idas e vindas no tempo, embora confusa no início",
+        "tema_origem": "POS-D",
+        "bucket_origem": "positivas",
+        "tema_texto": "Roteiro e estrutura narrativa",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "se incomoda com protagonistas de química inexistente e personagens rasos",
+        "tema_origem": "NEG-A",
+        "bucket_origem": "negativas",
+        "tema_texto": "Personagens sem química e desinteressantes",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "evita um filme arrastado e repetitivo que dá sono",
+        "tema_origem": "NEG-B",
+        "bucket_origem": "negativas",
+        "tema_texto": "Ritmo lento e entediante",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "se perde com uma estrutura narrativa difícil de acompanhar",
+        "tema_origem": "NEG-C",
+        "bucket_origem": "negativas",
+        "tema_texto": "Narrativa confusa",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 88,
+        "peso_texto": "~88% das notas",
+        "nota_de_amostra": null
+      },
+      "talvez_evite": {
+        "peso_pct": 2,
+        "peso_texto": "~2% das notas",
+        "nota_de_amostra": "amostra pequena"
+      }
+    },
+    "peso_meio": null,
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C",
+        "POS-D"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C",
+        "NEG-F"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [],
+      "talvez_evite": []
+    },
+    "descartadas": [],
+    "sem_condicao_publicavel": [],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": null,
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 3,
+    "indice_escolhido": 0,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 8,
+        "n_flags": 0,
+        "flags": [],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 8,
+        "n_flags": 2,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 8,
+        "n_flags": 0,
+        "flags": [],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 12756,
+      "completion_tokens": 938,
+      "cache_hit_tokens": 8504,
+      "cache_miss_tokens": 4252
+    },
+    "latencia_s": 4.61,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

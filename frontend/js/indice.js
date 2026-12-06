@@ -2324,6 +2324,54 @@ window.ESPECTRO_INDICE = {
    "titulo_difere_do_logo": false
   },
   {
+   "slug": "eternal-sunshine-of-the-spotless-mind",
+   "titulo": "Brilho Eterno de uma Mente sem Lembranças",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Eternal Sunshine of the Spotless Mind",
+   "chave_slug": "eternal sunshine of the spotless mind",
+   "ano": 2004,
+   "diretor": "Michel Gondry",
+   "generos": [
+    "Ficção científica",
+    "Drama",
+    "Romance"
+   ],
+   "imagens": {
+    "backdrop_path": "/95qi5TJMIBI5VzWHia88Pbrye7Z.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/95qi5TJMIBI5VzWHia88Pbrye7Z.jpg",
+    "/744ybMaYRry1IQKoDakMc4GEU4L.jpg",
+    "/8AE7M2lMsyvowfT36porzGtmOtI.jpg",
+    "/cOG5s8XYVeUyMLxR5zWY8so0qht.jpg",
+    "/87sjcuatBJnM6jJPPnu3n626kI2.jpg",
+    "/khRrZAi3WS4562gol3MeW3XtM1A.jpg",
+    "/wAPPFkgiG3O5Buott4eZIe3yl0r.jpg",
+    "/5Vl3UMAc5hj44Vf110dNzpsAwQV.jpg",
+    "/9Rx87kTmgMr1tL8tsQRKhx9YBQc.jpg",
+    "/kcQ8oVVJ74ey4ej5PH7qY8rrWR0.jpg",
+    "/slArnqZv3BTwrqHkdRYafdfHRxI.jpg",
+    "/vWE5osuTENvBnFaFWrH6oGrI7c9.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 2,
+    "medianas": 9,
+    "positivas": 88
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "impacto_emocional",
+   "estreia": "2004-03-19",
+   "entrada": "2026-12-06",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
    "slug": "everything-everywhere-all-at-once",
    "titulo": "Tudo em Todo o Lugar ao Mesmo Tempo",
    "titulo_nativo": null,
@@ -2476,6 +2524,54 @@ window.ESPECTRO_INDICE = {
     "classe": "claro",
     "titulo": "Clube da Luta"
    },
+   "titulo_difere_do_logo": false
+  },
+  {
+   "slug": "finding-nemo",
+   "titulo": "Procurando Nemo",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Finding Nemo",
+   "chave_slug": "finding nemo",
+   "ano": 2003,
+   "diretor": "Andrew Stanton",
+   "generos": [
+    "Animação",
+    "Família",
+    "Aventura"
+   ],
+   "imagens": {
+    "backdrop_path": "/eCynaAOgYYiw5yN5lBwz3IxqvaW.jpg",
+    "backdrop_largura": 1920,
+    "backdrop_altura": 1080
+   },
+   "stills": [
+    "/eCynaAOgYYiw5yN5lBwz3IxqvaW.jpg",
+    "/pDMndR1yj7WHZmLTwzLxMu16xxD.jpg",
+    "/dFYguAfeVt19qAbzJ5mArn7DEJw.jpg",
+    "/dA9uKIrqQ5Qjamm9Z0ljE2bDJ9K.jpg",
+    "/hJngpMbprCsTyJkwmOJMefH2E1r.jpg",
+    "/nRgg9xfhcIoHxPAqH09vSnRwnXW.jpg",
+    "/6AASwDhTzI0V0JWZS8hVu6b9086.jpg",
+    "/21PRjBo7ma7m4EtCkolEVve6wHT.jpg",
+    "/AgoOcm54NYUpHq3QgwLzAOByj8m.jpg",
+    "/5m44U8Sogk1XcYgHnmoPsWFYDz6.jpg",
+    "/adRz9esIbHO2lQPCGsFlZKNosPx.jpg",
+    "/mLDtrEwDWzw2BUwmScWS6iEkEc7.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 3,
+    "medianas": 15,
+    "positivas": 82
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "expectativa",
+   "estreia": "2003-05-30",
+   "entrada": "2026-12-06",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
    "titulo_difere_do_logo": false
   },
   {
@@ -4558,6 +4654,59 @@ window.ESPECTRO_INDICE = {
    "titulo_difere_do_logo": false
   },
   {
+   "slug": "no-country-for-old-men",
+   "titulo": "Onde os Fracos Não Têm Vez",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "No Country for Old Men",
+   "chave_slug": "no country for old men",
+   "ano": 2007,
+   "diretor": "Joel Coen",
+   "generos": [
+    "Crime",
+    "Thriller",
+    "Faroeste"
+   ],
+   "imagens": {
+    "backdrop_path": "/fCCvn3xsG29TGKJPvZgTRppsDgk.jpg",
+    "backdrop_largura": 1920,
+    "backdrop_altura": 1080
+   },
+   "stills": [
+    "/fCCvn3xsG29TGKJPvZgTRppsDgk.jpg",
+    "/mkXwF7FFWpf2dkOGCzQoeWX7M6R.jpg",
+    "/hlYpKv36juHwX52nHjf6ozkFNlN.jpg",
+    "/hZdE6rCJ1xO0AAC0Rpg9mr4NH8a.jpg",
+    "/8RmwM9JEm0UvhTxfZuWruRgXDMN.jpg",
+    "/pr0RZ0s5PyHGMLZ34xNiO7F2UID.jpg",
+    "/1ZKBEoPM5Mv7QBoBvhPROb8L72x.jpg",
+    "/7VjD2TlwvIuasOPWGHNKPsh5xXn.jpg",
+    "/e16HmEMTBhRMWoZXZhhkalWYoRf.jpg",
+    "/htViFWxLenhmeuPm8Yed6iWAmFU.jpg",
+    "/ou1IrMkVf2YkN0xf46thOXkjDin.jpg",
+    "/qGf2qv9MxmKlKD1NykNJDZagGf.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 2,
+    "medianas": 8,
+    "positivas": 90
+   },
+   "contraste": "tematico",
+   "eixos_acima": [
+    {
+     "eixo": "ritmo",
+     "lift_pp": 31.6
+    }
+   ],
+   "assunto_comum": "expectativa",
+   "estreia": "2007-11-09",
+   "entrada": "2026-12-06",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
    "slug": "obsession-2025",
    "titulo": "Obsessão",
    "titulo_nativo": null,
@@ -5458,6 +5607,55 @@ window.ESPECTRO_INDICE = {
    "assunto_comum": "direcao_imagem",
    "estreia": "2011-03-02",
    "entrada": "2026-12-02",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
+   "slug": "ratatouille",
+   "titulo": "Ratatouille",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Ratatouille",
+   "chave_slug": "ratatouille",
+   "ano": 2007,
+   "diretor": "Brad Bird",
+   "generos": [
+    "Animação",
+    "Comédia",
+    "Família",
+    "Fantasia"
+   ],
+   "imagens": {
+    "backdrop_path": "/zeoaHdXRDd5IoUiMVsNhwTZm78B.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/zeoaHdXRDd5IoUiMVsNhwTZm78B.jpg",
+    "/qxGmHvmjlBlH5WZOhdHEHAjHaMB.jpg",
+    "/yZm1BDlGYeUTimeFQWpbuFKxvga.jpg",
+    "/dmkp9IoWaPQMrXBtUspxvrWD0cq.jpg",
+    "/XPJ4B88IjfWEfitwMFglh3eQ33.jpg",
+    "/rpgNpXn02ivV5KLQjQHnFVWyOgU.jpg",
+    "/xwelCM0ttrQ2tEQHGH5BsjNxONv.jpg",
+    "/5E45zJ4qUxgUF1QvPIXQFEEaX2A.jpg",
+    "/gETJPLnhTluDyQYzEteq6ZRWNFc.jpg",
+    "/qKRrjNxfgJnJ3VOI0x7mIwPgoPC.jpg",
+    "/9FbXsiWULJxzwgZXtwGgeoS7XMC.jpg",
+    "/ylmtDW3waBus84xVVINoMqjQzB1.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 1,
+    "medianas": 11,
+    "positivas": 88
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "expectativa",
+   "estreia": "2007-06-28",
+   "entrada": "2026-12-06",
    "paises": [
     "US"
    ],
@@ -6908,6 +7106,55 @@ window.ESPECTRO_INDICE = {
    "titulo_difere_do_logo": false
   },
   {
+   "slug": "the-incredibles",
+   "titulo": "Os Incríveis",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "The Incredibles",
+   "chave_slug": "the incredibles",
+   "ano": 2004,
+   "diretor": "Brad Bird",
+   "generos": [
+    "Ação",
+    "Aventura",
+    "Animação",
+    "Família"
+   ],
+   "imagens": {
+    "backdrop_path": "/lxwzY9vNwjDgxWKt3zZ6zcU6rEJ.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/lxwzY9vNwjDgxWKt3zZ6zcU6rEJ.jpg",
+    "/se5Hxz7PArQZOG3Nx2bpfOhLhtV.jpg",
+    "/3BzsK5fa6QF9m4p7SSV6DaaRmxx.jpg",
+    "/qEqrnYQWxHFBss0ugQsLORAI6aL.jpg",
+    "/tDtryMfBdUQUj704IpPeij3LOG0.jpg",
+    "/4hTBgQ9eoZzB5ERcjKSyiUH075d.jpg",
+    "/9reWEg9GZ4jP6mIcKtd1nbYynUK.jpg",
+    "/asOaeKUYl47bwMckaZnKD63gudO.jpg",
+    "/facryRub86fqVt6je2W2XLotkcQ.jpg",
+    "/l5Ra1apT17XVMzpteguzcLpsdJg.jpg",
+    "/qHbXlw9BSFwr26Mxjif2PhlZfkS.jpg",
+    "/v3qX2lKSG0dtDM6oSW72r3g09B6.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 3,
+    "medianas": 15,
+    "positivas": 82
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "comparacoes",
+   "estreia": "2004-10-27",
+   "entrada": "2026-12-06",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
    "slug": "the-intouchables",
    "titulo": "Intocáveis",
    "titulo_nativo": null,
@@ -7757,6 +8004,52 @@ window.ESPECTRO_INDICE = {
    "assunto_comum": "comparacoes",
    "estreia": "2007-07-25",
    "entrada": "2026-11-30",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
+   "slug": "the-social-network",
+   "titulo": "A Rede Social",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "The Social Network",
+   "chave_slug": "the social network",
+   "ano": 2010,
+   "diretor": "David Fincher",
+   "generos": [
+    "Drama"
+   ],
+   "imagens": {
+    "backdrop_path": "/1PXwh3nJzgRkkYnqfWInJNypeL4.jpg",
+    "backdrop_largura": 1920,
+    "backdrop_altura": 1080
+   },
+   "stills": [
+    "/1PXwh3nJzgRkkYnqfWInJNypeL4.jpg",
+    "/2BNKxbq4muNcwTjSDNCYnvr1dM8.jpg",
+    "/8XUxi4q7Dm3CAu3cToZ9a5LDcLy.jpg",
+    "/treFxfsOLKT3p5lvyOgwcLLMknf.jpg",
+    "/yGJASRCr02OXLg51nwRM2SD16Rn.jpg",
+    "/557TzKLleUNnFPSBgYcgIqHXzOM.jpg",
+    "/kQ3ogBL4OXaNx0ZZOqOaO7iBNTw.jpg",
+    "/rYIKth5HTItMX7KLwsOsNPHdqsZ.jpg",
+    "/a5BjAWdqpB0x4iiHHyn316MKrxT.jpg",
+    "/gHygWRn65AKekOJOrRq89zXVwWF.jpg",
+    "/lttryiJmSqsc97x93mqJ1JFV3eA.jpg",
+    "/siLkv6FLUKEruZtkA4I7YcZGD5C.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 4,
+    "medianas": 18,
+    "positivas": 78
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "critica_social",
+   "estreia": "2010-10-01",
+   "entrada": "2026-12-06",
    "paises": [
     "US"
    ],

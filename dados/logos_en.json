@@ -1813,6 +1813,47 @@
    "titulo_difere_do_logo": false,
    "tmdb_id": 7347
   },
+  "eternal-sunshine-of-the-spotless-mind": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 235,
+    "file_path": "/ctzGJvKzhnQeAFLU0ZMl6uD0Ik.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 1278,
+    "medida_w500": {
+     "altura_medida": 92,
+     "contraste_wcag": 9.968,
+     "croma_medio": 0.587,
+     "fracao_escura": 0.0,
+     "fracao_opaca": 0.3093,
+     "largura_medida": 500,
+     "luminancia_media": 0.6703,
+     "luminancia_relativa_media": 0.5043,
+     "pixels_opacos": 14227,
+     "saturacao_media": 0.6374,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Eternal Sunshine of the Spotless Mind",
+    "vote_average": 3.334,
+    "vote_count": 2
+   },
+   "logos_disponiveis": {
+    "en": 11,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 11,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 38
+  },
   "everything-everywhere-all-at-once": {
    "classe": "claro",
    "classe_medida": "claro",
@@ -1935,6 +1976,47 @@
    "reutiliza_logo_pt": false,
    "titulo_difere_do_logo": false,
    "tmdb_id": 550
+  },
+  "finding-nemo": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 467,
+    "file_path": "/gRweHvOoM7hKg3q8iExsXzAhsBv.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 1337,
+    "medida_w500": {
+     "altura_medida": 175,
+     "contraste_wcag": 18.883,
+     "croma_medio": 0.0,
+     "fracao_escura": 0.0,
+     "fracao_opaca": 0.5519,
+     "largura_medida": 500,
+     "luminancia_media": 1.0,
+     "luminancia_relativa_media": 1.0,
+     "pixels_opacos": 48288,
+     "saturacao_media": 0.0,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Finding Nemo",
+    "vote_average": 1.75,
+    "vote_count": 2
+   },
+   "logos_disponiveis": {
+    "en": 10,
+    "outros_ignorados": 0,
+    "sem_idioma": 1
+   },
+   "logos_total": 11,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 12
   },
   "for-a-few-dollars-more": {
    "classe": "claro",
@@ -3576,6 +3658,47 @@
    "titulo_difere_do_logo": false,
    "tmdb_id": 97989
   },
+  "no-country-for-old-men": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 444,
+    "file_path": "/6u3WGSBwqmsG3tooD2B5eMKkxKU.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 1276,
+    "medida_w500": {
+     "altura_medida": 174,
+     "contraste_wcag": 17.117,
+     "croma_medio": 0.0049,
+     "fracao_escura": 0.0012,
+     "fracao_opaca": 0.5719,
+     "largura_medida": 500,
+     "luminancia_media": 0.9514,
+     "luminancia_relativa_media": 0.9018,
+     "pixels_opacos": 49755,
+     "saturacao_media": 0.0057,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "No Country for Old Men",
+    "vote_average": 3.334,
+    "vote_count": 2
+   },
+   "logos_disponiveis": {
+    "en": 6,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 6,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 6977
+  },
   "obsession-2025": {
    "classe": "claro",
    "classe_medida": "claro",
@@ -4272,6 +4395,47 @@
    "reutiliza_logo_pt": false,
    "titulo_difere_do_logo": false,
    "tmdb_id": 44896
+  },
+  "ratatouille": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 169,
+    "file_path": "/5rOOsVxvoBgeFqneF65rGTog90H.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 1338,
+    "medida_w500": {
+     "altura_medida": 63,
+     "contraste_wcag": 18.874,
+     "croma_medio": 0.0,
+     "fracao_escura": 0.0,
+     "fracao_opaca": 0.4248,
+     "largura_medida": 499,
+     "luminancia_media": 0.9998,
+     "luminancia_relativa_media": 0.9995,
+     "pixels_opacos": 13355,
+     "saturacao_media": 0.0,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Ratatouille",
+    "vote_average": 3.334,
+    "vote_count": 2
+   },
+   "logos_disponiveis": {
+    "en": 14,
+    "outros_ignorados": 0,
+    "sem_idioma": 2
+   },
+   "logos_total": 16,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 2062
   },
   "rear-window": {
    "classe": "claro",
@@ -5421,6 +5585,47 @@
    "titulo_difere_do_logo": false,
    "tmdb_id": 273248
   },
+  "the-incredibles": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 418,
+    "file_path": "/3HPRaJU7yuBsG13wFrW3Znxo5R0.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 1999,
+    "medida_w500": {
+     "altura_medida": 105,
+     "contraste_wcag": 18.883,
+     "croma_medio": 0.0,
+     "fracao_escura": 0.0,
+     "fracao_opaca": 0.4035,
+     "largura_medida": 500,
+     "luminancia_media": 1.0,
+     "luminancia_relativa_media": 1.0,
+     "pixels_opacos": 21182,
+     "saturacao_media": 0.0,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "The Incredibles",
+    "vote_average": 3.334,
+    "vote_count": 1
+   },
+   "logos_disponiveis": {
+    "en": 9,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 9,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 9806
+  },
   "the-intouchables": {
    "classe": "claro",
    "classe_medida": "claro",
@@ -6158,6 +6363,47 @@
    "reutiliza_logo_pt": false,
    "titulo_difere_do_logo": false,
    "tmdb_id": 35
+  },
+  "the-social-network": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 444,
+    "file_path": "/xJWmCfEtD6mBhPG5EdA3of3iIHL.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 2014,
+    "medida_w500": {
+     "altura_medida": 110,
+     "contraste_wcag": 5.514,
+     "croma_medio": 0.3475,
+     "fracao_escura": 0.0,
+     "fracao_opaca": 1.0,
+     "largura_medida": 499,
+     "luminancia_media": 0.4781,
+     "luminancia_relativa_media": 0.2566,
+     "pixels_opacos": 54890,
+     "saturacao_media": 0.5214,
+     "tinha_alfa": false
+    },
+    "titulo_do_logo": "The Social Network",
+    "vote_average": 3.334,
+    "vote_count": 1
+   },
+   "logos_disponiveis": {
+    "en": 8,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 8,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 37799
   },
   "the-spongebob-movie-search-for-squarepants": {
    "classe": "claro",

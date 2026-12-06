@@ -331,7 +331,13 @@ def test_a_regra_reproduz_as_oito_da_lista_e_so_retem_as_tres_medidas():
     [2026-12-02, C22 pelo gate revisado] +1 (`spider-man-into-the-spider-verse`/NEG-B, o tema "Superestimado").
     Mesmo diagnóstico, MEDIDO: o tema foi PEDIDO em `temas_pedidos`, a R13 o retém (eixo `expectativa`) e NENHUMA
     condição publicada do filme tem `tema_origem` NEG-B (publica NEG-A, NEG-C e NEG-E, as que o dono leu).
-    Igualdade exata: a regra não mudou uma linha, o catálogo mudou."""
+    Igualdade exata: a regra não mudou uma linha, o catálogo mudou.
+
+    [2026-12-06, lotes 8-9 importados à mão] +4 (`eternal-sunshine-of-the-spotless-mind`/NEG-F "Expectativa frustrada
+    e hype excessivo", `finding-nemo`/NEG-A "Assistido excessivamente, perdendo o encanto" e POS-D "Conexão
+    nostálgica e pessoal", `ratatouille`/NEG-D "Superestimado e não é um clássico"). Mesmo diagnóstico, MEDIDO nos 4:
+    eixo `expectativa` (inclusive o POS-D), o tema foi PEDIDO em `temas_pedidos`, a R13 o retém e NENHUMA condição
+    publicada do filme tem esse `tema_origem`. Igualdade exata: a regra não mudou uma linha, o catálogo mudou."""
     if not (RAIZ / "resultado" / "votacao-3" / "consenso.jsonl").exists():
         pytest.skip("catálogo ausente neste checkout")
     retidos = _temas_retidos_no_catalogo()
@@ -361,6 +367,11 @@ def test_a_regra_reproduz_as_oito_da_lista_e_so_retem_as_tres_medidas():
         ("toy-story", "NEG-E"),
         # a publicação do C22 pelo gate revisado (2026-12-02; ver o docstring)
         ("spider-man-into-the-spider-verse", "NEG-B"),
+        # os lotes 8-9 importados à mão (2026-12-06; ver o docstring)
+        ("eternal-sunshine-of-the-spotless-mind", "NEG-F"),
+        ("finding-nemo", "NEG-A"),
+        ("finding-nemo", "POS-D"),
+        ("ratatouille", "NEG-D"),
     }
 
 

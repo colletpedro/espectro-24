@@ -17,7 +17,6 @@
   "As conversas são vazias e se repetem à exaustão, sem acrescentar profundidade ou avançar na história.": "The conversations are empty and repeat themselves to exhaustion, without adding depth or advancing the story.",
   "Ritmo lento": "Slow pace",
   "Várias pessoas comentaram que o filme tem um ritmo muito lento, com longas cenas sem diálogo, o que chegou a provocar sono durante a exibição.": "Several people commented that the film has a very slow pace, with long scenes without dialogue, which even caused sleepiness during the screening.",
-  "Expectativa alta frustrada": "High expectations let down",
   "Muitos espectadores criaram muita expectativa devido à fama do filme e às recomendações, mas acabaram se decepcionando, pois não corresponderam ao que imaginavam.": "Many viewers built up high expectations because of the film's fame and recommendations, but ended up disappointed, since it did not match what they had imagined.",
   "Ambiguidade e final aberto": "Ambiguity and open ending",
   "A história deixa muitas perguntas sem resposta e o final é ambíguo, o que gera opiniões divididas: alguns apreciam, outros se sentem frustrados pela falta de explicações claras.": "The story leaves many questions unanswered and the ending is ambiguous, which divides opinion: some appreciate it, others feel frustrated by the lack of clear explanations.",
@@ -52,5 +51,7 @@
   "Para a leitura presente numa fração mínima das notas (~8%), muitos apontam que o andamento cadenciado da narrativa torna a exibição cansativa. Nesse mesmo grupo, parte deles relata frustração diante das elevadas expectativas prévias sobre o longa-metragem, e uma fatia menor manifesta incômodo com a ambiguidade e a indefinição do final aberto.": "For the reading present in a minimal fraction of ratings (~8%), many point out that the measured pace of the narrative makes the viewing tiring. In this same group, a portion of them report frustration with the high prior expectations about the feature, and a smaller slice express discomfort with the ambiguity and vagueness of the open ending.",
   "Já sob a perspectiva adotada numa fração ainda menor das notas (~2%), a maior parcela reclama de um ritmo excessivamente arrastado que prejudica o envolvimento. Além disso, um número considerável critica a falta de um clímax recompensador para a trama, ao passo que boa parte observa que os personagens são pouco cativantes e geram distanciamento emocional.": "From the perspective adopted in an even smaller fraction of ratings (~2%), most complain of an excessively dragging pace that undermines engagement. In addition, a considerable number criticize the lack of a rewarding climax for the plot, while a good portion note that the characters are unengaging and create emotional distance."
  },
- "_orfaos": {}
+ "_orfaos": {
+  "Expectativa alta frustrada": "High expectations let down"
+ }
 }

@@ -1,0 +1,1841 @@
+{
+  "slug": "ratatouille",
+  "data_coleta": "2026-12-03T12:42:03",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 4230898,
+  "reviews_url": "https://letterboxd.com/film/ratatouille/reviews/",
+  "ficha": {
+    "titulo": "Ratatouille",
+    "sinopse_oficial": "Remy, morador de Paris, aprecia boa comida e tem um paladar bastante sofisticado. Ele adoraria se tornar um chef para poder criar e desfrutar de obras-primas culinárias para o deleite de seu coração. O único problema é que Remy é um rato. Quando acaba no esgoto debaixo de um dos melhores restaurantes de Paris, o roedor gourmet encontra-se na posição ideal para realizar o seu sonho.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Animação",
+      "Comédia",
+      "Família",
+      "Fantasia"
+    ],
+    "duracao_min": 110,
+    "diretor": "Brad Bird",
+    "diretor_transliterado": false,
+    "ano": 2007,
+    "data_estreia": "2007-06-28",
+    "fonte": "tmdb",
+    "tmdb_id": 2062,
+    "tmdb_fetched_at": "2026-12-06T18:26:52+00:00",
+    "poster_path": "/41Co0TRUJNyvjr2vHBEcAKAEFpX.jpg",
+    "poster_largura": 1333,
+    "poster_altura": 2000,
+    "backdrop_paths": [
+      "/zeoaHdXRDd5IoUiMVsNhwTZm78B.jpg",
+      "/qxGmHvmjlBlH5WZOhdHEHAjHaMB.jpg",
+      "/xgDj56UWyeWQcxQ44f5A3RTWuSs.jpg",
+      "/jQ6Vuxe1CEPMXTF7d0fZgdIBY8U.jpg",
+      "/45JVC6EwChv7VfFJ3g5V665pdT6.jpg",
+      "/yZm1BDlGYeUTimeFQWpbuFKxvga.jpg",
+      "/9E0vCgASNRVuhGAk7xlxkzMcNXp.jpg",
+      "/huz44hwQeMRdSPZCc0QWMIbd7ew.jpg",
+      "/cZOD8UCE5UP25rUHGmed3oRQaQN.jpg",
+      "/nMYpw5h7TGvluj0krUhANU7no8M.jpg"
+    ],
+    "backdrop_path": "/zeoaHdXRDd5IoUiMVsNhwTZm78B.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160,
+    "poster_sem_texto_path": "/cyrfS4wDshBaeZER6L1QPDTf7Sp.jpg",
+    "poster_sem_texto_largura": 2000,
+    "poster_sem_texto_altura": 3000,
+    "galeria_stills": [
+      {
+        "still_path": "/zeoaHdXRDd5IoUiMVsNhwTZm78B.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/qxGmHvmjlBlH5WZOhdHEHAjHaMB.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/yZm1BDlGYeUTimeFQWpbuFKxvga.jpg",
+        "still_largura": 1780,
+        "still_altura": 1000
+      },
+      {
+        "still_path": "/dmkp9IoWaPQMrXBtUspxvrWD0cq.jpg",
+        "still_largura": 1422,
+        "still_altura": 800
+      },
+      {
+        "still_path": "/XPJ4B88IjfWEfitwMFglh3eQ33.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/rpgNpXn02ivV5KLQjQHnFVWyOgU.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/xwelCM0ttrQ2tEQHGH5BsjNxONv.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/5E45zJ4qUxgUF1QvPIXQFEEaX2A.jpg",
+        "still_largura": 1374,
+        "still_altura": 773
+      },
+      {
+        "still_path": "/gETJPLnhTluDyQYzEteq6ZRWNFc.jpg",
+        "still_largura": 2016,
+        "still_altura": 1134
+      },
+      {
+        "still_path": "/qKRrjNxfgJnJ3VOI0x7mIwPgoPC.jpg",
+        "still_largura": 1780,
+        "still_altura": 1000
+      },
+      {
+        "still_path": "/9FbXsiWULJxzwgZXtwGgeoS7XMC.jpg",
+        "still_largura": 1422,
+        "still_altura": 800
+      },
+      {
+        "still_path": "/ylmtDW3waBus84xVVINoMqjQzB1.jpg",
+        "still_largura": 2960,
+        "still_altura": 1665
+      }
+    ],
+    "ano_fonte": null,
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "ratatouille",
+      "titulo_letterboxd": "Ratatouille",
+      "ano_letterboxd": 2007,
+      "tmdb_id_letterboxd": 2062,
+      "tmdb_id_escolhido": 2062,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "original_title",
+      "titulo_tmdb_correspondente": "Ratatouille",
+      "ano_tmdb": 2007,
+      "ano_divergente": false
+    },
+    "paises": [
+      "US"
+    ],
+    "logo": null,
+    "titulo_difere_do_logo": false
+  },
+  "distribuicao": {
+    "n_notas_total": 4230898,
+    "por_nivel": {
+      "0.5": 2754,
+      "1.0": 8354,
+      "1.5": 5340,
+      "2.0": 46030,
+      "2.5": 49218,
+      "3.0": 399205,
+      "3.5": 405531,
+      "4.0": 1288893,
+      "4.5": 522178,
+      "5.0": 1503395
+    },
+    "por_bucket": {
+      "negativas": 1,
+      "medianas": 11,
+      "positivas": 88
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "ratatouille",
+    "coletado_em": "2026-12-03T12:42:03",
+    "versao_coletor": "importacao_manual",
+    "ordenacao_usada": "importacao_manual",
+    "histograma_bruto": {
+      "0.5": 2754,
+      "1.0": 8354,
+      "1.5": 5340,
+      "2.0": 46030,
+      "2.5": 49218,
+      "3.0": 399205,
+      "3.5": 405531,
+      "4.0": 1288893,
+      "4.5": 522178,
+      "5.0": 1503395
+    },
+    "total_notas": 4230898,
+    "contagem_bruta_por_nivel": {
+      "0.5": 36,
+      "1.0": 36,
+      "1.5": 36,
+      "2.0": 36,
+      "2.5": 108,
+      "3.0": 108,
+      "3.5": 36,
+      "4.0": 36,
+      "4.5": 36,
+      "5.0": 36
+    },
+    "ano_lancamento": 2007,
+    "ano_fonte": "importacao_manual",
+    "identidade_letterboxd": {
+      "slug": "ratatouille",
+      "titulo": "Ratatouille",
+      "ano": 2007,
+      "tmdb_id_letterboxd": 2062,
+      "fonte": "importacao_manual"
+    },
+    "importacao_manual": {
+      "origem": "importacao_manual",
+      "importado_em": "2026-12-06T18:29:27+00:00",
+      "arquivos": {
+        "meta": {
+          "nome": "ratatouille.json",
+          "sha256": "e6ecee345e5d3932c562db2a1f44f00c2d02a9026cb4b1bcd5ea7a610d8d9c38"
+        },
+        "reviews": {
+          "nome": "ratatouille.jsonl",
+          "sha256": "fde83736da12214a73206540f163ba2675e2f814074363259c7f0167bc6f22e9"
+        }
+      },
+      "n_linhas_arquivo": 504,
+      "n_linhas_descartadas": 0,
+      "linhas_descartadas": [],
+      "n_duplicadas_no_arquivo": 0,
+      "n_ja_existentes_por_id": 0,
+      "n_ja_existentes_por_url": 0,
+      "n_novas": 504,
+      "review_id": "derivado da url (o exportador trouxe outro id)",
+      "review_ids_exportados": {
+        "/lilfreakyeve/film/ratatouille/": 1611457784,
+        "/rynmoviereviews/film/ratatouille/": 1608932215,
+        "/presleyisnotfun/film/ratatouille/": 1607683128,
+        "/mellbll/film/ratatouille/": 1607364280,
+        "/autum_nom/film/ratatouille/": 1605085609,
+        "/bixeo/film/ratatouille/": 1603369186,
+        "/cartolasvodka/film/ratatouille/": 1601097521,
+        "/sammypepsi/film/ratatouille/": 1599802120,
+        "/anna_crsl/film/ratatouille/": 1598545525,
+        "/rusomoskuso/film/ratatouille/": 1597367822,
+        "/wetmouse/film/ratatouille/": 1597288664,
+        "/itsnonijas/film/ratatouille/": 1596384610,
+        "/aurora120/film/ratatouille/": 1594878931,
+        "/jeremybuxton/film/ratatouille/": 1587820464,
+        "/eddie864/film/ratatouille/": 1571144642,
+        "/stumpig/film/ratatouille/": 1570597655,
+        "/haloids/film/ratatouille/": 1567935419,
+        "/chloekarnas/film/ratatouille/": 1564059140,
+        "/sharkcool/film/ratatouille/": 1560674452,
+        "/badoelnino/film/ratatouille/": 1559909978,
+        "/peanutchikki/film/ratatouille/": 1558465531,
+        "/notspeltwally/film/ratatouille/": 1554113454,
+        "/ahayl1/film/ratatouille/": 1536102028,
+        "/bellastarss/film/ratatouille/": 1512652827,
+        "/uhyenn/film/ratatouille/1/": 1533289319,
+        "/elephantfrien/film/ratatouille/": 1532022287,
+        "/moonhorn/film/ratatouille/": 1521040665,
+        "/ghoulsaplenty/film/ratatouille/": 1517674389,
+        "/_jason123/film/ratatouille/": 1513187535,
+        "/ibrah765/film/ratatouille/": 1504644164,
+        "/thebechdel_test/film/ratatouille/": 1499601828,
+        "/manyzzxqi/film/ratatouille/": 1498345515,
+        "/jessicaeo6/film/ratatouille/": 1496370656,
+        "/scarlzxx/film/ratatouille/": 1492760259,
+        "/hussyheins/film/ratatouille/": 1487850066,
+        "/eeile/film/ratatouille/": 1482321850,
+        "/blackforest_ham/film/ratatouille/": 1612144562,
+        "/manwithahalberd/film/ratatouille/": 1611310403,
+        "/bonvieuxbastos/film/ratatouille/": 1610828984,
+        "/justinechvel/film/ratatouille/": 1610364358,
+        "/lilpo_o/film/ratatouille/": 1602993569,
+        "/sayubunnie/film/ratatouille/": 1601105627,
+        "/dogmatism0/film/ratatouille/": 1600571722,
+        "/aizo_67/film/ratatouille/": 1599557911,
+        "/sofiawind/film/ratatouille/": 1583189201,
+        "/spoooooner/film/ratatouille/": 1581381116,
+        "/jurassicchick/film/ratatouille/": 1579859967,
+        "/me_m4gg/film/ratatouille/": 1578565087,
+        "/w0nderofyou/film/ratatouille/": 1578278916,
+        "/joseph_jensen/film/ratatouille/": 1576602397,
+        "/umut0720/film/ratatouille/": 1572094115,
+        "/ladyyydi/film/ratatouille/": 1566583610,
+        "/gabrysk/film/ratatouille/": 1562233337,
+        "/forgivenlies/film/ratatouille/": 1560200318,
+        "/idallyana/film/ratatouille/": 1550274825,
+        "/livingshed/film/ratatouille/": 1534183451,
+        "/shape22/film/ratatouille/": 1523203978,
+        "/axiome_axioms/film/ratatouille/": 1522502065,
+        "/4n0ukk/film/ratatouille/": 1515880799,
+        "/uzuui/film/ratatouille/": 1514626207,
+        "/jorjao_/film/ratatouille/": 1512131981,
+        "/soophss_/film/ratatouille/": 1510760321,
+        "/jeilybean/film/ratatouille/": 1506756963,
+        "/the_symphonist/film/ratatouille/": 1499827709,
+        "/kayleexdenise/film/ratatouille/": 1498933531,
+        "/paulitaas/film/ratatouille/": 1496018577,
+        "/naomiij/film/ratatouille/": 1491055188,
+        "/rogah/film/ratatouille/": 1488044500,
+        "/mohamedanna/film/ratatouille/1/": 1487510754,
+        "/hafsahussain/film/ratatouille/": 1482783467,
+        "/gigeff/film/ratatouille/": 1480538624,
+        "/erva____/film/ratatouille/": 1479826292,
+        "/oceanlovr/film/ratatouille/1/": 1611938211,
+        "/freaklobotomy/film/ratatouille/": 1609062838,
+        "/drogonxninix/film/ratatouille/": 1605202213,
+        "/capricatz/film/ratatouille/": 1597853266,
+        "/dylwithi/film/ratatouille/": 1594378066,
+        "/jose_ashhh/film/ratatouille/": 1593080339,
+        "/blabla_bla/film/ratatouille/": 1592120189,
+        "/nursinaxon/film/ratatouille/": 1589780354,
+        "/frenchboy303/film/ratatouille/": 1589324700,
+        "/highonjarpad/film/ratatouille/": 1589141506,
+        "/herrykinkle/film/ratatouille/": 1587860334,
+        "/jasper_d/film/ratatouille/1/": 1587693299,
+        "/artemissideeye/film/ratatouille/": 1585874449,
+        "/ediefar/film/ratatouille/": 1585813783,
+        "/soggyslopsterr/film/ratatouille/": 1583706727,
+        "/defjul/film/ratatouille/": 1583059084,
+        "/libbertymutual/film/ratatouille/": 1582827867,
+        "/scarlathequeen/film/ratatouille/": 1580311196,
+        "/livelaughlils/film/ratatouille/": 1579515535,
+        "/logdogmillion/film/ratatouille/": 1575978294,
+        "/misk12/film/ratatouille/": 1573137911,
+        "/kertar/film/ratatouille/": 1571975948,
+        "/archelles/film/ratatouille/": 1570342131,
+        "/eduzinh/film/ratatouille/": 1570023770,
+        "/digozaoo/film/ratatouille/": 1568346472,
+        "/fxmrie/film/ratatouille/": 1564135172,
+        "/mk2030/film/ratatouille/": 1555846169,
+        "/aiden_09/film/ratatouille/": 1555772780,
+        "/markosaurus/film/ratatouille/": 1554819647,
+        "/jigglybunz/film/ratatouille/": 1549170882,
+        "/thomas_maximoff/film/ratatouille/": 1548844685,
+        "/bigpoppa30/film/ratatouille/": 1548489206,
+        "/one_morro/film/ratatouille/": 1547724289,
+        "/arkidyx/film/ratatouille/": 1539562237,
+        "/kishothscrimnal/film/ratatouille/": 1538142693,
+        "/bookeiiiii/film/ratatouille/": 1536164295,
+        "/tomatita0_20/film/ratatouille/": 1610256004,
+        "/naju_13/film/ratatouille/": 1609917604,
+        "/valsootlss/film/ratatouille/": 1609654723,
+        "/loveinapainful/film/ratatouille/": 1608351367,
+        "/maiizcy/film/ratatouille/": 1607759606,
+        "/sydbrightwood/film/ratatouille/": 1607558036,
+        "/rkreutz/film/ratatouille/": 1607373890,
+        "/muiw16/film/ratatouille/": 1604984463,
+        "/clarakxx/film/ratatouille/": 1603684712,
+        "/vissen/film/ratatouille/": 1603287835,
+        "/rarathy/film/ratatouille/": 1602265274,
+        "/nick_chris/film/ratatouille/": 1600747035,
+        "/louis1989stinky/film/ratatouille/": 1599895798,
+        "/sweeftiezerr/film/ratatouille/": 1595765818,
+        "/ymoin16/film/ratatouille/": 1594142293,
+        "/nomit6401/film/ratatouille/": 1592496065,
+        "/william_hall/film/ratatouille/": 1591623724,
+        "/gunpla/film/ratatouille/": 1588646688,
+        "/ddamr1l/film/ratatouille/": 1588430856,
+        "/kaworufan/film/ratatouille/": 1586800082,
+        "/bassani7/film/ratatouille/": 1586164340,
+        "/strawberryyroll/film/ratatouille/": 1586128332,
+        "/_joqnna/film/ratatouille/": 1585487897,
+        "/carmeeenbz/film/ratatouille/": 1585365880,
+        "/malukapopeskuda/film/ratatouille/": 1585328522,
+        "/celulardbarriga/film/ratatouille/": 1585107454,
+        "/whothefisviolet/film/ratatouille/": 1584781100,
+        "/lucaslovestv/film/ratatouille/": 1584557864,
+        "/elijahwilk/film/ratatouille/": 1581732884,
+        "/mascabely/film/ratatouille/": 1581512117,
+        "/jigs__/film/ratatouille/": 1575793625,
+        "/tinydiamonds/film/ratatouille/": 1580790283,
+        "/rayahsvision/film/ratatouille/": 1580407035,
+        "/talastars/film/ratatouille/": 1446997954,
+        "/matchaalligator/film/ratatouille/": 1579397411,
+        "/viviett/film/ratatouille/": 1578181326,
+        "/amazaim/film/ratatouille/": 1577998921,
+        "/lamporsmthn/film/ratatouille/": 1577149310,
+        "/badorasmovies/film/ratatouille/": 1576101468,
+        "/pienicide/film/ratatouille/": 1575588134,
+        "/atumpety/film/ratatouille/": 1575435186,
+        "/helenagzfr/film/ratatouille/": 1575167175,
+        "/mariaeduardasss/film/ratatouille/": 1573435324,
+        "/__claunochee/film/ratatouille/": 1573292774,
+        "/3millyy/film/ratatouille/": 1573174573,
+        "/martiismovies/film/ratatouille/": 1573106534,
+        "/math_foo/film/ratatouille/": 1571003882,
+        "/leonibuki/film/ratatouille/": 1570608618,
+        "/fillywashout/film/ratatouille/": 1569671116,
+        "/thiessenf/film/ratatouille/": 1569481137,
+        "/mflira/film/ratatouille/": 1569187392,
+        "/eneskurttt/film/ratatouille/": 1569067043,
+        "/dudanuneslima/film/ratatouille/": 1568987695,
+        "/chloeng09/film/ratatouille/": 1568867786,
+        "/danielbrrs/film/ratatouille/": 1568463154,
+        "/cadurfe/film/ratatouille/": 1567922041,
+        "/nicksquatch/film/ratatouille/": 1567779768,
+        "/elisekiran/film/ratatouille/": 1567665931,
+        "/hopes_dreams/film/ratatouille/1/": 1567389618,
+        "/_vcr17/film/ratatouille/": 1567070103,
+        "/jaxle2631/film/ratatouille/": 1566950131,
+        "/misato_21/film/ratatouille/": 1566216610,
+        "/tamartzipan/film/ratatouille/": 1565666551,
+        "/moodywriter/film/ratatouille/": 1564134509,
+        "/bakagojo/film/ratatouille/": 1562652206,
+        "/q0vop/film/ratatouille/": 1562599924,
+        "/i_am_revachol/film/ratatouille/": 1562519664,
+        "/fer_nandi23/film/ratatouille/": 1559559505,
+        "/addiee527/film/ratatouille/": 1558374004,
+        "/analuiza_1/film/ratatouille/": 1558200197,
+        "/janankmr/film/ratatouille/": 1556249058,
+        "/jocesino/film/ratatouille/": 1556179453,
+        "/saezthye/film/ratatouille/": 1554081397,
+        "/aybuk5418/film/ratatouille/": 1553729452,
+        "/jottahc/film/ratatouille/": 1553334550,
+        "/melancolia_exe/film/ratatouille/": 1553333481,
+        "/anabea_triz/film/ratatouille/": 1552989284,
+        "/nelsherinton/film/ratatouille/": 1552454264,
+        "/krashelfg/film/ratatouille/": 1551777709,
+        "/dogzombe/film/ratatouille/": 1551432454,
+        "/tuanahanim/film/ratatouille/": 1551407075,
+        "/margaux_gbr/film/ratatouille/": 1550880173,
+        "/b0cmwq/film/ratatouille/": 1550802968,
+        "/sam_e_s/film/ratatouille/": 1548822971,
+        "/angelicsorrow/film/ratatouille/": 1548119227,
+        "/lounlylove/film/ratatouille/1/": 1547984939,
+        "/moxyne/film/ratatouille/": 1546943438,
+        "/davielias1708/film/ratatouille/": 1546270529,
+        "/norarm/film/ratatouille/": 1545773411,
+        "/aleypaluk/film/ratatouille/": 1545231985,
+        "/elluler/film/ratatouille/": 1544319301,
+        "/taigaaraujo/film/ratatouille/": 1543693336,
+        "/marz_vz/film/ratatouille/": 1542899771,
+        "/arianim/film/ratatouille/": 1542641512,
+        "/loverpeace_g/film/ratatouille/": 1542513232,
+        "/knxw_143/film/ratatouille/": 1542261614,
+        "/savyikes/film/ratatouille/": 1542120759,
+        "/fortnite1234/film/ratatouille/": 1541275548,
+        "/nicolinha009/film/ratatouille/": 1539992033,
+        "/camivk/film/ratatouille/": 1537749928,
+        "/bekelze/film/ratatouille/": 1536844911,
+        "/mariagherman/film/ratatouille/": 1536669386,
+        "/yasanana/film/ratatouille/": 1536076040,
+        "/kelseyval/film/ratatouille/": 1536022995,
+        "/peperinaaa/film/ratatouille/": 1535752580,
+        "/jerg0va/film/ratatouille/": 1535003999,
+        "/riribrokovitch/film/ratatouille/": 1533558958,
+        "/moongx/film/ratatouille/": 1533452156,
+        "/ashwatchedfilm/film/ratatouille/": 1612461999,
+        "/yeverynametaken/film/ratatouille/": 1609252099,
+        "/fr_qt7/film/ratatouille/": 1608465873,
+        "/thelma_gdfd/film/ratatouille/": 1607251992,
+        "/gaspard_321/film/ratatouille/": 1606455389,
+        "/chikkiflare/film/ratatouille/": 1606421338,
+        "/ggarayevaaa/film/ratatouille/": 1606406747,
+        "/sebselftakes/film/ratatouille/": 1604429565,
+        "/plane_t/film/ratatouille/": 1603625646,
+        "/seabrindoo/film/ratatouille/": 1602719689,
+        "/farida_t123/film/ratatouille/": 1602620837,
+        "/realjamesrussel/film/ratatouille/": 1601041156,
+        "/ichbinjulide/film/ratatouille/": 1598705384,
+        "/lena218/film/ratatouille/": 1598480384,
+        "/luizayvs/film/ratatouille/": 1597301688,
+        "/n3xpapieater/film/ratatouille/": 1596798405,
+        "/colleq/film/ratatouille/": 1595458070,
+        "/candeirt/film/ratatouille/": 1594281559,
+        "/julgonzz/film/ratatouille/": 1594972020,
+        "/mafezocamorsch/film/ratatouille/": 1594893210,
+        "/ellaebea/film/ratatouille/": 1591853468,
+        "/lynx_8970/film/ratatouille/": 1590823566,
+        "/angelwhx/film/ratatouille/": 1589213833,
+        "/alvarxcarrillo/film/ratatouille/": 1586992906,
+        "/vlnnchia/film/ratatouille/": 1585072368,
+        "/alxahwrd17/film/ratatouille/": 1584506875,
+        "/famfacat/film/ratatouille/": 1584487962,
+        "/ttette11/film/ratatouille/": 1584415025,
+        "/radep/film/ratatouille/": 1583572398,
+        "/zoeagneray/film/ratatouille/": 1583504471,
+        "/boyolom/film/ratatouille/": 1582991347,
+        "/athz1ry/film/ratatouille/": 1582719450,
+        "/rourouxx/film/ratatouille/": 1582278460,
+        "/chlovrs/film/ratatouille/": 1579876271,
+        "/tomcha11/film/ratatouille/": 1579811913,
+        "/l7z1i/film/ratatouille/": 1579101160,
+        "/boxchocolate/film/ratatouille/": 1613589470,
+        "/justalittlefrog/film/ratatouille/": 1613516398,
+        "/natymovielover/film/ratatouille/": 1613466147,
+        "/lanasfalsegod/film/ratatouille/": 1613385242,
+        "/frankocians/film/ratatouille/": 1613153361,
+        "/calronhunt/film/ratatouille/": 1612610209,
+        "/harryinfinite/film/ratatouille/": 1612587985,
+        "/caineffect/film/ratatouille/": 1612463508,
+        "/sqpezi/film/ratatouille/": 1612307831,
+        "/damn_punk/film/ratatouille/": 1612288360,
+        "/soph_but_movies/film/ratatouille/": 1612190344,
+        "/reised/film/ratatouille/": 1612135182,
+        "/baron___/film/ratatouille/": 1612084834,
+        "/nonnerb/film/ratatouille/": 1611979517,
+        "/brookalenhudson/film/ratatouille/": 1611944279,
+        "/santiohi/film/ratatouille/": 1611893681,
+        "/charltonhh/film/ratatouille/": 1611884592,
+        "/rebss_82/film/ratatouille/": 1611857768,
+        "/rcola/film/ratatouille/1/": 1611847652,
+        "/twwenty_cent/film/ratatouille/": 1611819682,
+        "/sucuzx/film/ratatouille/": 1611723347,
+        "/jhonnylarper/film/ratatouille/": 1611715325,
+        "/ozzif12/film/ratatouille/": 1611531720,
+        "/igotimebutnot4u/film/ratatouille/": 1611402474,
+        "/stlab/film/ratatouille/": 1611371106,
+        "/dkwl/film/ratatouille/": 1611275256,
+        "/roddinna/film/ratatouille/": 1611234099,
+        "/next2/film/ratatouille/": 1611222499,
+        "/acolytefou/film/ratatouille/": 1611142508,
+        "/1lom1lo/film/ratatouille/": 1611140788,
+        "/socialistparent/film/ratatouille/": 1610995446,
+        "/hireli/film/ratatouille/": 1610917202,
+        "/cosmicfan776/film/ratatouille/": 1610723616,
+        "/cinemabuddy/film/ratatouille/": 1610611667,
+        "/pjmachiatto_/film/ratatouille/": 1610600472,
+        "/lsk93/film/ratatouille/": 1610538824,
+        "/aayu_18/film/ratatouille/1/": 1613601073,
+        "/majestylins/film/ratatouille/": 1613108668,
+        "/aleenar_xx/film/ratatouille/": 1613056572,
+        "/leonwilson28/film/ratatouille/": 1613020081,
+        "/clairndah/film/ratatouille/": 1613001759,
+        "/taeyariri/film/ratatouille/": 1612859406,
+        "/andyygard/film/ratatouille/": 1612841353,
+        "/wishdeniz/film/ratatouille/": 1612754309,
+        "/isaurelfd/film/ratatouille/": 1612641056,
+        "/idkiwatchfilms/film/ratatouille/": 1612461851,
+        "/missworrlds/film/ratatouille/": 1612341936,
+        "/kadip/film/ratatouille/": 1253748698,
+        "/patchstixington/film/ratatouille/1/": 1612173970,
+        "/gr33n_max/film/ratatouille/": 1612075307,
+        "/tinabsk/film/ratatouille/": 1612000016,
+        "/ruilopes01/film/ratatouille/": 1611857687,
+        "/gneyandthebeast/film/ratatouille/": 1611624494,
+        "/aevnee/film/ratatouille/": 1611339463,
+        "/ninaarguello/film/ratatouille/": 1611277426,
+        "/lougth/film/ratatouille/": 1611207910,
+        "/mwndwa/film/ratatouille/": 1611035010,
+        "/mybadgirly/film/ratatouille/": 1610962997,
+        "/bryantymind/film/ratatouille/": 1610814420,
+        "/penatsaran/film/ratatouille/": 1610796641,
+        "/maeeelv/film/ratatouille/": 1610653037,
+        "/ryanatkinson/film/ratatouille/": 1610548457,
+        "/wanimads/film/ratatouille/": 1610348505,
+        "/estumme/film/ratatouille/": 1609909614,
+        "/yayaqwurr/film/ratatouille/": 1609853444,
+        "/glorbbread/film/ratatouille/": 1609773548,
+        "/elissss4/film/ratatouille/": 1609440732,
+        "/tall_man/film/ratatouille/": 1609208511,
+        "/sare86/film/ratatouille/": 1608898937,
+        "/vescus/film/ratatouille/": 1608767822,
+        "/bhaskar_teja/film/ratatouille/": 1608690340,
+        "/banyoelifi/film/ratatouille/": 1608175942,
+        "/jstarbino/film/ratatouille/": 1608353096,
+        "/alegmzn/film/ratatouille/": 1608232529,
+        "/ayumiwbs/film/ratatouille/": 1607997114,
+        "/deercliff/film/ratatouille/": 1607725801,
+        "/cygnusgd/film/ratatouille/": 1607277023,
+        "/markykabarky/film/ratatouille/": 1607187064,
+        "/enamourred/film/ratatouille/": 1607108182,
+        "/violenc3dolores/film/ratatouille/": 1607064700,
+        "/lylo90/film/ratatouille/": 1606983572,
+        "/ceilinxstar/film/ratatouille/": 1606615340,
+        "/archernarr/film/ratatouille/": 1606499015,
+        "/deadlyn1ghtshad/film/ratatouille/": 1606337491,
+        "/elliotpaisleyy/film/ratatouille/": 1606046211,
+        "/meludelaweb/film/ratatouille/": 1605899145,
+        "/adimbenoit/film/ratatouille/": 1605773935,
+        "/madeleybird/film/ratatouille/": 1605548777,
+        "/fun3brio3alaska/film/ratatouille/": 1605335207,
+        "/laladarg/film/ratatouille/": 1605229561,
+        "/emcsquared246/film/ratatouille/": 1605218642,
+        "/cabanibal/film/ratatouille/": 1605192121,
+        "/izadoks/film/ratatouille/": 1605076953,
+        "/enes_mehmetoglu/film/ratatouille/": 1605069073,
+        "/jsherm238/film/ratatouille/": 1604532876,
+        "/nikkitan916/film/ratatouille/": 1604408739,
+        "/ballamalla/film/ratatouille/": 1604218871,
+        "/tmhlls/film/ratatouille/": 1603903434,
+        "/calystegia/film/ratatouille/": 1603846655,
+        "/stargazzlin/film/ratatouille/": 1603791200,
+        "/sigmarizzler127/film/ratatouille/": 1603729028,
+        "/pep31/film/ratatouille/": 1603567368,
+        "/izipeezee/film/ratatouille/": 1603313989,
+        "/maggiewang03/film/ratatouille/": 1603257446,
+        "/lechitadefresa/film/ratatouille/": 1603248175,
+        "/mangoholica/film/ratatouille/": 1603037965,
+        "/lehanes/film/ratatouille/": 1603036334,
+        "/ffloresbrito/film/ratatouille/": 1602932810,
+        "/kzymistral/film/ratatouille/": 1602772061,
+        "/sossolcp/film/ratatouille/": 1602753587,
+        "/perdekilidi/film/ratatouille/": 1602492613,
+        "/arasmetin/film/ratatouille/": 1602475524,
+        "/sofialight/film/ratatouille/": 1602435032,
+        "/elliottsk/film/ratatouille/": 1602415204,
+        "/gazozlulimonata/film/ratatouille/": 1602358902,
+        "/rezous/film/ratatouille/": 1602122930,
+        "/cher2093/film/ratatouille/": 1602074737,
+        "/lylaa151/film/ratatouille/": 1602014639,
+        "/gracewoodgate07/film/ratatouille/": 1601831667,
+        "/rudbergsfilms/film/ratatouille/": 1601786133,
+        "/anaju_178/film/ratatouille/": 1601745288,
+        "/paularx/film/ratatouille/": 1601692282,
+        "/vampirez/film/ratatouille/": 1601562252,
+        "/nightcpher/film/ratatouille/": 1601044441,
+        "/dhember/film/ratatouille/": 1601001523,
+        "/rekiislvy/film/ratatouille/": 1600832734,
+        "/khaledbah1/film/ratatouille/": 1600826778,
+        "/jackl6392/film/ratatouille/1/": 1600613605,
+        "/mckenziehannon/film/ratatouille/": 1600433737,
+        "/ethmurray/film/ratatouille/": 1600270081,
+        "/crlsgoty/film/ratatouille/": 1599938824,
+        "/xsnowangel1/film/ratatouille/": 1599931002,
+        "/chiaramongo/film/ratatouille/": 1599900617,
+        "/lulo_b/film/ratatouille/": 1599810292,
+        "/matt_lmoh/film/ratatouille/": 1599719872,
+        "/infernumastra/film/ratatouille/": 1599718499,
+        "/edriaaaann/film/ratatouille/": 1599716356,
+        "/yousseframy/film/ratatouille/": 1599657478,
+        "/lilash/film/ratatouille/": 1599550444,
+        "/cleanlivi/film/ratatouille/": 1599530827,
+        "/lamondine/film/ratatouille/": 1599302934,
+        "/isrjey/film/ratatouille/": 1598992375,
+        "/ash1ey0/film/ratatouille/": 1598780067,
+        "/sophiedagny/film/ratatouille/": 1598665019,
+        "/larming/film/ratatouille/": 1613711952,
+        "/mol0s/film/ratatouille/": 1613455634,
+        "/quadespennewyn/film/ratatouille/": 1613448978,
+        "/bluejeanbaby1/film/ratatouille/1/": 1613443171,
+        "/charchar_923/film/ratatouille/": 1613413593,
+        "/vinniem123/film/ratatouille/": 1613355052,
+        "/notasdealize/film/ratatouille/": 1491323333,
+        "/nicepie/film/ratatouille/": 1613342689,
+        "/maci_soares/film/ratatouille/1/": 1612162173,
+        "/kailew_/film/ratatouille/": 1613205692,
+        "/carmillamorgana/film/ratatouille/": 1613199032,
+        "/hectorxmovie/film/ratatouille/": 1613136691,
+        "/jstowe/film/ratatouille/": 1613110900,
+        "/robinougue/film/ratatouille/": 1613075238,
+        "/mex_weebiews/film/ratatouille/": 1613043180,
+        "/abvahausbnsjsiw/film/ratatouille/": 1613032983,
+        "/daragrits/film/ratatouille/": 1613003294,
+        "/imwonderwoman/film/ratatouille/": 1612991978,
+        "/rickytozz/film/ratatouille/": 1612979492,
+        "/grinchylynchy/film/ratatouille/": 1612885031,
+        "/chacha____/film/ratatouille/": 1612855877,
+        "/maisamaisa/film/ratatouille/": 1612742479,
+        "/doraventureiraz/film/ratatouille/": 1612724133,
+        "/joshdnkz/film/ratatouille/": 1612679155,
+        "/maxbob1025/film/ratatouille/": 1612639870,
+        "/originaldarryl/film/ratatouille/": 1612639072,
+        "/asheirynn/film/ratatouille/": 1612500347,
+        "/aundo7/film/ratatouille/": 1612499963,
+        "/loicdibisceglie/film/ratatouille/": 1612483936,
+        "/llauradsantos/film/ratatouille/": 1612455878,
+        "/coldpet4ls/film/ratatouille/": 1612363463,
+        "/maddie_chalk/film/ratatouille/": 1612324044,
+        "/trottski_int/film/ratatouille/": 1612320785,
+        "/lvepv/film/ratatouille/": 1612316542,
+        "/trobow/film/ratatouille/": 1612299878,
+        "/brissee/film/ratatouille/": 1612273080,
+        "/ghassan100/film/ratatouille/": 1613717928,
+        "/brokenpictures/film/ratatouille/": 1613698496,
+        "/okaa1210_/film/ratatouille/1/": 1613686042,
+        "/starkflix/film/ratatouille/": 1613668933,
+        "/wanabejasontodd/film/ratatouille/": 1613638128,
+        "/yogurt_gurtyo/film/ratatouille/": 1613630084,
+        "/softhegoat26/film/ratatouille/": 1613621460,
+        "/yeolilgop/film/ratatouille/": 1613619682,
+        "/aishanazar/film/ratatouille/": 1613610868,
+        "/memooo2811/film/ratatouille/": 1613582731,
+        "/bookofdapo/film/ratatouille/": 1613549629,
+        "/jchaodubs/film/ratatouille/": 1613546686,
+        "/chaseperll/film/ratatouille/": 1613543097,
+        "/luorob/film/ratatouille/": 1613517374,
+        "/pablolys/film/ratatouille/": 1158371537,
+        "/abigailagusz/film/ratatouille/": 1613469007,
+        "/derymiese_/film/ratatouille/": 1613468407,
+        "/cvysa/film/ratatouille/": 1613450754,
+        "/ixui/film/ratatouille/": 1613426323,
+        "/notsammw/film/ratatouille/": 1613421483,
+        "/nanasweetgirl/film/ratatouille/": 1613387335,
+        "/princezzjn/film/ratatouille/": 1613312210,
+        "/thalin_/film/ratatouille/": 1613298825,
+        "/mrfinnely/film/ratatouille/": 1613271911,
+        "/hwtheo/film/ratatouille/1/": 1613257499,
+        "/hwtheo/film/ratatouille/": 1613257498,
+        "/davi_laga/film/ratatouille/": 1613189091,
+        "/efelovesmovies/film/ratatouille/": 1613176337,
+        "/moviesrl/film/ratatouille/": 1613153194,
+        "/gabizhyx/film/ratatouille/": 1613151536,
+        "/bbycowgirll/film/ratatouille/": 1613140264,
+        "/aflyingdutchman/film/ratatouille/": 1613137973,
+        "/bettinaayala/film/ratatouille/": 1613078485,
+        "/angrydorito909/film/ratatouille/": 1613059509,
+        "/yyaraahmed/film/ratatouille/": 1613028131,
+        "/jackjarvis135/film/ratatouille/": 1603969280,
+        "/alexandre___/film/ratatouille/": 1613712474,
+        "/ttedmosby/film/ratatouille/": 1613712028,
+        "/nldnoemie/film/ratatouille/1/": 1613699960,
+        "/stelladelarosa/film/ratatouille/": 1613692847,
+        "/austin1222/film/ratatouille/": 1613692814,
+        "/anniexx44/film/ratatouille/1/": 1613678534,
+        "/rrhill/film/ratatouille/": 1613678132,
+        "/20kawa/film/ratatouille/": 1613656923,
+        "/cbrsk8/film/ratatouille/": 1613656619,
+        "/burntbrent/film/ratatouille/": 1613632080,
+        "/tj_008/film/ratatouille/": 1613629088,
+        "/ecoyes/film/ratatouille/": 1613614179,
+        "/cablesalad/film/ratatouille/": 1613591657,
+        "/blondedloverr/film/ratatouille/": 1613588636,
+        "/ashmitrana/film/ratatouille/": 1613568984,
+        "/celinedijon1/film/ratatouille/": 1613562318,
+        "/walterwhite2912/film/ratatouille/": 1613559795,
+        "/nickneal17/film/ratatouille/1/": 1613543824,
+        "/jaydenmathewss/film/ratatouille/": 1613539025,
+        "/natefern/film/ratatouille/": 1613526756,
+        "/thxtjinxmain/film/ratatouille/": 1613525883,
+        "/nezi_bezi/film/ratatouille/": 1613521260,
+        "/juanasayanca/film/ratatouille/": 1613519545,
+        "/lila_hm/film/ratatouille/": 1613517207,
+        "/alwebsta/film/ratatouille/": 1613515623,
+        "/occiso/film/ratatouille/": 1613508564,
+        "/khaaaiii/film/ratatouille/": 1613496233,
+        "/hugoduran/film/ratatouille/": 1613438909,
+        "/ayichouu/film/ratatouille/": 1613427905,
+        "/vivzzzz/film/ratatouille/": 1613420049,
+        "/daewitcha/film/ratatouille/": 1613418433,
+        "/mariluglugluglu/film/ratatouille/": 1613369471,
+        "/lexi_chxse/film/ratatouille/": 1613367613,
+        "/aboutkarson/film/ratatouille/": 1613362942,
+        "/catapomp/film/ratatouille/": 1613353565,
+        "/emmygjo/film/ratatouille/": 1613352346
+      },
+      "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+      "reviews_sem_data": 0,
+      "janela_temporal": "nao_calculada (depende de data)",
+      "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+      "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+      "texto": "integral declarado pelo exportador (truncada=false)",
+      "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+      "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+    },
+    "paises_tmdb": [
+      "US"
+    ]
+  },
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 15,
+      "composicao_alvo": {
+        "0.5": 2,
+        "1.0": 5,
+        "1.5": 3,
+        "2.0": 30
+      },
+      "composicao_atingida": {
+        "0.5": 5,
+        "1.0": 5,
+        "1.5": 1,
+        "2.0": 4
+      },
+      "cascata_por_degrau": {
+        "150": 15
+      },
+      "deficit_redistribuido": 3,
+      "distribuicao_pagina_origem": {
+        "n": 15,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 15,
+        "min": "2007-12-31",
+        "max": "2026-11-28",
+        "p5": "2026-09-14",
+        "p50": "2026-11-09",
+        "p95": "2026-11-23"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 5,
+          "n_alvo": 2,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 31,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 31,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 5,
+          "n_alvo": 5,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 31,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 31,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 1,
+          "n_alvo": 3,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 34,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 34,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 4,
+          "n_alvo": 30,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 32,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 32,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Repulsa por ratos na cozinha",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 15,
+          "exemplo_parafraseado": "O conceito de um rato cozinhando é nojento e irreal; a ideia de pelos caindo na comida ou de um rato saindo do esgoto para manipular alimentos causa repulsa e torna impossível suspender a descrença.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Premissa bizarra e irreal",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 15,
+          "exemplo_parafraseado": "A premissa de um rato controlar um humano puxando seus cabelos é absurda e sem noção, e a falta de realismo compromete a experiência.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Tédio e falta de engajamento",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 15,
+          "exemplo_parafraseado": "O filme é entediante, com poucos momentos engraçados, e não consegue prender a atenção mesmo para quem o reassiste.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_pendente": true
+        },
+        {
+          "tema": "Superestimado e não é um clássico",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 15,
+          "exemplo_parafraseado": "O filme é superestimado e não merece o status de clássico da Pixar; a recepção positiva é incompreensível.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Personagens e narração irritantes",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 15,
+          "exemplo_parafraseado": "O protagonista tem uma narração dramática demais e personagens como o Linguini são vistos como inadequados ou irritantes.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Experiência infantil traumática ou forçada",
+          "mencoes_aproximadas": 3,
+          "n_reviews_analisadas": 15,
+          "exemplo_parafraseado": "Assistir ao filme na infância foi traumático ou uma obrigação chata, e a memória negativa persiste na vida adulta.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews negativas destacam repulsa pela premissa de um rato na cozinha, tédio e a sensação de que o filme é superestimado. Este grupo também critica personagens e narração, e relata experiências infantis negativas.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "quantidade_fallback": "aceito",
+      "share_real": 1
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 26,
+      "composicao_alvo": {
+        "2.5": 4,
+        "3.0": 36
+      },
+      "composicao_atingida": {
+        "2.5": 16,
+        "3.0": 10
+      },
+      "cascata_por_degrau": {
+        "150": 26
+      },
+      "deficit_redistribuido": 12,
+      "distribuicao_pagina_origem": {
+        "n": 26,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 26,
+        "min": "2023-05-11",
+        "max": "2026-12-02",
+        "p5": "2026-10-13",
+        "p50": "2026-11-06",
+        "p95": "2026-12-02"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 16,
+          "n_alvo": 4,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 3,
+          "n_descartadas_curtas": 89,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 3,
+            "abaixo_min_chars": 89,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 10,
+          "n_alvo": 36,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 97,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 97,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Relação com ratos na cozinha",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 26,
+          "exemplo_parafraseado": "A premissa de um rato cozinhando gera desconforto, pois a ideia de roedores perto de alimentos é repulsiva e anti-higiênica.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Ritmo e interesse",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 26,
+          "exemplo_parafraseado": "O filme pode soar morno ou arrastado, com momentos de tédio, apesar de um trecho final mais envolvente.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Personagens e desenvolvimento",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 26,
+          "exemplo_parafraseado": "Os personagens carecem de profundidade e motivações convincentes, e o relacionamento central é pouco explorado.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Hype e expectativa",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 26,
+          "exemplo_parafraseado": "A obra é vista como superestimada, e a experiência fica aquém das altas expectativas criadas em torno dela.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Narrativa e roteiro",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 26,
+          "exemplo_parafraseado": "A trama avança por conveniências e ações pouco naturais dos personagens, soando artificial.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Qualidade da animação",
+          "mencoes_aproximadas": 3,
+          "n_reviews_analisadas": 26,
+          "exemplo_parafraseado": "A animação é tecnicamente impressionante para a época, mas não compensa as falhas narrativas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews medianas apontam para uma recepção morna, em que o desconforto com a premissa e a falta de envolvimento emocional se sobrepõem aos elogios à animação e a momentos isolados. Este grupo destaca que o filme é divertido, porém aquém do hype e com personagens pouco cativantes.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "quantidade_fallback": "aceito",
+      "share_real": 11
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 17,
+      "composicao_alvo": {
+        "3.5": 4,
+        "4.0": 14,
+        "4.5": 6,
+        "5.0": 16
+      },
+      "composicao_atingida": {
+        "3.5": 6,
+        "4.0": 2,
+        "4.5": 5,
+        "5.0": 4
+      },
+      "cascata_por_degrau": {
+        "150": 17
+      },
+      "deficit_redistribuido": 2,
+      "distribuicao_pagina_origem": {
+        "n": 17,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 17,
+        "min": "2026-11-19",
+        "max": "2026-12-03",
+        "p5": "2026-11-26",
+        "p50": "2026-12-02",
+        "p95": "2026-12-03"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 6,
+          "n_alvo": 4,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 28,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 28,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 2,
+          "n_alvo": 14,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 34,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 34,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 5,
+          "n_alvo": 6,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 29,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 29,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 4,
+          "n_alvo": 16,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 32,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 32,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Nostalgia e memória afetiva",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 17,
+          "exemplo_parafraseado": "Reviews destacam que o filme marcou a infância e evoca lembranças de assistir com familiares, seja em DVD com dublagem ou em reprises, despertando um forte sentimento nostálgico.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias reviews destacam que o filme marcou a infância e evoca lembranças de assistir com familiares, seja em DVD com dublagem ou em reprises, despertando um forte sentimento nostálgico."
+        },
+        {
+          "tema": "Mensagem inspiradora sobre talento e origem",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 17,
+          "exemplo_parafraseado": "O filme é elogiado por transmitir a ideia de que o talento pode surgir de lugares inesperados e que as origens não devem limitar os sonhos, com frases que tocam profundamente.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Qualidade da animação e visual",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 17,
+          "exemplo_parafraseado": "As reviews positivas enaltecem a beleza visual do filme, com destaque para a representação de Paris e da comida, mesmo em resoluções mais baixas, e a qualidade da animação da Pixar.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Roteiro e estrutura narrativa",
+          "mencoes_aproximadas": 3,
+          "n_reviews_analisadas": 17,
+          "exemplo_parafraseado": "Reviews apontam que o roteiro é envolvente, mas mencionam pequenas falhas na trama; outras elogiam a forma como a história aborda temas maduros e emocionantes.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews apontam que o roteiro é envolvente, mas mencionam pequenas falhas na trama; outras elogiam a forma como a história aborda temas maduros e emocionantes."
+        },
+        {
+          "tema": "Atuação de voz e personagens",
+          "mencoes_aproximadas": 3,
+          "n_reviews_analisadas": 17,
+          "exemplo_parafraseado": "Comentários destacam a atuação de Patton Oswalt como voz principal e a química entre os personagens, além de elogios ao trabalho de Brad Bird na direção.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Trilha sonora e música",
+          "mencoes_aproximadas": 2,
+          "n_reviews_analisadas": 17,
+          "exemplo_parafraseado": "A música do filme é lembrada de forma positiva, contribuindo para a experiência geral e sendo mencionada como um ponto alto por espectadores.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A música do filme é lembrada de forma positiva, contribuindo para a experiência geral e sendo mencionada como um ponto alto por alguns espectadores."
+        }
+      ],
+      "observacao_geral": "As reviews positivas destacam a nostalgia, a mensagem inspiradora sobre talento e origem, e a qualidade visual e musical do filme, com elogios à animação e à atuação de voz. Este grupo demonstra forte apego afetivo à obra, frequentemente associando-a a memórias de infância e a valores emocionais.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 88
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 15,
+      "limiar_pp": 37.28
+    },
+    "margem_lift_pp": 37.28,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 2,
+            "de_n": 15,
+            "freq_pct": 13.3,
+            "lift_pp": 5.6,
+            "acima_da_margem": false,
+            "tema": "Tédio e falta de engajamento",
+            "exemplo_parafraseado": "O filme é entediante, com poucos momentos engraçados, e não consegue prender a atenção mesmo para quem o reassiste.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 2,
+            "de_n": 26,
+            "freq_pct": 7.7,
+            "lift_pp": -5.6,
+            "acima_da_margem": false,
+            "tema": "Ritmo e interesse",
+            "exemplo_parafraseado": "O filme pode soar morno ou arrastado, com momentos de tédio, apesar de um trecho final mais envolvente.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 0,
+            "de_n": 17,
+            "freq_pct": 0.0,
+            "lift_pp": -13.3,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 0,
+            "de_n": 15,
+            "freq_pct": 0.0,
+            "lift_pp": -11.8,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 3,
+            "de_n": 26,
+            "freq_pct": 11.5,
+            "lift_pp": -0.2,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 2,
+            "de_n": 17,
+            "freq_pct": 11.8,
+            "lift_pp": 0.2,
+            "acima_da_margem": false,
+            "tema": "Atuação de voz e personagens",
+            "exemplo_parafraseado": "Comentários destacam a atuação de Patton Oswalt como voz principal e a química entre os personagens, além de elogios ao trabalho de Brad Bird na direção.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 1,
+            "de_n": 15,
+            "freq_pct": 6.7,
+            "lift_pp": -11.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 3,
+            "de_n": 26,
+            "freq_pct": 11.5,
+            "lift_pp": -6.1,
+            "acima_da_margem": false,
+            "tema": "Qualidade da animação",
+            "exemplo_parafraseado": "A animação é tecnicamente impressionante para a época, mas não compensa as falhas narrativas.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 3,
+            "de_n": 17,
+            "freq_pct": 17.6,
+            "lift_pp": 6.1,
+            "acima_da_margem": false,
+            "tema": "Qualidade da animação e visual",
+            "exemplo_parafraseado": "As reviews positivas enaltecem a beleza visual do filme, com destaque para a representação de Paris e da comida, mesmo em resoluções mais baixas, e a qualidade da animação da Pixar.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 11,
+            "de_n": 15,
+            "freq_pct": 73.3,
+            "lift_pp": 4.1,
+            "acima_da_margem": false,
+            "tema": "Premissa bizarra e irreal",
+            "exemplo_parafraseado": "A premissa de um rato controlar um humano puxando seus cabelos é absurda e sem noção, e a falta de realismo compromete a experiência.",
+            "temas_no_mesmo_eixo": [
+              "Personagens e narração irritantes"
+            ]
+          },
+          "medianas": {
+            "mencoes": 18,
+            "de_n": 26,
+            "freq_pct": 69.2,
+            "lift_pp": -4.1,
+            "acima_da_margem": false,
+            "tema": "Relação com ratos na cozinha",
+            "exemplo_parafraseado": "A premissa de um rato cozinhando gera desconforto, pois a ideia de roedores perto de alimentos é repulsiva e anti-higiênica.",
+            "temas_no_mesmo_eixo": [
+              "Personagens e desenvolvimento",
+              "Narrativa e roteiro"
+            ]
+          },
+          "positivas": {
+            "mencoes": 9,
+            "de_n": 17,
+            "freq_pct": 52.9,
+            "lift_pp": -20.4,
+            "acima_da_margem": false,
+            "tema": "Roteiro e estrutura narrativa",
+            "exemplo_parafraseado": "Reviews apontam que o roteiro é envolvente, mas mencionam pequenas falhas na trama; outras elogiam a forma como a história aborda temas maduros e emocionantes.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 2,
+            "de_n": 15,
+            "freq_pct": 13.3,
+            "lift_pp": 7.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 1,
+            "de_n": 26,
+            "freq_pct": 3.8,
+            "lift_pp": -9.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 1,
+            "de_n": 17,
+            "freq_pct": 5.9,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": "Trilha sonora e música",
+            "exemplo_parafraseado": "A música do filme é lembrada de forma positiva, contribuindo para a experiência geral e sendo mencionada como um ponto alto por espectadores.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 3,
+            "de_n": 15,
+            "freq_pct": 20.0,
+            "lift_pp": 8.2,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 3,
+            "de_n": 26,
+            "freq_pct": 11.5,
+            "lift_pp": -8.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 2,
+            "de_n": 17,
+            "freq_pct": 11.8,
+            "lift_pp": -8.2,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 7,
+            "de_n": 15,
+            "freq_pct": 46.7,
+            "lift_pp": -0.4,
+            "acima_da_margem": false,
+            "tema": "Repulsa por ratos na cozinha",
+            "exemplo_parafraseado": "O conceito de um rato cozinhando é nojento e irreal; a ideia de pelos caindo na comida ou de um rato saindo do esgoto para manipular alimentos causa repulsa e torna impossível suspender a descrença.",
+            "temas_no_mesmo_eixo": [
+              "Experiência infantil traumática ou forçada"
+            ]
+          },
+          "medianas": {
+            "mencoes": 9,
+            "de_n": 26,
+            "freq_pct": 34.6,
+            "lift_pp": -12.4,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 8,
+            "de_n": 17,
+            "freq_pct": 47.1,
+            "lift_pp": 0.4,
+            "acima_da_margem": false,
+            "tema": "Nostalgia e memória afetiva",
+            "exemplo_parafraseado": "Reviews destacam que o filme marcou a infância e evoca lembranças de assistir com familiares, seja em DVD com dublagem ou em reprises, despertando um forte sentimento nostálgico.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 5,
+            "de_n": 15,
+            "freq_pct": 33.3,
+            "lift_pp": -31.4,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 13,
+            "de_n": 26,
+            "freq_pct": 50.0,
+            "lift_pp": -14.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 11,
+            "de_n": 17,
+            "freq_pct": 64.7,
+            "lift_pp": 14.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 6,
+            "de_n": 15,
+            "freq_pct": 40.0,
+            "lift_pp": -2.3,
+            "acima_da_margem": false,
+            "tema": "Superestimado e não é um clássico",
+            "exemplo_parafraseado": "O filme é superestimado e não merece o status de clássico da Pixar; a recepção positiva é incompreensível.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 11,
+            "de_n": 26,
+            "freq_pct": 42.3,
+            "lift_pp": 2.3,
+            "acima_da_margem": false,
+            "tema": "Hype e expectativa",
+            "exemplo_parafraseado": "A obra é vista como superestimada, e a experiência fica aquém das altas expectativas criadas em torno dela.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 6,
+            "de_n": 17,
+            "freq_pct": 35.3,
+            "lift_pp": -7.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 0,
+            "de_n": 15,
+            "freq_pct": 0.0,
+            "lift_pp": -30.8,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 8,
+            "de_n": 26,
+            "freq_pct": 30.8,
+            "lift_pp": 1.4,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 5,
+            "de_n": 17,
+            "freq_pct": 29.4,
+            "lift_pp": -1.4,
+            "acima_da_margem": false,
+            "tema": "Mensagem inspiradora sobre talento e origem",
+            "exemplo_parafraseado": "O filme é elogiado por transmitir a ideia de que o talento pode surgir de lugares inesperados e que as origens não devem limitar os sonhos, com frases que tocam profundamente.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      }
+    ],
+    "contraste": "valorativo",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "execucoes/lotes/8-9-2026-12-06/ratatouille/classificacao/consenso_verificado.jsonl",
+      "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "cresceu com o filme em casa e guarda lembranças afetivas de revê-lo",
+        "tema_origem": "POS-A",
+        "bucket_origem": "positivas",
+        "tema_texto": "Nostalgia e memória afetiva",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "se toca com a ideia de que talento brota de origens improváveis",
+        "tema_origem": "POS-B",
+        "bucket_origem": "positivas",
+        "tema_texto": "Mensagem inspiradora sobre talento e origem",
+        "rotulo_forca": "alguns"
+      },
+      {
+        "texto": "aprecia animação visualmente bela com Paris e comida bem representadas",
+        "tema_origem": "POS-C",
+        "bucket_origem": "positivas",
+        "tema_texto": "Qualidade da animação e visual",
+        "rotulo_forca": "alguns"
+      },
+      {
+        "texto": "valoriza uma trilha sonora que marca a experiência do filme",
+        "tema_origem": "POS-F",
+        "bucket_origem": "positivas",
+        "tema_texto": "Trilha sonora e música",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "sente repulsa com a ideia de um rato manipulando alimentos",
+        "tema_origem": "NEG-A",
+        "bucket_origem": "negativas",
+        "tema_texto": "Repulsa por ratos na cozinha",
+        "rotulo_forca": "cerca de metade"
+      },
+      {
+        "texto": "não embarca em premissa absurda de um rato controlando um humano",
+        "tema_origem": "NEG-B",
+        "bucket_origem": "negativas",
+        "tema_texto": "Premissa bizarra e irreal",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "se entedia com um filme que não prende a atenção",
+        "tema_origem": "NEG-C",
+        "bucket_origem": "negativas",
+        "tema_texto": "Tédio e falta de engajamento",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "guarda memória traumática ou de obrigação chata da infância",
+        "tema_origem": "NEG-F",
+        "bucket_origem": "negativas",
+        "tema_texto": "Experiência infantil traumática ou forçada",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 88,
+        "peso_texto": "~88% das notas",
+        "nota_de_amostra": "amostra pequena"
+      },
+      "talvez_evite": {
+        "peso_pct": 1,
+        "peso_texto": "~1% das notas",
+        "nota_de_amostra": "amostra pequena"
+      }
+    },
+    "peso_meio": null,
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C",
+        "POS-F"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C",
+        "NEG-D",
+        "NEG-F"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [],
+      "talvez_evite": []
+    },
+    "descartadas": [],
+    "sem_condicao_publicavel": [],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": null,
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 3,
+    "indice_escolhido": 0,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 9,
+        "n_flags": 0,
+        "flags": [],
+        "n_temas_cobertos": 9,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 9
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 8,
+        "n_flags": 2,
+        "flags": [
+          "comprimento",
+          "quantidade_escrita"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 1,
+        "n_temas_resolvidos": 9
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 9,
+        "n_flags": 3,
+        "flags": [
+          "comprimento",
+          "quantidade_escrita",
+          "tema_verbatim"
+        ],
+        "n_temas_cobertos": 9,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 9
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 12813,
+      "completion_tokens": 1110,
+      "cache_hit_tokens": 11945,
+      "cache_miss_tokens": 868
+    },
+    "latencia_s": 5.3,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}
