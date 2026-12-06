@@ -5,6 +5,7 @@ navegador, dois arquivos por filme:
 
     meta.json       slug, titulo, ano, tmdb_id, histograma, total_notas, coletado_em
     reviews.jsonl   review_id, url, usuario, nota, data, spoiler, review
+                    (ou `texto`, formato dos lotes 8-9: o id vira o da url, o original vai ao meta)
 
 Este script grava o MESMO formato que o coletor produz (`bruto.ReviewBruta` +
 `meta.json`), então o resto do pipeline não sabe a diferença. **Nenhuma
@@ -205,9 +206,49 @@ def _data_valida(d) -> str | None:
     return d
 
 
-def validar_review(linha: dict, n_linha: int, slug: str) -> ReviewBruta:
+_URL_REVIEW_RE = re.compile(r"https?://(?:www\.)?letterboxd\.com(/[^/]+/film/[^/]+/(?:\d+/)?)")
+
+
+def _normalizar_export_2026_12(linha: dict, n_linha: int,
+                               ids_exportados: dict | None) -> dict:
+    """Formato do exportador dos lotes 8-9 (decisão do dono, 2026-12-06): o texto vem em `texto` (era
+    `review`) e o `review_id` vem como número (lote 8) ou como `usuario/film/slug/` sem a barra
+    inicial (lote 9). Só a linha que traz `texto` entra aqui; o formato antigo segue intacto.
+
+    O id passa a ser DERIVADO da `url` (`/usuario/film/slug/[n/]`, o mesmo padrão de antes); o
+    original fica em `ids_exportados` (vai para o meta). Um `review_id` textual que não bate com a
+    url, um id de outro tipo, `review` e `texto` juntos ou uma url fora do padrão recusam o arquivo."""
+    if "texto" not in linha:
+        return linha
+    if "review" in linha:
+        raise ImportacaoRecusada(f"linha {n_linha}: `review` e `texto` na mesma linha")
+    url = linha.get("url")
+    m = _URL_REVIEW_RE.fullmatch(url.strip()) if isinstance(url, str) else None
+    if not m:
+        raise ImportacaoRecusada(f"linha {n_linha}: url fora do padrão de review: {url!r}")
+    canonico = m.group(1)
+    original = linha.get("review_id")
+    if isinstance(original, bool) or not isinstance(original, (int, str)):
+        raise ImportacaoRecusada(f"linha {n_linha}: review_id de tipo inválido: {original!r}")
+    if isinstance(original, int):
+        if original <= 0:
+            raise ImportacaoRecusada(f"linha {n_linha}: review_id numérico inválido: {original!r}")
+    elif "/" + original.strip().lstrip("/") != canonico:
+        raise ImportacaoRecusada(
+            f"linha {n_linha}: review_id não confere com a url ({original!r} x {canonico!r})")
+    if ids_exportados is not None and original != canonico:
+        ids_exportados[canonico] = original
+    nova = {k: v for k, v in linha.items() if k != "texto"}
+    nova["review"] = linha["texto"]
+    nova["review_id"] = canonico
+    return nova
+
+
+def validar_review(linha: dict, n_linha: int, slug: str,
+                   ids_exportados: dict | None = None) -> ReviewBruta:
     if not isinstance(linha, dict):
         raise ImportacaoRecusada(f"linha {n_linha}: não é um objeto")
+    linha = _normalizar_export_2026_12(linha, n_linha, ids_exportados)
     faltando = [c for c in CAMPOS_REVIEW if c not in linha or (linha[c] is None and c != "data")]
     if faltando:
         raise ImportacaoRecusada(f"linha {n_linha}: sem campo obrigatório: {', '.join(faltando)}")
@@ -245,7 +286,8 @@ def validar_review(linha: dict, n_linha: int, slug: str) -> ReviewBruta:
 
 
 def ler_reviews(caminho: Path, slug: str,
-                descartes: list[dict] | None = None) -> list[ReviewBruta]:
+                descartes: list[dict] | None = None,
+                ids_exportados: dict | None = None) -> list[ReviewBruta]:
     """Lê o jsonl INTEIRO. Linha corrompida recusa o arquivo (aqui NÃO se ignora
     linha ruim em silêncio: o material é pequeno e foi feito à mão). A exceção
     estreita é `LinhaDescartada`: a linha sai e vai para `descartes` (linha e
@@ -266,7 +308,7 @@ def ler_reviews(caminho: Path, slug: str,
         except ValueError as e:
             raise ImportacaoRecusada(f"linha {i}: JSON inválido ({e})")
         try:
-            brutas.append(validar_review(obj, i, slug))
+            brutas.append(validar_review(obj, i, slug, ids_exportados))
         except LinhaDescartada as e:
             if descartes is not None:
                 descartes.append({"linha": i, "motivo": str(e)})
@@ -284,7 +326,7 @@ def usuarios_repetidos(caminho: Path) -> dict[str, list[dict]]:
         o = json.loads(linha)
         por.setdefault(o["usuario"], []).append(
             {"review_id": o["review_id"], "nota": o["nota"],
-             "n_chars": len(o["review"]), "spoiler": o["spoiler"]})
+             "n_chars": len(o["review"] if "review" in o else o["texto"]), "spoiler": o["spoiler"]})
     return {u: v for u, v in por.items() if len(v) > 1}
 
 
@@ -454,7 +496,8 @@ def importar(arq_meta: Path, arq_reviews: Path, *,
     meta = validar_meta(bruto_meta)
     slug = meta["slug"]
     descartes: list[dict] = []
-    brutas = ler_reviews(arq_reviews, slug, descartes)
+    ids_exportados: dict = {}
+    brutas = ler_reviews(arq_reviews, slug, descartes, ids_exportados)
 
     ids_no_arquivo: dict[str, ReviewBruta] = {}
     duplicadas_no_arquivo = 0
@@ -503,6 +546,10 @@ def importar(arq_meta: Path, arq_reviews: Path, *,
               "n_ja_existentes_por_id": ja_por_id,
               "n_ja_existentes_por_url": ja_por_url,
               "n_novas": len(novas)}
+    if ids_exportados:
+        # formato dos lotes 8-9: id derivado da url; o original do exportador fica registrado
+        resumo["review_id"] = "derivado da url (o exportador trouxe outro id)"
+        resumo["review_ids_exportados"] = ids_exportados
 
     novo_meta = _meta_do_bruto(meta, unicas, arquivos, resumo, agora)
     novo_meta["paises_tmdb"] = paises

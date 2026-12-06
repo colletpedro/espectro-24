@@ -229,6 +229,72 @@ def test_review_id_de_outro_filme_ou_usuario_continua_recusando_o_arquivo(tmp_pa
         _importar(tmp_path, _meta(), [r])
 
 
+def _rev_lote8_9(usuario="ana", review_id=None, slug="filme-x", **kw):
+    """Formato do exportador dos lotes 8-9: `texto` no lugar de `review`, id do exportador."""
+    r = _rev(usuario, slug=slug, **kw)
+    r["texto"] = r.pop("review")
+    r["review_id"] = review_id
+    return r
+
+
+def test_formato_lotes_8_9_id_numerico_vira_o_id_da_url_e_o_original_fica_no_meta(tmp_path):
+    rel = _importar(tmp_path, _meta(), [_rev_lote8_9("ana", 1605384379), _rev_lote8_9("bia", 1552058726)])
+    assert rel["n_novas"] == 2 and rel["n_linhas_descartadas"] == 0
+    meta, rs = carregar("filme-x", raiz=tmp_path / "bruto")
+    assert sorted(r.id for r in rs) == ["/ana/film/filme-x/", "/bia/film/filme-x/"]
+    assert all(r.texto == "Texto de teste com bastante conteudo." for r in rs)
+    assert meta["importacao_manual"]["review_ids_exportados"] == {
+        "/ana/film/filme-x/": 1605384379, "/bia/film/filme-x/": 1552058726}
+
+
+def test_formato_lotes_8_9_id_sem_barra_inicial_vira_o_id_da_url(tmp_path):
+    rel = _importar(tmp_path, _meta(), [_rev_lote8_9("ana", "ana/film/filme-x/")])
+    assert rel["n_novas"] == 1
+    meta, rs = carregar("filme-x", raiz=tmp_path / "bruto")
+    assert [r.id for r in rs] == ["/ana/film/filme-x/"]
+    assert meta["importacao_manual"]["review_ids_exportados"] == {"/ana/film/filme-x/": "ana/film/filme-x/"}
+
+
+def test_formato_antigo_nao_registra_ids_exportados(tmp_path):
+    _importar(tmp_path, _meta(), [_rev("ana")])
+    meta, _ = carregar("filme-x", raiz=tmp_path / "bruto")
+    assert "review_ids_exportados" not in meta["importacao_manual"]
+
+
+@pytest.mark.parametrize("review_id, motivo", [
+    ("bia/film/filme-x/", "não confere com a url"),
+    ("/ana/film/outro/", "não confere com a url"),
+    (True, "tipo inválido"),
+    (None, "tipo inválido"),
+    (0, "numérico inválido"),
+    (1.5, "tipo inválido"),
+])
+def test_formato_lotes_8_9_id_que_nao_confere_recusa_o_arquivo(review_id, motivo, tmp_path):
+    with pytest.raises(IM.ImportacaoRecusada, match=motivo):
+        _importar(tmp_path, _meta(), [_rev_lote8_9("ana", 123), _rev_lote8_9("ana", review_id, sufixo="1/")])
+    assert not (tmp_path / "bruto" / "filme-x").exists()
+
+
+def test_formato_lotes_8_9_url_fora_do_padrao_recusa_o_arquivo(tmp_path):
+    r = _rev_lote8_9("ana", 123, url="https://letterboxd.com/ana/list/filme-x/")
+    with pytest.raises(IM.ImportacaoRecusada, match="url fora do padrão"):
+        _importar(tmp_path, _meta(), [r])
+
+
+def test_review_e_texto_na_mesma_linha_recusa_o_arquivo(tmp_path):
+    r = _rev("ana")
+    r["texto"] = "outro"
+    with pytest.raises(IM.ImportacaoRecusada, match="`review` e `texto`"):
+        _importar(tmp_path, _meta(), [r])
+
+
+def test_formato_lotes_8_9_continua_conferindo_filme_e_usuario_pela_url(tmp_path):
+    with pytest.raises(IM.ImportacaoRecusada, match="outro filme"):
+        _importar(tmp_path, _meta(), [_rev_lote8_9("ana", 1, slug="outro")])
+    with pytest.raises(IM.ImportacaoRecusada, match="outro usuário"):
+        _importar(tmp_path, _meta(), [{**_rev_lote8_9("ana", 1), "usuario": "bia"}])
+
+
 def test_separador_unicode_dentro_do_texto_nao_parte_a_linha(tmp_path):
     """U+2028/U+2029/U+0085 crus são válidos dentro de uma string JSON; `splitlines()` partia a linha
     (the-shining e elite-squad, lotes 6 e 7). Só "\n" separa linhas."""
