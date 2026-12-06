@@ -1502,13 +1502,6 @@
         "bucket_origem": "negativas",
         "tema_texto": "Atuações e elenco",
         "rotulo_forca": "muitos"
-      },
-      {
-        "texto": "aceita belos contrastes e boa ambientação, mesmo que o ritmo não os justifique",
-        "tema_origem": "NEG-D",
-        "bucket_origem": "negativas",
-        "tema_texto": "Fotografia e estilo visuais",
-        "rotulo_forca": "alguns"
       }
     ],
     "ordem_colunas": [

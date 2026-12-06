@@ -1,7 +1,7 @@
 {
  "_leia": "Preencha cada valor null com a tradução EN da chave PT (a chave NUNCA muda). Regras em dados/traducao_en/_GUIA.md. Não edite 'slug' nem 'fonte_sha256'. Strings repetidas entre filmes estão em _vocabulario.json, não aqui.",
  "slug": "psycho",
- "fonte_sha256": "6b7159aca20c10bcd14c1a0cca28b75488b92a02d6cd71d7e7556aa84b477013",
+ "fonte_sha256": "eb3687c1219742eb6b191e4272669e6dc22fbdc4be453c475564567c17b9f3dd",
  "titulo_en": "Psycho",
  "textos": {
   "Reviews consideram o filme arrastado e entediante, com trechos longos em que nada acontece, o que dificulta manter o interesse.": "Reviews consider the film slow and boring, with long stretches where nothing happens, which makes it hard to stay interested.",
@@ -41,9 +41,10 @@
   "valoriza uma atuação estranha e cativante, cheia de expressões faciais sutis": "value a strange, captivating performance full of subtle facial expressions",
   "procura um roteiro inteligente, construído em torno de reviravoltas": "look for a clever script built around twists",
   "se desinteressa por sustos previsíveis e recursos visuais sem força hoje": "lose interest in predictable scares and visual devices that lack force today",
-  "tolera atuações teatralizadas, embora o intérprete de Norman se destaque": "tolerate theatrical performances, even though the actor who plays Norman stands out",
-  "se incomoda com explicações didáticas que não deixam espaço para interpretação": "are bothered by didactic explanations that leave no room for interpretation",
-  "aceita as críticas, mas busca fotografia em preto e branco bonita e bem construída": "accept the criticism but look for beautiful, well-built black-and-white cinematography"
+  "se incomoda com explicações didáticas que não deixam espaço para interpretação": "are bothered by didactic explanations that leave no room for interpretation"
  },
- "_orfaos": {}
+ "_orfaos": {
+  "tolera atuações teatralizadas, embora o intérprete de Norman se destaque": "tolerate theatrical performances, even though the actor who plays Norman stands out",
+  "aceita as críticas, mas busca fotografia em preto e branco bonita e bem construída": "accept the criticism but look for beautiful, well-built black-and-white cinematography"
+ }
 }

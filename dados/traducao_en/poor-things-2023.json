@@ -1,7 +1,7 @@
 {
  "_leia": "Preencha cada valor null com a tradução EN da chave PT (a chave NUNCA muda). Regras em dados/traducao_en/_GUIA.md. Não edite 'slug' nem 'fonte_sha256'. Strings repetidas entre filmes estão em _vocabulario.json, não aqui.",
  "slug": "poor-things-2023",
- "fonte_sha256": "4a52cf667b3addd21e6c964d1822f65f82f9a6ebf2f74e9e53e63974b1b2b867",
+ "fonte_sha256": "668c24cb06c4650018130c14f1f8cd37c80ac1adc6d0e0601440e7230d341c77",
  "titulo_en": "Poor Things",
  "textos": {
   "Sexualização de uma personagem com mente infantil": "Sexualization of a character with a childlike mind",
@@ -41,8 +41,9 @@
   "considera problemático ver personagem adulta com mente infantil em cenas sexuais": "find it problematic to see an adult character with a childlike mind in sex scenes",
   "se incomoda com pretensão feminista que reproduz olhar masculino e objetificação": "are bothered by a feminist pretense that reproduces the male gaze and objectification",
   "acha gratuitas e desconfortáveis as cenas de sexo e nudez": "find the sex and nudity scenes gratuitous and uncomfortable",
-  "evita reações de nojo e incômodo que fazem querer parar de assistir": "avoid reactions of disgust and unease that make you want to stop watching",
-  "tolera ressalvas ao filme mas se atrai pelo esmero visual e pelo figurino": "tolerate reservations about the film but are drawn to the visual care and the costumes"
+  "evita reações de nojo e incômodo que fazem querer parar de assistir": "avoid reactions of disgust and unease that make you want to stop watching"
  },
- "_orfaos": {}
+ "_orfaos": {
+  "tolera ressalvas ao filme mas se atrai pelo esmero visual e pelo figurino": "tolerate reservations about the film but are drawn to the visual care and the costumes"
+ }
 }

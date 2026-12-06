@@ -624,3 +624,55 @@ def test_o_motivo_da_recusa_nao_vai_para_a_pagina():
     assert "sem_motivo_de_recusa(data)" in fonte.split("def main")[1]
     assert "sem_condicao" not in (RAIZ / "frontend" / "js" / "filme.js"
                                   ).read_text(encoding="utf-8")
+
+
+# [2026-12-06] Decisão do dono sobre as 12 condições que a trava `condicao_invertida` marcava no ar
+# (`invertidas_no_ar.md`, ramo `finetune`): 11 S, retiradas pela REGRA (mesmo tratamento da R13), e 1 N (falso positivo).
+# Gabarito do teste, não lista do código (C14.16).
+ONZE_RETIRADAS_INVERTIDAS = {
+    ("aladdin-2019", "NEG-B"), ("aladdin-2019", "NEG-F"), ("conclave", "NEG-D"),
+    ("one-flew-over-the-cuckoos-nest", "NEG-D"), ("poor-things-2023", "NEG-F"),
+    ("psycho", "NEG-D"), ("psycho", "NEG-F"), ("terminator-2-judgment-day", "NEG-C"),
+    ("the-departed", "NEG-E"), ("the-intouchables", "NEG-F"), ("the-silence-of-the-lambs", "NEG-D"),
+}
+
+
+def _no_ar():
+    for p in sorted((RAIZ / "frontend" / "data").glob("*.json")):
+        alvo = RAIZ / "resultado" / p.name
+        if not alvo.exists():
+            continue
+        doc = json.loads(alvo.read_text(encoding="utf-8"))
+        if doc.get("condicoes"):
+            yield p.stem, doc
+
+
+def test_nenhuma_condicao_no_ar_e_invertida_e_as_onze_sairam():
+    """Toda condição de "Talvez evite" no ar passa na trava (o falso positivo do dono incluído pela exceção), as
+    onze marcadas S não estão no ar e a de shrek NEG-B, marcada N, está."""
+    marcadas, no_ar = [], set()
+    for slug, doc in _no_ar():
+        for c in doc["condicoes"].get("talvez_evite") or []:
+            no_ar.add((slug, c["tema_origem"]))
+            if C.condicao_invertida({**c, "lado": "talvez_evite"}):
+                marcadas.append((slug, c["tema_origem"], c["texto"]))
+    assert marcadas == []
+    assert not (ONZE_RETIRADAS_INVERTIDAS & no_ar)
+    shrek = json.loads((RAIZ / "resultado" / "shrek.json").read_text(encoding="utf-8"))
+    assert C.FALSOS_POSITIVOS_INVERTIDA <= {c["texto"] for c in shrek["condicoes"]["talvez_evite"]}
+
+
+def test_a_invertida_e_retirada_pela_regra_como_na_r13():
+    """Republicar o bloco com a condição invertida de volta: a regra a retira (motivo `condicao_invertida`), sem
+    regerar nada; o falso positivo do dono não é retirado."""
+    doc = json.loads((RAIZ / "resultado" / "conclave.json").read_text(encoding="utf-8"))
+    bloco = json.loads(json.dumps(doc["condicoes"]))
+    volta = {"texto": "aceita belos contrastes e boa ambientação, mesmo que o ritmo não os justifique",
+             "tema_origem": "NEG-D", "bucket_origem": "negativas",
+             "tema_texto": "Fotografia e estilo visuais", "rotulo_forca": "alguns"}
+    bloco["talvez_evite"].append(volta)
+    assert _pc().motivos_de_retirada("conclave", bloco, doc)["NEG-D"] == _pc().MOTIVO_INVERTIDA == "condicao_invertida"
+    limpo, n = _pc().aplicar_retiradas("conclave", bloco, doc)
+    assert n == 1 and limpo["talvez_evite"] == doc["condicoes"]["talvez_evite"]
+    shrek = json.loads((RAIZ / "resultado" / "shrek.json").read_text(encoding="utf-8"))
+    assert "NEG-B" not in _pc().motivos_de_retirada("shrek", shrek["condicoes"], shrek)

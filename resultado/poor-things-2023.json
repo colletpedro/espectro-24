@@ -1491,13 +1491,6 @@
         "bucket_origem": "negativas",
         "tema_texto": "Desconforto e sensação de repulsa",
         "rotulo_forca": "muitos"
-      },
-      {
-        "texto": "tolera ressalvas ao filme mas se atrai pelo esmero visual e pelo figurino",
-        "tema_origem": "NEG-F",
-        "bucket_origem": "negativas",
-        "tema_texto": "Elogio à estética e figurinos",
-        "rotulo_forca": "alguns"
       }
     ],
     "ordem_colunas": [

@@ -1472,3 +1472,18 @@ def test_gerar_retira_a_que_continua_invertida_e_registra():
     assert out["talvez_evite"] == []                                        # não vai ao ar
     assert [(x["tema_origem"], "condicao_invertida" in x["flags"]) for x in out["descartadas"]] == [("NEG-C", True)]
     assert out["retry"]["n_descartadas"] == 1
+
+
+# [2026-12-06] Falso positivo da trava decidido pelo dono (leitura `invertidas_no_ar.md`, item 8, shrek NEG-B: N).
+SHREK_NEG_B = "tolera cenários elogiados, mas se irrita com humanos mal renderizados e aspecto de videogame"
+
+
+def test_falso_positivo_do_dono_nao_e_marcado_e_a_excecao_e_texto_exato():
+    """A frase de shrek NEG-B declara o que incomoda ("se irrita com…"); o dono a manteve no ar. A exceção é o TEXTO
+    EXATO: a regra congelada não muda, e a mesma construção em outra frase continua marcada."""
+    assert C.FALSOS_POSITIVOS_INVERTIDA == frozenset({SHREK_NEG_B})
+    assert C.condicao_invertida({"lado": "talvez_evite", "texto": SHREK_NEG_B}) is None
+    assert C.validar({"lado": "talvez_evite", "texto": SHREK_NEG_B, "tema_origem": "NEG-B"}, {}).count(
+        "condicao_invertida") == 0
+    parecida = "tolera cenários bonitos, mas se irrita com humanos mal renderizados"
+    assert C.condicao_invertida({"lado": "talvez_evite", "texto": parecida}) == "tolera"

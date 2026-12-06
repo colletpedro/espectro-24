@@ -1475,24 +1475,10 @@
         "rotulo_forca": "muitos"
       },
       {
-        "texto": "tolera atuações elogiadas de forma limitada, embora o Gênio divirta",
-        "tema_origem": "NEG-B",
-        "bucket_origem": "negativas",
-        "tema_texto": "Atuações fracassadas e falta de química",
-        "rotulo_forca": "alguns"
-      },
-      {
         "texto": "se incomoda com longos discursos e uma direção pouco criativa",
         "tema_origem": "NEG-C",
         "bucket_origem": "negativas",
         "tema_texto": "Roteiro e direção questionáveis",
-        "rotulo_forca": "alguns"
-      },
-      {
-        "texto": "aceita uma superprodução desnecessária, mesmo reconhecendo elementos bons",
-        "tema_origem": "NEG-F",
-        "bucket_origem": "negativas",
-        "tema_texto": "Falta de originalidade e superprodução",
         "rotulo_forca": "alguns"
       }
     ],

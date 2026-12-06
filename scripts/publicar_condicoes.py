@@ -86,6 +86,10 @@ class CondicaoInvalida(Exception):
 
 MOTIVO_R13 = "r13_expectativa"
 MOTIVO_LIVRE = "eixo_livre"
+# [2026-12-06] Decisão do dono: condição de "Talvez evite" que a trava `condicoes.condicao_invertida` marca sai do ar
+# com o mesmo tratamento da R13 — retirada, sem regeração nem substituição. REGRA, não lista: os falsos positivos que
+# o dono decidiu ficam em `condicoes.FALSOS_POSITIVOS_INVERTIDA`.
+MOTIVO_INVERTIDA = "condicao_invertida"
 
 
 def motivos_de_retirada(slug: str, bloco: dict, doc: dict) -> dict[str, str]:
@@ -93,7 +97,8 @@ def motivos_de_retirada(slug: str, bloco: dict, doc: dict) -> dict[str, str]:
     `r13_expectativa` (tema em `EIXO_RETIDO_R13`) ou `eixo_livre` (tema em
     nenhuma linha do bloco `eixos`, decisão do dono de 2026-12-01). Tema fora
     do índice, ou sem eixo num bloco `eixos` incompleto, levanta
-    `CondicaoInvalida` — bloqueia o filme."""
+    `CondicaoInvalida` — bloqueia o filme. Também `condicao_invertida`: a trava
+    `condicoes.condicao_invertida` marca a condição (decisão do dono de 2026-12-06)."""
     from espectro24.taxonomia import EIXOS
     idx = C.indexar(doc)
     linhas = {l.get("eixo") for l in (doc.get("eixos") or {}).get("linhas") or []}
@@ -114,6 +119,8 @@ def motivos_de_retirada(slug: str, bloco: dict, doc: dict) -> dict[str, str]:
                 motivos[tid] = MOTIVO_LIVRE
             elif EIXO_RETIDO_R13 in eixos:
                 motivos[tid] = MOTIVO_R13
+            elif C.condicao_invertida({**c, "lado": lado}):
+                motivos[tid] = MOTIVO_INVERTIDA
     return motivos
 
 
@@ -131,7 +138,7 @@ def condicoes_retiradas(slug: str, bloco: dict, doc: dict) -> list[dict]:
 
 
 def aplicar_retiradas(slug: str, bloco: dict, doc: dict) -> tuple[dict, int]:
-    """Tira do bloco as condições retidas (R13 e eixo `livre`), sem tocar em mais nada."""
+    """Tira do bloco as condições retidas (R13, eixo `livre` e condição invertida), sem tocar em mais nada."""
     retidas = set(motivos_de_retirada(slug, bloco, doc))
     bloco = json.loads(json.dumps(bloco))          # cópia, não muta a origem
     n = 0

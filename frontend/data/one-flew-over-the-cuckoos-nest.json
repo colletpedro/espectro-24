@@ -1401,13 +1401,6 @@
         "bucket_origem": "negativas",
         "tema_texto": "Mensagem e temas mal desenvolvidos",
         "rotulo_forca": "muitos"
-      },
-      {
-        "texto": "tolera boas atuações, embora elas não compensem problemas de roteiro e direção",
-        "tema_origem": "NEG-D",
-        "bucket_origem": "negativas",
-        "tema_texto": "Atuações boas, mas não salvam o filme",
-        "rotulo_forca": "alguns"
       }
     ],
     "ordem_colunas": [

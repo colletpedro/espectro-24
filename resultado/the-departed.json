@@ -1467,13 +1467,6 @@
         "bucket_origem": "negativas",
         "tema_texto": "Linguagem ofensiva e tom agressivo",
         "rotulo_forca": "alguns"
-      },
-      {
-        "texto": "tolera atuações competentes, embora elas não salvem o filme de seus problemas",
-        "tema_origem": "NEG-E",
-        "bucket_origem": "negativas",
-        "tema_texto": "Elenco bom, mas desperdiçado",
-        "rotulo_forca": "alguns"
       }
     ],
     "ordem_colunas": [

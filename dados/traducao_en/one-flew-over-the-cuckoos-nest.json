@@ -1,7 +1,7 @@
 {
  "_leia": "Preencha cada valor null com a tradução EN da chave PT (a chave NUNCA muda). Regras em dados/traducao_en/_GUIA.md. Não edite 'slug' nem 'fonte_sha256'. Strings repetidas entre filmes estão em _vocabulario.json, não aqui.",
  "slug": "one-flew-over-the-cuckoos-nest",
- "fonte_sha256": "2fe1d00c3ee73a847dede390acb985d0c6a60c59dd7ed08def0bdb81e2b7743c",
+ "fonte_sha256": "9aff290ef7919c85964d85b4e2dd3251ae3eddd918be232c78ba8aeafc85f4e5",
  "titulo_en": "One Flew Over the Cuckoo's Nest",
  "textos": {
   "Protagonista é um abusador sexual e o filme o trata como herói": "Protagonist is a sexual abuser and the film treats him as a hero",
@@ -42,8 +42,9 @@
   "valoriza um roteiro simples e eficaz na construção de personagens complexos": "value a simple, effective script that builds complex characters",
   "se incomoda com um protagonista abusador tratado como símbolo de liberdade sem consequências": "are bothered by an abusive protagonist treated as a symbol of freedom without consequences",
   "evita um filme arrastado, com cenas entediantes e duração excessiva": "steer clear of a slow film with boring scenes and excessive running time",
-  "se incomoda com crítica social superficial e uma visão romantizada da rebeldia": "are bothered by superficial social critique and a romanticized view of rebellion",
-  "tolera boas atuações, embora elas não compensem problemas de roteiro e direção": "tolerate good performances, even though they do not make up for problems with the script and direction"
+  "se incomoda com crítica social superficial e uma visão romantizada da rebeldia": "are bothered by superficial social critique and a romanticized view of rebellion"
  },
- "_orfaos": {}
+ "_orfaos": {
+  "tolera boas atuações, embora elas não compensem problemas de roteiro e direção": "tolerate good performances, even though they do not make up for problems with the script and direction"
+ }
 }

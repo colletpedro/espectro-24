@@ -1,7 +1,7 @@
 {
  "_leia": "Preencha cada valor null com a tradução EN da chave PT (a chave NUNCA muda). Regras em dados/traducao_en/_GUIA.md. Não edite 'slug' nem 'fonte_sha256'. Strings repetidas entre filmes estão em _vocabulario.json, não aqui.",
  "slug": "the-departed",
- "fonte_sha256": "b0fb0b4cfb4ba9c63a00eefb0412236f6544daf7dff3358ded72bb57e97c76b6",
+ "fonte_sha256": "317785c81b978200e9a9ee3f977a5dcd4300f0201c2722b8a18375c295b779d0",
  "titulo_en": "The Departed",
  "textos": {
   "Final decepcionante e insatisfatório": "Disappointing, unsatisfying ending",
@@ -37,10 +37,10 @@
   "valoriza uma direção que constrói tensão e conduz a narrativa com maestria": "value direction that builds tension and guides the narrative with mastery",
   "se incomoda com desfechos anticlimáticos que parecem desfazer o que veio antes": "are bothered by anticlimactic endings that seem to undo what came before",
   "evita filmes longos e arrastados, com dificuldade de chegar ao fim": "steer clear of long, drawn-out films that are hard to get through to the end",
-  "se incomoda com palavrões constantes, insultos raciais e homofóbicos e violência gratuita": "are bothered by constant profanity, racial and homophobic slurs and gratuitous violence",
-  "tolera atuações competentes, embora elas não salvem o filme de seus problemas": "put up with competent performances, even though they do not save the film from its problems"
+  "se incomoda com palavrões constantes, insultos raciais e homofóbicos e violência gratuita": "are bothered by constant profanity, racial and homophobic slurs and gratuitous violence"
  },
  "_orfaos": {
-  "Final e reviravoltas": "Ending and twists"
+  "Final e reviravoltas": "Ending and twists",
+  "tolera atuações competentes, embora elas não salvem o filme de seus problemas": "put up with competent performances, even though they do not save the film from its problems"
  }
 }

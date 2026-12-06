@@ -1330,9 +1330,23 @@ _INVERTIDA_PADROES = tuple(re.compile(p) for p in (
 ))
 
 
+# [2026-12-06] FALSOS POSITIVOS da trava, decididos pelo dono na leitura das 12 condições que ela marcava no catálogo
+# no ar (`docs/arquivo-de-estudos/finetune-c22/invertidas_no_ar.md`, ramo `finetune`): 11 S (retiradas pela regra em
+# `publicar_condicoes.motivos_de_retirada`) e 1 N. Texto EXATO, não padrão: a regra continua congelada; uma exceção nova
+# só entra por decisão do dono, com teste. Motivo da N (shrek NEG-B): "mas se irrita com humanos mal renderizados e
+# aspecto de videogame" declara exatamente o que incomoda; o "tolera" se aplica só aos cenários.
+FALSOS_POSITIVOS_INVERTIDA = frozenset({
+    "tolera cenários elogiados, mas se irrita com humanos mal renderizados e aspecto de videogame",
+})
+
+
 def condicao_invertida(cond: dict) -> str | None:
-    """O verbo de tolerância que inverte uma condição de `talvez_evite` (a citação), ou None."""
+    """O verbo de tolerância que inverte uma condição de `talvez_evite` (a citação), ou None.
+
+    Texto em `FALSOS_POSITIVOS_INVERTIDA` (decisão do dono) não é marcado."""
     if cond.get("lado") != "talvez_evite":
+        return None
+    if (cond.get("texto") or "").strip() in FALSOS_POSITIVOS_INVERTIDA:
         return None
     t = (cond.get("texto") or "").casefold()
     for n in _INVERTIDA_NEGACOES:

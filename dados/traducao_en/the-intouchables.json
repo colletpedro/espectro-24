@@ -1,7 +1,7 @@
 {
  "_leia": "Preencha cada valor null com a tradução EN da chave PT (a chave NUNCA muda). Regras em dados/traducao_en/_GUIA.md. Não edite 'slug' nem 'fonte_sha256'. Strings repetidas entre filmes estão em _vocabulario.json, não aqui.",
  "slug": "the-intouchables",
- "fonte_sha256": "f1dd7cfd9843a5d9e6e83cc68c9a14d89c858d7d5463f2357e0c917a7c935798",
+ "fonte_sha256": "f66e437a4ceaef8aaeddf28ca64a2af7b10733b19f6b93e9d35a3a0c5370b54c",
  "titulo_en": "The Intouchables",
  "textos": {
   "Estereótipos raciais e representação": "Racial stereotypes and representation",
@@ -45,10 +45,10 @@
   "se incomoda com clichês raciais que retratam o negro periférico como inculto e dependente": "are bothered by racial clichés that portray the Black man from the periphery as uneducated and dependent",
   "evita tramas previsíveis repletas de lugares-comuns que não surpreendem": "steer clear of predictable plots full of commonplaces that do not surprise",
   "se incomoda com piadas machistas e mulheres tratadas como objetos": "are bothered by sexist jokes and women treated as objects",
-  "acha tedioso um ritmo arrastado em que as piadas não funcionam": "find a drawn-out pace in which the jokes do not work tedious",
-  "tolera atuações irregulares e roteiro fraco, apesar da química entre os protagonistas": "tolerate uneven performances and a weak script, despite the chemistry between the leads"
+  "acha tedioso um ritmo arrastado em que as piadas não funcionam": "find a drawn-out pace in which the jokes do not work tedious"
  },
  "_orfaos": {
-  "Atuações e química do elenco": "Performances and cast chemistry"
+  "Atuações e química do elenco": "Performances and cast chemistry",
+  "tolera atuações irregulares e roteiro fraco, apesar da química entre os protagonistas": "tolerate uneven performances and a weak script, despite the chemistry between the leads"
  }
 }

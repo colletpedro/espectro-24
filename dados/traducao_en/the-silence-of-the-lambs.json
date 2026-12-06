@@ -1,7 +1,7 @@
 {
  "_leia": "Preencha cada valor null com a tradução EN da chave PT (a chave NUNCA muda). Regras em dados/traducao_en/_GUIA.md. Não edite 'slug' nem 'fonte_sha256'. Strings repetidas entre filmes estão em _vocabulario.json, não aqui.",
  "slug": "the-silence-of-the-lambs",
- "fonte_sha256": "032f2a92f782869370fc34c8e8cb1d211a2bb11b40562dc1144c9b02eddd87a8",
+ "fonte_sha256": "69f4e0367f94262e53c58a6a7920a9cf1af9d4085013c4b472eed1e3075f0e98",
  "titulo_en": "The Silence of the Lambs",
  "textos": {
   "Transfobia e representação de gênero": "Transphobia and gender representation",
@@ -40,10 +40,10 @@
   "se interessa por uma protagonista mulher enfrentando o machismo num meio profissional masculino": "are interested in a female protagonist facing sexism in a male-dominated professional setting",
   "se incomoda com a ligação entre identidade trans e o vilão, vista como prejudicial": "are bothered by the link between trans identity and the villain, seen as harmful",
   "evita filmes arrastados que têm dificuldade em manter o interesse": "steer clear of drawn-out films that have difficulty holding interest",
-  "se irrita com roteiro previsível, cheio de furos e falta de coesão": "get irritated by a predictable script full of holes and lacking cohesion",
-  "tolera um Hannibal pouco ameaçador, embora a atuação seja elogiada": "tolerate a barely threatening Hannibal, although the performance is praised"
+  "se irrita com roteiro previsível, cheio de furos e falta de coesão": "get irritated by a predictable script full of holes and lacking cohesion"
  },
  "_orfaos": {
-  "Roteiro e adaptação": "Script and adaptation"
+  "Roteiro e adaptação": "Script and adaptation",
+  "tolera um Hannibal pouco ameaçador, embora a atuação seja elogiada": "tolerate a barely threatening Hannibal, although the performance is praised"
  }
 }

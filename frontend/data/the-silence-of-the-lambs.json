@@ -1468,13 +1468,6 @@
         "bucket_origem": "negativas",
         "tema_texto": "Roteiro previsível e inconsistente",
         "rotulo_forca": "alguns"
-      },
-      {
-        "texto": "tolera um Hannibal pouco ameaçador, embora a atuação seja elogiada",
-        "tema_origem": "NEG-D",
-        "bucket_origem": "negativas",
-        "tema_texto": "Personagem Hannibal desperdiçado",
-        "rotulo_forca": "alguns"
       }
     ],
     "ordem_colunas": [

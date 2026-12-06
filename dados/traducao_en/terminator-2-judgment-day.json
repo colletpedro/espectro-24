@@ -1,7 +1,7 @@
 {
  "_leia": "Preencha cada valor null com a tradução EN da chave PT (a chave NUNCA muda). Regras em dados/traducao_en/_GUIA.md. Não edite 'slug' nem 'fonte_sha256'. Strings repetidas entre filmes estão em _vocabulario.json, não aqui.",
  "slug": "terminator-2-judgment-day",
- "fonte_sha256": "66c0782ca90fe4855f5c1ed6ebe7ae2c5a85ebda1f3a57f8373b834694d810d0",
+ "fonte_sha256": "feacdb56be1f41ffeb704a6c76bcd5d71eab36e56454df46c2e749983310e8c2",
  "titulo_en": "Terminator 2: Judgment Day",
  "textos": {
   "Reviews reclamam que o filme é longo demais, com sequências de perseguição e tiroteios que se repetem e fazem a história parecer arrastada, levando ao tédio.": "Reviews complain that the film is too long, with chase sequences and shootouts that repeat and make the story seem drawn out, leading to boredom.",
@@ -36,8 +36,9 @@
   "busca perseguições de carro e moto espetaculares e bem executadas": "look for spectacular, well-executed car and motorcycle chases",
   "se incomoda com longa duração e perseguições e tiroteios repetitivos que arrastam a história": "are bothered by a long running time and repetitive chases and shootouts that drag the story",
   "se irrita com atuação infantil exagerada e afetada que prejudica cenas importantes": "get irritated by exaggerated, affected child acting that harms important scenes",
-  "tolera efeitos revolucionários na época, mas envelhecidos, artificiais ou risíveis hoje": "put up with effects that were revolutionary at the time but are dated, artificial or laughable today",
   "dispensa um Exterminador bonachão e alívios cômicos que retiram a ameaça do original": "have no use for a good-natured Terminator and comic relief that remove the original's threat"
  },
- "_orfaos": {}
+ "_orfaos": {
+  "tolera efeitos revolucionários na época, mas envelhecidos, artificiais ou risíveis hoje": "put up with effects that were revolutionary at the time but are dated, artificial or laughable today"
+ }
 }

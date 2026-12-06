@@ -4185,3 +4185,20 @@ resultado; a flag nova só aparece em `descartadas`, que já existe), e subir a 
 `publicar_catalogo.py` ver os 170 como pendentes (custo sem retorno, mesma regra registrada na v1.9.21). A
 rastreabilidade do prompt vai na proveniência da rodada que o usar (sha256 do prompt de síntese por bucket).
 
+### Decisão do dono sobre as 12 marcadas no ar (2026-12-06)
+
+O dono leu as 12 (`docs/arquivo-de-estudos/finetune-c22/invertidas_no_ar.md`, ramo `finetune`): **11 S, 1 N**.
+
+- **S — retiradas pela regra, como na R13:** `scripts/publicar_condicoes.py` ganha o motivo `condicao_invertida` em
+  `motivos_de_retirada`; condição de "Talvez evite" que a trava marca não é publicada, e nada a regera ou substitui. A
+  regra foi aplicada ao bloco no ar (só a chave `condicoes`, só esse motivo): **MEDIDO**, 11 condições saem de 9
+  filmes; "Talvez evite" no ar fica com 600 condições; nenhuma coluna vazia (menor: 2, aladdin-2019 e psycho).
+- **N — falso positivo registrado:** shrek NEG-B ("tolera cenários elogiados, mas se irrita com humanos mal
+  renderizados e aspecto de videogame"). Motivo do dono: a frase declara exatamente o que incomoda; o "tolera" se
+  aplica só aos cenários. Fica em `condicoes.FALSOS_POSITIVOS_INVERTIDA` por TEXTO EXATO; a regra congelada não muda,
+  e a mesma construção em outra frase continua marcada. Exceção nova só por decisão do dono, com teste.
+- Testes: `tests/test_condicoes.py::test_falso_positivo_do_dono_nao_e_marcado_e_a_excecao_e_texto_exato`,
+  `tests/test_publicar_condicoes.py::test_nenhuma_condicao_no_ar_e_invertida_e_as_onze_sairam` e
+  `::test_a_invertida_e_retirada_pela_regra_como_na_r13`.
+- **Achado fora do escopo (MEDIDO, não tocado):** a mesma varredura mostra 2 condições no ar que a regra de eixo
+  `livre` retiraria numa republicação — im-still-here-2024 POS-E e mother-2017 POS-A. Decisão pendente do dono.

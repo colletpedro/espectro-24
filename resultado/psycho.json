@@ -1463,24 +1463,10 @@
         "rotulo_forca": "muitos"
       },
       {
-        "texto": "tolera atuações teatralizadas, embora o intérprete de Norman se destaque",
-        "tema_origem": "NEG-D",
-        "bucket_origem": "negativas",
-        "tema_texto": "Atuações fracas e direção criticada",
-        "rotulo_forca": "alguns"
-      },
-      {
         "texto": "se incomoda com explicações didáticas que não deixam espaço para interpretação",
         "tema_origem": "NEG-E",
         "bucket_origem": "negativas",
         "tema_texto": "Roteiro com furos e explicação excessiva",
-        "rotulo_forca": "alguns"
-      },
-      {
-        "texto": "aceita as críticas, mas busca fotografia em preto e branco bonita e bem construída",
-        "tema_origem": "NEG-F",
-        "bucket_origem": "negativas",
-        "tema_texto": "Fotografia e estilo visual elogiados",
         "rotulo_forca": "alguns"
       }
     ],

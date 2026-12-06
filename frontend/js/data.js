@@ -15585,24 +15585,10 @@ window.ESPECTRO_DATA = {
             "rotulo_forca": "muitos"
           },
           {
-            "texto": "tolera atuações elogiadas de forma limitada, embora o Gênio divirta",
-            "tema_origem": "NEG-B",
-            "bucket_origem": "negativas",
-            "tema_texto": "Atuações fracassadas e falta de química",
-            "rotulo_forca": "alguns"
-          },
-          {
             "texto": "se incomoda com longos discursos e uma direção pouco criativa",
             "tema_origem": "NEG-C",
             "bucket_origem": "negativas",
             "tema_texto": "Roteiro e direção questionáveis",
-            "rotulo_forca": "alguns"
-          },
-          {
-            "texto": "aceita uma superprodução desnecessária, mesmo reconhecendo elementos bons",
-            "tema_origem": "NEG-F",
-            "bucket_origem": "negativas",
-            "tema_texto": "Falta de originalidade e superprodução",
             "rotulo_forca": "alguns"
           }
         ],
@@ -50040,13 +50026,6 @@ window.ESPECTRO_DATA = {
             "bucket_origem": "negativas",
             "tema_texto": "Atuações e elenco",
             "rotulo_forca": "muitos"
-          },
-          {
-            "texto": "aceita belos contrastes e boa ambientação, mesmo que o ritmo não os justifique",
-            "tema_origem": "NEG-D",
-            "bucket_origem": "negativas",
-            "tema_texto": "Fotografia e estilo visuais",
-            "rotulo_forca": "alguns"
           }
         ],
         "ordem_colunas": [
@@ -142571,13 +142550,6 @@ window.ESPECTRO_DATA = {
             "bucket_origem": "negativas",
             "tema_texto": "Mensagem e temas mal desenvolvidos",
             "rotulo_forca": "muitos"
-          },
-          {
-            "texto": "tolera boas atuações, embora elas não compensem problemas de roteiro e direção",
-            "tema_origem": "NEG-D",
-            "bucket_origem": "negativas",
-            "tema_texto": "Atuações boas, mas não salvam o filme",
-            "rotulo_forca": "alguns"
           }
         ],
         "ordem_colunas": [
@@ -153308,13 +153280,6 @@ window.ESPECTRO_DATA = {
             "bucket_origem": "negativas",
             "tema_texto": "Desconforto e sensação de repulsa",
             "rotulo_forca": "muitos"
-          },
-          {
-            "texto": "tolera ressalvas ao filme mas se atrai pelo esmero visual e pelo figurino",
-            "tema_origem": "NEG-F",
-            "bucket_origem": "negativas",
-            "tema_texto": "Elogio à estética e figurinos",
-            "rotulo_forca": "alguns"
           }
         ],
         "ordem_colunas": [
@@ -161385,24 +161350,10 @@ window.ESPECTRO_DATA = {
             "rotulo_forca": "muitos"
           },
           {
-            "texto": "tolera atuações teatralizadas, embora o intérprete de Norman se destaque",
-            "tema_origem": "NEG-D",
-            "bucket_origem": "negativas",
-            "tema_texto": "Atuações fracas e direção criticada",
-            "rotulo_forca": "alguns"
-          },
-          {
             "texto": "se incomoda com explicações didáticas que não deixam espaço para interpretação",
             "tema_origem": "NEG-E",
             "bucket_origem": "negativas",
             "tema_texto": "Roteiro com furos e explicação excessiva",
-            "rotulo_forca": "alguns"
-          },
-          {
-            "texto": "aceita as críticas, mas busca fotografia em preto e branco bonita e bem construída",
-            "tema_origem": "NEG-F",
-            "bucket_origem": "negativas",
-            "tema_texto": "Fotografia e estilo visual elogiados",
             "rotulo_forca": "alguns"
           }
         ],
@@ -190908,13 +190859,6 @@ window.ESPECTRO_DATA = {
             "rotulo_forca": "alguns"
           },
           {
-            "texto": "tolera efeitos revolucionários na época, mas envelhecidos, artificiais ou risíveis hoje",
-            "tema_origem": "NEG-C",
-            "bucket_origem": "negativas",
-            "tema_texto": "Efeitos especiais datados",
-            "rotulo_forca": "alguns"
-          },
-          {
             "texto": "dispensa um Exterminador bonachão e alívios cômicos que retiram a ameaça do original",
             "tema_origem": "NEG-F",
             "bucket_origem": "negativas",
@@ -198776,13 +198720,6 @@ window.ESPECTRO_DATA = {
             "tema_origem": "NEG-C",
             "bucket_origem": "negativas",
             "tema_texto": "Linguagem ofensiva e tom agressivo",
-            "rotulo_forca": "alguns"
-          },
-          {
-            "texto": "tolera atuações competentes, embora elas não salvem o filme de seus problemas",
-            "tema_origem": "NEG-E",
-            "bucket_origem": "negativas",
-            "tema_texto": "Elenco bom, mas desperdiçado",
             "rotulo_forca": "alguns"
           }
         ],
@@ -209772,13 +209709,6 @@ window.ESPECTRO_DATA = {
             "tema_origem": "NEG-E",
             "bucket_origem": "negativas",
             "tema_texto": "Ritmo lento e falta de humor",
-            "rotulo_forca": "alguns"
-          },
-          {
-            "texto": "tolera atuações irregulares e roteiro fraco, apesar da química entre os protagonistas",
-            "tema_origem": "NEG-F",
-            "bucket_origem": "negativas",
-            "tema_texto": "Atuações e química do elenco",
             "rotulo_forca": "alguns"
           }
         ],
@@ -232342,13 +232272,6 @@ window.ESPECTRO_DATA = {
             "tema_origem": "NEG-C",
             "bucket_origem": "negativas",
             "tema_texto": "Roteiro previsível e inconsistente",
-            "rotulo_forca": "alguns"
-          },
-          {
-            "texto": "tolera um Hannibal pouco ameaçador, embora a atuação seja elogiada",
-            "tema_origem": "NEG-D",
-            "bucket_origem": "negativas",
-            "tema_texto": "Personagem Hannibal desperdiçado",
             "rotulo_forca": "alguns"
           }
         ],

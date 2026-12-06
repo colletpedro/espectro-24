@@ -1,7 +1,7 @@
 {
  "_leia": "Preencha cada valor null com a tradução EN da chave PT (a chave NUNCA muda). Regras em dados/traducao_en/_GUIA.md. Não edite 'slug' nem 'fonte_sha256'. Strings repetidas entre filmes estão em _vocabulario.json, não aqui.",
  "slug": "conclave",
- "fonte_sha256": "8da5e1066e0ba60d792af1dd34927122dc3cc973c7a6bc6bf389ba72061d293d",
+ "fonte_sha256": "388b9cc8e07e33f56d06db746aae8ca8b7c92ad85de6a1eed0114d0dfbfe7cc3",
  "titulo_en": "Conclave",
  "textos": {
   "Reviews descrevem o filme como cansativo e que se arrasta, com longos períodos sem atração, fazendo o espectador perder o interesse.": "Reviews describe the film as tiring and dragging, with long stretches without appeal, causing the viewer to lose interest.",
@@ -34,8 +34,9 @@
   "tolera um desfecho apressado ou pouco desenvolvido que não prejudica a experiência": "tolerate a rushed or underdeveloped ending that does not hurt the experience",
   "se incomoda com um filme cansativo que se arrasta e perde o interesse": "are bothered by a tiring film that drags and loses interest",
   "evita tramas confusas, sem desenvolvimento e com reviravoltas previsíveis": "avoid confusing, undeveloped plots with predictable twists",
-  "embora Ralph Fiennes se destaque, se incomoda com elenco sem carisma": "are bothered by a cast without charisma, though Ralph Fiennes stands out",
-  "aceita belos contrastes e boa ambientação, mesmo que o ritmo não os justifique": "accept beautiful contrasts and a good setting, even if the pacing does not justify them"
+  "embora Ralph Fiennes se destaque, se incomoda com elenco sem carisma": "are bothered by a cast without charisma, though Ralph Fiennes stands out"
  },
- "_orfaos": {}
+ "_orfaos": {
+  "aceita belos contrastes e boa ambientação, mesmo que o ritmo não os justifique": "accept beautiful contrasts and a good setting, even if the pacing does not justify them"
+ }
 }

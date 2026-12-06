@@ -1,7 +1,7 @@
 {
  "_leia": "Preencha cada valor null com a tradução EN da chave PT (a chave NUNCA muda). Regras em dados/traducao_en/_GUIA.md. Não edite 'slug' nem 'fonte_sha256'. Strings repetidas entre filmes estão em _vocabulario.json, não aqui.",
  "slug": "aladdin-2019",
- "fonte_sha256": "733821068963d2612ca8ba3ac41e41c08e174af8031fe028eb6555e50739900b",
+ "fonte_sha256": "80780f1c75cfeb52b7810515580a2fc1e064c795696741d837eb40cb68c126d4",
  "titulo_en": "Aladdin",
  "textos": {
   "Falta de magia e energia em relação ao original": "Lack of magic and energy compared with the original",
@@ -41,9 +41,10 @@
   "busca uma direção que construa uma atmosfera mágica e encantadora pela exuberância visual": "look for direction that builds a magical, enchanting atmosphere through visual exuberance",
   "busca um filme de conforto que evoque nostalgia da animação original": "look for a comfort film that evokes nostalgia for the original animation",
   "espera a mesma magia e energia da animação original": "expect the same magic and energy as the original animation",
-  "tolera atuações elogiadas de forma limitada, embora o Gênio divirta": "tolerate performances with limited praise, even though the Genie entertains",
-  "se incomoda com longos discursos e uma direção pouco criativa": "are bothered by long speeches and unimaginative direction",
-  "aceita uma superprodução desnecessária, mesmo reconhecendo elementos bons": "accept an unnecessary overproduction, even while recognizing good elements"
+  "se incomoda com longos discursos e uma direção pouco criativa": "are bothered by long speeches and unimaginative direction"
  },
- "_orfaos": {}
+ "_orfaos": {
+  "tolera atuações elogiadas de forma limitada, embora o Gênio divirta": "tolerate performances with limited praise, even though the Genie entertains",
+  "aceita uma superprodução desnecessária, mesmo reconhecendo elementos bons": "accept an unnecessary overproduction, even while recognizing good elements"
+ }
 }
