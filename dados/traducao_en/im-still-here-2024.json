@@ -1,7 +1,7 @@
 {
  "_leia": "Preencha cada valor null com a tradução EN da chave PT (a chave NUNCA muda). Regras em dados/traducao_en/_GUIA.md. Não edite 'slug' nem 'fonte_sha256'. Strings repetidas entre filmes estão em _vocabulario.json, não aqui.",
  "slug": "im-still-here-2024",
- "fonte_sha256": "ae06f50aea31af5fb036dd527ecac38cfaa4ad1b87245c1f28af1576742a6373",
+ "fonte_sha256": "d862464d8f9594ebd177c3a59f279e3ce2c699b8739ca41dad33f4af0456a7d5",
  "titulo_en": "I'm Still Here",
  "textos": {
   "A divergência central está no teor político e social da obra. Enquanto a maioria dos que recomendam valoriza a representação do regime militar, cerca de metade dos que não recomendam aponta superficialidade nesse debate e contesta a estrutura do roteiro.": "The central disagreement is over the political and social content of the work. While most of those who recommend it value the depiction of the military regime, about half of those who do not recommend it point to superficiality in that debate and challenge the structure of the script.",
@@ -41,7 +41,6 @@
   "valoriza atuações comoventes guiadas por expressões sutis e silêncios expressivos": "value moving performances driven by subtle expressions and expressive silences",
   "busca um impacto emocional profundo que desperte sensações intensas e duradouras": "want a deep emotional impact that awakens intense, lasting feelings",
   "procura uma obra que retrate os horrores da ditadura como denúncia histórica": "are after a work that portrays the horrors of the dictatorship as a historical indictment",
-  "se interessa por filmes com valor educativo voltados à preservação da memória": "are interested in films with educational value aimed at preserving memory",
   "aprecia direção cuidadosa com reconstituição de época e trilha sonora imersiva": "appreciate careful direction with period reconstruction and an immersive score",
   "se incomoda com recursos melodramáticos calculados para forçar comoção": "are bothered by melodramatic devices calculated to force emotion",
   "se frustra com narrativas arrastadas que prolongam momentos desnecessariamente": "get frustrated by dragging narratives that needlessly prolong moments",
@@ -53,5 +52,7 @@
   "Para quem está numa fração mínima das notas (~4%), um número considerável elogia a atuação de Fernanda Torres, mas vários apontam o ritmo lento e a falta de dinamismo como obstáculos ao envolvimento, embora uma parte ainda reconheça a importância histórica e a temática da ditadura.": "For those in a minimal fraction of the ratings (~4%), a considerable number praise Fernanda Torres's performance, but several point to the slow pace and lack of dynamism as obstacles to engagement, although a portion still recognize the historical importance and the theme of the dictatorship.",
   "Já sob a perspectiva presente numa fração ainda menor das notas (~1%), uma parcela expressiva critica o que considera manipulação emocional e excesso de melodrama, enquanto muitos apontam um ritmo lento com narrativa arrastada e alguns apontam falta de profundidade política.": "From the perspective found in an even smaller fraction of the ratings (~1%), a significant share criticize what they consider emotional manipulation and excess melodrama, while many point to a slow pace with a dragging narrative and some point to a lack of political depth."
  },
- "_orfaos": {}
+ "_orfaos": {
+  "se interessa por filmes com valor educativo voltados à preservação da memória": "are interested in films with educational value aimed at preserving memory"
+ }
 }

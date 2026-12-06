@@ -4201,4 +4201,6 @@ O dono leu as 12 (`docs/arquivo-de-estudos/finetune-c22/invertidas_no_ar.md`, ra
   `tests/test_publicar_condicoes.py::test_nenhuma_condicao_no_ar_e_invertida_e_as_onze_sairam` e
   `::test_a_invertida_e_retirada_pela_regra_como_na_r13`.
 - **Achado fora do escopo (MEDIDO, não tocado):** a mesma varredura mostra 2 condições no ar que a regra de eixo
-  `livre` retiraria numa republicação — im-still-here-2024 POS-E e mother-2017 POS-A. Decisão pendente do dono.
+  `livre` retiraria numa republicação — im-still-here-2024 POS-E e mother-2017 POS-A. **Decidido pelo dono no mesmo
+  dia:** saem pela regra já fechada, sem regeração (CHANGELOG adendo 14). Desde então o bloco no ar é ponto fixo da
+  regra (`test_nada_no_ar_seria_retirado_numa_republicacao`).

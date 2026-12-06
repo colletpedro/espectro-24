@@ -1516,13 +1516,6 @@
   "condicoes": {
     "vale_a_pena": [
       {
-        "texto": "se interessa por narrativas construídas como uma alegoria bíblica carregada de metáforas",
-        "tema_origem": "POS-A",
-        "bucket_origem": "positivas",
-        "tema_texto": "Símbolos e metáforas religiosas",
-        "rotulo_forca": "muitos"
-      },
-      {
         "texto": "valoriza uma atuação crua e de grande intensidade da protagonista",
         "tema_origem": "POS-B",
         "bucket_origem": "positivas",

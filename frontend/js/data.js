@@ -100068,13 +100068,6 @@ window.ESPECTRO_DATA = {
             "rotulo_forca": "muitos"
           },
           {
-            "texto": "se interessa por filmes com valor educativo voltados à preservação da memória",
-            "tema_origem": "POS-E",
-            "bucket_origem": "positivas",
-            "tema_texto": "Valor histórico e educativo",
-            "rotulo_forca": "muitos"
-          },
-          {
             "texto": "aprecia direção cuidadosa com reconstituição de época e trilha sonora imersiva",
             "tema_origem": "POS-F",
             "bucket_origem": "positivas",
@@ -134756,13 +134749,6 @@ window.ESPECTRO_DATA = {
       },
       "condicoes": {
         "vale_a_pena": [
-          {
-            "texto": "se interessa por narrativas construídas como uma alegoria bíblica carregada de metáforas",
-            "tema_origem": "POS-A",
-            "bucket_origem": "positivas",
-            "tema_texto": "Símbolos e metáforas religiosas",
-            "rotulo_forca": "muitos"
-          },
           {
             "texto": "valoriza uma atuação crua e de grande intensidade da protagonista",
             "tema_origem": "POS-B",

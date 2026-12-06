@@ -415,15 +415,34 @@ def test_os_dois_expectativa_que_estavam_no_ar_nao_publicam(
     assert all(pub["condicoes"][l] for l in C.LADOS)
 
 
+EIXO_LIVRE_QUE_ESTAVA_NO_AR = {
+    "im-still-here-2024": ("vale_a_pena", 3, {
+        "texto": "se interessa por filmes com valor educativo voltados à preservação da memória",
+        "tema_origem": "POS-E", "bucket_origem": "positivas",
+        "tema_texto": "Valor histórico e educativo", "rotulo_forca": "muitos"}),
+    "mother-2017": ("vale_a_pena", 0, {
+        "texto": "se interessa por narrativas construídas como uma alegoria bíblica carregada de metáforas",
+        "tema_origem": "POS-A", "bucket_origem": "positivas",
+        "tema_texto": "Símbolos e metáforas religiosas", "rotulo_forca": "muitos"}),
+}
+
+
 @pytest.mark.parametrize("slug,tema", [("im-still-here-2024", "POS-E"),
                                        ("mother-2017", "POS-A")])
 def test_tema_no_eixo_livre_tem_a_condicao_RETIRADA(tmp_path, monkeypatch, slug, tema):
     """Decisão do dono (2026-12-01; antes, decisão (b) de 2026-09-15, bloqueava o
     filme): tema no eixo `livre` tem a condição retirada, como na R13, e o filme
-    segue com as restantes. Os dois casos reais do catálogo (no ar; NÃO
-    republicados): o tema sai e nenhuma coluna esvazia."""
+    segue com as restantes. Os dois casos reais do catálogo: o tema sai e nenhuma
+    coluna esvazia.
+
+    [2026-12-06] As duas saíram do ar (decisão do dono, CHANGELOG adendo 14); a
+    amostra devolve a condição EXATA que estava no ar, na mesma posição, ao bloco
+    atual. As asserções da regra são as mesmas."""
     res = _sandbox_de(tmp_path, monkeypatch, slug)
     doc = json.loads((res / f"{slug}.json").read_text(encoding="utf-8"))
+    lado, i, cond = EIXO_LIVRE_QUE_ESTAVA_NO_AR[slug]
+    assert tema not in {c["tema_origem"] for l in C.LADOS for c in doc["condicoes"][l]}
+    doc["condicoes"][lado].insert(i, cond)
     assert tema in {c["tema_origem"] for l in C.LADOS
                     for c in doc["condicoes"][l]}
     assert _pc().motivos_de_retirada(slug, doc["condicoes"], doc)[tema] == "eixo_livre"
@@ -676,3 +695,18 @@ def test_a_invertida_e_retirada_pela_regra_como_na_r13():
     assert n == 1 and limpo["talvez_evite"] == doc["condicoes"]["talvez_evite"]
     shrek = json.loads((RAIZ / "resultado" / "shrek.json").read_text(encoding="utf-8"))
     assert "NEG-B" not in _pc().motivos_de_retirada("shrek", shrek["condicoes"], shrek)
+
+
+def test_nada_no_ar_seria_retirado_numa_republicacao():
+    """[2026-12-06] Decisão do dono: as 2 condições de eixo `livre` que estavam no ar (im-still-here-2024 POS-E,
+    mother-2017 POS-A) saíram pela regra já fechada, sem regeração. Daqui em diante o bloco no ar é ponto fixo da
+    regra: nenhum motivo (R13, eixo `livre`, condição invertida) retira nada dele, e nenhuma coluna fica vazia."""
+    pendentes = [(slug, t["tema_origem"], t["motivo"])
+                 for slug, doc in _no_ar()
+                 for t in _pc().condicoes_retiradas(slug, doc["condicoes"], doc)]
+    assert pendentes == []
+    for slug, doc in _no_ar():
+        assert all(doc["condicoes"].get(l) for l in C.LADOS), slug
+    for slug, tema in (("im-still-here-2024", "POS-E"), ("mother-2017", "POS-A")):
+        doc = json.loads((RAIZ / "resultado" / f"{slug}.json").read_text(encoding="utf-8"))
+        assert tema not in {c["tema_origem"] for l in C.LADOS for c in doc["condicoes"][l]}

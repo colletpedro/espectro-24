@@ -20,6 +20,31 @@ RAIZ = Path(__file__).resolve().parent.parent
 BASE = "a3807be"     # HEAD em que a rodada editorial começou
 
 
+# [2026-12-06] Decisão do dono (CHANGELOG adendo 14): as 2 condições de eixo `livre` saíram do ar pela regra já
+# fechada. É a ÚNICA mudança autorizada em filme da base além de `ficha.paises`: a base recebe exatamente essas
+# retiradas (lado, posição e condição inteira conferidos) antes da comparação; qualquer outra diferença continua falhando.
+RETIRADAS_AUTORIZADAS = {
+    "im-still-here-2024.json": ("vale_a_pena", 3, {
+        "texto": "se interessa por filmes com valor educativo voltados à preservação da memória",
+        "tema_origem": "POS-E", "bucket_origem": "positivas",
+        "tema_texto": "Valor histórico e educativo", "rotulo_forca": "muitos"}),
+    "mother-2017.json": ("vale_a_pena", 0, {
+        "texto": "se interessa por narrativas construídas como uma alegoria bíblica carregada de metáforas",
+        "tema_origem": "POS-A", "bucket_origem": "positivas",
+        "tema_texto": "Símbolos e metáforas religiosas", "rotulo_forca": "muitos"}),
+}
+
+
+def _base_com_retiradas_autorizadas(nome: str, base: dict) -> dict:
+    if nome not in RETIRADAS_AUTORIZADAS:
+        return base
+    lado, i, cond = RETIRADAS_AUTORIZADAS[nome]
+    base = json.loads(json.dumps(base))
+    assert base["condicoes"][lado][i] == cond, f"{nome}: a retirada autorizada não bate com a base"
+    del base["condicoes"][lado][i]
+    return base
+
+
 def _git(*args: str) -> str | None:
     if shutil.which("git") is None:
         return None
@@ -57,7 +82,8 @@ def test_diff_resultado_so_incluiu_ficha_paises():
         if nome in na_base:
             base = json.loads(_git("show", f"{BASE}:resultado/{nome}"))
             assert "paises" not in (base.get("ficha") or {}), nome
-            assert _sem_paises(atual) == base, f"{nome}: mudou algo além de ficha.paises"
+            assert _sem_paises(atual) == _base_com_retiradas_autorizadas(nome, base), \
+                f"{nome}: mudou algo além de ficha.paises"
             paises = (atual.get("ficha") or {}).get("paises")
             if paises is None:
                 continue

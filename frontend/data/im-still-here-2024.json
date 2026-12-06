@@ -1455,13 +1455,6 @@
         "rotulo_forca": "muitos"
       },
       {
-        "texto": "se interessa por filmes com valor educativo voltados à preservação da memória",
-        "tema_origem": "POS-E",
-        "bucket_origem": "positivas",
-        "tema_texto": "Valor histórico e educativo",
-        "rotulo_forca": "muitos"
-      },
-      {
         "texto": "aprecia direção cuidadosa com reconstituição de época e trilha sonora imersiva",
         "tema_origem": "POS-F",
         "bucket_origem": "positivas",
