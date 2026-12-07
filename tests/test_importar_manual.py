@@ -613,3 +613,164 @@ def test_ler_a_chave_do_tmdb_nao_despeja_o_env_no_ambiente(monkeypatch, tmp_path
     assert IM.chave_tmdb() == "abc"
     assert "DEEPSEEK_API_KEY" not in os.environ and "GEMINI_API_KEY" not in os.environ
     assert "TMDB_API_KEY" not in os.environ
+
+
+# --------------------------------------------------------------------------
+# formato espectro-export-v1 (docs/FORMATO_EXPORTACAO.md, aval do dono em 2026-12-06)
+# --------------------------------------------------------------------------
+
+HIST_V1 = {f"{n:.1f}": v for n, v in zip((0.5, 1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5), range(1, 11))}
+
+
+def _meta_v1(**kw):
+    m = {"formato": IM.FORMATO_V1, "slug": "filme-x", "titulo": "Filme X", "ano": 1999,
+         "tmdb_id": 123, "histograma": dict(HIST_V1), "total_notas": 55,
+         "coletado_em": "2026-12-10T14:31:12-03:00"}
+    m.update(kw)
+    return m
+
+
+def _rev_v1(usuario="ana", **kw):
+    return _rev(usuario=usuario, **kw)
+
+
+def _importar_v1(tmp, meta, reviews, **kw):
+    m, r = _escrever(tmp, meta, reviews, nome="filme-x")
+    return IM.importar(m, r, raiz_bruto=tmp / "bruto", raiz_importacao=tmp / "imp",
+                       ficha_fn=_ficha_ok, paises_fn=_paises_ok, **kw)
+
+
+def test_v1_valido_importa_e_registra_o_formato(tmp_path):
+    rel = _importar_v1(tmp_path, _meta_v1(), [_rev_v1("ana"), _rev_v1("bia", nota=2.5, data=None)])
+    assert rel["n_novas"] == 2 and rel["formato"] == IM.FORMATO_V1
+    meta, revs = carregar("filme-x", raiz=tmp_path / "bruto")
+    assert meta["importacao_manual"]["formato"] == IM.FORMATO_V1
+    assert [r.id for r in revs] == ["/ana/film/filme-x/", "/bia/film/filme-x/"]
+
+
+def test_formato_desconhecido_recusa_e_diz_qual_veio(tmp_path):
+    with pytest.raises(IM.ImportacaoRecusada, match="formato desconhecido 'espectro-export-v2'"):
+        _importar_v1(tmp_path, _meta_v1(formato="espectro-export-v2"), [_rev_v1()])
+    assert not (tmp_path / "bruto").exists()
+
+
+def test_arquivo_sem_formato_segue_o_caminho_de_antes(tmp_path):
+    """Os lotes antigos continuam importáveis: `"1"` no histograma, `""` na data, nota inteira."""
+    rel = _importar(tmp_path, _meta(), [_rev(nota=3, data="")])
+    assert rel["n_novas"] == 1 and "formato" not in rel
+
+
+@pytest.mark.parametrize("mudanca,trecho", [
+    ({"exportador": "x"}, "campo desconhecido.*exportador"),
+    ({"histograma": dict(HIST)}, "histograma no formato"),
+    ({"histograma": {k: v for k, v in HIST_V1.items() if k != "0.5"}}, "histograma no formato"),
+    ({"coletado_em": "2026-12-10"}, "sem hora e fuso"),
+    ({"coletado_em": "2026-12-10T14:31:12"}, "sem hora e fuso"),
+])
+def test_v1_meta_estrito(tmp_path, mudanca, trecho):
+    with pytest.raises(IM.ImportacaoRecusada, match=trecho):
+        _importar_v1(tmp_path, _meta_v1(**mudanca), [_rev_v1()])
+    assert not (tmp_path / "bruto").exists()
+
+
+def _sem(r, campo):
+    return {k: v for k, v in r.items() if k != campo}
+
+
+@pytest.mark.parametrize("linha,trecho", [
+    ({**_rev_v1(), "curtidas": 3}, "campo desconhecido.*curtidas"),
+    ({**_sem(_rev_v1(), "review"), "texto": "t"}, "campo desconhecido.*texto"),
+    (_rev_v1(review_id=1613592619), "caminho da url"),
+    (_rev_v1(review_id="ana/film/filme-x/"), "caminho da url"),
+    (_rev_v1(url="https://www.letterboxd.com/ana/film/filme-x/"), "url deve ser"),
+    (_rev_v1(url="https://letterboxd.com/ana/film/filme-x/?x=1"), "url deve ser"),
+    (_rev_v1(data=""), "data vazia"),
+    (_rev_v1(nota=3), "nota sem casa decimal"),
+])
+def test_v1_review_estrita(tmp_path, linha, trecho):
+    with pytest.raises(IM.ImportacaoRecusada, match=trecho):
+        _importar_v1(tmp_path, _meta_v1(), [_rev_v1("bia"), linha])
+    assert not (tmp_path / "bruto").exists()
+
+
+def test_v1_continua_com_as_recusas_e_descartes_de_antes(tmp_path):
+    with pytest.raises(IM.ImportacaoRecusada, match="outro usuário"):
+        _importar_v1(tmp_path, _meta_v1(), [{**_rev_v1("ana"), "usuario": "Ana B"}])
+    rel = _importar_v1(tmp_path, _meta_v1(), [_rev_v1("ana"), _rev_v1("bia", review="  ")])
+    assert rel["n_linhas_descartadas"] == 1 and rel["n_novas"] == 1
+
+
+def test_v1_pasta_com_outro_nome_que_o_slug_recusa(tmp_path):
+    m, r = _escrever(tmp_path, _meta_v1(), [_rev_v1()], nome="outro")
+    with pytest.raises(IM.ImportacaoRecusada, match="não é o slug"):
+        IM.importar(m, r, raiz_bruto=tmp_path / "bruto", raiz_importacao=tmp_path / "imp",
+                    ficha_fn=_ficha_ok, paises_fn=_paises_ok)
+
+
+def _lote(tmp, filmes=("filme-x",), pastas=None, **kw):
+    pasta = tmp / "lote10"
+    pasta.mkdir()
+    lote = {"formato": IM.FORMATO_V1, "lote": 10, "exportado_em": "2026-12-10T14:30:00-03:00",
+            "filmes": list(filmes)}
+    lote.update(kw)
+    (pasta / "lote.json").write_text(json.dumps(lote), encoding="utf-8")
+    for s in (pastas if pastas is not None else filmes):
+        _escrever(pasta, _meta_v1(slug=s), [_rev_v1(slug=s)], nome=s)
+    return pasta
+
+
+def test_lote_valido_devolve_os_slugs_na_ordem_do_manifesto(tmp_path):
+    assert IM.validar_lote(_lote(tmp_path, filmes=("b-filme", "a-filme"))) == ["b-filme", "a-filme"]
+
+
+@pytest.mark.parametrize("kw,trecho", [
+    ({"pastas": ("filme-x", "filme-y")}, r"fora do manifesto \['filme-y'\]"),
+    ({"pastas": ()}, r"sem pasta \['filme-x'\]"),
+    ({"formato": "espectro-export-v9"}, "formato desconhecido"),
+    ({"extra": 1}, "campo desconhecido"),
+    ({"exportado_em": "2026-12-10"}, "sem hora e fuso"),
+    ({"filmes": ["filme-x", "filme-x"]}, "`filmes` inválido"),
+    ({"lote": "10"}, "`lote` inválido"),
+])
+def test_lote_que_nao_confere_recusa_inteiro(tmp_path, kw, trecho):
+    with pytest.raises(IM.ImportacaoRecusada, match=trecho):
+        IM.validar_lote(_lote(tmp_path, **kw))
+
+
+def test_lote_sem_manifesto_ou_com_meta_de_outro_formato_recusa(tmp_path):
+    with pytest.raises(IM.ImportacaoRecusada, match="sem lote.json"):
+        IM.validar_lote(tmp_path)
+    pasta = _lote(tmp_path)
+    m = json.loads((pasta / "filme-x" / "meta.json").read_text())
+    del m["formato"]
+    (pasta / "filme-x" / "meta.json").write_text(json.dumps(m))
+    with pytest.raises(IM.ImportacaoRecusada, match="!= o do lote.json"):
+        IM.validar_lote(pasta)
+
+
+def test_cli_lote_com_um_filme_ruim_nao_grava_nenhum(tmp_path, monkeypatch, capsys):
+    pasta = _lote(tmp_path, filmes=("a-filme", "b-filme"))
+    (pasta / "b-filme" / "reviews.jsonl").write_text(
+        json.dumps(_rev_v1(slug="b-filme", nota=3)) + "\n", encoding="utf-8")
+    real, gravou = IM.importar, []
+
+    def importar_sem_rede(meta, revs, *, dry_run=False, **k):
+        rel = real(meta, revs, dry_run=dry_run, raiz_bruto=tmp_path / "bruto",
+                   raiz_importacao=tmp_path / "imp", ficha_fn=_ficha_ok, paises_fn=_paises_ok)
+        if not dry_run:
+            gravou.append(rel["slug"])
+        return rel
+    monkeypatch.setattr(IM, "importar", importar_sem_rede)
+    assert IM.main(["--lote", str(pasta)]) == 2
+    assert gravou == [] and "nota sem casa decimal" in capsys.readouterr().err
+    assert not (tmp_path / "bruto").exists()
+
+
+def test_cli_lote_valido_grava_todos(tmp_path, monkeypatch):
+    pasta = _lote(tmp_path, filmes=("a-filme", "b-filme"))
+    real = IM.importar
+    monkeypatch.setattr(IM, "importar", lambda m, r, *, dry_run=False, **k: real(
+        m, r, dry_run=dry_run, raiz_bruto=tmp_path / "bruto", raiz_importacao=tmp_path / "imp",
+        ficha_fn=_ficha_ok, paises_fn=_paises_ok))
+    assert IM.main(["--lote", str(pasta)]) == 0
+    assert sorted(p.name for p in (tmp_path / "bruto").iterdir()) == ["a-filme", "b-filme"]

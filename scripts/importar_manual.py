@@ -14,6 +14,13 @@ ficha (`ficha.buscar_ficha`), para provar a identidade.
 
     python scripts/importar_manual.py --meta M.json --reviews R.jsonl [--dry-run]
     python scripts/importar_manual.py --pasta dados/importacao/boogie-nights
+    python scripts/importar_manual.py --lote "Lotes Letterboxd/lote10" [--dry-run]
+
+Formato `espectro-export-v1` (docs/FORMATO_EXPORTACAO.md, aval do dono em 2026-12-06): o meta
+declara `formato` e o arquivo passa a ser ESTRITO (campo desconhecido, `texto`, id que não é o
+caminho da url, `data: ""`, nota sem casa decimal, histograma sem as 10 chaves e `coletado_em`
+sem hora e fuso recusam). Arquivo sem `formato` segue o caminho de antes, inalterado. `--lote`
+confere o `lote.json` contra as pastas antes de importar qualquer filme.
 
 Decisões (cada uma com a razão, para o dono poder discordar):
 
@@ -84,6 +91,11 @@ CACHE_FICHA = RAIZ / "dados" / "cache" / "ficha_importacao"
 CACHE_DETALHE_TMDB = RAIZ / "dados" / "cache" / "_tmdb_detalhe"
 
 _SLUG_RE = re.compile(r"^[a-z0-9][a-z0-9\-_.]*$")
+
+FORMATO_V1 = "espectro-export-v1"
+FORMATOS_CONHECIDOS = (FORMATO_V1,)
+CAMPOS_LOTE = ("formato", "lote", "exportado_em", "filmes")
+URL_BASE = "https://letterboxd.com"
 
 
 class LinhaDescartada(ValueError):
@@ -162,6 +174,11 @@ def validar_meta(meta) -> dict:
     """Devolve o meta normalizado (slug limpo, histograma na forma do coletor)."""
     if not isinstance(meta, dict):
         raise ImportacaoRecusada("meta.json não é um objeto")
+    formato = _formato_declarado(meta, "meta.json")
+    if formato == FORMATO_V1:
+        _sem_campo_desconhecido(meta, CAMPOS_META + ("formato",), "meta.json")
+        _histograma_v1(meta.get("histograma"))
+        _iso_com_hora_e_fuso(meta.get("coletado_em"), "meta.json: coletado_em")
     faltando = [c for c in CAMPOS_META if meta.get(c) in (None, "", {})]
     if faltando:
         raise ImportacaoRecusada(f"meta.json sem campo obrigatório: {', '.join(faltando)}")
@@ -179,12 +196,70 @@ def validar_meta(meta) -> dict:
         datetime.fromisoformat(str(meta["coletado_em"]))
     except ValueError:
         raise ImportacaoRecusada(f"coletado_em não é ISO-8601: {meta['coletado_em']!r}")
-    return {
+    saida = {
         "slug": slug, "titulo": meta["titulo"].strip(), "ano": ano,
         "tmdb_id": tmdb_id, "coletado_em": str(meta["coletado_em"]),
         "total_notas": meta["total_notas"],
         "histograma": validar_histograma(meta["histograma"], meta["total_notas"]),
     }
+    if formato:
+        saida["formato"] = formato
+    return saida
+
+
+def _formato_declarado(obj: dict, onde: str) -> str | None:
+    """`None` quando o arquivo não declara formato (caminho de antes); versão desconhecida recusa."""
+    if "formato" not in obj:
+        return None
+    f = obj["formato"]
+    if f not in FORMATOS_CONHECIDOS:
+        raise ImportacaoRecusada(
+            f"{onde}: formato desconhecido {f!r} (conhecidos: {', '.join(FORMATOS_CONHECIDOS)})")
+    return f
+
+
+def _sem_campo_desconhecido(obj: dict, permitidos: tuple, onde: str) -> None:
+    extras = sorted(set(obj) - set(permitidos))
+    if extras:
+        raise ImportacaoRecusada(f"{onde}: campo desconhecido no formato {FORMATO_V1}: "
+                                 f"{', '.join(extras)}")
+
+
+def _histograma_v1(hist) -> None:
+    """v1: as 10 chaves, com uma casa decimal (`"1.0"`, não `"1"`), nenhuma faltando."""
+    esperadas = [f"{n:.1f}" for n in NIVEIS]
+    if not isinstance(hist, dict) or sorted(hist) != sorted(esperadas):
+        recebidas = sorted(hist) if isinstance(hist, dict) else hist
+        raise ImportacaoRecusada(f"meta.json: histograma no formato {FORMATO_V1} exige as chaves "
+                                 f"{esperadas}; veio {recebidas!r}")
+
+
+def _iso_com_hora_e_fuso(valor, onde: str) -> None:
+    try:
+        d = datetime.fromisoformat(str(valor))
+    except ValueError:
+        raise ImportacaoRecusada(f"{onde} não é ISO-8601: {valor!r}")
+    if "T" not in str(valor) or d.tzinfo is None:
+        raise ImportacaoRecusada(f"{onde} sem hora e fuso (formato {FORMATO_V1}): {valor!r}")
+
+
+def _review_v1(linha: dict, n_linha: int) -> None:
+    """As regras do v1 que o caminho antigo tolera. O resto da validação é a mesma."""
+    _sem_campo_desconhecido(linha, CAMPOS_REVIEW, f"linha {n_linha}")
+    rid, url = linha.get("review_id"), linha.get("url")
+    if not isinstance(rid, str) or not rid.startswith("/") or not rid.endswith("/"):
+        raise ImportacaoRecusada(
+            f"linha {n_linha}: review_id no formato {FORMATO_V1} é o caminho da url "
+            f"(/usuario/film/slug/): {rid!r}")
+    if url != URL_BASE + rid:
+        raise ImportacaoRecusada(
+            f"linha {n_linha}: url deve ser {URL_BASE!r} + review_id ({url!r} x {rid!r})")
+    if linha.get("data") == "":
+        raise ImportacaoRecusada(f"linha {n_linha}: data vazia (no formato {FORMATO_V1}, use null)")
+    nota = linha.get("nota")
+    if not isinstance(nota, float):
+        raise ImportacaoRecusada(
+            f"linha {n_linha}: nota sem casa decimal (formato {FORMATO_V1}): {nota!r}")
 
 
 def _data_valida(d) -> str | None:
@@ -245,10 +320,14 @@ def _normalizar_export_2026_12(linha: dict, n_linha: int,
 
 
 def validar_review(linha: dict, n_linha: int, slug: str,
-                   ids_exportados: dict | None = None) -> ReviewBruta:
+                   ids_exportados: dict | None = None,
+                   formato: str | None = None) -> ReviewBruta:
     if not isinstance(linha, dict):
         raise ImportacaoRecusada(f"linha {n_linha}: não é um objeto")
-    linha = _normalizar_export_2026_12(linha, n_linha, ids_exportados)
+    if formato == FORMATO_V1:
+        _review_v1(linha, n_linha)
+    else:
+        linha = _normalizar_export_2026_12(linha, n_linha, ids_exportados)
     faltando = [c for c in CAMPOS_REVIEW if c not in linha or (linha[c] is None and c != "data")]
     if faltando:
         raise ImportacaoRecusada(f"linha {n_linha}: sem campo obrigatório: {', '.join(faltando)}")
@@ -287,7 +366,8 @@ def validar_review(linha: dict, n_linha: int, slug: str,
 
 def ler_reviews(caminho: Path, slug: str,
                 descartes: list[dict] | None = None,
-                ids_exportados: dict | None = None) -> list[ReviewBruta]:
+                ids_exportados: dict | None = None,
+                formato: str | None = None) -> list[ReviewBruta]:
     """Lê o jsonl INTEIRO. Linha corrompida recusa o arquivo (aqui NÃO se ignora
     linha ruim em silêncio: o material é pequeno e foi feito à mão). A exceção
     estreita é `LinhaDescartada`: a linha sai e vai para `descartes` (linha e
@@ -308,7 +388,7 @@ def ler_reviews(caminho: Path, slug: str,
         except ValueError as e:
             raise ImportacaoRecusada(f"linha {i}: JSON inválido ({e})")
         try:
-            brutas.append(validar_review(obj, i, slug, ids_exportados))
+            brutas.append(validar_review(obj, i, slug, ids_exportados, formato))
         except LinhaDescartada as e:
             if descartes is not None:
                 descartes.append({"linha": i, "motivo": str(e)})
@@ -497,7 +577,11 @@ def importar(arq_meta: Path, arq_reviews: Path, *,
     slug = meta["slug"]
     descartes: list[dict] = []
     ids_exportados: dict = {}
-    brutas = ler_reviews(arq_reviews, slug, descartes, ids_exportados)
+    formato = meta.get("formato")
+    if formato == FORMATO_V1 and arq_meta.parent.name != slug and arq_meta.name == "meta.json":
+        raise ImportacaoRecusada(
+            f"pasta {arq_meta.parent.name!r} não é o slug do meta ({slug!r})")
+    brutas = ler_reviews(arq_reviews, slug, descartes, ids_exportados, formato)
 
     ids_no_arquivo: dict[str, ReviewBruta] = {}
     duplicadas_no_arquivo = 0
@@ -546,6 +630,8 @@ def importar(arq_meta: Path, arq_reviews: Path, *,
               "n_ja_existentes_por_id": ja_por_id,
               "n_ja_existentes_por_url": ja_por_url,
               "n_novas": len(novas)}
+    if formato:
+        resumo["formato"] = formato
     if ids_exportados:
         # formato dos lotes 8-9: id derivado da url; o original do exportador fica registrado
         resumo["review_id"] = "derivado da url (o exportador trouxe outro id)"
@@ -584,13 +670,65 @@ def importar(arq_meta: Path, arq_reviews: Path, *,
     return relatorio
 
 
+def validar_lote(pasta: Path) -> list[str]:
+    """Confere `lote.json` contra as pastas do lote; devolve os slugs na ordem do manifesto.
+    Pasta sobrando ou faltando, manifesto fora do v1 ou pasta sem os dois arquivos recusam o lote
+    INTEIRO, antes de qualquer filme ser importado."""
+    pasta = Path(pasta)
+    arq = pasta / "lote.json"
+    if not arq.exists():
+        raise ImportacaoRecusada(f"{pasta}: sem lote.json")
+    try:
+        lote = json.loads(arq.read_text(encoding="utf-8"))
+    except ValueError as e:
+        raise ImportacaoRecusada(f"lote.json inválido: {e}")
+    if not isinstance(lote, dict):
+        raise ImportacaoRecusada("lote.json não é um objeto")
+    if _formato_declarado(lote, "lote.json") is None:
+        raise ImportacaoRecusada("lote.json sem `formato`")
+    _sem_campo_desconhecido(lote, CAMPOS_LOTE, "lote.json")
+    faltando = [c for c in CAMPOS_LOTE if c not in lote]
+    if faltando:
+        raise ImportacaoRecusada(f"lote.json sem campo obrigatório: {', '.join(faltando)}")
+    if isinstance(lote["lote"], bool) or not isinstance(lote["lote"], int) or lote["lote"] <= 0:
+        raise ImportacaoRecusada(f"lote.json: `lote` inválido: {lote['lote']!r}")
+    _iso_com_hora_e_fuso(lote["exportado_em"], "lote.json: exportado_em")
+    filmes = lote["filmes"]
+    if (not isinstance(filmes, list) or not filmes
+            or not all(isinstance(s, str) and _SLUG_RE.match(s) for s in filmes)
+            or len(set(filmes)) != len(filmes)):
+        raise ImportacaoRecusada(f"lote.json: `filmes` inválido: {filmes!r}")
+    pastas = {p.name for p in pasta.iterdir() if p.is_dir() and not p.name.startswith(".")}
+    sobrando, ausentes = sorted(pastas - set(filmes)), sorted(set(filmes) - pastas)
+    if sobrando or ausentes:
+        raise ImportacaoRecusada(
+            f"lote.json não confere com as pastas: fora do manifesto {sobrando}, "
+            f"sem pasta {ausentes}")
+    for s in filmes:
+        for nome in ("meta.json", "reviews.jsonl"):
+            if not (pasta / s / nome).is_file():
+                raise ImportacaoRecusada(f"{s}: falta {nome}")
+        try:
+            m = json.loads((pasta / s / "meta.json").read_text(encoding="utf-8"))
+        except ValueError as e:
+            raise ImportacaoRecusada(f"{s}/meta.json inválido: {e}")
+        if not isinstance(m, dict) or m.get("formato") != lote["formato"]:
+            raise ImportacaoRecusada(
+                f"{s}/meta.json: formato {m.get('formato') if isinstance(m, dict) else None!r} "
+                f"!= o do lote.json ({lote['formato']!r})")
+    return list(filmes)
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--pasta", help="pasta com meta.json e reviews.jsonl")
+    ap.add_argument("--lote", help="pasta de lote com lote.json (formato espectro-export-v1)")
     ap.add_argument("--meta")
     ap.add_argument("--reviews")
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args(argv)
+    if a.lote:
+        return _main_lote(Path(a.lote), a.dry_run)
     if a.pasta:
         meta, revs = Path(a.pasta) / "meta.json", Path(a.pasta) / "reviews.jsonl"
     elif a.meta and a.reviews:
@@ -606,6 +744,25 @@ def main(argv=None) -> int:
         print(f"RECUSADO (nada gravado): {e}", file=sys.stderr)
         return 2
     print(json.dumps(rel, ensure_ascii=False, indent=2))
+    return 0
+
+
+def _main_lote(pasta: Path, dry_run: bool) -> int:
+    """Confere o manifesto e valida TODOS os filmes sem gravar; só então grava (fora do dry-run).
+    Um filme recusado deixa o lote inteiro sem gravar."""
+    try:
+        slugs = validar_lote(pasta)
+        for s in slugs:
+            importar(pasta / s / "meta.json", pasta / s / "reviews.jsonl", dry_run=True)
+    except IdentidadeDivergente as e:
+        print(f"QUARENTENA (lote não gravado): {e}", file=sys.stderr)
+        return 3
+    except ImportacaoRecusada as e:
+        print(f"RECUSADO (lote não gravado): {e}", file=sys.stderr)
+        return 2
+    rels = [importar(pasta / s / "meta.json", pasta / s / "reviews.jsonl", dry_run=dry_run)
+            for s in slugs]
+    print(json.dumps(rels, ensure_ascii=False, indent=2))
     return 0
 
 
