@@ -1880,6 +1880,32 @@ Registro de fatos que já estavam nos commits e não neste arquivo. Nada foi ree
   aval do dono (pHash 0 e 8, limiar 14). Verificado no site ao vivo: `indice.js` com 170 e `/data/<slug>.json` 200 nos 11.
   Em `resultado/`, só os 11 arquivos novos.
 
+## Fechamento do C22 (2026-12-06)
+
+- **Correção na origem (2026-12-03, repositório principal `725050c`, `0f4be7e`):** régua de spoiler do dono no prompt de
+  síntese; `condicao_invertida` vira flag de trava das condições.
+- **Regeração dos 8 N pela API (MEDIDO):** `execucoes/c22-regeracao-2026-12-03`, US$ 0,082202, conciliado com o saldo
+  (17,7648 → 17,6826). Leitura do dono: 4 S / 4 N (`leitura_regeracao_c22_respostas.csv`, commit `8269693`).
+- **Publicado (repositório principal):** commit `1e55ce9`, sobre os lotes 8-9 da outra sessão (`91fac11`), 180 filmes.
+  Entram `harry-potter-and-the-deathly-hallows-part-1`, `project-x-2012`, `punch-drunk-love` e `the-dark-knight`. Em
+  `resultado/`, só os 4 arquivos novos, byte a byte os lidos pelo dono. Hero em gêmeo perceptual com aval do dono:
+  `project-x-2012`, `punch-drunk-love`, `the-dark-knight` (pHash 0, 10, 14; limiar 14). Suíte completa verde (3194
+  passaram + 3 pulados). Verificado no site ao vivo: os 4 `/data/<slug>.json`, `data.js`, `data_en.js`,
+  `data_en_home.js` e `indice.js` idênticos ao build; os 4 N fora do índice.
+- **Conta final (MEDIDO contra `finetune/c22/escopo.json` × `dados/publicados.json` de `main`): 30 dos 35 publicados;
+  5 N.**
+
+  | filme | onde caiu | motivo do dono |
+  |---|---|---|
+  | `perfect-blue` | leitura do C6 (2026-11-30) | N **sem motivo dado** (registrado assim na seção do fallback; não reconstruído aqui) |
+  | `how-to-train-your-dragon` | regeração (2026-12-06) | spoiler: "esconde um segredo e depois enfrenta a reação da família" antecipa que a família descobre e reage |
+  | `saving-private-ryan` | regeração (2026-12-06) | spoiler: "o tradutor que se torna assassino" revela uma ação concreta posterior à premissa |
+  | `toy-story-3` | regeração (2026-12-06) | spoiler: o título "Vilão marcante (Lotso)" entrega a identidade do antagonista |
+  | `scarface-1983` | regeração (2026-12-06) | spoiler: "ascensão e queda do protagonista" entrega a queda; "leva à destruição" e "caminha para a destruição" reforçam |
+
+- **Condições no ar depois do C22:** 11 invertidas retiradas pela regra (`e0aa516`; shrek NEG-B é falso positivo do
+  dono) e 2 de eixo `livre` (`77e6098`). O bloco no ar é ponto fixo da regra.
+
 ## O que NÃO foi medido
 
 - O que foi ENVIADO ao DeepSeek e o que ele devolveu (não gravado); quantos
