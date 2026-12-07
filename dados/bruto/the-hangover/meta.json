@@ -1,0 +1,73 @@
+{
+  "slug": "the-hangover",
+  "coletado_em": "2026-12-06T23:56:56-03:00",
+  "versao_coletor": "importacao_manual",
+  "ordenacao_usada": "importacao_manual",
+  "histograma_bruto": {
+    "0.5": 6982,
+    "1.0": 18498,
+    "1.5": 15406,
+    "2.0": 72333,
+    "2.5": 89244,
+    "3.0": 379354,
+    "3.5": 427276,
+    "4.0": 709525,
+    "4.5": 200393,
+    "5.0": 402415
+  },
+  "total_notas": 2321426,
+  "contagem_bruta_por_nivel": {
+    "0.5": 36,
+    "1.0": 36,
+    "1.5": 36,
+    "2.0": 36,
+    "2.5": 108,
+    "3.0": 108,
+    "3.5": 36,
+    "4.0": 36,
+    "4.5": 36,
+    "5.0": 36
+  },
+  "ano_lancamento": 2009,
+  "ano_fonte": "importacao_manual",
+  "identidade_letterboxd": {
+    "slug": "the-hangover",
+    "titulo": "The Hangover",
+    "ano": 2009,
+    "tmdb_id_letterboxd": 18785,
+    "fonte": "importacao_manual"
+  },
+  "importacao_manual": {
+    "origem": "importacao_manual",
+    "importado_em": "2026-12-07T05:39:43+00:00",
+    "arquivos": {
+      "meta": {
+        "nome": "meta.json",
+        "sha256": "2929061a6b2f31725a2e0f3383a74c0d8cf5f4f6fdc151f90235662fd153b2a7"
+      },
+      "reviews": {
+        "nome": "reviews.jsonl",
+        "sha256": "0cfa3a71f10679f8a610bde60a97e425762480416f13f03892a4b6f1d6878709"
+      }
+    },
+    "n_linhas_arquivo": 504,
+    "n_linhas_descartadas": 0,
+    "linhas_descartadas": [],
+    "n_duplicadas_no_arquivo": 0,
+    "n_ja_existentes_por_id": 0,
+    "n_ja_existentes_por_url": 0,
+    "n_novas": 504,
+    "formato": "espectro-export-v1",
+    "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+    "reviews_sem_data": 16,
+    "janela_temporal": "nao_calculada (depende de data)",
+    "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+    "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+    "texto": "integral declarado pelo exportador (truncada=false)",
+    "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+    "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+  },
+  "paises_tmdb": [
+    "US"
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "slug": "elite-squad-the-enemy-within",
+  "coletado_em": "2026-12-07T02:13:27-03:00",
+  "versao_coletor": "importacao_manual",
+  "ordenacao_usada": "importacao_manual",
+  "histograma_bruto": {
+    "0.5": 184,
+    "1.0": 373,
+    "1.5": 343,
+    "2.0": 1576,
+    "2.5": 2335,
+    "3.0": 10837,
+    "3.5": 15611,
+    "4.0": 35867,
+    "4.5": 17000,
+    "5.0": 29174
+  },
+  "total_notas": 113300,
+  "contagem_bruta_por_nivel": {
+    "0.5": 23,
+    "1.0": 36,
+    "1.5": 36,
+    "2.0": 36,
+    "2.5": 108,
+    "3.0": 108,
+    "3.5": 36,
+    "4.0": 36,
+    "4.5": 36,
+    "5.0": 36
+  },
+  "ano_lancamento": 2010,
+  "ano_fonte": "importacao_manual",
+  "identidade_letterboxd": {
+    "slug": "elite-squad-the-enemy-within",
+    "titulo": "Elite Squad: The Enemy Within",
+    "ano": 2010,
+    "tmdb_id_letterboxd": 47931,
+    "fonte": "importacao_manual"
+  },
+  "importacao_manual": {
+    "origem": "importacao_manual",
+    "importado_em": "2026-12-07T05:39:52+00:00",
+    "arquivos": {
+      "meta": {
+        "nome": "meta.json",
+        "sha256": "74c0a1b856a27ef4bb2fb871fd430757181c25ae12017e7f64c8403f62fac687"
+      },
+      "reviews": {
+        "nome": "reviews.jsonl",
+        "sha256": "95284de5cd31e0fdae215fabf58639cde5592f58a4cdf2eba85443a5a683c289"
+      }
+    },
+    "n_linhas_arquivo": 491,
+    "n_linhas_descartadas": 0,
+    "linhas_descartadas": [],
+    "n_duplicadas_no_arquivo": 0,
+    "n_ja_existentes_por_id": 0,
+    "n_ja_existentes_por_url": 0,
+    "n_novas": 491,
+    "formato": "espectro-export-v1",
+    "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+    "reviews_sem_data": 16,
+    "janela_temporal": "nao_calculada (depende de data)",
+    "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+    "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+    "texto": "integral declarado pelo exportador (truncada=false)",
+    "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+    "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+  },
+  "paises_tmdb": [
+    "BR"
+  ]
+}

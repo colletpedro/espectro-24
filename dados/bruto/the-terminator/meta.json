@@ -1,0 +1,74 @@
+{
+  "slug": "the-terminator",
+  "coletado_em": "2026-12-06T23:56:56-03:00",
+  "versao_coletor": "importacao_manual",
+  "ordenacao_usada": "importacao_manual",
+  "histograma_bruto": {
+    "0.5": 1116,
+    "1.0": 3906,
+    "1.5": 3473,
+    "2.0": 22157,
+    "2.5": 31606,
+    "3.0": 170909,
+    "3.5": 231648,
+    "4.0": 421495,
+    "4.5": 126529,
+    "5.0": 149591
+  },
+  "total_notas": 1162430,
+  "contagem_bruta_por_nivel": {
+    "0.5": 36,
+    "1.0": 36,
+    "1.5": 36,
+    "2.0": 36,
+    "2.5": 108,
+    "3.0": 108,
+    "3.5": 36,
+    "4.0": 36,
+    "4.5": 36,
+    "5.0": 36
+  },
+  "ano_lancamento": 1984,
+  "ano_fonte": "importacao_manual",
+  "identidade_letterboxd": {
+    "slug": "the-terminator",
+    "titulo": "The Terminator",
+    "ano": 1984,
+    "tmdb_id_letterboxd": 218,
+    "fonte": "importacao_manual"
+  },
+  "importacao_manual": {
+    "origem": "importacao_manual",
+    "importado_em": "2026-12-07T05:39:42+00:00",
+    "arquivos": {
+      "meta": {
+        "nome": "meta.json",
+        "sha256": "f659fd0e4c84c7de6721acf126d310cbb415e3f661bc6c35a04e2bd7037dbf7d"
+      },
+      "reviews": {
+        "nome": "reviews.jsonl",
+        "sha256": "f7d8078ebfba95d3e10c5747cd2918b4488f7e5ea826768ff29398d006fd21e4"
+      }
+    },
+    "n_linhas_arquivo": 504,
+    "n_linhas_descartadas": 0,
+    "linhas_descartadas": [],
+    "n_duplicadas_no_arquivo": 0,
+    "n_ja_existentes_por_id": 0,
+    "n_ja_existentes_por_url": 0,
+    "n_novas": 504,
+    "formato": "espectro-export-v1",
+    "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+    "reviews_sem_data": 13,
+    "janela_temporal": "nao_calculada (depende de data)",
+    "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+    "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+    "texto": "integral declarado pelo exportador (truncada=false)",
+    "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+    "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+  },
+  "paises_tmdb": [
+    "GB",
+    "US"
+  ]
+}

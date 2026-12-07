@@ -1,0 +1,73 @@
+{
+  "slug": "coco-2017",
+  "coletado_em": "2026-12-06T18:20:00-03:00",
+  "versao_coletor": "importacao_manual",
+  "ordenacao_usada": "importacao_manual",
+  "histograma_bruto": {
+    "0.5": 4524,
+    "1.0": 12557,
+    "1.5": 8535,
+    "2.0": 58050,
+    "2.5": 60243,
+    "3.0": 356723,
+    "3.5": 370534,
+    "4.0": 1051379,
+    "4.5": 439436,
+    "5.0": 1116344
+  },
+  "total_notas": 3478325,
+  "contagem_bruta_por_nivel": {
+    "0.5": 36,
+    "1.0": 36,
+    "1.5": 36,
+    "2.0": 36,
+    "2.5": 108,
+    "3.0": 108,
+    "3.5": 36,
+    "4.0": 36,
+    "4.5": 36,
+    "5.0": 36
+  },
+  "ano_lancamento": 2017,
+  "ano_fonte": "importacao_manual",
+  "identidade_letterboxd": {
+    "slug": "coco-2017",
+    "titulo": "Coco",
+    "ano": 2017,
+    "tmdb_id_letterboxd": 354912,
+    "fonte": "importacao_manual"
+  },
+  "importacao_manual": {
+    "origem": "importacao_manual",
+    "importado_em": "2026-12-07T05:39:42+00:00",
+    "arquivos": {
+      "meta": {
+        "nome": "meta.json",
+        "sha256": "c56bb892c9a8caa72f69048ff5960e663c08a2bdcd2e509e50039feea9e3f848"
+      },
+      "reviews": {
+        "nome": "reviews.jsonl",
+        "sha256": "d7d99a01850ffafd8236d4e76c74664ee71dc4d4414f65bca5a6d81df0aed668"
+      }
+    },
+    "n_linhas_arquivo": 504,
+    "n_linhas_descartadas": 0,
+    "linhas_descartadas": [],
+    "n_duplicadas_no_arquivo": 0,
+    "n_ja_existentes_por_id": 0,
+    "n_ja_existentes_por_url": 0,
+    "n_novas": 504,
+    "formato": "espectro-export-v1",
+    "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+    "reviews_sem_data": 30,
+    "janela_temporal": "nao_calculada (depende de data)",
+    "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+    "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+    "texto": "integral declarado pelo exportador (truncada=false)",
+    "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+    "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+  },
+  "paises_tmdb": [
+    "US"
+  ]
+}
