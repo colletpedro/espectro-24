@@ -1752,7 +1752,7 @@ window.ESPECTRO_INDICE = {
      "lift_pp": 27.5
     }
    ],
-   "assunto_comum": "tom_atmosfera",
+   "assunto_comum": "ritmo",
    "estreia": "1997-12-27",
    "entrada": "2026-07-20",
    "paises": [
@@ -3247,6 +3247,59 @@ window.ESPECTRO_INDICE = {
     "titulo": "Hard to Be a God"
    },
    "titulo_difere_do_logo": true
+  },
+  {
+   "slug": "harry-potter-and-the-deathly-hallows-part-1",
+   "titulo": "Harry Potter e as Relíquias da Morte - Parte 1",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Harry Potter and the Deathly Hallows: Part 1",
+   "chave_slug": "harry potter and the deathly hallows part 1",
+   "ano": 2010,
+   "diretor": "David Yates",
+   "generos": [
+    "Aventura",
+    "Fantasia"
+   ],
+   "imagens": {
+    "backdrop_path": "/slW0M2G9txC0aUbftCTm1nYX1K8.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/slW0M2G9txC0aUbftCTm1nYX1K8.jpg",
+    "/AqLcLsGGTzAjm3pCCq0CZCQrp6m.jpg",
+    "/vcrgU0KaNj5mKUCIQSUdiQwTE9y.jpg",
+    "/tHabY8eKqTo2iPIdquymOkcG1ah.jpg",
+    "/peTldpC9Jn9kwLf9eDlEk3Onmin.jpg",
+    "/9ZF7MMO3muo8JjaLbi6kZBwxfRc.jpg",
+    "/xK602y6LlnqTWbk0SRwbmU4rEcA.jpg",
+    "/6JSaEiLbBn6060Kmfs1IsuCGd6r.jpg",
+    "/cnQSQjomBY2YQOc0Guu1tEMaMgc.jpg",
+    "/mvUKh8lfFLVj4mVCNWS9AgvSs4b.jpg",
+    "/4bDTrqMBgUTInMbpQFQ5nmvsUyW.jpg",
+    "/mMERCUki1obwPAiOASLJmnHhLEK.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 5,
+    "medianas": 22,
+    "positivas": 73
+   },
+   "contraste": "tematico",
+   "eixos_acima": [
+    {
+     "eixo": "ritmo",
+     "lift_pp": 25.0
+    }
+   ],
+   "assunto_comum": "comparacoes",
+   "estreia": "2010-11-17",
+   "entrada": "2026-12-06",
+   "paises": [
+    "GB",
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
   },
   {
    "slug": "hereditary",
@@ -5463,6 +5516,52 @@ window.ESPECTRO_INDICE = {
    "titulo_difere_do_logo": false
   },
   {
+   "slug": "project-x-2012",
+   "titulo": "Projeto X: Uma Festa Fora de Controle",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Project X",
+   "chave_slug": "project x",
+   "ano": 2012,
+   "diretor": "Nima Nourizadeh",
+   "generos": [
+    "Comédia"
+   ],
+   "imagens": {
+    "backdrop_path": "/cUqXHZtnptgvyAE1hN47Wsf3ami.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/4T7NwNAr81itdB2cvrYUpJNdH4o.jpg",
+    "/23pKODvtqtajRSHDFY6joF7UiD7.jpg",
+    "/7aCCvPv3dNpfhXGKZaz4eVRcup6.jpg",
+    "/rAju4Oxef9zQpjYTVm8MIwjzYMs.jpg",
+    "/5vAv4h4vugleYsbsNkUb9kcrk8h.jpg",
+    "/2CjPRwddYuzfzQSy9GcMTJQgqTA.jpg",
+    "/6J3Uk5uuX5m52CamVRE6zzKF6Hb.jpg",
+    "/buDfeku5JXBwIYtUSjDgHbFBdEs.jpg",
+    "/f6oA1woy85SR58ykT2h6gVhNeYl.jpg",
+    "/jG7SOeAVbbfUiNiKBeE9g4N2tAh.jpg",
+    "/oQiPfGz2be1MvOovdjC616vKJqJ.jpg",
+    "/rlILNn0L7IMqHTblP9kqz2GhNOm.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 11,
+    "medianas": 30,
+    "positivas": 58
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "tom_atmosfera",
+   "estreia": "2012-03-01",
+   "entrada": "2026-12-06",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
    "slug": "psycho",
    "titulo": "Psicose",
    "titulo_nativo": null,
@@ -5552,6 +5651,54 @@ window.ESPECTRO_INDICE = {
    "assunto_comum": "expectativa",
    "estreia": "1994-09-10",
    "entrada": "2026-11-08",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
+   "slug": "punch-drunk-love",
+   "titulo": "Embriagado de Amor",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Punch-Drunk Love",
+   "chave_slug": "punch drunk love",
+   "ano": 2002,
+   "diretor": "Paul Thomas Anderson",
+   "generos": [
+    "Romance",
+    "Drama",
+    "Comédia"
+   ],
+   "imagens": {
+    "backdrop_path": "/q8GwhIAttJwqmjDtbLW8JvEMMdw.jpg",
+    "backdrop_largura": 1920,
+    "backdrop_altura": 1080
+   },
+   "stills": [
+    "/kbtFyfCbMdhZcfliMyZbYwoS25l.jpg",
+    "/bQcZtHP0QemeSwbr7QxYadMAWgN.jpg",
+    "/7zyKvNbCIdCVxBYqHwKfuwN2Zal.jpg",
+    "/7XADmGxqKCsihxCVR8mBsMS6moF.jpg",
+    "/lYr2IC7XgctVjAjzCzv4c38yfgl.jpg",
+    "/4V5TAxOdLfRPcUSaYOOXgN2efm1.jpg",
+    "/5HTQrVidh0clA1nBb5Ozylla7DK.jpg",
+    "/cmTGYTSKQ05K6AtWPxDycRGwKyT.jpg",
+    "/eR7iPghbYrUaaFIWDU3hsMDXKNR.jpg",
+    "/iAGUz5yYLJ4Hzt2LeJWrRv7aFag.jpg",
+    "/szPTC67E1vf3N4zBMYjMzwcG0Bc.jpg",
+    "/vmuHJDzOhFgmiORR0M1PPAbUUMh.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 4,
+    "medianas": 15,
+    "positivas": 81
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "som_trilha",
+   "estreia": "2002-10-11",
+   "entrada": "2026-12-06",
    "paises": [
     "US"
    ],
@@ -6739,6 +6886,60 @@ window.ESPECTRO_INDICE = {
    "entrada": "2026-09-14",
    "paises": [
     "IN"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
+   "slug": "the-dark-knight",
+   "titulo": "Batman: O Cavaleiro das Trevas",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "The Dark Knight",
+   "chave_slug": "the dark knight",
+   "ano": 2008,
+   "diretor": "Christopher Nolan",
+   "generos": [
+    "Ação",
+    "Thriller",
+    "Crime"
+   ],
+   "imagens": {
+    "backdrop_path": "/cfT29Im5VDvjE0RpyKOSdCKZal7.jpg",
+    "backdrop_largura": 3697,
+    "backdrop_altura": 2080
+   },
+   "stills": [
+    "/A1EZ4ptLCC8Z2DTNruX0iTxBYs.jpg",
+    "/dqK9Hag1054tghRQSqLSfrkvQnA.jpg",
+    "/qiabHLbI3YI3VRyt7tWYn1u6bob.jpg",
+    "/a8OY6Amr4iQTEsWIa3qbGApu1Qx.jpg",
+    "/tLvSjFaqKDPYcV0OUJ2TLXq70Di.jpg",
+    "/lHhZrxYk8pi25UYKgHVJSbGCwI9.jpg",
+    "/hHO44Wd2Gzk96i48IXPnb1mZqLh.jpg",
+    "/7WSZaU7eBsbqtTO2LytmggZXyLI.jpg",
+    "/bxOoYytUGsWOVRuHLLB4zn2zLbS.jpg",
+    "/jpXWdOi4iLGuOwvfzWZnPKW0jQp.jpg",
+    "/oZIZTZFrFeg8oxgUnc7IdOBEODp.jpg",
+    "/vfDawEoEnHiru8nkpEpMpMkFXFN.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 1,
+    "medianas": 5,
+    "positivas": 94
+   },
+   "contraste": "tematico",
+   "eixos_acima": [
+    {
+     "eixo": "critica_social",
+     "lift_pp": 25.0
+    }
+   ],
+   "assunto_comum": "atuacao",
+   "estreia": "2008-07-16",
+   "entrada": "2026-12-06",
+   "paises": [
+    "GB",
+    "US"
    ],
    "logo": null,
    "titulo_difere_do_logo": false

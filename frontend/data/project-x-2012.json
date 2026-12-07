@@ -1,0 +1,1560 @@
+{
+  "slug": "project-x-2012",
+  "data_coleta": "2026-09-18T06:29:17.759647+00:00",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 945093,
+  "reviews_url": "https://letterboxd.com/film/project-x-2012/reviews/",
+  "ficha": {
+    "titulo": "Projeto X: Uma Festa Fora de Controle",
+    "sinopse_oficial": "Três garotos no último ano do colégio decidem fazer uma festa de aniversário para serem reconhecidos. Porém no decorrer da festa as coisas saem de controle.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Comédia"
+    ],
+    "duracao_min": 88,
+    "diretor": "Nima Nourizadeh",
+    "diretor_transliterado": false,
+    "ano": 2012,
+    "data_estreia": "2012-03-01",
+    "fonte": "tmdb",
+    "tmdb_id": 57214,
+    "tmdb_fetched_at": "2026-11-24T05:00:34+00:00",
+    "poster_path": "/yZcrard3hundE2NpgBaJdel3gAw.jpg",
+    "poster_largura": 1121,
+    "poster_altura": 1585,
+    "backdrop_paths": [
+      "/cUqXHZtnptgvyAE1hN47Wsf3ami.jpg",
+      "/yVb5Fu5Dtwy2CRVMpFkwjySPGRx.jpg",
+      "/23pKODvtqtajRSHDFY6joF7UiD7.jpg",
+      "/mwm0Hv8ss9glqm3uy7knVuuVFCk.jpg",
+      "/rAju4Oxef9zQpjYTVm8MIwjzYMs.jpg",
+      "/2Zz6ZM4AqBoR4RY1YZPCDr1vsa6.jpg",
+      "/nhJhebNOmJgepZ5Vt62ZrVhuTw7.jpg",
+      "/lIXwEMvNllNcunGIDGBeptlcxVg.jpg",
+      "/eqM8tOpouKiMOl04Uqp9y5pxIN8.jpg",
+      "/zn7ndui1G1Yts9tYmuepV2Dogt1.jpg"
+    ],
+    "backdrop_path": "/cUqXHZtnptgvyAE1hN47Wsf3ami.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160,
+    "poster_sem_texto_path": "/e26iBj1h0AoDHMt9mU4IStQ6dSG.jpg",
+    "poster_sem_texto_largura": 2000,
+    "poster_sem_texto_altura": 3000,
+    "galeria_stills": [
+      {
+        "still_path": "/4T7NwNAr81itdB2cvrYUpJNdH4o.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/23pKODvtqtajRSHDFY6joF7UiD7.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/7aCCvPv3dNpfhXGKZaz4eVRcup6.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/rAju4Oxef9zQpjYTVm8MIwjzYMs.jpg",
+        "still_largura": 2000,
+        "still_altura": 1125
+      },
+      {
+        "still_path": "/5vAv4h4vugleYsbsNkUb9kcrk8h.jpg",
+        "still_largura": 1280,
+        "still_altura": 720
+      },
+      {
+        "still_path": "/2CjPRwddYuzfzQSy9GcMTJQgqTA.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/6J3Uk5uuX5m52CamVRE6zzKF6Hb.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/buDfeku5JXBwIYtUSjDgHbFBdEs.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/f6oA1woy85SR58ykT2h6gVhNeYl.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/jG7SOeAVbbfUiNiKBeE9g4N2tAh.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/oQiPfGz2be1MvOovdjC616vKJqJ.jpg",
+        "still_largura": 1335,
+        "still_altura": 751
+      },
+      {
+        "still_path": "/rlILNn0L7IMqHTblP9kqz2GhNOm.jpg",
+        "still_largura": 1280,
+        "still_altura": 720
+      }
+    ],
+    "ano_fonte": "letterboxd",
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "project-x-2012",
+      "titulo_letterboxd": "Project X",
+      "ano_letterboxd": 2012,
+      "tmdb_id_letterboxd": 57214,
+      "tmdb_id_escolhido": 57214,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "original_title",
+      "titulo_tmdb_correspondente": "Project X",
+      "ano_tmdb": 2012,
+      "ano_divergente": false
+    },
+    "paises": [
+      "US"
+    ],
+    "logo": null,
+    "titulo_difere_do_logo": false
+  },
+  "distribuicao": {
+    "n_notas_total": 945093,
+    "por_nivel": {
+      "0.5": 8637,
+      "1.0": 18346,
+      "1.5": 17800,
+      "2.0": 60488,
+      "2.5": 75753,
+      "3.0": 212091,
+      "3.5": 178014,
+      "4.0": 202090,
+      "4.5": 51120,
+      "5.0": 120754
+    },
+    "por_bucket": {
+      "negativas": 11,
+      "medianas": 30,
+      "positivas": 58
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "project-x-2012",
+    "coletado_em": "2026-09-18T06:29:17.759647+00:00",
+    "versao_coletor": "1.9.6",
+    "ordenacao_usada": "by/added",
+    "histograma_bruto": {
+      "0.5": 8637,
+      "1.0": 18346,
+      "1.5": 17800,
+      "2.0": 60488,
+      "2.5": 75753,
+      "3.0": 212091,
+      "3.5": 178014,
+      "4.0": 202090,
+      "4.5": 51120,
+      "5.0": 120754
+    },
+    "orcamento_paginas_por_nivel": {
+      "0.5": 1,
+      "1.0": 3,
+      "1.5": 3,
+      "2.0": 9,
+      "2.5": 6,
+      "3.0": 10,
+      "3.5": 5,
+      "4.0": 6,
+      "4.5": 1,
+      "5.0": 4
+    },
+    "paginas_gastas_por_nivel": {
+      "0.5": 1,
+      "1.0": 4,
+      "1.5": 3,
+      "2.0": 16,
+      "2.5": 6,
+      "3.0": 18,
+      "3.5": 5,
+      "4.0": 12,
+      "4.5": 1,
+      "5.0": 6
+    },
+    "paradas_por_limite": [
+      "0.5",
+      "1.0",
+      "1.5",
+      "2.0",
+      "2.5",
+      "3.0",
+      "3.5",
+      "4.0",
+      "4.5",
+      "5.0"
+    ],
+    "contagem_bruta_por_nivel": {
+      "0.5": 12,
+      "1.0": 48,
+      "1.5": 36,
+      "2.0": 192,
+      "2.5": 72,
+      "3.0": 216,
+      "3.5": 60,
+      "4.0": 144,
+      "4.5": 12,
+      "5.0": 72
+    },
+    "contagem_estimada_valida_por_nivel": {
+      "0.5": 3,
+      "1.0": 9,
+      "1.5": 10,
+      "2.0": 27,
+      "2.5": 12,
+      "3.0": 18,
+      "3.5": 10,
+      "4.0": 10,
+      "4.5": 2,
+      "5.0": 7
+    },
+    "motivo_parada_por_nivel": {
+      "0.5": "orcamento_esgotado",
+      "1.0": "orcamento_esgotado",
+      "1.5": "orcamento_esgotado",
+      "2.0": "orcamento_esgotado",
+      "2.5": "orcamento_esgotado",
+      "3.0": "orcamento_esgotado",
+      "3.5": "orcamento_esgotado",
+      "4.0": "orcamento_esgotado",
+      "4.5": "orcamento_esgotado",
+      "5.0": "orcamento_esgotado"
+    },
+    "paginas_base_por_nivel": {
+      "0.5": 1,
+      "1.0": 3,
+      "1.5": 3,
+      "2.0": 9,
+      "2.5": 6,
+      "3.0": 10,
+      "3.5": 5,
+      "4.0": 6,
+      "4.5": 1,
+      "5.0": 4
+    },
+    "paginas_extensao_por_nivel": {
+      "0.5": 0,
+      "1.0": 1,
+      "1.5": 0,
+      "2.0": 7,
+      "2.5": 0,
+      "3.0": 8,
+      "3.5": 0,
+      "4.0": 6,
+      "4.5": 0,
+      "5.0": 2
+    },
+    "extensao_por_bucket": {
+      "negativas": {
+        "paginas_base": 16,
+        "paginas_extensao": 8,
+        "extras_por_nivel": {
+          "1.0": 1,
+          "2.0": 7
+        },
+        "motivo_parada": "teto_extensao",
+        "n_validas_pos_base": 34,
+        "n_validas_pos_extensao": 49,
+        "meta": 50
+      },
+      "medianas": {
+        "paginas_base": 16,
+        "paginas_extensao": 8,
+        "extras_por_nivel": {
+          "3.0": 8
+        },
+        "motivo_parada": "teto_extensao",
+        "n_validas_pos_base": 23,
+        "n_validas_pos_extensao": 30,
+        "meta": 50
+      },
+      "positivas": {
+        "paginas_base": 16,
+        "paginas_extensao": 8,
+        "extras_por_nivel": {
+          "4.0": 6,
+          "5.0": 2
+        },
+        "motivo_parada": "teto_extensao",
+        "n_validas_pos_base": 20,
+        "n_validas_pos_extensao": 29,
+        "meta": 50
+      }
+    },
+    "profundidade_sondagem": {
+      "nivel_sondado": 3.0,
+      "profundidade": 256,
+      "exata": false,
+      "requisicoes": 4,
+      "motivo": "teto_plataforma"
+    },
+    "profundidade_estimada_por_nivel": {
+      "0.5": 10,
+      "1.0": 22,
+      "1.5": 21,
+      "2.0": 73,
+      "2.5": 91,
+      "3.0": 256,
+      "3.5": 215,
+      "4.0": 244,
+      "4.5": 62,
+      "5.0": 146
+    },
+    "janela_temporal": {
+      "total": {
+        "n": 864,
+        "min": "2013-10-15",
+        "max": "2026-09-18",
+        "p5": "2026-07-12",
+        "p50": "2026-09-11",
+        "p95": "2026-09-17"
+      },
+      "por_bucket": {
+        "negativas": {
+          "n": 288,
+          "min": "2013-10-15",
+          "max": "2026-09-18",
+          "p5": "2026-07-11",
+          "p50": "2026-08-31",
+          "p95": "2026-09-15"
+        },
+        "medianas": {
+          "n": 288,
+          "min": "2020-05-19",
+          "max": "2026-09-18",
+          "p5": "2026-07-18",
+          "p50": "2026-09-12",
+          "p95": "2026-09-17"
+        },
+        "positivas": {
+          "n": 288,
+          "min": "2019-06-22",
+          "max": "2026-09-18",
+          "p5": "2026-08-08",
+          "p50": "2026-09-15",
+          "p95": "2026-09-17"
+        }
+      }
+    },
+    "dias_por_100_paginas": {
+      "n_paginas": 25,
+      "pagina_min": 1,
+      "pagina_max": 128,
+      "dias": 56,
+      "dias_por_100_paginas": 44.09448818897638,
+      "paginas_para_1_ano": 828
+    },
+    "dias_por_100_paginas_por_nivel": {
+      "1.0": {
+        "n_paginas": 4,
+        "pagina_min": 1,
+        "pagina_max": 6,
+        "dias": 32,
+        "dias_por_100_paginas": 640.0,
+        "paginas_para_1_ano": 57
+      },
+      "1.5": {
+        "n_paginas": 3,
+        "pagina_min": 1,
+        "pagina_max": 5,
+        "dias": 27,
+        "dias_por_100_paginas": 675.0,
+        "paginas_para_1_ano": 54
+      },
+      "2.0": {
+        "n_paginas": 16,
+        "pagina_min": 1,
+        "pagina_max": 36,
+        "dias": 65,
+        "dias_por_100_paginas": 185.71428571428572,
+        "paginas_para_1_ano": 197
+      },
+      "2.5": {
+        "n_paginas": 6,
+        "pagina_min": 1,
+        "pagina_max": 46,
+        "dias": 60,
+        "dias_por_100_paginas": 133.33333333333334,
+        "paginas_para_1_ano": 274
+      },
+      "3.0": {
+        "n_paginas": 18,
+        "pagina_min": 1,
+        "pagina_max": 128,
+        "dias": 56,
+        "dias_por_100_paginas": 44.09448818897638,
+        "paginas_para_1_ano": 828
+      },
+      "3.5": {
+        "n_paginas": 5,
+        "pagina_min": 1,
+        "pagina_max": 54,
+        "dias": 26,
+        "dias_por_100_paginas": 49.056603773584904,
+        "paginas_para_1_ano": 744
+      },
+      "4.0": {
+        "n_paginas": 12,
+        "pagina_min": 1,
+        "pagina_max": 122,
+        "dias": 40,
+        "dias_por_100_paginas": 33.05785123966942,
+        "paginas_para_1_ano": 1104
+      },
+      "5.0": {
+        "n_paginas": 6,
+        "pagina_min": 1,
+        "pagina_max": 36,
+        "dias": 13,
+        "dias_por_100_paginas": 37.142857142857146,
+        "paginas_para_1_ano": 983
+      }
+    },
+    "ano_lancamento": 2012,
+    "ano_fonte": "letterboxd",
+    "identidade_letterboxd": {
+      "slug": "project-x-2012",
+      "titulo": "Project X",
+      "ano": 2012,
+      "tmdb_id_letterboxd": 57214,
+      "fonte": "pagina_letterboxd"
+    }
+  },
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "0.5": 3,
+        "1.0": 7,
+        "1.5": 7,
+        "2.0": 23
+      },
+      "composicao_atingida": {
+        "0.5": 3,
+        "1.0": 7,
+        "1.5": 7,
+        "2.0": 23
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 0,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 14,
+        "p5": 1,
+        "p50": 5,
+        "p95": 12,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2025-11-25",
+        "max": "2026-09-15",
+        "p5": "2026-06-27",
+        "p50": "2026-09-02",
+        "p95": "2026-09-14"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 3,
+          "n_alvo": 3,
+          "n_brutas": 12,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 9,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 9,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 7,
+          "n_alvo": 7,
+          "n_brutas": 48,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 37,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 37,
+            "excedente_cota": 1,
+            "duplicata": 0,
+            "outros": 0,
+            "recusada_conteudo": 1
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 7,
+          "n_alvo": 7,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 26,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 26,
+            "excedente_cota": 3,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 23,
+          "n_alvo": 23,
+          "n_brutas": 192,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 162,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 2,
+          "motivos_descarte": {
+            "truncada_sem_texto": 2,
+            "spoiler": 1,
+            "abaixo_min_chars": 162,
+            "excedente_cota": 4,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Comparação desfavorável com Superbad",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews criticam o filme por ser uma cópia sem graça de Superbad, sem o mesmo desenvolvimento de personagens ou humor eficaz.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitas reviews criticam o filme por ser uma cópia sem graça de Superbad, sem o mesmo desenvolvimento de personagens ou humor eficaz."
+        },
+        {
+          "tema": "Personagens e comportamentos tóxicos",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O comportamento dos personagens, especialmente a objetificação feminina e a falta de consequências, é apontado como problemático e irritante.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Humor que não funciona",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews afirmam que o filme não tem piadas boas e que o humor é forçado ou ausente.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Diversas reviews afirmam que o filme não tem piadas boas e que o humor é forçado ou ausente."
+        },
+        {
+          "tema": "Ritmo arrastado e repetitivo",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O ritmo é criticado como ruim, com sequências de festa que se arrastam e tornam o filme entediante.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Sensação de envelhecimento mal",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews comentam que o filme envelheceu mal e que seu apelo era muito específico de uma época.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews comentam que o filme envelheceu mal e que seu apelo era muito específico de uma época."
+        },
+        {
+          "tema": "Estilo de filmagem (found footage) criticado",
+          "mencoes_aproximadas": 3,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A câmera trêmula e o formato de documentário falso são vistos como recurso que não ajuda e pode causar desconforto.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "Este grupo de reviews negativas destaca principalmente a falta de humor, a comparação desfavorável com Superbad, personagens irritantes e um ritmo que não sustenta a proposta. A maioria considera o filme datado e problemático em sua representação de comportamentos juvenis.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 11
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 30,
+      "composicao_alvo": {
+        "2.5": 11,
+        "3.0": 29
+      },
+      "composicao_atingida": {
+        "2.5": 12,
+        "3.0": 18
+      },
+      "cascata_por_degrau": {
+        "150": 30
+      },
+      "deficit_redistribuido": 1,
+      "distribuicao_pagina_origem": {
+        "n": 30,
+        "min": 1,
+        "max": 46,
+        "p5": 1,
+        "p50": 8,
+        "p95": 46,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 30,
+        "min": "2026-06-03",
+        "max": "2026-09-17",
+        "p5": "2026-07-18",
+        "p50": "2026-09-12",
+        "p95": "2026-09-17"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 12,
+          "n_alvo": 11,
+          "n_brutas": 72,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 59,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 59,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 18,
+          "n_alvo": 29,
+          "n_brutas": 216,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 197,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 1,
+          "motivos_descarte": {
+            "truncada_sem_texto": 1,
+            "spoiler": 0,
+            "abaixo_min_chars": 197,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Humor e diversão",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 30,
+          "exemplo_parafraseado": "Reviews medianas destacam que o filme é engraçado e divertido, com situações absurdas que garantem risadas, mesmo que de forma irregular.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias reviews medianas destacam que o filme é engraçado e divertido, com situações absurdas que garantem risadas, mesmo que de forma irregular."
+        },
+        {
+          "tema": "Falsa trilogia da festa e comparações",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 30,
+          "exemplo_parafraseado": "Reviews comparam o filme a outras comédias adolescentes como Superbad e Se Beber, Não Case, apontando semelhanças e diferenças, às vezes considerando-o inferior.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews comparam o filme a outras comédias adolescentes como Superbad e Se Beber, Não Case, apontando semelhanças e diferenças, às vezes considerando-o inferior."
+        },
+        {
+          "tema": "Falso documentário e estilo visual",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 30,
+          "exemplo_parafraseado": "O formato de falso documentário é mencionado, com opiniões que variam entre achar a escolha eficaz para a imersão e criticar a execução, como o uso de diferentes câmeras.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Exagero e caos",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 30,
+          "exemplo_parafraseado": "O crescimento descontrolado da festa e o caos resultante são pontos citados, com reações que vão do entusiasmo à incredulidade e estresse.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Retrato da adolescência e cultura de 2012",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 30,
+          "exemplo_parafraseado": "Reviews veem o filme como um retrato da cultura adolescente e millennial da época, funcionando como uma cápsula do tempo, embora outras critiquem a romantização de excessos.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews veem o filme como um retrato da cultura adolescente e millennial da época, funcionando como uma cápsula do tempo, embora outras critiquem a romantização de excessos."
+        },
+        {
+          "tema": "Trilha sonora marcante",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 30,
+          "exemplo_parafraseado": "A trilha sonora é elogiada por reviews medianas, sendo considerada icônica e um dos pontos altos do filme.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A trilha sonora é elogiada por várias reviews medianas, sendo considerada icônica e um dos pontos altos do filme."
+        }
+      ],
+      "observacao_geral": "As reviews medianas apontam para uma recepção dividida: alguns destacam a diversão e o retrato geracional, enquanto outros criticam o excesso, a falta de profundidade e aspectos técnicos. Este grupo específico não parece considerar o filme excepcional, mas reconhece seu valor como entretenimento leve.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 30
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 29,
+      "composicao_alvo": {
+        "3.5": 13,
+        "4.0": 14,
+        "4.5": 4,
+        "5.0": 9
+      },
+      "composicao_atingida": {
+        "3.5": 10,
+        "4.0": 10,
+        "4.5": 2,
+        "5.0": 7
+      },
+      "cascata_por_degrau": {
+        "150": 29
+      },
+      "deficit_redistribuido": 0,
+      "distribuicao_pagina_origem": {
+        "n": 29,
+        "min": 1,
+        "max": 61,
+        "p5": 1,
+        "p50": 4,
+        "p95": 61,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 29,
+        "min": "2024-12-11",
+        "max": "2026-09-18",
+        "p5": "2026-07-15",
+        "p50": "2026-09-15",
+        "p95": "2026-09-18"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 10,
+          "n_alvo": 13,
+          "n_brutas": 60,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 49,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 49,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 10,
+          "n_alvo": 14,
+          "n_brutas": 144,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 133,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 133,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 2,
+          "n_alvo": 4,
+          "n_brutas": 12,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 10,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 10,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 7,
+          "n_alvo": 9,
+          "n_brutas": 72,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 65,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 65,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Diversão e entretenimento",
+          "mencoes_aproximadas": 18,
+          "n_reviews_analisadas": 29,
+          "exemplo_parafraseado": "O filme é muito divertido e cumpre o propósito de entreter, sendo uma ótima opção para assistir sem compromisso.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Trilha sonora marcante",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 29,
+          "exemplo_parafraseado": "A música do filme é muito boa e marcante, com faixas que até hoje são lembradas e tocadas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Formato found footage",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 29,
+          "exemplo_parafraseado": "O estilo de filmagem em found footage funciona muito bem, deixando a experiência imersiva e realista.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Nostalgia e cultura dos anos 2010",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 29,
+          "exemplo_parafraseado": "O filme desperta nostalgia e captura o espírito das festas e da cultura jovem do início dos anos 2010.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Caos e excessos",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 29,
+          "exemplo_parafraseado": "A produção retrata o caos e os excessos de uma festa que foge do controle, tornando a experiência intensa e divertida.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Química entre os atores",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 29,
+          "exemplo_parafraseado": "A química entre os atores é ótima e contribui para o humor e a energia do filme.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews positivas destacam a diversão, a trilha sonora e o formato found footage como pontos fortes, além de elogiarem a nostalgia e o caos retratado. Este grupo de espectadores valoriza a experiência descompromissada e a energia contagiante do filme.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 58
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 29,
+      "limiar_pp": 26.81
+    },
+    "margem_lift_pp": 26.81,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 8,
+            "de_n": 40,
+            "freq_pct": 20.0,
+            "lift_pp": 13.1,
+            "acima_da_margem": false,
+            "tema": "Ritmo arrastado e repetitivo",
+            "exemplo_parafraseado": "O ritmo é criticado como ruim, com sequências de festa que se arrastam e tornam o filme entediante.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 2,
+            "de_n": 30,
+            "freq_pct": 6.7,
+            "lift_pp": -13.3,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 2,
+            "de_n": 29,
+            "freq_pct": 6.9,
+            "lift_pp": -13.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 5,
+            "de_n": 40,
+            "freq_pct": 12.5,
+            "lift_pp": 5.6,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 2,
+            "de_n": 30,
+            "freq_pct": 6.7,
+            "lift_pp": -5.8,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 2,
+            "de_n": 29,
+            "freq_pct": 6.9,
+            "lift_pp": -5.6,
+            "acima_da_margem": false,
+            "tema": "Química entre os atores",
+            "exemplo_parafraseado": "A química entre os atores é ótima e contribui para o humor e a energia do filme.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 6,
+            "de_n": 40,
+            "freq_pct": 15.0,
+            "lift_pp": -12.6,
+            "acima_da_margem": false,
+            "tema": "Estilo de filmagem (found footage) criticado",
+            "exemplo_parafraseado": "A câmera trêmula e o formato de documentário falso são vistos como recurso que não ajuda e pode causar desconforto.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 7,
+            "de_n": 30,
+            "freq_pct": 23.3,
+            "lift_pp": -4.3,
+            "acima_da_margem": false,
+            "tema": "Falso documentário e estilo visual",
+            "exemplo_parafraseado": "O formato de falso documentário é mencionado, com opiniões que variam entre achar a escolha eficaz para a imersão e criticar a execução, como o uso de diferentes câmeras.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 8,
+            "de_n": 29,
+            "freq_pct": 27.6,
+            "lift_pp": 4.3,
+            "acima_da_margem": false,
+            "tema": "Formato found footage",
+            "exemplo_parafraseado": "O estilo de filmagem em found footage funciona muito bem, deixando a experiência imersiva e realista.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 30,
+            "de_n": 40,
+            "freq_pct": 75.0,
+            "lift_pp": 8.3,
+            "acima_da_margem": false,
+            "tema": "Personagens e comportamentos tóxicos",
+            "exemplo_parafraseado": "O comportamento dos personagens, especialmente a objetificação feminina e a falta de consequências, é apontado como problemático e irritante.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 20,
+            "de_n": 30,
+            "freq_pct": 66.7,
+            "lift_pp": -8.3,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 16,
+            "de_n": 29,
+            "freq_pct": 55.2,
+            "lift_pp": -19.8,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 6,
+            "de_n": 40,
+            "freq_pct": 15.0,
+            "lift_pp": -19.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 6,
+            "de_n": 30,
+            "freq_pct": 20.0,
+            "lift_pp": -14.5,
+            "acima_da_margem": false,
+            "tema": "Trilha sonora marcante",
+            "exemplo_parafraseado": "A trilha sonora é elogiada por reviews medianas, sendo considerada icônica e um dos pontos altos do filme.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 10,
+            "de_n": 29,
+            "freq_pct": 34.5,
+            "lift_pp": 14.5,
+            "acima_da_margem": false,
+            "tema": "Trilha sonora marcante",
+            "exemplo_parafraseado": "A música do filme é muito boa e marcante, com faixas que até hoje são lembradas e tocadas.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 9,
+            "de_n": 40,
+            "freq_pct": 22.5,
+            "lift_pp": -29.2,
+            "acima_da_margem": false,
+            "tema": "Humor que não funciona",
+            "exemplo_parafraseado": "Reviews afirmam que o filme não tem piadas boas e que o humor é forçado ou ausente.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 14,
+            "de_n": 30,
+            "freq_pct": 46.7,
+            "lift_pp": -5.1,
+            "acima_da_margem": false,
+            "tema": "Humor e diversão",
+            "exemplo_parafraseado": "Reviews medianas destacam que o filme é engraçado e divertido, com situações absurdas que garantem risadas, mesmo que de forma irregular.",
+            "temas_no_mesmo_eixo": [
+              "Exagero e caos"
+            ]
+          },
+          "positivas": {
+            "mencoes": 15,
+            "de_n": 29,
+            "freq_pct": 51.7,
+            "lift_pp": 5.1,
+            "acima_da_margem": false,
+            "tema": "Nostalgia e cultura dos anos 2010",
+            "exemplo_parafraseado": "O filme desperta nostalgia e captura o espírito das festas e da cultura jovem do início dos anos 2010.",
+            "temas_no_mesmo_eixo": [
+              "Caos e excessos"
+            ]
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 11,
+            "de_n": 40,
+            "freq_pct": 27.5,
+            "lift_pp": -22.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 15,
+            "de_n": 30,
+            "freq_pct": 50.0,
+            "lift_pp": 15.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 10,
+            "de_n": 29,
+            "freq_pct": 34.5,
+            "lift_pp": -15.5,
+            "acima_da_margem": false,
+            "tema": "Diversão e entretenimento",
+            "exemplo_parafraseado": "O filme é muito divertido e cumpre o propósito de entreter, sendo uma ótima opção para assistir sem compromisso.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": "frequencia",
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 14,
+            "de_n": 40,
+            "freq_pct": 35.0,
+            "lift_pp": 8.3,
+            "acima_da_margem": false,
+            "tema": "Comparação desfavorável com Superbad",
+            "exemplo_parafraseado": "Reviews criticam o filme por ser uma cópia sem graça de Superbad, sem o mesmo desenvolvimento de personagens ou humor eficaz.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 8,
+            "de_n": 30,
+            "freq_pct": 26.7,
+            "lift_pp": -8.3,
+            "acima_da_margem": false,
+            "tema": "Falsa trilogia da festa e comparações",
+            "exemplo_parafraseado": "Reviews comparam o filme a outras comédias adolescentes como Superbad e Se Beber, Não Case, apontando semelhanças e diferenças, às vezes considerando-o inferior.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 3,
+            "de_n": 29,
+            "freq_pct": 10.3,
+            "lift_pp": -24.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 8,
+            "de_n": 40,
+            "freq_pct": 20.0,
+            "lift_pp": 6.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 4,
+            "de_n": 30,
+            "freq_pct": 13.3,
+            "lift_pp": -6.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 3,
+            "de_n": 29,
+            "freq_pct": 10.3,
+            "lift_pp": -9.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 8,
+            "de_n": 40,
+            "freq_pct": 20.0,
+            "lift_pp": -3.3,
+            "acima_da_margem": false,
+            "tema": "Sensação de envelhecimento mal",
+            "exemplo_parafraseado": "Reviews comentam que o filme envelheceu mal e que seu apelo era muito específico de uma época.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 7,
+            "de_n": 30,
+            "freq_pct": 23.3,
+            "lift_pp": 2.6,
+            "acima_da_margem": false,
+            "tema": "Retrato da adolescência e cultura de 2012",
+            "exemplo_parafraseado": "Reviews veem o filme como um retrato da cultura adolescente e millennial da época, funcionando como uma cápsula do tempo, embora outras critiquem a romantização de excessos.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 6,
+            "de_n": 29,
+            "freq_pct": 20.7,
+            "lift_pp": -2.6,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      }
+    ],
+    "contraste": "valorativo",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "resultado/votacao-3/consenso_verificado.jsonl",
+      "classificacao": "existente"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "procura diversão descompromissada que cumpra o propósito de entreter",
+        "tema_origem": "POS-A",
+        "bucket_origem": "positivas",
+        "tema_texto": "Diversão e entretenimento",
+        "rotulo_forca": "a maioria"
+      },
+      {
+        "texto": "valoriza uma trilha sonora com faixas que permanecem lembradas e tocadas",
+        "tema_origem": "POS-B",
+        "bucket_origem": "positivas",
+        "tema_texto": "Trilha sonora marcante",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "aprecia o estilo found footage quando ele torna a experiência imersiva e realista",
+        "tema_origem": "POS-C",
+        "bucket_origem": "positivas",
+        "tema_texto": "Formato found footage",
+        "rotulo_forca": "muitos"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "se incomoda com comportamentos tóxicos de personagens e a objetificação feminina sem consequências",
+        "tema_origem": "NEG-B",
+        "bucket_origem": "negativas",
+        "tema_texto": "Personagens e comportamentos tóxicos",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 58,
+        "peso_texto": "~58% das notas",
+        "nota_de_amostra": "amostra pequena"
+      },
+      "talvez_evite": {
+        "peso_pct": 11,
+        "peso_texto": "~11% das notas",
+        "nota_de_amostra": null
+      }
+    },
+    "peso_meio": {
+      "pct": 30,
+      "texto": "~30% das notas ficaram no meio-termo"
+    },
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C",
+        "NEG-F"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-C",
+        "NEG-F"
+      ]
+    },
+    "descartadas": [
+      {
+        "texto": "espera o desenvolvimento de personagens e o humor eficaz de Superbad",
+        "tema_origem": "NEG-A",
+        "lado": "talvez_evite",
+        "flags": [
+          "exemplo_verbatim"
+        ]
+      },
+      {
+        "texto": "busca piadas boas e um humor que não soe forçado ou ausente",
+        "tema_origem": "NEG-C",
+        "lado": "talvez_evite",
+        "flags": [
+          "exemplo_verbatim"
+        ]
+      },
+      {
+        "texto": "se incomoda com câmera trêmula e o formato de documentário falso",
+        "tema_origem": "NEG-F",
+        "lado": "talvez_evite",
+        "flags": [
+          "exemplo_verbatim"
+        ]
+      }
+    ],
+    "sem_condicao_publicavel": [],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": {
+      "n_reprovadas": 3,
+      "n_aplicadas": 0,
+      "n_saltadas_pelo_modelo": 0,
+      "n_descartadas": 3,
+      "n_recusadas_pelo_modelo": 0
+    },
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 4,
+    "indice_escolhido": 0,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 7,
+        "n_flags": 3,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 7,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 7
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 7,
+        "n_flags": 4,
+        "flags": [
+          "exemplo_verbatim",
+          "tema_verbatim"
+        ],
+        "n_temas_cobertos": 7,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 7
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 7,
+        "n_flags": 4,
+        "flags": [
+          "exemplo_verbatim",
+          "tema_verbatim"
+        ],
+        "n_temas_cobertos": 7,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 7
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 16034,
+      "completion_tokens": 954,
+      "cache_hit_tokens": 14670,
+      "cache_miss_tokens": 1364
+    },
+    "latencia_s": 5.87,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

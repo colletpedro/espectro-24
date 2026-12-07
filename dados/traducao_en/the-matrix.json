@@ -5,7 +5,6 @@
  "titulo_en": "The Matrix",
  "textos": {
   "Reviews consideram o filme excessivamente longo e entediante, com sequências arrastadas que dificultam a manutenção do interesse.": "Reviews find the film excessively long and tedious, with drawn-out sequences that make it hard to stay interested.",
-  "Roteiro e coerência": "Script and coherence",
   "O roteiro é criticado por ser confuso, cheio de explicações verborrágicas e por não se comprometer com as ideias que apresenta, deixando a narrativa sem foco.": "The script is criticized for being confusing, full of verbose explanations and for not committing to the ideas it raises, leaving the narrative unfocused.",
   "Superestimado e pretensioso": "Overrated and pretentious",
   "Reviews negativas consideram o filme superestimado e acham que ele se leva a sério demais, tratando ideias confusas como se fossem profundas, com um estilo que se sobrepõe ao conteúdo e uma suposta complexidade que não se sustenta.": "Negative reviews find the film overrated and feel it takes itself too seriously, treating muddled ideas as if they were profound, with style overriding substance and a supposed complexity that does not hold up.",
@@ -43,5 +42,7 @@
   "cansa-se com lutas repetidas e ação sem propósito narrativo": "get tired of repetitive fights and action without narrative purpose",
   "prefere atuações expressivas e se incomoda com falta de emoção": "prefer expressive performances and are bothered by a lack of emotion"
  },
- "_orfaos": {}
+ "_orfaos": {
+  "Roteiro e coerência": "Script and coherence"
+ }
 }

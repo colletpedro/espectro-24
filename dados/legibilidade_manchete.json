@@ -7275,10 +7275,178 @@
         "1920": 16.329
       },
       "caixas_metodo": "limite conservador: imagem inteira; garantia adicional contra branco puro para qualquer caixa"
+    },
+    "harry-potter-and-the-deathly-hallows-part-1": {
+      "backdrop_path": "/slW0M2G9txC0aUbftCTm1nYX1K8.jpg",
+      "caixas": {
+        "700": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1024": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1440": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1920": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "luminancia_sem_veu": {
+        "700": 0.0582,
+        "1024": 0.0582,
+        "1440": 0.0582,
+        "1920": 0.0582
+      },
+      "contraste_com_veu": {
+        "700": 15.388,
+        "1024": 15.388,
+        "1440": 15.388,
+        "1920": 15.388
+      },
+      "caixas_metodo": "limite conservador: imagem inteira; garantia adicional contra branco puro para qualquer caixa"
+    },
+    "project-x-2012": {
+      "backdrop_path": "/cUqXHZtnptgvyAE1hN47Wsf3ami.jpg",
+      "caixas": {
+        "700": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1024": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1440": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1920": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "luminancia_sem_veu": {
+        "700": 0.1115,
+        "1024": 0.1115,
+        "1440": 0.1115,
+        "1920": 0.1115
+      },
+      "contraste_com_veu": {
+        "700": 13.393,
+        "1024": 13.393,
+        "1440": 13.393,
+        "1920": 13.393
+      },
+      "caixas_metodo": "limite conservador: imagem inteira; garantia adicional contra branco puro para qualquer caixa"
+    },
+    "punch-drunk-love": {
+      "backdrop_path": "/q8GwhIAttJwqmjDtbLW8JvEMMdw.jpg",
+      "caixas": {
+        "700": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1024": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1440": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1920": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "luminancia_sem_veu": {
+        "700": 0.1658,
+        "1024": 0.1658,
+        "1440": 0.1658,
+        "1920": 0.1658
+      },
+      "contraste_com_veu": {
+        "700": 11.994,
+        "1024": 11.994,
+        "1440": 11.994,
+        "1920": 11.994
+      },
+      "caixas_metodo": "limite conservador: imagem inteira; garantia adicional contra branco puro para qualquer caixa"
+    },
+    "the-dark-knight": {
+      "backdrop_path": "/cfT29Im5VDvjE0RpyKOSdCKZal7.jpg",
+      "caixas": {
+        "700": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1024": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1440": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1920": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "luminancia_sem_veu": {
+        "700": 0.051,
+        "1024": 0.051,
+        "1440": 0.051,
+        "1920": 0.051
+      },
+      "contraste_com_veu": {
+        "700": 15.476,
+        "1024": 15.476,
+        "1440": 15.476,
+        "1920": 15.476
+      },
+      "caixas_metodo": "limite conservador: imagem inteira; garantia adicional contra branco puro para qualquer caixa"
     }
   },
   "garantia_novos": {
-    "filmes": 77,
+    "filmes": 81,
     "metodo": "Contraste >=4,5 contra branco puro; cobre qualquer região de qualquer imagem, sem afirmar medição de caixas no navegador.",
     "contraste": 4.669491298394515
   }

@@ -321,7 +321,7 @@ def test_contagens_da_home_batem_com_filmes_filtrado():
     assert len(out["r"]) > 40
     for k, chave, n_home, n_filmes in out["r"]:
         assert n_home == n_filmes, (k, chave, n_home, n_filmes)
-    assert "obsession-2025" not in out["pagina"] and len(out["pagina"]) == 175  # 2026-12-06: + 6 dos lotes 8-9 importados à mão. 2026-12-02: + 11 do C22 (gate revisado); + 12 dos lotes 5-7 importados à mão. 2026-12-01: + men-in-black; + 3 do lote 3 (C22 pela API). 136 publicados - obsession-2025 (2026-11-26: + boogie-nights; 2026-11-30: + platoon, the-seventh-seal, hotel-rwanda, full-metal-jacket, american-sniper, the-simpsons-movie, eyes-wide-shut)
+    assert "obsession-2025" not in out["pagina"] and len(out["pagina"]) == 179  # 2026-12-06: + 4 da regeração dos 8 N do C22. 2026-12-06: + 6 dos lotes 8-9 importados à mão. 2026-12-02: + 11 do C22 (gate revisado); + 12 dos lotes 5-7 importados à mão. 2026-12-01: + men-in-black; + 3 do lote 3 (C22 pela API). 136 publicados - obsession-2025 (2026-11-26: + boogie-nights; 2026-11-30: + platoon, the-seventh-seal, hotel-rwanda, full-metal-jacket, american-sniper, the-simpsons-movie, eyes-wide-shut)
     opcoes = out["opcoes"]
     t = {i["chave"]: i["n"] for i in opcoes["genero"]}
     assert t["terror"] == 18  # 2026-12-02: + the-shining (lotes 5-7)

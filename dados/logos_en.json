@@ -2551,6 +2551,47 @@
    "titulo_difere_do_logo": false,
    "tmdb_id": 110402
   },
+  "harry-potter-and-the-deathly-hallows-part-1": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 538,
+    "file_path": "/jIR5aWOBsjPVoCwDMQcrY4iaxcd.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 1213,
+    "medida_w500": {
+     "altura_medida": 222,
+     "contraste_wcag": 4.5,
+     "croma_medio": 0.0415,
+     "fracao_escura": 0.4464,
+     "fracao_opaca": 0.3177,
+     "largura_medida": 500,
+     "luminancia_media": 0.3611,
+     "luminancia_relativa_media": 0.2002,
+     "pixels_opacos": 35267,
+     "saturacao_media": 0.1594,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Harry Potter and the Deathly Hallows: Part 1",
+    "vote_average": 10.0,
+    "vote_count": 7
+   },
+   "logos_disponiveis": {
+    "en": 10,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 10,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 12444
+  },
   "hereditary": {
    "classe": "claro",
    "classe_medida": "claro",
@@ -4273,6 +4314,47 @@
    "titulo_difere_do_logo": false,
    "tmdb_id": 146233
   },
+  "project-x-2012": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 608,
+    "file_path": "/8IouiKDF5nshswWtnCuA9at5M3a.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 4314,
+    "medida_w500": {
+     "altura_medida": 70,
+     "contraste_wcag": 18.876,
+     "croma_medio": 0.0,
+     "fracao_escura": 0.0,
+     "fracao_opaca": 0.5729,
+     "largura_medida": 497,
+     "luminancia_media": 0.9998,
+     "luminancia_relativa_media": 0.9996,
+     "pixels_opacos": 19931,
+     "saturacao_media": 0.0,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Project X",
+    "vote_average": 3.334,
+    "vote_count": 1
+   },
+   "logos_disponiveis": {
+    "en": 4,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 4,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 57214
+  },
   "psycho": {
    "classe": "claro",
    "classe_medida": "claro",
@@ -4354,6 +4436,47 @@
    "reutiliza_logo_pt": false,
    "titulo_difere_do_logo": false,
    "tmdb_id": 680
+  },
+  "punch-drunk-love": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 582,
+    "file_path": "/nXwTiZ1e0hVxhZhJLHRtRw86NP0.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 3840,
+    "medida_w500": {
+     "altura_medida": 76,
+     "contraste_wcag": 18.858,
+     "croma_medio": 0.0,
+     "fracao_escura": 0.0,
+     "fracao_opaca": 0.3829,
+     "largura_medida": 500,
+     "luminancia_media": 0.9994,
+     "luminancia_relativa_media": 0.9986,
+     "pixels_opacos": 14551,
+     "saturacao_media": 0.0,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Punch-Drunk Love",
+    "vote_average": 0.0,
+    "vote_count": 0
+   },
+   "logos_disponiveis": {
+    "en": 2,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 2,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 8051
   },
   "rango": {
    "classe": "claro",
@@ -5297,6 +5420,47 @@
    "reutiliza_logo_pt": false,
    "titulo_difere_do_logo": false,
    "tmdb_id": 59239
+  },
+  "the-dark-knight": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 393,
+    "file_path": "/nO5Uix3Qr4WjOyU1BMPv0okyNWm.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 1278,
+    "medida_w500": {
+     "altura_medida": 154,
+     "contraste_wcag": 6.329,
+     "croma_medio": 0.2529,
+     "fracao_escura": 0.3807,
+     "fracao_opaca": 0.2398,
+     "largura_medida": 500,
+     "luminancia_media": 0.4371,
+     "luminancia_relativa_media": 0.3019,
+     "pixels_opacos": 18461,
+     "saturacao_media": 0.6144,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "The Dark Knight",
+    "vote_average": 6.546,
+    "vote_count": 11
+   },
+   "logos_disponiveis": {
+    "en": 8,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 8,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 155
   },
   "the-departed": {
    "classe": "claro",

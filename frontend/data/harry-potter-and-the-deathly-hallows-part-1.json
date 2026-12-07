@@ -1,0 +1,1586 @@
+{
+  "slug": "harry-potter-and-the-deathly-hallows-part-1",
+  "data_coleta": "2026-09-18T07:39:02.310232+00:00",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 2209977,
+  "reviews_url": "https://letterboxd.com/film/harry-potter-and-the-deathly-hallows-part-1/reviews/",
+  "ficha": {
+    "titulo": "Harry Potter e as Relíquias da Morte - Parte 1",
+    "sinopse_oficial": "Harry, Ron e Hermione estão determinados em sua missão de descobrir e acabar com o segredo da imortalidade e do poder de destruição de Voldemort – os Horcruxes. Fugitivos e sozinhos, os três amigos devem apenas contar uns com os outros, agora mas do que nunca... Mas as Forças das Trevas no caminho ameaçam separá-los para sempre.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Aventura",
+      "Fantasia"
+    ],
+    "duracao_min": 146,
+    "diretor": "David Yates",
+    "diretor_transliterado": false,
+    "ano": 2010,
+    "data_estreia": "2010-11-17",
+    "fonte": "tmdb",
+    "tmdb_id": 12444,
+    "tmdb_fetched_at": "2026-11-24T04:56:15+00:00",
+    "poster_path": "/67FVFOTaeBUQnimhCWpUkDawDct.jpg",
+    "poster_largura": 1067,
+    "poster_altura": 1600,
+    "backdrop_paths": [
+      "/slW0M2G9txC0aUbftCTm1nYX1K8.jpg",
+      "/AqLcLsGGTzAjm3pCCq0CZCQrp6m.jpg",
+      "/fXRXpzxUApE3OuXhIqsdavQjCVa.jpg",
+      "/39kg1yGt9qxPwMuG1a5ysfe3gfG.jpg",
+      "/vcrgU0KaNj5mKUCIQSUdiQwTE9y.jpg",
+      "/5i2QAYnbN5vOZUUolLPYHTb9spe.jpg",
+      "/p2M4xlipwlqUzglAlF2KDlTqeLV.jpg",
+      "/aB8oGw8hXndZ2YYUimn5IxSthQw.jpg",
+      "/qhKA5iCTGY1CJRYiNYHxfEZJeFU.jpg",
+      "/kXdXwK6AsUSdywN33McJ6MXLpfH.jpg"
+    ],
+    "backdrop_path": "/slW0M2G9txC0aUbftCTm1nYX1K8.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160,
+    "poster_sem_texto_path": "/iEAuvMhBXObniBiZFBa88zuT3Yn.jpg",
+    "poster_sem_texto_largura": 2000,
+    "poster_sem_texto_altura": 3000,
+    "galeria_stills": [
+      {
+        "still_path": "/slW0M2G9txC0aUbftCTm1nYX1K8.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/AqLcLsGGTzAjm3pCCq0CZCQrp6m.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/vcrgU0KaNj5mKUCIQSUdiQwTE9y.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/tHabY8eKqTo2iPIdquymOkcG1ah.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/peTldpC9Jn9kwLf9eDlEk3Onmin.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/9ZF7MMO3muo8JjaLbi6kZBwxfRc.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/xK602y6LlnqTWbk0SRwbmU4rEcA.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/6JSaEiLbBn6060Kmfs1IsuCGd6r.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/cnQSQjomBY2YQOc0Guu1tEMaMgc.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/mvUKh8lfFLVj4mVCNWS9AgvSs4b.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/4bDTrqMBgUTInMbpQFQ5nmvsUyW.jpg",
+        "still_largura": 2048,
+        "still_altura": 1152
+      },
+      {
+        "still_path": "/mMERCUki1obwPAiOASLJmnHhLEK.jpg",
+        "still_largura": 3200,
+        "still_altura": 1800
+      }
+    ],
+    "ano_fonte": "letterboxd",
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "harry-potter-and-the-deathly-hallows-part-1",
+      "titulo_letterboxd": "Harry Potter and the Deathly Hallows: Part 1",
+      "ano_letterboxd": 2010,
+      "tmdb_id_letterboxd": 12444,
+      "tmdb_id_escolhido": 12444,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "original_title",
+      "titulo_tmdb_correspondente": "Harry Potter and the Deathly Hallows: Part 1",
+      "ano_tmdb": 2010,
+      "ano_divergente": false
+    },
+    "paises": [
+      "GB",
+      "US"
+    ],
+    "logo": null,
+    "titulo_difere_do_logo": false
+  },
+  "distribuicao": {
+    "n_notas_total": 2209977,
+    "por_nivel": {
+      "0.5": 6728,
+      "1.0": 17303,
+      "1.5": 13194,
+      "2.0": 71318,
+      "2.5": 90007,
+      "3.0": 391769,
+      "3.5": 391811,
+      "4.0": 640914,
+      "4.5": 171441,
+      "5.0": 415492
+    },
+    "por_bucket": {
+      "negativas": 5,
+      "medianas": 22,
+      "positivas": 73
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "harry-potter-and-the-deathly-hallows-part-1",
+    "coletado_em": "2026-09-18T07:39:02.310232+00:00",
+    "versao_coletor": "1.9.6",
+    "ordenacao_usada": "by/added",
+    "histograma_bruto": {
+      "0.5": 6728,
+      "1.0": 17303,
+      "1.5": 13194,
+      "2.0": 71318,
+      "2.5": 90007,
+      "3.0": 391769,
+      "3.5": 391811,
+      "4.0": 640914,
+      "4.5": 171441,
+      "5.0": 415492
+    },
+    "orcamento_paginas_por_nivel": {
+      "0.5": 1,
+      "1.0": 3,
+      "1.5": 2,
+      "2.0": 10,
+      "2.5": 6,
+      "3.0": 10,
+      "3.5": 4,
+      "4.0": 6,
+      "4.5": 2,
+      "5.0": 4
+    },
+    "paginas_gastas_por_nivel": {
+      "0.5": 1,
+      "1.0": 3,
+      "1.5": 2,
+      "2.0": 18,
+      "2.5": 6,
+      "3.0": 15,
+      "3.5": 5,
+      "4.0": 9,
+      "4.5": 2,
+      "5.0": 6
+    },
+    "paradas_por_limite": [
+      "0.5",
+      "1.0",
+      "1.5",
+      "2.0",
+      "2.5",
+      "3.0",
+      "3.5",
+      "4.0",
+      "4.5",
+      "5.0"
+    ],
+    "contagem_bruta_por_nivel": {
+      "0.5": 12,
+      "1.0": 36,
+      "1.5": 24,
+      "2.0": 216,
+      "2.5": 72,
+      "3.0": 180,
+      "3.5": 60,
+      "4.0": 108,
+      "4.5": 24,
+      "5.0": 72
+    },
+    "contagem_estimada_valida_por_nivel": {
+      "0.5": 3,
+      "1.0": 9,
+      "1.5": 8,
+      "2.0": 28,
+      "2.5": 20,
+      "3.0": 30,
+      "3.5": 12,
+      "4.0": 19,
+      "4.5": 5,
+      "5.0": 14
+    },
+    "motivo_parada_por_nivel": {
+      "0.5": "orcamento_esgotado",
+      "1.0": "orcamento_esgotado",
+      "1.5": "orcamento_esgotado",
+      "2.0": "orcamento_esgotado",
+      "2.5": "orcamento_esgotado",
+      "3.0": "orcamento_esgotado",
+      "3.5": "orcamento_esgotado",
+      "4.0": "orcamento_esgotado",
+      "4.5": "orcamento_esgotado",
+      "5.0": "orcamento_esgotado"
+    },
+    "paginas_base_por_nivel": {
+      "0.5": 1,
+      "1.0": 3,
+      "1.5": 2,
+      "2.0": 10,
+      "2.5": 6,
+      "3.0": 10,
+      "3.5": 4,
+      "4.0": 6,
+      "4.5": 2,
+      "5.0": 4
+    },
+    "paginas_extensao_por_nivel": {
+      "0.5": 0,
+      "1.0": 0,
+      "1.5": 0,
+      "2.0": 8,
+      "2.5": 0,
+      "3.0": 5,
+      "3.5": 1,
+      "4.0": 3,
+      "4.5": 0,
+      "5.0": 2
+    },
+    "extensao_por_bucket": {
+      "negativas": {
+        "paginas_base": 16,
+        "paginas_extensao": 8,
+        "extras_por_nivel": {
+          "2.0": 8
+        },
+        "motivo_parada": "teto_extensao",
+        "n_validas_pos_base": 37,
+        "n_validas_pos_extensao": 48,
+        "meta": 50
+      },
+      "medianas": {
+        "paginas_base": 16,
+        "paginas_extensao": 5,
+        "extras_por_nivel": {
+          "3.0": 5
+        },
+        "motivo_parada": "meta_atingida",
+        "n_validas_pos_base": 38,
+        "n_validas_pos_extensao": 50,
+        "meta": 50
+      },
+      "positivas": {
+        "paginas_base": 16,
+        "paginas_extensao": 6,
+        "extras_por_nivel": {
+          "3.5": 1,
+          "4.0": 3,
+          "5.0": 2
+        },
+        "motivo_parada": "meta_atingida",
+        "n_validas_pos_base": 35,
+        "n_validas_pos_extensao": 50,
+        "meta": 50
+      }
+    },
+    "profundidade_sondagem": {
+      "nivel_sondado": 4.0,
+      "profundidade": 256,
+      "exata": false,
+      "requisicoes": 4,
+      "motivo": "teto_plataforma"
+    },
+    "profundidade_estimada_por_nivel": {
+      "0.5": 3,
+      "1.0": 7,
+      "1.5": 5,
+      "2.0": 28,
+      "2.5": 36,
+      "3.0": 156,
+      "3.5": 157,
+      "4.0": 256,
+      "4.5": 68,
+      "5.0": 166
+    },
+    "janela_temporal": {
+      "total": {
+        "n": 804,
+        "min": "2009-02-07",
+        "max": "2026-09-18",
+        "p5": "2026-07-29",
+        "p50": "2026-09-12",
+        "p95": "2026-09-17"
+      },
+      "por_bucket": {
+        "negativas": {
+          "n": 288,
+          "min": "2016-12-11",
+          "max": "2026-09-17",
+          "p5": "2026-04-06",
+          "p50": "2026-08-25",
+          "p95": "2026-09-14"
+        },
+        "medianas": {
+          "n": 252,
+          "min": "2010-06-17",
+          "max": "2026-09-18",
+          "p5": "2026-08-15",
+          "p50": "2026-09-13",
+          "p95": "2026-09-17"
+        },
+        "positivas": {
+          "n": 264,
+          "min": "2009-02-07",
+          "max": "2026-09-18",
+          "p5": "2026-08-30",
+          "p50": "2026-09-16",
+          "p95": "2026-09-17"
+        }
+      }
+    },
+    "dias_por_100_paginas": {
+      "n_paginas": 23,
+      "pagina_min": 1,
+      "pagina_max": 128,
+      "dias": 17,
+      "dias_por_100_paginas": 13.385826771653543,
+      "paginas_para_1_ano": 2727
+    },
+    "dias_por_100_paginas_por_nivel": {
+      "1.0": {
+        "n_paginas": 3,
+        "pagina_min": 1,
+        "pagina_max": 3,
+        "dias": 20,
+        "dias_por_100_paginas": 1000.0,
+        "paginas_para_1_ano": 36
+      },
+      "1.5": {
+        "n_paginas": 2,
+        "pagina_min": 1,
+        "pagina_max": 2,
+        "dias": 6,
+        "dias_por_100_paginas": 600.0,
+        "paginas_para_1_ano": 61
+      },
+      "2.0": {
+        "n_paginas": 18,
+        "pagina_min": 1,
+        "pagina_max": 18,
+        "dias": 45,
+        "dias_por_100_paginas": 264.70588235294116,
+        "paginas_para_1_ano": 138
+      },
+      "2.5": {
+        "n_paginas": 6,
+        "pagina_min": 1,
+        "pagina_max": 18,
+        "dias": 22,
+        "dias_por_100_paginas": 129.41176470588235,
+        "paginas_para_1_ano": 282
+      },
+      "3.0": {
+        "n_paginas": 15,
+        "pagina_min": 1,
+        "pagina_max": 78,
+        "dias": 33,
+        "dias_por_100_paginas": 42.857142857142854,
+        "paginas_para_1_ano": 852
+      },
+      "3.5": {
+        "n_paginas": 5,
+        "pagina_min": 1,
+        "pagina_max": 39,
+        "dias": 11,
+        "dias_por_100_paginas": 28.94736842105263,
+        "paginas_para_1_ano": 1261
+      },
+      "4.0": {
+        "n_paginas": 9,
+        "pagina_min": 1,
+        "pagina_max": 128,
+        "dias": 18,
+        "dias_por_100_paginas": 14.173228346456693,
+        "paginas_para_1_ano": 2575
+      },
+      "4.5": {
+        "n_paginas": 2,
+        "pagina_min": 1,
+        "pagina_max": 2,
+        "dias": 0,
+        "dias_por_100_paginas": 0.0,
+        "paginas_para_1_ano": null
+      },
+      "5.0": {
+        "n_paginas": 6,
+        "pagina_min": 1,
+        "pagina_max": 42,
+        "dias": 9,
+        "dias_por_100_paginas": 21.951219512195124,
+        "paginas_para_1_ano": 1663
+      }
+    },
+    "ano_lancamento": 2010,
+    "ano_fonte": "letterboxd",
+    "identidade_letterboxd": {
+      "slug": "harry-potter-and-the-deathly-hallows-part-1",
+      "titulo": "Harry Potter and the Deathly Hallows: Part 1",
+      "ano": 2010,
+      "tmdb_id_letterboxd": 12444,
+      "fonte": "pagina_letterboxd"
+    }
+  },
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "0.5": 3,
+        "1.0": 6,
+        "1.5": 5,
+        "2.0": 26
+      },
+      "composicao_atingida": {
+        "0.5": 3,
+        "1.0": 6,
+        "1.5": 5,
+        "2.0": 26
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 0,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 17,
+        "p5": 1,
+        "p50": 4,
+        "p95": 16,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2021-03-18",
+        "max": "2026-09-17",
+        "p5": "2025-08-19",
+        "p50": "2026-08-31",
+        "p95": "2026-09-15"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 3,
+          "n_alvo": 3,
+          "n_brutas": 12,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 9,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 9,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 6,
+          "n_alvo": 6,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 27,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 27,
+            "excedente_cota": 3,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 5,
+          "n_alvo": 5,
+          "n_brutas": 24,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 16,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 16,
+            "excedente_cota": 3,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 26,
+          "n_alvo": 26,
+          "n_brutas": 216,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 11,
+          "n_descartadas_curtas": 174,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 3,
+          "motivos_descarte": {
+            "truncada_sem_texto": 3,
+            "spoiler": 11,
+            "abaixo_min_chars": 174,
+            "excedente_cota": 2,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Ritmo lento e sensação de que nada acontece",
+          "mencoes_aproximadas": 18,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O filme é arrastado e entediante, com longos trechos em que a trama não avança, parecendo uma perda de tempo.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Divisão do livro em dois filmes como estratégia comercial",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A separação em duas partes é vista como uma jogada para lucrar mais, e a primeira parte sofre por não ter conteúdo suficiente para justificar sua duração.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Personagens e relacionamentos mal desenvolvidos",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O comportamento de certos personagens soa inconsistente, e as relações entre eles são mal exploradas, com decisões que não convencem.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "O comportamento de alguns personagens soa inconsistente, e as relações entre eles são mal exploradas, com decisões que não convencem."
+        },
+        {
+          "tema": "Atmosfera sombria e deprimente em excesso",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O tom cinzento e melancólico torna o filme pesado e pouco envolvente, fazendo falta a leveza e o humor das primeiras produções.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Desconexão com os livros e exposição excessiva",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A adaptação se afasta da obra original e falha em explicar elementos importantes, resultando em cenas que parecem apenas despejar informações.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Indignação com a autora e posicionamentos políticos",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A postura pública da autora é criticada, e espectadores manifestam não querer apoiar a obra por causa disso.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A postura pública da autora é criticada, e alguns espectadores manifestam não querer apoiar a obra por causa disso."
+        }
+      ],
+      "observacao_geral": "As reviews negativas destacam principalmente o ritmo arrastado e a sensação de que a história não progride, além de criticarem a divisão do livro em dois filmes como uma decisão comercial. Este grupo também aponta desenvolvimento fraco de personagens, atmosfera excessivamente sombria e afastamento do material original.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "quantidade_fallback": "aceito",
+      "share_real": 5
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "2.5": 7,
+        "3.0": 33
+      },
+      "composicao_atingida": {
+        "2.5": 10,
+        "3.0": 30
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 3,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 78,
+        "p5": 1,
+        "p50": 9,
+        "p95": 78,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2026-08-15",
+        "max": "2026-09-18",
+        "p5": "2026-08-15",
+        "p50": "2026-09-13",
+        "p95": "2026-09-16"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 10,
+          "n_alvo": 7,
+          "n_brutas": 72,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 3,
+          "n_descartadas_curtas": 49,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 3,
+            "abaixo_min_chars": 49,
+            "excedente_cota": 10,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 30,
+          "n_alvo": 33,
+          "n_brutas": 180,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 9,
+          "n_descartadas_curtas": 140,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 1,
+          "motivos_descarte": {
+            "truncada_sem_texto": 1,
+            "spoiler": 9,
+            "abaixo_min_chars": 140,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Ritmo lento e arrastado",
+          "mencoes_aproximadas": 15,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O filme é criticado por ser parado, com longos trechos em que nada acontece e a trama demora a avançar, dando a sensação de que a narrativa poderia ser mais ágil.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Cenas específicas e momentos marcantes",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Certos momentos são citados, como a animação do conto dos três irmãos e a sequência de dança, que geram reações contraditórias entre os espectadores.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Sensação de filme preparatório",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Espectadores percebem esta parte como uma introdução para o capítulo final, sentindo que a história funciona mais como preparação do que como um filme completo.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitos espectadores percebem esta parte como uma introdução para o capítulo final, sentindo que a história funciona mais como preparação do que como um filme completo."
+        },
+        {
+          "tema": "Tom sombrio e atmosfera pesada",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O clima escuro e melancólico é destacado, com espectadores lamentando que a fotografia seja escura demais, enquanto outros elogiam a atmosfera opressiva e pós-apocalíptica.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "O clima escuro e melancólico é destacado, com alguns lamentando que a fotografia seja escura demais, enquanto outros elogiam a atmosfera opressiva e pós-apocalíptica."
+        },
+        {
+          "tema": "Atuações e química do trio",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As atuações dividem opiniões: espectadores elogiam a intensidade emocional do trio principal, enquanto outros criticam a performance de Daniel Radcliffe e a falta de química em cena.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "As atuações dividem opiniões: alguns elogiam a intensidade emocional do trio principal, enquanto outros criticam a performance de Daniel Radcliffe e a falta de química em cena."
+        },
+        {
+          "tema": "Fidelidade ao livro e cortes",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A adaptação é comparada ao livro, com reclamações sobre omissões de passagens consideradas essenciais e a falta de clareza para quem não leu a obra.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews medianas apontam para uma percepção de filme lento e preparatório, com atmosfera sombria que agrada a alguns e incomoda outros; a fidelidade ao livro e as atuações também são pontos de debate.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "quantidade_fallback": "aceito",
+      "share_real": 22
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "3.5": 10,
+        "4.0": 16,
+        "4.5": 4,
+        "5.0": 10
+      },
+      "composicao_atingida": {
+        "3.5": 10,
+        "4.0": 16,
+        "4.5": 4,
+        "5.0": 10
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 0,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 42,
+        "p5": 1,
+        "p50": 3,
+        "p95": 39,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2019-06-19",
+        "max": "2026-09-18",
+        "p5": "2026-09-05",
+        "p50": "2026-09-16",
+        "p95": "2026-09-17"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 10,
+          "n_alvo": 10,
+          "n_brutas": 60,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 9,
+          "n_descartadas_curtas": 39,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 9,
+            "abaixo_min_chars": 39,
+            "excedente_cota": 2,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 16,
+          "n_alvo": 16,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 9,
+          "n_descartadas_curtas": 80,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 9,
+            "abaixo_min_chars": 80,
+            "excedente_cota": 3,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 4,
+          "n_alvo": 4,
+          "n_brutas": 24,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 17,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 17,
+            "excedente_cota": 1,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 10,
+          "n_alvo": 10,
+          "n_brutas": 72,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 6,
+          "n_descartadas_curtas": 52,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 6,
+            "abaixo_min_chars": 52,
+            "excedente_cota": 4,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Cenas e sequências marcantes",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews elogiam sequências específicas, como a animação do conto dos três irmãos, a cena da dança e a fuga inicial, considerando-as visualmente impressionantes e emocionantes.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Diversas reviews elogiam sequências específicas, como a animação do conto dos três irmãos, a cena da dança e a fuga inicial, considerando-as visualmente impressionantes e emocionantes."
+        },
+        {
+          "tema": "Atuações e personagens",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O grupo destaca o amadurecimento do trio principal e a atuação de atores coadjuvantes, como a intérprete de Bellatrix, além de momentos individuais que dão profundidade aos personagens.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Tom sombrio e atmosfera",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As reviews positivas mencionam a atmosfera sombria e opressiva do filme, com uma sensação constante de perigo e perda, que é vista como um ponto forte.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "As reviews positivas frequentemente mencionam a atmosfera sombria e opressiva do filme, com uma sensação constante de perigo e perda, que é vista como um ponto forte."
+        },
+        {
+          "tema": "Ritmo lento e contemplativo",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Embora espectadores considerem o ritmo mais lento, este grupo o valoriza por permitir o desenvolvimento dos personagens e momentos de respiro, contrastando com a ação intensa.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Embora alguns considerem o ritmo mais lento, este grupo o valoriza por permitir o desenvolvimento dos personagens e momentos de respiro, contrastando com a ação intensa."
+        },
+        {
+          "tema": "Conexão com os livros e adaptação",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews comparam o filme aos livros, elogiando a adaptação por capturar a essência da história e por dedicar tempo a detalhes importantes, mesmo que certas subtramas tenham sido omitidas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias reviews comparam o filme aos livros, elogiando a adaptação por capturar a essência da história e por dedicar tempo a detalhes importantes, mesmo que algumas subtramas tenham sido omitidas."
+        },
+        {
+          "tema": "Carga emocional e momentos de perda",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O impacto emocional é ressaltado, especialmente em relação a cenas de despedida e perda, que são descritas como dolorosas e memoráveis, levando às lágrimas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews positivas destacam a atmosfera sombria, as atuações maduras e momentos visualmente marcantes, valorizando o ritmo contemplativo como uma escolha eficaz para o desenvolvimento dos personagens.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 73
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 40,
+      "limiar_pp": 22.83
+    },
+    "margem_lift_pp": 22.83,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 23,
+            "de_n": 40,
+            "freq_pct": 57.5,
+            "lift_pp": 25.0,
+            "acima_da_margem": true,
+            "tema": "Ritmo lento e sensação de que nada acontece",
+            "exemplo_parafraseado": "O filme é arrastado e entediante, com longos trechos em que a trama não avança, parecendo uma perda de tempo.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 13,
+            "de_n": 40,
+            "freq_pct": 32.5,
+            "lift_pp": -25.0,
+            "acima_da_margem": false,
+            "tema": "Ritmo lento e arrastado",
+            "exemplo_parafraseado": "O filme é criticado por ser parado, com longos trechos em que nada acontece e a trama demora a avançar, dando a sensação de que a narrativa poderia ser mais ágil.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 9,
+            "de_n": 40,
+            "freq_pct": 22.5,
+            "lift_pp": -35.0,
+            "acima_da_margem": false,
+            "tema": "Ritmo lento e contemplativo",
+            "exemplo_parafraseado": "Embora espectadores considerem o ritmo mais lento, este grupo o valoriza por permitir o desenvolvimento dos personagens e momentos de respiro, contrastando com a ação intensa.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "contraste",
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 1,
+            "de_n": 40,
+            "freq_pct": 2.5,
+            "lift_pp": -17.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 8,
+            "de_n": 40,
+            "freq_pct": 20.0,
+            "lift_pp": 5.0,
+            "acima_da_margem": false,
+            "tema": "Atuações e química do trio",
+            "exemplo_parafraseado": "As atuações dividem opiniões: espectadores elogiam a intensidade emocional do trio principal, enquanto outros criticam a performance de Daniel Radcliffe e a falta de química em cena.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 6,
+            "de_n": 40,
+            "freq_pct": 15.0,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": "Atuações e personagens",
+            "exemplo_parafraseado": "O grupo destaca o amadurecimento do trio principal e a atuação de atores coadjuvantes, como a intérprete de Bellatrix, além de momentos individuais que dão profundidade aos personagens.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 10,
+            "de_n": 40,
+            "freq_pct": 25.0,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 8,
+            "de_n": 40,
+            "freq_pct": 20.0,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 10,
+            "de_n": 40,
+            "freq_pct": 25.0,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": "Cenas e sequências marcantes",
+            "exemplo_parafraseado": "Reviews elogiam sequências específicas, como a animação do conto dos três irmãos, a cena da dança e a fuga inicial, considerando-as visualmente impressionantes e emocionantes.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 31,
+            "de_n": 40,
+            "freq_pct": 77.5,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": "Personagens e relacionamentos mal desenvolvidos",
+            "exemplo_parafraseado": "O comportamento de certos personagens soa inconsistente, e as relações entre eles são mal exploradas, com decisões que não convencem.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 35,
+            "de_n": 40,
+            "freq_pct": 87.5,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": "Cenas específicas e momentos marcantes",
+            "exemplo_parafraseado": "Certos momentos são citados, como a animação do conto dos três irmãos e a sequência de dança, que geram reações contraditórias entre os espectadores.",
+            "temas_no_mesmo_eixo": [
+              "Sensação de filme preparatório"
+            ]
+          },
+          "positivas": {
+            "mencoes": 34,
+            "de_n": 40,
+            "freq_pct": 85.0,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 2,
+            "de_n": 40,
+            "freq_pct": 5.0,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 3,
+            "de_n": 40,
+            "freq_pct": 7.5,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 6,
+            "de_n": 40,
+            "freq_pct": 15.0,
+            "lift_pp": 7.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 7,
+            "de_n": 40,
+            "freq_pct": 17.5,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": "Atmosfera sombria e deprimente em excesso",
+            "exemplo_parafraseado": "O tom cinzento e melancólico torna o filme pesado e pouco envolvente, fazendo falta a leveza e o humor das primeiras produções.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 12,
+            "de_n": 40,
+            "freq_pct": 30.0,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": "Tom sombrio e atmosfera pesada",
+            "exemplo_parafraseado": "O clima escuro e melancólico é destacado, com espectadores lamentando que a fotografia seja escura demais, enquanto outros elogiam a atmosfera opressiva e pós-apocalíptica.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 12,
+            "de_n": 40,
+            "freq_pct": 30.0,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": "Tom sombrio e atmosfera",
+            "exemplo_parafraseado": "As reviews positivas mencionam a atmosfera sombria e opressiva do filme, com uma sensação constante de perigo e perda, que é vista como um ponto forte.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 15,
+            "de_n": 40,
+            "freq_pct": 37.5,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 15,
+            "de_n": 40,
+            "freq_pct": 37.5,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 15,
+            "de_n": 40,
+            "freq_pct": 37.5,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": "Carga emocional e momentos de perda",
+            "exemplo_parafraseado": "O impacto emocional é ressaltado, especialmente em relação a cenas de despedida e perda, que são descritas como dolorosas e memoráveis, levando às lágrimas.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 24,
+            "de_n": 40,
+            "freq_pct": 60.0,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": "Desconexão com os livros e exposição excessiva",
+            "exemplo_parafraseado": "A adaptação se afasta da obra original e falha em explicar elementos importantes, resultando em cenas que parecem apenas despejar informações.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 29,
+            "de_n": 40,
+            "freq_pct": 72.5,
+            "lift_pp": 12.5,
+            "acima_da_margem": false,
+            "tema": "Fidelidade ao livro e cortes",
+            "exemplo_parafraseado": "A adaptação é comparada ao livro, com reclamações sobre omissões de passagens consideradas essenciais e a falta de clareza para quem não leu a obra.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 20,
+            "de_n": 40,
+            "freq_pct": 50.0,
+            "lift_pp": -22.5,
+            "acima_da_margem": false,
+            "tema": "Conexão com os livros e adaptação",
+            "exemplo_parafraseado": "Reviews comparam o filme aos livros, elogiando a adaptação por capturar a essência da história e por dedicar tempo a detalhes importantes, mesmo que certas subtramas tenham sido omitidas.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 2,
+            "de_n": 40,
+            "freq_pct": 5.0,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 5,
+            "de_n": 40,
+            "freq_pct": 12.5,
+            "lift_pp": 5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 3,
+            "de_n": 40,
+            "freq_pct": 7.5,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 9,
+            "de_n": 40,
+            "freq_pct": 22.5,
+            "lift_pp": 7.5,
+            "acima_da_margem": false,
+            "tema": "Divisão do livro em dois filmes como estratégia comercial",
+            "exemplo_parafraseado": "A separação em duas partes é vista como uma jogada para lucrar mais, e a primeira parte sofre por não ter conteúdo suficiente para justificar sua duração.",
+            "temas_no_mesmo_eixo": [
+              "Indignação com a autora e posicionamentos políticos"
+            ]
+          },
+          "medianas": {
+            "mencoes": 1,
+            "de_n": 40,
+            "freq_pct": 2.5,
+            "lift_pp": -20.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 6,
+            "de_n": 40,
+            "freq_pct": 15.0,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      }
+    ],
+    "contraste": "tematico",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "resultado/votacao-3/consenso_verificado.jsonl",
+      "classificacao": "existente"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "se deixa levar por sequências visualmente impressionantes e emocionantes",
+        "tema_origem": "POS-A",
+        "bucket_origem": "positivas",
+        "tema_texto": "Cenas e sequências marcantes",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "valoriza o amadurecimento do trio principal e atuações coadjuvantes marcantes",
+        "tema_origem": "POS-B",
+        "bucket_origem": "positivas",
+        "tema_texto": "Atuações e personagens",
+        "rotulo_forca": "alguns"
+      },
+      {
+        "texto": "tolera um ritmo mais lento em troca de desenvolvimento dos personagens e respiros",
+        "tema_origem": "POS-D",
+        "bucket_origem": "positivas",
+        "tema_texto": "Ritmo lento e contemplativo",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "vê a divisão em duas partes como jogada comercial sem conteúdo suficiente",
+        "tema_origem": "NEG-B",
+        "bucket_origem": "negativas",
+        "tema_texto": "Divisão do livro em dois filmes como estratégia comercial",
+        "rotulo_forca": "alguns"
+      },
+      {
+        "texto": "incomoda-se com comportamentos inconsistentes e relações mal exploradas entre personagens",
+        "tema_origem": "NEG-C",
+        "bucket_origem": "negativas",
+        "tema_texto": "Personagens e relacionamentos mal desenvolvidos",
+        "rotulo_forca": "alguns"
+      },
+      {
+        "texto": "lamenta a ausência do humor descontraído das produções anteriores",
+        "tema_origem": "NEG-D",
+        "bucket_origem": "negativas",
+        "tema_texto": "Atmosfera sombria e deprimente em excesso",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 73,
+        "peso_texto": "~73% das notas",
+        "nota_de_amostra": null
+      },
+      "talvez_evite": {
+        "peso_pct": 5,
+        "peso_texto": "~5% das notas",
+        "nota_de_amostra": null
+      }
+    },
+    "peso_meio": {
+      "pct": 22,
+      "texto": "~22% das notas ficaram no meio-termo"
+    },
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C",
+        "POS-D"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C",
+        "NEG-D"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [
+        "POS-C"
+      ],
+      "talvez_evite": [
+        "NEG-A"
+      ]
+    },
+    "descartadas": [
+      {
+        "texto": "aprecia uma atmosfera sombria e opressiva com sensação constante de perigo",
+        "tema_origem": "POS-C",
+        "lado": "vale_a_pena",
+        "flags": [
+          "exemplo_verbatim"
+        ]
+      },
+      {
+        "texto": "se impacienta com trechos arrastados em que a trama não avança",
+        "tema_origem": "NEG-A",
+        "lado": "talvez_evite",
+        "flags": [
+          "sem_discriminacao"
+        ]
+      }
+    ],
+    "sem_condicao_publicavel": [],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": {
+      "n_reprovadas": 3,
+      "n_aplicadas": 1,
+      "n_saltadas_pelo_modelo": 0,
+      "n_descartadas": 2,
+      "n_recusadas_pelo_modelo": 0
+    },
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 4,
+    "indice_escolhido": 1,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 8,
+        "n_flags": 9,
+        "flags": [
+          "comprimento",
+          "exemplo_verbatim",
+          "sem_discriminacao"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 8,
+        "n_flags": 4,
+        "flags": [
+          "comprimento",
+          "exemplo_verbatim",
+          "sem_discriminacao"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 8,
+        "n_flags": 7,
+        "flags": [
+          "comprimento",
+          "exemplo_verbatim",
+          "sem_discriminacao"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 16883,
+      "completion_tokens": 1129,
+      "cache_hit_tokens": 11654,
+      "cache_miss_tokens": 5229
+    },
+    "latencia_s": 7.33,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

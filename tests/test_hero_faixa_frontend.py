@@ -478,12 +478,15 @@ def test_o_primeiro_quadro_da_faixa_e_o_backdrop_publicado_ou_gemeo_dele():
     # 10, 2, 8 e 0, todos <= LIMIAR_PHASH); só a lista nomeada cresceu.
     # [2026-12-02, C22 pelo gate revisado, aval do dono] rango e snatch são o 32º e o 33º caso, do mesmo padrão
     # (pHash backdrop x primeiro quadro: 0 e 8, <= LIMIAR_PHASH); só a lista nomeada cresceu.
+    # [2026-12-06, regeração dos 8 N do C22, aval do dono] project-x-2012, punch-drunk-love e the-dark-knight são o
+    # 34º ao 36º caso, do mesmo padrão (pHash backdrop x primeiro quadro: 0, 10 e 14, <= LIMIAR_PHASH);
+    # harry-potter-and-the-deathly-hallows-part-1 abre no próprio backdrop. Só a lista nomeada cresceu.
     assert divergentes == [
         "12-angry-men", "2001-a-space-odyssey", "a-fistful-of-dollars", "aladdin-2019", "alien", "anatomy-of-a-fall",
         "cats-2019", "chinatown", "cinema-paradiso", "django-unchained", "dune-2021",
         "dune-part-two", "everything-everywhere-all-at-once", "for-a-few-dollars-more",
         "friday-the-13th-2009", "goodfellas", "green-book", "guillermo-del-toros-pinocchio",
-        "life-is-beautiful", "men-in-black", "modern-times", "rango", "seven-samurai", "snatch", "spirited-away",
-        "the-godfather-part-ii", "the-lord-of-the-rings-the-fellowship-of-the-ring", "the-prestige",
+        "life-is-beautiful", "men-in-black", "modern-times", "project-x-2012", "punch-drunk-love", "rango",
+        "seven-samurai", "snatch", "spirited-away", "the-dark-knight", "the-godfather-part-ii", "the-lord-of-the-rings-the-fellowship-of-the-ring", "the-prestige",
         "the-seventh-seal", "the-shining", "the-substance", "titanic-1997", "wall-e",
     ], f"mudou o conjunto de filmes cujo hero colapsou num gêmeo: {divergentes}"
