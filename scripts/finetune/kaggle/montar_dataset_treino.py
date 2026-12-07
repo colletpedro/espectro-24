@@ -29,6 +29,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import reserva_avaliacao as RA  # noqa: E402  (guarda: reservado nunca entra em treino)
 import _guarda  # noqa: E402,F401
 import comum as K  # noqa: E402
 import conjunto_limpo as CL  # noqa: E402
@@ -40,6 +41,7 @@ SLUG_DATASET = "espectro24-finetune-treino-qwen3-dados"
 
 def exemplos(split: dict, limpo: dict, tok) -> list[dict]:
     proibidos = set(split["teste"]) | set(K.EXCLUIR_FILMES)
+    RA.recusar_reservados(list(split["treino"]) + list(split["validacao"]), "montar_dataset_treino")
     fora = []
     for conjunto in ("treino", "validacao"):
         for slug, bucket in limpo["fica"][conjunto]:

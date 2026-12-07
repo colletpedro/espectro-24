@@ -1,0 +1,303 @@
+{
+  "versao": 1,
+  "criado_em": "2026-12-07",
+  "semente": 20261207,
+  "regra": "filme reservado nunca entra em treino, calibração ou ajuste, em nenhum estágio; todo script de montagem de dataset recusa reservado (recusar_reservados). Publicar reservado pela API é permitido: ele só não pode entrar em treino.",
+  "poder": {
+    "fonte": "finetune/poder.md (MEDIDO na rodada 1, ESTIMADO no cálculo)",
+    "icc_referencia": 0.023,
+    "base_sem_apoio": 0.022,
+    "bullets_por_filme": 18,
+    "alfa": 0.05,
+    "poder": 0.8,
+    "menor_aumento_detectavel_pp": {
+      "20_filmes": 5.3,
+      "25_filmes": 4.6,
+      "30_filmes": 4.0
+    },
+    "tamanho_escolhido": 23
+  },
+  "vistos_por_modelo_local": {
+    "n": 153,
+    "etapas_usadas_como_criterio": [
+      "rodada1-treino",
+      "rodada1-validacao",
+      "rodada1-teste",
+      "c22-incluido",
+      "c22-excluido",
+      "guarda-dev"
+    ]
+  },
+  "pool_publicados_nunca_vistos": {
+    "n": 51,
+    "slugs": [
+      "a-dogs-will",
+      "alien",
+      "american-history-x",
+      "back-to-the-future",
+      "boogie-nights",
+      "casablanca",
+      "cinema-paradiso",
+      "elite-squad",
+      "eternal-sunshine-of-the-spotless-mind",
+      "finding-nemo",
+      "harakiri",
+      "hotel-rwanda",
+      "its-a-wonderful-life",
+      "jurassic-park",
+      "leon-the-professional",
+      "life-is-beautiful",
+      "modern-times",
+      "no-country-for-old-men",
+      "once-upon-a-time-in-the-west",
+      "one-flew-over-the-cuckoos-nest",
+      "platoon",
+      "psycho",
+      "pulp-fiction",
+      "ratatouille",
+      "rear-window",
+      "schindlers-list",
+      "seven-samurai",
+      "shrek",
+      "spirited-away",
+      "star-wars",
+      "terminator-2-judgment-day",
+      "the-departed",
+      "the-godfather-part-ii",
+      "the-green-mile",
+      "the-incredibles",
+      "the-intouchables",
+      "the-lion-king",
+      "the-lord-of-the-rings-the-fellowship-of-the-ring",
+      "the-lord-of-the-rings-the-return-of-the-king",
+      "the-lord-of-the-rings-the-two-towers",
+      "the-matrix",
+      "the-pianist",
+      "the-seventh-seal",
+      "the-shawshank-redemption",
+      "the-shining",
+      "the-silence-of-the-lambs",
+      "the-social-network",
+      "the-usual-suspects",
+      "titanic-1997",
+      "toy-story",
+      "wall-e"
+    ]
+  },
+  "pool_nao_publicados_com_corpus_nunca_vistos": {
+    "n": 3,
+    "slugs": [
+      "forrest-gump",
+      "grave-of-the-fireflies",
+      "la-la-land"
+    ]
+  },
+  "reservados_publicados_api": [
+    {
+      "slug": "alien",
+      "perfil_grupo": "etapa2",
+      "tercil_corpus": 2,
+      "n_reviews": 612
+    },
+    {
+      "slug": "american-history-x",
+      "perfil_grupo": "etapa2",
+      "tercil_corpus": 2,
+      "n_reviews": 576
+    },
+    {
+      "slug": "boogie-nights",
+      "perfil_grupo": "etapa2",
+      "tercil_corpus": 1,
+      "n_reviews": 360
+    },
+    {
+      "slug": "elite-squad",
+      "perfil_grupo": "etapa2",
+      "tercil_corpus": 1,
+      "n_reviews": 503
+    },
+    {
+      "slug": "eternal-sunshine-of-the-spotless-mind",
+      "perfil_grupo": "etapa2",
+      "tercil_corpus": 1,
+      "n_reviews": 504
+    },
+    {
+      "slug": "harakiri",
+      "perfil_grupo": "etapa2",
+      "tercil_corpus": 2,
+      "n_reviews": 516
+    },
+    {
+      "slug": "its-a-wonderful-life",
+      "perfil_grupo": "etapa2",
+      "tercil_corpus": 3,
+      "n_reviews": 612
+    },
+    {
+      "slug": "pulp-fiction",
+      "perfil_grupo": "etapa2",
+      "tercil_corpus": 3,
+      "n_reviews": 755
+    },
+    {
+      "slug": "rear-window",
+      "perfil_grupo": "etapa2",
+      "tercil_corpus": 3,
+      "n_reviews": 624
+    },
+    {
+      "slug": "schindlers-list",
+      "perfil_grupo": "etapa2",
+      "tercil_corpus": 2,
+      "n_reviews": 563
+    },
+    {
+      "slug": "seven-samurai",
+      "perfil_grupo": "etapa2",
+      "tercil_corpus": 2,
+      "n_reviews": 516
+    },
+    {
+      "slug": "shrek",
+      "perfil_grupo": "etapa2",
+      "tercil_corpus": 1,
+      "n_reviews": 504
+    },
+    {
+      "slug": "spirited-away",
+      "perfil_grupo": "etapa2",
+      "tercil_corpus": 1,
+      "n_reviews": 504
+    },
+    {
+      "slug": "the-green-mile",
+      "perfil_grupo": "etapa2",
+      "tercil_corpus": 3,
+      "n_reviews": 732
+    },
+    {
+      "slug": "the-lion-king",
+      "perfil_grupo": "etapa2",
+      "tercil_corpus": 3,
+      "n_reviews": 864
+    },
+    {
+      "slug": "the-lord-of-the-rings-the-fellowship-of-the-ring",
+      "perfil_grupo": "etapa2",
+      "tercil_corpus": 1,
+      "n_reviews": 504
+    },
+    {
+      "slug": "the-shining",
+      "perfil_grupo": "etapa2",
+      "tercil_corpus": 2,
+      "n_reviews": 504
+    },
+    {
+      "slug": "the-silence-of-the-lambs",
+      "perfil_grupo": "etapa2",
+      "tercil_corpus": 3,
+      "n_reviews": 727
+    },
+    {
+      "slug": "titanic-1997",
+      "perfil_grupo": "etapa2",
+      "tercil_corpus": 2,
+      "n_reviews": 504
+    },
+    {
+      "slug": "wall-e",
+      "perfil_grupo": "etapa2",
+      "tercil_corpus": 3,
+      "n_reviews": 864
+    }
+  ],
+  "reservados_a_gerar": [
+    {
+      "slug": "forrest-gump",
+      "perfil_grupo": "sem_perfil",
+      "tercil_corpus": 2,
+      "n_reviews": 504
+    },
+    {
+      "slug": "grave-of-the-fireflies",
+      "perfil_grupo": "sem_perfil",
+      "tercil_corpus": 1,
+      "n_reviews": 491
+    },
+    {
+      "slug": "la-la-land",
+      "perfil_grupo": "sem_perfil",
+      "tercil_corpus": 3,
+      "n_reviews": 504
+    }
+  ],
+  "reservados": [
+    "alien",
+    "american-history-x",
+    "boogie-nights",
+    "elite-squad",
+    "eternal-sunshine-of-the-spotless-mind",
+    "forrest-gump",
+    "grave-of-the-fireflies",
+    "harakiri",
+    "its-a-wonderful-life",
+    "la-la-land",
+    "pulp-fiction",
+    "rear-window",
+    "schindlers-list",
+    "seven-samurai",
+    "shrek",
+    "spirited-away",
+    "the-green-mile",
+    "the-lion-king",
+    "the-lord-of-the-rings-the-fellowship-of-the-ring",
+    "the-shining",
+    "the-silence-of-the-lambs",
+    "titanic-1997",
+    "wall-e"
+  ],
+  "dev": [
+    "modern-times",
+    "the-matrix",
+    "the-usual-suspects",
+    "the-lord-of-the-rings-the-return-of-the-king",
+    "once-upon-a-time-in-the-west",
+    "platoon",
+    "terminator-2-judgment-day",
+    "the-lord-of-the-rings-the-two-towers",
+    "life-is-beautiful",
+    "the-incredibles"
+  ],
+  "livres_nao_reservados": [
+    "a-dogs-will",
+    "back-to-the-future",
+    "casablanca",
+    "cinema-paradiso",
+    "finding-nemo",
+    "hotel-rwanda",
+    "jurassic-park",
+    "leon-the-professional",
+    "no-country-for-old-men",
+    "one-flew-over-the-cuckoos-nest",
+    "psycho",
+    "ratatouille",
+    "star-wars",
+    "the-departed",
+    "the-godfather-part-ii",
+    "the-intouchables",
+    "the-pianist",
+    "the-seventh-seal",
+    "the-shawshank-redemption",
+    "the-social-network",
+    "toy-story"
+  ],
+  "excluidos_da_reserva": {
+    "obsession-2025": "família obsession (ABERTO C13; excluído de todos os conjuntos)",
+    "obsession-2026": "família obsession (ABERTO C13)",
+    "primetime-2026": "resultado não versionado no checkout principal"
+  },
+  "perfil_fonte": "resultado/votacao-3/consenso_verificado.jsonl (primeiro perfil por slug)"
+}

@@ -34,6 +34,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import reserva_avaliacao as RA  # noqa: E402  (guarda: reservado nunca entra em treino)
 import _guarda  # noqa: E402,F401
 import comum as K  # noqa: E402
 import conjunto_limpo as CL  # noqa: E402
@@ -62,6 +63,7 @@ def main() -> None:
                          "rode conjunto_limpo.py")
     treino = limpo["fica"]["treino"]
     proibidos = set(split["teste"]) | set(split["validacao"]) | set(K.EXCLUIR_FILMES)
+    RA.recusar_reservados(list(split["treino"]) + list(split["validacao"]), "montar_dataset_smoke_qwen3")
     assert all(s in split["treino"] and s not in proibidos for s, _ in treino)
 
     tok = K.carregar_tokenizer(TOKENIZER, a.tokenizers)

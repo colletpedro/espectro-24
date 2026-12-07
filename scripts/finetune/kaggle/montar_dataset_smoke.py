@@ -24,6 +24,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import reserva_avaliacao as RA  # noqa: E402  (guarda: reservado nunca entra em treino)
 import _guarda  # noqa: E402,F401
 import comum as K  # noqa: E402
 
@@ -43,6 +44,7 @@ def main() -> None:
     split, inv = K.ler_json(a.split), K.ler_json(a.inventario)
     treino = set(split["treino"])
     proibidos = set(split["teste"]) | set(split["validacao"]) | set(K.EXCLUIR_FILMES)
+    RA.recusar_reservados(list(split["treino"]) + list(split["validacao"]), "montar_dataset_smoke")
     excl = {(x["slug"], x["bucket"]) for x in split.get("buckets_excluidos", [])}
     cand = [x for x in inv["exemplos_sintese"]
             if x["slug"] in treino and not x["excluido"] and (x["slug"], x["bucket"]) not in excl]
