@@ -20,7 +20,6 @@
   "Pessoas relatam que as piadas soam ultrapassadas e que o humor forçado ou regional nem sempre funciona, fazendo com que certos momentos pareçam mais irritantes do que engraçados.": "People report that the jokes feel outdated and that the forced or regional humor doesn't always work, making certain moments seem more irritating than funny.",
   "Montagem acelerada e ritmo irregular": "Fast-paced editing and uneven pacing",
   "A edição picotada e o ritmo acelerado são apontados como confusos, com cortes que às vezes cansam e prejudicam a fluidez da narrativa.": "The choppy editing and fast pacing are described as confusing, with cuts that are sometimes tiring and hurt the flow of the narrative.",
-  "Expectativa frustrada e superestimação": "Frustrated expectations and overrating",
   "Espectadores dizem que o filme é superestimado e que a experiência não correspondeu à fama de clássico absoluto da comédia nacional.": "Viewers say the film is overrated and that the experience did not live up to its fame as an absolute classic of Brazilian comedy.",
   "Tom teatral e adaptação da peça": "Theatrical tone and adaptation of the play",
   "A encenação lembra uma peça de teatro filmada, o que para pessoas funciona bem e para outras soa artificial ou excessivamente teatral.": "The staging is reminiscent of a filmed stage play, which works well for some people and comes across as artificial or overly theatrical to others.",
@@ -43,5 +42,7 @@
   "se irrita com cortes abruptos e cenas picotadas que prejudicam o ritmo da narrativa": "are irritated by abrupt cuts and choppy scenes that hurt the narrative's pacing",
   "evita atores que gritam e gesticulam em excesso, com estilo teatral de novela": "avoid actors who shout and gesture excessively, in a theatrical soap-opera style"
  },
- "_orfaos": {}
+ "_orfaos": {
+  "Expectativa frustrada e superestimação": "Frustrated expectations and overrating"
+ }
 }

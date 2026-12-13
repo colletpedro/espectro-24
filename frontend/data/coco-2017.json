@@ -1,0 +1,1370 @@
+{
+  "slug": "coco-2017",
+  "data_coleta": "2026-12-06T18:20:00-03:00",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 3478325,
+  "reviews_url": "https://letterboxd.com/film/coco-2017/reviews/",
+  "ficha": {
+    "titulo": "Viva: A Vida é Uma Festa",
+    "sinopse_oficial": "Apesar da desconcertante proibição da música imposta pela sua família há várias gerações, Miguel sonha em tornar-se um músico de sucesso como o seu ídolo, Ernesto de la Cruz. Desesperado para provar o seu talento, Miguel encontra-se na deslumbrante e colorida Terra dos Mortos, seguindo uma misteriosa cadeia de acontecimentos. Pelo caminho, conhece o encantador Hector e, juntos, partem numa extraordinária viagem para desvendar a verdadeira história por detrás da história da família de Miguel.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Família",
+      "Animação",
+      "Música",
+      "Aventura"
+    ],
+    "duracao_min": 109,
+    "diretor": "Lee Unkrich",
+    "diretor_transliterado": false,
+    "ano": 2017,
+    "data_estreia": "2017-10-27",
+    "fonte": "tmdb",
+    "tmdb_id": 354912,
+    "tmdb_fetched_at": "2026-12-07T05:07:03+00:00",
+    "poster_path": "/6oNm06TPz2vGiPc2I52oXW3JwPS.jpg",
+    "poster_largura": 1012,
+    "poster_altura": 1500,
+    "backdrop_paths": [
+      "/g7CHF8gTLGooTbP4GznIGwaqAGL.jpg",
+      "/bnkf3C2ZMF6i7MLOemWqEHDMqfh.jpg",
+      "/lxfCCC41yC4KEHBYtB7E0YsWA9c.jpg",
+      "/gKZAQ3b9yApxFunUBlS5Mp74QG4.jpg",
+      "/askg3SMvhqEl4OL52YuvdtY40Yb.jpg",
+      "/gqk6fLXiJnuHRF3IC2sNAfnRJo6.jpg",
+      "/pDUsu66LTidULuDQWlj3yOquNtL.jpg",
+      "/wSJHuSD7ojzoXifWjOAjxV7UpEL.jpg",
+      "/u018zss2PloCHqXgrvKMsDDuVDd.jpg",
+      "/rYr391KuafR6Yql4hhpk5EPZFu7.jpg"
+    ],
+    "backdrop_path": "/g7CHF8gTLGooTbP4GznIGwaqAGL.jpg",
+    "backdrop_largura": 1920,
+    "backdrop_altura": 1080,
+    "poster_sem_texto_path": "/cy8tZeYawiwKLdJE69Tk5kswzY2.jpg",
+    "poster_sem_texto_largura": 2000,
+    "poster_sem_texto_altura": 3000,
+    "galeria_stills": [
+      {
+        "still_path": "/e3BJlTasjKsqYuWhrT3ib21z0JY.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/bnkf3C2ZMF6i7MLOemWqEHDMqfh.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/6lSWFAjHBeGQFfgI1vkl5T3wvWQ.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/gqk6fLXiJnuHRF3IC2sNAfnRJo6.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/hEn1BZCetp0f2HJBvYGFDLWM8pC.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/u018zss2PloCHqXgrvKMsDDuVDd.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/lAbAlXWAoOQ9gOZ21P2TTwLhtS8.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/1N9PS4WtxHohTEwe2zyubJXbviQ.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/6o2I1gWTMLo3onEv2FlsRTAE1Ex.jpg",
+        "still_largura": 3038,
+        "still_altura": 1710
+      },
+      {
+        "still_path": "/BOkfNv65ttgOBCJxOPPB7tozrL.jpg",
+        "still_largura": 1419,
+        "still_altura": 798
+      },
+      {
+        "still_path": "/kwttsq9j7j3t0mngjgMVKq8Otuf.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/mvL8JXc8gq27Nn29eNNqTh3F9af.jpg",
+        "still_largura": 2364,
+        "still_altura": 1330
+      }
+    ],
+    "ano_fonte": null,
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "coco-2017",
+      "titulo_letterboxd": "Coco",
+      "ano_letterboxd": 2017,
+      "tmdb_id_letterboxd": 354912,
+      "tmdb_id_escolhido": 354912,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "original_title",
+      "titulo_tmdb_correspondente": "Coco",
+      "ano_tmdb": 2017,
+      "ano_divergente": false
+    },
+    "paises": [
+      "US"
+    ],
+    "logo": null,
+    "titulo_difere_do_logo": false
+  },
+  "distribuicao": {
+    "n_notas_total": 3478325,
+    "por_nivel": {
+      "0.5": 4524,
+      "1.0": 12557,
+      "1.5": 8535,
+      "2.0": 58050,
+      "2.5": 60243,
+      "3.0": 356723,
+      "3.5": 370534,
+      "4.0": 1051379,
+      "4.5": 439436,
+      "5.0": 1116344
+    },
+    "por_bucket": {
+      "negativas": 2,
+      "medianas": 12,
+      "positivas": 86
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "coco-2017",
+    "coletado_em": "2026-12-06T18:20:00-03:00",
+    "versao_coletor": "importacao_manual",
+    "ordenacao_usada": "importacao_manual",
+    "histograma_bruto": {
+      "0.5": 4524,
+      "1.0": 12557,
+      "1.5": 8535,
+      "2.0": 58050,
+      "2.5": 60243,
+      "3.0": 356723,
+      "3.5": 370534,
+      "4.0": 1051379,
+      "4.5": 439436,
+      "5.0": 1116344
+    },
+    "total_notas": 3478325,
+    "contagem_bruta_por_nivel": {
+      "0.5": 36,
+      "1.0": 36,
+      "1.5": 36,
+      "2.0": 36,
+      "2.5": 108,
+      "3.0": 108,
+      "3.5": 36,
+      "4.0": 36,
+      "4.5": 36,
+      "5.0": 36
+    },
+    "ano_lancamento": 2017,
+    "ano_fonte": "importacao_manual",
+    "identidade_letterboxd": {
+      "slug": "coco-2017",
+      "titulo": "Coco",
+      "ano": 2017,
+      "tmdb_id_letterboxd": 354912,
+      "fonte": "importacao_manual"
+    },
+    "importacao_manual": {
+      "origem": "importacao_manual",
+      "importado_em": "2026-12-07T05:39:42+00:00",
+      "arquivos": {
+        "meta": {
+          "nome": "meta.json",
+          "sha256": "c56bb892c9a8caa72f69048ff5960e663c08a2bdcd2e509e50039feea9e3f848"
+        },
+        "reviews": {
+          "nome": "reviews.jsonl",
+          "sha256": "d7d99a01850ffafd8236d4e76c74664ee71dc4d4414f65bca5a6d81df0aed668"
+        }
+      },
+      "n_linhas_arquivo": 504,
+      "n_linhas_descartadas": 0,
+      "linhas_descartadas": [],
+      "n_duplicadas_no_arquivo": 0,
+      "n_ja_existentes_por_id": 0,
+      "n_ja_existentes_por_url": 0,
+      "n_novas": 504,
+      "formato": "espectro-export-v1",
+      "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+      "reviews_sem_data": 30,
+      "janela_temporal": "nao_calculada (depende de data)",
+      "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+      "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+      "texto": "integral declarado pelo exportador (truncada=false)",
+      "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+      "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+    },
+    "paises_tmdb": [
+      "US"
+    ]
+  },
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 22,
+      "composicao_alvo": {
+        "0.5": 2,
+        "1.0": 6,
+        "1.5": 4,
+        "2.0": 28
+      },
+      "composicao_atingida": {
+        "0.5": 9,
+        "1.0": 3,
+        "1.5": 7,
+        "2.0": 3
+      },
+      "cascata_por_degrau": {
+        "150": 22
+      },
+      "deficit_redistribuido": 10,
+      "distribuicao_pagina_origem": {
+        "n": 22,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 21,
+        "min": "2017-11-26",
+        "max": "2026-12-06",
+        "p5": "2026-10-03",
+        "p50": "2026-11-07",
+        "p95": "2026-12-05"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 9,
+          "n_alvo": 2,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 27,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 27,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 3,
+          "n_alvo": 6,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 32,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 32,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 7,
+          "n_alvo": 4,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 29,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 29,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 3,
+          "n_alvo": 28,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 33,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 33,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Apropriação cultural e estereótipos mexicanos",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 22,
+          "exemplo_parafraseado": "Reviews criticam o filme por ser uma visão estereotipada e racista da cultura mexicana feita por estúdios estrangeiros, com o objetivo de lucrar com tradições como o Dia dos Mortos.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias reviews criticam o filme por ser uma visão estereotipada e racista da cultura mexicana feita por estúdios estrangeiros, com o objetivo de lucrar com tradições como o Dia dos Mortos."
+        },
+        {
+          "tema": "Roteiro previsível e raso",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 22,
+          "exemplo_parafraseado": "Pessoas acham a história fácil de prever, sem surpresas, e consideram o enredo básico ou até mesmo raso por ser infantil.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas pessoas acham a história fácil de prever, sem surpresas, e consideram o enredo básico ou até mesmo raso por ser infantil."
+        },
+        {
+          "tema": "Manipulação emocional forçada",
+          "mencoes_aproximadas": 3,
+          "n_reviews_analisadas": 22,
+          "exemplo_parafraseado": "Espectadores dizem que o filme apela para lágrimas fáceis, usando recursos como uma personagem com demência e músicas tristes para emocionar de forma artificial.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Há quem diga que o filme apela para lágrimas fáceis, usando recursos como uma personagem com demência e músicas tristes para emocionar de forma artificial."
+        },
+        {
+          "tema": "Excesso de explicação sobre a tradição",
+          "mencoes_aproximadas": 2,
+          "n_reviews_analisadas": 22,
+          "exemplo_parafraseado": "Reviews reclamam que os diálogos explicam a tradição de forma didática demais, como se o público não fosse mexicano, o que torna a abordagem condescendente.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Certas reviews reclamam que os diálogos explicam a tradição de forma didática demais, como se o público não fosse mexicano, o que torna a abordagem condescendente."
+        },
+        {
+          "tema": "Qualidade técnica elogiada, mas não suficiente",
+          "mencoes_aproximadas": 2,
+          "n_reviews_analisadas": 22,
+          "exemplo_parafraseado": "Pessoas reconhecem a beleza visual e a boa trilha sonora, mas afirmam que isso não compensa os problemas de roteiro e a abordagem cultural.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas pessoas reconhecem a beleza visual e a boa trilha sonora, mas afirmam que isso não compensa os problemas de roteiro e a abordagem cultural."
+        },
+        {
+          "tema": "Uso de elementos culturais incorretos",
+          "mencoes_aproximadas": 2,
+          "n_reviews_analisadas": 22,
+          "exemplo_parafraseado": "Há críticas à inclusão de elementos que não pertencem à tradição, como os alebrijes sendo tratados como guias espirituais no mundo dos mortos, o que demonstraria falta de respeito à cultura asteca.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "Este grupo de reviews negativas destaca principalmente a percepção de apropriação cultural e estereótipos por parte de um estúdio estrangeiro, além de criticar o roteiro previsível e a manipulação emocional. Apesar de alguns elogios à qualidade técnica, essas questões dominam a insatisfação.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 2
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 28,
+      "composicao_alvo": {
+        "2.5": 6,
+        "3.0": 34
+      },
+      "composicao_atingida": {
+        "2.5": 18,
+        "3.0": 10
+      },
+      "cascata_por_degrau": {
+        "150": 28
+      },
+      "deficit_redistribuido": 12,
+      "distribuicao_pagina_origem": {
+        "n": 28,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 26,
+        "min": "2019-02-20",
+        "max": "2026-12-05",
+        "p5": "2022-08-20",
+        "p50": "2026-11-17",
+        "p95": "2026-12-03"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 18,
+          "n_alvo": 6,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 90,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 90,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 10,
+          "n_alvo": 34,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 96,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 96,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Roteiro previsível e fórmula Pixar",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 28,
+          "exemplo_parafraseado": "Reviews medianas consideram a narrativa fácil de prever, com pontos de virada óbvios e uma estrutura que segue à risca a receita emocional da Pixar, soando padronizada.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias reviews medianas consideram a narrativa fácil de prever, com pontos de virada óbvios e uma estrutura que segue à risca a receita emocional da Pixar, soando padronizada."
+        },
+        {
+          "tema": "Visual e animação elogiados",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 28,
+          "exemplo_parafraseado": "A qualidade técnica é amplamente reconhecida: a animação fluida, o design de cores e a recriação do mundo dos mortos são apontados como os pontos mais fortes do filme.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Sentimentalismo forçado e manipulação emocional",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 28,
+          "exemplo_parafraseado": "Este grupo critica o modo como o filme parece projetado para arrancar lágrimas, com momentos emotivos que soam artificiais ou calculados, especialmente para o público adulto.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Representação cultural mexicana: acertos e críticas",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 28,
+          "exemplo_parafraseado": "Reviews elogiam o carinho visual com o Día de Muertos, enquanto outras questionam a abordagem estrangeira, citando burocratização do além e a tentativa de registro da data como marca.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews elogiam o carinho visual com o Día de Muertos, enquanto outras questionam a abordagem estrangeira, citando burocratização do além e a tentativa de registro da data como marca."
+        },
+        {
+          "tema": "Personagens fracos ou pouco carismáticos",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 28,
+          "exemplo_parafraseado": "O protagonista e seus familiares são vistos como estereótipos pouco interessantes, com motivações questionáveis e desenvolvimento incompleto.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Trilha sonora e músicas",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 28,
+          "exemplo_parafraseado": "A música divide opiniões: há elogios à potência das canções e à voz de Imelda, mas também queixas de que as faixas não são memoráveis ou incomodam.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews medianas apontam um filme tecnicamente impecável, mas costumam criticar o roteiro previsível, o sentimentalismo calculado e a construção de personagens, com divergências sobre a representação cultural.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 12
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 21,
+      "composicao_alvo": {
+        "3.5": 5,
+        "4.0": 14,
+        "4.5": 6,
+        "5.0": 15
+      },
+      "composicao_atingida": {
+        "3.5": 5,
+        "4.0": 1,
+        "4.5": 8,
+        "5.0": 7
+      },
+      "cascata_por_degrau": {
+        "150": 21
+      },
+      "deficit_redistribuido": 2,
+      "distribuicao_pagina_origem": {
+        "n": 21,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 20,
+        "min": "2026-12-04",
+        "max": "2026-12-07",
+        "p5": "2026-12-05",
+        "p50": "2026-12-06",
+        "p95": "2026-12-07"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 5,
+          "n_alvo": 5,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 30,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 30,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 1,
+          "n_alvo": 14,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 34,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 34,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 8,
+          "n_alvo": 6,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 28,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 28,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 7,
+          "n_alvo": 15,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 28,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 28,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Impacto emocional e choro",
+          "mencoes_aproximadas": 16,
+          "n_reviews_analisadas": 21,
+          "exemplo_parafraseado": "Reviews relatam que o filme provoca choro intenso, do início ao fim, e que a emoção permanece mesmo em revisões.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Diversas reviews relatam que o filme provoca choro intenso, frequentemente do início ao fim, e que a emoção permanece mesmo em revisões."
+        },
+        {
+          "tema": "Trilha sonora e música",
+          "mencoes_aproximadas": 11,
+          "n_reviews_analisadas": 21,
+          "exemplo_parafraseado": "A música é elogiada como marcante e capaz de despertar emoção imediata, com destaque para a canção central e sua ligação com a história.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Animação e riqueza visual",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 21,
+          "exemplo_parafraseado": "As reviews destacam a beleza da animação, a paleta vibrante e a criação visual do mundo dos mortos como algo deslumbrante.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Família, memória e lembrança",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 21,
+          "exemplo_parafraseado": "O grupo ressalta como o filme trata de laços familiares, memória e a ideia de que quem é lembrado permanece presente.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Reviravolta e roteiro bem construído",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 21,
+          "exemplo_parafraseado": "Reviews elogiam a virada da trama como surpreendente e eficaz, mesmo para um filme infantil, e a estrutura lógica do roteiro.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews elogiam a virada da trama como surpreendente e eficaz, mesmo para um filme infantil, e a estrutura lógica do roteiro."
+        },
+        {
+          "tema": "Conforto e atemporalidade",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 21,
+          "exemplo_parafraseado": "Há relatos de que o filme é reconfortante, revisitável e permanece especial a cada reassistida, funcionando como um clássico pessoal.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews positivas destacam o forte impacto emocional, a beleza visual e a música como pontos centrais, além de valorizarem a abordagem sensível sobre família e memória. Este grupo trata o filme como uma obra querida e reconfortante, frequentemente associada a choro e a revisitas afetivas.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 86
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 21,
+      "limiar_pp": 31.51
+    },
+    "margem_lift_pp": 31.51,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 1,
+            "de_n": 22,
+            "freq_pct": 4.5,
+            "lift_pp": -0.2,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 1,
+            "de_n": 28,
+            "freq_pct": 3.6,
+            "lift_pp": -1.2,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 1,
+            "de_n": 21,
+            "freq_pct": 4.8,
+            "lift_pp": 0.2,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 0,
+            "de_n": 22,
+            "freq_pct": 0.0,
+            "lift_pp": -4.8,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 1,
+            "de_n": 28,
+            "freq_pct": 3.6,
+            "lift_pp": -1.2,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 1,
+            "de_n": 21,
+            "freq_pct": 4.8,
+            "lift_pp": 1.2,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 4,
+            "de_n": 22,
+            "freq_pct": 18.2,
+            "lift_pp": -17.5,
+            "acima_da_margem": false,
+            "tema": "Qualidade técnica elogiada, mas não suficiente",
+            "exemplo_parafraseado": "Pessoas reconhecem a beleza visual e a boa trilha sonora, mas afirmam que isso não compensa os problemas de roteiro e a abordagem cultural.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 10,
+            "de_n": 28,
+            "freq_pct": 35.7,
+            "lift_pp": 2.4,
+            "acima_da_margem": false,
+            "tema": "Visual e animação elogiados",
+            "exemplo_parafraseado": "A qualidade técnica é amplamente reconhecida: a animação fluida, o design de cores e a recriação do mundo dos mortos são apontados como os pontos mais fortes do filme.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 7,
+            "de_n": 21,
+            "freq_pct": 33.3,
+            "lift_pp": -2.4,
+            "acima_da_margem": false,
+            "tema": "Animação e riqueza visual",
+            "exemplo_parafraseado": "As reviews destacam a beleza da animação, a paleta vibrante e a criação visual do mundo dos mortos como algo deslumbrante.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 9,
+            "de_n": 22,
+            "freq_pct": 40.9,
+            "lift_pp": -30.5,
+            "acima_da_margem": false,
+            "tema": "Roteiro previsível e raso",
+            "exemplo_parafraseado": "Pessoas acham a história fácil de prever, sem surpresas, e consideram o enredo básico ou até mesmo raso por ser infantil.",
+            "temas_no_mesmo_eixo": [
+              "Excesso de explicação sobre a tradição"
+            ]
+          },
+          "medianas": {
+            "mencoes": 18,
+            "de_n": 28,
+            "freq_pct": 64.3,
+            "lift_pp": -7.1,
+            "acima_da_margem": false,
+            "tema": "Roteiro previsível e fórmula Pixar",
+            "exemplo_parafraseado": "Reviews medianas consideram a narrativa fácil de prever, com pontos de virada óbvios e uma estrutura que segue à risca a receita emocional da Pixar, soando padronizada.",
+            "temas_no_mesmo_eixo": [
+              "Personagens fracos ou pouco carismáticos"
+            ]
+          },
+          "positivas": {
+            "mencoes": 15,
+            "de_n": 21,
+            "freq_pct": 71.4,
+            "lift_pp": 7.1,
+            "acima_da_margem": false,
+            "tema": "Família, memória e lembrança",
+            "exemplo_parafraseado": "O grupo ressalta como o filme trata de laços familiares, memória e a ideia de que quem é lembrado permanece presente.",
+            "temas_no_mesmo_eixo": [
+              "Reviravolta e roteiro bem construído"
+            ]
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 5,
+            "de_n": 22,
+            "freq_pct": 22.7,
+            "lift_pp": -20.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 9,
+            "de_n": 28,
+            "freq_pct": 32.1,
+            "lift_pp": -10.7,
+            "acima_da_margem": false,
+            "tema": "Trilha sonora e músicas",
+            "exemplo_parafraseado": "A música divide opiniões: há elogios à potência das canções e à voz de Imelda, mas também queixas de que as faixas não são memoráveis ou incomodam.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 9,
+            "de_n": 21,
+            "freq_pct": 42.9,
+            "lift_pp": 10.7,
+            "acima_da_margem": false,
+            "tema": "Trilha sonora e música",
+            "exemplo_parafraseado": "A música é elogiada como marcante e capaz de despertar emoção imediata, com destaque para a canção central e sua ligação com a história.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 3,
+            "de_n": 22,
+            "freq_pct": 13.6,
+            "lift_pp": -24.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 3,
+            "de_n": 28,
+            "freq_pct": 10.7,
+            "lift_pp": -27.4,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 8,
+            "de_n": 21,
+            "freq_pct": 38.1,
+            "lift_pp": 24.5,
+            "acima_da_margem": false,
+            "tema": "Conforto e atemporalidade",
+            "exemplo_parafraseado": "Há relatos de que o filme é reconfortante, revisitável e permanece especial a cada reassistida, funcionando como um clássico pessoal.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 7,
+            "de_n": 22,
+            "freq_pct": 31.8,
+            "lift_pp": -53.9,
+            "acima_da_margem": false,
+            "tema": "Manipulação emocional forçada",
+            "exemplo_parafraseado": "Espectadores dizem que o filme apela para lágrimas fáceis, usando recursos como uma personagem com demência e músicas tristes para emocionar de forma artificial.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 12,
+            "de_n": 28,
+            "freq_pct": 42.9,
+            "lift_pp": -42.9,
+            "acima_da_margem": false,
+            "tema": "Sentimentalismo forçado e manipulação emocional",
+            "exemplo_parafraseado": "Este grupo critica o modo como o filme parece projetado para arrancar lágrimas, com momentos emotivos que soam artificiais ou calculados, especialmente para o público adulto.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 18,
+            "de_n": 21,
+            "freq_pct": 85.7,
+            "lift_pp": 42.9,
+            "acima_da_margem": true,
+            "tema": "Impacto emocional e choro",
+            "exemplo_parafraseado": "Reviews relatam que o filme provoca choro intenso, do início ao fim, e que a emoção permanece mesmo em revisões.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": "frequencia_e_contraste"
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 5,
+            "de_n": 22,
+            "freq_pct": 22.7,
+            "lift_pp": -27.3,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 14,
+            "de_n": 28,
+            "freq_pct": 50.0,
+            "lift_pp": 21.4,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 6,
+            "de_n": 21,
+            "freq_pct": 28.6,
+            "lift_pp": -21.4,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": "frequencia",
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 3,
+            "de_n": 22,
+            "freq_pct": 13.6,
+            "lift_pp": -22.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 10,
+            "de_n": 28,
+            "freq_pct": 35.7,
+            "lift_pp": 11.9,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 5,
+            "de_n": 21,
+            "freq_pct": 23.8,
+            "lift_pp": -11.9,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 12,
+            "de_n": 22,
+            "freq_pct": 54.5,
+            "lift_pp": 29.5,
+            "acima_da_margem": false,
+            "tema": "Apropriação cultural e estereótipos mexicanos",
+            "exemplo_parafraseado": "Reviews criticam o filme por ser uma visão estereotipada e racista da cultura mexicana feita por estúdios estrangeiros, com o objetivo de lucrar com tradições como o Dia dos Mortos.",
+            "temas_no_mesmo_eixo": [
+              "Uso de elementos culturais incorretos"
+            ]
+          },
+          "medianas": {
+            "mencoes": 7,
+            "de_n": 28,
+            "freq_pct": 25.0,
+            "lift_pp": -29.5,
+            "acima_da_margem": false,
+            "tema": "Representação cultural mexicana: acertos e críticas",
+            "exemplo_parafraseado": "Reviews elogiam o carinho visual com o Día de Muertos, enquanto outras questionam a abordagem estrangeira, citando burocratização do além e a tentativa de registro da data como marca.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 4,
+            "de_n": 21,
+            "freq_pct": 19.0,
+            "lift_pp": -35.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": null,
+          "positivas": null
+        }
+      }
+    ],
+    "contraste": "tematico",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "execucoes/lotes/10-11-12-2026-12-07/coco-2017/classificacao/consenso_verificado.jsonl",
+      "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "valoriza uma trilha marcante, com canção central ligada à história",
+        "tema_origem": "POS-B",
+        "bucket_origem": "positivas",
+        "tema_texto": "Trilha sonora e música",
+        "rotulo_forca": "cerca de metade"
+      },
+      {
+        "texto": "aprecia animação deslumbrante, de paleta vibrante e mundo dos mortos criativo",
+        "tema_origem": "POS-C",
+        "bucket_origem": "positivas",
+        "tema_texto": "Animação e riqueza visual",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "gosta de um roteiro lógico com uma virada surpreendente",
+        "tema_origem": "POS-E",
+        "bucket_origem": "positivas",
+        "tema_texto": "Reviravolta e roteiro bem construído",
+        "rotulo_forca": "muitos"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "se incomoda com retrato estereotipado e racista do México por estúdio de fora",
+        "tema_origem": "NEG-A",
+        "bucket_origem": "negativas",
+        "tema_texto": "Apropriação cultural e estereótipos mexicanos",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "dispensa histórias fáceis de prever, básicas e sem surpresas",
+        "tema_origem": "NEG-B",
+        "bucket_origem": "negativas",
+        "tema_texto": "Roteiro previsível e raso",
+        "rotulo_forca": "alguns"
+      },
+      {
+        "texto": "evita apelo a lágrimas fáceis, com demência e músicas tristes como recursos",
+        "tema_origem": "NEG-C",
+        "bucket_origem": "negativas",
+        "tema_texto": "Manipulação emocional forçada",
+        "rotulo_forca": "alguns"
+      },
+      {
+        "texto": "se incomoda com elementos culturais tratados fora da tradição, como alebrijes guias espirituais",
+        "tema_origem": "NEG-F",
+        "bucket_origem": "negativas",
+        "tema_texto": "Uso de elementos culturais incorretos",
+        "rotulo_forca": "poucos"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 86,
+        "peso_texto": "~86% das notas",
+        "nota_de_amostra": "amostra pequena"
+      },
+      "talvez_evite": {
+        "peso_pct": 2,
+        "peso_texto": "~2% das notas",
+        "nota_de_amostra": "amostra pequena"
+      }
+    },
+    "peso_meio": null,
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C",
+        "POS-E"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C",
+        "NEG-E",
+        "NEG-F"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [
+        "POS-A"
+      ],
+      "talvez_evite": [
+        "NEG-E"
+      ]
+    },
+    "descartadas": [
+      {
+        "texto": "busca uma história que emocione até as lágrimas, do começo ao fim",
+        "tema_origem": "POS-A",
+        "lado": "vale_a_pena",
+        "flags": [
+          "ancora_nao_verificavel"
+        ]
+      },
+      {
+        "texto": "reconhece beleza visual e boa trilha, mas não tolera os problemas de roteiro e a abordagem cultural",
+        "tema_origem": "NEG-E",
+        "lado": "talvez_evite",
+        "flags": [
+          "comprimento",
+          "exemplo_verbatim"
+        ]
+      }
+    ],
+    "sem_condicao_publicavel": [],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": {
+      "n_reprovadas": 3,
+      "n_aplicadas": 1,
+      "n_saltadas_pelo_modelo": 0,
+      "n_descartadas": 2,
+      "n_recusadas_pelo_modelo": 0
+    },
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 4,
+    "indice_escolhido": 1,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 9,
+        "n_flags": 7,
+        "flags": [
+          "ancora_nao_verificavel",
+          "comprimento",
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 9,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 9
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 9,
+        "n_flags": 4,
+        "flags": [
+          "ancora_nao_verificavel",
+          "comprimento",
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 9,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 9
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 9,
+        "n_flags": 5,
+        "flags": [
+          "comprimento",
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 9,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 9
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 18229,
+      "completion_tokens": 1303,
+      "cache_hit_tokens": 15713,
+      "cache_miss_tokens": 2516
+    },
+    "latencia_s": 5.71,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

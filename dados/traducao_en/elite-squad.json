@@ -20,7 +20,6 @@
   "Reviews apontam que, apesar de o filme tentar criticar a violência e a corrupção, ele acaba romantizando o BOPE e justificando os atos brutais, deixando a crítica ambígua e perigosa.": "Reviews point out that, although the film tries to criticize violence and corruption, it ends up romanticizing BOPE and justifying the brutal acts, leaving the criticism ambiguous and dangerous.",
   "Narração e perspectiva do protagonista": "The protagonist's narration and perspective",
   "A narração em primeira pessoa do Capitão Nascimento é vista como um recurso que conduz o espectador a uma identificação com sua visão autoritária, dificultando uma leitura crítica.": "Captain Nascimento's first-person narration is seen as a device that leads the viewer to identify with his authoritarian view, making a critical reading difficult.",
-  "Atuação de Wagner Moura": "Wagner Moura's performance",
   "A performance de Wagner Moura é elogiada como intensa e marcante, sendo considerada o principal ponto forte do filme.": "Wagner Moura's performance is praised as intense and striking, and is considered the film's main strength.",
   "Montagem e ritmo": "Editing and pacing",
   "A montagem frenética e o ritmo acelerado são citados como eficientes para criar tensão, embora espectadores considerem que isso prejudica a clareza em certos momentos.": "The frenetic editing and fast pacing are cited as effective in creating tension, although viewers feel this hurts clarity at certain moments.",
@@ -45,5 +44,7 @@
   "desconfia de obras que pretendem criticar o sistema mas transmitem mensagem conservadora": "distrust works that claim to criticize the system but convey a conservative message",
   "evita personagens caricatos e atuações exageradas que comprometam a credibilidade da história": "avoid caricatured characters and overblown performances that undermine the story's credibility"
  },
- "_orfaos": {}
+ "_orfaos": {
+  "Atuação de Wagner Moura": "Wagner Moura's performance"
+ }
 }

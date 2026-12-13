@@ -1,0 +1,1353 @@
+{
+  "slug": "spider-man-no-way-home",
+  "data_coleta": "2026-12-06",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 4453103,
+  "reviews_url": "https://letterboxd.com/film/spider-man-no-way-home/reviews/",
+  "ficha": {
+    "titulo": "Homem-Aranha: Sem Volta Para Casa",
+    "sinopse_oficial": "Peter Parker é desmascarado e não consegue mais separar sua vida normal dos grandes riscos de ser um super-herói. Quando ele pede ajuda ao Doutor Estranho, os riscos se tornam ainda mais perigosos, e o forçam a descobrir o que realmente significa ser o Homem-Aranha...",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Ação",
+      "Aventura",
+      "Ficção científica"
+    ],
+    "duracao_min": 149,
+    "diretor": "Jon Watts",
+    "diretor_transliterado": false,
+    "ano": 2021,
+    "data_estreia": "2021-12-15",
+    "fonte": "tmdb",
+    "tmdb_id": 634649,
+    "tmdb_fetched_at": "2026-12-07T05:14:55+00:00",
+    "poster_path": "/xaKydnMw6wR1MBAjS5seGPVusbs.jpg",
+    "poster_largura": 2000,
+    "poster_altura": 3000,
+    "backdrop_paths": [
+      "/iQFcwSGbZXMkeyKrxbPnwnRo5fl.jpg",
+      "/14QbnygCuTO0vl7CAFmPf1fgZfV.jpg",
+      "/uyrOU4BDm2kbVxFsMiDFIHDhc4d.jpg",
+      "/nqUThBjou0TAWXu93Q4SNFpgqai.jpg",
+      "/AeK2MPOpYrOOgZNfFnfwp0L8tNn.jpg",
+      "/zD5v1E4joAzFvmAEytt7fM3ivyT.jpg",
+      "/6TI2ficXEHkUI3mu4ViQm117RXk.jpg",
+      "/NRjTMpsDwym6W7x4UCp0n5BNiV.jpg",
+      "/VlHt27nCqOuTnuX6bku8QZapzO.jpg",
+      "/tyQo080tijexyUHBvWPwQt26bZa.jpg"
+    ],
+    "backdrop_path": "/iQFcwSGbZXMkeyKrxbPnwnRo5fl.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160,
+    "poster_sem_texto_path": "/4evZ6c9HcAvvEtNcRz5dO1IxDHf.jpg",
+    "poster_sem_texto_largura": 2000,
+    "poster_sem_texto_altura": 3000,
+    "galeria_stills": [
+      {
+        "still_path": "/iQFcwSGbZXMkeyKrxbPnwnRo5fl.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/14QbnygCuTO0vl7CAFmPf1fgZfV.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/VlHt27nCqOuTnuX6bku8QZapzO.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/uhYpkLSnlOXTQDmNnu1X4MHMt1S.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/1lgL5i2NQnnITPuJx0ZWm0Aplvl.jpg",
+        "still_largura": 3200,
+        "still_altura": 1800
+      },
+      {
+        "still_path": "/lYlezVaRNfHWeiodvDtLUZOBFWO.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/rnhShPbZCqfYVTI3PMt5VcomGwT.jpg",
+        "still_largura": 2844,
+        "still_altura": 1600
+      },
+      {
+        "still_path": "/aLQNKHhDLDdr81axLV1lF1X6Px6.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/nVpfDvyF5ihs4j0DtNCCqSVdMT5.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/5Ra4VVJTPCx79mCRDo8CLvM0qRz.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/ejkh5frwfN7ilLLQtSxgGpXWJJT.jpg",
+        "still_largura": 2859,
+        "still_altura": 1608
+      },
+      {
+        "still_path": "/hDHVKInLjCBdIVMBlv4De9UROvO.jpg",
+        "still_largura": 2897,
+        "still_altura": 1628
+      }
+    ],
+    "ano_fonte": null,
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "spider-man-no-way-home",
+      "titulo_letterboxd": "Spider-Man: No Way Home",
+      "ano_letterboxd": 2021,
+      "tmdb_id_letterboxd": 634649,
+      "tmdb_id_escolhido": 634649,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "original_title",
+      "titulo_tmdb_correspondente": "Spider-Man: No Way Home",
+      "ano_tmdb": 2021,
+      "ano_divergente": false
+    },
+    "paises": [
+      "US"
+    ]
+  },
+  "distribuicao": {
+    "n_notas_total": 4453103,
+    "por_nivel": {
+      "0.5": 12153,
+      "1.0": 27191,
+      "1.5": 25346,
+      "2.0": 119160,
+      "2.5": 153601,
+      "3.0": 627495,
+      "3.5": 651087,
+      "4.0": 1308166,
+      "4.5": 491214,
+      "5.0": 1037690
+    },
+    "por_bucket": {
+      "negativas": 4,
+      "medianas": 18,
+      "positivas": 78
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "spider-man-no-way-home",
+    "coletado_em": "2026-12-06",
+    "versao_coletor": "importacao_manual",
+    "ordenacao_usada": "importacao_manual",
+    "histograma_bruto": {
+      "0.5": 12153,
+      "1.0": 27191,
+      "1.5": 25346,
+      "2.0": 119160,
+      "2.5": 153601,
+      "3.0": 627495,
+      "3.5": 651087,
+      "4.0": 1308166,
+      "4.5": 491214,
+      "5.0": 1037690
+    },
+    "total_notas": 4453103,
+    "contagem_bruta_por_nivel": {
+      "0.5": 36,
+      "1.0": 36,
+      "1.5": 36,
+      "2.0": 36,
+      "2.5": 108,
+      "3.0": 108,
+      "3.5": 36,
+      "4.0": 36,
+      "4.5": 36,
+      "5.0": 36
+    },
+    "ano_lancamento": 2021,
+    "ano_fonte": "importacao_manual",
+    "identidade_letterboxd": {
+      "slug": "spider-man-no-way-home",
+      "titulo": "Spider-Man: No Way Home",
+      "ano": 2021,
+      "tmdb_id_letterboxd": 634649,
+      "fonte": "importacao_manual"
+    },
+    "importacao_manual": {
+      "origem": "importacao_manual",
+      "importado_em": "2026-12-07T05:39:53+00:00",
+      "arquivos": {
+        "meta": {
+          "nome": "meta.json",
+          "sha256": "975df675468de26fab1b0146f1baa79b67b10e004a0748d954a325f876cf6edb"
+        },
+        "reviews": {
+          "nome": "reviews.jsonl",
+          "sha256": "1003d6c0582f74f12311eebccdd311201f6721185aa97d799672ebb6308f57ef"
+        }
+      },
+      "n_linhas_arquivo": 504,
+      "n_linhas_descartadas": 0,
+      "linhas_descartadas": [],
+      "n_duplicadas_no_arquivo": 0,
+      "n_ja_existentes_por_id": 0,
+      "n_ja_existentes_por_url": 0,
+      "n_novas": 504,
+      "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+      "reviews_sem_data": 21,
+      "janela_temporal": "nao_calculada (depende de data)",
+      "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+      "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+      "texto": "integral declarado pelo exportador (truncada=false)",
+      "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+      "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+    },
+    "paises_tmdb": [
+      "US"
+    ]
+  },
+  "origem_paginas": {},
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 39,
+      "composicao_alvo": {
+        "0.5": 3,
+        "1.0": 6,
+        "1.5": 5,
+        "2.0": 26
+      },
+      "composicao_atingida": {
+        "0.5": 13,
+        "1.0": 9,
+        "1.5": 9,
+        "2.0": 8
+      },
+      "cascata_por_degrau": {
+        "150": 39
+      },
+      "deficit_redistribuido": 17,
+      "distribuicao_pagina_origem": {
+        "n": 39,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 34,
+        "min": "2021-11-27",
+        "max": "2026-12-05",
+        "p5": "2022-04-10",
+        "p50": "2026-11-21",
+        "p95": "2026-12-04"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 13,
+          "n_alvo": 3,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 22,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 22,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 9,
+          "n_alvo": 6,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 25,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 25,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 9,
+          "n_alvo": 5,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 4,
+          "n_descartadas_curtas": 23,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 4,
+            "abaixo_min_chars": 23,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 8,
+          "n_alvo": 26,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 26,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 26,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Nostalgia e fan service como muleta",
+          "mencoes_aproximadas": 18,
+          "n_reviews_analisadas": 39,
+          "exemplo_parafraseado": "Reviews negativas afirmam que o filme existe apenas para explorar a nostalgia, com aparições e referências calculadas para agradar fãs, e que sem esse recurso não teria o mesmo apelo.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias reviews negativas afirmam que o filme existe apenas para explorar a nostalgia, com aparições e referências calculadas para agradar fãs, e que sem esse recurso não teria o mesmo apelo."
+        },
+        {
+          "tema": "Roteiro incoerente e buracos de trama",
+          "mencoes_aproximadas": 16,
+          "n_reviews_analisadas": 39,
+          "exemplo_parafraseado": "Este grupo critica a escrita como preguiçosa e cheia de furos, com situações forçadas e decisões dos personagens que soam ilógicas ou mal justificadas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Personagens mal escritos e desperdiçados",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 39,
+          "exemplo_parafraseado": "As reviews negativas apontam que os personagens, incluindo os vilões vindos de outras franquias, são rasos e reduzidos a dispositivos de trama, perdendo a profundidade que tinham em seus filmes originais.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "CGI e direção criticados",
+          "mencoes_aproximadas": 11,
+          "n_reviews_analisadas": 39,
+          "exemplo_parafraseado": "Comentários mencionam efeitos visuais ruins, direção sem estilo e cenas de ação pouco inspiradas, com uso excessivo de tela verde e coreografia decepcionante.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Humor forçado e constrangedor",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 39,
+          "exemplo_parafraseado": "O tom de humor da Marvel é visto como exagerado e sem graça, com piadas repetitivas e momentos emocionais interrompidos por alívio cômico inadequado.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Ritmo lento e duração excessiva",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 39,
+          "exemplo_parafraseado": "Reviews reclamam que o filme é longo demais, com um primeiro ato arrastado e uma sensação de que a história poderia ser contada em menos tempo.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews reclamam que o filme é longo demais, com um primeiro ato arrastado e uma sensação de que a história poderia ser contada em menos tempo."
+        }
+      ],
+      "observacao_geral": "As reviews negativas deste grupo destacam principalmente o uso excessivo de nostalgia e fan service, problemas de roteiro e personagens mal desenvolvidos, além de críticas técnicas à direção e aos efeitos visuais. Este recorte específico considera o filme arrastado e artificial, com humor forçado e pouca coerência interna.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 4
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "2.5": 8,
+        "3.0": 32
+      },
+      "composicao_atingida": {
+        "2.5": 8,
+        "3.0": 32
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 0,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 39,
+        "min": "2026-08-10",
+        "max": "2026-12-06",
+        "p5": "2026-12-02",
+        "p50": "2026-12-04",
+        "p95": "2026-12-05"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 8,
+          "n_alvo": 8,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 5,
+          "n_descartadas_curtas": 70,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 5,
+            "abaixo_min_chars": 70,
+            "excedente_cota": 25,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 32,
+          "n_alvo": 32,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 3,
+          "n_descartadas_curtas": 72,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 3,
+            "abaixo_min_chars": 72,
+            "excedente_cota": 1,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Excesso de fan service e nostalgia",
+          "mencoes_aproximadas": 22,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews criticam que o filme se apoia demais em referências e nostalgia, funcionando mais como um grande evento de fãs do que como uma obra cinematográfica coesa.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias reviews criticam que o filme se apoia demais em referências e nostalgia, funcionando mais como um grande evento de fãs do que como uma obra cinematográfica coesa."
+        },
+        {
+          "tema": "Roteiro fraco e decisões questionáveis do protagonista",
+          "mencoes_aproximadas": 18,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O roteiro é descrito como mediano, com escolhas do Peter Parker soando infantis ou forçadas, o que compromete a lógica interna da história.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "O roteiro é frequentemente descrito como mediano, com escolhas do Peter Parker soando infantis ou forçadas, o que compromete a lógica interna da história."
+        },
+        {
+          "tema": "Efeitos visuais e CGI irregulares",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews apontam que o CGI parece artificial ou mal acabado em certas cenas, prejudicando a experiência visual.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews apontam que o CGI parece artificial ou mal acabado em certas cenas, prejudicando a experiência visual."
+        },
+        {
+          "tema": "Tom Holland e elenco de apoio",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Há menções à atuação de Tom Holland e à química com Zendaya e Jacob Batalon, que agradam, embora o material nem sempre esteja à altura.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Retorno de Tobey Maguire e Andrew Garfield",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O reencontro dos Homens-Aranha anteriores é celebrado como um dos pontos altos, trazendo carisma e emoção para o filme.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Willem Dafoe como destaque",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Willem Dafoe é elogiado por sua atuação como Duende Verde, sendo considerado um dos melhores elementos do filme.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews medianas destacam que o filme depende excessivamente de fan service e nostalgia, com um roteiro inconsistente e decisões questionáveis do protagonista, embora o retorno dos Homens-Aranha anteriores e atuações como a de Willem Dafoe sejam bem recebidos.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 18
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 32,
+      "composicao_alvo": {
+        "3.5": 7,
+        "4.0": 15,
+        "4.5": 6,
+        "5.0": 12
+      },
+      "composicao_atingida": {
+        "3.5": 8,
+        "4.0": 10,
+        "4.5": 8,
+        "5.0": 6
+      },
+      "cascata_por_degrau": {
+        "150": 32
+      },
+      "deficit_redistribuido": 3,
+      "distribuicao_pagina_origem": {
+        "n": 32,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 32,
+        "min": "2026-12-01",
+        "max": "2026-12-06",
+        "p5": "2026-12-05",
+        "p50": "2026-12-06",
+        "p95": "2026-12-06"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 8,
+          "n_alvo": 7,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 3,
+          "n_descartadas_curtas": 25,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 3,
+            "abaixo_min_chars": 25,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 10,
+          "n_alvo": 15,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 3,
+          "n_descartadas_curtas": 23,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 3,
+            "abaixo_min_chars": 23,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 8,
+          "n_alvo": 6,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 3,
+          "n_descartadas_curtas": 25,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 3,
+            "abaixo_min_chars": 25,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 6,
+          "n_alvo": 12,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 28,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 28,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Nostalgia e fanservice",
+          "mencoes_aproximadas": 18,
+          "n_reviews_analisadas": 32,
+          "exemplo_parafraseado": "O filme é claramente uma celebração nostálgica que reúne elementos das franquias anteriores e proporciona uma experiência emocionante para os fãs de longa data.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Reencontro dos três Homens-Aranha",
+          "mencoes_aproximadas": 14,
+          "n_reviews_analisadas": 32,
+          "exemplo_parafraseado": "Ver Tobey Maguire, Andrew Garfield e Tom Holland juntos na tela é um momento especial e emocionante que coroa a história do personagem.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Atuação de Willem Dafoe como Duende Verde",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 32,
+          "exemplo_parafraseado": "Willem Dafoe entrega uma performance intensa e assustadora, reafirmando o Duende Verde como um dos melhores vilões do gênero.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Desenvolvimento e amadurecimento do Peter Parker",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 32,
+          "exemplo_parafraseado": "O arco do protagonista mostra um amadurecimento doloroso, em que ele aprende sobre responsabilidade e sacrifício.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Carga emocional e tristeza",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 32,
+          "exemplo_parafraseado": "Resenhas relatam que a experiência provoca emoção intensa, com espectadores chorando em cenas específicas e descrevendo o filme como triste e impactante do início ao fim.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Roteiro e conveniências da trama",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 32,
+          "exemplo_parafraseado": "Apesar dos altos emocionais, o roteiro apresenta soluções convenientes e diálogos expositivos que prejudicam a fluidez da narrativa.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "Este grupo de reviews positivas destaca a nostálgica reunião dos três Homens-Aranha, a força das atuações e o amadurecimento do protagonista, ainda que aponte problemas pontuais de roteiro. A experiência é descrita como emocionante e memorável para os fãs.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 78
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 32,
+      "limiar_pp": 25.53
+    },
+    "margem_lift_pp": 25.53,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 5,
+            "de_n": 39,
+            "freq_pct": 12.8,
+            "lift_pp": 5.3,
+            "acima_da_margem": false,
+            "tema": "Ritmo lento e duração excessiva",
+            "exemplo_parafraseado": "Reviews reclamam que o filme é longo demais, com um primeiro ato arrastado e uma sensação de que a história poderia ser contada em menos tempo.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 3,
+            "de_n": 40,
+            "freq_pct": 7.5,
+            "lift_pp": -5.3,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 1,
+            "de_n": 32,
+            "freq_pct": 3.1,
+            "lift_pp": -9.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 13,
+            "de_n": 39,
+            "freq_pct": 33.3,
+            "lift_pp": -4.2,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 12,
+            "de_n": 40,
+            "freq_pct": 30.0,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": "Tom Holland e elenco de apoio",
+            "exemplo_parafraseado": "Há menções à atuação de Tom Holland e à química com Zendaya e Jacob Batalon, que agradam, embora o material nem sempre esteja à altura.",
+            "temas_no_mesmo_eixo": [
+              "Willem Dafoe como destaque"
+            ]
+          },
+          "positivas": {
+            "mencoes": 12,
+            "de_n": 32,
+            "freq_pct": 37.5,
+            "lift_pp": 4.2,
+            "acima_da_margem": false,
+            "tema": "Atuação de Willem Dafoe como Duende Verde",
+            "exemplo_parafraseado": "Willem Dafoe entrega uma performance intensa e assustadora, reafirmando o Duende Verde como um dos melhores vilões do gênero.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 12,
+            "de_n": 39,
+            "freq_pct": 30.8,
+            "lift_pp": 13.3,
+            "acima_da_margem": false,
+            "tema": "CGI e direção criticados",
+            "exemplo_parafraseado": "Comentários mencionam efeitos visuais ruins, direção sem estilo e cenas de ação pouco inspiradas, com uso excessivo de tela verde e coreografia decepcionante.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 7,
+            "de_n": 40,
+            "freq_pct": 17.5,
+            "lift_pp": -13.3,
+            "acima_da_margem": false,
+            "tema": "Efeitos visuais e CGI irregulares",
+            "exemplo_parafraseado": "Reviews apontam que o CGI parece artificial ou mal acabado em certas cenas, prejudicando a experiência visual.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 5,
+            "de_n": 32,
+            "freq_pct": 15.6,
+            "lift_pp": -15.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 34,
+            "de_n": 39,
+            "freq_pct": 87.2,
+            "lift_pp": 12.2,
+            "acima_da_margem": false,
+            "tema": "Nostalgia e fan service como muleta",
+            "exemplo_parafraseado": "Reviews negativas afirmam que o filme existe apenas para explorar a nostalgia, com aparições e referências calculadas para agradar fãs, e que sem esse recurso não teria o mesmo apelo.",
+            "temas_no_mesmo_eixo": [
+              "Roteiro incoerente e buracos de trama",
+              "Personagens mal escritos e desperdiçados"
+            ]
+          },
+          "medianas": {
+            "mencoes": 30,
+            "de_n": 40,
+            "freq_pct": 75.0,
+            "lift_pp": -12.2,
+            "acima_da_margem": false,
+            "tema": "Roteiro fraco e decisões questionáveis do protagonista",
+            "exemplo_parafraseado": "O roteiro é descrito como mediano, com escolhas do Peter Parker soando infantis ou forçadas, o que compromete a lógica interna da história.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 24,
+            "de_n": 32,
+            "freq_pct": 75.0,
+            "lift_pp": -12.2,
+            "acima_da_margem": false,
+            "tema": "Desenvolvimento e amadurecimento do Peter Parker",
+            "exemplo_parafraseado": "O arco do protagonista mostra um amadurecimento doloroso, em que ele aprende sobre responsabilidade e sacrifício.",
+            "temas_no_mesmo_eixo": [
+              "Roteiro e conveniências da trama"
+            ]
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 2,
+            "de_n": 39,
+            "freq_pct": 5.1,
+            "lift_pp": 5.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 0,
+            "de_n": 40,
+            "freq_pct": 0.0,
+            "lift_pp": -5.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 0,
+            "de_n": 32,
+            "freq_pct": 0.0,
+            "lift_pp": -5.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 7,
+            "de_n": 39,
+            "freq_pct": 17.9,
+            "lift_pp": 2.3,
+            "acima_da_margem": false,
+            "tema": "Humor forçado e constrangedor",
+            "exemplo_parafraseado": "O tom de humor da Marvel é visto como exagerado e sem graça, com piadas repetitivas e momentos emocionais interrompidos por alívio cômico inadequado.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 1,
+            "de_n": 40,
+            "freq_pct": 2.5,
+            "lift_pp": -15.4,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 5,
+            "de_n": 32,
+            "freq_pct": 15.6,
+            "lift_pp": -2.3,
+            "acima_da_margem": false,
+            "tema": "Nostalgia e fanservice",
+            "exemplo_parafraseado": "O filme é claramente uma celebração nostálgica que reúne elementos das franquias anteriores e proporciona uma experiência emocionante para os fãs de longa data.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 9,
+            "de_n": 39,
+            "freq_pct": 23.1,
+            "lift_pp": -39.4,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 13,
+            "de_n": 40,
+            "freq_pct": 32.5,
+            "lift_pp": -30.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 20,
+            "de_n": 32,
+            "freq_pct": 62.5,
+            "lift_pp": 30.0,
+            "acima_da_margem": true,
+            "tema": "Reencontro dos três Homens-Aranha",
+            "exemplo_parafraseado": "Ver Tobey Maguire, Andrew Garfield e Tom Holland juntos na tela é um momento especial e emocionante que coroa a história do personagem.",
+            "temas_no_mesmo_eixo": [
+              "Carga emocional e tristeza"
+            ]
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": "contraste"
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 32,
+            "de_n": 39,
+            "freq_pct": 82.1,
+            "lift_pp": -2.3,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 31,
+            "de_n": 40,
+            "freq_pct": 77.5,
+            "lift_pp": -6.9,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 27,
+            "de_n": 32,
+            "freq_pct": 84.4,
+            "lift_pp": 2.3,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 20,
+            "de_n": 39,
+            "freq_pct": 51.3,
+            "lift_pp": -14.3,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 22,
+            "de_n": 40,
+            "freq_pct": 55.0,
+            "lift_pp": -10.6,
+            "acima_da_margem": false,
+            "tema": "Retorno de Tobey Maguire e Andrew Garfield",
+            "exemplo_parafraseado": "O reencontro dos Homens-Aranha anteriores é celebrado como um dos pontos altos, trazendo carisma e emoção para o filme.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 21,
+            "de_n": 32,
+            "freq_pct": 65.6,
+            "lift_pp": 10.6,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 22,
+            "de_n": 39,
+            "freq_pct": 56.4,
+            "lift_pp": 28.9,
+            "acima_da_margem": true,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 11,
+            "de_n": 40,
+            "freq_pct": 27.5,
+            "lift_pp": -28.9,
+            "acima_da_margem": false,
+            "tema": "Excesso de fan service e nostalgia",
+            "exemplo_parafraseado": "Reviews criticam que o filme se apoia demais em referências e nostalgia, funcionando mais como um grande evento de fãs do que como uma obra cinematográfica coesa.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 4,
+            "de_n": 32,
+            "freq_pct": 12.5,
+            "lift_pp": -43.9,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "contraste",
+          "medianas": null,
+          "positivas": null
+        }
+      }
+    ],
+    "contraste": "tematico",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "execucoes/lotes/10-11-12-2026-12-07/spider-man-no-way-home/classificacao/consenso_verificado.jsonl",
+      "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  },
+  "proveniencia_llm": {
+    "sintese": {
+      "provider": "featherless",
+      "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "rotulagem": {
+      "provider": "featherless",
+      "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "classificacao": {
+      "fonte": "execucoes/lotes/10-11-12-2026-12-07/spider-man-no-way-home/classificacao/consenso_verificado.jsonl",
+      "sha256": "1b3fc512ca71dc4c84f01d4377fbefed4dd1fce01de1587687f5b22274a70d83"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "busca uma celebração nostálgica que reúna elementos das franquias anteriores",
+        "tema_origem": "POS-A",
+        "bucket_origem": "positivas",
+        "tema_texto": "Nostalgia e fanservice",
+        "rotulo_forca": "cerca de metade"
+      },
+      {
+        "texto": "se emociona com o reencontro dos três Homens-Aranha coroando a história do personagem",
+        "tema_origem": "POS-B",
+        "bucket_origem": "positivas",
+        "tema_texto": "Reencontro dos três Homens-Aranha",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "aprecia uma atuação intensa e assustadora que reafirme um vilão marcante",
+        "tema_origem": "POS-C",
+        "bucket_origem": "positivas",
+        "tema_texto": "Atuação de Willem Dafoe como Duende Verde",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "aceita conveniências de roteiro e falas explicativas, contanto que haja emoção forte",
+        "tema_origem": "POS-F",
+        "bucket_origem": "positivas",
+        "tema_texto": "Roteiro e conveniências da trama",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "se incomoda com nostalgia calculada que sustenta o apelo do filme",
+        "tema_origem": "NEG-A",
+        "bucket_origem": "negativas",
+        "tema_texto": "Nostalgia e fan service como muleta",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "se irrita com roteiro cheio de furos e situações forçadas",
+        "tema_origem": "NEG-B",
+        "bucket_origem": "negativas",
+        "tema_texto": "Roteiro incoerente e buracos de trama",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "lamenta vilões reduzidos a dispositivos de trama, sem a profundidade original",
+        "tema_origem": "NEG-C",
+        "bucket_origem": "negativas",
+        "tema_texto": "Personagens mal escritos e desperdiçados",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "evita humor repetitivo e alívio cômico que interrompe momentos emocionais",
+        "tema_origem": "NEG-E",
+        "bucket_origem": "negativas",
+        "tema_texto": "Humor forçado e constrangedor",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 78,
+        "peso_texto": "~78% das notas",
+        "nota_de_amostra": "amostra pequena"
+      },
+      "talvez_evite": {
+        "peso_pct": 4,
+        "peso_texto": "~4% das notas",
+        "nota_de_amostra": "amostra pequena"
+      }
+    },
+    "peso_meio": null,
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C",
+        "POS-F"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C",
+        "NEG-E"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [],
+      "talvez_evite": []
+    },
+    "descartadas": [],
+    "sem_condicao_publicavel": [],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": {
+      "n_reprovadas": 1,
+      "n_aplicadas": 1,
+      "n_saltadas_pelo_modelo": 0,
+      "n_descartadas": 0,
+      "n_recusadas_pelo_modelo": 0
+    },
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 4,
+    "indice_escolhido": 2,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 8,
+        "n_flags": 2,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 8,
+        "n_flags": 2,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 8,
+        "n_flags": 1,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 17435,
+      "completion_tokens": 1073,
+      "cache_hit_tokens": 15409,
+      "cache_miss_tokens": 2026
+    },
+    "latencia_s": 6.13,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

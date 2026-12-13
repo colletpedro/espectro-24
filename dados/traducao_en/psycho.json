@@ -5,7 +5,6 @@
  "titulo_en": "Psycho",
  "textos": {
   "Reviews consideram o filme arrastado e entediante, com trechos longos em que nada acontece, o que dificulta manter o interesse.": "Reviews consider the film slow and boring, with long stretches where nothing happens, which makes it hard to stay interested.",
-  "Superestimado e hype excessivo": "Overrated and excessive hype",
   "Pessoas dizem não entender o hype e acham que a fama e as notas altas não condizem com a qualidade real do filme.": "People say they do not understand the hype and think that the fame and high ratings do not match the real quality of the film.",
   "Envelheceu mal / datado": "Aged badly / dated",
   "Comentários apontam que o filme parece ultrapassado para os padrões atuais, com sustos previsíveis e efeitos que não causam mais impacto.": "Comments point out that the film feels outdated by current standards, with predictable scares and effects that no longer have impact.",
@@ -29,7 +28,6 @@
   "Hitchcock é elogiado por sua habilidade em construir suspense, pela direção precisa e inovadora, e por técnicas de filmagem que permanecem eficazes décadas depois.": "Hitchcock is praised for his skill in building suspense, for his precise, innovative direction, and for filming techniques that remain effective decades later.",
   "Atuação de Anthony Perkins como Norman Bates": "Anthony Perkins's performance as Norman Bates",
   "A performance de Anthony Perkins é vista como extraordinária, com expressões faciais sutis e uma qualidade moderna que se destaca do restante do elenco, tornando Norman Bates ao mesmo tempo estranho e cativante.": "Anthony Perkins's performance is seen as extraordinary, with subtle facial expressions and a modern quality that stands out from the rest of the cast, making Norman Bates at once strange and captivating.",
-  "Roteiro e reviravoltas envolventes": "Engaging script and twists",
   "O roteiro é considerado inteligente e cheio de reviravoltas que surpreendem mesmo quem já conhece a história, mantendo o espectador envolvido do início ao fim.": "The script is considered clever and full of twists that surprise even those who already know the story, keeping the viewer engaged from beginning to end.",
   "Trilha sonora e design de som marcantes": "Striking score and sound design",
   "A trilha sonora de Bernard Herrmann é destacada como icônica, especialmente o som estridente que intensifica as cenas de tensão, e o design de som é considerado extremamente eficaz.": "Bernard Herrmann's score is highlighted as iconic, especially the shrill sound that intensifies the tense scenes, and the sound design is considered extremely effective.",
@@ -45,6 +43,8 @@
  },
  "_orfaos": {
   "tolera atuações teatralizadas, embora o intérprete de Norman se destaque": "tolerate theatrical performances, even though the actor who plays Norman stands out",
-  "aceita as críticas, mas busca fotografia em preto e branco bonita e bem construída": "accept the criticism but look for beautiful, well-built black-and-white cinematography"
+  "aceita as críticas, mas busca fotografia em preto e branco bonita e bem construída": "accept the criticism but look for beautiful, well-built black-and-white cinematography",
+  "Superestimado e hype excessivo": "Overrated and excessive hype",
+  "Roteiro e reviravoltas envolventes": "Engaging script and twists"
  }
 }

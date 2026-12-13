@@ -6,7 +6,6 @@
  "textos": {
   "Estereótipos raciais e representação": "Racial stereotypes and representation",
   "O filme reforça clichês raciais ao retratar o homem negro da periferia como inculto e dependente do branco rico para se civilizar.": "The film reinforces racial clichés by portraying the Black man from the periphery as uneducated and dependent on the rich white man to become civilized.",
-  "Clichês e previsibilidade": "Clichés and predictability",
   "A trama é previsível e repleta de lugares-comuns, com uma estrutura de histórias infantis que não surpreende em momento algum.": "The plot is predictable and full of commonplaces, with a fairy-tale structure that never surprises.",
   "Misoginia e piadas problemáticas": "Misogyny and problematic jokes",
   "As piadas machistas e o tratamento das mulheres como objetos são incômodos e tornam o filme datado.": "The sexist jokes and the treatment of women as objects are uncomfortable and make the film feel dated.",
@@ -49,6 +48,7 @@
  },
  "_orfaos": {
   "Atuações e química do elenco": "Performances and cast chemistry",
-  "tolera atuações irregulares e roteiro fraco, apesar da química entre os protagonistas": "tolerate uneven performances and a weak script, despite the chemistry between the leads"
+  "tolera atuações irregulares e roteiro fraco, apesar da química entre os protagonistas": "tolerate uneven performances and a weak script, despite the chemistry between the leads",
+  "Clichês e previsibilidade": "Clichés and predictability"
  }
 }

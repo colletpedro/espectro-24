@@ -706,6 +706,47 @@
    "titulo_difere_do_logo": false,
    "tmdb_id": 299534
   },
+  "avengers-infinity-war": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 2077,
+    "file_path": "/iiFFPJduveJnb6D2TYKL4AFJIFn.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 5634,
+    "medida_w500": {
+     "altura_medida": 184,
+     "contraste_wcag": 5.264,
+     "croma_medio": 0.5377,
+     "fracao_escura": 0.1694,
+     "fracao_opaca": 0.5797,
+     "largura_medida": 499,
+     "luminancia_media": 0.4553,
+     "luminancia_relativa_media": 0.2427,
+     "pixels_opacos": 53225,
+     "saturacao_media": 0.8312,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Avengers: Infinity War",
+    "vote_average": 3.334,
+    "vote_count": 2
+   },
+   "logos_disponiveis": {
+    "en": 14,
+    "outros_ignorados": 0,
+    "sem_idioma": 2
+   },
+   "logos_total": 16,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 299536
+  },
   "back-to-the-future": {
    "classe": "claro",
    "classe_medida": "claro",
@@ -1239,6 +1280,47 @@
    "titulo_difere_do_logo": false,
    "tmdb_id": 11216
   },
+  "coco-2017": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 583,
+    "file_path": "/pLlaM6lXpKbwVCUdsqJ7axwb5UF.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 1330,
+    "medida_w500": {
+     "altura_medida": 219,
+     "contraste_wcag": 6.809,
+     "croma_medio": 0.8553,
+     "fracao_escura": 0.0,
+     "fracao_opaca": 0.4502,
+     "largura_medida": 500,
+     "luminancia_media": 0.5062,
+     "luminancia_relativa_media": 0.3286,
+     "pixels_opacos": 49296,
+     "saturacao_media": 0.89,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Coco",
+    "vote_average": 3.334,
+    "vote_count": 1
+   },
+   "logos_disponiveis": {
+    "en": 11,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 11,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 354912
+  },
   "conclave": {
    "classe": "claro",
    "classe_medida": "claro",
@@ -1403,6 +1485,47 @@
    "titulo_difere_do_logo": false,
    "tmdb_id": 152532
   },
+  "dead-poets-society": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 1299,
+    "file_path": "/o7PJJbF7DspzQ82jORDgn0pCPXz.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 1469,
+    "medida_w500": {
+     "altura_medida": 442,
+     "contraste_wcag": 18.874,
+     "croma_medio": 0.0,
+     "fracao_escura": 0.0,
+     "fracao_opaca": 0.1576,
+     "largura_medida": 500,
+     "luminancia_media": 0.9998,
+     "luminancia_relativa_media": 0.9995,
+     "pixels_opacos": 34827,
+     "saturacao_media": 0.0,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Dead Poets Society",
+    "vote_average": 1.75,
+    "vote_count": 2
+   },
+   "logos_disponiveis": {
+    "en": 7,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 7,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 207
+  },
   "detachment": {
    "classe": "claro",
    "classe_medida": "claro",
@@ -1443,6 +1566,47 @@
    "reutiliza_logo_pt": false,
    "titulo_difere_do_logo": false,
    "tmdb_id": 74308
+  },
+  "die-hard": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 258,
+    "file_path": "/lfEMBNbqS1qNVaQt0ZfKcVJf99d.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 1913,
+    "medida_w500": {
+     "altura_medida": 67,
+     "contraste_wcag": 3.908,
+     "croma_medio": 0.7376,
+     "fracao_escura": 0.0,
+     "fracao_opaca": 0.6152,
+     "largura_medida": 497,
+     "luminancia_media": 0.2896,
+     "luminancia_relativa_media": 0.1673,
+     "pixels_opacos": 20485,
+     "saturacao_media": 0.8491,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Die Hard",
+    "vote_average": 3.334,
+    "vote_count": 2
+   },
+   "logos_disponiveis": {
+    "en": 10,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 10,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 562
   },
   "district-9": {
    "classe": "claro",
@@ -1812,6 +1976,47 @@
    "reutiliza_logo_pt": false,
    "titulo_difere_do_logo": false,
    "tmdb_id": 7347
+  },
+  "elite-squad-the-enemy-within": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 193,
+    "file_path": "/1mvcHDmppdaNRcdoASMuVxqSkJZ.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 798,
+    "medida_w500": {
+     "altura_medida": 121,
+     "contraste_wcag": 6.958,
+     "croma_medio": 0.0216,
+     "fracao_escura": 0.24,
+     "fracao_opaca": 0.4566,
+     "largura_medida": 500,
+     "luminancia_media": 0.521,
+     "luminancia_relativa_media": 0.3369,
+     "pixels_opacos": 27625,
+     "saturacao_media": 0.0416,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Elite Squad: The Enemy Within",
+    "vote_average": 3.334,
+    "vote_count": 3
+   },
+   "logos_disponiveis": {
+    "en": 2,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 2,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 47931
   },
   "eternal-sunshine-of-the-spotless-mind": {
    "classe": "claro",
@@ -2304,6 +2509,88 @@
    "reutiliza_logo_pt": false,
    "titulo_difere_do_logo": false,
    "tmdb_id": 98
+  },
+  "gone-girl": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 252,
+    "file_path": "/9XppjJk4i9tk8q4NWIPcs4pVm0w.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 2354,
+    "medida_w500": {
+     "altura_medida": 54,
+     "contraste_wcag": 18.883,
+     "croma_medio": 0.0,
+     "fracao_escura": 0.0,
+     "fracao_opaca": 0.333,
+     "largura_medida": 500,
+     "luminancia_media": 1.0,
+     "luminancia_relativa_media": 1.0,
+     "pixels_opacos": 8992,
+     "saturacao_media": 0.0,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Gone Girl",
+    "vote_average": 3.334,
+    "vote_count": 1
+   },
+   "logos_disponiveis": {
+    "en": 13,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 13,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 210577
+  },
+  "good-will-hunting": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 104,
+    "file_path": "/3rY7Kng9sjgoWodYRYB7EBQYq4E.svg",
+    "file_type": "svg",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 1210,
+    "medida_w500": {
+     "altura_medida": 44,
+     "contraste_wcag": 18.869,
+     "croma_medio": 0.0,
+     "fracao_escura": 0.0,
+     "fracao_opaca": 0.1539,
+     "largura_medida": 500,
+     "luminancia_media": 0.9997,
+     "luminancia_relativa_media": 0.9992,
+     "pixels_opacos": 3386,
+     "saturacao_media": 0.0,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Good Will Hunting",
+    "vote_average": 5.786,
+    "vote_count": 6
+   },
+   "logos_disponiveis": {
+    "en": 7,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 7,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 489
   },
   "goodfellas": {
    "classe": "claro",
@@ -2837,6 +3124,47 @@
    "reutiliza_logo_pt": false,
    "titulo_difere_do_logo": false,
    "tmdb_id": 16869
+  },
+  "inside-out-2015": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 721,
+    "file_path": "/rm7EZqB4AupYzoj0yPPMpyhsOO0.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 898,
+    "medida_w500": {
+     "altura_medida": 401,
+     "contraste_wcag": 14.695,
+     "croma_medio": 0.1214,
+     "fracao_escura": 0.1863,
+     "fracao_opaca": 0.3204,
+     "largura_medida": 500,
+     "luminancia_media": 0.817,
+     "luminancia_relativa_media": 0.7671,
+     "pixels_opacos": 64238,
+     "saturacao_media": 0.2206,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Inside Out",
+    "vote_average": 3.334,
+    "vote_count": 1
+   },
+   "logos_disponiveis": {
+    "en": 5,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 5,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 150540
   },
   "interstellar": {
    "classe": "claro",
@@ -4068,6 +4396,47 @@
    "titulo_difere_do_logo": false,
    "tmdb_id": 532639
   },
+  "pirates-of-the-caribbean-the-curse-of-the-black-pearl": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 178,
+    "file_path": "/o0s0xqUcaWWv0Kh3QYmfxSQjmPD.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 790,
+    "medida_w500": {
+     "altura_medida": 113,
+     "contraste_wcag": 4.665,
+     "croma_medio": 0.1131,
+     "fracao_escura": 0.3336,
+     "fracao_opaca": 0.2644,
+     "largura_medida": 500,
+     "luminancia_media": 0.4063,
+     "luminancia_relativa_media": 0.2094,
+     "pixels_opacos": 14936,
+     "saturacao_media": 0.2573,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Pirates of the Caribbean: The Curse of the Black Pearl",
+    "vote_average": 0.166,
+    "vote_count": 1
+   },
+   "logos_disponiveis": {
+    "en": 8,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 8,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 22
+  },
   "platoon": {
    "classe": "claro",
    "classe_medida": "claro",
@@ -4806,6 +5175,47 @@
    "titulo_difere_do_logo": false,
    "tmdb_id": 808
   },
+  "shrek-2": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 304,
+    "file_path": "/3xIgLhQhqQOeRXbYIOi4rYkFulH.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 1276,
+    "medida_w500": {
+     "altura_medida": 119,
+     "contraste_wcag": 5.803,
+     "croma_medio": 0.3743,
+     "fracao_escura": 0.1221,
+     "fracao_opaca": 0.3693,
+     "largura_medida": 500,
+     "luminancia_media": 0.5046,
+     "luminancia_relativa_media": 0.2727,
+     "pixels_opacos": 21975,
+     "saturacao_media": 0.6432,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Shrek 2",
+    "vote_average": 3.334,
+    "vote_count": 1
+   },
+   "logos_disponiveis": {
+    "en": 10,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 10,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 809
+  },
   "shutter-island": {
    "classe": "claro",
    "classe_medida": "claro",
@@ -5093,6 +5503,47 @@
    "titulo_difere_do_logo": false,
    "tmdb_id": 324857
   },
+  "spider-man-no-way-home": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 1132,
+    "file_path": "/9xjIoK8eGVvMdiqwUQbEBUeh9Ej.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 3662,
+    "medida_w500": {
+     "altura_medida": 155,
+     "contraste_wcag": 9.774,
+     "croma_medio": 0.2528,
+     "fracao_escura": 0.2745,
+     "fracao_opaca": 0.3901,
+     "largura_medida": 500,
+     "luminancia_media": 0.5881,
+     "luminancia_relativa_media": 0.4935,
+     "pixels_opacos": 30236,
+     "saturacao_media": 0.4124,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Spider-Man: No Way Home",
+    "vote_average": 10.0,
+    "vote_count": 4
+   },
+   "logos_disponiveis": {
+    "en": 24,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 24,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 634649
+  },
   "spirited-away": {
    "classe": "claro",
    "classe_medida": "claro",
@@ -5216,6 +5667,47 @@
    "titulo_difere_do_logo": false,
    "tmdb_id": 1008042
   },
+  "taxi-driver": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 326,
+    "file_path": "/5jdAstL71FuDsG10HVI5a8NXftJ.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 2298,
+    "medida_w500": {
+     "altura_medida": 71,
+     "contraste_wcag": 10.965,
+     "croma_medio": 0.8437,
+     "fracao_escura": 0.0,
+     "fracao_opaca": 0.5395,
+     "largura_medida": 500,
+     "luminancia_media": 0.7429,
+     "luminancia_relativa_media": 0.5597,
+     "pixels_opacos": 19152,
+     "saturacao_media": 0.8696,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Taxi Driver",
+    "vote_average": 3.334,
+    "vote_count": 1
+   },
+   "logos_disponiveis": {
+    "en": 8,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 8,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 103
+  },
   "terminator-2-judgment-day": {
    "classe": "claro",
    "classe_medida": "claro",
@@ -5256,6 +5748,47 @@
    "reutiliza_logo_pt": false,
    "titulo_difere_do_logo": false,
    "tmdb_id": 280
+  },
+  "the-batman": {
+   "classe": "escuro_cor",
+   "classe_medida": "escuro_cor",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 1148,
+    "file_path": "/haibnO2TycgulXD1Fj7b94L9m9E.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 2634,
+    "medida_w500": {
+     "altura_medida": 218,
+     "contraste_wcag": 2.913,
+     "croma_medio": 0.5181,
+     "fracao_escura": 0.3449,
+     "fracao_opaca": 0.5988,
+     "largura_medida": 500,
+     "luminancia_media": 0.2483,
+     "luminancia_relativa_media": 0.112,
+     "pixels_opacos": 65265,
+     "saturacao_media": 0.7785,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "The Batman",
+    "vote_average": 6.722,
+    "vote_count": 6
+   },
+   "logos_disponiveis": {
+    "en": 37,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 37,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 414906
   },
   "the-battle-of-algiers": {
    "classe": "claro",
@@ -5421,6 +5954,47 @@
    "titulo_difere_do_logo": false,
    "tmdb_id": 59239
   },
+  "the-conjuring": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 24,
+    "file_path": "/oFieLsWzLyaSh3fywpuSIq3gEit.svg",
+    "file_type": "svg",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 94,
+    "medida_w500": {
+     "altura_medida": 128,
+     "contraste_wcag": 18.87,
+     "croma_medio": 0.0,
+     "fracao_escura": 0.0,
+     "fracao_opaca": 0.2267,
+     "largura_medida": 499,
+     "luminancia_media": 0.9997,
+     "luminancia_relativa_media": 0.9993,
+     "pixels_opacos": 14477,
+     "saturacao_media": 0.0,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "The Conjuring",
+    "vote_average": 3.334,
+    "vote_count": 1
+   },
+   "logos_disponiveis": {
+    "en": 5,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 5,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 138843
+  },
   "the-dark-knight": {
    "classe": "claro",
    "classe_medida": "claro",
@@ -5502,6 +6076,47 @@
    "reutiliza_logo_pt": false,
    "titulo_difere_do_logo": false,
    "tmdb_id": 1422
+  },
+  "the-devil-wears-prada": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 1051,
+    "file_path": "/9spnkfdCZumIxLYD6C7sJ1DK5EO.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 1625,
+    "medida_w500": {
+     "altura_medida": 323,
+     "contraste_wcag": 11.06,
+     "croma_medio": 0.257,
+     "fracao_escura": 0.3627,
+     "fracao_opaca": 0.2076,
+     "largura_medida": 499,
+     "luminancia_media": 0.623,
+     "luminancia_relativa_media": 0.565,
+     "pixels_opacos": 33456,
+     "saturacao_media": 0.4128,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "The Devil Wears Prada",
+    "vote_average": 3.334,
+    "vote_count": 3
+   },
+   "logos_disponiveis": {
+    "en": 4,
+    "outros_ignorados": 0,
+    "sem_idioma": 1
+   },
+   "logos_total": 5,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 350
   },
   "the-gentlemen": {
    "classe": "claro",
@@ -5707,6 +6322,47 @@
    "reutiliza_logo_pt": false,
    "titulo_difere_do_logo": false,
    "tmdb_id": 497
+  },
+  "the-hangover": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 273,
+    "file_path": "/zGE94lRWDqIB84MSnG8lPxHfSS.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 1274,
+    "medida_w500": {
+     "altura_medida": 107,
+     "contraste_wcag": 18.158,
+     "croma_medio": 0.1237,
+     "fracao_escura": 0.0,
+     "fracao_opaca": 0.3278,
+     "largura_medida": 500,
+     "luminancia_media": 0.9801,
+     "luminancia_relativa_media": 0.9597,
+     "pixels_opacos": 17539,
+     "saturacao_media": 0.1242,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "The Hangover",
+    "vote_average": 3.334,
+    "vote_count": 1
+   },
+   "logos_disponiveis": {
+    "en": 2,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 2,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 18785
   },
   "the-hateful-eight": {
    "classe": "escuro_cor",
@@ -6528,6 +7184,47 @@
    "titulo_difere_do_logo": false,
    "tmdb_id": 35
   },
+  "the-sixth-sense": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 919,
+    "file_path": "/lrkzMNWdbk2o0ddLyqSxN3GSjRd.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 4319,
+    "medida_w500": {
+     "altura_medida": 106,
+     "contraste_wcag": 18.667,
+     "croma_medio": 0.0,
+     "fracao_escura": 0.0,
+     "fracao_opaca": 0.1547,
+     "largura_medida": 500,
+     "luminancia_media": 0.9947,
+     "luminancia_relativa_media": 0.988,
+     "pixels_opacos": 8197,
+     "saturacao_media": 0.0,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "The Sixth Sense",
+    "vote_average": 3.334,
+    "vote_count": 2
+   },
+   "logos_disponiveis": {
+    "en": 6,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 6,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 745
+  },
   "the-social-network": {
    "classe": "claro",
    "classe_medida": "claro",
@@ -6691,6 +7388,47 @@
    "reutiliza_logo_pt": true,
    "titulo_difere_do_logo": false,
    "tmdb_id": 4946
+  },
+  "the-terminator": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 555,
+    "file_path": "/6hBVMofGYDOC20yYiQeOnuHmK9d.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 3920,
+    "medida_w500": {
+     "altura_medida": 71,
+     "contraste_wcag": 4.78,
+     "croma_medio": 0.0825,
+     "fracao_escura": 0.4059,
+     "fracao_opaca": 0.4349,
+     "largura_medida": 500,
+     "luminancia_media": 0.3819,
+     "luminancia_relativa_media": 0.2158,
+     "pixels_opacos": 15440,
+     "saturacao_media": 0.2251,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "The Terminator",
+    "vote_average": 3.334,
+    "vote_count": 1
+   },
+   "logos_disponiveis": {
+    "en": 6,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 6,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 218
   },
   "the-truman-show": {
    "classe": "claro",
@@ -7101,6 +7839,47 @@
    "reutiliza_logo_pt": false,
    "titulo_difere_do_logo": false,
    "tmdb_id": 473033
+  },
+  "up": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 506,
+    "file_path": "/xi23eSwoibr5XeuZWBkTIBcA8O2.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 1319,
+    "medida_w500": {
+     "altura_medida": 192,
+     "contraste_wcag": 18.883,
+     "croma_medio": 0.0,
+     "fracao_escura": 0.0,
+     "fracao_opaca": 0.4814,
+     "largura_medida": 500,
+     "luminancia_media": 1.0,
+     "luminancia_relativa_media": 1.0,
+     "pixels_opacos": 46215,
+     "saturacao_media": 0.0,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Up",
+    "vote_average": 3.334,
+    "vote_count": 1
+   },
+   "logos_disponiveis": {
+    "en": 5,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 5,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 14160
   },
   "vertigo": {
    "classe": "claro",

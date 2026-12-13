@@ -1,0 +1,1355 @@
+{
+  "slug": "taxi-driver",
+  "data_coleta": "2026-12-07T02:13:27-03:00",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 2677191,
+  "reviews_url": "https://letterboxd.com/film/taxi-driver/reviews/",
+  "ficha": {
+    "titulo": "Taxi Driver: Motorista de Táxi",
+    "sinopse_oficial": "Veterano de guerra mentalmente instável trabalha como taxista em Nova York. Decadência e desprezo alimentam seu desejo de ação violenta.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Crime",
+      "Drama"
+    ],
+    "duracao_min": 114,
+    "diretor": "Martin Scorsese",
+    "diretor_transliterado": false,
+    "ano": 1976,
+    "data_estreia": "1976-02-09",
+    "fonte": "tmdb",
+    "tmdb_id": 103,
+    "tmdb_fetched_at": "2026-12-07T05:16:28+00:00",
+    "poster_path": "/hvJvOYRrF9xxvNzg2Jd9PYWu7c3.jpg",
+    "poster_largura": 1000,
+    "poster_altura": 1500,
+    "backdrop_paths": [
+      "/9uddYYTNcLWpzUkl5iw1RUYhLhY.jpg",
+      "/6aoyUbvu0419XLKLIMoH0TkEicH.jpg",
+      "/5MVSXJieOhbyZudCnV1H4YJpfPV.jpg",
+      "/a58oc5qGNazb3QOxEH8eG5S7gjr.jpg",
+      "/orjyEE9ZcMefTsN8zT5ryQTdkIz.jpg",
+      "/fhejfyX20tyF0s65CIf27wOuH9G.jpg",
+      "/phfNkch8HnQtWtuDXXGfE7u2rMj.jpg",
+      "/pz7BEhb5TiaJFCAj97mpEUB01bV.jpg",
+      "/gRqLZxdDYF13vf04mC7Q33fIOBt.jpg",
+      "/xgRXpz9BvFuYqIqMEFCL1KsQ3yr.jpg"
+    ],
+    "backdrop_path": "/9uddYYTNcLWpzUkl5iw1RUYhLhY.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160,
+    "poster_sem_texto_path": "/3wY7lD1lD3H7XHMr9uXKixkJnUa.jpg",
+    "poster_sem_texto_largura": 2000,
+    "poster_sem_texto_altura": 3000,
+    "galeria_stills": [
+      {
+        "still_path": "/9uddYYTNcLWpzUkl5iw1RUYhLhY.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/6aoyUbvu0419XLKLIMoH0TkEicH.jpg",
+        "still_largura": 2000,
+        "still_altura": 1125
+      },
+      {
+        "still_path": "/cesqcNSFxqYJwJ6PQxt4qU8yhj1.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/yu2kQTsQ4wQy2Dp9BbyQrtC0qcs.jpg",
+        "still_largura": 1808,
+        "still_altura": 1017
+      },
+      {
+        "still_path": "/bjY8I16jze9XWVwpWXxOhB0oysS.jpg",
+        "still_largura": 3299,
+        "still_altura": 1856
+      },
+      {
+        "still_path": "/1bvhhlPoepPnyiw2Tcf55f7yUoo.jpg",
+        "still_largura": 1849,
+        "still_altura": 1040
+      },
+      {
+        "still_path": "/ktyiG6ScORaazYz9QCh0LcSj6X0.jpg",
+        "still_largura": 2129,
+        "still_altura": 1196
+      },
+      {
+        "still_path": "/eOQQqK6PdZqCfoM3UIMUpn1NLCg.jpg",
+        "still_largura": 1819,
+        "still_altura": 1023
+      },
+      {
+        "still_path": "/gzsanMYmMo0tvmUPVEBmJ55t2Xm.jpg",
+        "still_largura": 1845,
+        "still_altura": 1038
+      },
+      {
+        "still_path": "/lKw5fgwl0iXVxe52ugUGAIpoa4a.jpg",
+        "still_largura": 2456,
+        "still_altura": 1381
+      },
+      {
+        "still_path": "/rS2WeQbgY73MVbs4fX3w7XfqQUT.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/wiRqHLi2sAesD5Fkrtd3jYOwLUE.jpg",
+        "still_largura": 1920,
+        "still_altura": 1078
+      }
+    ],
+    "ano_fonte": null,
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "taxi-driver",
+      "titulo_letterboxd": "Taxi Driver",
+      "ano_letterboxd": 1976,
+      "tmdb_id_letterboxd": 103,
+      "tmdb_id_escolhido": 103,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "original_title",
+      "titulo_tmdb_correspondente": "Taxi Driver",
+      "ano_tmdb": 1976,
+      "ano_divergente": false
+    },
+    "paises": [
+      "US"
+    ],
+    "logo": null,
+    "titulo_difere_do_logo": false
+  },
+  "distribuicao": {
+    "n_notas_total": 2677191,
+    "por_nivel": {
+      "0.5": 7515,
+      "1.0": 17455,
+      "1.5": 12772,
+      "2.0": 60361,
+      "2.5": 63873,
+      "3.0": 266600,
+      "3.5": 320765,
+      "4.0": 793332,
+      "4.5": 417919,
+      "5.0": 716599
+    },
+    "por_bucket": {
+      "negativas": 4,
+      "medianas": 12,
+      "positivas": 84
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "taxi-driver",
+    "coletado_em": "2026-12-07T02:13:27-03:00",
+    "versao_coletor": "importacao_manual",
+    "ordenacao_usada": "importacao_manual",
+    "histograma_bruto": {
+      "0.5": 7515,
+      "1.0": 17455,
+      "1.5": 12772,
+      "2.0": 60361,
+      "2.5": 63873,
+      "3.0": 266600,
+      "3.5": 320765,
+      "4.0": 793332,
+      "4.5": 417919,
+      "5.0": 716599
+    },
+    "total_notas": 2677191,
+    "contagem_bruta_por_nivel": {
+      "0.5": 36,
+      "1.0": 36,
+      "1.5": 36,
+      "2.0": 36,
+      "2.5": 108,
+      "3.0": 108,
+      "3.5": 36,
+      "4.0": 36,
+      "4.5": 36,
+      "5.0": 36
+    },
+    "ano_lancamento": 1976,
+    "ano_fonte": "importacao_manual",
+    "identidade_letterboxd": {
+      "slug": "taxi-driver",
+      "titulo": "Taxi Driver",
+      "ano": 1976,
+      "tmdb_id_letterboxd": 103,
+      "fonte": "importacao_manual"
+    },
+    "importacao_manual": {
+      "origem": "importacao_manual",
+      "importado_em": "2026-12-07T05:39:43+00:00",
+      "arquivos": {
+        "meta": {
+          "nome": "meta.json",
+          "sha256": "2fcee541cc1dcea16f6839816b09d2ba4240ed3ac01dd0c172533e2525da7844"
+        },
+        "reviews": {
+          "nome": "reviews.jsonl",
+          "sha256": "a84c7a7265932fbd854c7c5df54395ff30508cd644aa3b543715a8400afab6e7"
+        }
+      },
+      "n_linhas_arquivo": 504,
+      "n_linhas_descartadas": 0,
+      "linhas_descartadas": [],
+      "n_duplicadas_no_arquivo": 0,
+      "n_ja_existentes_por_id": 0,
+      "n_ja_existentes_por_url": 0,
+      "n_novas": 504,
+      "formato": "espectro-export-v1",
+      "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+      "reviews_sem_data": 12,
+      "janela_temporal": "nao_calculada (depende de data)",
+      "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+      "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+      "texto": "integral declarado pelo exportador (truncada=false)",
+      "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+      "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+    },
+    "paises_tmdb": [
+      "US"
+    ]
+  },
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 23,
+      "composicao_alvo": {
+        "0.5": 3,
+        "1.0": 7,
+        "1.5": 5,
+        "2.0": 25
+      },
+      "composicao_atingida": {
+        "0.5": 8,
+        "1.0": 10,
+        "1.5": 3,
+        "2.0": 2
+      },
+      "cascata_por_degrau": {
+        "150": 23
+      },
+      "deficit_redistribuido": 8,
+      "distribuicao_pagina_origem": {
+        "n": 23,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 23,
+        "min": "2026-11-19",
+        "max": "2026-12-06",
+        "p5": "2026-11-20",
+        "p50": "2026-11-29",
+        "p95": "2026-12-06"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 8,
+          "n_alvo": 3,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 26,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 26,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 10,
+          "n_alvo": 7,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 25,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 25,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 3,
+          "n_alvo": 5,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 31,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 31,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 2,
+          "n_alvo": 25,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 34,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 34,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "ritmo lento e tédio",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 23,
+          "exemplo_parafraseado": "O filme é arrastado e entediante, com diálogos monótonos e uma sensação de que nada acontece, levando o espectador a acelerar a reprodução ou quase dormir.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "protagonista moralmente repulsivo",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 23,
+          "exemplo_parafraseado": "O personagem principal é visto como doentio, nojento e desconectado da realidade, gerando desconforto e preocupação em quem admira o filme.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "romantização ou justificação da violência e misoginia",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 23,
+          "exemplo_parafraseado": "Críticas apontam que o filme normaliza comportamentos obsessivos e violentos, tratando o protagonista como vítima da sociedade e reforçando uma fantasia masculina problemática.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "trilha sonora e estilo visual não compensam",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 23,
+          "exemplo_parafraseado": "Apesar de elogios à fotografia e à música, estes elementos são considerados insuficientes para salvar a experiência, e a repetição da trilha chega a incomodar.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "desconexão com o público moderno",
+          "mencoes_aproximadas": 3,
+          "n_reviews_analisadas": 23,
+          "exemplo_parafraseado": "Espectadores relatam que o filme não desperta interesse ou identificação, parecendo datado e exigindo um esforço de análise que não se justifica.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "representação racial estereotipada",
+          "mencoes_aproximadas": 2,
+          "n_reviews_analisadas": 23,
+          "exemplo_parafraseado": "O longa é acusado de retratar pessoas negras apenas como criminosos, cafetões ou figuras degradantes, sem contrapeso, o que reforça estereótipos racistas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews negativas destacam tédio, repulsa pelo protagonista e incômodo com a abordagem moral e racial do filme, considerando que os aspectos técnicos não compensam a experiência. Este grupo específico vê a obra como superestimada e desconectada de suas expectativas.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 4
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "2.5": 8,
+        "3.0": 32
+      },
+      "composicao_atingida": {
+        "2.5": 8,
+        "3.0": 32
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 0,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2026-08-17",
+        "max": "2026-12-06",
+        "p5": "2026-11-27",
+        "p50": "2026-12-05",
+        "p95": "2026-12-06"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 8,
+          "n_alvo": 8,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 3,
+          "n_descartadas_curtas": 85,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 3,
+            "abaixo_min_chars": 85,
+            "excedente_cota": 12,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 32,
+          "n_alvo": 32,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 3,
+          "n_descartadas_curtas": 73,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 3,
+            "abaixo_min_chars": 73,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Ritmo lento e arrastado",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews deste grupo consideram que o filme se arrasta em certos momentos, com passagens que poderiam ser mais curtas ou melhor aproveitadas, chegando a provocar sono em espectadores.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias reviews deste grupo consideram que o filme se arrasta em diversos momentos, com passagens que poderiam ser mais curtas ou melhor aproveitadas, chegando a provocar sono em alguns espectadores."
+        },
+        {
+          "tema": "Superestimado / expectativa frustrada",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As reviews medianas afirmam que a obra é superestimada e não corresponde à fama que carrega, deixando uma sensação de decepção diante das altas expectativas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Boa parte das reviews medianas afirma que a obra é superestimada e não corresponde à fama que carrega, deixando uma sensação de decepção diante das altas expectativas."
+        },
+        {
+          "tema": "Fotografia e trilha sonora elogiadas",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Mesmo entre as críticas medianas, espectadores destacam a qualidade da fotografia, da trilha sonora e da ambientação da Nova York retratada, considerando esses os pontos mais fortes do filme.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Mesmo entre as críticas medianas, muitos destacam a qualidade da fotografia, da trilha sonora e da ambientação da Nova York retratada, considerando esses os pontos mais fortes do filme."
+        },
+        {
+          "tema": "Atuação de De Niro",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A performance de Robert De Niro é elogiada como intensa e convincente, ainda que isso não baste para que essas reviews considerem o filme como um todo satisfatório.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A performance de Robert De Niro é frequentemente elogiada como intensa e convincente, ainda que isso não baste para que essas reviews considerem o filme como um todo satisfatório."
+        },
+        {
+          "tema": "Protagonista problemático e desconexão",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews medianas relatam dificuldade em se conectar com o protagonista ou com a história, achando o personagem desagradável ou mal desenvolvido, o que prejudica o envolvimento com o filme.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews medianas relatam dificuldade em se conectar com o protagonista ou com a história, achando o personagem desagradável ou mal desenvolvido, o que prejudica o envolvimento com o filme."
+        },
+        {
+          "tema": "Roteiro e desenvolvimento questionados",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Espectadores consideram o roteiro pouco coeso ou mal desenvolvido, com mudanças de tom e de foco que soam abruptas ou sem substância suficiente para sustentar a narrativa.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Há quem considere o roteiro pouco coeso ou mal desenvolvido, com mudanças de tom e de foco que soam abruptas ou sem substância suficiente para sustentar a narrativa."
+        }
+      ],
+      "observacao_geral": "As reviews medianas apontam para uma recepção morna: reconhecem qualidades técnicas e a atuação de De Niro, mas criticam o ritmo arrastado, a falta de conexão com o protagonista e a sensação de que o filme é superestimado. Este grupo específico não parece ter sido conquistado pela obra, permanecendo dividido entre o apreço por seus elementos formais e a insatisfação com a experiência geral.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 12
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "3.5": 6,
+        "4.0": 14,
+        "4.5": 7,
+        "5.0": 13
+      },
+      "composicao_atingida": {
+        "3.5": 9,
+        "4.0": 12,
+        "4.5": 8,
+        "5.0": 11
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 4,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2026-03-28",
+        "max": "2026-12-07",
+        "p5": "2026-11-27",
+        "p50": "2026-12-06",
+        "p95": "2026-12-07"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 9,
+          "n_alvo": 6,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 25,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 25,
+            "excedente_cota": 2,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 12,
+          "n_alvo": 14,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 24,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 24,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 8,
+          "n_alvo": 7,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 27,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 27,
+            "excedente_cota": 1,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 11,
+          "n_alvo": 13,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 24,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 24,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Solidão e isolamento",
+          "mencoes_aproximadas": 18,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As reviews destacam como o protagonista, cercado por multidões numa cidade grande, permanece profundamente sozinho, e como o filme retrata esse vazio existencial.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Atuação de Robert De Niro",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews elogiam a performance de De Niro, considerando-a magnética e capaz de transmitir a complexidade psicológica do personagem.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitas reviews elogiam a performance de De Niro, considerando-a magnética e capaz de transmitir a complexidade psicológica do personagem."
+        },
+        {
+          "tema": "Fotografia e estética de Nova York",
+          "mencoes_aproximadas": 11,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A fotografia suja e noturna de Nova York é bastante elogiada, com a cidade retratada de forma opressiva e ao mesmo tempo bela.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Trilha sonora e atmosfera",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A trilha sonora jazzística é mencionada como fundamental para criar a atmosfera melancólica e imersiva do filme.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Ritmo lento",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews consideram o ritmo por vezes arrastado, embora vejam isso como parte da construção da tensão e do desconforto.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews consideram o ritmo por vezes arrastado, embora muitas vezes vejam isso como parte da construção da tensão e do desconforto."
+        },
+        {
+          "tema": "Personagem complexo e alienação",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O protagonista é descrito como alguém incapaz de se conectar genuinamente, cuja solidão e alienação gradualmente o consomem.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews positivas destacam a solidão e a alienação do protagonista, a atuação de De Niro, a fotografia e a trilha sonora, além de apontarem o ritmo lento como um ponto que, para alguns, intensifica a experiência.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 84
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 23,
+      "limiar_pp": 30.11
+    },
+    "margem_lift_pp": 30.11,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 4,
+            "de_n": 23,
+            "freq_pct": 17.4,
+            "lift_pp": -7.6,
+            "acima_da_margem": false,
+            "tema": "ritmo lento e tédio",
+            "exemplo_parafraseado": "O filme é arrastado e entediante, com diálogos monótonos e uma sensação de que nada acontece, levando o espectador a acelerar a reprodução ou quase dormir.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 10,
+            "de_n": 40,
+            "freq_pct": 25.0,
+            "lift_pp": 7.6,
+            "acima_da_margem": false,
+            "tema": "Ritmo lento e arrastado",
+            "exemplo_parafraseado": "Reviews deste grupo consideram que o filme se arrasta em certos momentos, com passagens que poderiam ser mais curtas ou melhor aproveitadas, chegando a provocar sono em espectadores.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 3,
+            "de_n": 40,
+            "freq_pct": 7.5,
+            "lift_pp": -17.5,
+            "acima_da_margem": false,
+            "tema": "Ritmo lento",
+            "exemplo_parafraseado": "Reviews consideram o ritmo por vezes arrastado, embora vejam isso como parte da construção da tensão e do desconforto.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 1,
+            "de_n": 23,
+            "freq_pct": 4.3,
+            "lift_pp": -33.2,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 12,
+            "de_n": 40,
+            "freq_pct": 30.0,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": "Atuação de De Niro",
+            "exemplo_parafraseado": "A performance de Robert De Niro é elogiada como intensa e convincente, ainda que isso não baste para que essas reviews considerem o filme como um todo satisfatório.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 15,
+            "de_n": 40,
+            "freq_pct": 37.5,
+            "lift_pp": 7.5,
+            "acima_da_margem": false,
+            "tema": "Atuação de Robert De Niro",
+            "exemplo_parafraseado": "Reviews elogiam a performance de De Niro, considerando-a magnética e capaz de transmitir a complexidade psicológica do personagem.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 7,
+            "de_n": 23,
+            "freq_pct": 30.4,
+            "lift_pp": -14.6,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 13,
+            "de_n": 40,
+            "freq_pct": 32.5,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": "Fotografia e trilha sonora elogiadas",
+            "exemplo_parafraseado": "Mesmo entre as críticas medianas, espectadores destacam a qualidade da fotografia, da trilha sonora e da ambientação da Nova York retratada, considerando esses os pontos mais fortes do filme.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 18,
+            "de_n": 40,
+            "freq_pct": 45.0,
+            "lift_pp": 12.5,
+            "acima_da_margem": false,
+            "tema": "Fotografia e estética de Nova York",
+            "exemplo_parafraseado": "A fotografia suja e noturna de Nova York é bastante elogiada, com a cidade retratada de forma opressiva e ao mesmo tempo bela.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 16,
+            "de_n": 23,
+            "freq_pct": 69.6,
+            "lift_pp": -15.4,
+            "acima_da_margem": false,
+            "tema": "protagonista moralmente repulsivo",
+            "exemplo_parafraseado": "O personagem principal é visto como doentio, nojento e desconectado da realidade, gerando desconforto e preocupação em quem admira o filme.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 31,
+            "de_n": 40,
+            "freq_pct": 77.5,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": "Protagonista problemático e desconexão",
+            "exemplo_parafraseado": "Reviews medianas relatam dificuldade em se conectar com o protagonista ou com a história, achando o personagem desagradável ou mal desenvolvido, o que prejudica o envolvimento com o filme.",
+            "temas_no_mesmo_eixo": [
+              "Roteiro e desenvolvimento questionados"
+            ]
+          },
+          "positivas": {
+            "mencoes": 34,
+            "de_n": 40,
+            "freq_pct": 85.0,
+            "lift_pp": 7.5,
+            "acima_da_margem": false,
+            "tema": "Solidão e isolamento",
+            "exemplo_parafraseado": "As reviews destacam como o protagonista, cercado por multidões numa cidade grande, permanece profundamente sozinho, e como o filme retrata esse vazio existencial.",
+            "temas_no_mesmo_eixo": [
+              "Personagem complexo e alienação"
+            ]
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 5,
+            "de_n": 23,
+            "freq_pct": 21.7,
+            "lift_pp": -8.3,
+            "acima_da_margem": false,
+            "tema": "trilha sonora e estilo visual não compensam",
+            "exemplo_parafraseado": "Apesar de elogios à fotografia e à música, estes elementos são considerados insuficientes para salvar a experiência, e a repetição da trilha chega a incomodar.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 12,
+            "de_n": 40,
+            "freq_pct": 30.0,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 12,
+            "de_n": 40,
+            "freq_pct": 30.0,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": "Trilha sonora e atmosfera",
+            "exemplo_parafraseado": "A trilha sonora jazzística é mencionada como fundamental para criar a atmosfera melancólica e imersiva do filme.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 6,
+            "de_n": 23,
+            "freq_pct": 26.1,
+            "lift_pp": -33.9,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 8,
+            "de_n": 40,
+            "freq_pct": 20.0,
+            "lift_pp": -40.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 24,
+            "de_n": 40,
+            "freq_pct": 60.0,
+            "lift_pp": 33.9,
+            "acima_da_margem": true,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": "frequencia_e_contraste"
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 10,
+            "de_n": 23,
+            "freq_pct": 43.5,
+            "lift_pp": -1.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 18,
+            "de_n": 40,
+            "freq_pct": 45.0,
+            "lift_pp": 1.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 15,
+            "de_n": 40,
+            "freq_pct": 37.5,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": "frequencia",
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 8,
+            "de_n": 23,
+            "freq_pct": 34.8,
+            "lift_pp": -2.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 15,
+            "de_n": 40,
+            "freq_pct": 37.5,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 14,
+            "de_n": 40,
+            "freq_pct": 35.0,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 9,
+            "de_n": 23,
+            "freq_pct": 39.1,
+            "lift_pp": -0.9,
+            "acima_da_margem": false,
+            "tema": "desconexão com o público moderno",
+            "exemplo_parafraseado": "Espectadores relatam que o filme não desperta interesse ou identificação, parecendo datado e exigindo um esforço de análise que não se justifica.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 16,
+            "de_n": 40,
+            "freq_pct": 40.0,
+            "lift_pp": 0.9,
+            "acima_da_margem": false,
+            "tema": "Superestimado / expectativa frustrada",
+            "exemplo_parafraseado": "As reviews medianas afirmam que a obra é superestimada e não corresponde à fama que carrega, deixando uma sensação de decepção diante das altas expectativas.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 5,
+            "de_n": 40,
+            "freq_pct": 12.5,
+            "lift_pp": -27.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 12,
+            "de_n": 23,
+            "freq_pct": 52.2,
+            "lift_pp": 19.7,
+            "acima_da_margem": false,
+            "tema": "romantização ou justificação da violência e misoginia",
+            "exemplo_parafraseado": "Críticas apontam que o filme normaliza comportamentos obsessivos e violentos, tratando o protagonista como vítima da sociedade e reforçando uma fantasia masculina problemática.",
+            "temas_no_mesmo_eixo": [
+              "representação racial estereotipada"
+            ]
+          },
+          "medianas": {
+            "mencoes": 13,
+            "de_n": 40,
+            "freq_pct": 32.5,
+            "lift_pp": -19.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 7,
+            "de_n": 40,
+            "freq_pct": 17.5,
+            "lift_pp": -34.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": null,
+          "positivas": null
+        }
+      }
+    ],
+    "contraste": "tematico",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "execucoes/lotes/13-2026-12-07/taxi-driver/classificacao/consenso_verificado.jsonl",
+      "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "aprecia um retrato do vazio existencial de quem está cercado por multidões",
+        "tema_origem": "POS-A",
+        "bucket_origem": "positivas",
+        "tema_texto": "Solidão e isolamento",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "busca uma atuação magnética que transmita a complexidade psicológica do personagem",
+        "tema_origem": "POS-B",
+        "bucket_origem": "positivas",
+        "tema_texto": "Atuação de Robert De Niro",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "valoriza uma fotografia noturna e suja que torna a cidade opressiva e bela",
+        "tema_origem": "POS-C",
+        "bucket_origem": "positivas",
+        "tema_texto": "Fotografia e estética de Nova York",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "tolera um ritmo arrastado quando ele constrói tensão e desconforto",
+        "tema_origem": "POS-E",
+        "bucket_origem": "positivas",
+        "tema_texto": "Ritmo lento",
+        "rotulo_forca": "alguns"
+      },
+      {
+        "texto": "se interessa por alguém incapaz de conexão genuína, consumido pela alienação",
+        "tema_origem": "POS-F",
+        "bucket_origem": "positivas",
+        "tema_texto": "Personagem complexo e alienação",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "se incomoda com um protagonista doentio e desconectado da realidade",
+        "tema_origem": "NEG-B",
+        "bucket_origem": "negativas",
+        "tema_texto": "protagonista moralmente repulsivo",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "rejeita narrativas que normalizam obsessão violenta e fantasia masculina",
+        "tema_origem": "NEG-C",
+        "bucket_origem": "negativas",
+        "tema_texto": "romantização ou justificação da violência e misoginia",
+        "rotulo_forca": "alguns"
+      },
+      {
+        "texto": "mesmo com boa fotografia e música, considera esses elementos insuficientes",
+        "tema_origem": "NEG-D",
+        "bucket_origem": "negativas",
+        "tema_texto": "trilha sonora e estilo visual não compensam",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 84,
+        "peso_texto": "~84% das notas",
+        "nota_de_amostra": null
+      },
+      "talvez_evite": {
+        "peso_pct": 4,
+        "peso_texto": "~4% das notas",
+        "nota_de_amostra": "amostra pequena"
+      }
+    },
+    "peso_meio": null,
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C",
+        "POS-E",
+        "POS-F"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C",
+        "NEG-D"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [],
+      "talvez_evite": [
+        "NEG-A"
+      ]
+    },
+    "descartadas": [
+      {
+        "texto": "se impacienta com diálogos monótonos e a sensação de que nada acontece",
+        "tema_origem": "NEG-A",
+        "lado": "talvez_evite",
+        "flags": [
+          "exemplo_verbatim"
+        ]
+      }
+    ],
+    "sem_condicao_publicavel": [],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": {
+      "n_reprovadas": 1,
+      "n_aplicadas": 0,
+      "n_saltadas_pelo_modelo": 0,
+      "n_descartadas": 1,
+      "n_recusadas_pelo_modelo": 0
+    },
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 4,
+    "indice_escolhido": 0,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 9,
+        "n_flags": 1,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 9,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 9
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 9,
+        "n_flags": 1,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 9,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 9
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 9,
+        "n_flags": 1,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 9,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 9
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 17631,
+      "completion_tokens": 1143,
+      "cache_hit_tokens": 15511,
+      "cache_miss_tokens": 2120
+    },
+    "latencia_s": 6.52,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

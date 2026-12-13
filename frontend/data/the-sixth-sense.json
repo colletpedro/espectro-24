@@ -1,0 +1,1375 @@
+{
+  "slug": "the-sixth-sense",
+  "data_coleta": "2026-12-06T19:41:24-03:00",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 1788320,
+  "reviews_url": "https://letterboxd.com/film/the-sixth-sense/reviews/",
+  "ficha": {
+    "titulo": "O Sexto Sentido",
+    "sinopse_oficial": "Dr. Malcolm Crowe é um conceituado psicólogo infantil, que vive atormentado pela terrível lembrança de um jovem paciente que ele não foi capaz de ajudar. Quando ele encontra Cole Sear, um garoto de 8 anos assustado e confuso, com um problema similar, Dr. Crowe procura redimir seu erro do passado, fazendo tudo que pode pelo menino. Apesar disso, Malcolm não está preparado para descobrir a verdade que aterroriza Cole.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Mistério",
+      "Thriller",
+      "Drama"
+    ],
+    "duracao_min": 108,
+    "diretor": "M. Night Shyamalan",
+    "diretor_transliterado": false,
+    "ano": 1999,
+    "data_estreia": "1999-08-06",
+    "fonte": "tmdb",
+    "tmdb_id": 745,
+    "tmdb_fetched_at": "2026-12-07T05:10:10+00:00",
+    "poster_path": "/ds7jw0WYCd6k7hBzMnzgFsTfg96.jpg",
+    "poster_largura": 2000,
+    "poster_altura": 3000,
+    "backdrop_paths": [
+      "/6TjllWT3cGrPFyqDXurVZ3L8bBi.jpg",
+      "/qiE177JJAyRUoqLPa1yGipGq2AZ.jpg",
+      "/grG6sAPaJXcm2bHOzzKAFt0xhUn.jpg",
+      "/4g9V7WarVzwzOhutsF9JyVxKRiW.jpg",
+      "/rFDIRF4O2ef0A1dCF8GPg0OWSFk.jpg",
+      "/dvXDzj3vc9hZLTP5b9K8bM2lEU7.jpg",
+      "/8AboXmyptRkrRjzYjwSfv4aXfxG.jpg",
+      "/UxgLiitCzhUZZz4k3w62Qjdpn5.jpg",
+      "/4nVwDlPJ4qYEzUlW9rIOMWmqIRu.jpg",
+      "/hMPiomqJRLhX9FNkkqQNYffbWM0.jpg"
+    ],
+    "backdrop_path": "/6TjllWT3cGrPFyqDXurVZ3L8bBi.jpg",
+    "backdrop_largura": 1920,
+    "backdrop_altura": 1080,
+    "poster_sem_texto_path": "/86aNspKWoXzjknqgZxJli9kFsk.jpg",
+    "poster_sem_texto_largura": 2000,
+    "poster_sem_texto_altura": 3000,
+    "galeria_stills": [
+      {
+        "still_path": "/6TjllWT3cGrPFyqDXurVZ3L8bBi.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/grG6sAPaJXcm2bHOzzKAFt0xhUn.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/4g9V7WarVzwzOhutsF9JyVxKRiW.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/3HT2d8Lhb5PUlwY9UNCHbPqEutY.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/4skRptrkdiWd1TvaYZmcpYSQ4vZ.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/6n6P08eMOlnUwc7BW2LAm7hcCrG.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/UxgLiitCzhUZZz4k3w62Qjdpn5.jpg",
+        "still_largura": 1844,
+        "still_altura": 1037
+      },
+      {
+        "still_path": "/egj93HcDT9qC5dmGH5c1XjMPg7O.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/hMPiomqJRLhX9FNkkqQNYffbWM0.jpg",
+        "still_largura": 1844,
+        "still_altura": 1037
+      },
+      {
+        "still_path": "/nBD2SjcftaMxQALOY00dU7dQXxU.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/sHvkfaHF3E0DlBLeVpeFxa5W66K.jpg",
+        "still_largura": 1280,
+        "still_altura": 720
+      },
+      {
+        "still_path": "/xbvnsjzDno4Yq2zGU27fbCakNvx.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      }
+    ],
+    "ano_fonte": null,
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "the-sixth-sense",
+      "titulo_letterboxd": "The Sixth Sense",
+      "ano_letterboxd": 1999,
+      "tmdb_id_letterboxd": 745,
+      "tmdb_id_escolhido": 745,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "original_title",
+      "titulo_tmdb_correspondente": "The Sixth Sense",
+      "ano_tmdb": 1999,
+      "ano_divergente": false
+    },
+    "paises": [
+      "US"
+    ],
+    "logo": null,
+    "titulo_difere_do_logo": false
+  },
+  "distribuicao": {
+    "n_notas_total": 1788320,
+    "por_nivel": {
+      "0.5": 1318,
+      "1.0": 3755,
+      "1.5": 3341,
+      "2.0": 19679,
+      "2.5": 27374,
+      "3.0": 158053,
+      "3.5": 247947,
+      "4.0": 638078,
+      "4.5": 296320,
+      "5.0": 392455
+    },
+    "por_bucket": {
+      "negativas": 2,
+      "medianas": 10,
+      "positivas": 88
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "the-sixth-sense",
+    "coletado_em": "2026-12-06T19:41:24-03:00",
+    "versao_coletor": "importacao_manual",
+    "ordenacao_usada": "importacao_manual",
+    "histograma_bruto": {
+      "0.5": 1318,
+      "1.0": 3755,
+      "1.5": 3341,
+      "2.0": 19679,
+      "2.5": 27374,
+      "3.0": 158053,
+      "3.5": 247947,
+      "4.0": 638078,
+      "4.5": 296320,
+      "5.0": 392455
+    },
+    "total_notas": 1788320,
+    "contagem_bruta_por_nivel": {
+      "0.5": 36,
+      "1.0": 36,
+      "1.5": 36,
+      "2.0": 36,
+      "2.5": 108,
+      "3.0": 108,
+      "3.5": 36,
+      "4.0": 36,
+      "4.5": 36,
+      "5.0": 36
+    },
+    "ano_lancamento": 1999,
+    "ano_fonte": "importacao_manual",
+    "identidade_letterboxd": {
+      "slug": "the-sixth-sense",
+      "titulo": "The Sixth Sense",
+      "ano": 1999,
+      "tmdb_id_letterboxd": 745,
+      "fonte": "importacao_manual"
+    },
+    "importacao_manual": {
+      "origem": "importacao_manual",
+      "importado_em": "2026-12-07T05:39:42+00:00",
+      "arquivos": {
+        "meta": {
+          "nome": "meta.json",
+          "sha256": "4cfe8c0a4ab49294178ef3b9e5c2132ba666464bf174cf733e1091c51d783964"
+        },
+        "reviews": {
+          "nome": "reviews.jsonl",
+          "sha256": "6c7c76c7c578bc806b0733b153ec2ff0b80258f2e9c8555f266f2d98cf747bc7"
+        }
+      },
+      "n_linhas_arquivo": 504,
+      "n_linhas_descartadas": 0,
+      "linhas_descartadas": [],
+      "n_duplicadas_no_arquivo": 0,
+      "n_ja_existentes_por_id": 0,
+      "n_ja_existentes_por_url": 0,
+      "n_novas": 504,
+      "formato": "espectro-export-v1",
+      "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+      "reviews_sem_data": 6,
+      "janela_temporal": "nao_calculada (depende de data)",
+      "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+      "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+      "texto": "integral declarado pelo exportador (truncada=false)",
+      "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+      "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+    },
+    "paises_tmdb": [
+      "US"
+    ]
+  },
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 29,
+      "composicao_alvo": {
+        "0.5": 2,
+        "1.0": 5,
+        "1.5": 5,
+        "2.0": 28
+      },
+      "composicao_atingida": {
+        "0.5": 8,
+        "1.0": 7,
+        "1.5": 8,
+        "2.0": 6
+      },
+      "cascata_por_degrau": {
+        "150": 29
+      },
+      "deficit_redistribuido": 11,
+      "distribuicao_pagina_origem": {
+        "n": 29,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 29,
+        "min": "2026-09-29",
+        "max": "2026-12-05",
+        "p5": "2026-10-02",
+        "p50": "2026-11-18",
+        "p95": "2026-12-03"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 8,
+          "n_alvo": 2,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 28,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 28,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 7,
+          "n_alvo": 5,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 27,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 27,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 8,
+          "n_alvo": 5,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 3,
+          "n_descartadas_curtas": 25,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 3,
+            "abaixo_min_chars": 25,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 6,
+          "n_alvo": 28,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 4,
+          "n_descartadas_curtas": 26,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 4,
+            "abaixo_min_chars": 26,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Reviravolta previsível",
+          "mencoes_aproximadas": 14,
+          "n_reviews_analisadas": 29,
+          "exemplo_parafraseado": "Reviews relatam que a reviravolta central é óbvia desde os primeiros minutos, com pistas entregues cedo demais, o que compromete o impacto e a surpresa.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias reviews relatam que a reviravolta central é óbvia desde os primeiros minutos, com pistas entregues cedo demais, o que compromete o impacto e a surpresa."
+        },
+        {
+          "tema": "Ritmo lento e entediante",
+          "mencoes_aproximadas": 11,
+          "n_reviews_analisadas": 29,
+          "exemplo_parafraseado": "O filme é descrito como monótono, arrastado e difícil de terminar, com trechos que não prendem a atenção e levam ao tédio.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Roteiro com furos e falta de nexo",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 29,
+          "exemplo_parafraseado": "Reviews apontam inconsistências na lógica interna da história e dificuldade em acompanhar a linha do tempo e as regras do universo sobrenatural.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews apontam inconsistências na lógica interna da história e dificuldade em acompanhar a linha do tempo e as regras do universo sobrenatural."
+        },
+        {
+          "tema": "Expectativa frustrada e superestimação",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 29,
+          "exemplo_parafraseado": "Há críticas à fama exagerada do filme, com espectadores dizendo que esperavam mais e que a obra não corresponde ao prestígio que tem.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Falta de tensão e sustos",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 29,
+          "exemplo_parafraseado": "O longa é considerado pouco assustador para o gênero, com atmosfera mais arrastada do que aterrorizante.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Elogio isolado à atuação de Toni Collette",
+          "mencoes_aproximadas": 3,
+          "n_reviews_analisadas": 29,
+          "exemplo_parafraseado": "Mesmo entre as críticas negativas, a atuação de Toni Collette é citada como o único ponto positivo do filme.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews negativas apontam sobretudo para uma reviravolta considerada previsível e um ritmo lento que compromete a experiência. Este grupo também destaca furos no roteiro e uma sensação de que o filme não corresponde à fama que possui.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 2
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 38,
+      "composicao_alvo": {
+        "2.5": 6,
+        "3.0": 34
+      },
+      "composicao_atingida": {
+        "2.5": 19,
+        "3.0": 19
+      },
+      "cascata_por_degrau": {
+        "150": 38
+      },
+      "deficit_redistribuido": 13,
+      "distribuicao_pagina_origem": {
+        "n": 38,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 37,
+        "min": "2026-11-21",
+        "max": "2026-12-06",
+        "p5": "2026-11-22",
+        "p50": "2026-12-03",
+        "p95": "2026-12-06"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 19,
+          "n_alvo": 6,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 5,
+          "n_descartadas_curtas": 84,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 5,
+            "abaixo_min_chars": 84,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 19,
+          "n_alvo": 34,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 87,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 87,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Reviravolta previsível",
+          "mencoes_aproximadas": 18,
+          "n_reviews_analisadas": 38,
+          "exemplo_parafraseado": "Reviews medianas consideram que a reviravolta é fácil de antecipar, às vezes deduzida logo nas primeiras cenas, o que reduz o impacto surpresa.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitas reviews medianas consideram que a reviravolta é fácil de antecipar, às vezes deduzida logo nas primeiras cenas, o que reduz o impacto surpresa."
+        },
+        {
+          "tema": "Ritmo lento",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 38,
+          "exemplo_parafraseado": "Este grupo aponta que o filme se arrasta em certos momentos, com cenas que poderiam ser mais curtas ou mais envolventes.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Este grupo aponta que o filme se arrasta em diversos momentos, com cenas que poderiam ser mais curtas ou mais envolventes."
+        },
+        {
+          "tema": "Atuações elogiadas",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 38,
+          "exemplo_parafraseado": "As reviews medianas destacam o desempenho do menino e de Bruce Willis, além de Toni Collette, como pontos fortes do elenco.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Roteiro fragmentado",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 38,
+          "exemplo_parafraseado": "Críticas medianas mencionam que a narrativa parece desconexa ou mal desenvolvida, com subtramas que não se sustentam bem.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Tom melancólico e temas de luto",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 38,
+          "exemplo_parafraseado": "Reviews medianas valorizam a abordagem emocional sobre perda e comunicação, considerando-a comovente apesar dos defeitos.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews medianas valorizam a abordagem emocional sobre perda e comunicação, considerando-a comovente apesar dos defeitos."
+        },
+        {
+          "tema": "Suspense eficaz",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 38,
+          "exemplo_parafraseado": "Reviews medianas elogiam a construção de tensão e o uso de sustos sem apelar para jump scares baratos.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Certas reviews medianas elogiam a construção de tensão e o uso de sustos sem apelar para jump scares baratos."
+        }
+      ],
+      "observacao_geral": "As reviews medianas apontam para uma experiência morna: reconhecem qualidades técnicas e de atuação, mas criticam a previsibilidade da reviravolta e o ritmo arrastado. Este grupo destaca que o filme não sustenta o hype em torno do final.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 10
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 23,
+      "composicao_alvo": {
+        "3.5": 6,
+        "4.0": 16,
+        "4.5": 8,
+        "5.0": 10
+      },
+      "composicao_atingida": {
+        "3.5": 5,
+        "4.0": 9,
+        "4.5": 5,
+        "5.0": 4
+      },
+      "cascata_por_degrau": {
+        "150": 23
+      },
+      "deficit_redistribuido": 0,
+      "distribuicao_pagina_origem": {
+        "n": 23,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 23,
+        "min": "2026-10-24",
+        "max": "2026-12-06",
+        "p5": "2026-12-05",
+        "p50": "2026-12-06",
+        "p95": "2026-12-06"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 5,
+          "n_alvo": 6,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 29,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 29,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 9,
+          "n_alvo": 16,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 26,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 26,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 5,
+          "n_alvo": 8,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 3,
+          "n_descartadas_curtas": 28,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 3,
+            "abaixo_min_chars": 28,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 4,
+          "n_alvo": 10,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 31,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 31,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Reviravolta final",
+          "mencoes_aproximadas": 16,
+          "n_reviews_analisadas": 23,
+          "exemplo_parafraseado": "Reviews destacam a força da reviravolta final, com espectadores mencionando que ela é difícil de prever e que muda completamente a experiência, enquanto outros dizem tê-la antecipado ou já conhecido de antemão.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Diversas reviews destacam a força da reviravolta final, com alguns mencionando que ela é difícil de prever e que muda completamente a experiência, enquanto outros dizem tê-la antecipado ou já conhecido de antemão."
+        },
+        {
+          "tema": "Atuações",
+          "mencoes_aproximadas": 11,
+          "n_reviews_analisadas": 23,
+          "exemplo_parafraseado": "O desempenho do elenco é bastante elogiado, especialmente a atuação contida de Bruce Willis e a sensibilidade do jovem intérprete, além de uma menção entusiasmada a Toni Collette.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Ritmo e atmosfera",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 23,
+          "exemplo_parafraseado": "O filme é descrito como uma experiência de ritmo pausado, que exige paciência e digestão, mas que recompensa com uma atmosfera de tensão e desconforto construída com cuidado.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Impacto emocional",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 23,
+          "exemplo_parafraseado": "Reviews relatam que o filme emociona profundamente, chegando a afetar o espectador e a deixá-lo pensativo após o término.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias reviews relatam que o filme emociona profundamente, chegando a afetar o espectador e a deixá-lo pensativo após o término."
+        },
+        {
+          "tema": "Roteiro e previsibilidade",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 23,
+          "exemplo_parafraseado": "Críticas consideram o roteiro um pouco previsível ou com momentos arrastados, enquanto outras elogiam a construção narrativa e a forma como a história se transforma sob uma nova perspectiva.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas críticas consideram o roteiro um pouco previsível ou com momentos arrastados, enquanto outras elogiam a construção narrativa e a forma como a história se transforma sob uma nova perspectiva."
+        },
+        {
+          "tema": "Fotografia e direção",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 23,
+          "exemplo_parafraseado": "A fotografia, a composição dos enquadramentos e o uso das cores são citados como elementos que enriquecem a experiência, com a direção sendo elogiada pela atenção aos detalhes.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews positivas destacam principalmente a reviravolta final, as atuações e a atmosfera construída com paciência; este grupo demonstra apreço pela forma como o filme combina tensão e emoção, ainda que alguns apontem previsibilidade ou ritmo lento.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 88
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 23,
+      "limiar_pp": 30.11
+    },
+    "margem_lift_pp": 30.11,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 11,
+            "de_n": 29,
+            "freq_pct": 37.9,
+            "lift_pp": 14.2,
+            "acima_da_margem": false,
+            "tema": "Ritmo lento e entediante",
+            "exemplo_parafraseado": "O filme é descrito como monótono, arrastado e difícil de terminar, com trechos que não prendem a atenção e levam ao tédio.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 9,
+            "de_n": 38,
+            "freq_pct": 23.7,
+            "lift_pp": -14.2,
+            "acima_da_margem": false,
+            "tema": "Ritmo lento",
+            "exemplo_parafraseado": "Este grupo aponta que o filme se arrasta em certos momentos, com cenas que poderiam ser mais curtas ou mais envolventes.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 4,
+            "de_n": 23,
+            "freq_pct": 17.4,
+            "lift_pp": -20.5,
+            "acima_da_margem": false,
+            "tema": "Ritmo e atmosfera",
+            "exemplo_parafraseado": "O filme é descrito como uma experiência de ritmo pausado, que exige paciência e digestão, mas que recompensa com uma atmosfera de tensão e desconforto construída com cuidado.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 8,
+            "de_n": 29,
+            "freq_pct": 27.6,
+            "lift_pp": -9.3,
+            "acima_da_margem": false,
+            "tema": "Elogio isolado à atuação de Toni Collette",
+            "exemplo_parafraseado": "Mesmo entre as críticas negativas, a atuação de Toni Collette é citada como o único ponto positivo do filme.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 14,
+            "de_n": 38,
+            "freq_pct": 36.8,
+            "lift_pp": 6.4,
+            "acima_da_margem": false,
+            "tema": "Atuações elogiadas",
+            "exemplo_parafraseado": "As reviews medianas destacam o desempenho do menino e de Bruce Willis, além de Toni Collette, como pontos fortes do elenco.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 7,
+            "de_n": 23,
+            "freq_pct": 30.4,
+            "lift_pp": -6.4,
+            "acima_da_margem": false,
+            "tema": "Atuações",
+            "exemplo_parafraseado": "O desempenho do elenco é bastante elogiado, especialmente a atuação contida de Bruce Willis e a sensibilidade do jovem intérprete, além de uma menção entusiasmada a Toni Collette.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 0,
+            "de_n": 29,
+            "freq_pct": 0.0,
+            "lift_pp": -7.9,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 3,
+            "de_n": 38,
+            "freq_pct": 7.9,
+            "lift_pp": 3.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 1,
+            "de_n": 23,
+            "freq_pct": 4.3,
+            "lift_pp": -3.5,
+            "acima_da_margem": false,
+            "tema": "Fotografia e direção",
+            "exemplo_parafraseado": "A fotografia, a composição dos enquadramentos e o uso das cores são citados como elementos que enriquecem a experiência, com a direção sendo elogiada pela atenção aos detalhes.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 25,
+            "de_n": 29,
+            "freq_pct": 86.2,
+            "lift_pp": -8.5,
+            "acima_da_margem": false,
+            "tema": "Reviravolta previsível",
+            "exemplo_parafraseado": "Reviews relatam que a reviravolta central é óbvia desde os primeiros minutos, com pistas entregues cedo demais, o que compromete o impacto e a surpresa.",
+            "temas_no_mesmo_eixo": [
+              "Roteiro com furos e falta de nexo"
+            ]
+          },
+          "medianas": {
+            "mencoes": 36,
+            "de_n": 38,
+            "freq_pct": 94.7,
+            "lift_pp": 8.5,
+            "acima_da_margem": false,
+            "tema": "Reviravolta previsível",
+            "exemplo_parafraseado": "Reviews medianas consideram que a reviravolta é fácil de antecipar, às vezes deduzida logo nas primeiras cenas, o que reduz o impacto surpresa.",
+            "temas_no_mesmo_eixo": [
+              "Roteiro fragmentado"
+            ]
+          },
+          "positivas": {
+            "mencoes": 18,
+            "de_n": 23,
+            "freq_pct": 78.3,
+            "lift_pp": -16.5,
+            "acima_da_margem": false,
+            "tema": "Reviravolta final",
+            "exemplo_parafraseado": "Reviews destacam a força da reviravolta final, com espectadores mencionando que ela é difícil de prever e que muda completamente a experiência, enquanto outros dizem tê-la antecipado ou já conhecido de antemão.",
+            "temas_no_mesmo_eixo": [
+              "Roteiro e previsibilidade"
+            ]
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 0,
+            "de_n": 29,
+            "freq_pct": 0.0,
+            "lift_pp": -4.3,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 1,
+            "de_n": 38,
+            "freq_pct": 2.6,
+            "lift_pp": -1.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 1,
+            "de_n": 23,
+            "freq_pct": 4.3,
+            "lift_pp": 1.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 4,
+            "de_n": 29,
+            "freq_pct": 13.8,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": "Falta de tensão e sustos",
+            "exemplo_parafraseado": "O longa é considerado pouco assustador para o gênero, com atmosfera mais arrastada do que aterrorizante.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 10,
+            "de_n": 38,
+            "freq_pct": 26.3,
+            "lift_pp": 8.9,
+            "acima_da_margem": false,
+            "tema": "Tom melancólico e temas de luto",
+            "exemplo_parafraseado": "Reviews medianas valorizam a abordagem emocional sobre perda e comunicação, considerando-a comovente apesar dos defeitos.",
+            "temas_no_mesmo_eixo": [
+              "Suspense eficaz"
+            ]
+          },
+          "positivas": {
+            "mencoes": 4,
+            "de_n": 23,
+            "freq_pct": 17.4,
+            "lift_pp": -8.9,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 14,
+            "de_n": 29,
+            "freq_pct": 48.3,
+            "lift_pp": -16.9,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 11,
+            "de_n": 38,
+            "freq_pct": 28.9,
+            "lift_pp": -36.3,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 15,
+            "de_n": 23,
+            "freq_pct": 65.2,
+            "lift_pp": 16.9,
+            "acima_da_margem": false,
+            "tema": "Impacto emocional",
+            "exemplo_parafraseado": "Reviews relatam que o filme emociona profundamente, chegando a afetar o espectador e a deixá-lo pensativo após o término.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": null,
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 7,
+            "de_n": 29,
+            "freq_pct": 24.1,
+            "lift_pp": -4.8,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 11,
+            "de_n": 38,
+            "freq_pct": 28.9,
+            "lift_pp": 4.8,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 3,
+            "de_n": 23,
+            "freq_pct": 13.0,
+            "lift_pp": -15.9,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 11,
+            "de_n": 29,
+            "freq_pct": 37.9,
+            "lift_pp": -27.9,
+            "acima_da_margem": false,
+            "tema": "Expectativa frustrada e superestimação",
+            "exemplo_parafraseado": "Há críticas à fama exagerada do filme, com espectadores dizendo que esperavam mais e que a obra não corresponde ao prestígio que tem.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 25,
+            "de_n": 38,
+            "freq_pct": 65.8,
+            "lift_pp": 13.6,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 12,
+            "de_n": 23,
+            "freq_pct": 52.2,
+            "lift_pp": -13.6,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": "frequencia",
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 3,
+            "de_n": 29,
+            "freq_pct": 10.3,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 3,
+            "de_n": 38,
+            "freq_pct": 7.9,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 0,
+            "de_n": 23,
+            "freq_pct": 0.0,
+            "lift_pp": -10.3,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      }
+    ],
+    "contraste": "valorativo",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "execucoes/lotes/10-11-12-2026-12-07/the-sixth-sense/classificacao/consenso_verificado.jsonl",
+      "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "gosta de ser surpreendido por uma virada difícil de antecipar",
+        "tema_origem": "POS-A",
+        "bucket_origem": "positivas",
+        "tema_texto": "Reviravolta final",
+        "rotulo_forca": "a maioria"
+      },
+      {
+        "texto": "valoriza atuações contidas e a sensibilidade de um intérprete jovem",
+        "tema_origem": "POS-B",
+        "bucket_origem": "positivas",
+        "tema_texto": "Atuações",
+        "rotulo_forca": "muitos",
+        "par_recusado": "NEG-F"
+      },
+      {
+        "texto": "se interessa por uma narrativa que se transforma sob uma nova perspectiva",
+        "tema_origem": "POS-E",
+        "bucket_origem": "positivas",
+        "tema_texto": "Roteiro e previsibilidade",
+        "rotulo_forca": "muitos"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "perde o interesse quando as pistas entregam cedo a virada principal",
+        "tema_origem": "NEG-A",
+        "bucket_origem": "negativas",
+        "tema_texto": "Reviravolta previsível",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "evita filmes monótonos e arrastados, difíceis de terminar",
+        "tema_origem": "NEG-B",
+        "bucket_origem": "negativas",
+        "tema_texto": "Ritmo lento e entediante",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "se irrita com inconsistências na lógica interna e na linha do tempo",
+        "tema_origem": "NEG-C",
+        "bucket_origem": "negativas",
+        "tema_texto": "Roteiro com furos e falta de nexo",
+        "rotulo_forca": "alguns"
+      },
+      {
+        "texto": "procura sustos e uma atmosfera aterrorizante em vez de arrastada",
+        "tema_origem": "NEG-E",
+        "bucket_origem": "negativas",
+        "tema_texto": "Falta de tensão e sustos",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 88,
+        "peso_texto": "~88% das notas",
+        "nota_de_amostra": "amostra pequena"
+      },
+      "talvez_evite": {
+        "peso_pct": 2,
+        "peso_texto": "~2% das notas",
+        "nota_de_amostra": "amostra pequena"
+      }
+    },
+    "peso_meio": null,
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C",
+        "POS-D",
+        "POS-E"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C",
+        "NEG-E",
+        "NEG-F"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [
+        "POS-C",
+        "POS-D"
+      ],
+      "talvez_evite": []
+    },
+    "descartadas": [
+      {
+        "texto": "aceita um ritmo pausado que exige paciência, mas recompensa com tensão e desconforto",
+        "tema_origem": "POS-C",
+        "lado": "vale_a_pena",
+        "flags": [
+          "exemplo_verbatim"
+        ]
+      },
+      {
+        "texto": "busca um filme que emociona e deixa pensativo após o término",
+        "tema_origem": "POS-D",
+        "lado": "vale_a_pena",
+        "flags": [
+          "exemplo_verbatim"
+        ]
+      }
+    ],
+    "sem_condicao_publicavel": [
+      {
+        "tema_origem": "NEG-F",
+        "lado": "talvez_evite",
+        "regra": "R2",
+        "origem": "modelo"
+      }
+    ],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": {
+      "n_reprovadas": 3,
+      "n_aplicadas": 1,
+      "n_saltadas_pelo_modelo": 0,
+      "n_descartadas": 2,
+      "n_recusadas_pelo_modelo": 0
+    },
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 4,
+    "indice_escolhido": 2,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 9,
+        "n_flags": 6,
+        "flags": [
+          "comprimento",
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 9,
+        "n_temas_recusados": 1,
+        "n_temas_resolvidos": 10
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 10,
+        "n_flags": 4,
+        "flags": [
+          "ancora_nao_verificavel",
+          "comprimento",
+          "exemplo_verbatim",
+          "sem_discriminacao"
+        ],
+        "n_temas_cobertos": 10,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 10
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 9,
+        "n_flags": 3,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 9,
+        "n_temas_recusados": 1,
+        "n_temas_resolvidos": 10
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 18810,
+      "completion_tokens": 1447,
+      "cache_hit_tokens": 15998,
+      "cache_miss_tokens": 2812
+    },
+    "latencia_s": 6.16,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

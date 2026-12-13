@@ -925,6 +925,59 @@ window.ESPECTRO_INDICE = {
    "titulo_difere_do_logo": false
   },
   {
+   "slug": "avengers-infinity-war",
+   "titulo": "Vingadores: Guerra Infinita",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Avengers: Infinity War",
+   "chave_slug": "avengers infinity war",
+   "ano": 2018,
+   "diretor": "Anthony Russo",
+   "generos": [
+    "Aventura",
+    "Ação",
+    "Ficção científica"
+   ],
+   "imagens": {
+    "backdrop_path": "/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg",
+    "/bOGkgRGdhrBYJSLpXaxhXVstddV.jpg",
+    "/be35YUapZGUksrW3X25QLmHJjqC.jpg",
+    "/nbMjnGSBHML8EhYgUwtS2JRTTga.jpg",
+    "/uwUyqV23JAdTkR3lOGdCZ6NP9wg.jpg",
+    "/1CvxIggPmYqzPEtRnjBkhVMDa5f.jpg",
+    "/4JJNjzNDvT8errJk9ITZBCOScbD.jpg",
+    "/A74tDcI8fo68LanC9ov2PSBojGT.jpg",
+    "/eTqnTZHVpCth0jmdd1yJh66UlT1.jpg",
+    "/lcW1odEh5TUFPPwzsr1AKMwAouI.jpg",
+    "/pSXHUsCW7i9Ynb6B2xjHehqtCpM.jpg",
+    "/vFckwYvCKRq5cW0kwy0u2OAcdIT.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 3,
+    "medianas": 12,
+    "positivas": 85
+   },
+   "contraste": "tematico",
+   "eixos_acima": [
+    {
+     "eixo": "critica_social",
+     "lift_pp": 32.9
+    }
+   ],
+   "assunto_comum": "comparacoes",
+   "estreia": "2018-04-25",
+   "entrada": "2026-12-13",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
    "slug": "back-to-the-future",
    "titulo": "De Volta para o Futuro",
    "titulo_nativo": null,
@@ -1219,7 +1272,7 @@ window.ESPECTRO_INDICE = {
    },
    "contraste": "valorativo",
    "eixos_acima": [],
-   "assunto_comum": "roteiro_estrutura",
+   "assunto_comum": "ritmo",
    "estreia": "2018-05-17",
    "entrada": "2026-09-14",
    "paises": [
@@ -1608,6 +1661,60 @@ window.ESPECTRO_INDICE = {
    "titulo_difere_do_logo": false
   },
   {
+   "slug": "coco-2017",
+   "titulo": "Viva: A Vida é Uma Festa",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Coco",
+   "chave_slug": "coco",
+   "ano": 2017,
+   "diretor": "Lee Unkrich",
+   "generos": [
+    "Família",
+    "Animação",
+    "Música",
+    "Aventura"
+   ],
+   "imagens": {
+    "backdrop_path": "/g7CHF8gTLGooTbP4GznIGwaqAGL.jpg",
+    "backdrop_largura": 1920,
+    "backdrop_altura": 1080
+   },
+   "stills": [
+    "/e3BJlTasjKsqYuWhrT3ib21z0JY.jpg",
+    "/bnkf3C2ZMF6i7MLOemWqEHDMqfh.jpg",
+    "/6lSWFAjHBeGQFfgI1vkl5T3wvWQ.jpg",
+    "/gqk6fLXiJnuHRF3IC2sNAfnRJo6.jpg",
+    "/hEn1BZCetp0f2HJBvYGFDLWM8pC.jpg",
+    "/u018zss2PloCHqXgrvKMsDDuVDd.jpg",
+    "/lAbAlXWAoOQ9gOZ21P2TTwLhtS8.jpg",
+    "/1N9PS4WtxHohTEwe2zyubJXbviQ.jpg",
+    "/6o2I1gWTMLo3onEv2FlsRTAE1Ex.jpg",
+    "/BOkfNv65ttgOBCJxOPPB7tozrL.jpg",
+    "/kwttsq9j7j3t0mngjgMVKq8Otuf.jpg",
+    "/mvL8JXc8gq27Nn29eNNqTh3F9af.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 2,
+    "medianas": 12,
+    "positivas": 86
+   },
+   "contraste": "tematico",
+   "eixos_acima": [
+    {
+     "eixo": "impacto_emocional",
+     "lift_pp": 42.9
+    }
+   ],
+   "assunto_comum": "som_trilha",
+   "estreia": "2017-10-27",
+   "entrada": "2026-12-13",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
    "slug": "conclave",
    "titulo": "Conclave",
    "titulo_nativo": null,
@@ -1814,6 +1921,57 @@ window.ESPECTRO_INDICE = {
    "titulo_difere_do_logo": false
   },
   {
+   "slug": "dead-poets-society",
+   "titulo": "Sociedade dos Poetas Mortos",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Dead Poets Society",
+   "chave_slug": "dead poets society",
+   "ano": 1989,
+   "diretor": "Peter Weir",
+   "generos": [
+    "Drama"
+   ],
+   "imagens": {
+    "backdrop_path": "/lFIXZpwwlF9hg8NM3RazaIJDuaj.jpg",
+    "backdrop_largura": 1827,
+    "backdrop_altura": 1028
+   },
+   "stills": [
+    "/lFIXZpwwlF9hg8NM3RazaIJDuaj.jpg",
+    "/8Lt9ljQ5IruNXtci03Hm7VcDZKe.jpg",
+    "/o4wVY5q84aLD1rgLyavfFTqWP0Y.jpg",
+    "/nWmBXOJLd99UaIlLRnAaukDcpR1.jpg",
+    "/uBx52GjfzeiLTGdDMwEURAS6z6m.jpg",
+    "/4Hs8xYBbeLpTzG5uHmZkIAr2jM0.jpg",
+    "/5RUH6gtMMfy4iOGIdtSIWey1nJo.jpg",
+    "/a09JhRO0mO2RNjfv5d77s9Gayqx.jpg",
+    "/hApYoNu0vQBciRnGXAlOmrlc0aG.jpg",
+    "/m6wwLdkhaMhLTeQ52lJkhSEwfzg.jpg",
+    "/py4xjozNG7uRvxAqdrwfXIzDQar.jpg",
+    "/vHXhqUA39wiojxbEad9ItdJhxz3.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 1,
+    "medianas": 6,
+    "positivas": 92
+   },
+   "contraste": "tematico",
+   "eixos_acima": [
+    {
+     "eixo": "impacto_emocional",
+     "lift_pp": 35.2
+    }
+   ],
+   "assunto_comum": "expectativa",
+   "estreia": "1989-06-02",
+   "entrada": "2026-12-13",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
    "slug": "detachment",
    "titulo": "O Substituto",
    "titulo_nativo": null,
@@ -1853,6 +2011,53 @@ window.ESPECTRO_INDICE = {
    "assunto_comum": "tom_atmosfera",
    "estreia": "2011-04-24",
    "entrada": "2026-12-01",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
+   "slug": "die-hard",
+   "titulo": "Duro de Matar",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Die Hard",
+   "chave_slug": "die hard",
+   "ano": 1988,
+   "diretor": "John McTiernan",
+   "generos": [
+    "Ação",
+    "Thriller"
+   ],
+   "imagens": {
+    "backdrop_path": "/bvk2AAH64lP2YZs02Q3jskfHT8j.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/bvk2AAH64lP2YZs02Q3jskfHT8j.jpg",
+    "/oIwfoUFfWfESn0Y8u8jv9lc8li1.jpg",
+    "/vFgNpZITxW7Y7ruQxGkRLEJcs8Z.jpg",
+    "/mYOlKvVGfhql8j9dI2ycL5yiiwS.jpg",
+    "/fYYlcd5AJZkCQJArUQBfwPXNiV8.jpg",
+    "/5wkj83mo2MSodWVCvJbgHuxHXGs.jpg",
+    "/8cbfMhtLvrJBlfjAK8u1bhWZWnS.jpg",
+    "/fezqqGAtR9o2c6fLLS8bvnhg003.jpg",
+    "/ivlyEkx2boXWixdBM6mFRGLetUJ.jpg",
+    "/ohzAQr4dHSayngPQuacCciNgVb.jpg",
+    "/qsuuXC9ZQa5YhB0mHh5cK30GL17.jpg",
+    "/uGGbHL52WYn0IePyjzWPB0sQIdq.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 2,
+    "medianas": 13,
+    "positivas": 84
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "expectativa",
+   "estreia": "1988-07-15",
+   "entrada": "2026-12-13",
    "paises": [
     "US"
    ],
@@ -2209,7 +2414,7 @@ window.ESPECTRO_INDICE = {
    },
    "contraste": "valorativo",
    "eixos_acima": [],
-   "assunto_comum": "comparacoes",
+   "assunto_comum": "direcao_imagem",
    "estreia": "2024-02-27",
    "entrada": "2026-08-22",
    "paises": [
@@ -2317,6 +2522,54 @@ window.ESPECTRO_INDICE = {
    "assunto_comum": "critica_social",
    "estreia": "2007-10-05",
    "entrada": "2026-12-02",
+   "paises": [
+    "BR"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
+   "slug": "elite-squad-the-enemy-within",
+   "titulo": "Tropa de Elite 2: O Inimigo Agora é Outro",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Elite Squad: The Enemy Within",
+   "chave_slug": "elite squad the enemy within",
+   "ano": 2010,
+   "diretor": "José Padilha",
+   "generos": [
+    "Drama",
+    "Ação",
+    "Crime"
+   ],
+   "imagens": {
+    "backdrop_path": "/tmowA51oykuOdiyqRCP0jGYU1mB.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/tmowA51oykuOdiyqRCP0jGYU1mB.jpg",
+    "/jkkw7YyfWO1Vc0i6YFU1JQef8DV.jpg",
+    "/nFLP0AL8bGQncX7UCbvUQMVsS8J.jpg",
+    "/6Cu3ei1Vb3QJXCFWNAki9iWJp3R.jpg",
+    "/ivFof4LxW1T142piy14YF1V5IU7.jpg",
+    "/kossSlZHf1REOhDkhRvrz9UgAnf.jpg",
+    "/nhJXisl366b4Bw5bEm7ep7Emzjv.jpg",
+    "/p9eqIVA1uO1LC0aTlnnfbox7uEa.jpg",
+    "/1ey5LnGjCX6XZYSY21XJNdKdxyL.jpg",
+    "/3OCsJ4EBJzKikUfhL5P1nzMvVlI.jpg",
+    "/kIpGyPLXCVZsUTp42KXc6Dnq4JO.jpg",
+    "/oRrc5LY5mirHblp8Ry2Y3YQHAt4.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 2,
+    "medianas": 12,
+    "positivas": 86
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "critica_social",
+   "estreia": "2010-10-08",
+   "entrada": "2026-12-13",
    "paises": [
     "BR"
    ],
@@ -2945,6 +3198,100 @@ window.ESPECTRO_INDICE = {
     "classe": "claro",
     "titulo": "Gladiador"
    },
+   "titulo_difere_do_logo": false
+  },
+  {
+   "slug": "gone-girl",
+   "titulo": "Garota Exemplar",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Gone Girl",
+   "chave_slug": "gone girl",
+   "ano": 2014,
+   "diretor": "David Fincher",
+   "generos": [
+    "Mistério",
+    "Thriller",
+    "Drama"
+   ],
+   "imagens": {
+    "backdrop_path": "/iWak7wT0j6ycCc8lKr4NBz9c7n5.jpg",
+    "backdrop_largura": 1920,
+    "backdrop_altura": 1080
+   },
+   "stills": [
+    "/iWak7wT0j6ycCc8lKr4NBz9c7n5.jpg",
+    "/1ufic9NSdolkgNkQSAVjlVp0uqn.jpg",
+    "/2JXoeqbcXZxIb99zA4BTwmK1dDC.jpg",
+    "/1JkbdvNliIJ2lvlTIS9EP8LY2M.jpg",
+    "/4B0yiRrjR0YLSVkvaz63CX05YhU.jpg",
+    "/9H2EUtoRFNjGZq5UL715e2cxsOq.jpg",
+    "/arPYr8x2CTMISX3udaWS1d6EHmW.jpg",
+    "/eBxcfxhPFUWpCUenAUaJunKLcBr.jpg",
+    "/kJDdM3OCJiHlfJDzFvB3HnGK1eE.jpg",
+    "/n12vGS8PqQohD71xwhrBzuFaY5V.jpg",
+    "/qgww6XNgjEqSvv6CibiDfSgF902.jpg",
+    "/uGYQ4DYTIccKwpCdzpAYkXFcfuB.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 3,
+    "medianas": 12,
+    "positivas": 85
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "roteiro_estrutura",
+   "estreia": "2014-10-01",
+   "entrada": "2026-12-13",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
+   "slug": "good-will-hunting",
+   "titulo": "Gênio Indomável",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Good Will Hunting",
+   "chave_slug": "good will hunting",
+   "ano": 1997,
+   "diretor": "Gus Van Sant",
+   "generos": [
+    "Drama"
+   ],
+   "imagens": {
+    "backdrop_path": "/xj1Sv1xm4Y0ydBueGuf10Y9qM0O.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/xj1Sv1xm4Y0ydBueGuf10Y9qM0O.jpg",
+    "/bpV8wn48s82au37QyUJ51S7X2Vf.jpg",
+    "/iSHiPpRgc6anALjkWxkWQHZSFzF.jpg",
+    "/cP6CsdqdOqIWvOhj2zaEkuqts8f.jpg",
+    "/75Tp2OStQGmuX99LAlhD1TheAe6.jpg",
+    "/9JJosOf0h0qvid9pD4HKRwyzruQ.jpg",
+    "/w2fHpncFGNIS86299bhQYyzCox2.jpg",
+    "/8inUw266Zg1be9uFCKfYg222bmd.jpg",
+    "/exUZBjnE7E96XOuaK8hWInIwRsP.jpg",
+    "/o0quhgl1Ms5BLSNmcl0CA2y8DxB.jpg",
+    "/tH8M2TnV91ytoP4302cPOoKsVxt.jpg",
+    "/x9EZ2DEEzHnhsuPWXEzB7Q5aJ0R.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 1,
+    "medianas": 6,
+    "positivas": 93
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "atuacao",
+   "estreia": "1997-12-05",
+   "entrada": "2026-12-13",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
    "titulo_difere_do_logo": false
   },
   {
@@ -3617,6 +3964,56 @@ window.ESPECTRO_INDICE = {
     "classe": "claro",
     "titulo": "Bastardos Inglórios"
    },
+   "titulo_difere_do_logo": false
+  },
+  {
+   "slug": "inside-out-2015",
+   "titulo": "Divertida Mente",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Inside Out",
+   "chave_slug": "inside out",
+   "ano": 2015,
+   "diretor": "Pete Docter",
+   "generos": [
+    "Animação",
+    "Família",
+    "Aventura",
+    "Drama",
+    "Comédia"
+   ],
+   "imagens": {
+    "backdrop_path": "/jJKZaTBNenlFclQyjrnvzkRmvWE.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/6iLEo356vsVdvnoiJetG5kMdXbc.jpg",
+    "/j29ekbcLpBvxnGk6LjdTc2EI5SA.jpg",
+    "/2IwDbObOTG0Qc2YIK6lXa1wQ4xe.jpg",
+    "/58R3IxvO1vvKmXO24L8UyPP15QE.jpg",
+    "/jmbBkSHeTxPhTrc7JgreieZ96PM.jpg",
+    "/mPWqtFxc1r1aiArhTHAWrk9MmwB.jpg",
+    "/w5FgTeg1BKWyhPJ5C9B1UnmPYa0.jpg",
+    "/XPnTztWvibw2INblSDXmuaxI6O.jpg",
+    "/5YijHP2bm5NWkipgq7sR6g5RiJw.jpg",
+    "/khIrGVLV7TSXwSp3ei2GpriqIRF.jpg",
+    "/osOCiM8n5udqHKdL8erxpqbvjC.jpg",
+    "/uYdMG6IqUfkwSraJXlArDFHfRbc.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 5,
+    "medianas": 20,
+    "positivas": 75
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "impacto_emocional",
+   "estreia": "2015-06-17",
+   "entrada": "2026-12-13",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
    "titulo_difere_do_logo": false
   },
   {
@@ -5197,6 +5594,59 @@ window.ESPECTRO_INDICE = {
    "titulo_difere_do_logo": true
   },
   {
+   "slug": "pirates-of-the-caribbean-the-curse-of-the-black-pearl",
+   "titulo": "Piratas do Caribe: A Maldição do Pérola Negra",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Pirates of the Caribbean: The Curse of the Black Pearl",
+   "chave_slug": "pirates of the caribbean the curse of the black pearl",
+   "ano": 2003,
+   "diretor": "Gore Verbinski",
+   "generos": [
+    "Aventura",
+    "Fantasia",
+    "Ação"
+   ],
+   "imagens": {
+    "backdrop_path": "/uRNgkJSkNBFbbn9fPsEjDIy8Sh3.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/uRNgkJSkNBFbbn9fPsEjDIy8Sh3.jpg",
+    "/1NB3aNueSknU2aLxxyuOkrMqOCQ.jpg",
+    "/88s8Ue7cA29Xe1HOey7xCXPDSb5.jpg",
+    "/gsNYyhpBKCxTUXc6jnLdV5Yu6g7.jpg",
+    "/nr6SuKESwEPZnExvxSzQczF1iBt.jpg",
+    "/yIv7OOdCwXCvizXbewhSht7wxX.jpg",
+    "/dm0Q0RtV6U8pgM0mXvsNJpwRayP.jpg",
+    "/qp1GwpcpyzVW1Iu1YkPSLYOUT6M.jpg",
+    "/ueetyakQqXGEtFzSYcCV0KAEbw8.jpg",
+    "/yiEzSrxJvJPZhFuODvBeIEWIKFI.jpg",
+    "/oSEGufMFa0wTtmpryJiYcKJLhcq.jpg",
+    "/gf8IwKwmUPcXjEF6FlpnLTnxTNl.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 2,
+    "medianas": 13,
+    "positivas": 85
+   },
+   "contraste": "tematico",
+   "eixos_acima": [
+    {
+     "eixo": "som_trilha",
+     "lift_pp": 31.0
+    }
+   ],
+   "assunto_comum": "expectativa",
+   "estreia": "2003-07-09",
+   "entrada": "2026-12-13",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
    "slug": "platoon",
    "titulo": "Platoon",
    "titulo_nativo": null,
@@ -5853,7 +6303,7 @@ window.ESPECTRO_INDICE = {
      "lift_pp": 32.5
     }
    ],
-   "assunto_comum": "expectativa",
+   "assunto_comum": "direcao_imagem",
    "estreia": "1954-08-01",
    "entrada": "2026-11-08",
    "paises": [
@@ -6112,6 +6562,56 @@ window.ESPECTRO_INDICE = {
    "assunto_comum": "tom_atmosfera",
    "estreia": "2001-05-18",
    "entrada": "2026-12-02",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
+   "slug": "shrek-2",
+   "titulo": "Shrek 2",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Shrek 2",
+   "chave_slug": "shrek 2",
+   "ano": 2004,
+   "diretor": "Andrew Adamson",
+   "generos": [
+    "Animação",
+    "Comédia",
+    "Família",
+    "Fantasia",
+    "Romance"
+   ],
+   "imagens": {
+    "backdrop_path": "/8ohobj5lAIbl5XWw11FywS3IRrS.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/8ohobj5lAIbl5XWw11FywS3IRrS.jpg",
+    "/mb2QwAHlV333023HYrHcSrX8WL9.jpg",
+    "/iaNoLnnpQb5SNxGc4bkQmdCvEdG.jpg",
+    "/qlpvgNa9KUqWiu4u3LEX52o6EOF.jpg",
+    "/hAwJH2tOaySVv4ANYqt42cflUY3.jpg",
+    "/vsltKJANcDwVsWyH7CDCFQ9MVYS.jpg",
+    "/ujVGJ47CV5JTOJNrluSqhUw2Nly.jpg",
+    "/3nDLRXAN1vhF859ONm5umEW1EmP.jpg",
+    "/XRlSTqiMbQwh5MNTafbJNtSYwH.jpg",
+    "/dndbceUqsSvyv4ThIXsbfgpaRz.jpg",
+    "/jjJETXx8J5l4bKihk1d6RQwKUQb.jpg",
+    "/tO8PtyQpz0TUuz5Yjm5z68EeClE.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 3,
+    "medianas": 14,
+    "positivas": 83
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "comparacoes",
+   "estreia": "2004-05-19",
+   "entrada": "2026-12-13",
    "paises": [
     "US"
    ],
@@ -6488,6 +6988,63 @@ window.ESPECTRO_INDICE = {
    "titulo_difere_do_logo": false
   },
   {
+   "slug": "spider-man-no-way-home",
+   "titulo": "Homem-Aranha: Sem Volta Para Casa",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Spider-Man: No Way Home",
+   "chave_slug": "spider man no way home",
+   "ano": 2021,
+   "diretor": "Jon Watts",
+   "generos": [
+    "Ação",
+    "Aventura",
+    "Ficção científica"
+   ],
+   "imagens": {
+    "backdrop_path": "/iQFcwSGbZXMkeyKrxbPnwnRo5fl.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/iQFcwSGbZXMkeyKrxbPnwnRo5fl.jpg",
+    "/14QbnygCuTO0vl7CAFmPf1fgZfV.jpg",
+    "/VlHt27nCqOuTnuX6bku8QZapzO.jpg",
+    "/uhYpkLSnlOXTQDmNnu1X4MHMt1S.jpg",
+    "/1lgL5i2NQnnITPuJx0ZWm0Aplvl.jpg",
+    "/lYlezVaRNfHWeiodvDtLUZOBFWO.jpg",
+    "/rnhShPbZCqfYVTI3PMt5VcomGwT.jpg",
+    "/aLQNKHhDLDdr81axLV1lF1X6Px6.jpg",
+    "/nVpfDvyF5ihs4j0DtNCCqSVdMT5.jpg",
+    "/5Ra4VVJTPCx79mCRDo8CLvM0qRz.jpg",
+    "/ejkh5frwfN7ilLLQtSxgGpXWJJT.jpg",
+    "/hDHVKInLjCBdIVMBlv4De9UROvO.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 4,
+    "medianas": 18,
+    "positivas": 78
+   },
+   "contraste": "tematico",
+   "eixos_acima": [
+    {
+     "eixo": "impacto_emocional",
+     "lift_pp": 30.0
+    },
+    {
+     "eixo": "critica_social",
+     "lift_pp": 28.9
+    }
+   ],
+   "assunto_comum": "comparacoes",
+   "estreia": "2021-12-15",
+   "entrada": "2026-12-13",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
    "slug": "spirited-away",
    "titulo": "A Viagem de Chihiro",
    "titulo_nativo": null,
@@ -6637,6 +7194,58 @@ window.ESPECTRO_INDICE = {
    "titulo_difere_do_logo": false
   },
   {
+   "slug": "taxi-driver",
+   "titulo": "Taxi Driver: Motorista de Táxi",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Taxi Driver",
+   "chave_slug": "taxi driver",
+   "ano": 1976,
+   "diretor": "Martin Scorsese",
+   "generos": [
+    "Crime",
+    "Drama"
+   ],
+   "imagens": {
+    "backdrop_path": "/9uddYYTNcLWpzUkl5iw1RUYhLhY.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/9uddYYTNcLWpzUkl5iw1RUYhLhY.jpg",
+    "/6aoyUbvu0419XLKLIMoH0TkEicH.jpg",
+    "/cesqcNSFxqYJwJ6PQxt4qU8yhj1.jpg",
+    "/yu2kQTsQ4wQy2Dp9BbyQrtC0qcs.jpg",
+    "/bjY8I16jze9XWVwpWXxOhB0oysS.jpg",
+    "/1bvhhlPoepPnyiw2Tcf55f7yUoo.jpg",
+    "/ktyiG6ScORaazYz9QCh0LcSj6X0.jpg",
+    "/eOQQqK6PdZqCfoM3UIMUpn1NLCg.jpg",
+    "/gzsanMYmMo0tvmUPVEBmJ55t2Xm.jpg",
+    "/lKw5fgwl0iXVxe52ugUGAIpoa4a.jpg",
+    "/rS2WeQbgY73MVbs4fX3w7XfqQUT.jpg",
+    "/wiRqHLi2sAesD5Fkrtd3jYOwLUE.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 4,
+    "medianas": 12,
+    "positivas": 84
+   },
+   "contraste": "tematico",
+   "eixos_acima": [
+    {
+     "eixo": "tom_atmosfera",
+     "lift_pp": 33.9
+    }
+   ],
+   "assunto_comum": "som_trilha",
+   "estreia": "1976-02-09",
+   "entrada": "2026-12-13",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
    "slug": "terminator-2-judgment-day",
    "titulo": "O Exterminador do Futuro 2: O Julgamento Final",
    "titulo_nativo": null,
@@ -6680,6 +7289,54 @@ window.ESPECTRO_INDICE = {
    "entrada": "2026-11-08",
    "paises": [
     "FR",
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
+   "slug": "the-batman",
+   "titulo": "Batman",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "The Batman",
+   "chave_slug": "the batman",
+   "ano": 2022,
+   "diretor": "Matt Reeves",
+   "generos": [
+    "Crime",
+    "Mistério",
+    "Thriller"
+   ],
+   "imagens": {
+    "backdrop_path": "/rvtdN5XkWAfGX6xDuPL6yYS2seK.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/rvtdN5XkWAfGX6xDuPL6yYS2seK.jpg",
+    "/IYUD7rAIXzBM91TT3Z5fILUS7n.jpg",
+    "/jF7bbUqhJI6g7ZNhWFIAA5ntB8j.jpg",
+    "/2vTms5eZ86hXC4cAYhErNE3Y9VS.jpg",
+    "/lIlYN2kwYCykgT2cbZOGlLwm64G.jpg",
+    "/pGtNf8nnz1rUI0F2ZR51cDq2MvL.jpg",
+    "/38g1GiVeWzQpbpOyywAswfhWm4T.jpg",
+    "/A9CpG8Uw3JSzIZwvuOWQoE91F80.jpg",
+    "/c6ISElVY7ReD8r8fVEx5vpU1iLj.jpg",
+    "/iqDtqqgrLjBLwuilX7DYqEfU61L.jpg",
+    "/nViQdiulDuxrc1n1BzQ4B3G8A1w.jpg",
+    "/rd2Z9FChqXpzz9HhPqfZ3NCzCnr.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 3,
+    "medianas": 13,
+    "positivas": 84
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "atuacao",
+   "estreia": "2022-03-01",
+   "entrada": "2026-12-13",
+   "paises": [
     "US"
    ],
    "logo": null,
@@ -6891,6 +7548,58 @@ window.ESPECTRO_INDICE = {
    "titulo_difere_do_logo": false
   },
   {
+   "slug": "the-conjuring",
+   "titulo": "Invocação do Mal",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "The Conjuring",
+   "chave_slug": "the conjuring",
+   "ano": 2013,
+   "diretor": "James Wan",
+   "generos": [
+    "Terror",
+    "Thriller"
+   ],
+   "imagens": {
+    "backdrop_path": "/ecKQlAEG95k62SMGhvX83oEqANK.jpg",
+    "backdrop_largura": 1920,
+    "backdrop_altura": 1080
+   },
+   "stills": [
+    "/ecKQlAEG95k62SMGhvX83oEqANK.jpg",
+    "/aQCCpAIdWAp6wyFgjMry4okwrZo.jpg",
+    "/hPUDpQ1W7VZAqBQTi0tZx0EPEsL.jpg",
+    "/l5yp73psXVRYy2ce09lD8yDuu2g.jpg",
+    "/3WCbXyxIMEHSNy4GwL9aD1tFoGv.jpg",
+    "/880YMhKCDIMGyEUIvFSwOZfwdVR.jpg",
+    "/9J7SSlev5FtCARttcM9cNwwQRpZ.jpg",
+    "/dNzKUwbBsXf6FglbpdHGCPO0K4B.jpg",
+    "/hUOL6nNwTfSIHfKZbJaGm8F371r.jpg",
+    "/m3FNy2CHRT54vFDVrIdHDcRO5bC.jpg",
+    "/q4IaEnx1wwepSNmemmHNBFGmNm8.jpg",
+    "/v38FVHjdHnQobu7xoGAmEqzdIit.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 6,
+    "medianas": 23,
+    "positivas": 72
+   },
+   "contraste": "tematico",
+   "eixos_acima": [
+    {
+     "eixo": "tom_atmosfera",
+     "lift_pp": 39.0
+    }
+   ],
+   "assunto_comum": "tom_atmosfera",
+   "estreia": "2013-07-18",
+   "entrada": "2026-12-13",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
    "slug": "the-dark-knight",
    "titulo": "Batman: O Cavaleiro das Trevas",
    "titulo_nativo": null,
@@ -6988,6 +7697,53 @@ window.ESPECTRO_INDICE = {
    "entrada": "2026-11-08",
    "paises": [
     "HK",
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
+   "slug": "the-devil-wears-prada",
+   "titulo": "O Diabo Veste Prada",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "The Devil Wears Prada",
+   "chave_slug": "the devil wears prada",
+   "ano": 2006,
+   "diretor": "David Frankel",
+   "generos": [
+    "Drama",
+    "Comédia"
+   ],
+   "imagens": {
+    "backdrop_path": "/gkh6Nt8DtY1XT4gQsyFq9XAVJlJ.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/gkh6Nt8DtY1XT4gQsyFq9XAVJlJ.jpg",
+    "/CpLAfXgSNeNRRbRzPrTuzKmIHO.jpg",
+    "/2q8sjQRG4HhS9DYG9NX7hi0TjUG.jpg",
+    "/g6VT5vuvcqODOVcGIseqfQnkIlb.jpg",
+    "/4FxfDJQb6sJXjdntL7rEj66VnsI.jpg",
+    "/9JdyZjamKa8rrlx4c9lCaA5FeRC.jpg",
+    "/aZgZDbFVxgv3BhsMkt0TpYoMoR7.jpg",
+    "/eLnhJwrt0mGCGWAJYy159qiA15Y.jpg",
+    "/jVquQlmUX7ydnXpPZFXXSSxkaD8.jpg",
+    "/mYEKHjoEoSRTbXwnbJ3sWqNiY7f.jpg",
+    "/q66w649XHiy9N2QpIiqinNVIkw9.jpg",
+    "/uPVnaJejTcYkApgBQIV4CY4heCD.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 3,
+    "medianas": 18,
+    "positivas": 79
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "critica_social",
+   "estreia": "2006-06-29",
+   "entrada": "2026-12-13",
+   "paises": [
     "US"
    ],
    "logo": null,
@@ -7247,6 +8003,52 @@ window.ESPECTRO_INDICE = {
    "assunto_comum": "impacto_emocional",
    "estreia": "1999-12-10",
    "entrada": "2026-11-08",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
+   "slug": "the-hangover",
+   "titulo": "Se Beber, Não Case!",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "The Hangover",
+   "chave_slug": "the hangover",
+   "ano": 2009,
+   "diretor": "Todd Phillips",
+   "generos": [
+    "Comédia"
+   ],
+   "imagens": {
+    "backdrop_path": "/iuRVt8tFiXDPGgzavhuSa3QHRxD.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/iuRVt8tFiXDPGgzavhuSa3QHRxD.jpg",
+    "/ubiu5Y7nP187ZFWUzjPj7Hgw6Go.jpg",
+    "/8RbtwAQu0Z4B8BTd3Bim2zv55Bk.jpg",
+    "/e6ZyJ1BOk38frPkzICskIsYaztg.jpg",
+    "/dCvcbvqryS4ziVBPztZQdNEIWuU.jpg",
+    "/6AuJoTxkBatb6QfBTZApFzEsNu4.jpg",
+    "/a7tdzj5ivg0wo6x9dNXLp4M53P7.jpg",
+    "/cZ5Uhvwr2OTjszUSwR72opPGA7I.jpg",
+    "/g24jDb4NcXQNMUtvb8YGAYHmEJg.jpg",
+    "/ipabR6snXgxYxkwkNTgTskcHWid.jpg",
+    "/nug1RF3CgYtY21Hy326jiFEPt6U.jpg",
+    "/tpjLaVtAP8zdtMa7oEYebl4UwE5.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 5,
+    "medianas": 20,
+    "positivas": 75
+   },
+   "contraste": null,
+   "eixos_acima": [],
+   "assunto_comum": "tom_atmosfera",
+   "estreia": "2009-06-02",
+   "entrada": "2026-12-13",
    "paises": [
     "US"
    ],
@@ -8105,7 +8907,7 @@ window.ESPECTRO_INDICE = {
    },
    "contraste": "valorativo",
    "eixos_acima": [],
-   "assunto_comum": "expectativa",
+   "assunto_comum": "tom_atmosfera",
    "estreia": "1980-05-23",
    "entrada": "2026-12-02",
    "paises": [
@@ -8205,6 +9007,54 @@ window.ESPECTRO_INDICE = {
    "assunto_comum": "comparacoes",
    "estreia": "2007-07-25",
    "entrada": "2026-11-30",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
+   "slug": "the-sixth-sense",
+   "titulo": "O Sexto Sentido",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "The Sixth Sense",
+   "chave_slug": "the sixth sense",
+   "ano": 1999,
+   "diretor": "M. Night Shyamalan",
+   "generos": [
+    "Mistério",
+    "Thriller",
+    "Drama"
+   ],
+   "imagens": {
+    "backdrop_path": "/6TjllWT3cGrPFyqDXurVZ3L8bBi.jpg",
+    "backdrop_largura": 1920,
+    "backdrop_altura": 1080
+   },
+   "stills": [
+    "/6TjllWT3cGrPFyqDXurVZ3L8bBi.jpg",
+    "/grG6sAPaJXcm2bHOzzKAFt0xhUn.jpg",
+    "/4g9V7WarVzwzOhutsF9JyVxKRiW.jpg",
+    "/3HT2d8Lhb5PUlwY9UNCHbPqEutY.jpg",
+    "/4skRptrkdiWd1TvaYZmcpYSQ4vZ.jpg",
+    "/6n6P08eMOlnUwc7BW2LAm7hcCrG.jpg",
+    "/UxgLiitCzhUZZz4k3w62Qjdpn5.jpg",
+    "/egj93HcDT9qC5dmGH5c1XjMPg7O.jpg",
+    "/hMPiomqJRLhX9FNkkqQNYffbWM0.jpg",
+    "/nBD2SjcftaMxQALOY00dU7dQXxU.jpg",
+    "/sHvkfaHF3E0DlBLeVpeFxa5W66K.jpg",
+    "/xbvnsjzDno4Yq2zGU27fbCakNvx.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 2,
+    "medianas": 10,
+    "positivas": 88
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "expectativa",
+   "estreia": "1999-08-06",
+   "entrada": "2026-12-13",
    "paises": [
     "US"
    ],
@@ -8428,6 +9278,60 @@ window.ESPECTRO_INDICE = {
     "titulo": "The Swimming Pool"
    },
    "titulo_difere_do_logo": true
+  },
+  {
+   "slug": "the-terminator",
+   "titulo": "O Exterminador do Futuro",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "The Terminator",
+   "chave_slug": "the terminator",
+   "ano": 1984,
+   "diretor": "James Cameron",
+   "generos": [
+    "Ação",
+    "Thriller",
+    "Ficção científica"
+   ],
+   "imagens": {
+    "backdrop_path": "/ffdqHMWkh1h9MABwIfbfRJhgFW6.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/ffdqHMWkh1h9MABwIfbfRJhgFW6.jpg",
+    "/bLGQKK1YA0D9rAU1G782lfGt9Vd.jpg",
+    "/9KJPBz0P9HJHkpirGEOoezcGvUi.jpg",
+    "/57CZzZJWU6371IhQVlPiko9mWgi.jpg",
+    "/3LbZ8qEds89nVQb6MNfrwnSjSZ4.jpg",
+    "/59LW9Ef7ieU65cV9ezzWoy21Go3.jpg",
+    "/3BLW7ans62NroATD8YpSRz1zsbB.jpg",
+    "/71Rrhv2X8hYpBJi8dkIWDNKD3Rf.jpg",
+    "/9RvzaQXwNmh3M2Yysnzfd5S0ECg.jpg",
+    "/gM4vsci0BmtNL6h5QN6s7hehkyb.jpg",
+    "/own6EMfVgGhbIR8zN95XLOH5vYH.jpg",
+    "/syL6wGxJpvRLMunJapd3AC9RySC.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 3,
+    "medianas": 17,
+    "positivas": 80
+   },
+   "contraste": "tematico",
+   "eixos_acima": [
+    {
+     "eixo": "tom_atmosfera",
+     "lift_pp": 33.6
+    }
+   ],
+   "assunto_comum": "expectativa",
+   "estreia": "1984-10-26",
+   "entrada": "2026-12-13",
+   "paises": [
+    "GB",
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
   },
   {
    "slug": "the-truman-show",
@@ -8947,6 +9851,55 @@ window.ESPECTRO_INDICE = {
     "classe": "claro",
     "titulo": "Joias Brutas"
    },
+   "titulo_difere_do_logo": false
+  },
+  {
+   "slug": "up",
+   "titulo": "Up: Altas Aventuras",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Up",
+   "chave_slug": "up",
+   "ano": 2009,
+   "diretor": "Pete Docter",
+   "generos": [
+    "Animação",
+    "Comédia",
+    "Família",
+    "Aventura"
+   ],
+   "imagens": {
+    "backdrop_path": "/hGGC9gKo7CFE3fW07RA587e5kol.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/hGGC9gKo7CFE3fW07RA587e5kol.jpg",
+    "/vmU4aluI4SYiPIYC5ghqXAu29tK.jpg",
+    "/6DBT64kMh4UAendMPfykMGMMt4W.jpg",
+    "/g6hH7XSiixqFAVisVFNLjePFGgo.jpg",
+    "/3zcRRDRhundBbJPtRwQExJXmi6W.jpg",
+    "/8Z5QwKR1a3qGV2Glu76tLlmRmLf.jpg",
+    "/a85luEYWLI8UwUmv775AvNZdMKu.jpg",
+    "/hD8SaM0c8u8MmBjnSBjjpFVujVB.jpg",
+    "/iN7qHMPyDqrOKon5g4Eu05Yla9m.jpg",
+    "/mv8AUxaKojVwhoIbaSSDygBmxU.jpg",
+    "/qLm3bhVuLOp75eM4nqNADWYRH51.jpg",
+    "/wy47WmaWW8k5B57aEpd3bs7aIep.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 2,
+    "medianas": 13,
+    "positivas": 85
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "expectativa",
+   "estreia": "2009-05-28",
+   "entrada": "2026-12-13",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
    "titulo_difere_do_logo": false
   },
   {

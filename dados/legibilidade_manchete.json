@@ -7443,10 +7443,808 @@
         "1920": 15.476
       },
       "caixas_metodo": "limite conservador: imagem inteira; garantia adicional contra branco puro para qualquer caixa"
+    },
+    "avengers-infinity-war": {
+      "backdrop_path": "/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg",
+      "caixas": {
+        "700": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1024": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1440": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1920": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "luminancia_sem_veu": {
+        "700": 0.0744,
+        "1024": 0.0744,
+        "1440": 0.0744,
+        "1920": 0.0744
+      },
+      "contraste_com_veu": {
+        "700": 14.613,
+        "1024": 14.613,
+        "1440": 14.613,
+        "1920": 14.613
+      },
+      "caixas_metodo": "limite conservador: imagem inteira; garantia adicional contra branco puro para qualquer caixa"
+    },
+    "spider-man-no-way-home": {
+      "backdrop_path": "/iQFcwSGbZXMkeyKrxbPnwnRo5fl.jpg",
+      "caixas": {
+        "700": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1024": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1440": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1920": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "luminancia_sem_veu": {
+        "700": 0.1547,
+        "1024": 0.1547,
+        "1440": 0.1547,
+        "1920": 0.1547
+      },
+      "contraste_com_veu": {
+        "700": 12.126,
+        "1024": 12.126,
+        "1440": 12.126,
+        "1920": 12.126
+      },
+      "caixas_metodo": "limite conservador: imagem inteira; garantia adicional contra branco puro para qualquer caixa"
+    },
+    "pirates-of-the-caribbean-the-curse-of-the-black-pearl": {
+      "backdrop_path": "/uRNgkJSkNBFbbn9fPsEjDIy8Sh3.jpg",
+      "caixas": {
+        "700": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1024": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1440": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1920": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "luminancia_sem_veu": {
+        "700": 0.0559,
+        "1024": 0.0559,
+        "1440": 0.0559,
+        "1920": 0.0559
+      },
+      "contraste_com_veu": {
+        "700": 15.418,
+        "1024": 15.418,
+        "1440": 15.418,
+        "1920": 15.418
+      },
+      "caixas_metodo": "limite conservador: imagem inteira; garantia adicional contra branco puro para qualquer caixa"
+    },
+    "shrek-2": {
+      "backdrop_path": "/8ohobj5lAIbl5XWw11FywS3IRrS.jpg",
+      "caixas": {
+        "700": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1024": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1440": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1920": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "luminancia_sem_veu": {
+        "700": 0.1819,
+        "1024": 0.1819,
+        "1440": 0.1819,
+        "1920": 0.1819
+      },
+      "contraste_com_veu": {
+        "700": 11.442,
+        "1024": 11.442,
+        "1440": 11.442,
+        "1920": 11.442
+      },
+      "caixas_metodo": "limite conservador: imagem inteira; garantia adicional contra branco puro para qualquer caixa"
+    },
+    "inside-out-2015": {
+      "backdrop_path": "/jJKZaTBNenlFclQyjrnvzkRmvWE.jpg",
+      "caixas": {
+        "700": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1024": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1440": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1920": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "luminancia_sem_veu": {
+        "700": 0.0949,
+        "1024": 0.0949,
+        "1440": 0.0949,
+        "1920": 0.0949
+      },
+      "contraste_com_veu": {
+        "700": 14.012,
+        "1024": 14.012,
+        "1440": 14.012,
+        "1920": 14.012
+      },
+      "caixas_metodo": "limite conservador: imagem inteira; garantia adicional contra branco puro para qualquer caixa"
+    },
+    "up": {
+      "backdrop_path": "/hGGC9gKo7CFE3fW07RA587e5kol.jpg",
+      "caixas": {
+        "700": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1024": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1440": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1920": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "luminancia_sem_veu": {
+        "700": 0.2849,
+        "1024": 0.2849,
+        "1440": 0.2849,
+        "1920": 0.2849
+      },
+      "contraste_com_veu": {
+        "700": 9.614,
+        "1024": 9.614,
+        "1440": 9.614,
+        "1920": 9.614
+      },
+      "caixas_metodo": "limite conservador: imagem inteira; garantia adicional contra branco puro para qualquer caixa"
+    },
+    "coco-2017": {
+      "backdrop_path": "/g7CHF8gTLGooTbP4GznIGwaqAGL.jpg",
+      "caixas": {
+        "700": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1024": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1440": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1920": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "luminancia_sem_veu": {
+        "700": 0.2164,
+        "1024": 0.2164,
+        "1440": 0.2164,
+        "1920": 0.2164
+      },
+      "contraste_com_veu": {
+        "700": 10.849,
+        "1024": 10.849,
+        "1440": 10.849,
+        "1920": 10.849
+      },
+      "caixas_metodo": "limite conservador: imagem inteira; garantia adicional contra branco puro para qualquer caixa"
+    },
+    "good-will-hunting": {
+      "backdrop_path": "/xj1Sv1xm4Y0ydBueGuf10Y9qM0O.jpg",
+      "caixas": {
+        "700": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1024": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1440": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1920": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "luminancia_sem_veu": {
+        "700": 0.431,
+        "1024": 0.431,
+        "1440": 0.431,
+        "1920": 0.431
+      },
+      "contraste_com_veu": {
+        "700": 7.922,
+        "1024": 7.922,
+        "1440": 7.922,
+        "1920": 7.922
+      },
+      "caixas_metodo": "limite conservador: imagem inteira; garantia adicional contra branco puro para qualquer caixa"
+    },
+    "dead-poets-society": {
+      "backdrop_path": "/lFIXZpwwlF9hg8NM3RazaIJDuaj.jpg",
+      "caixas": {
+        "700": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1024": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1440": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1920": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "luminancia_sem_veu": {
+        "700": 0.0953,
+        "1024": 0.0953,
+        "1440": 0.0953,
+        "1920": 0.0953
+      },
+      "contraste_com_veu": {
+        "700": 13.726,
+        "1024": 13.726,
+        "1440": 13.726,
+        "1920": 13.726
+      },
+      "caixas_metodo": "limite conservador: imagem inteira; garantia adicional contra branco puro para qualquer caixa"
+    },
+    "gone-girl": {
+      "backdrop_path": "/iWak7wT0j6ycCc8lKr4NBz9c7n5.jpg",
+      "caixas": {
+        "700": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1024": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1440": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1920": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "luminancia_sem_veu": {
+        "700": 0.1525,
+        "1024": 0.1525,
+        "1440": 0.1525,
+        "1920": 0.1525
+      },
+      "contraste_com_veu": {
+        "700": 12.039,
+        "1024": 12.039,
+        "1440": 12.039,
+        "1920": 12.039
+      },
+      "caixas_metodo": "limite conservador: imagem inteira; garantia adicional contra branco puro para qualquer caixa"
+    },
+    "the-sixth-sense": {
+      "backdrop_path": "/6TjllWT3cGrPFyqDXurVZ3L8bBi.jpg",
+      "caixas": {
+        "700": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1024": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1440": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1920": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "luminancia_sem_veu": {
+        "700": 0.08,
+        "1024": 0.08,
+        "1440": 0.08,
+        "1920": 0.08
+      },
+      "contraste_com_veu": {
+        "700": 14.278,
+        "1024": 14.278,
+        "1440": 14.278,
+        "1920": 14.278
+      },
+      "caixas_metodo": "limite conservador: imagem inteira; garantia adicional contra branco puro para qualquer caixa"
+    },
+    "the-terminator": {
+      "backdrop_path": "/ffdqHMWkh1h9MABwIfbfRJhgFW6.jpg",
+      "caixas": {
+        "700": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1024": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1440": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1920": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "luminancia_sem_veu": {
+        "700": 0.0449,
+        "1024": 0.0449,
+        "1440": 0.0449,
+        "1920": 0.0449
+      },
+      "contraste_com_veu": {
+        "700": 16.029,
+        "1024": 16.029,
+        "1440": 16.029,
+        "1920": 16.029
+      },
+      "caixas_metodo": "limite conservador: imagem inteira; garantia adicional contra branco puro para qualquer caixa"
+    },
+    "die-hard": {
+      "backdrop_path": "/bvk2AAH64lP2YZs02Q3jskfHT8j.jpg",
+      "caixas": {
+        "700": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1024": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1440": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1920": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "luminancia_sem_veu": {
+        "700": 0.19,
+        "1024": 0.19,
+        "1440": 0.19,
+        "1920": 0.19
+      },
+      "contraste_com_veu": {
+        "700": 11.391,
+        "1024": 11.391,
+        "1440": 11.391,
+        "1920": 11.391
+      },
+      "caixas_metodo": "limite conservador: imagem inteira; garantia adicional contra branco puro para qualquer caixa"
+    },
+    "the-devil-wears-prada": {
+      "backdrop_path": "/gkh6Nt8DtY1XT4gQsyFq9XAVJlJ.jpg",
+      "caixas": {
+        "700": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1024": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1440": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1920": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "luminancia_sem_veu": {
+        "700": 0.4755,
+        "1024": 0.4755,
+        "1440": 0.4755,
+        "1920": 0.4755
+      },
+      "contraste_com_veu": {
+        "700": 7.563,
+        "1024": 7.563,
+        "1440": 7.563,
+        "1920": 7.563
+      },
+      "caixas_metodo": "limite conservador: imagem inteira; garantia adicional contra branco puro para qualquer caixa"
+    },
+    "the-hangover": {
+      "backdrop_path": "/iuRVt8tFiXDPGgzavhuSa3QHRxD.jpg",
+      "caixas": {
+        "700": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1024": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1440": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1920": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "luminancia_sem_veu": {
+        "700": 0.2501,
+        "1024": 0.2501,
+        "1440": 0.2501,
+        "1920": 0.2501
+      },
+      "contraste_com_veu": {
+        "700": 10.248,
+        "1024": 10.248,
+        "1440": 10.248,
+        "1920": 10.248
+      },
+      "caixas_metodo": "limite conservador: imagem inteira; garantia adicional contra branco puro para qualquer caixa"
+    },
+    "the-conjuring": {
+      "backdrop_path": "/ecKQlAEG95k62SMGhvX83oEqANK.jpg",
+      "caixas": {
+        "700": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1024": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1440": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1920": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "luminancia_sem_veu": {
+        "700": 0.1455,
+        "1024": 0.1455,
+        "1440": 0.1455,
+        "1920": 0.1455
+      },
+      "contraste_com_veu": {
+        "700": 12.444,
+        "1024": 12.444,
+        "1440": 12.444,
+        "1920": 12.444
+      },
+      "caixas_metodo": "limite conservador: imagem inteira; garantia adicional contra branco puro para qualquer caixa"
+    },
+    "the-batman": {
+      "backdrop_path": "/rvtdN5XkWAfGX6xDuPL6yYS2seK.jpg",
+      "caixas": {
+        "700": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1024": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1440": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1920": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "luminancia_sem_veu": {
+        "700": 0.1149,
+        "1024": 0.1149,
+        "1440": 0.1149,
+        "1920": 0.1149
+      },
+      "contraste_com_veu": {
+        "700": 13.418,
+        "1024": 13.418,
+        "1440": 13.418,
+        "1920": 13.418
+      },
+      "caixas_metodo": "limite conservador: imagem inteira; garantia adicional contra branco puro para qualquer caixa"
+    },
+    "taxi-driver": {
+      "backdrop_path": "/9uddYYTNcLWpzUkl5iw1RUYhLhY.jpg",
+      "caixas": {
+        "700": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1024": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1440": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1920": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "luminancia_sem_veu": {
+        "700": 0.0312,
+        "1024": 0.0312,
+        "1440": 0.0312,
+        "1920": 0.0312
+      },
+      "contraste_com_veu": {
+        "700": 16.406,
+        "1024": 16.406,
+        "1440": 16.406,
+        "1920": 16.406
+      },
+      "caixas_metodo": "limite conservador: imagem inteira; garantia adicional contra branco puro para qualquer caixa"
+    },
+    "elite-squad-the-enemy-within": {
+      "backdrop_path": "/tmowA51oykuOdiyqRCP0jGYU1mB.jpg",
+      "caixas": {
+        "700": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1024": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1440": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "1920": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "luminancia_sem_veu": {
+        "700": 0.042,
+        "1024": 0.042,
+        "1440": 0.042,
+        "1920": 0.042
+      },
+      "contraste_com_veu": {
+        "700": 15.769,
+        "1024": 15.769,
+        "1440": 15.769,
+        "1920": 15.769
+      },
+      "caixas_metodo": "limite conservador: imagem inteira; garantia adicional contra branco puro para qualquer caixa"
     }
   },
   "garantia_novos": {
-    "filmes": 81,
+    "filmes": 100,
     "metodo": "Contraste >=4,5 contra branco puro; cobre qualquer região de qualquer imagem, sem afirmar medição de caixas no navegador.",
     "contraste": 4.669491298394515
   }

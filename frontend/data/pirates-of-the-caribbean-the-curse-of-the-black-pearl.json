@@ -1,0 +1,1334 @@
+{
+  "slug": "pirates-of-the-caribbean-the-curse-of-the-black-pearl",
+  "data_coleta": "2026-12-06",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 2276059,
+  "reviews_url": "https://letterboxd.com/film/pirates-of-the-caribbean-the-curse-of-the-black-pearl/reviews/",
+  "ficha": {
+    "titulo": "Piratas do Caribe: A Maldição do Pérola Negra",
+    "sinopse_oficial": "O pirata Jack Sparrow tem seu navio saqueado e roubado pelo capitão Barbossa e sua tripulação. Com o navio de Sparrow, Barbossa invade a cidade de Port Royal, levando consigo Elizabeth Swann, filha do governador. Para recuperar sua embarcação, Sparrow recebe a ajuda de Will Turner, um grande amigo de Elizabeth. Eles desbravam os mares em direção à misteriosa Ilha da Morte, tentando impedir que os piratas-esqueleto derramem o sangue de Elizabeth para desfazer a maldição que os assola.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Aventura",
+      "Fantasia",
+      "Ação"
+    ],
+    "duracao_min": 143,
+    "diretor": "Gore Verbinski",
+    "diretor_transliterado": false,
+    "ano": 2003,
+    "data_estreia": "2003-07-09",
+    "fonte": "tmdb",
+    "tmdb_id": 22,
+    "tmdb_fetched_at": "2026-12-07T05:15:40+00:00",
+    "poster_path": "/qlwCuP4QC79QV5pjOI08Z7KAYxP.jpg",
+    "poster_largura": 2000,
+    "poster_altura": 3000,
+    "backdrop_paths": [
+      "/uRNgkJSkNBFbbn9fPsEjDIy8Sh3.jpg",
+      "/hLh9RX3wUqXp3JTKZHtnQhhsGGF.jpg",
+      "/th05G8e6wPP34pOUVG7HNQbAki5.jpg",
+      "/kaYXfu1PwMSNg26fjTMAHrUFAc1.jpg",
+      "/nr6SuKESwEPZnExvxSzQczF1iBt.jpg",
+      "/yZ5p8TMj44LQ3qvRnAOymyT9EQ9.jpg",
+      "/jySUVUpTwi3hMNXSKbNj7XXElPy.jpg",
+      "/81gj4nGPAHsOQC6QPVLGa9nAZx6.jpg",
+      "/t4MLo3mieGsmeDJBRfDCUavRTdw.jpg",
+      "/AkA5kXW6WxQT5cub0eRdSflTbpy.jpg"
+    ],
+    "backdrop_path": "/uRNgkJSkNBFbbn9fPsEjDIy8Sh3.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160,
+    "poster_sem_texto_path": "/9MEiDNgYZIhH08ohayUpcF5fTYL.jpg",
+    "poster_sem_texto_largura": 1000,
+    "poster_sem_texto_altura": 1500,
+    "galeria_stills": [
+      {
+        "still_path": "/uRNgkJSkNBFbbn9fPsEjDIy8Sh3.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/1NB3aNueSknU2aLxxyuOkrMqOCQ.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/88s8Ue7cA29Xe1HOey7xCXPDSb5.jpg",
+        "still_largura": 3016,
+        "still_altura": 1697
+      },
+      {
+        "still_path": "/gsNYyhpBKCxTUXc6jnLdV5Yu6g7.jpg",
+        "still_largura": 2796,
+        "still_altura": 1573
+      },
+      {
+        "still_path": "/nr6SuKESwEPZnExvxSzQczF1iBt.jpg",
+        "still_largura": 3600,
+        "still_altura": 2025
+      },
+      {
+        "still_path": "/yIv7OOdCwXCvizXbewhSht7wxX.jpg",
+        "still_largura": 2811,
+        "still_altura": 1581
+      },
+      {
+        "still_path": "/dm0Q0RtV6U8pgM0mXvsNJpwRayP.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/qp1GwpcpyzVW1Iu1YkPSLYOUT6M.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/ueetyakQqXGEtFzSYcCV0KAEbw8.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/yiEzSrxJvJPZhFuODvBeIEWIKFI.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/oSEGufMFa0wTtmpryJiYcKJLhcq.jpg",
+        "still_largura": 3200,
+        "still_altura": 1800
+      },
+      {
+        "still_path": "/gf8IwKwmUPcXjEF6FlpnLTnxTNl.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      }
+    ],
+    "ano_fonte": null,
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "pirates-of-the-caribbean-the-curse-of-the-black-pearl",
+      "titulo_letterboxd": "Pirates of the Caribbean: The Curse of the Black Pearl",
+      "ano_letterboxd": 2003,
+      "tmdb_id_letterboxd": 22,
+      "tmdb_id_escolhido": 22,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "original_title",
+      "titulo_tmdb_correspondente": "Pirates of the Caribbean: The Curse of the Black Pearl",
+      "ano_tmdb": 2003,
+      "ano_divergente": false
+    },
+    "paises": [
+      "US"
+    ],
+    "logo": null,
+    "titulo_difere_do_logo": false
+  },
+  "distribuicao": {
+    "n_notas_total": 2276059,
+    "por_nivel": {
+      "0.5": 2106,
+      "1.0": 7685,
+      "1.5": 4904,
+      "2.0": 35727,
+      "2.5": 40484,
+      "3.0": 260474,
+      "3.5": 326100,
+      "4.0": 818660,
+      "4.5": 276877,
+      "5.0": 503042
+    },
+    "por_bucket": {
+      "negativas": 2,
+      "medianas": 13,
+      "positivas": 85
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "pirates-of-the-caribbean-the-curse-of-the-black-pearl",
+    "coletado_em": "2026-12-06",
+    "versao_coletor": "importacao_manual",
+    "ordenacao_usada": "importacao_manual",
+    "histograma_bruto": {
+      "0.5": 2106,
+      "1.0": 7685,
+      "1.5": 4904,
+      "2.0": 35727,
+      "2.5": 40484,
+      "3.0": 260474,
+      "3.5": 326100,
+      "4.0": 818660,
+      "4.5": 276877,
+      "5.0": 503042
+    },
+    "total_notas": 2276059,
+    "contagem_bruta_por_nivel": {
+      "0.5": 36,
+      "1.0": 36,
+      "1.5": 36,
+      "2.0": 36,
+      "2.5": 108,
+      "3.0": 108,
+      "3.5": 36,
+      "4.0": 36,
+      "4.5": 36,
+      "5.0": 36
+    },
+    "ano_lancamento": 2003,
+    "ano_fonte": "importacao_manual",
+    "identidade_letterboxd": {
+      "slug": "pirates-of-the-caribbean-the-curse-of-the-black-pearl",
+      "titulo": "Pirates of the Caribbean: The Curse of the Black Pearl",
+      "ano": 2003,
+      "tmdb_id_letterboxd": 22,
+      "fonte": "importacao_manual"
+    },
+    "importacao_manual": {
+      "origem": "importacao_manual",
+      "importado_em": "2026-12-07T05:39:53+00:00",
+      "arquivos": {
+        "meta": {
+          "nome": "meta.json",
+          "sha256": "73f63c9fb3cd4699db3d71080a507b0e4cd709c6b4c935eaa534017695cc23d2"
+        },
+        "reviews": {
+          "nome": "reviews.jsonl",
+          "sha256": "b18f116b1132d11cb080fccd1f611fec4f8836aca3900886b0bc4e6cd342cbca"
+        }
+      },
+      "n_linhas_arquivo": 504,
+      "n_linhas_descartadas": 0,
+      "linhas_descartadas": [],
+      "n_duplicadas_no_arquivo": 0,
+      "n_ja_existentes_por_id": 0,
+      "n_ja_existentes_por_url": 0,
+      "n_novas": 504,
+      "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+      "reviews_sem_data": 20,
+      "janela_temporal": "nao_calculada (depende de data)",
+      "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+      "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+      "texto": "integral declarado pelo exportador (truncada=false)",
+      "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+      "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+    },
+    "paises_tmdb": [
+      "US"
+    ]
+  },
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 22,
+      "composicao_alvo": {
+        "0.5": 2,
+        "1.0": 6,
+        "1.5": 4,
+        "2.0": 28
+      },
+      "composicao_atingida": {
+        "0.5": 8,
+        "1.0": 5,
+        "1.5": 5,
+        "2.0": 4
+      },
+      "cascata_por_degrau": {
+        "150": 22
+      },
+      "deficit_redistribuido": 7,
+      "distribuicao_pagina_origem": {
+        "n": 22,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 20,
+        "min": "2026-04-11",
+        "max": "2026-12-03",
+        "p5": "2026-05-17",
+        "p50": "2026-09-23",
+        "p95": "2026-12-02"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 8,
+          "n_alvo": 2,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 28,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 28,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 5,
+          "n_alvo": 6,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 31,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 31,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 5,
+          "n_alvo": 4,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 31,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 31,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 4,
+          "n_alvo": 28,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 32,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 32,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Duração excessiva e ritmo arrastado",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 22,
+          "exemplo_parafraseado": "Pessoas descrevem o filme como longo demais, com uma primeira hora que dá vontade de desligar, e uma trama que parece não terminar nunca.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias pessoas descrevem o filme como longo demais, com uma primeira hora que dá vontade de desligar, e uma trama que parece não terminar nunca."
+        },
+        {
+          "tema": "Atuação de Johnny Depp (exagerada ou problemática)",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 22,
+          "exemplo_parafraseado": "O trabalho de Johnny Depp é criticado por ser histriônico, repetitivo e sem alma, com espectadores mencionando questões pessoais do ator.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "O trabalho de Johnny Depp é criticado por ser histriônico, repetitivo e sem alma, com alguns mencionando questões pessoais do ator."
+        },
+        {
+          "tema": "Roteiro previsível e clichê",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 22,
+          "exemplo_parafraseado": "O texto é visto como uma sucessão de eventos sem nexo, repleto de clichês de fantasia e reviravoltas óbvias, com desenvolvimento raso dos personagens.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Conteúdo problemático (grooming, abuso, violência)",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 22,
+          "exemplo_parafraseado": "Reviews apontam desconforto com a relação entre um adulto e uma adolescente, além de cenas que sugerem violência e abuso, tratadas de forma leviana.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews apontam desconforto com a relação entre um adulto e uma adolescente, além de cenas que sugerem violência e abuso, tratadas de forma leviana."
+        },
+        {
+          "tema": "Direção e ação confusas",
+          "mencoes_aproximadas": 3,
+          "n_reviews_analisadas": 22,
+          "exemplo_parafraseado": "A direção de Gore Verbinski é criticada por cortes que tornam a geografia das cenas de ação incompreensível e por um estilo visual sem personalidade.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Superestimado e sem graça",
+          "mencoes_aproximadas": 3,
+          "n_reviews_analisadas": 22,
+          "exemplo_parafraseado": "O filme é considerado superestimado, com humor que não funciona e uma reputação de clássico que não se sustenta.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews negativas destacam principalmente o ritmo arrastado e a duração excessiva, a atuação exagerada de Johnny Depp e o roteiro previsível e clichê. Este grupo também aponta desconforto com conteúdos problemáticos e critica a direção das cenas de ação.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 2
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 33,
+      "composicao_alvo": {
+        "2.5": 5,
+        "3.0": 35
+      },
+      "composicao_atingida": {
+        "2.5": 23,
+        "3.0": 10
+      },
+      "cascata_por_degrau": {
+        "150": 33
+      },
+      "deficit_redistribuido": 18,
+      "distribuicao_pagina_origem": {
+        "n": 33,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 31,
+        "min": "2025-08-15",
+        "max": "2026-12-05",
+        "p5": "2026-10-15",
+        "p50": "2026-11-17",
+        "p95": "2026-12-04"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 23,
+          "n_alvo": 5,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 84,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 84,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 10,
+          "n_alvo": 35,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 97,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 97,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Duração e ritmo",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 33,
+          "exemplo_parafraseado": "Reviews medianas reclamam que o filme é longo demais e que o ritmo demora a engrenar, com trechos arrastados que tornam a experiência entediante.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias reviews medianas reclamam que o filme é longo demais e que o ritmo demora a engrenar, com trechos arrastados que tornam a experiência entediante."
+        },
+        {
+          "tema": "Atuação de Johnny Depp",
+          "mencoes_aproximadas": 11,
+          "n_reviews_analisadas": 33,
+          "exemplo_parafraseado": "O destaque positivo é Johnny Depp como Jack Sparrow, descrito como carismático, engraçado e imprevisível, sendo o principal atrativo do filme.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Efeitos visuais datados",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 33,
+          "exemplo_parafraseado": "Os efeitos especiais, especialmente os esqueletos gerados por computador, são vistos como envelhecidos e menos convincentes hoje, embora o design de produção e os efeitos práticos ainda impressionem.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Tom infantil e humor bobo",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 33,
+          "exemplo_parafraseado": "Reviews medianas consideram o humor excessivamente bobo e o tom infantil, com piadas que não funcionam e situações repetitivas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews medianas consideram o humor excessivamente bobo e o tom infantil, com piadas que não funcionam e situações repetitivas."
+        },
+        {
+          "tema": "Roteiro previsível e clichês",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 33,
+          "exemplo_parafraseado": "O roteiro é criticado por ser previsível, repleto de clichês e com uma trama que se arrasta e às vezes se mostra confusa.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Nostalgia e reavaliação",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 33,
+          "exemplo_parafraseado": "Reviews medianas mencionam que a nostalgia influencia a percepção do filme, que lhes pareceu melhor na infância e menos envolvente em revisitas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Diversas reviews medianas mencionam que a nostalgia influencia a percepção do filme, que lhes pareceu melhor na infância e menos envolvente em revisitas."
+        }
+      ],
+      "observacao_geral": "As reviews medianas apontam para uma diversão leve e um Jack Sparrow carismático, mas destacam problemas de ritmo, duração excessiva e efeitos datados. Este grupo específico parece dividido entre a nostalgia e a falta de originalidade, sem consenso sobre o valor geral do filme.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 13
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 27,
+      "composicao_alvo": {
+        "3.5": 7,
+        "4.0": 17,
+        "4.5": 6,
+        "5.0": 10
+      },
+      "composicao_atingida": {
+        "3.5": 8,
+        "4.0": 11,
+        "4.5": 5,
+        "5.0": 3
+      },
+      "cascata_por_degrau": {
+        "150": 27
+      },
+      "deficit_redistribuido": 1,
+      "distribuicao_pagina_origem": {
+        "n": 27,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 27,
+        "min": "2005-12-02",
+        "max": "2026-12-06",
+        "p5": "2012-10-17",
+        "p50": "2026-12-04",
+        "p95": "2026-12-06"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 8,
+          "n_alvo": 7,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 28,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 28,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 11,
+          "n_alvo": 17,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 25,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 25,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 5,
+          "n_alvo": 6,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 31,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 31,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 3,
+          "n_alvo": 10,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 33,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 33,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Carisma e atuação de Johnny Depp",
+          "mencoes_aproximadas": 14,
+          "n_reviews_analisadas": 27,
+          "exemplo_parafraseado": "Fãs elogiam a performance de Johnny Depp como Jack Sparrow, destacando seu carisma único e presença de cena que torna cada momento mais divertido.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Diversão e entretenimento",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 27,
+          "exemplo_parafraseado": "Este grupo considera o filme uma aventura divertida e envolvente, que mistura ação, comédia e romance de forma eficaz.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Trilha sonora marcante",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 27,
+          "exemplo_parafraseado": "A trilha sonora é elogiada como icônica e essencial para criar a atmosfera de aventura e tensão.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A trilha sonora é frequentemente elogiada como icônica e essencial para criar a atmosfera de aventura e tensão."
+        },
+        {
+          "tema": "Efeitos visuais e práticos de qualidade",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 27,
+          "exemplo_parafraseado": "As reviews positivas destacam os efeitos especiais e práticos, como cenários e navios, que envelheceram bem e contribuem para a autenticidade.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Ritmo e duração",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 27,
+          "exemplo_parafraseado": "Críticas mencionam que o filme é longo, mas o ritmo geral consegue manter o interesse, apesar de trechos que poderiam ser mais curtos.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas críticas mencionam que o filme é longo, mas o ritmo geral consegue manter o interesse, apesar de trechos que poderiam ser mais curtos."
+        },
+        {
+          "tema": "Nostalgia e conexão emotional",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 27,
+          "exemplo_parafraseado": "Fãs relatam uma forte ligação nostálgica com o filme, lembrando-o como parte da infância ou juventude.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Vários fãs relatam uma forte ligação nostálgica com o filme, lembrando-o como parte da infância ou juventude."
+        }
+      ],
+      "observacao_geral": "As reviews positivas destacam a diversão, o carisma de Johnny Depp e a qualidade técnica do filme, com muitos elogios à trilha sonora e aos efeitos visuais. Este grupo demonstra forte nostalgia e apreço pela abordagem aventureira e bem-humorada.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 85
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 22,
+      "limiar_pp": 30.79
+    },
+    "margem_lift_pp": 30.79,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 8,
+            "de_n": 22,
+            "freq_pct": 36.4,
+            "lift_pp": 3.0,
+            "acima_da_margem": false,
+            "tema": "Duração excessiva e ritmo arrastado",
+            "exemplo_parafraseado": "Pessoas descrevem o filme como longo demais, com uma primeira hora que dá vontade de desligar, e uma trama que parece não terminar nunca.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 11,
+            "de_n": 33,
+            "freq_pct": 33.3,
+            "lift_pp": -3.0,
+            "acima_da_margem": false,
+            "tema": "Duração e ritmo",
+            "exemplo_parafraseado": "Reviews medianas reclamam que o filme é longo demais e que o ritmo demora a engrenar, com trechos arrastados que tornam a experiência entediante.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 7,
+            "de_n": 27,
+            "freq_pct": 25.9,
+            "lift_pp": -10.4,
+            "acima_da_margem": false,
+            "tema": "Ritmo e duração",
+            "exemplo_parafraseado": "Críticas mencionam que o filme é longo, mas o ritmo geral consegue manter o interesse, apesar de trechos que poderiam ser mais curtos.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 10,
+            "de_n": 22,
+            "freq_pct": 45.5,
+            "lift_pp": -17.5,
+            "acima_da_margem": false,
+            "tema": "Atuação de Johnny Depp (exagerada ou problemática)",
+            "exemplo_parafraseado": "O trabalho de Johnny Depp é criticado por ser histriônico, repetitivo e sem alma, com espectadores mencionando questões pessoais do ator.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 14,
+            "de_n": 33,
+            "freq_pct": 42.4,
+            "lift_pp": -20.5,
+            "acima_da_margem": false,
+            "tema": "Atuação de Johnny Depp",
+            "exemplo_parafraseado": "O destaque positivo é Johnny Depp como Jack Sparrow, descrito como carismático, engraçado e imprevisível, sendo o principal atrativo do filme.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 17,
+            "de_n": 27,
+            "freq_pct": 63.0,
+            "lift_pp": 17.5,
+            "acima_da_margem": false,
+            "tema": "Carisma e atuação de Johnny Depp",
+            "exemplo_parafraseado": "Fãs elogiam a performance de Johnny Depp como Jack Sparrow, destacando seu carisma único e presença de cena que torna cada momento mais divertido.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 4,
+            "de_n": 22,
+            "freq_pct": 18.2,
+            "lift_pp": -30.0,
+            "acima_da_margem": false,
+            "tema": "Direção e ação confusas",
+            "exemplo_parafraseado": "A direção de Gore Verbinski é criticada por cortes que tornam a geografia das cenas de ação incompreensível e por um estilo visual sem personalidade.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 10,
+            "de_n": 33,
+            "freq_pct": 30.3,
+            "lift_pp": -17.8,
+            "acima_da_margem": false,
+            "tema": "Efeitos visuais datados",
+            "exemplo_parafraseado": "Os efeitos especiais, especialmente os esqueletos gerados por computador, são vistos como envelhecidos e menos convincentes hoje, embora o design de produção e os efeitos práticos ainda impressionem.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 13,
+            "de_n": 27,
+            "freq_pct": 48.1,
+            "lift_pp": 17.8,
+            "acima_da_margem": false,
+            "tema": "Efeitos visuais e práticos de qualidade",
+            "exemplo_parafraseado": "As reviews positivas destacam os efeitos especiais e práticos, como cenários e navios, que envelheceram bem e contribuem para a autenticidade.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 11,
+            "de_n": 22,
+            "freq_pct": 50.0,
+            "lift_pp": -24.1,
+            "acima_da_margem": false,
+            "tema": "Roteiro previsível e clichê",
+            "exemplo_parafraseado": "O texto é visto como uma sucessão de eventos sem nexo, repleto de clichês de fantasia e reviravoltas óbvias, com desenvolvimento raso dos personagens.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 23,
+            "de_n": 33,
+            "freq_pct": 69.7,
+            "lift_pp": -4.4,
+            "acima_da_margem": false,
+            "tema": "Roteiro previsível e clichês",
+            "exemplo_parafraseado": "O roteiro é criticado por ser previsível, repleto de clichês e com uma trama que se arrasta e às vezes se mostra confusa.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 20,
+            "de_n": 27,
+            "freq_pct": 74.1,
+            "lift_pp": 4.4,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 1,
+            "de_n": 22,
+            "freq_pct": 4.5,
+            "lift_pp": -32.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 2,
+            "de_n": 33,
+            "freq_pct": 6.1,
+            "lift_pp": -31.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 10,
+            "de_n": 27,
+            "freq_pct": 37.0,
+            "lift_pp": 31.0,
+            "acima_da_margem": true,
+            "tema": "Trilha sonora marcante",
+            "exemplo_parafraseado": "A trilha sonora é elogiada como icônica e essencial para criar a atmosfera de aventura e tensão.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": "contraste"
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 3,
+            "de_n": 22,
+            "freq_pct": 13.6,
+            "lift_pp": -34.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 9,
+            "de_n": 33,
+            "freq_pct": 27.3,
+            "lift_pp": -20.9,
+            "acima_da_margem": false,
+            "tema": "Tom infantil e humor bobo",
+            "exemplo_parafraseado": "Reviews medianas consideram o humor excessivamente bobo e o tom infantil, com piadas que não funcionam e situações repetitivas.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 13,
+            "de_n": 27,
+            "freq_pct": 48.1,
+            "lift_pp": 20.9,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 6,
+            "de_n": 22,
+            "freq_pct": 27.3,
+            "lift_pp": -13.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 5,
+            "de_n": 33,
+            "freq_pct": 15.2,
+            "lift_pp": -25.6,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 11,
+            "de_n": 27,
+            "freq_pct": 40.7,
+            "lift_pp": 13.5,
+            "acima_da_margem": false,
+            "tema": "Diversão e entretenimento",
+            "exemplo_parafraseado": "Este grupo considera o filme uma aventura divertida e envolvente, que mistura ação, comédia e romance de forma eficaz.",
+            "temas_no_mesmo_eixo": [
+              "Nostalgia e conexão emotional"
+            ]
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 9,
+            "de_n": 22,
+            "freq_pct": 40.9,
+            "lift_pp": -36.9,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 16,
+            "de_n": 33,
+            "freq_pct": 48.5,
+            "lift_pp": -29.3,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 21,
+            "de_n": 27,
+            "freq_pct": 77.8,
+            "lift_pp": 29.3,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 13,
+            "de_n": 22,
+            "freq_pct": 59.1,
+            "lift_pp": -1.5,
+            "acima_da_margem": false,
+            "tema": "Superestimado e sem graça",
+            "exemplo_parafraseado": "O filme é considerado superestimado, com humor que não funciona e uma reputação de clássico que não se sustenta.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 20,
+            "de_n": 33,
+            "freq_pct": 60.6,
+            "lift_pp": 1.5,
+            "acima_da_margem": false,
+            "tema": "Nostalgia e reavaliação",
+            "exemplo_parafraseado": "Reviews medianas mencionam que a nostalgia influencia a percepção do filme, que lhes pareceu melhor na infância e menos envolvente em revisitas.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 12,
+            "de_n": 27,
+            "freq_pct": 44.4,
+            "lift_pp": -16.2,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 7,
+            "de_n": 22,
+            "freq_pct": 31.8,
+            "lift_pp": 13.3,
+            "acima_da_margem": false,
+            "tema": "Conteúdo problemático (grooming, abuso, violência)",
+            "exemplo_parafraseado": "Reviews apontam desconforto com a relação entre um adulto e uma adolescente, além de cenas que sugerem violência e abuso, tratadas de forma leviana.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 5,
+            "de_n": 33,
+            "freq_pct": 15.2,
+            "lift_pp": -16.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 5,
+            "de_n": 27,
+            "freq_pct": 18.5,
+            "lift_pp": -13.3,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      }
+    ],
+    "contraste": "tematico",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "execucoes/lotes/10-11-12-2026-12-07/pirates-of-the-caribbean-the-curse-of-the-black-pearl/classificacao/consenso_verificado.jsonl",
+      "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "aprecia o carisma e a presença de cena de Johnny Depp",
+        "tema_origem": "POS-A",
+        "bucket_origem": "positivas",
+        "tema_texto": "Carisma e atuação de Johnny Depp",
+        "rotulo_forca": "cerca de metade"
+      },
+      {
+        "texto": "procura uma aventura envolvente em que ação, comédia e romance se equilibram",
+        "tema_origem": "POS-B",
+        "bucket_origem": "positivas",
+        "tema_texto": "Diversão e entretenimento",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "valoriza uma trilha sonora icônica que sustenta a atmosfera de aventura",
+        "tema_origem": "POS-C",
+        "bucket_origem": "positivas",
+        "tema_texto": "Trilha sonora marcante",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "tolera uma longa duração porque o ritmo mantém o interesse",
+        "tema_origem": "POS-E",
+        "bucket_origem": "positivas",
+        "tema_texto": "Ritmo e duração",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "se incomoda com longa duração e uma primeira hora arrastada",
+        "tema_origem": "NEG-A",
+        "bucket_origem": "negativas",
+        "tema_texto": "Duração excessiva e ritmo arrastado",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "evita uma atuação histriônica, repetitiva e sem alma",
+        "tema_origem": "NEG-B",
+        "bucket_origem": "negativas",
+        "tema_texto": "Atuação de Johnny Depp (exagerada ou problemática)",
+        "rotulo_forca": "muitos"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 85,
+        "peso_texto": "~85% das notas",
+        "nota_de_amostra": "amostra pequena"
+      },
+      "talvez_evite": {
+        "peso_pct": 2,
+        "peso_texto": "~2% das notas",
+        "nota_de_amostra": "amostra pequena"
+      }
+    },
+    "peso_meio": null,
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C",
+        "POS-E"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [],
+      "talvez_evite": []
+    },
+    "descartadas": [],
+    "sem_condicao_publicavel": [
+      {
+        "tema_origem": "NEG-C",
+        "lado": "talvez_evite",
+        "regra": "R6/R12",
+        "origem": "modelo"
+      }
+    ],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": {
+      "n_reprovadas": 1,
+      "n_aplicadas": 1,
+      "n_saltadas_pelo_modelo": 0,
+      "n_descartadas": 0,
+      "n_recusadas_pelo_modelo": 0
+    },
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 4,
+    "indice_escolhido": 0,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 6,
+        "n_flags": 1,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 6,
+        "n_temas_recusados": 1,
+        "n_temas_resolvidos": 7
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 7,
+        "n_flags": 4,
+        "flags": [
+          "comprimento",
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 7,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 7
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 7,
+        "n_flags": 2,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 7,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 7
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 17317,
+      "completion_tokens": 921,
+      "cache_hit_tokens": 15366,
+      "cache_miss_tokens": 1951
+    },
+    "latencia_s": 5.07,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

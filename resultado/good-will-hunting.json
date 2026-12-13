@@ -1,0 +1,1331 @@
+{
+  "slug": "good-will-hunting",
+  "data_coleta": "2026-12-06T19:41:24-03:00",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 3828708,
+  "reviews_url": "https://letterboxd.com/film/good-will-hunting/reviews/",
+  "ficha": {
+    "titulo": "Gênio Indomável",
+    "sinopse_oficial": "Um professor do MIT descobre que um faxineiro da universidade é um gênio da matemática, e um psicólogo pouco ortodoxo ajuda o jovem a desenvolver seu potencial.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Drama"
+    ],
+    "duracao_min": 126,
+    "diretor": "Gus Van Sant",
+    "diretor_transliterado": false,
+    "ano": 1997,
+    "data_estreia": "1997-12-05",
+    "fonte": "tmdb",
+    "tmdb_id": 489,
+    "tmdb_fetched_at": "2026-12-07T05:08:42+00:00",
+    "poster_path": "/dTe3EpJGnfUeR5swLbWv61iRyFc.jpg",
+    "poster_largura": 2000,
+    "poster_altura": 3000,
+    "backdrop_paths": [
+      "/zPDyunXChoj3rsqjIiOAwSmC02W.jpg",
+      "/xj1Sv1xm4Y0ydBueGuf10Y9qM0O.jpg",
+      "/bpV8wn48s82au37QyUJ51S7X2Vf.jpg",
+      "/4ywKTlsIllvQYRiZJPwYACJIHY8.jpg",
+      "/uzM4Rdr7aMQNdT8MqKY5Mic733N.jpg",
+      "/nBemIVLygG18e0DLRWo5YadqdWB.jpg",
+      "/iSHiPpRgc6anALjkWxkWQHZSFzF.jpg",
+      "/aomA5oiDg2wTrFvzs6UXGYoPMzZ.jpg",
+      "/vzmM34UrSXCl4n4XBudAMVrNAj0.jpg",
+      "/wOMbe0DprpHTYe4QEGVTxF3ik4A.jpg"
+    ],
+    "backdrop_path": "/xj1Sv1xm4Y0ydBueGuf10Y9qM0O.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160,
+    "poster_sem_texto_path": "/tdoB8FPgQbVCGBeMvrsicpMcnfZ.jpg",
+    "poster_sem_texto_largura": 2000,
+    "poster_sem_texto_altura": 3000,
+    "galeria_stills": [
+      {
+        "still_path": "/xj1Sv1xm4Y0ydBueGuf10Y9qM0O.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/bpV8wn48s82au37QyUJ51S7X2Vf.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/iSHiPpRgc6anALjkWxkWQHZSFzF.jpg",
+        "still_largura": 1552,
+        "still_altura": 873
+      },
+      {
+        "still_path": "/cP6CsdqdOqIWvOhj2zaEkuqts8f.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/75Tp2OStQGmuX99LAlhD1TheAe6.jpg",
+        "still_largura": 2500,
+        "still_altura": 1406
+      },
+      {
+        "still_path": "/9JJosOf0h0qvid9pD4HKRwyzruQ.jpg",
+        "still_largura": 1552,
+        "still_altura": 873
+      },
+      {
+        "still_path": "/w2fHpncFGNIS86299bhQYyzCox2.jpg",
+        "still_largura": 1552,
+        "still_altura": 873
+      },
+      {
+        "still_path": "/8inUw266Zg1be9uFCKfYg222bmd.jpg",
+        "still_largura": 2398,
+        "still_altura": 1349
+      },
+      {
+        "still_path": "/exUZBjnE7E96XOuaK8hWInIwRsP.jpg",
+        "still_largura": 2500,
+        "still_altura": 1406
+      },
+      {
+        "still_path": "/o0quhgl1Ms5BLSNmcl0CA2y8DxB.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/tH8M2TnV91ytoP4302cPOoKsVxt.jpg",
+        "still_largura": 2500,
+        "still_altura": 1406
+      },
+      {
+        "still_path": "/x9EZ2DEEzHnhsuPWXEzB7Q5aJ0R.jpg",
+        "still_largura": 1552,
+        "still_altura": 873
+      }
+    ],
+    "ano_fonte": null,
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "good-will-hunting",
+      "titulo_letterboxd": "Good Will Hunting",
+      "ano_letterboxd": 1997,
+      "tmdb_id_letterboxd": 489,
+      "tmdb_id_escolhido": 489,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "original_title",
+      "titulo_tmdb_correspondente": "Good Will Hunting",
+      "ano_tmdb": 1997,
+      "ano_divergente": false
+    },
+    "paises": [
+      "US"
+    ]
+  },
+  "distribuicao": {
+    "n_notas_total": 3828708,
+    "por_nivel": {
+      "0.5": 2315,
+      "1.0": 5919,
+      "1.5": 4606,
+      "2.0": 25868,
+      "2.5": 32163,
+      "3.0": 198110,
+      "3.5": 287513,
+      "4.0": 997600,
+      "4.5": 690362,
+      "5.0": 1584252
+    },
+    "por_bucket": {
+      "negativas": 1,
+      "medianas": 6,
+      "positivas": 93
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "good-will-hunting",
+    "coletado_em": "2026-12-06T19:41:24-03:00",
+    "versao_coletor": "importacao_manual",
+    "ordenacao_usada": "importacao_manual",
+    "histograma_bruto": {
+      "0.5": 2315,
+      "1.0": 5919,
+      "1.5": 4606,
+      "2.0": 25868,
+      "2.5": 32163,
+      "3.0": 198110,
+      "3.5": 287513,
+      "4.0": 997600,
+      "4.5": 690362,
+      "5.0": 1584252
+    },
+    "total_notas": 3828708,
+    "contagem_bruta_por_nivel": {
+      "0.5": 36,
+      "1.0": 36,
+      "1.5": 36,
+      "2.0": 36,
+      "2.5": 108,
+      "3.0": 108,
+      "3.5": 36,
+      "4.0": 36,
+      "4.5": 35,
+      "5.0": 36
+    },
+    "ano_lancamento": 1997,
+    "ano_fonte": "importacao_manual",
+    "identidade_letterboxd": {
+      "slug": "good-will-hunting",
+      "titulo": "Good Will Hunting",
+      "ano": 1997,
+      "tmdb_id_letterboxd": 489,
+      "fonte": "importacao_manual"
+    },
+    "importacao_manual": {
+      "origem": "importacao_manual",
+      "importado_em": "2026-12-07T05:39:42+00:00",
+      "arquivos": {
+        "meta": {
+          "nome": "meta.json",
+          "sha256": "29ed381326cac9ae676ab8b8445c36a44f9e4e1f1fb260832012c6e544aa66d0"
+        },
+        "reviews": {
+          "nome": "reviews.jsonl",
+          "sha256": "ad25bc18890684ee863a791f04c822d97f81d429399db019be3d4021250229c5"
+        }
+      },
+      "n_linhas_arquivo": 503,
+      "n_linhas_descartadas": 0,
+      "linhas_descartadas": [],
+      "n_duplicadas_no_arquivo": 0,
+      "n_ja_existentes_por_id": 0,
+      "n_ja_existentes_por_url": 0,
+      "n_novas": 503,
+      "formato": "espectro-export-v1",
+      "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+      "reviews_sem_data": 12,
+      "janela_temporal": "nao_calculada (depende de data)",
+      "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+      "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+      "texto": "integral declarado pelo exportador (truncada=false)",
+      "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+      "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+    },
+    "paises_tmdb": [
+      "US"
+    ]
+  },
+  "origem_paginas": {},
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 33,
+      "composicao_alvo": {
+        "0.5": 2,
+        "1.0": 6,
+        "1.5": 5,
+        "2.0": 27
+      },
+      "composicao_atingida": {
+        "0.5": 10,
+        "1.0": 6,
+        "1.5": 8,
+        "2.0": 9
+      },
+      "cascata_por_degrau": {
+        "150": 33
+      },
+      "deficit_redistribuido": 11,
+      "distribuicao_pagina_origem": {
+        "n": 33,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 33,
+        "min": "2025-12-21",
+        "max": "2026-12-05",
+        "p5": "2026-10-21",
+        "p50": "2026-11-24",
+        "p95": "2026-12-05"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 10,
+          "n_alvo": 2,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 25,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 25,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 6,
+          "n_alvo": 6,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 30,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 30,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 8,
+          "n_alvo": 5,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 27,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 27,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 9,
+          "n_alvo": 27,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 27,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 27,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "superestimado",
+          "mencoes_aproximadas": 11,
+          "n_reviews_analisadas": 33,
+          "exemplo_parafraseado": "O filme é visto como superestimado, com expectativas muito altas que não se sustentam, e a reputação parece maior do que o conteúdo entregue.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "roteiro raso e previsível",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 33,
+          "exemplo_parafraseado": "O roteiro é criticado por ser raso, previsível e por não desenvolver bem os temas que propõe, deixando a narrativa superficial.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "ritmo lento e entediante",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 33,
+          "exemplo_parafraseado": "O ritmo é considerado lento e arrastado, tornando a experiência entediante e difícil de assistir até o fim.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "personagem Will desagradável",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 33,
+          "exemplo_parafraseado": "Will é descrito como arrogante, insuportável e sem arco de redenção convincente, o que prejudica a conexão com o público.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "retrato irreal de inteligência e terapia",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 33,
+          "exemplo_parafraseado": "A abordagem da genialidade e da psicoterapia é vista como simplista e irreal, com soluções mágicas e falta de profundidade emocional.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "tratamento das personagens femininas",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 33,
+          "exemplo_parafraseado": "As personagens femininas são criticadas por serem rasas e mal desenvolvidas, servindo apenas como apoio para o protagonista.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews negativas apontam para uma percepção de filme superestimado, com roteiro raso, ritmo lento e personagens pouco cativantes. Este grupo destaca especialmente a falta de profundidade emocional e o retrato irreal de genialidade e terapia.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "quantidade_fallback": "aceito",
+      "share_real": 1
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "2.5": 6,
+        "3.0": 34
+      },
+      "composicao_atingida": {
+        "2.5": 9,
+        "3.0": 31
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 3,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 38,
+        "min": "2025-12-10",
+        "max": "2026-12-06",
+        "p5": "2026-11-28",
+        "p50": "2026-12-02",
+        "p95": "2026-12-06"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 9,
+          "n_alvo": 6,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 3,
+          "n_descartadas_curtas": 78,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 3,
+            "abaixo_min_chars": 78,
+            "excedente_cota": 18,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 31,
+          "n_alvo": 34,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 4,
+          "n_descartadas_curtas": 73,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 4,
+            "abaixo_min_chars": 73,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Atuação de Robin Williams",
+          "mencoes_aproximadas": 19,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Robin Williams é citado como o ponto alto do filme, com sua atuação sincera e comovente, sendo o principal motivo para muitos continuarem assistindo.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Robin Williams é frequentemente citado como o ponto alto do filme, com sua atuação sincera e comovente, sendo o principal motivo para muitos continuarem assistindo.",
+          "quantidade_pendente": true
+        },
+        {
+          "tema": "Roteiro e desenvolvimento do protagonista",
+          "mencoes_aproximadas": 17,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews medianas criticam o roteiro por ser fraco ou apressado, especialmente no que diz respeito à evolução do personagem principal, que sofreria uma mudança repentina e pouco convincente.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias reviews medianas criticam o roteiro por ser fraco ou apressado, especialmente no que diz respeito à evolução do personagem principal, que sofreria uma mudança repentina e pouco convincente."
+        },
+        {
+          "tema": "Clichês e previsibilidade",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Este grupo aponta que o filme é açucarado, cheio de clichês e previsível, com uma trama que não surpreende e segue fórmulas batidas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Personagem principal antipático",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews medianas consideram o protagonista arrogante e difícil de torcer, mesmo reconhecendo seu passado difícil, o que prejudica a conexão com a história.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews medianas consideram o protagonista arrogante e difícil de torcer, mesmo reconhecendo seu passado difícil, o que prejudica a conexão com a história."
+        },
+        {
+          "tema": "Expectativa versus realidade",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Espectadores medianos sentiram que o filme não correspondeu à fama de clássico ou obra-prima, achando-o superestimado e aquém das altas expectativas criadas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitos espectadores medianos sentiram que o filme não correspondeu à fama de clássico ou obra-prima, achando-o superestimado e aquém das altas expectativas criadas."
+        },
+        {
+          "tema": "Ritmo e envolvimento emocional",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As reviews medianas mencionam que o filme pode ser arrastado ou pouco envolvente, com alguns tendo dificuldade em manter o interesse ou se emocionar profundamente.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_pendente": true
+        }
+      ],
+      "observacao_geral": "As reviews medianas analisadas destacam a atuação de Robin Williams e a química com Matt Damon, mas apontam fraquezas no roteiro, no desenvolvimento do protagonista e no excesso de clichês. Este grupo específico frequentemente sente que o filme não atinge todo o seu potencial ou que não corresponde à aclamação recebida.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "quantidade_fallback": "recusado_sem_ganho",
+      "share_real": 6
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 25,
+      "composicao_alvo": {
+        "3.5": 3,
+        "4.0": 11,
+        "4.5": 8,
+        "5.0": 18
+      },
+      "composicao_atingida": {
+        "3.5": 6,
+        "4.0": 4,
+        "4.5": 2,
+        "5.0": 13
+      },
+      "cascata_por_degrau": {
+        "150": 25
+      },
+      "deficit_redistribuido": 3,
+      "distribuicao_pagina_origem": {
+        "n": 25,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 25,
+        "min": "2026-04-20",
+        "max": "2026-12-06",
+        "p5": "2026-11-19",
+        "p50": "2026-12-06",
+        "p95": "2026-12-06"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 6,
+          "n_alvo": 3,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 30,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 30,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 4,
+          "n_alvo": 11,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 32,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 32,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 2,
+          "n_alvo": 8,
+          "n_brutas": 35,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 32,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 32,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 13,
+          "n_alvo": 18,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 23,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 23,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Impacto emocional e ressonância pessoal",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 25,
+          "exemplo_parafraseado": "Reviews destacam que o filme emociona profundamente, leva às lágrimas e toca a alma, com espectadores se identificando com as questões abordadas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias reviews destacam que o filme emociona profundamente, leva às lágrimas e toca a alma, com espectadores se identificando com as questões abordadas."
+        },
+        {
+          "tema": "Atuações e elenco",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 25,
+          "exemplo_parafraseado": "O trabalho de Robin Williams e Matt Damon é bastante elogiado, assim como a química entre os personagens e a atuação de Stellan Skarsgård.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Roteiro e mensagem",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 25,
+          "exemplo_parafraseado": "O texto é considerado profundo e bem escrito, abordando temas como autoconhecimento, relacionamentos, medo de mudança e a importância de aceitar a si mesmo.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Trilha sonora e referências culturais",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 25,
+          "exemplo_parafraseado": "A música, incluindo Elliott Smith, é mencionada, assim como referências a arte, história e ciência que enriquecem a narrativa.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Fotografia e direção",
+          "mencoes_aproximadas": 3,
+          "n_reviews_analisadas": 25,
+          "exemplo_parafraseado": "A cinematografia é elogiada, com menções à boa fotografia e à direção competente.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Personagens e relacionamentos",
+          "mencoes_aproximadas": 3,
+          "n_reviews_analisadas": 25,
+          "exemplo_parafraseado": "Os relacionamentos retratados, especialmente entre o protagonista e seu terapeuta e amigos, são vistos como autênticos e significativos.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews positivas destacam o forte impacto emocional do filme, elogiando atuações, roteiro e a forma como aborda temas de autoconhecimento e relacionamentos. Este grupo demonstra grande identificação com a obra e valoriza sua profundidade e mensagem.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 93
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 25,
+      "limiar_pp": 28.88
+    },
+    "margem_lift_pp": 28.88,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 10,
+            "de_n": 33,
+            "freq_pct": 30.3,
+            "lift_pp": 12.8,
+            "acima_da_margem": false,
+            "tema": "ritmo lento e entediante",
+            "exemplo_parafraseado": "O ritmo é considerado lento e arrastado, tornando a experiência entediante e difícil de assistir até o fim.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 7,
+            "de_n": 40,
+            "freq_pct": 17.5,
+            "lift_pp": -12.8,
+            "acima_da_margem": false,
+            "tema": "Ritmo e envolvimento emocional",
+            "exemplo_parafraseado": "As reviews medianas mencionam que o filme pode ser arrastado ou pouco envolvente, com alguns tendo dificuldade em manter o interesse ou se emocionar profundamente.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 2,
+            "de_n": 25,
+            "freq_pct": 8.0,
+            "lift_pp": -22.3,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 12,
+            "de_n": 33,
+            "freq_pct": 36.4,
+            "lift_pp": -21.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 23,
+            "de_n": 40,
+            "freq_pct": 57.5,
+            "lift_pp": 1.5,
+            "acima_da_margem": false,
+            "tema": "Atuação de Robin Williams",
+            "exemplo_parafraseado": "Robin Williams é citado como o ponto alto do filme, com sua atuação sincera e comovente, sendo o principal motivo para muitos continuarem assistindo.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 14,
+            "de_n": 25,
+            "freq_pct": 56.0,
+            "lift_pp": -1.5,
+            "acima_da_margem": false,
+            "tema": "Atuações e elenco",
+            "exemplo_parafraseado": "O trabalho de Robin Williams e Matt Damon é bastante elogiado, assim como a química entre os personagens e a atuação de Stellan Skarsgård.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": "frequencia",
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 1,
+            "de_n": 33,
+            "freq_pct": 3.0,
+            "lift_pp": -9.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 2,
+            "de_n": 40,
+            "freq_pct": 5.0,
+            "lift_pp": -7.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 3,
+            "de_n": 25,
+            "freq_pct": 12.0,
+            "lift_pp": 7.0,
+            "acima_da_margem": false,
+            "tema": "Fotografia e direção",
+            "exemplo_parafraseado": "A cinematografia é elogiada, com menções à boa fotografia e à direção competente.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 30,
+            "de_n": 33,
+            "freq_pct": 90.9,
+            "lift_pp": 15.9,
+            "acima_da_margem": false,
+            "tema": "roteiro raso e previsível",
+            "exemplo_parafraseado": "O roteiro é criticado por ser raso, previsível e por não desenvolver bem os temas que propõe, deixando a narrativa superficial.",
+            "temas_no_mesmo_eixo": [
+              "personagem Will desagradável"
+            ]
+          },
+          "medianas": {
+            "mencoes": 30,
+            "de_n": 40,
+            "freq_pct": 75.0,
+            "lift_pp": -15.9,
+            "acima_da_margem": false,
+            "tema": "Roteiro e desenvolvimento do protagonista",
+            "exemplo_parafraseado": "Reviews medianas criticam o roteiro por ser fraco ou apressado, especialmente no que diz respeito à evolução do personagem principal, que sofreria uma mudança repentina e pouco convincente.",
+            "temas_no_mesmo_eixo": [
+              "Clichês e previsibilidade",
+              "Personagem principal antipático"
+            ]
+          },
+          "positivas": {
+            "mencoes": 18,
+            "de_n": 25,
+            "freq_pct": 72.0,
+            "lift_pp": -18.9,
+            "acima_da_margem": false,
+            "tema": "Roteiro e mensagem",
+            "exemplo_parafraseado": "O texto é considerado profundo e bem escrito, abordando temas como autoconhecimento, relacionamentos, medo de mudança e a importância de aceitar a si mesmo.",
+            "temas_no_mesmo_eixo": [
+              "Personagens e relacionamentos"
+            ]
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 2,
+            "de_n": 33,
+            "freq_pct": 6.1,
+            "lift_pp": -1.9,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 3,
+            "de_n": 40,
+            "freq_pct": 7.5,
+            "lift_pp": -0.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 2,
+            "de_n": 25,
+            "freq_pct": 8.0,
+            "lift_pp": 0.5,
+            "acima_da_margem": false,
+            "tema": "Trilha sonora e referências culturais",
+            "exemplo_parafraseado": "A música, incluindo Elliott Smith, é mencionada, assim como referências a arte, história e ciência que enriquecem a narrativa.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 1,
+            "de_n": 33,
+            "freq_pct": 3.0,
+            "lift_pp": -12.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 6,
+            "de_n": 40,
+            "freq_pct": 15.0,
+            "lift_pp": 7.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 2,
+            "de_n": 25,
+            "freq_pct": 8.0,
+            "lift_pp": -7.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 11,
+            "de_n": 33,
+            "freq_pct": 33.3,
+            "lift_pp": -34.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 20,
+            "de_n": 40,
+            "freq_pct": 50.0,
+            "lift_pp": -18.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 17,
+            "de_n": 25,
+            "freq_pct": 68.0,
+            "lift_pp": 18.0,
+            "acima_da_margem": false,
+            "tema": "Impacto emocional e ressonância pessoal",
+            "exemplo_parafraseado": "Reviews destacam que o filme emociona profundamente, leva às lágrimas e toca a alma, com espectadores se identificando com as questões abordadas.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 10,
+            "de_n": 33,
+            "freq_pct": 30.3,
+            "lift_pp": -5.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 12,
+            "de_n": 40,
+            "freq_pct": 30.0,
+            "lift_pp": -6.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 9,
+            "de_n": 25,
+            "freq_pct": 36.0,
+            "lift_pp": 5.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 13,
+            "de_n": 33,
+            "freq_pct": 39.4,
+            "lift_pp": -0.6,
+            "acima_da_margem": false,
+            "tema": "superestimado",
+            "exemplo_parafraseado": "O filme é visto como superestimado, com expectativas muito altas que não se sustentam, e a reputação parece maior do que o conteúdo entregue.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 16,
+            "de_n": 40,
+            "freq_pct": 40.0,
+            "lift_pp": 0.6,
+            "acima_da_margem": false,
+            "tema": "Expectativa versus realidade",
+            "exemplo_parafraseado": "Espectadores medianos sentiram que o filme não correspondeu à fama de clássico ou obra-prima, achando-o superestimado e aquém das altas expectativas criadas.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 9,
+            "de_n": 25,
+            "freq_pct": 36.0,
+            "lift_pp": -4.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 11,
+            "de_n": 33,
+            "freq_pct": 33.3,
+            "lift_pp": 13.3,
+            "acima_da_margem": false,
+            "tema": "retrato irreal de inteligência e terapia",
+            "exemplo_parafraseado": "A abordagem da genialidade e da psicoterapia é vista como simplista e irreal, com soluções mágicas e falta de profundidade emocional.",
+            "temas_no_mesmo_eixo": [
+              "tratamento das personagens femininas"
+            ]
+          },
+          "medianas": {
+            "mencoes": 6,
+            "de_n": 40,
+            "freq_pct": 15.0,
+            "lift_pp": -18.3,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 5,
+            "de_n": 25,
+            "freq_pct": 20.0,
+            "lift_pp": -13.3,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      }
+    ],
+    "contraste": "valorativo",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "execucoes/lotes/10-11-12-2026-12-07/good-will-hunting/classificacao/consenso_verificado.jsonl",
+      "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  },
+  "proveniencia_llm": {
+    "sintese": {
+      "provider": "featherless",
+      "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "rotulagem": {
+      "provider": "featherless",
+      "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "classificacao": {
+      "fonte": "execucoes/lotes/10-11-12-2026-12-07/good-will-hunting/classificacao/consenso_verificado.jsonl",
+      "sha256": "415f989644f2384ba463a2d09a2ff511af5ab8f8f61b1ad92cac302bef80d614"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "busca uma história que emociona e toca a alma",
+        "tema_origem": "POS-A",
+        "bucket_origem": "positivas",
+        "tema_texto": "Impacto emocional e ressonância pessoal",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "aprecia atuações elogiadas e a química entre os personagens",
+        "tema_origem": "POS-B",
+        "bucket_origem": "positivas",
+        "tema_texto": "Atuações e elenco",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "valoriza um texto profundo sobre autoconhecimento e aceitação de si",
+        "tema_origem": "POS-C",
+        "bucket_origem": "positivas",
+        "tema_texto": "Roteiro e mensagem",
+        "rotulo_forca": "muitos"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "se incomoda com roteiro raso e narrativa previsível",
+        "tema_origem": "NEG-B",
+        "bucket_origem": "negativas",
+        "tema_texto": "roteiro raso e previsível",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "evita ritmo lento que torna a experiência entediante",
+        "tema_origem": "NEG-C",
+        "bucket_origem": "negativas",
+        "tema_texto": "ritmo lento e entediante",
+        "rotulo_forca": "alguns"
+      },
+      {
+        "texto": "estranha um retrato simplista da genialidade e da psicoterapia",
+        "tema_origem": "NEG-E",
+        "bucket_origem": "negativas",
+        "tema_texto": "retrato irreal de inteligência e terapia",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 93,
+        "peso_texto": "~93% das notas",
+        "nota_de_amostra": "amostra pequena"
+      },
+      "talvez_evite": {
+        "peso_pct": 1,
+        "peso_texto": "~1% das notas",
+        "nota_de_amostra": "amostra pequena"
+      }
+    },
+    "peso_meio": null,
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C",
+        "NEG-E"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [],
+      "talvez_evite": []
+    },
+    "descartadas": [],
+    "sem_condicao_publicavel": [],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": null,
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 3,
+    "indice_escolhido": 0,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 7,
+        "n_flags": 0,
+        "flags": [],
+        "n_temas_cobertos": 7,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 7
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 7,
+        "n_flags": 1,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 7,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 7
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 7,
+        "n_flags": 0,
+        "flags": [],
+        "n_temas_cobertos": 7,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 7
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 12147,
+      "completion_tokens": 811,
+      "cache_hit_tokens": 11500,
+      "cache_miss_tokens": 647
+    },
+    "latencia_s": 3.93,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

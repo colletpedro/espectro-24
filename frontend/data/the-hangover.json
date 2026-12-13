@@ -1,0 +1,1327 @@
+{
+  "slug": "the-hangover",
+  "data_coleta": "2026-12-06T23:56:56-03:00",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 2321426,
+  "reviews_url": "https://letterboxd.com/film/the-hangover/reviews/",
+  "ficha": {
+    "titulo": "Se Beber, Não Case!",
+    "sinopse_oficial": "Dois dias antes de seu casamento, Doug e três amigos vão de carro até Las Vegas para uma louca e memorável despedida de solteiro. Quando os três padrinhos acordam na manhã seguinte, eles não conseguem se lembrar de nada e notam que Doug desapareceu. Com pouco tempo de sobra, os amigos tentam refazer a noite anterior e encontrar Doug para que possam levá-lo de volta a Los Angeles a tempo de chegar ao altar.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Comédia"
+    ],
+    "duracao_min": 99,
+    "diretor": "Todd Phillips",
+    "diretor_transliterado": false,
+    "ano": 2009,
+    "data_estreia": "2009-06-02",
+    "fonte": "tmdb",
+    "tmdb_id": 18785,
+    "tmdb_fetched_at": "2026-12-07T05:12:19+00:00",
+    "poster_path": "/m0tQyMdp3fy5ooUOQkJMd1fQKBJ.jpg",
+    "poster_largura": 1000,
+    "poster_altura": 1500,
+    "backdrop_paths": [
+      "/iuRVt8tFiXDPGgzavhuSa3QHRxD.jpg",
+      "/hR3oT6miaKm8Xk2EOEiWAOAj4Zd.jpg",
+      "/ubiu5Y7nP187ZFWUzjPj7Hgw6Go.jpg",
+      "/2o0PKGmnSgCGkzoSePNAqse8Ure.jpg",
+      "/e6ZyJ1BOk38frPkzICskIsYaztg.jpg",
+      "/8RbtwAQu0Z4B8BTd3Bim2zv55Bk.jpg",
+      "/Ap6u3M5W0Lg2yiMrmdOZpnIW1Zk.jpg",
+      "/ihy1ivZ32SDMMg7DPhgDStz0avI.jpg",
+      "/sV49hOlUky6AhVYl4K0d3rergTA.jpg",
+      "/qaStvnv2VdNxITnHoN85fCM67el.jpg"
+    ],
+    "backdrop_path": "/iuRVt8tFiXDPGgzavhuSa3QHRxD.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160,
+    "poster_sem_texto_path": "/fPcCbQN1l9dygmPhau2yo8D8obd.jpg",
+    "poster_sem_texto_largura": 2000,
+    "poster_sem_texto_altura": 3000,
+    "galeria_stills": [
+      {
+        "still_path": "/iuRVt8tFiXDPGgzavhuSa3QHRxD.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/ubiu5Y7nP187ZFWUzjPj7Hgw6Go.jpg",
+        "still_largura": 2560,
+        "still_altura": 1440
+      },
+      {
+        "still_path": "/8RbtwAQu0Z4B8BTd3Bim2zv55Bk.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/e6ZyJ1BOk38frPkzICskIsYaztg.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/dCvcbvqryS4ziVBPztZQdNEIWuU.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/6AuJoTxkBatb6QfBTZApFzEsNu4.jpg",
+        "still_largura": 2560,
+        "still_altura": 1440
+      },
+      {
+        "still_path": "/a7tdzj5ivg0wo6x9dNXLp4M53P7.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/cZ5Uhvwr2OTjszUSwR72opPGA7I.jpg",
+        "still_largura": 1280,
+        "still_altura": 720
+      },
+      {
+        "still_path": "/g24jDb4NcXQNMUtvb8YGAYHmEJg.jpg",
+        "still_largura": 1280,
+        "still_altura": 720
+      },
+      {
+        "still_path": "/ipabR6snXgxYxkwkNTgTskcHWid.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/nug1RF3CgYtY21Hy326jiFEPt6U.jpg",
+        "still_largura": 1280,
+        "still_altura": 720
+      },
+      {
+        "still_path": "/tpjLaVtAP8zdtMa7oEYebl4UwE5.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      }
+    ],
+    "ano_fonte": null,
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "the-hangover",
+      "titulo_letterboxd": "The Hangover",
+      "ano_letterboxd": 2009,
+      "tmdb_id_letterboxd": 18785,
+      "tmdb_id_escolhido": 18785,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "original_title",
+      "titulo_tmdb_correspondente": "The Hangover",
+      "ano_tmdb": 2009,
+      "ano_divergente": false
+    },
+    "paises": [
+      "US"
+    ],
+    "logo": null,
+    "titulo_difere_do_logo": false
+  },
+  "distribuicao": {
+    "n_notas_total": 2321426,
+    "por_nivel": {
+      "0.5": 6982,
+      "1.0": 18498,
+      "1.5": 15406,
+      "2.0": 72333,
+      "2.5": 89244,
+      "3.0": 379354,
+      "3.5": 427276,
+      "4.0": 709525,
+      "4.5": 200393,
+      "5.0": 402415
+    },
+    "por_bucket": {
+      "negativas": 5,
+      "medianas": 20,
+      "positivas": 75
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "the-hangover",
+    "coletado_em": "2026-12-06T23:56:56-03:00",
+    "versao_coletor": "importacao_manual",
+    "ordenacao_usada": "importacao_manual",
+    "histograma_bruto": {
+      "0.5": 6982,
+      "1.0": 18498,
+      "1.5": 15406,
+      "2.0": 72333,
+      "2.5": 89244,
+      "3.0": 379354,
+      "3.5": 427276,
+      "4.0": 709525,
+      "4.5": 200393,
+      "5.0": 402415
+    },
+    "total_notas": 2321426,
+    "contagem_bruta_por_nivel": {
+      "0.5": 36,
+      "1.0": 36,
+      "1.5": 36,
+      "2.0": 36,
+      "2.5": 108,
+      "3.0": 108,
+      "3.5": 36,
+      "4.0": 36,
+      "4.5": 36,
+      "5.0": 36
+    },
+    "ano_lancamento": 2009,
+    "ano_fonte": "importacao_manual",
+    "identidade_letterboxd": {
+      "slug": "the-hangover",
+      "titulo": "The Hangover",
+      "ano": 2009,
+      "tmdb_id_letterboxd": 18785,
+      "fonte": "importacao_manual"
+    },
+    "importacao_manual": {
+      "origem": "importacao_manual",
+      "importado_em": "2026-12-07T05:39:43+00:00",
+      "arquivos": {
+        "meta": {
+          "nome": "meta.json",
+          "sha256": "2929061a6b2f31725a2e0f3383a74c0d8cf5f4f6fdc151f90235662fd153b2a7"
+        },
+        "reviews": {
+          "nome": "reviews.jsonl",
+          "sha256": "0cfa3a71f10679f8a610bde60a97e425762480416f13f03892a4b6f1d6878709"
+        }
+      },
+      "n_linhas_arquivo": 504,
+      "n_linhas_descartadas": 0,
+      "linhas_descartadas": [],
+      "n_duplicadas_no_arquivo": 0,
+      "n_ja_existentes_por_id": 0,
+      "n_ja_existentes_por_url": 0,
+      "n_novas": 504,
+      "formato": "espectro-export-v1",
+      "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+      "reviews_sem_data": 16,
+      "janela_temporal": "nao_calculada (depende de data)",
+      "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+      "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+      "texto": "integral declarado pelo exportador (truncada=false)",
+      "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+      "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+    },
+    "paises_tmdb": [
+      "US"
+    ]
+  },
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 21,
+      "composicao_alvo": {
+        "0.5": 2,
+        "1.0": 7,
+        "1.5": 5,
+        "2.0": 26
+      },
+      "composicao_atingida": {
+        "0.5": 5,
+        "1.0": 4,
+        "1.5": 9,
+        "2.0": 3
+      },
+      "cascata_por_degrau": {
+        "150": 21
+      },
+      "deficit_redistribuido": 7,
+      "distribuicao_pagina_origem": {
+        "n": 21,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 20,
+        "min": "2025-03-21",
+        "max": "2026-12-06",
+        "p5": "2026-11-06",
+        "p50": "2026-11-24",
+        "p95": "2026-12-05"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 5,
+          "n_alvo": 2,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 31,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 31,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 4,
+          "n_alvo": 7,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 32,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 32,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 9,
+          "n_alvo": 5,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 26,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 26,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 3,
+          "n_alvo": 26,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 33,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 33,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Humor datado e problemático",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 21,
+          "exemplo_parafraseado": "Reviews consideram o humor machista, racista ou dependente de piadas que não envelheceram bem, soando ofensivo ou desconfortável para o público atual.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias reviews consideram o humor machista, racista ou dependente de piadas que não envelheceram bem, soando ofensivo ou desconfortável para o público atual."
+        },
+        {
+          "tema": "Falta de graça",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 21,
+          "exemplo_parafraseado": "Usuários relatam não ter rido em nenhum momento, achando o filme sem graça, cansativo ou simplesmente sem piadas eficazes.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitos usuários relatam não ter rido em nenhum momento, achando o filme sem graça, cansativo ou simplesmente sem piadas eficazes."
+        },
+        {
+          "tema": "Roteiro raso e personagens unidimensionais",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 21,
+          "exemplo_parafraseado": "As críticas apontam que a trama é fraca, os personagens são superficiais e o desenvolvimento deixa a desejar, tornando a experiência arrastada.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Excesso de conteúdo sexual e desconforto",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 21,
+          "exemplo_parafraseado": "O humor sexual explícito e as cenas constrangedoras são vistos como excessivos e desagradáveis, gerando desconforto em vez de riso.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Perspectiva masculina e objetificação",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 21,
+          "exemplo_parafraseado": "Reviews destacam que o filme parece feito por e para homens héteros, com piadas misóginas e objetificação feminina que soam problemáticas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews destacam que o filme parece feito por e para homens héteros, com piadas misóginas e objetificação feminina que soam problemáticas."
+        },
+        {
+          "tema": "Situações forçadas e desconexas",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 21,
+          "exemplo_parafraseado": "Há menções a cenas que parecem desconexas ou forçadas, com transições abruptas e situações absurdas que prejudicam o ritmo da comédia.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "Este grupo de reviews negativas aponta principalmente para um humor datado e problemático, falta de graça e roteiro raso, com desconforto em relação ao conteúdo sexual e à perspectiva masculina. As críticas destacam que o filme não cumpre o propósito de fazer rir e soa ofensivo ou entediante para este público.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 5
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 20,
+      "composicao_alvo": {
+        "2.5": 8,
+        "3.0": 32
+      },
+      "composicao_atingida": {
+        "2.5": 15,
+        "3.0": 5
+      },
+      "cascata_por_degrau": {
+        "150": 20
+      },
+      "deficit_redistribuido": 7,
+      "distribuicao_pagina_origem": {
+        "n": 20,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 20,
+        "min": "2026-11-20",
+        "max": "2026-12-07",
+        "p5": "2026-11-20",
+        "p50": "2026-12-02",
+        "p95": "2026-12-06"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 15,
+          "n_alvo": 8,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 93,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 93,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 5,
+          "n_alvo": 32,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 102,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 102,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Envelhecimento e humor datado",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 20,
+          "exemplo_parafraseado": "Reviews medianas consideram que o humor envelheceu mal e que certas piadas hoje soam forçadas ou preconceituosas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias reviews medianas consideram que o humor envelheceu mal e que certas piadas hoje soam forçadas ou preconceituosas."
+        },
+        {
+          "tema": "Riso morno e piadas pouco engraçadas",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 20,
+          "exemplo_parafraseado": "Pessoas relatam que esperavam rir muito mais e que as piadas não funcionaram para elas, embora reconheçam que outros possam achar graça.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas pessoas relatam que esperavam rir muito mais e que as piadas não funcionaram para elas, embora reconheçam que outros possam achar graça."
+        },
+        {
+          "tema": "Estrutura de investigação da noite",
+          "mencoes_aproximadas": 3,
+          "n_reviews_analisadas": 20,
+          "exemplo_parafraseado": "A premissa de reconstituir a noite perdida a partir de pistas é vista como a parte mais interessante do filme por este grupo.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Elenco e atuações",
+          "mencoes_aproximadas": 3,
+          "n_reviews_analisadas": 20,
+          "exemplo_parafraseado": "Reviews medianas elogiam atuações específicas, como a de Zach Galifianakis, e a química do trio, enquanto outras destacam apenas o visual de Bradley Cooper.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Certas reviews medianas elogiam atuações específicas, como a de Zach Galifianakis, e a química do trio, enquanto outras destacam apenas o visual de Bradley Cooper."
+        },
+        {
+          "tema": "Humor adolescente e masculinidade tóxica",
+          "mencoes_aproximadas": 2,
+          "n_reviews_analisadas": 20,
+          "exemplo_parafraseado": "Espectadores criticam o tom de comédia adolescente e a celebração de comportamentos masculinos irresponsáveis como algo problemático.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Há quem critique o tom de comédia adolescente e a celebração de comportamentos masculinos irresponsáveis como algo problemático."
+        },
+        {
+          "tema": "Ritmo e atmosfera",
+          "mencoes_aproximadas": 2,
+          "n_reviews_analisadas": 20,
+          "exemplo_parafraseado": "Reviews medianas mencionam que o ritmo é bom e a atmosfera é envolvente, mas o roteiro e os personagens soam entediantes.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews medianas mencionam que o ritmo é bom e a atmosfera é envolvente, mas o roteiro e os personagens soam entediantes."
+        }
+      ],
+      "observacao_geral": "As reviews medianas apontam para uma recepção morna: reconhecem a premissa criativa e alguns momentos engraçados, mas criticam o humor datado, as piadas forçadas e o tom adolescente. Este grupo destaca que, para eles, o filme não sustenta o riso esperado.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 20
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "sem_quantificador",
+      "n_validas": 8,
+      "composicao_alvo": {
+        "3.5": 10,
+        "4.0": 16,
+        "4.5": 5,
+        "5.0": 9
+      },
+      "composicao_atingida": {
+        "3.5": 3,
+        "4.0": 1,
+        "4.5": 3,
+        "5.0": 1
+      },
+      "cascata_por_degrau": {
+        "150": 8
+      },
+      "deficit_redistribuido": 0,
+      "distribuicao_pagina_origem": {
+        "n": 8,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 8,
+        "min": "2026-12-05",
+        "max": "2026-12-06",
+        "p5": "2026-12-05",
+        "p50": "2026-12-06",
+        "p95": "2026-12-06"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 3,
+          "n_alvo": 10,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 33,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 33,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 1,
+          "n_alvo": 16,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 35,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 35,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 3,
+          "n_alvo": 5,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 32,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 32,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 1,
+          "n_alvo": 9,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 34,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 34,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Humor absurdo e situações caóticas",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 8,
+          "exemplo_parafraseado": "O filme é elogiado pelo humor non-sense, por situações completamente improváveis e por um caos puro e sem filtro que diverte do começo ao fim.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Roteiro e reviravoltas envolventes",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 8,
+          "exemplo_parafraseado": "O roteiro é descrito como surpreendentemente bem construído, com reviravoltas inesperadas e uma história única que prende a atenção.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "O roteiro é descrito como surpreendentemente bem construído, com muitas reviravoltas inesperadas e uma história única que prende a atenção."
+        },
+        {
+          "tema": "Diversão garantida e recomendações",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 8,
+          "exemplo_parafraseado": "As reviews positivas enfatizam que o filme é extremamente divertido, recomendável para todos e capaz de fazer rir muito, sendo uma ótima pedida para descontrair.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Trilha sonora marcante",
+          "mencoes_aproximadas": 2,
+          "n_reviews_analisadas": 8,
+          "exemplo_parafraseado": "A trilha sonora é destacada como uma das melhores já ouvidas em um filme, contribuindo para a experiência divertida.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Elenco e personagens carismáticos",
+          "mencoes_aproximadas": 2,
+          "n_reviews_analisadas": 8,
+          "exemplo_parafraseado": "Os personagens são bem trabalhados e a química entre eles é elogiada, com atuações que agregam charme à comédia.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Clima de festa de solteiro e nostalgia",
+          "mencoes_aproximadas": 2,
+          "n_reviews_analisadas": 8,
+          "exemplo_parafraseado": "O filme desperta o desejo de participar de uma despedida de solteiro e é visto como um clássico atemporal que marcou época.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews positivas destacam o humor absurdo, o roteiro cheio de reviravoltas e a diversão garantida, com elogios à trilha sonora e ao elenco. Este grupo de espectadores considera o filme uma comédia altamente recomendável e memorável.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 75
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 8,
+      "limiar_pp": 51.05
+    },
+    "margem_lift_pp": 51.05,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 1,
+            "de_n": 21,
+            "freq_pct": 4.8,
+            "lift_pp": -7.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 1,
+            "de_n": 20,
+            "freq_pct": 5.0,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": "Ritmo e atmosfera",
+            "exemplo_parafraseado": "Reviews medianas mencionam que o ritmo é bom e a atmosfera é envolvente, mas o roteiro e os personagens soam entediantes.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 1,
+            "de_n": 8,
+            "freq_pct": 12.5,
+            "lift_pp": 7.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 2,
+            "de_n": 21,
+            "freq_pct": 9.5,
+            "lift_pp": -20.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 6,
+            "de_n": 20,
+            "freq_pct": 30.0,
+            "lift_pp": 20.5,
+            "acima_da_margem": false,
+            "tema": "Elenco e atuações",
+            "exemplo_parafraseado": "Reviews medianas elogiam atuações específicas, como a de Zach Galifianakis, e a química do trio, enquanto outras destacam apenas o visual de Bradley Cooper.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 0,
+            "de_n": 8,
+            "freq_pct": 0.0,
+            "lift_pp": -30.0,
+            "acima_da_margem": false,
+            "tema": "Elenco e personagens carismáticos",
+            "exemplo_parafraseado": "Os personagens são bem trabalhados e a química entre eles é elogiada, com atuações que agregam charme à comédia.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 0,
+            "de_n": 21,
+            "freq_pct": 0.0,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 2,
+            "de_n": 20,
+            "freq_pct": 10.0,
+            "lift_pp": 10.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 0,
+            "de_n": 8,
+            "freq_pct": 0.0,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 13,
+            "de_n": 21,
+            "freq_pct": 61.9,
+            "lift_pp": -8.1,
+            "acima_da_margem": false,
+            "tema": "Roteiro raso e personagens unidimensionais",
+            "exemplo_parafraseado": "As críticas apontam que a trama é fraca, os personagens são superficiais e o desenvolvimento deixa a desejar, tornando a experiência arrastada.",
+            "temas_no_mesmo_eixo": [
+              "Situações forçadas e desconexas"
+            ]
+          },
+          "medianas": {
+            "mencoes": 14,
+            "de_n": 20,
+            "freq_pct": 70.0,
+            "lift_pp": 7.5,
+            "acima_da_margem": false,
+            "tema": "Estrutura de investigação da noite",
+            "exemplo_parafraseado": "A premissa de reconstituir a noite perdida a partir de pistas é vista como a parte mais interessante do filme por este grupo.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 5,
+            "de_n": 8,
+            "freq_pct": 62.5,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": "Roteiro e reviravoltas envolventes",
+            "exemplo_parafraseado": "O roteiro é descrito como surpreendentemente bem construído, com reviravoltas inesperadas e uma história única que prende a atenção.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 1,
+            "de_n": 21,
+            "freq_pct": 4.8,
+            "lift_pp": -10.2,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 3,
+            "de_n": 20,
+            "freq_pct": 15.0,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 1,
+            "de_n": 8,
+            "freq_pct": 12.5,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": "Trilha sonora marcante",
+            "exemplo_parafraseado": "A trilha sonora é destacada como uma das melhores já ouvidas em um filme, contribuindo para a experiência divertida.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 16,
+            "de_n": 21,
+            "freq_pct": 76.2,
+            "lift_pp": 38.7,
+            "acima_da_margem": false,
+            "tema": "Humor datado e problemático",
+            "exemplo_parafraseado": "Reviews consideram o humor machista, racista ou dependente de piadas que não envelheceram bem, soando ofensivo ou desconfortável para o público atual.",
+            "temas_no_mesmo_eixo": [
+              "Falta de graça"
+            ]
+          },
+          "medianas": {
+            "mencoes": 7,
+            "de_n": 20,
+            "freq_pct": 35.0,
+            "lift_pp": -41.2,
+            "acima_da_margem": false,
+            "tema": "Envelhecimento e humor datado",
+            "exemplo_parafraseado": "Reviews medianas consideram que o humor envelheceu mal e que certas piadas hoje soam forçadas ou preconceituosas.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 3,
+            "de_n": 8,
+            "freq_pct": 37.5,
+            "lift_pp": -38.7,
+            "acima_da_margem": false,
+            "tema": "Humor absurdo e situações caóticas",
+            "exemplo_parafraseado": "O filme é elogiado pelo humor non-sense, por situações completamente improváveis e por um caos puro e sem filtro que diverte do começo ao fim.",
+            "temas_no_mesmo_eixo": [
+              "Clima de festa de solteiro e nostalgia"
+            ]
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 8,
+            "de_n": 21,
+            "freq_pct": 38.1,
+            "lift_pp": 0.6,
+            "acima_da_margem": false,
+            "tema": "Excesso de conteúdo sexual e desconforto",
+            "exemplo_parafraseado": "O humor sexual explícito e as cenas constrangedoras são vistos como excessivos e desagradáveis, gerando desconforto em vez de riso.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 4,
+            "de_n": 20,
+            "freq_pct": 20.0,
+            "lift_pp": -18.1,
+            "acima_da_margem": false,
+            "tema": "Riso morno e piadas pouco engraçadas",
+            "exemplo_parafraseado": "Pessoas relatam que esperavam rir muito mais e que as piadas não funcionaram para elas, embora reconheçam que outros possam achar graça.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 3,
+            "de_n": 8,
+            "freq_pct": 37.5,
+            "lift_pp": -0.6,
+            "acima_da_margem": false,
+            "tema": "Diversão garantida e recomendações",
+            "exemplo_parafraseado": "As reviews positivas enfatizam que o filme é extremamente divertido, recomendável para todos e capaz de fazer rir muito, sendo uma ótima pedida para descontrair.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 4,
+            "de_n": 21,
+            "freq_pct": 19.0,
+            "lift_pp": -6.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 5,
+            "de_n": 20,
+            "freq_pct": 25.0,
+            "lift_pp": 6.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 1,
+            "de_n": 8,
+            "freq_pct": 12.5,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 7,
+            "de_n": 21,
+            "freq_pct": 33.3,
+            "lift_pp": -29.2,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 8,
+            "de_n": 20,
+            "freq_pct": 40.0,
+            "lift_pp": -22.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 5,
+            "de_n": 8,
+            "freq_pct": 62.5,
+            "lift_pp": 22.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 13,
+            "de_n": 21,
+            "freq_pct": 61.9,
+            "lift_pp": 41.9,
+            "acima_da_margem": false,
+            "tema": "Perspectiva masculina e objetificação",
+            "exemplo_parafraseado": "Reviews destacam que o filme parece feito por e para homens héteros, com piadas misóginas e objetificação feminina que soam problemáticas.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 4,
+            "de_n": 20,
+            "freq_pct": 20.0,
+            "lift_pp": -41.9,
+            "acima_da_margem": false,
+            "tema": "Humor adolescente e masculinidade tóxica",
+            "exemplo_parafraseado": "Espectadores criticam o tom de comédia adolescente e a celebração de comportamentos masculinos irresponsáveis como algo problemático.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 0,
+            "de_n": 8,
+            "freq_pct": 0.0,
+            "lift_pp": -61.9,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      }
+    ],
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "execucoes/lotes/13-2026-12-07/the-hangover/classificacao/consenso_verificado.jsonl",
+      "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "curte humor sem lógica, situações improváveis e um caos que diverte",
+        "tema_origem": "POS-A",
+        "bucket_origem": "positivas",
+        "tema_texto": "Humor absurdo e situações caóticas",
+        "rotulo_forca": null
+      },
+      {
+        "texto": "procura um roteiro bem construído, com viradas inesperadas que prendem a atenção",
+        "tema_origem": "POS-B",
+        "bucket_origem": "positivas",
+        "tema_texto": "Roteiro e reviravoltas envolventes",
+        "rotulo_forca": null
+      },
+      {
+        "texto": "busca uma comédia divertida para descontrair e rir bastante",
+        "tema_origem": "POS-C",
+        "bucket_origem": "positivas",
+        "tema_texto": "Diversão garantida e recomendações",
+        "rotulo_forca": null
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "se incomoda com piadas machistas, racistas ou que envelheceram mal",
+        "tema_origem": "NEG-A",
+        "bucket_origem": "negativas",
+        "tema_texto": "Humor datado e problemático",
+        "rotulo_forca": "cerca de metade"
+      },
+      {
+        "texto": "espera rir e acha cansativo um filme sem piadas eficazes",
+        "tema_origem": "NEG-B",
+        "bucket_origem": "negativas",
+        "tema_texto": "Falta de graça",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "quer trama consistente e personagens com profundidade, não superficiais",
+        "tema_origem": "NEG-C",
+        "bucket_origem": "negativas",
+        "tema_texto": "Roteiro raso e personagens unidimensionais",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "se irrita com cenas desconexas, transições abruptas e situações forçadas",
+        "tema_origem": "NEG-F",
+        "bucket_origem": "negativas",
+        "tema_texto": "Situações forçadas e desconexas",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 75,
+        "peso_texto": "~75% das notas",
+        "nota_de_amostra": "amostra pequena"
+      },
+      "talvez_evite": {
+        "peso_pct": 5,
+        "peso_texto": "~5% das notas",
+        "nota_de_amostra": "amostra pequena"
+      }
+    },
+    "peso_meio": null,
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C",
+        "NEG-F"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [],
+      "talvez_evite": []
+    },
+    "descartadas": [],
+    "sem_condicao_publicavel": [],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": null,
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 3,
+    "indice_escolhido": 1,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 7,
+        "n_flags": 1,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 7,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 7
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 7,
+        "n_flags": 0,
+        "flags": [],
+        "n_temas_cobertos": 7,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 7
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 7,
+        "n_flags": 1,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 7,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 7
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 12531,
+      "completion_tokens": 848,
+      "cache_hit_tokens": 11764,
+      "cache_miss_tokens": 767
+    },
+    "latencia_s": 4.13,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

@@ -8,7 +8,6 @@
   "Reviews criticam o plano-sequência contínuo como um recurso técnico que, embora impressionante, se sobrepõe à narrativa e torna o filme arrastado, parecendo um videogame ou uma atração de parque temático.": "Reviews criticize the continuous long take as a technical device that, while impressive, overshadows the narrative and makes the film drag, feeling like a video game or a theme-park ride.",
   "Roteiro fraco e personagens rasos": "Weak script and shallow characters",
   "O roteiro é descrito como simplório, com situações previsíveis e personagens sem profundidade, o que impede o envolvimento emocional do espectador.": "The script is described as simplistic, with predictable situations and characters without depth, which keeps the viewer from becoming emotionally involved.",
-  "Ritmo lento e monótono": "Slow, monotonous pacing",
   "O filme é considerado arrastado e entediante, com longos trechos em que os personagens apenas caminham, tornando a experiência cansativa.": "The film is considered drawn-out and boring, with long stretches in which the characters simply walk, making the experience tiring.",
   "Fotografia e aspecto visual": "Cinematography and visual look",
   "A fotografia e os cenários são elogiados pela beleza, mas esse destaque visual é visto como insuficiente para compensar as falhas narrativas.": "The cinematography and settings are praised for their beauty, but this visual standout is seen as insufficient to make up for the narrative flaws.",
@@ -45,5 +44,7 @@
   "se cansa com trechos longos em que os personagens apenas caminham": "get tired of long stretches in which the characters simply walk",
   "dispensa estrutura de missões e obstáculos sequenciais que soa artificial": "pass on a structure of sequential missions and obstacles that feels artificial"
  },
- "_orfaos": {}
+ "_orfaos": {
+  "Ritmo lento e monótono": "Slow, monotonous pacing"
+ }
 }

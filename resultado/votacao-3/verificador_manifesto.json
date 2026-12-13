@@ -3,7 +3,7 @@
  "passada": 1,
  "eixo": "impacto_emocional",
  "fonte": "resultado/votacao-3/consenso.jsonl",
- "fonte_n_linhas": 23507,
+ "fonte_n_linhas": 25201,
  "n_candidatas": 11825,
  "n_verificadas": 11798,
  "n_falharam": 37,
@@ -682,6 +682,206 @@
     "consenso_verificado": "execucoes/lotes/8-9-2026-12-06/the-social-network/classificacao/consenso_verificado.jsonl",
     "consenso_verificado_sha256": "f26d7f1e2c7fc4224f9f946a42a0f8cb235d08cb44cd927e6e3e72b0f4319a21",
     "n_linhas": 106,
+    "n_removidas": 0
+   }
+  ]
+ },
+ "incorporacao_importacao_10-11-12-2026-12-07": {
+  "descricao": "Filmes importados à mão (10-11-12-2026-12-07), classificados por filme com DeepSeek-V4.1-Flash-1017 via Featherless (3 passadas + verificador); linhas ACRESCENTADAS aos dois consensos.",
+  "filmes": [
+   {
+    "origem": "importacao_manual",
+    "slug": "avengers-infinity-war",
+    "consenso": "execucoes/lotes/10-11-12-2026-12-07/avengers-infinity-war/classificacao/consenso.jsonl",
+    "consenso_sha256": "5f14d53c3d92b771f860e8c53cd63d12ed58ac3ccb3dc810a63805686ffb1ecb",
+    "consenso_verificado": "execucoes/lotes/10-11-12-2026-12-07/avengers-infinity-war/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "7c601074fe95ce9391de476d1343af9ab4e290634ca203837020c95dbb4b1e2f",
+    "n_linhas": 109,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "spider-man-no-way-home",
+    "consenso": "execucoes/lotes/10-11-12-2026-12-07/spider-man-no-way-home/classificacao/consenso.jsonl",
+    "consenso_sha256": "edf3c7f64ff2740a5c46bde770f1dfbd110a10b9c994761c821b5dee286e757c",
+    "consenso_verificado": "execucoes/lotes/10-11-12-2026-12-07/spider-man-no-way-home/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "1b3fc512ca71dc4c84f01d4377fbefed4dd1fce01de1587687f5b22274a70d83",
+    "n_linhas": 111,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "pirates-of-the-caribbean-the-curse-of-the-black-pearl",
+    "consenso": "execucoes/lotes/10-11-12-2026-12-07/pirates-of-the-caribbean-the-curse-of-the-black-pearl/classificacao/consenso.jsonl",
+    "consenso_sha256": "bfb961021a5f88b5521def2a5dea5f0dc835eb06b362b100886c2c3937212af9",
+    "consenso_verificado": "execucoes/lotes/10-11-12-2026-12-07/pirates-of-the-caribbean-the-curse-of-the-black-pearl/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "cbb6bd75c390fb6c30e600eafca9a6f37fb99148488610dd065f2cb8fa070c81",
+    "n_linhas": 82,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "shrek-2",
+    "consenso": "execucoes/lotes/10-11-12-2026-12-07/shrek-2/classificacao/consenso.jsonl",
+    "consenso_sha256": "5f87234d4f19452818f7c6a56313ff81fc7a9b0ccb31b3785a5df8b7e6be0e27",
+    "consenso_verificado": "execucoes/lotes/10-11-12-2026-12-07/shrek-2/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "088a2a51e46d790ed9af8593a888adacb392d5c66212252ac99e50415c0fc327",
+    "n_linhas": 58,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "inside-out-2015",
+    "consenso": "execucoes/lotes/10-11-12-2026-12-07/inside-out-2015/classificacao/consenso.jsonl",
+    "consenso_sha256": "39ef057d1c2b7a1fea4edb846fcf492744732a168f3ecf1de7c7becfc587e8b2",
+    "consenso_verificado": "execucoes/lotes/10-11-12-2026-12-07/inside-out-2015/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "9ce07879bc93fc4bb6ad829bac1dccf771a0edad1e2367ecd1cd2f699d8841bb",
+    "n_linhas": 58,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "up",
+    "consenso": "execucoes/lotes/10-11-12-2026-12-07/up/classificacao/consenso.jsonl",
+    "consenso_sha256": "58aa821a1e4297044b2b4e3994a993ff7e7e9055a48d4539faa3e55dfe6f5766",
+    "consenso_verificado": "execucoes/lotes/10-11-12-2026-12-07/up/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "6a9aa9a76aa8e970d245eb35c4999befaad074bae4be8d65b3631f87995b1f98",
+    "n_linhas": 76,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "coco-2017",
+    "consenso": "execucoes/lotes/10-11-12-2026-12-07/coco-2017/classificacao/consenso.jsonl",
+    "consenso_sha256": "c21dc137108740bc191da2d60d475bb76d6cad1464358f389e3db4589ac94527",
+    "consenso_verificado": "execucoes/lotes/10-11-12-2026-12-07/coco-2017/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "b1e3b021cfd2e87d005211b8d0126e3aff3efcada46df5dba33be1de94d3273b",
+    "n_linhas": 71,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "good-will-hunting",
+    "consenso": "execucoes/lotes/10-11-12-2026-12-07/good-will-hunting/classificacao/consenso.jsonl",
+    "consenso_sha256": "616c173a5aaebb6d0e55358f2ec67437e8f21a010617a4833ef7cbf455f26200",
+    "consenso_verificado": "execucoes/lotes/10-11-12-2026-12-07/good-will-hunting/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "415f989644f2384ba463a2d09a2ff511af5ab8f8f61b1ad92cac302bef80d614",
+    "n_linhas": 98,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "dead-poets-society",
+    "consenso": "execucoes/lotes/10-11-12-2026-12-07/dead-poets-society/classificacao/consenso.jsonl",
+    "consenso_sha256": "5e6bf5b23b9deb6c3a2cabd6b1f6684e8336c0e994bd43e305d792d2e617b55a",
+    "consenso_verificado": "execucoes/lotes/10-11-12-2026-12-07/dead-poets-society/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "8280aaf0c3824628c221ec6e0a44aaa18fc1ac8cb2722a9147bed9fce48b34a9",
+    "n_linhas": 107,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "gone-girl",
+    "consenso": "execucoes/lotes/10-11-12-2026-12-07/gone-girl/classificacao/consenso.jsonl",
+    "consenso_sha256": "041fe3c313370212150c7ad703eca1fc051c6a73f208cf1abdb62c89b72da06d",
+    "consenso_verificado": "execucoes/lotes/10-11-12-2026-12-07/gone-girl/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "ed50c9f9560c97b42e7c8ac69dbc5c0456fcb5d3b6b41478b388e344f036644d",
+    "n_linhas": 93,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "the-sixth-sense",
+    "consenso": "execucoes/lotes/10-11-12-2026-12-07/the-sixth-sense/classificacao/consenso.jsonl",
+    "consenso_sha256": "bbadac259c23ccc238f5fb312fae8df7c38e7881a5d2c2c2ec3e5ca4990f62f9",
+    "consenso_verificado": "execucoes/lotes/10-11-12-2026-12-07/the-sixth-sense/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "c3790d40e19f82940f0fee6e0eedf96516c0108c6755b194c159d1c6e4d1efb3",
+    "n_linhas": 90,
+    "n_removidas": 0
+   }
+  ]
+ },
+ "incorporacao_importacao_13-2026-12-07": {
+  "descricao": "Filmes importados à mão (13-2026-12-07), classificados por filme com DeepSeek-V4.1-Flash-1017 via Featherless (3 passadas + verificador); linhas ACRESCENTADAS aos dois consensos.",
+  "filmes": [
+   {
+    "origem": "importacao_manual",
+    "slug": "the-terminator",
+    "consenso": "execucoes/lotes/13-2026-12-07/the-terminator/classificacao/consenso.jsonl",
+    "consenso_sha256": "d5572d2cceb17c611778ea48147e363b2dd1bee67343b0f2f148d0f0a003935f",
+    "consenso_verificado": "execucoes/lotes/13-2026-12-07/the-terminator/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "4aa4a27ab9212f5531290374393308047d89835f8cf8e8b11bc35f086a606876",
+    "n_linhas": 105,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "die-hard",
+    "consenso": "execucoes/lotes/13-2026-12-07/die-hard/classificacao/consenso.jsonl",
+    "consenso_sha256": "dc8eea1abb204294ace419b6de4e2854f00d77e936443b4169f7e01b90db1a54",
+    "consenso_verificado": "execucoes/lotes/13-2026-12-07/die-hard/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "37f33c6fe725fe3e473215a971195675fae789773e97d3eb18ca2b9139b7b8fd",
+    "n_linhas": 81,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "the-devil-wears-prada",
+    "consenso": "execucoes/lotes/13-2026-12-07/the-devil-wears-prada/classificacao/consenso.jsonl",
+    "consenso_sha256": "b44091437b2e2e305b79190f5d8d1fa7a95c810cc768915caa43db749390dc51",
+    "consenso_verificado": "execucoes/lotes/13-2026-12-07/the-devil-wears-prada/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "f76bfda71110d55015a303b8b1f0b884dd7cca29a2de6920f894b5412bb0fc78",
+    "n_linhas": 94,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "the-hangover",
+    "consenso": "execucoes/lotes/13-2026-12-07/the-hangover/classificacao/consenso.jsonl",
+    "consenso_sha256": "1fe2fc61c855db860a36d485dbcd8a91ebbd9359f2b12e660f05933086b96ae0",
+    "consenso_verificado": "execucoes/lotes/13-2026-12-07/the-hangover/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "94626135e6805c36a1b5298e12e9b634d6c364598890b97f917ac9bcf6b00afc",
+    "n_linhas": 49,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "the-conjuring",
+    "consenso": "execucoes/lotes/13-2026-12-07/the-conjuring/classificacao/consenso.jsonl",
+    "consenso_sha256": "e4fe6f8a5d807dea2ea956628e3772124ba346170095bdae663ac258751d77ea",
+    "consenso_verificado": "execucoes/lotes/13-2026-12-07/the-conjuring/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "da5b86fbd2b8a6da7d5c88ba1fab833775ed62566c9d62354f677a29c6514fe7",
+    "n_linhas": 69,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "the-batman",
+    "consenso": "execucoes/lotes/13-2026-12-07/the-batman/classificacao/consenso.jsonl",
+    "consenso_sha256": "1f3a697a619cf0e9570141559f762bde0c269196d2f63db613b05ca719bfe04e",
+    "consenso_verificado": "execucoes/lotes/13-2026-12-07/the-batman/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "1eb68ffe208a52afe79817e16b9018e32f1fb237cdb184cdff1519f41bfa228a",
+    "n_linhas": 120,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "taxi-driver",
+    "consenso": "execucoes/lotes/13-2026-12-07/taxi-driver/classificacao/consenso.jsonl",
+    "consenso_sha256": "412f71c0272f8aa469c53d0ea94bd683188d3efc3055bc59357d4a48239cee46",
+    "consenso_verificado": "execucoes/lotes/13-2026-12-07/taxi-driver/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "3d34297860390e74eaa6f28f49a411644c68e6ba5e3dd0f7a6a2a0d0888125fd",
+    "n_linhas": 103,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "elite-squad-the-enemy-within",
+    "consenso": "execucoes/lotes/13-2026-12-07/elite-squad-the-enemy-within/classificacao/consenso.jsonl",
+    "consenso_sha256": "ca20b33436faaeb115ced42130eb732095c61ecd779f42b17f0c600126e54ed9",
+    "consenso_verificado": "execucoes/lotes/13-2026-12-07/elite-squad-the-enemy-within/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "ea4bd5b86cbc8f3b59f2ace42652995f1df419c6810cd6c6be711ad66b5d68e9",
+    "n_linhas": 120,
     "n_removidas": 0
    }
   ]

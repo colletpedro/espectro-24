@@ -1,0 +1,1368 @@
+{
+  "slug": "the-batman",
+  "data_coleta": "2026-12-07T02:13:27-03:00",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 4487445,
+  "reviews_url": "https://letterboxd.com/film/the-batman/reviews/",
+  "ficha": {
+    "titulo": "Batman",
+    "sinopse_oficial": "Em seu segundo ano de combate ao crime, Batman descobre corrupção em Gotham City que se conecta à sua própria família enquanto enfrenta um serial killer conhecido como Charada.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Crime",
+      "Mistério",
+      "Thriller"
+    ],
+    "duracao_min": 185,
+    "diretor": "Matt Reeves",
+    "diretor_transliterado": false,
+    "ano": 2022,
+    "data_estreia": "2022-03-01",
+    "fonte": "tmdb",
+    "tmdb_id": 414906,
+    "tmdb_fetched_at": "2026-12-07T05:13:25+00:00",
+    "poster_path": "/wd7b4Nv9QBHDTIjc2m7sr0IUMoh.jpg",
+    "poster_largura": 2000,
+    "poster_altura": 3000,
+    "backdrop_paths": [
+      "/rvtdN5XkWAfGX6xDuPL6yYS2seK.jpg",
+      "/IYUD7rAIXzBM91TT3Z5fILUS7n.jpg",
+      "/tRS6jvPM9qPrrnx2KRp3ew96Yot.jpg",
+      "/4ke48uabb0K6uDcLlSED2ZvvYEb.jpg",
+      "/b0PlSFdDwbyK0cf5RxwDpaOJQvQ.jpg",
+      "/t11wwXwc9J6O1L8aNNNrlT6HqSg.jpg",
+      "/jZfpDaku8fm14GZNc8lr7Li88Rm.jpg",
+      "/mY1cGRdH2UA0uDPP8ZdLjAN9N03.jpg",
+      "/e66tM5YOawXLxhDAfWkR7sxpb3h.jpg",
+      "/lqGqvmqHr8T2Ll8w7mzAtNshUpb.jpg"
+    ],
+    "backdrop_path": "/rvtdN5XkWAfGX6xDuPL6yYS2seK.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160,
+    "poster_sem_texto_path": "/fqrrLsQ5S6NyX7OHWqhnTFozaEh.jpg",
+    "poster_sem_texto_largura": 2000,
+    "poster_sem_texto_altura": 3000,
+    "galeria_stills": [
+      {
+        "still_path": "/rvtdN5XkWAfGX6xDuPL6yYS2seK.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/IYUD7rAIXzBM91TT3Z5fILUS7n.jpg",
+        "still_largura": 1927,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/jF7bbUqhJI6g7ZNhWFIAA5ntB8j.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/2vTms5eZ86hXC4cAYhErNE3Y9VS.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/lIlYN2kwYCykgT2cbZOGlLwm64G.jpg",
+        "still_largura": 2858,
+        "still_altura": 1608
+      },
+      {
+        "still_path": "/pGtNf8nnz1rUI0F2ZR51cDq2MvL.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/38g1GiVeWzQpbpOyywAswfhWm4T.jpg",
+        "still_largura": 1426,
+        "still_altura": 802
+      },
+      {
+        "still_path": "/A9CpG8Uw3JSzIZwvuOWQoE91F80.jpg",
+        "still_largura": 2057,
+        "still_altura": 1157
+      },
+      {
+        "still_path": "/c6ISElVY7ReD8r8fVEx5vpU1iLj.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/iqDtqqgrLjBLwuilX7DYqEfU61L.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/nViQdiulDuxrc1n1BzQ4B3G8A1w.jpg",
+        "still_largura": 1426,
+        "still_altura": 802
+      },
+      {
+        "still_path": "/rd2Z9FChqXpzz9HhPqfZ3NCzCnr.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      }
+    ],
+    "ano_fonte": null,
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "the-batman",
+      "titulo_letterboxd": "The Batman",
+      "ano_letterboxd": 2022,
+      "tmdb_id_letterboxd": 414906,
+      "tmdb_id_escolhido": 414906,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "original_title",
+      "titulo_tmdb_correspondente": "The Batman",
+      "ano_tmdb": 2022,
+      "ano_divergente": false
+    },
+    "paises": [
+      "US"
+    ]
+  },
+  "distribuicao": {
+    "n_notas_total": 4487445,
+    "por_nivel": {
+      "0.5": 7852,
+      "1.0": 26510,
+      "1.5": 14643,
+      "2.0": 103312,
+      "2.5": 89567,
+      "3.0": 478315,
+      "3.5": 518655,
+      "4.0": 1442033,
+      "4.5": 737822,
+      "5.0": 1068736
+    },
+    "por_bucket": {
+      "negativas": 3,
+      "medianas": 13,
+      "positivas": 84
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "the-batman",
+    "coletado_em": "2026-12-07T02:13:27-03:00",
+    "versao_coletor": "importacao_manual",
+    "ordenacao_usada": "importacao_manual",
+    "histograma_bruto": {
+      "0.5": 7852,
+      "1.0": 26510,
+      "1.5": 14643,
+      "2.0": 103312,
+      "2.5": 89567,
+      "3.0": 478315,
+      "3.5": 518655,
+      "4.0": 1442033,
+      "4.5": 737822,
+      "5.0": 1068736
+    },
+    "total_notas": 4487445,
+    "contagem_bruta_por_nivel": {
+      "0.5": 36,
+      "1.0": 36,
+      "1.5": 36,
+      "2.0": 36,
+      "2.5": 108,
+      "3.0": 108,
+      "3.5": 36,
+      "4.0": 36,
+      "4.5": 36,
+      "5.0": 35
+    },
+    "ano_lancamento": 2022,
+    "ano_fonte": "importacao_manual",
+    "identidade_letterboxd": {
+      "slug": "the-batman",
+      "titulo": "The Batman",
+      "ano": 2022,
+      "tmdb_id_letterboxd": 414906,
+      "fonte": "importacao_manual"
+    },
+    "importacao_manual": {
+      "origem": "importacao_manual",
+      "importado_em": "2026-12-07T05:39:43+00:00",
+      "arquivos": {
+        "meta": {
+          "nome": "meta.json",
+          "sha256": "a20b39b62a7811f499a00a8f80b79c812de203c0ee4d26eab20cb9feb494e29b"
+        },
+        "reviews": {
+          "nome": "reviews.jsonl",
+          "sha256": "0b575c4bd985f7fdf38416be608f4292131dadd4f6b78162deac29b8b57200aa"
+        }
+      },
+      "n_linhas_arquivo": 503,
+      "n_linhas_descartadas": 0,
+      "linhas_descartadas": [],
+      "n_duplicadas_no_arquivo": 0,
+      "n_ja_existentes_por_id": 0,
+      "n_ja_existentes_por_url": 0,
+      "n_novas": 503,
+      "formato": "espectro-export-v1",
+      "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+      "reviews_sem_data": 19,
+      "janela_temporal": "nao_calculada (depende de data)",
+      "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+      "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+      "texto": "integral declarado pelo exportador (truncada=false)",
+      "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+      "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+    },
+    "paises_tmdb": [
+      "US"
+    ]
+  },
+  "origem_paginas": {},
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "0.5": 2,
+        "1.0": 7,
+        "1.5": 4,
+        "2.0": 27
+      },
+      "composicao_atingida": {
+        "0.5": 9,
+        "1.0": 9,
+        "1.5": 14,
+        "2.0": 8
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 19,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2022-03-04",
+        "max": "2026-12-05",
+        "p5": "2022-07-29",
+        "p50": "2026-11-24",
+        "p95": "2026-12-04"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 9,
+          "n_alvo": 2,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 26,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 26,
+            "excedente_cota": 1,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 9,
+          "n_alvo": 7,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 25,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 25,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 14,
+          "n_alvo": 4,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 22,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 22,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 8,
+          "n_alvo": 27,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 26,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 26,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Duração excessiva e ritmo lento",
+          "mencoes_aproximadas": 18,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Espectadores consideram o filme arrastado e longo demais, com quase três horas que parecem não ter fim e pouca ação ou desenvolvimento envolvente.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitos espectadores consideram o filme arrastado e longo demais, com quase três horas que parecem não ter fim e pouca ação ou desenvolvimento envolvente."
+        },
+        {
+          "tema": "Atuação de Robert Pattinson como Batman",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A escolha de Pattinson é criticada por falta de carisma e presença física, com uma interpretação vista como apática e pouco convincente para o papel.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Roteiro e história fracos",
+          "mencoes_aproximadas": 11,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O enredo é descrito como confuso, previsível e sem inteligência, com pistas resolvidas facilmente e uma trama que não prende a atenção.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Vilão Riddler (Charada) mal desenvolvido",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O Charada é visto como uma imitação fraca do Coringa, com atuação exagerada e caracterização que lembra outros vilões de forma derivativa.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Estética sombria e fotografia escura demais",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A fotografia excessivamente escura e os efeitos de luz são criticados por dificultar a visualização e tornar a experiência cansativa.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Comparações desfavoráveis com versões anteriores",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Fãs apontam que o filme fica aquém das trilogias de Nolan e das interpretações anteriores, soando como uma imitação sem originalidade.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews negativas destacam insatisfação com a duração excessiva, o ritmo lento e a falta de envolvimento, além de críticas à atuação de Pattinson e ao desenvolvimento do roteiro e do vilão. Este grupo também reclama da estética escura e das comparações desfavoráveis com adaptações anteriores do personagem.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 3
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "2.5": 6,
+        "3.0": 34
+      },
+      "composicao_atingida": {
+        "2.5": 12,
+        "3.0": 28
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 6,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 38,
+        "min": "2022-05-01",
+        "max": "2026-12-06",
+        "p5": "2025-12-06",
+        "p50": "2026-12-04",
+        "p95": "2026-12-06"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 12,
+          "n_alvo": 6,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 3,
+          "n_descartadas_curtas": 78,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 3,
+            "abaixo_min_chars": 78,
+            "excedente_cota": 15,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 28,
+          "n_alvo": 34,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 4,
+          "n_descartadas_curtas": 76,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 4,
+            "abaixo_min_chars": 76,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Duração excessiva e ritmo lento",
+          "mencoes_aproximadas": 18,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A duração de três horas é criticada, com espectadores sentindo que o filme se arrasta e poderia ser mais curto, especialmente na primeira metade, que consideram arrastada e maçante.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A duração de três horas é frequentemente criticada, com vários espectadores sentindo que o filme se arrasta e poderia ser mais curto, especialmente na primeira metade, que consideram arrastada e maçante."
+        },
+        {
+          "tema": "Atuação de Robert Pattinson como Bruce Wayne",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews medianas consideram que o ator convence mais como Batman do que como Bruce Wayne, descrevendo o alter ego como apático, pouco carismático e sem o charme esperado do herói, o que enfraquece a dualidade do personagem.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Roteiro e trabalho de detetive",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O roteiro é criticado por ser simplista ou enrolado, e as habilidades detetivescas de Batman são consideradas decepcionantes, com espectadores achando que ele resolve os mistérios de forma óbvia ou lenta.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "O roteiro é criticado por ser simplista ou enrolado, e as habilidades detetivescas de Batman são consideradas decepcionantes, com alguns achando que ele resolve os mistérios de forma óbvia ou lenta."
+        },
+        {
+          "tema": "Elogios à fotografia e atmosfera",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A fotografia, a direção de arte e a construção de uma Gotham sombria e corrompida são amplamente elogiadas, com espectadores destacando a estética noir e a trilha sonora como pontos fortes.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A fotografia, a direção de arte e a construção de uma Gotham sombria e corrompida são amplamente elogiadas, com muitos destacando a estética noir e a trilha sonora como pontos fortes."
+        },
+        {
+          "tema": "Vilão Charada (Riddler) e sua motivação",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Paul Dano é elogiado por sua atuação, mas o personagem Charada divide opiniões: espectadores o acham exagerado ou pouco convincente, enquanto outros gostam de sua presença ameaçadora.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Paul Dano é elogiado por sua atuação, mas o personagem Charada divide opiniões: alguns o acham exagerado ou pouco convincente, enquanto outros gostam de sua presença ameaçadora."
+        },
+        {
+          "tema": "Comparações com outras adaptações do Batman",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Espectadores comparam desfavoravelmente este filme com a trilogia de Nolan ou outras versões, mencionando que preferem o Batman de Christian Bale ou que esta versão parece derivativa.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Vários espectadores comparam desfavoravelmente este filme com a trilogia de Nolan ou outras versões, mencionando que preferem o Batman de Christian Bale ou que esta versão parece derivativa."
+        }
+      ],
+      "observacao_geral": "As reviews medianas destacam uma divisão entre a aclamação visual e a insatisfação com ritmo, duração e caracterização, especialmente a de Bruce Wayne. Este grupo específico tende a reconhecer qualidades técnicas, mas critica a falta de envolvimento emocional e a execução arrastada.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 13
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "3.5": 6,
+        "4.0": 15,
+        "4.5": 8,
+        "5.0": 11
+      },
+      "composicao_atingida": {
+        "3.5": 14,
+        "4.0": 5,
+        "4.5": 13,
+        "5.0": 8
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 13,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 38,
+        "min": "2024-11-13",
+        "max": "2026-12-07",
+        "p5": "2026-11-27",
+        "p50": "2026-12-06",
+        "p95": "2026-12-07"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 14,
+          "n_alvo": 6,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 20,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 20,
+            "excedente_cota": 2,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 5,
+          "n_alvo": 15,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 30,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 30,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 13,
+          "n_alvo": 8,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 20,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 20,
+            "excedente_cota": 1,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 8,
+          "n_alvo": 11,
+          "n_brutas": 35,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 25,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 25,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Atuações e elenco",
+          "mencoes_aproximadas": 30,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O elenco é amplamente elogiado, com destaque para a atuação de Robert Pattinson como um Batman e Bruce Wayne complexos, além de Paul Dano, Zoë Kravitz e Colin Farrell, que recebem aplausos por suas interpretações.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "O elenco é amplamente elogiado, com destaque para a atuação de Robert Pattinson como um Batman e Bruce Wayne complexos, além de Paul Dano, Zoë Kravitz e Colin Farrell, que recebem muitos aplausos por suas interpretações."
+        },
+        {
+          "tema": "Estética e fotografia",
+          "mencoes_aproximadas": 28,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A fotografia e a estética sombria e noir são muito elogiadas, com menções à bela composição visual, iluminação e construção de Gotham, que contribuem para a atmosfera imersiva do filme.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Abordagem detectivesca",
+          "mencoes_aproximadas": 22,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Fãs apreciam o foco no lado detetive do Batman, elogiando a trama de investigação e os quebra-cabeças, que trazem uma nova dimensão ao personagem e mantêm o público envolvido.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitos fãs apreciam o foco no lado detetive do Batman, elogiando a trama de investigação e os quebra-cabeças, que trazem uma nova dimensão ao personagem e mantêm o público envolvido."
+        },
+        {
+          "tema": "Trilha sonora",
+          "mencoes_aproximadas": 18,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A trilha sonora é destacada como um ponto alto, ajudando a criar tensão e a imergir o espectador no universo do filme, com uma combinação eficaz de música e efeitos sonoros.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A trilha sonora é frequentemente destacada como um ponto alto, ajudando a criar tensão e a imergir o espectador no universo do filme, com uma combinação eficaz de música e efeitos sonoros."
+        },
+        {
+          "tema": "Duração longa e ritmo",
+          "mencoes_aproximadas": 16,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A longa duração do filme é uma crítica comum, com espectadores achando que o ritmo desacelera em certos momentos, especialmente no terceiro ato, que parece arrastado para espectadores.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A longa duração do filme é uma crítica comum, com alguns achando que o ritmo desacelera em certos momentos, especialmente no terceiro ato, que parece arrastado para parte do público."
+        },
+        {
+          "tema": "Bruce Wayne subdesenvolvido",
+          "mencoes_aproximadas": 14,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Espectadores sentem que o Bruce Wayne é pouco explorado, carecendo da persona carismática e playboy clássica, e a relação com Alfred é subaproveitada, deixando a desejar para os fãs do personagem.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Vários espectadores sentem que o Bruce Wayne é pouco explorado, carecendo da persona carismática e playboy clássica, e a relação com Alfred é subaproveitada, deixando a desejar para os fãs do personagem."
+        }
+      ],
+      "observacao_geral": "As reviews positivas destacam a ousadia da abordagem detectivesca, o visual sombrio e as atuações fortes, especialmente de Pattinson e Dano. Este grupo também aponta ressalvas quanto à duração excessiva, ao desenvolvimento limitado de Bruce Wayne e ao ritmo em certos trechos.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 84
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 40,
+      "limiar_pp": 22.83
+    },
+    "margem_lift_pp": 22.83,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 17,
+            "de_n": 40,
+            "freq_pct": 42.5,
+            "lift_pp": 7.5,
+            "acima_da_margem": false,
+            "tema": "Duração excessiva e ritmo lento",
+            "exemplo_parafraseado": "Espectadores consideram o filme arrastado e longo demais, com quase três horas que parecem não ter fim e pouca ação ou desenvolvimento envolvente.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 14,
+            "de_n": 40,
+            "freq_pct": 35.0,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": "Duração excessiva e ritmo lento",
+            "exemplo_parafraseado": "A duração de três horas é criticada, com espectadores sentindo que o filme se arrasta e poderia ser mais curto, especialmente na primeira metade, que consideram arrastada e maçante.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 8,
+            "de_n": 40,
+            "freq_pct": 20.0,
+            "lift_pp": -22.5,
+            "acima_da_margem": false,
+            "tema": "Duração longa e ritmo",
+            "exemplo_parafraseado": "A longa duração do filme é uma crítica comum, com espectadores achando que o ritmo desacelera em certos momentos, especialmente no terceiro ato, que parece arrastado para espectadores.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 29,
+            "de_n": 40,
+            "freq_pct": 72.5,
+            "lift_pp": 5.0,
+            "acima_da_margem": false,
+            "tema": "Atuação de Robert Pattinson como Batman",
+            "exemplo_parafraseado": "A escolha de Pattinson é criticada por falta de carisma e presença física, com uma interpretação vista como apática e pouco convincente para o papel.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 26,
+            "de_n": 40,
+            "freq_pct": 65.0,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": "Atuação de Robert Pattinson como Bruce Wayne",
+            "exemplo_parafraseado": "Reviews medianas consideram que o ator convence mais como Batman do que como Bruce Wayne, descrevendo o alter ego como apático, pouco carismático e sem o charme esperado do herói, o que enfraquece a dualidade do personagem.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 27,
+            "de_n": 40,
+            "freq_pct": 67.5,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": "Atuações e elenco",
+            "exemplo_parafraseado": "O elenco é amplamente elogiado, com destaque para a atuação de Robert Pattinson como um Batman e Bruce Wayne complexos, além de Paul Dano, Zoë Kravitz e Colin Farrell, que recebem aplausos por suas interpretações.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": null,
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 16,
+            "de_n": 40,
+            "freq_pct": 40.0,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": "Estética sombria e fotografia escura demais",
+            "exemplo_parafraseado": "A fotografia excessivamente escura e os efeitos de luz são criticados por dificultar a visualização e tornar a experiência cansativa.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 19,
+            "de_n": 40,
+            "freq_pct": 47.5,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": "Elogios à fotografia e atmosfera",
+            "exemplo_parafraseado": "A fotografia, a direção de arte e a construção de uma Gotham sombria e corrompida são amplamente elogiadas, com espectadores destacando a estética noir e a trilha sonora como pontos fortes.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 19,
+            "de_n": 40,
+            "freq_pct": 47.5,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": "Estética e fotografia",
+            "exemplo_parafraseado": "A fotografia e a estética sombria e noir são muito elogiadas, com menções à bela composição visual, iluminação e construção de Gotham, que contribuem para a atmosfera imersiva do filme.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 31,
+            "de_n": 40,
+            "freq_pct": 77.5,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": "Roteiro e história fracos",
+            "exemplo_parafraseado": "O enredo é descrito como confuso, previsível e sem inteligência, com pistas resolvidas facilmente e uma trama que não prende a atenção.",
+            "temas_no_mesmo_eixo": [
+              "Vilão Riddler (Charada) mal desenvolvido"
+            ]
+          },
+          "medianas": {
+            "mencoes": 32,
+            "de_n": 40,
+            "freq_pct": 80.0,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": "Roteiro e trabalho de detetive",
+            "exemplo_parafraseado": "O roteiro é criticado por ser simplista ou enrolado, e as habilidades detetivescas de Batman são consideradas decepcionantes, com espectadores achando que ele resolve os mistérios de forma óbvia ou lenta.",
+            "temas_no_mesmo_eixo": [
+              "Vilão Charada (Riddler) e sua motivação"
+            ]
+          },
+          "positivas": {
+            "mencoes": 31,
+            "de_n": 40,
+            "freq_pct": 77.5,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": "Abordagem detectivesca",
+            "exemplo_parafraseado": "Fãs apreciam o foco no lado detetive do Batman, elogiando a trama de investigação e os quebra-cabeças, que trazem uma nova dimensão ao personagem e mantêm o público envolvido.",
+            "temas_no_mesmo_eixo": [
+              "Bruce Wayne subdesenvolvido"
+            ]
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 9,
+            "de_n": 40,
+            "freq_pct": 22.5,
+            "lift_pp": 5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 6,
+            "de_n": 40,
+            "freq_pct": 15.0,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 7,
+            "de_n": 40,
+            "freq_pct": 17.5,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": "Trilha sonora",
+            "exemplo_parafraseado": "A trilha sonora é destacada como um ponto alto, ajudando a criar tensão e a imergir o espectador no universo do filme, com uma combinação eficaz de música e efeitos sonoros.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 13,
+            "de_n": 40,
+            "freq_pct": 32.5,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 18,
+            "de_n": 40,
+            "freq_pct": 45.0,
+            "lift_pp": 12.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 12,
+            "de_n": 40,
+            "freq_pct": 30.0,
+            "lift_pp": -15.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 14,
+            "de_n": 40,
+            "freq_pct": 35.0,
+            "lift_pp": 10.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 6,
+            "de_n": 40,
+            "freq_pct": 15.0,
+            "lift_pp": -20.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 10,
+            "de_n": 40,
+            "freq_pct": 25.0,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 26,
+            "de_n": 40,
+            "freq_pct": 65.0,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": "Comparações desfavoráveis com versões anteriores",
+            "exemplo_parafraseado": "Fãs apontam que o filme fica aquém das trilogias de Nolan e das interpretações anteriores, soando como uma imitação sem originalidade.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 28,
+            "de_n": 40,
+            "freq_pct": 70.0,
+            "lift_pp": 5.0,
+            "acima_da_margem": false,
+            "tema": "Comparações com outras adaptações do Batman",
+            "exemplo_parafraseado": "Espectadores comparam desfavoravelmente este filme com a trilogia de Nolan ou outras versões, mencionando que preferem o Batman de Christian Bale ou que esta versão parece derivativa.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 26,
+            "de_n": 40,
+            "freq_pct": 65.0,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": "frequencia",
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 18,
+            "de_n": 40,
+            "freq_pct": 45.0,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 16,
+            "de_n": 40,
+            "freq_pct": 40.0,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 19,
+            "de_n": 40,
+            "freq_pct": 47.5,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 9,
+            "de_n": 40,
+            "freq_pct": 22.5,
+            "lift_pp": 10.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 4,
+            "de_n": 40,
+            "freq_pct": 10.0,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 5,
+            "de_n": 40,
+            "freq_pct": 12.5,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      }
+    ],
+    "contraste": "valorativo",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "execucoes/lotes/13-2026-12-07/the-batman/classificacao/consenso_verificado.jsonl",
+      "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  },
+  "proveniencia_llm": {
+    "sintese": {
+      "provider": "featherless",
+      "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "rotulagem": {
+      "provider": "featherless",
+      "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "classificacao": {
+      "fonte": "execucoes/lotes/13-2026-12-07/the-batman/classificacao/consenso_verificado.jsonl",
+      "sha256": "1eb68ffe208a52afe79817e16b9018e32f1fb237cdb184cdff1519f41bfa228a"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "aprecia um elenco elogiado, com destaque para interpretações complexas do protagonista",
+        "tema_origem": "POS-A",
+        "bucket_origem": "positivas",
+        "tema_texto": "Atuações e elenco",
+        "rotulo_forca": "a maioria"
+      },
+      {
+        "texto": "valoriza fotografia e estética sombria com composição visual caprichada e Gotham imersiva",
+        "tema_origem": "POS-B",
+        "bucket_origem": "positivas",
+        "tema_texto": "Estética e fotografia",
+        "rotulo_forca": "a maioria"
+      },
+      {
+        "texto": "aprecia o Batman como detetive, com enigmas que sustentam o interesse",
+        "tema_origem": "POS-C",
+        "bucket_origem": "positivas",
+        "tema_texto": "Abordagem detectivesca",
+        "rotulo_forca": "cerca de metade"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "se incomoda com filmes arrastados e longos demais, com pouca ação ou desenvolvimento envolvente",
+        "tema_origem": "NEG-A",
+        "bucket_origem": "negativas",
+        "tema_texto": "Duração excessiva e ritmo lento",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "espera um Batman com carisma e presença física convincente na interpretação",
+        "tema_origem": "NEG-B",
+        "bucket_origem": "negativas",
+        "tema_texto": "Atuação de Robert Pattinson como Batman",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "procura um enredo claro e imprevisível, que prenda a atenção",
+        "tema_origem": "NEG-C",
+        "bucket_origem": "negativas",
+        "tema_texto": "Roteiro e história fracos",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "se cansa com fotografia escura demais e efeitos de luz que dificultam a visualização",
+        "tema_origem": "NEG-E",
+        "bucket_origem": "negativas",
+        "tema_texto": "Estética sombria e fotografia escura demais",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 84,
+        "peso_texto": "~84% das notas",
+        "nota_de_amostra": null
+      },
+      "talvez_evite": {
+        "peso_pct": 3,
+        "peso_texto": "~3% das notas",
+        "nota_de_amostra": null
+      }
+    },
+    "peso_meio": null,
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C",
+        "POS-E"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C",
+        "NEG-E"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [
+        "POS-E"
+      ],
+      "talvez_evite": []
+    },
+    "descartadas": [
+      {
+        "texto": "tolera longa duração mesmo com ritmo que desacelera em certos momentos",
+        "tema_origem": "POS-E",
+        "lado": "vale_a_pena",
+        "flags": [
+          "exemplo_verbatim"
+        ]
+      }
+    ],
+    "sem_condicao_publicavel": [],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": {
+      "n_reprovadas": 2,
+      "n_aplicadas": 1,
+      "n_saltadas_pelo_modelo": 0,
+      "n_descartadas": 1,
+      "n_recusadas_pelo_modelo": 0
+    },
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 4,
+    "indice_escolhido": 0,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 8,
+        "n_flags": 2,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 8,
+        "n_flags": 3,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 8,
+        "n_flags": 6,
+        "flags": [
+          "comprimento",
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 16458,
+      "completion_tokens": 1090,
+      "cache_hit_tokens": 14907,
+      "cache_miss_tokens": 1551
+    },
+    "latencia_s": 6.31,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

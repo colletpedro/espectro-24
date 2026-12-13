@@ -4,7 +4,6 @@
  "fonte_sha256": "ca553f06fd8c80d93f1417b6f287a5245ef5cda6031b397b28d5ff356f816239",
  "titulo_en": "The Usual Suspects",
  "textos": {
-  "Reviravolta previsível": "Predictable twist",
   "Reviews negativas consideram a reviravolta óbvia e fácil de antecipar, o que enfraquece o impacto do final.": "Negative reviews consider the twist obvious and easy to anticipate, which weakens the impact of the ending.",
   "O ritmo lento e a falta de engajamento são criticados, com relatos de sonolência e dificuldade em manter o interesse.": "The slow pace and lack of engagement are criticized, with reports of drowsiness and difficulty keeping interest.",
   "Personagens rasos e desinteressantes": "Shallow, uninteresting characters",
@@ -22,7 +21,6 @@
   "Elenco subaproveitado": "Underused cast",
   "Críticas medianas mencionam que atores como Benicio Del Toro e Giancarlo Esposito aparecem pouco ou têm papéis decepcionantes.": "Middling reviews mention that actors such as Benicio Del Toro and Giancarlo Esposito appear little or have disappointing roles.",
   "Este grupo considera o filme overrated, achando que a reputação e o hype não correspondem à experiência.": "This group considers the film overrated, feeling that its reputation and hype do not match the experience.",
-  "Falta de profundidade dos personagens": "Lack of character depth",
   "Reviews medianas sentem que os personagens não são bem desenvolvidos e que o filme depende demais da reviravolta.": "Middling reviews feel that the characters are not well developed and that the film depends too much on the twist.",
   "A reviravolta no final é consistentemente elogiada como um dos pontos altos do filme, sendo descrita como surpreendente e bem construída, mesmo por aqueles que já esperavam por ela.": "The twist at the end is consistently praised as one of the film's high points, described as surprising and well built, even by those who were already expecting it.",
   "As atuações, especialmente a de Kevin Spacey, são destacadas como um dos grandes trunfos do filme, com o elenco sendo considerado excelente e bem escolhido.": "The performances, especially Kevin Spacey's, are highlighted as one of the film's great assets, with the cast considered excellent and well chosen.",
@@ -41,6 +39,8 @@
   "se irrita com um roteiro confuso e explicativo demais": "get irritated by a confusing, over-explanatory script"
  },
  "_orfaos": {
-  "Clássico atemporal": "Timeless classic"
+  "Clássico atemporal": "Timeless classic",
+  "Reviravolta previsível": "Predictable twist",
+  "Falta de profundidade dos personagens": "Lack of character depth"
  }
 }

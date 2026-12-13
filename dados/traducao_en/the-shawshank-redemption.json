@@ -14,7 +14,6 @@
   "Espectadores não se conectaram com os personagens, considerando os diálogos artificiais e as relações pouco verossímeis.": "Viewers did not connect with the characters, considering the dialogue artificial and the relationships not very believable.",
   "Expectativa frustrada pela reputação": "Expectation frustrated by reputation",
   "A expectativa criada pela fama de melhor filme de todos os tempos levou a uma decepção, pois a obra não correspondeu ao que era prometido.": "The expectation created by the fame of being the best film of all time led to disappointment, as the work did not match what was promised.",
-  "Superestimado / expectativa frustrada": "Overrated / frustrated expectation",
   "Reviews medianas dizem que o filme não corresponde à fama de melhor de todos os tempos e que, após tanta expectativa, a experiência parece segura e sem grandes surpresas.": "Middling reviews say that the film does not live up to the fame of being the best of all time and that, after so much expectation, the experience feels safe and without major surprises.",
   "Este grupo reclama que a narrativa se arrasta em certos momentos e que o filme poderia ser mais curto sem perder o que tem de bom.": "This group complains that the narrative drags at certain moments and that the film could be shorter without losing what is good about it.",
   "Roteiro previsível e cheio de clichês": "Predictable script full of clichés",
@@ -40,5 +39,7 @@
   "aprecia um roteiro estruturado e cativante que envolve apesar da longa duração": "appreciate a structured, captivating script that engages despite the long running time",
   "evita tramas previsíveis, com viradas óbvias e desenvolvimento pouco surpreendente": "steer clear of predictable plots with obvious twists and unsurprising development"
  },
- "_orfaos": {}
+ "_orfaos": {
+  "Superestimado / expectativa frustrada": "Overrated / frustrated expectation"
+ }
 }

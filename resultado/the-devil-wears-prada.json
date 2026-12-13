@@ -1,0 +1,1331 @@
+{
+  "slug": "the-devil-wears-prada",
+  "data_coleta": "2026-12-06T23:56:56-03:00",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 3765892,
+  "reviews_url": "https://letterboxd.com/film/the-devil-wears-prada/reviews/",
+  "ficha": {
+    "titulo": "O Diabo Veste Prada",
+    "sinopse_oficial": "Andrea Sachs é uma jovem que conseguiu um emprego na Runaway Magazine, a mais importante revista de moda de Nova York. Ela passa a trabalhar como assistente de Miranda Priestly, principal executiva da revista. Apesar da chance que muitos sonhariam em conseguir, logo Andrea nota que trabalhar com Miranda não é tão simples assim.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Drama",
+      "Comédia"
+    ],
+    "duracao_min": 109,
+    "diretor": "David Frankel",
+    "diretor_transliterado": false,
+    "ano": 2006,
+    "data_estreia": "2006-06-29",
+    "fonte": "tmdb",
+    "tmdb_id": 350,
+    "tmdb_fetched_at": "2026-12-07T05:12:07+00:00",
+    "poster_path": "/3lAwJ0x87dCv2wRGt7cDdYG7Qnp.jpg",
+    "poster_largura": 960,
+    "poster_altura": 1440,
+    "backdrop_paths": [
+      "/gkh6Nt8DtY1XT4gQsyFq9XAVJlJ.jpg",
+      "/5Md4iMgjsH9GAA1TUbGMJ7GGl6A.jpg",
+      "/CpLAfXgSNeNRRbRzPrTuzKmIHO.jpg",
+      "/3tWw50B1xXlCnJ9A7NX4nNzZF4j.jpg",
+      "/mpRU00GeyQixJ6OglFGlWiWV820.jpg",
+      "/fR5iqQDUVlGVMST26Jkf2m1Ngbu.jpg",
+      "/9q5hFEExEVgfkXJWA5Tmk9wBesP.jpg",
+      "/s4zZkK7k6ZIFrvq6I9wgMpDtOdQ.jpg",
+      "/dbkQvzmbSnKtN4piHvdIkydFCGe.jpg",
+      "/moyx8Q5HplbQWp6qAXu9fqnk3sK.jpg"
+    ],
+    "backdrop_path": "/gkh6Nt8DtY1XT4gQsyFq9XAVJlJ.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160,
+    "poster_sem_texto_path": "/oztjolcTSUnWVI6Om63j8uipyhZ.jpg",
+    "poster_sem_texto_largura": 1000,
+    "poster_sem_texto_altura": 1426,
+    "galeria_stills": [
+      {
+        "still_path": "/gkh6Nt8DtY1XT4gQsyFq9XAVJlJ.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/CpLAfXgSNeNRRbRzPrTuzKmIHO.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/2q8sjQRG4HhS9DYG9NX7hi0TjUG.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/g6VT5vuvcqODOVcGIseqfQnkIlb.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/4FxfDJQb6sJXjdntL7rEj66VnsI.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/9JdyZjamKa8rrlx4c9lCaA5FeRC.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/aZgZDbFVxgv3BhsMkt0TpYoMoR7.jpg",
+        "still_largura": 2000,
+        "still_altura": 1125
+      },
+      {
+        "still_path": "/eLnhJwrt0mGCGWAJYy159qiA15Y.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/jVquQlmUX7ydnXpPZFXXSSxkaD8.jpg",
+        "still_largura": 1380,
+        "still_altura": 776
+      },
+      {
+        "still_path": "/mYEKHjoEoSRTbXwnbJ3sWqNiY7f.jpg",
+        "still_largura": 1364,
+        "still_altura": 768
+      },
+      {
+        "still_path": "/q66w649XHiy9N2QpIiqinNVIkw9.jpg",
+        "still_largura": 1394,
+        "still_altura": 784
+      },
+      {
+        "still_path": "/uPVnaJejTcYkApgBQIV4CY4heCD.jpg",
+        "still_largura": 1442,
+        "still_altura": 811
+      }
+    ],
+    "ano_fonte": null,
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "the-devil-wears-prada",
+      "titulo_letterboxd": "The Devil Wears Prada",
+      "ano_letterboxd": 2006,
+      "tmdb_id_letterboxd": 350,
+      "tmdb_id_escolhido": 350,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "original_title",
+      "titulo_tmdb_correspondente": "The Devil Wears Prada",
+      "ano_tmdb": 2006,
+      "ano_divergente": false
+    },
+    "paises": [
+      "US"
+    ]
+  },
+  "distribuicao": {
+    "n_notas_total": 3765892,
+    "por_nivel": {
+      "0.5": 4428,
+      "1.0": 14131,
+      "1.5": 13265,
+      "2.0": 78829,
+      "2.5": 109278,
+      "3.0": 560625,
+      "3.5": 631763,
+      "4.0": 1179736,
+      "4.5": 316201,
+      "5.0": 857636
+    },
+    "por_bucket": {
+      "negativas": 3,
+      "medianas": 18,
+      "positivas": 79
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "the-devil-wears-prada",
+    "coletado_em": "2026-12-06T23:56:56-03:00",
+    "versao_coletor": "importacao_manual",
+    "ordenacao_usada": "importacao_manual",
+    "histograma_bruto": {
+      "0.5": 4428,
+      "1.0": 14131,
+      "1.5": 13265,
+      "2.0": 78829,
+      "2.5": 109278,
+      "3.0": 560625,
+      "3.5": 631763,
+      "4.0": 1179736,
+      "4.5": 316201,
+      "5.0": 857636
+    },
+    "total_notas": 3765892,
+    "contagem_bruta_por_nivel": {
+      "0.5": 36,
+      "1.0": 36,
+      "1.5": 36,
+      "2.0": 36,
+      "2.5": 108,
+      "3.0": 108,
+      "3.5": 36,
+      "4.0": 36,
+      "4.5": 36,
+      "5.0": 36
+    },
+    "ano_lancamento": 2006,
+    "ano_fonte": "importacao_manual",
+    "identidade_letterboxd": {
+      "slug": "the-devil-wears-prada",
+      "titulo": "The Devil Wears Prada",
+      "ano": 2006,
+      "tmdb_id_letterboxd": 350,
+      "fonte": "importacao_manual"
+    },
+    "importacao_manual": {
+      "origem": "importacao_manual",
+      "importado_em": "2026-12-07T05:39:42+00:00",
+      "arquivos": {
+        "meta": {
+          "nome": "meta.json",
+          "sha256": "e83cac5cd217531947072a98865ab725ab5d65b419a43c72e7c8506f0178a2d3"
+        },
+        "reviews": {
+          "nome": "reviews.jsonl",
+          "sha256": "387d58278ecb5a4edaa70b61eaf07f0d06c7c6b6eaa6136f2b1644fde939d073"
+        }
+      },
+      "n_linhas_arquivo": 504,
+      "n_linhas_descartadas": 0,
+      "linhas_descartadas": [],
+      "n_duplicadas_no_arquivo": 0,
+      "n_ja_existentes_por_id": 0,
+      "n_ja_existentes_por_url": 0,
+      "n_novas": 504,
+      "formato": "espectro-export-v1",
+      "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+      "reviews_sem_data": 10,
+      "janela_temporal": "nao_calculada (depende de data)",
+      "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+      "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+      "texto": "integral declarado pelo exportador (truncada=false)",
+      "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+      "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+    },
+    "paises_tmdb": [
+      "US"
+    ]
+  },
+  "origem_paginas": {},
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 35,
+      "composicao_alvo": {
+        "0.5": 2,
+        "1.0": 5,
+        "1.5": 5,
+        "2.0": 28
+      },
+      "composicao_atingida": {
+        "0.5": 8,
+        "1.0": 12,
+        "1.5": 7,
+        "2.0": 8
+      },
+      "cascata_por_degrau": {
+        "150": 35
+      },
+      "deficit_redistribuido": 15,
+      "distribuicao_pagina_origem": {
+        "n": 35,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 34,
+        "min": "2022-10-02",
+        "max": "2026-12-06",
+        "p5": "2026-05-30",
+        "p50": "2026-11-23",
+        "p95": "2026-12-05"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 8,
+          "n_alvo": 2,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 27,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 27,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 12,
+          "n_alvo": 5,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 24,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 24,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 7,
+          "n_alvo": 5,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 27,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 27,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 8,
+          "n_alvo": 28,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 27,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 27,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Personagens desagradáveis e sem carisma",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 35,
+          "exemplo_parafraseado": "As reviews negativas descrevem personagens odiosos, cruéis e unidimensionais, tornando difícil torcer por qualquer um deles.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Roteiro fraco e previsível",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 35,
+          "exemplo_parafraseado": "O texto é criticado por ser raso, cheio de clichês e com desenvolvimento incoerente, especialmente no arco da protagonista.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Mensagens e valores questionáveis",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 35,
+          "exemplo_parafraseado": "Este grupo aponta que o filme glamouriza comportamentos tóxicos, como traição e exploração, e trata a transformação da protagonista de forma acrítica.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Romance mal desenvolvido",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 35,
+          "exemplo_parafraseado": "O relacionamento amoroso é visto como forçado e sem química, com decisões finais que soam ilógicas ou frustrantes.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Ritmo entediante e falta de propósito",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 35,
+          "exemplo_parafraseado": "As reviews negativas consideram o filme arrastado, sem momentos estimulantes e com uma sensação de vazio ao final.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Tratamento da moda e da aparência",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 35,
+          "exemplo_parafraseado": "A abordagem da moda é criticada por ser superficial e por reforçar padrões de beleza de forma problemática, como a ideia de que a protagonista precisava mudar para ser levada a sério.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews negativas destacam personagens desagradáveis, roteiro fraco e mensagens questionáveis, resultando em uma experiência entediante e frustrante para este grupo.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "quantidade_fallback": "aceito",
+      "share_real": 3
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "2.5": 7,
+        "3.0": 33
+      },
+      "composicao_atingida": {
+        "2.5": 19,
+        "3.0": 21
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 12,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 39,
+        "min": "2021-07-06",
+        "max": "2026-12-06",
+        "p5": "2026-11-13",
+        "p50": "2026-12-03",
+        "p95": "2026-12-06"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 19,
+          "n_alvo": 7,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 5,
+          "n_descartadas_curtas": 74,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 5,
+            "abaixo_min_chars": 74,
+            "excedente_cota": 10,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 21,
+          "n_alvo": 33,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 3,
+          "n_descartadas_curtas": 84,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 3,
+            "abaixo_min_chars": 84,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Ritmo e estrutura narrativa",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews medianas consideram o filme arrastado ou com sequências que não levam a lugar nenhum, enquanto outras o veem como um passatempo leve e previsível.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews medianas consideram o filme arrastado ou com sequências que não levam a lugar nenhum, enquanto outras o veem como um passatempo leve e previsível."
+        },
+        {
+          "tema": "Atuações e elenco",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Este grupo elogia o trabalho de Meryl Streep e Anne Hathaway, mas critica personagens pouco carismáticos e coadjuvantes irritantes.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Roteiro e desenvolvimento de personagem",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As reviews apontam que a motivação da protagonista e as mudanças de comportamento soam forçadas ou pouco críveis.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Moda e figurino",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O visual e os figurinos são destacados como um ponto alto, embora espectadores critiquem a abordagem superficial do universo da moda.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "O visual e os figurinos são destacados como um ponto alto, embora alguns critiquem a abordagem superficial do universo da moda."
+        },
+        {
+          "tema": "Mensagem e crítica social",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews questionam a falta de profundidade na crítica ao ambiente de trabalho tóxico e à pressão sobre as mulheres.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Parte das reviews questiona a falta de profundidade na crítica ao ambiente de trabalho tóxico e à pressão sobre as mulheres."
+        },
+        {
+          "tema": "Expectativa versus realidade",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Pessoas comentam que o hype em torno do filme não se confirmou, gerando decepção.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias pessoas comentam que o hype em torno do filme não se confirmou, gerando decepção."
+        }
+      ],
+      "observacao_geral": "As reviews medianas destacam aspectos técnicos como figurino e atuações, mas criticam o desenvolvimento do roteiro e a falta de originalidade. Este grupo específico demonstra expectativas frustradas em relação ao hype e à profundidade da história.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 18
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 19,
+      "composicao_alvo": {
+        "3.5": 8,
+        "4.0": 16,
+        "4.5": 4,
+        "5.0": 12
+      },
+      "composicao_atingida": {
+        "3.5": 5,
+        "4.0": 4,
+        "4.5": 7,
+        "5.0": 3
+      },
+      "cascata_por_degrau": {
+        "150": 19
+      },
+      "deficit_redistribuido": 3,
+      "distribuicao_pagina_origem": {
+        "n": 19,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 19,
+        "min": "2026-04-29",
+        "max": "2026-12-06",
+        "p5": "2026-10-21",
+        "p50": "2026-12-06",
+        "p95": "2026-12-06"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 5,
+          "n_alvo": 8,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 31,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 31,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 4,
+          "n_alvo": 16,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 31,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 31,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 7,
+          "n_alvo": 4,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 28,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 28,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 3,
+          "n_alvo": 12,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 33,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 33,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Personagem de Miranda Priestly",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 19,
+          "exemplo_parafraseado": "Reviews elogiam a construção de Miranda como uma figura de autoridade fascinante e icônica, com uma performance de Meryl Streep que impõe respeito sem precisar levantar a voz, sendo ao mesmo tempo temida e compreensível.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias reviews elogiam a construção de Miranda como uma figura de autoridade fascinante e icônica, com uma performance de Meryl Streep que impõe respeito sem precisar levantar a voz, sendo ao mesmo tempo temida e compreensível."
+        },
+        {
+          "tema": "Atuações do elenco",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 19,
+          "exemplo_parafraseado": "O grupo destaca o carisma de Anne Hathaway e a força de Meryl Streep, além de mencionar a atuação de Emily Blunt como parte do conjunto que torna o filme memorável.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Figurino e universo da moda",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 19,
+          "exemplo_parafraseado": "As reviews positivas exaltam os figurinos impecáveis e a forma como o filme retrata o mundo da moda, com a estética funcionando como linguagem que comunica hierarquia e transformação pessoal.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Crítica ao universo corporativo e ambição",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 19,
+          "exemplo_parafraseado": "Este grupo reflete sobre a precarização do trabalho, a exploração no ambiente corporativo e o custo pessoal da ambição, vendo no filme uma crítica social sobre até onde vale a pena se moldar para pertencer.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Personagens e relacionamentos secundários",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 19,
+          "exemplo_parafraseado": "Reviews comentam os amigos e o namorado da protagonista, considerando-os irritantes ou injustos, e lamentam certas escolhas afetivas feitas ao longo da história.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews comentam os amigos e o namorado da protagonista, considerando-os irritantes ou injustos, e lamentam certas escolhas afetivas feitas ao longo da história."
+        },
+        {
+          "tema": "Ritmo e entretenimento",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 19,
+          "exemplo_parafraseado": "Há elogios à fluidez da narrativa e ao ritmo bem conduzido, com menções a diálogos afiados e à capacidade do filme de prender a atenção mesmo para quem não se interessa por moda.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews positivas destacam principalmente a força do elenco, com ênfase em Miranda Priestly, além dos figurinos e da ambientação no mundo da moda. Este grupo também valoriza a crítica ao ambiente de trabalho e à ambição, tratando o filme como uma comédia competente e memorável.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 79
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 19,
+      "limiar_pp": 33.13
+    },
+    "margem_lift_pp": 33.13,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 4,
+            "de_n": 35,
+            "freq_pct": 11.4,
+            "lift_pp": -4.4,
+            "acima_da_margem": false,
+            "tema": "Ritmo entediante e falta de propósito",
+            "exemplo_parafraseado": "As reviews negativas consideram o filme arrastado, sem momentos estimulantes e com uma sensação de vazio ao final.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 3,
+            "de_n": 40,
+            "freq_pct": 7.5,
+            "lift_pp": -8.3,
+            "acima_da_margem": false,
+            "tema": "Ritmo e estrutura narrativa",
+            "exemplo_parafraseado": "Reviews medianas consideram o filme arrastado ou com sequências que não levam a lugar nenhum, enquanto outras o veem como um passatempo leve e previsível.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 3,
+            "de_n": 19,
+            "freq_pct": 15.8,
+            "lift_pp": 4.4,
+            "acima_da_margem": false,
+            "tema": "Ritmo e entretenimento",
+            "exemplo_parafraseado": "Há elogios à fluidez da narrativa e ao ritmo bem conduzido, com menções a diálogos afiados e à capacidade do filme de prender a atenção mesmo para quem não se interessa por moda.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 9,
+            "de_n": 35,
+            "freq_pct": 25.7,
+            "lift_pp": -19.3,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 18,
+            "de_n": 40,
+            "freq_pct": 45.0,
+            "lift_pp": 2.9,
+            "acima_da_margem": false,
+            "tema": "Atuações e elenco",
+            "exemplo_parafraseado": "Este grupo elogia o trabalho de Meryl Streep e Anne Hathaway, mas critica personagens pouco carismáticos e coadjuvantes irritantes.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 8,
+            "de_n": 19,
+            "freq_pct": 42.1,
+            "lift_pp": -2.9,
+            "acima_da_margem": false,
+            "tema": "Personagem de Miranda Priestly",
+            "exemplo_parafraseado": "Reviews elogiam a construção de Miranda como uma figura de autoridade fascinante e icônica, com uma performance de Meryl Streep que impõe respeito sem precisar levantar a voz, sendo ao mesmo tempo temida e compreensível.",
+            "temas_no_mesmo_eixo": [
+              "Atuações do elenco"
+            ]
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": "frequencia",
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 3,
+            "de_n": 35,
+            "freq_pct": 8.6,
+            "lift_pp": -23.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 4,
+            "de_n": 40,
+            "freq_pct": 10.0,
+            "lift_pp": -21.6,
+            "acima_da_margem": false,
+            "tema": "Moda e figurino",
+            "exemplo_parafraseado": "O visual e os figurinos são destacados como um ponto alto, embora espectadores critiquem a abordagem superficial do universo da moda.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 6,
+            "de_n": 19,
+            "freq_pct": 31.6,
+            "lift_pp": 21.6,
+            "acima_da_margem": false,
+            "tema": "Figurino e universo da moda",
+            "exemplo_parafraseado": "As reviews positivas exaltam os figurinos impecáveis e a forma como o filme retrata o mundo da moda, com a estética funcionando como linguagem que comunica hierarquia e transformação pessoal.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 29,
+            "de_n": 35,
+            "freq_pct": 82.9,
+            "lift_pp": -1.4,
+            "acima_da_margem": false,
+            "tema": "Personagens desagradáveis e sem carisma",
+            "exemplo_parafraseado": "As reviews negativas descrevem personagens odiosos, cruéis e unidimensionais, tornando difícil torcer por qualquer um deles.",
+            "temas_no_mesmo_eixo": [
+              "Roteiro fraco e previsível",
+              "Romance mal desenvolvido"
+            ]
+          },
+          "medianas": {
+            "mencoes": 32,
+            "de_n": 40,
+            "freq_pct": 80.0,
+            "lift_pp": -4.2,
+            "acima_da_margem": false,
+            "tema": "Roteiro e desenvolvimento de personagem",
+            "exemplo_parafraseado": "As reviews apontam que a motivação da protagonista e as mudanças de comportamento soam forçadas ou pouco críveis.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 16,
+            "de_n": 19,
+            "freq_pct": 84.2,
+            "lift_pp": 1.4,
+            "acima_da_margem": false,
+            "tema": "Personagens e relacionamentos secundários",
+            "exemplo_parafraseado": "Reviews comentam os amigos e o namorado da protagonista, considerando-os irritantes ou injustos, e lamentam certas escolhas afetivas feitas ao longo da história.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 2,
+            "de_n": 35,
+            "freq_pct": 5.7,
+            "lift_pp": -4.8,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 3,
+            "de_n": 40,
+            "freq_pct": 7.5,
+            "lift_pp": -3.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 2,
+            "de_n": 19,
+            "freq_pct": 10.5,
+            "lift_pp": 3.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 5,
+            "de_n": 35,
+            "freq_pct": 14.3,
+            "lift_pp": -1.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 4,
+            "de_n": 40,
+            "freq_pct": 10.0,
+            "lift_pp": -5.8,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 3,
+            "de_n": 19,
+            "freq_pct": 15.8,
+            "lift_pp": 1.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 5,
+            "de_n": 35,
+            "freq_pct": 14.3,
+            "lift_pp": -38.3,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 13,
+            "de_n": 40,
+            "freq_pct": 32.5,
+            "lift_pp": -20.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 10,
+            "de_n": 19,
+            "freq_pct": 52.6,
+            "lift_pp": 20.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 11,
+            "de_n": 35,
+            "freq_pct": 31.4,
+            "lift_pp": -15.9,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 14,
+            "de_n": 40,
+            "freq_pct": 35.0,
+            "lift_pp": -12.4,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 9,
+            "de_n": 19,
+            "freq_pct": 47.4,
+            "lift_pp": 12.4,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 15,
+            "de_n": 35,
+            "freq_pct": 42.9,
+            "lift_pp": 0.4,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 17,
+            "de_n": 40,
+            "freq_pct": 42.5,
+            "lift_pp": -0.4,
+            "acima_da_margem": false,
+            "tema": "Expectativa versus realidade",
+            "exemplo_parafraseado": "Pessoas comentam que o hype em torno do filme não se confirmou, gerando decepção.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 5,
+            "de_n": 19,
+            "freq_pct": 26.3,
+            "lift_pp": -16.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 19,
+            "de_n": 35,
+            "freq_pct": 54.3,
+            "lift_pp": 11.8,
+            "acima_da_margem": false,
+            "tema": "Mensagens e valores questionáveis",
+            "exemplo_parafraseado": "Este grupo aponta que o filme glamouriza comportamentos tóxicos, como traição e exploração, e trata a transformação da protagonista de forma acrítica.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 17,
+            "de_n": 40,
+            "freq_pct": 42.5,
+            "lift_pp": -11.8,
+            "acima_da_margem": false,
+            "tema": "Mensagem e crítica social",
+            "exemplo_parafraseado": "Reviews questionam a falta de profundidade na crítica ao ambiente de trabalho tóxico e à pressão sobre as mulheres.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 5,
+            "de_n": 19,
+            "freq_pct": 26.3,
+            "lift_pp": -28.0,
+            "acima_da_margem": false,
+            "tema": "Crítica ao universo corporativo e ambição",
+            "exemplo_parafraseado": "Este grupo reflete sobre a precarização do trabalho, a exploração no ambiente corporativo e o custo pessoal da ambição, vendo no filme uma crítica social sobre até onde vale a pena se moldar para pertencer.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": null,
+          "positivas": null
+        }
+      }
+    ],
+    "contraste": "valorativo",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "execucoes/lotes/13-2026-12-07/the-devil-wears-prada/classificacao/consenso_verificado.jsonl",
+      "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  },
+  "proveniencia_llm": {
+    "sintese": {
+      "provider": "featherless",
+      "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "rotulagem": {
+      "provider": "featherless",
+      "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "classificacao": {
+      "fonte": "execucoes/lotes/13-2026-12-07/the-devil-wears-prada/classificacao/consenso_verificado.jsonl",
+      "sha256": "f76bfda71110d55015a303b8b1f0b884dd7cca29a2de6920f894b5412bb0fc78"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "se fascina por figuras de autoridade que impõem respeito sem levantar a voz",
+        "tema_origem": "POS-A",
+        "bucket_origem": "positivas",
+        "tema_texto": "Personagem de Miranda Priestly",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "valoriza carisma e força em atuações que tornam o filme memorável",
+        "tema_origem": "POS-B",
+        "bucket_origem": "positivas",
+        "tema_texto": "Atuações do elenco",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "aprecia figurinos impecáveis usados como linguagem de hierarquia e transformação",
+        "tema_origem": "POS-C",
+        "bucket_origem": "positivas",
+        "tema_texto": "Figurino e universo da moda",
+        "rotulo_forca": "muitos"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "se incomoda com personagens cruéis e unidimensionais, difíceis de torcer por",
+        "tema_origem": "NEG-A",
+        "bucket_origem": "negativas",
+        "tema_texto": "Personagens desagradáveis e sem carisma",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "evita roteiros rasos, cheios de clichês e com arco incoerente da protagonista",
+        "tema_origem": "NEG-B",
+        "bucket_origem": "negativas",
+        "tema_texto": "Roteiro fraco e previsível",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "se incomoda com glamourização acrítica de traição e exploração",
+        "tema_origem": "NEG-C",
+        "bucket_origem": "negativas",
+        "tema_texto": "Mensagens e valores questionáveis",
+        "rotulo_forca": "muitos"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 79,
+        "peso_texto": "~79% das notas",
+        "nota_de_amostra": "amostra pequena"
+      },
+      "talvez_evite": {
+        "peso_pct": 3,
+        "peso_texto": "~3% das notas",
+        "nota_de_amostra": "amostra pequena"
+      }
+    },
+    "peso_meio": null,
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C",
+        "NEG-F"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [],
+      "talvez_evite": []
+    },
+    "descartadas": [],
+    "sem_condicao_publicavel": [],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": null,
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 3,
+    "indice_escolhido": 2,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 7,
+        "n_flags": 2,
+        "flags": [
+          "comprimento",
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 7,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 7
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 7,
+        "n_flags": 2,
+        "flags": [
+          "exemplo_verbatim",
+          "nota_ou_score"
+        ],
+        "n_temas_cobertos": 7,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 7
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 7,
+        "n_flags": 0,
+        "flags": [],
+        "n_temas_cobertos": 7,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 7
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 12324,
+      "completion_tokens": 948,
+      "cache_hit_tokens": 11607,
+      "cache_miss_tokens": 717
+    },
+    "latencia_s": 4.46,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

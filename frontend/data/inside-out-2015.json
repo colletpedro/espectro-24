@@ -1,0 +1,1330 @@
+{
+  "slug": "inside-out-2015",
+  "data_coleta": "2026-12-06T18:20:00-03:00",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 3578997,
+  "reviews_url": "https://letterboxd.com/film/inside-out-2015/reviews/",
+  "ficha": {
+    "titulo": "Divertida Mente",
+    "sinopse_oficial": "Quando Riley, de 11 anos, se muda para uma nova cidade, suas Emoções - Alegria, Medo, Raiva, Nojinho e Tristeza trabalham juntas para ajudá-la na transição. Porém, uma série de eventos faz com que Alegria e Tristeza se envolvam em uma perigosa aventura que virará o mundo de Riley de cabeça para baixo.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Animação",
+      "Família",
+      "Aventura",
+      "Drama",
+      "Comédia"
+    ],
+    "duracao_min": 95,
+    "diretor": "Pete Docter",
+    "diretor_transliterado": false,
+    "ano": 2015,
+    "data_estreia": "2015-06-17",
+    "fonte": "tmdb",
+    "tmdb_id": 150540,
+    "tmdb_fetched_at": "2026-12-07T05:05:35+00:00",
+    "poster_path": "/62SAZfLfzhxJWUFJvfIPMw6QUpE.jpg",
+    "poster_largura": 1000,
+    "poster_altura": 1500,
+    "backdrop_paths": [
+      "/jJKZaTBNenlFclQyjrnvzkRmvWE.jpg",
+      "/j29ekbcLpBvxnGk6LjdTc2EI5SA.jpg",
+      "/o3i6AfTcWAuNvzAUV3q5lOmi6Gx.jpg",
+      "/okJXzeIpbdx7q8rQjJwBNr8VTEk.jpg",
+      "/2IwDbObOTG0Qc2YIK6lXa1wQ4xe.jpg",
+      "/9cGSFGZVVLsrnbs0AFPDh6X2ynl.jpg",
+      "/58R3IxvO1vvKmXO24L8UyPP15QE.jpg",
+      "/atu4WuqSwKgGIu0vyEW45NyMqAT.jpg",
+      "/8Wi6j7zNs1Z1j2JPCt5iFBP0IvN.jpg",
+      "/msaXOnTOSYN1LXWb4OoJe3jsu1G.jpg"
+    ],
+    "backdrop_path": "/jJKZaTBNenlFclQyjrnvzkRmvWE.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160,
+    "poster_sem_texto_path": "/grrNCoPLtBP0C4W2y1vsqYNT3JD.jpg",
+    "poster_sem_texto_largura": 2000,
+    "poster_sem_texto_altura": 3000,
+    "galeria_stills": [
+      {
+        "still_path": "/6iLEo356vsVdvnoiJetG5kMdXbc.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/j29ekbcLpBvxnGk6LjdTc2EI5SA.jpg",
+        "still_largura": 3000,
+        "still_altura": 1688
+      },
+      {
+        "still_path": "/2IwDbObOTG0Qc2YIK6lXa1wQ4xe.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/58R3IxvO1vvKmXO24L8UyPP15QE.jpg",
+        "still_largura": 3000,
+        "still_altura": 1687
+      },
+      {
+        "still_path": "/jmbBkSHeTxPhTrc7JgreieZ96PM.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/mPWqtFxc1r1aiArhTHAWrk9MmwB.jpg",
+        "still_largura": 3000,
+        "still_altura": 1687
+      },
+      {
+        "still_path": "/w5FgTeg1BKWyhPJ5C9B1UnmPYa0.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/XPnTztWvibw2INblSDXmuaxI6O.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/5YijHP2bm5NWkipgq7sR6g5RiJw.jpg",
+        "still_largura": 1280,
+        "still_altura": 720
+      },
+      {
+        "still_path": "/khIrGVLV7TSXwSp3ei2GpriqIRF.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/osOCiM8n5udqHKdL8erxpqbvjC.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/uYdMG6IqUfkwSraJXlArDFHfRbc.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      }
+    ],
+    "ano_fonte": null,
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "inside-out-2015",
+      "titulo_letterboxd": "Inside Out",
+      "ano_letterboxd": 2015,
+      "tmdb_id_letterboxd": 150540,
+      "tmdb_id_escolhido": 150540,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "original_title",
+      "titulo_tmdb_correspondente": "Inside Out",
+      "ano_tmdb": 2015,
+      "ano_divergente": false
+    },
+    "paises": [
+      "US"
+    ],
+    "logo": null,
+    "titulo_difere_do_logo": false
+  },
+  "distribuicao": {
+    "n_notas_total": 3578997,
+    "por_nivel": {
+      "0.5": 7724,
+      "1.0": 24493,
+      "1.5": 17265,
+      "2.0": 114543,
+      "2.5": 115282,
+      "3.0": 604759,
+      "3.5": 518207,
+      "4.0": 1140930,
+      "4.5": 319627,
+      "5.0": 716167
+    },
+    "por_bucket": {
+      "negativas": 5,
+      "medianas": 20,
+      "positivas": 75
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "inside-out-2015",
+    "coletado_em": "2026-12-06T18:20:00-03:00",
+    "versao_coletor": "importacao_manual",
+    "ordenacao_usada": "importacao_manual",
+    "histograma_bruto": {
+      "0.5": 7724,
+      "1.0": 24493,
+      "1.5": 17265,
+      "2.0": 114543,
+      "2.5": 115282,
+      "3.0": 604759,
+      "3.5": 518207,
+      "4.0": 1140930,
+      "4.5": 319627,
+      "5.0": 716167
+    },
+    "total_notas": 3578997,
+    "contagem_bruta_por_nivel": {
+      "0.5": 36,
+      "1.0": 36,
+      "1.5": 36,
+      "2.0": 36,
+      "2.5": 108,
+      "3.0": 108,
+      "3.5": 36,
+      "4.0": 36,
+      "4.5": 36,
+      "5.0": 36
+    },
+    "ano_lancamento": 2015,
+    "ano_fonte": "importacao_manual",
+    "identidade_letterboxd": {
+      "slug": "inside-out-2015",
+      "titulo": "Inside Out",
+      "ano": 2015,
+      "tmdb_id_letterboxd": 150540,
+      "fonte": "importacao_manual"
+    },
+    "importacao_manual": {
+      "origem": "importacao_manual",
+      "importado_em": "2026-12-07T05:39:41+00:00",
+      "arquivos": {
+        "meta": {
+          "nome": "meta.json",
+          "sha256": "4346cc7160ffcaf0bcc11223daa89d84454915772344b897641a33ce3e2b9e1f"
+        },
+        "reviews": {
+          "nome": "reviews.jsonl",
+          "sha256": "225c9bee2c19fdffb9f4b668637cdf0e1f2e17f7d422d7e453b0bbb3b11a6f7d"
+        }
+      },
+      "n_linhas_arquivo": 504,
+      "n_linhas_descartadas": 0,
+      "linhas_descartadas": [],
+      "n_duplicadas_no_arquivo": 0,
+      "n_ja_existentes_por_id": 0,
+      "n_ja_existentes_por_url": 0,
+      "n_novas": 504,
+      "formato": "espectro-export-v1",
+      "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+      "reviews_sem_data": 38,
+      "janela_temporal": "nao_calculada (depende de data)",
+      "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+      "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+      "texto": "integral declarado pelo exportador (truncada=false)",
+      "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+      "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+    },
+    "paises_tmdb": [
+      "US"
+    ]
+  },
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 20,
+      "composicao_alvo": {
+        "0.5": 2,
+        "1.0": 6,
+        "1.5": 4,
+        "2.0": 28
+      },
+      "composicao_atingida": {
+        "0.5": 8,
+        "1.0": 2,
+        "1.5": 5,
+        "2.0": 5
+      },
+      "cascata_por_degrau": {
+        "150": 20
+      },
+      "deficit_redistribuido": 7,
+      "distribuicao_pagina_origem": {
+        "n": 20,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 18,
+        "min": "2026-09-26",
+        "max": "2026-11-25",
+        "p5": "2026-10-10",
+        "p50": "2026-11-07",
+        "p95": "2026-11-24"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 8,
+          "n_alvo": 2,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 27,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 27,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 2,
+          "n_alvo": 6,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 33,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 33,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 5,
+          "n_alvo": 4,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 31,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 31,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 5,
+          "n_alvo": 28,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 30,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 30,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "personagens de emoções irritantes",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 20,
+          "exemplo_parafraseado": "As reviews negativas descrevem as emoções retratadas como insuportáveis, com destaque para a tristeza e a alegria, que são vistas como personagens que só reclamam ou que irritam profundamente.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "simplificação excessiva e visão infantilizada das emoções",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 20,
+          "exemplo_parafraseado": "Este grupo critica a abordagem rasa e estereotipada das emoções, reduzidas a arquétipos visuais e comportamentais, como se o público infantil fosse o único alvo e não houvesse profundidade para adultos.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "roteiro arrastado e repetitivo",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 20,
+          "exemplo_parafraseado": "As reviews apontam que a narrativa se torna cansativa e repetitiva, com situações que não evoluem e momentos que parecem se estender sem necessidade.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "desconforto e experiência negativa ao assistir",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 20,
+          "exemplo_parafraseado": "Espectadores relatam sensações físicas de desconforto, como vontade de sair da sala, tédio extremo ou até reações viscerais negativas durante a exibição.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "crítica à falta de originalidade e ao estilo industrial americano",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 20,
+          "exemplo_parafraseado": "Reviews consideram o filme genérico e preso a fórmulas de estúdios americanos, com piadas previsíveis e um humanismo artificial que não convence.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews consideram o filme genérico e preso a fórmulas de estúdios americanos, com piadas previsíveis e um humanismo artificial que não convence."
+        },
+        {
+          "tema": "mensagem sobre tristeza percebida como forçada ou mal desenvolvida",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 20,
+          "exemplo_parafraseado": "A tentativa de transmitir que sentir tristeza é válido soa, para este grupo, como uma lição óbvia e mal construída, que não justifica o tempo de projeção.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews negativas concentram-se em críticas à caracterização irritante das emoções, à simplificação excessiva do tema e ao ritmo arrastado, resultando em experiências desconfortáveis para parte do público adulto. Este grupo também questiona a originalidade e a eficácia da mensagem sobre a tristeza.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "quantidade_fallback": "aceito",
+      "share_real": 5
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 18,
+      "composicao_alvo": {
+        "2.5": 6,
+        "3.0": 34
+      },
+      "composicao_atingida": {
+        "2.5": 12,
+        "3.0": 6
+      },
+      "cascata_por_degrau": {
+        "150": 18
+      },
+      "deficit_redistribuido": 6,
+      "distribuicao_pagina_origem": {
+        "n": 18,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 16,
+        "min": "2016-01-22",
+        "max": "2026-12-06",
+        "p5": "2016-06-06",
+        "p50": "2026-11-27",
+        "p95": "2026-12-05"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 12,
+          "n_alvo": 6,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 94,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 94,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 6,
+          "n_alvo": 34,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 102,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 102,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Conexão emocional limitada",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 18,
+          "exemplo_parafraseado": "Pessoas relatam que, apesar de reconhecerem a proposta do filme, não se sentiram tocadas e não se envolveram emocionalmente com a história.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas pessoas relatam que, apesar de reconhecerem a proposta do filme, não se sentiram tocadas e não se envolveram emocionalmente com a história."
+        },
+        {
+          "tema": "Ritmo e estrutura",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 18,
+          "exemplo_parafraseado": "Há comentários sobre partes que soam repetitivas ou arrastadas, sugerindo que o ritmo poderia ser mais bem ajustado em certos momentos.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Personagens e desenvolvimento",
+          "mencoes_aproximadas": 3,
+          "n_reviews_analisadas": 18,
+          "exemplo_parafraseado": "Críticas mencionam que os personagens adultos são pouco explorados ou que a caracterização de certas emoções poderia ser mais interessante.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas críticas mencionam que os personagens adultos são pouco explorados ou que a caracterização de certas emoções poderia ser mais interessante."
+        },
+        {
+          "tema": "Público-alvo e tom infantil",
+          "mencoes_aproximadas": 3,
+          "n_reviews_analisadas": 18,
+          "exemplo_parafraseado": "Certas opiniões indicam que o filme parece direcionado demais ao público infantil, o que pode limitar o envolvimento de espectadores adultos.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Expectativa versus realidade",
+          "mencoes_aproximadas": 3,
+          "n_reviews_analisadas": 18,
+          "exemplo_parafraseado": "Pessoas expressam que esperavam mais do filme, seja em termos de profundidade ou de impacto emocional, e acabaram frustradas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas pessoas expressam que esperavam mais do filme, seja em termos de profundidade ou de impacto emocional, e acabaram frustradas."
+        },
+        {
+          "tema": "Comparação com a sequência",
+          "mencoes_aproximadas": 2,
+          "n_reviews_analisadas": 18,
+          "exemplo_parafraseado": "Há menções de que o primeiro filme é considerado inferior à continuação por espectadores, enquanto outros preferem o original.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Há menções de que o primeiro filme é considerado inferior à continuação por alguns, enquanto outros preferem o original."
+        }
+      ],
+      "observacao_geral": "As reviews medianas apontam para uma recepção morna: este grupo destaca a falta de conexão emocional, problemas de ritmo e um direcionamento excessivo ao público infantil, embora reconheça a originalidade do conceito.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 20
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 20,
+      "composicao_alvo": {
+        "3.5": 8,
+        "4.0": 17,
+        "4.5": 5,
+        "5.0": 10
+      },
+      "composicao_atingida": {
+        "3.5": 5,
+        "4.0": 7,
+        "4.5": 5,
+        "5.0": 3
+      },
+      "cascata_por_degrau": {
+        "150": 20
+      },
+      "deficit_redistribuido": 0,
+      "distribuicao_pagina_origem": {
+        "n": 20,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 18,
+        "min": "2015-06-27",
+        "max": "2026-12-06",
+        "p5": "2016-01-07",
+        "p50": "2026-12-05",
+        "p95": "2026-12-06"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 5,
+          "n_alvo": 8,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 31,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 31,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 7,
+          "n_alvo": 17,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 28,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 28,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 5,
+          "n_alvo": 5,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 31,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 31,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 3,
+          "n_alvo": 10,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 32,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 32,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Representação criativa das emoções e da mente",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 20,
+          "exemplo_parafraseado": "O filme personifica emoções como personagens dentro da cabeça e torna conceitos psicológicos complexos acessíveis e imaginativos.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "A importância da tristeza e o amadurecimento emocional",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 20,
+          "exemplo_parafraseado": "Reviews destacam que a tristeza não é a inimiga, mas algo essencial para que os outros percebam quando precisamos de consolo e para compreender o crescimento.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias reviews destacam que a tristeza não é a inimiga, mas algo essencial para que os outros percebam quando precisamos de consolo e para compreender o crescimento."
+        },
+        {
+          "tema": "Público de todas as idades e apelo universal",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 20,
+          "exemplo_parafraseado": "O filme é descrito como mais do que infantil, ressoando com adultos e crianças ao abordar a experiência humana de forma acessível.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Impacto emocional e cenas marcantes",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 20,
+          "exemplo_parafraseado": "Há relatos de que o longa provoca choro e comoção, com momentos específicos que funcionam como gatilhos emocionais para quem assiste.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Animação visualmente bela e detalhada",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 20,
+          "exemplo_parafraseado": "A atenção aos detalhes e o colorido são elogiados, tornando a experiência visual mágica e agradável.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Narrativa inteligente e comédia cativante",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 20,
+          "exemplo_parafraseado": "A combinação de humor e inteligência na escrita é apontada como um dos pontos fortes, com a dinâmica entre as emoções sendo considerada genial.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews positivas destacam a criatividade na representação das emoções, a mensagem sobre a importância da tristeza e o impacto emocional do filme, com elogios à animação e à narrativa. Este grupo enfatiza como a obra ressoa em diferentes idades e provoca reflexões sobre amadurecimento e sentimentos.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 75
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 18,
+      "limiar_pp": 34.04
+    },
+    "margem_lift_pp": 34.04,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 0,
+            "de_n": 20,
+            "freq_pct": 0.0,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": "roteiro arrastado e repetitivo",
+            "exemplo_parafraseado": "As reviews apontam que a narrativa se torna cansativa e repetitiva, com situações que não evoluem e momentos que parecem se estender sem necessidade.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 1,
+            "de_n": 18,
+            "freq_pct": 5.6,
+            "lift_pp": -4.4,
+            "acima_da_margem": false,
+            "tema": "Ritmo e estrutura",
+            "exemplo_parafraseado": "Há comentários sobre partes que soam repetitivas ou arrastadas, sugerindo que o ritmo poderia ser mais bem ajustado em certos momentos.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 2,
+            "de_n": 20,
+            "freq_pct": 10.0,
+            "lift_pp": 4.4,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 1,
+            "de_n": 20,
+            "freq_pct": 5.0,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 1,
+            "de_n": 18,
+            "freq_pct": 5.6,
+            "lift_pp": -9.4,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 3,
+            "de_n": 20,
+            "freq_pct": 15.0,
+            "lift_pp": 9.4,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 1,
+            "de_n": 20,
+            "freq_pct": 5.0,
+            "lift_pp": -17.2,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 4,
+            "de_n": 18,
+            "freq_pct": 22.2,
+            "lift_pp": 12.2,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 2,
+            "de_n": 20,
+            "freq_pct": 10.0,
+            "lift_pp": -12.2,
+            "acima_da_margem": false,
+            "tema": "Animação visualmente bela e detalhada",
+            "exemplo_parafraseado": "A atenção aos detalhes e o colorido são elogiados, tornando a experiência visual mágica e agradável.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 15,
+            "de_n": 20,
+            "freq_pct": 75.0,
+            "lift_pp": 8.3,
+            "acima_da_margem": false,
+            "tema": "personagens de emoções irritantes",
+            "exemplo_parafraseado": "As reviews negativas descrevem as emoções retratadas como insuportáveis, com destaque para a tristeza e a alegria, que são vistas como personagens que só reclamam ou que irritam profundamente.",
+            "temas_no_mesmo_eixo": [
+              "simplificação excessiva e visão infantilizada das emoções",
+              "mensagem sobre tristeza percebida como forçada ou mal desenvolvida"
+            ]
+          },
+          "medianas": {
+            "mencoes": 12,
+            "de_n": 18,
+            "freq_pct": 66.7,
+            "lift_pp": -8.3,
+            "acima_da_margem": false,
+            "tema": "Personagens e desenvolvimento",
+            "exemplo_parafraseado": "Críticas mencionam que os personagens adultos são pouco explorados ou que a caracterização de certas emoções poderia ser mais interessante.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 13,
+            "de_n": 20,
+            "freq_pct": 65.0,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": "Representação criativa das emoções e da mente",
+            "exemplo_parafraseado": "O filme personifica emoções como personagens dentro da cabeça e torna conceitos psicológicos complexos acessíveis e imaginativos.",
+            "temas_no_mesmo_eixo": [
+              "Narrativa inteligente e comédia cativante"
+            ]
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 1,
+            "de_n": 20,
+            "freq_pct": 5.0,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 0,
+            "de_n": 18,
+            "freq_pct": 0.0,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 1,
+            "de_n": 20,
+            "freq_pct": 5.0,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 6,
+            "de_n": 20,
+            "freq_pct": 30.0,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 2,
+            "de_n": 18,
+            "freq_pct": 11.1,
+            "lift_pp": -28.9,
+            "acima_da_margem": false,
+            "tema": "Público-alvo e tom infantil",
+            "exemplo_parafraseado": "Certas opiniões indicam que o filme parece direcionado demais ao público infantil, o que pode limitar o envolvimento de espectadores adultos.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 8,
+            "de_n": 20,
+            "freq_pct": 40.0,
+            "lift_pp": 10.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 13,
+            "de_n": 20,
+            "freq_pct": 65.0,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": "desconforto e experiência negativa ao assistir",
+            "exemplo_parafraseado": "Espectadores relatam sensações físicas de desconforto, como vontade de sair da sala, tédio extremo ou até reações viscerais negativas durante a exibição.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 7,
+            "de_n": 18,
+            "freq_pct": 38.9,
+            "lift_pp": -31.1,
+            "acima_da_margem": false,
+            "tema": "Conexão emocional limitada",
+            "exemplo_parafraseado": "Pessoas relatam que, apesar de reconhecerem a proposta do filme, não se sentiram tocadas e não se envolveram emocionalmente com a história.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 14,
+            "de_n": 20,
+            "freq_pct": 70.0,
+            "lift_pp": 5.0,
+            "acima_da_margem": false,
+            "tema": "Impacto emocional e cenas marcantes",
+            "exemplo_parafraseado": "Há relatos de que o longa provoca choro e comoção, com momentos específicos que funcionam como gatilhos emocionais para quem assiste.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 6,
+            "de_n": 20,
+            "freq_pct": 30.0,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 4,
+            "de_n": 18,
+            "freq_pct": 22.2,
+            "lift_pp": -12.8,
+            "acima_da_margem": false,
+            "tema": "Comparação com a sequência",
+            "exemplo_parafraseado": "Há menções de que o primeiro filme é considerado inferior à continuação por espectadores, enquanto outros preferem o original.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 7,
+            "de_n": 20,
+            "freq_pct": 35.0,
+            "lift_pp": 5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 8,
+            "de_n": 20,
+            "freq_pct": 40.0,
+            "lift_pp": 17.8,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 4,
+            "de_n": 18,
+            "freq_pct": 22.2,
+            "lift_pp": -17.8,
+            "acima_da_margem": false,
+            "tema": "Expectativa versus realidade",
+            "exemplo_parafraseado": "Pessoas expressam que esperavam mais do filme, seja em termos de profundidade ou de impacto emocional, e acabaram frustradas.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 4,
+            "de_n": 20,
+            "freq_pct": 20.0,
+            "lift_pp": -20.0,
+            "acima_da_margem": false,
+            "tema": "Público de todas as idades e apelo universal",
+            "exemplo_parafraseado": "O filme é descrito como mais do que infantil, ressoando com adultos e crianças ao abordar a experiência humana de forma acessível.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 12,
+            "de_n": 20,
+            "freq_pct": 60.0,
+            "lift_pp": 25.0,
+            "acima_da_margem": false,
+            "tema": "crítica à falta de originalidade e ao estilo industrial americano",
+            "exemplo_parafraseado": "Reviews consideram o filme genérico e preso a fórmulas de estúdios americanos, com piadas previsíveis e um humanismo artificial que não convence.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 6,
+            "de_n": 18,
+            "freq_pct": 33.3,
+            "lift_pp": -26.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 7,
+            "de_n": 20,
+            "freq_pct": 35.0,
+            "lift_pp": -25.0,
+            "acima_da_margem": false,
+            "tema": "A importância da tristeza e o amadurecimento emocional",
+            "exemplo_parafraseado": "Reviews destacam que a tristeza não é a inimiga, mas algo essencial para que os outros percebam quando precisamos de consolo e para compreender o crescimento.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      }
+    ],
+    "contraste": "valorativo",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "execucoes/lotes/10-11-12-2026-12-07/inside-out-2015/classificacao/consenso_verificado.jsonl",
+      "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "procura uma personificação imaginativa que torne conceitos psicológicos acessíveis",
+        "tema_origem": "POS-A",
+        "bucket_origem": "positivas",
+        "tema_texto": "Representação criativa das emoções e da mente",
+        "rotulo_forca": "cerca de metade"
+      },
+      {
+        "texto": "aceita que a tristeza seja essencial ao consolo e ao crescimento, não uma inimiga",
+        "tema_origem": "POS-B",
+        "bucket_origem": "positivas",
+        "tema_texto": "A importância da tristeza e o amadurecimento emocional",
+        "rotulo_forca": "muitos"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "se irrita com personagens que só reclamam, como a tristeza e a alegria",
+        "tema_origem": "NEG-A",
+        "bucket_origem": "negativas",
+        "tema_texto": "personagens de emoções irritantes",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "dispensa emoções retratadas como figurinhas de behaviorismo raso e estereotipado",
+        "tema_origem": "NEG-B",
+        "bucket_origem": "negativas",
+        "tema_texto": "simplificação excessiva e visão infantilizada das emoções",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "evita narrativas que se estendem sem necessidade e situações que não evoluem",
+        "tema_origem": "NEG-C",
+        "bucket_origem": "negativas",
+        "tema_texto": "roteiro arrastado e repetitivo",
+        "rotulo_forca": "alguns"
+      },
+      {
+        "texto": "dispensa uma lição óbvia sobre a tristeza que não justifica o tempo de projeção",
+        "tema_origem": "NEG-F",
+        "bucket_origem": "negativas",
+        "tema_texto": "mensagem sobre tristeza percebida como forçada ou mal desenvolvida",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 75,
+        "peso_texto": "~75% das notas",
+        "nota_de_amostra": "amostra pequena"
+      },
+      "talvez_evite": {
+        "peso_pct": 5,
+        "peso_texto": "~5% das notas",
+        "nota_de_amostra": "amostra pequena"
+      }
+    },
+    "peso_meio": null,
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C",
+        "NEG-F"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [],
+      "talvez_evite": []
+    },
+    "descartadas": [],
+    "sem_condicao_publicavel": [],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": {
+      "n_reprovadas": 2,
+      "n_aplicadas": 2,
+      "n_saltadas_pelo_modelo": 0,
+      "n_descartadas": 0,
+      "n_recusadas_pelo_modelo": 0
+    },
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 4,
+    "indice_escolhido": 1,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 7,
+        "n_flags": 3,
+        "flags": [
+          "comprimento",
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 7,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 7
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 7,
+        "n_flags": 2,
+        "flags": [
+          "comprimento",
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 7,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 7
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 7,
+        "n_flags": 7,
+        "flags": [
+          "comprimento",
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 7,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 7
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 17253,
+      "completion_tokens": 1048,
+      "cache_hit_tokens": 15244,
+      "cache_miss_tokens": 2009
+    },
+    "latencia_s": 7.5,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

@@ -23,7 +23,6 @@
   "Parte do público diz que a trama é densa e difícil de entender, com muitas informações e reviravoltas que geram confusão, exigindo um esforço extra para acompanhar.": "A portion of the audience says the plot is dense and hard to understand, with a lot of information and twists that create confusion, requiring extra effort to follow.",
   "Atuações mistas, com destaques negativos": "Mixed performances, with negative standouts",
   "As atuações recebem críticas variadas, com alguns atores sendo elogiados, como no caso de Austin Butler, enquanto outros, como Timothée Chalamet e Zendaya, são considerados sem carisma ou química.": "The performances receive varied criticism, with some actors praised, as in the case of Austin Butler, while others, such as Timothée Chalamet and Zendaya, are considered lacking in charisma or chemistry.",
-  "Romance mal desenvolvido": "Poorly developed romance",
   "O relacionamento entre os protagonistas é considerado apressado e superficial, sem tempo para se desenvolver de forma convincente, o que prejudica o envolvimento emocional.": "The relationship between the leads is considered rushed and superficial, without time to develop convincingly, which harms emotional engagement.",
   "Roteiro fraco e diálogos pobres": "Weak script and poor dialogue",
   "Alguns espectadores criticam o roteiro, apontando diálogos pouco inspirados e a falta de complexidade na escrita, o que enfraquece o impacto das cenas.": "Some viewers criticize the script, pointing to uninspired dialogue and a lack of complexity in the writing, which weakens the impact of the scenes.",
@@ -51,6 +50,7 @@
   "Por fim, numa fração ainda menor das notas (~2%), a perspectiva centraliza queixas severas, com a maior parcela apontando o ritmo lento e o tédio como falhas decisivas. Do mesmo modo, um número considerável critica o desenvolvimento de personagens fraco, ao passo que uma fatia menor afirma que o roteiro e a trama são confusos.": "Finally, in an even smaller fraction of ratings (~2%), the perspective centers on severe complaints, with the largest share pointing to the slow pace and boredom as decisive flaws. Likewise, a considerable number criticize the weak character development, while a smaller slice states that the script and plot are confusing."
  },
  "_orfaos": {
-  "Atuações principais": "Lead performances"
+  "Atuações principais": "Lead performances",
+  "Romance mal desenvolvido": "Poorly developed romance"
  }
 }

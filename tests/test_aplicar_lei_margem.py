@@ -416,7 +416,9 @@ def test_estado_igual_com_briefing_igual_NAO_regera(sandbox, alm):
             assert p["regerar_veredito"] is False
 
 
-SEM_ESTADO_ACEITO = ["woman-of-fire"]
+# [2026-12-13, lotes 10-13, aval do dono] + the-hangover: positivas n=8 < MARGEM_N_MINIMO, o mesmo tratamento de
+# woman-of-fire (publicado sem estado, com o aviso de amostra pequena).
+SEM_ESTADO_ACEITO = ["the-hangover", "woman-of-fire"]
 
 
 def _confere_sem_estado(sem, aceito):
@@ -425,13 +427,15 @@ def _confere_sem_estado(sem, aceito):
 
 
 def test_allowlist_de_sem_estado_dispara_quando_obsoleta_ou_incompleta():
-    _confere_sem_estado(["woman-of-fire"], SEM_ESTADO_ACEITO)          # hoje: passa
+    _confere_sem_estado(["the-hangover", "woman-of-fire"], SEM_ESTADO_ACEITO)  # hoje: passa
     with pytest.raises(AssertionError):                                # ganhou estado
         _confere_sem_estado([], SEM_ESTADO_ACEITO)
     with pytest.raises(AssertionError):                                # outro sem estado
-        _confere_sem_estado(["woman-of-fire", "outro-filme"], SEM_ESTADO_ACEITO)
+        _confere_sem_estado(["outro-filme", "the-hangover", "woman-of-fire"], SEM_ESTADO_ACEITO)
     with pytest.raises(AssertionError):                                # só outro
         _confere_sem_estado(["outro-filme"], SEM_ESTADO_ACEITO)
+    with pytest.raises(AssertionError):                                # só um dos dois
+        _confere_sem_estado(["woman-of-fire"], SEM_ESTADO_ACEITO)
 
 
 def test_o_catalogo_publicado_esta_sob_a_lei(alm):

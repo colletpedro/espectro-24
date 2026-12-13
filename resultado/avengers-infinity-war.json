@@ -1,0 +1,1351 @@
+{
+  "slug": "avengers-infinity-war",
+  "data_coleta": "2026-12-06",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 4268075,
+  "reviews_url": "https://letterboxd.com/film/avengers-infinity-war/reviews/",
+  "ficha": {
+    "titulo": "Vingadores: Guerra Infinita",
+    "sinopse_oficial": "Homem de Ferro, Thor, Hulk e os Vingadores se unem para combater seu inimigo mais poderoso, o maligno Thanos. Em uma missão para coletar todas as seis pedras infinitas, Thanos planeja usá-las para infligir sua vontade maléfica sobre a realidade.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Aventura",
+      "Ação",
+      "Ficção científica"
+    ],
+    "duracao_min": 148,
+    "diretor": "Anthony Russo",
+    "diretor_transliterado": false,
+    "ano": 2018,
+    "data_estreia": "2018-04-25",
+    "fonte": "tmdb",
+    "tmdb_id": 299536,
+    "tmdb_fetched_at": "2026-12-07T05:14:18+00:00",
+    "poster_path": "/A4kvp7vY1BDLrrQIagRCffLKj1t.jpg",
+    "poster_largura": 2000,
+    "poster_altura": 3000,
+    "backdrop_paths": [
+      "/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg",
+      "/bOGkgRGdhrBYJSLpXaxhXVstddV.jpg",
+      "/k3xGG77CAiB0Wr2Y1H3ApihKTkk.jpg",
+      "/lmZFxXgJE3vgrciwuDib0N8CfQo.jpg",
+      "/kbGO5mHPK7rh516MgAIJUQ9RvqD.jpg",
+      "/sbpTzyKkBedre1CjExJMNawEbHB.jpg",
+      "/fjzjVPGJoHDIiK6cFvebcmhxDA7.jpg",
+      "/wWwocFodRqwuoPRNxmD5LQUHRyD.jpg",
+      "/fQo1IUL3ij5KIx4eEExXq6EhfTp.jpg",
+      "/ich0lOn7QpqDMfbhZ7Mm1rvybT4.jpg"
+    ],
+    "backdrop_path": "/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160,
+    "poster_sem_texto_path": "/dW88Lx1nwaUQgXIvjg2kRrbIOH1.jpg",
+    "poster_sem_texto_largura": 2000,
+    "poster_sem_texto_altura": 3000,
+    "galeria_stills": [
+      {
+        "still_path": "/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/bOGkgRGdhrBYJSLpXaxhXVstddV.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/be35YUapZGUksrW3X25QLmHJjqC.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/nbMjnGSBHML8EhYgUwtS2JRTTga.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/uwUyqV23JAdTkR3lOGdCZ6NP9wg.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/1CvxIggPmYqzPEtRnjBkhVMDa5f.jpg",
+        "still_largura": 2862,
+        "still_altura": 1612
+      },
+      {
+        "still_path": "/4JJNjzNDvT8errJk9ITZBCOScbD.jpg",
+        "still_largura": 3420,
+        "still_altura": 1924
+      },
+      {
+        "still_path": "/A74tDcI8fo68LanC9ov2PSBojGT.jpg",
+        "still_largura": 1662,
+        "still_altura": 935
+      },
+      {
+        "still_path": "/eTqnTZHVpCth0jmdd1yJh66UlT1.jpg",
+        "still_largura": 3012,
+        "still_altura": 1696
+      },
+      {
+        "still_path": "/lcW1odEh5TUFPPwzsr1AKMwAouI.jpg",
+        "still_largura": 2862,
+        "still_altura": 1612
+      },
+      {
+        "still_path": "/pSXHUsCW7i9Ynb6B2xjHehqtCpM.jpg",
+        "still_largura": 2862,
+        "still_altura": 1612
+      },
+      {
+        "still_path": "/vFckwYvCKRq5cW0kwy0u2OAcdIT.jpg",
+        "still_largura": 2862,
+        "still_altura": 1612
+      }
+    ],
+    "ano_fonte": null,
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "avengers-infinity-war",
+      "titulo_letterboxd": "Avengers: Infinity War",
+      "ano_letterboxd": 2018,
+      "tmdb_id_letterboxd": 299536,
+      "tmdb_id_escolhido": 299536,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "original_title",
+      "titulo_tmdb_correspondente": "Avengers: Infinity War",
+      "ano_tmdb": 2018,
+      "ano_divergente": false
+    },
+    "paises": [
+      "US"
+    ]
+  },
+  "distribuicao": {
+    "n_notas_total": 4268075,
+    "por_nivel": {
+      "0.5": 10582,
+      "1.0": 28393,
+      "1.5": 13936,
+      "2.0": 87176,
+      "2.5": 78524,
+      "3.0": 431915,
+      "3.5": 422412,
+      "4.0": 1270381,
+      "4.5": 618577,
+      "5.0": 1306179
+    },
+    "por_bucket": {
+      "negativas": 3,
+      "medianas": 12,
+      "positivas": 85
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "avengers-infinity-war",
+    "coletado_em": "2026-12-06",
+    "versao_coletor": "importacao_manual",
+    "ordenacao_usada": "importacao_manual",
+    "histograma_bruto": {
+      "0.5": 10582,
+      "1.0": 28393,
+      "1.5": 13936,
+      "2.0": 87176,
+      "2.5": 78524,
+      "3.0": 431915,
+      "3.5": 422412,
+      "4.0": 1270381,
+      "4.5": 618577,
+      "5.0": 1306179
+    },
+    "total_notas": 4268075,
+    "contagem_bruta_por_nivel": {
+      "0.5": 36,
+      "1.0": 36,
+      "1.5": 36,
+      "2.0": 36,
+      "2.5": 108,
+      "3.0": 108,
+      "3.5": 36,
+      "4.0": 36,
+      "4.5": 36,
+      "5.0": 36
+    },
+    "ano_lancamento": 2018,
+    "ano_fonte": "importacao_manual",
+    "identidade_letterboxd": {
+      "slug": "avengers-infinity-war",
+      "titulo": "Avengers: Infinity War",
+      "ano": 2018,
+      "tmdb_id_letterboxd": 299536,
+      "fonte": "importacao_manual"
+    },
+    "importacao_manual": {
+      "origem": "importacao_manual",
+      "importado_em": "2026-12-07T05:39:52+00:00",
+      "arquivos": {
+        "meta": {
+          "nome": "meta.json",
+          "sha256": "67baa0816a1879a7b2dbb90b6a55327a53185e4cbe5bcc744f8d23040d4e8864"
+        },
+        "reviews": {
+          "nome": "reviews.jsonl",
+          "sha256": "f62bcea13a6f7f0fb11528d5ea30d243fe3a6a579f417f88d7c7a3ba2f0c5c5e"
+        }
+      },
+      "n_linhas_arquivo": 504,
+      "n_linhas_descartadas": 0,
+      "linhas_descartadas": [],
+      "n_duplicadas_no_arquivo": 0,
+      "n_ja_existentes_por_id": 0,
+      "n_ja_existentes_por_url": 0,
+      "n_novas": 504,
+      "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+      "reviews_sem_data": 15,
+      "janela_temporal": "nao_calculada (depende de data)",
+      "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+      "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+      "texto": "integral declarado pelo exportador (truncada=false)",
+      "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+      "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+    },
+    "paises_tmdb": [
+      "US"
+    ]
+  },
+  "origem_paginas": {},
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 34,
+      "composicao_alvo": {
+        "0.5": 3,
+        "1.0": 8,
+        "1.5": 4,
+        "2.0": 25
+      },
+      "composicao_atingida": {
+        "0.5": 4,
+        "1.0": 11,
+        "1.5": 11,
+        "2.0": 8
+      },
+      "cascata_por_degrau": {
+        "150": 34
+      },
+      "deficit_redistribuido": 11,
+      "distribuicao_pagina_origem": {
+        "n": 34,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 32,
+        "min": "2018-05-01",
+        "max": "2026-12-05",
+        "p5": "2026-10-28",
+        "p50": "2026-11-25",
+        "p95": "2026-12-04"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 4,
+          "n_alvo": 3,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 30,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 30,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 11,
+          "n_alvo": 8,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 24,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 24,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 11,
+          "n_alvo": 4,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 3,
+          "n_descartadas_curtas": 22,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 3,
+            "abaixo_min_chars": 22,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 8,
+          "n_alvo": 25,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 26,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 26,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "CGI e visual desagradável",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 34,
+          "exemplo_parafraseado": "As reviews criticam a dependência excessiva de efeitos visuais, descrevendo o resultado como artificial, feio e comparável a um videogame.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Roteiro fraco e conveniências",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 34,
+          "exemplo_parafraseado": "O texto é considerado preguiçoso, cheio de soluções convenientes e diálogos ruins que prejudicam a coerência.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Falta de alma e tédio",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 34,
+          "exemplo_parafraseado": "As reviews descrevem o filme como vazio, sem emoção e entediante, sem substância ou significado.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Personagens maltratados",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 34,
+          "exemplo_parafraseado": "Espectadores criticam a forma como personagens como Hulk, Thor e os Guardiões são tratados, agindo fora de personagem ou tendo arcos desperdiçados.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitos criticam a forma como personagens como Hulk, Thor e os Guardiões são tratados, agindo fora de personagem ou tendo arcos desperdiçados."
+        },
+        {
+          "tema": "Humor fora de hora",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 34,
+          "exemplo_parafraseado": "O uso constante de piadas e alívio cômico é visto como inapropriado, quebrando o clima e soando forçado.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Thanos e sua lógica",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 34,
+          "exemplo_parafraseado": "Reviews elogiam o vilão, mas reviews criticam suas motivações inconsistentes e a falta de profundidade.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews elogiam o vilão, mas muitas criticam suas motivações inconsistentes e a falta de profundidade."
+        }
+      ],
+      "observacao_geral": "Este grupo de reviews negativas critica duramente o filme, apontando problemas técnicos, narrativos e de caracterização. A maioria destaca a ausência de alma, o excesso de CGI e a falta de coerência no roteiro.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 3
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "2.5": 6,
+        "3.0": 34
+      },
+      "composicao_atingida": {
+        "2.5": 16,
+        "3.0": 24
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 10,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2026-10-08",
+        "max": "2026-12-06",
+        "p5": "2026-11-28",
+        "p50": "2026-12-03",
+        "p95": "2026-12-06"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 16,
+          "n_alvo": 6,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 8,
+          "n_descartadas_curtas": 73,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 8,
+            "abaixo_min_chars": 73,
+            "excedente_cota": 11,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 24,
+          "n_alvo": 34,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 4,
+          "n_descartadas_curtas": 80,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 4,
+            "abaixo_min_chars": 80,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Thanos e seus motivos",
+          "mencoes_aproximadas": 15,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Thanos é um vilão carismático e bem interpretado, mas sua lógica genocida soa incoerente e pouco convincente para espectadores do grupo.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Thanos é um vilão carismático e bem interpretado, mas sua lógica genocida soa incoerente e pouco convincente para parte do grupo."
+        },
+        {
+          "tema": "Sensação de mesmice e estrutura formulaica",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O filme segue a fórmula de grandes eventos da Marvel, com piadas constantes e uma narrativa que parece se repetir, deixando a experiência menos marcante.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Falta de profundidade dos personagens",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Personagens parecem estar ali apenas para cumprir tabela, sem desenvolvimento ou interações significativas, o que torna o conjunto raso.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitos personagens parecem estar ali apenas para cumprir tabela, sem desenvolvimento ou interações significativas, o que torna o conjunto raso."
+        },
+        {
+          "tema": "Efeitos visuais e CGI irregulares",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O CGI é considerado superior ao de filmes anteriores da Marvel por espectadores, mas outros apontam cenas com aspecto pouco polido e falta de peso visual.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "O CGI é considerado superior ao de filmes anteriores da Marvel por alguns, mas outros apontam cenas com aspecto pouco polido e falta de peso visual."
+        },
+        {
+          "tema": "Humor excessivo e deslocado",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As piadas são vistas como frequentes demais e sem graça, quebrando o clima dramático e diminuindo o impacto emocional.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "As piadas são vistas como frequentes demais e muitas vezes sem graça, quebrando o clima dramático e diminuindo o impacto emocional."
+        },
+        {
+          "tema": "Impacto emocional aquém do esperado",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Momentos que deveriam ser emocionantes soam artificiais ou apressados, especialmente pela falta de construção prévia de certas relações.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews medianas destacam um filme divertido e culturalmente marcante, mas frequentemente criticam sua estrutura formulaica, a falta de profundidade dos personagens e o humor excessivo. Este grupo também aponta inconsistências no CGI e momentos emocionais que não atingem todo o seu potencial.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 12
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 35,
+      "composicao_alvo": {
+        "3.5": 5,
+        "4.0": 14,
+        "4.5": 7,
+        "5.0": 14
+      },
+      "composicao_atingida": {
+        "3.5": 11,
+        "4.0": 11,
+        "4.5": 8,
+        "5.0": 5
+      },
+      "cascata_por_degrau": {
+        "150": 35
+      },
+      "deficit_redistribuido": 7,
+      "distribuicao_pagina_origem": {
+        "n": 35,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 35,
+        "min": "2026-11-14",
+        "max": "2026-12-06",
+        "p5": "2026-12-04",
+        "p50": "2026-12-06",
+        "p95": "2026-12-06"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 11,
+          "n_alvo": 5,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 25,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 25,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 11,
+          "n_alvo": 14,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 24,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 24,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 8,
+          "n_alvo": 7,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 4,
+          "n_descartadas_curtas": 24,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 4,
+            "abaixo_min_chars": 24,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 5,
+          "n_alvo": 14,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 31,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 31,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Thanos como vilão marcante",
+          "mencoes_aproximadas": 18,
+          "n_reviews_analisadas": 35,
+          "exemplo_parafraseado": "O Thanos é destacado como um antagonista imponente e carismático, com atuação elogiada e profundidade que o diferencia de outros vilões do gênero.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Interação entre personagens e elenco",
+          "mencoes_aproximadas": 14,
+          "n_reviews_analisadas": 35,
+          "exemplo_parafraseado": "As reviews positivas celebram o encontro de heróis de diferentes franquias, com dinâmicas divertidas e química entre eles.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Impacto do final e tom emocional",
+          "mencoes_aproximadas": 13,
+          "n_reviews_analisadas": 35,
+          "exemplo_parafraseado": "O desfecho é descrito como chocante e emocionalmente devastador, sendo apontado como um dos pontos mais fortes do filme.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Escalas e cenas de ação espetaculares",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 35,
+          "exemplo_parafraseado": "As sequências de luta são elogiadas pela grandiosidade e coreografia, especialmente as batalhas em grande escala.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Ritmo e entretenimento",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 35,
+          "exemplo_parafraseado": "O filme é visto como ágil e envolvente, com certas ressalvas sobre momentos arrastados ou piadas que quebram a tensão.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "O filme é visto como ágil e envolvente, com algumas ressalvas sobre momentos arrastados ou piadas que quebram a tensão."
+        },
+        {
+          "tema": "Humor e alívio cômico",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 35,
+          "exemplo_parafraseado": "O humor é citado como eficaz, embora haja críticas pontuais sobre seu uso excessivo em momentos sérios.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "O humor é frequentemente citado como eficaz, embora haja críticas pontuais sobre seu uso excessivo em momentos sérios."
+        }
+      ],
+      "observacao_geral": "As reviews positivas deste grupo enaltecem a grandiosidade do filme, destacando o vilão Thanos, as interações entre os heróis e o impacto emocional do desfecho. Algumas ressalvas aparecem, mas o tom geral é de entusiasmo e apreço pela obra.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 85
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 34,
+      "limiar_pp": 24.76
+    },
+    "margem_lift_pp": 24.76,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 2,
+            "de_n": 34,
+            "freq_pct": 5.9,
+            "lift_pp": -11.6,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 7,
+            "de_n": 40,
+            "freq_pct": 17.5,
+            "lift_pp": 6.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 4,
+            "de_n": 35,
+            "freq_pct": 11.4,
+            "lift_pp": -6.1,
+            "acima_da_margem": false,
+            "tema": "Ritmo e entretenimento",
+            "exemplo_parafraseado": "O filme é visto como ágil e envolvente, com certas ressalvas sobre momentos arrastados ou piadas que quebram a tensão.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 11,
+            "de_n": 34,
+            "freq_pct": 32.4,
+            "lift_pp": -4.8,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 13,
+            "de_n": 40,
+            "freq_pct": 32.5,
+            "lift_pp": -4.6,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 13,
+            "de_n": 35,
+            "freq_pct": 37.1,
+            "lift_pp": 4.6,
+            "acima_da_margem": false,
+            "tema": "Interação entre personagens e elenco",
+            "exemplo_parafraseado": "As reviews positivas celebram o encontro de heróis de diferentes franquias, com dinâmicas divertidas e química entre eles.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 9,
+            "de_n": 34,
+            "freq_pct": 26.5,
+            "lift_pp": 6.5,
+            "acima_da_margem": false,
+            "tema": "CGI e visual desagradável",
+            "exemplo_parafraseado": "As reviews criticam a dependência excessiva de efeitos visuais, descrevendo o resultado como artificial, feio e comparável a um videogame.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 8,
+            "de_n": 40,
+            "freq_pct": 20.0,
+            "lift_pp": -6.5,
+            "acima_da_margem": false,
+            "tema": "Efeitos visuais e CGI irregulares",
+            "exemplo_parafraseado": "O CGI é considerado superior ao de filmes anteriores da Marvel por espectadores, mas outros apontam cenas com aspecto pouco polido e falta de peso visual.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 3,
+            "de_n": 35,
+            "freq_pct": 8.6,
+            "lift_pp": -17.9,
+            "acima_da_margem": false,
+            "tema": "Escalas e cenas de ação espetaculares",
+            "exemplo_parafraseado": "As sequências de luta são elogiadas pela grandiosidade e coreografia, especialmente as batalhas em grande escala.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 29,
+            "de_n": 34,
+            "freq_pct": 85.3,
+            "lift_pp": 5.3,
+            "acima_da_margem": false,
+            "tema": "Roteiro fraco e conveniências",
+            "exemplo_parafraseado": "O texto é considerado preguiçoso, cheio de soluções convenientes e diálogos ruins que prejudicam a coerência.",
+            "temas_no_mesmo_eixo": [
+              "Personagens maltratados",
+              "Thanos e sua lógica"
+            ]
+          },
+          "medianas": {
+            "mencoes": 30,
+            "de_n": 40,
+            "freq_pct": 75.0,
+            "lift_pp": -10.3,
+            "acima_da_margem": false,
+            "tema": "Thanos e seus motivos",
+            "exemplo_parafraseado": "Thanos é um vilão carismático e bem interpretado, mas sua lógica genocida soa incoerente e pouco convincente para espectadores do grupo.",
+            "temas_no_mesmo_eixo": [
+              "Sensação de mesmice e estrutura formulaica",
+              "Falta de profundidade dos personagens"
+            ]
+          },
+          "positivas": {
+            "mencoes": 28,
+            "de_n": 35,
+            "freq_pct": 80.0,
+            "lift_pp": -5.3,
+            "acima_da_margem": false,
+            "tema": "Thanos como vilão marcante",
+            "exemplo_parafraseado": "O Thanos é destacado como um antagonista imponente e carismático, com atuação elogiada e profundidade que o diferencia de outros vilões do gênero.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 2,
+            "de_n": 34,
+            "freq_pct": 5.9,
+            "lift_pp": -4.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 4,
+            "de_n": 40,
+            "freq_pct": 10.0,
+            "lift_pp": 4.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 1,
+            "de_n": 35,
+            "freq_pct": 2.9,
+            "lift_pp": -7.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 7,
+            "de_n": 34,
+            "freq_pct": 20.6,
+            "lift_pp": -10.8,
+            "acima_da_margem": false,
+            "tema": "Humor fora de hora",
+            "exemplo_parafraseado": "O uso constante de piadas e alívio cômico é visto como inapropriado, quebrando o clima e soando forçado.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 9,
+            "de_n": 40,
+            "freq_pct": 22.5,
+            "lift_pp": -8.9,
+            "acima_da_margem": false,
+            "tema": "Humor excessivo e deslocado",
+            "exemplo_parafraseado": "As piadas são vistas como frequentes demais e sem graça, quebrando o clima dramático e diminuindo o impacto emocional.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 11,
+            "de_n": 35,
+            "freq_pct": 31.4,
+            "lift_pp": 8.9,
+            "acima_da_margem": false,
+            "tema": "Humor e alívio cômico",
+            "exemplo_parafraseado": "O humor é citado como eficaz, embora haja críticas pontuais sobre seu uso excessivo em momentos sérios.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 7,
+            "de_n": 34,
+            "freq_pct": 20.6,
+            "lift_pp": -33.7,
+            "acima_da_margem": false,
+            "tema": "Falta de alma e tédio",
+            "exemplo_parafraseado": "As reviews descrevem o filme como vazio, sem emoção e entediante, sem substância ou significado.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 18,
+            "de_n": 40,
+            "freq_pct": 45.0,
+            "lift_pp": -9.3,
+            "acima_da_margem": false,
+            "tema": "Impacto emocional aquém do esperado",
+            "exemplo_parafraseado": "Momentos que deveriam ser emocionantes soam artificiais ou apressados, especialmente pela falta de construção prévia de certas relações.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 19,
+            "de_n": 35,
+            "freq_pct": 54.3,
+            "lift_pp": 9.3,
+            "acima_da_margem": false,
+            "tema": "Impacto do final e tom emocional",
+            "exemplo_parafraseado": "O desfecho é descrito como chocante e emocionalmente devastador, sendo apontado como um dos pontos mais fortes do filme.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 26,
+            "de_n": 34,
+            "freq_pct": 76.5,
+            "lift_pp": -0.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 30,
+            "de_n": 40,
+            "freq_pct": 75.0,
+            "lift_pp": -2.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 27,
+            "de_n": 35,
+            "freq_pct": 77.1,
+            "lift_pp": 0.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 16,
+            "de_n": 34,
+            "freq_pct": 47.1,
+            "lift_pp": -2.9,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 20,
+            "de_n": 40,
+            "freq_pct": 50.0,
+            "lift_pp": 2.9,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 13,
+            "de_n": 35,
+            "freq_pct": 37.1,
+            "lift_pp": -12.9,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 18,
+            "de_n": 34,
+            "freq_pct": 52.9,
+            "lift_pp": 32.9,
+            "acima_da_margem": true,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 8,
+            "de_n": 40,
+            "freq_pct": 20.0,
+            "lift_pp": -32.9,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 5,
+            "de_n": 35,
+            "freq_pct": 14.3,
+            "lift_pp": -38.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "contraste",
+          "medianas": null,
+          "positivas": null
+        }
+      }
+    ],
+    "contraste": "tematico",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "execucoes/lotes/10-11-12-2026-12-07/avengers-infinity-war/classificacao/consenso_verificado.jsonl",
+      "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  },
+  "proveniencia_llm": {
+    "sintese": {
+      "provider": "featherless",
+      "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "rotulagem": {
+      "provider": "featherless",
+      "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "classificacao": {
+      "fonte": "execucoes/lotes/10-11-12-2026-12-07/avengers-infinity-war/classificacao/consenso_verificado.jsonl",
+      "sha256": "7c601074fe95ce9391de476d1343af9ab4e290634ca203837020c95dbb4b1e2f"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "aprecia um vilão imponente e carismático com atuação marcante",
+        "tema_origem": "POS-A",
+        "bucket_origem": "positivas",
+        "tema_texto": "Thanos como vilão marcante",
+        "rotulo_forca": "cerca de metade"
+      },
+      {
+        "texto": "curte o encontro de heróis de franquias diferentes e a química entre eles",
+        "tema_origem": "POS-B",
+        "bucket_origem": "positivas",
+        "tema_texto": "Interação entre personagens e elenco",
+        "rotulo_forca": "muitos"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "evita efeitos visuais artificiais e com aparência de videogame",
+        "tema_origem": "NEG-A",
+        "bucket_origem": "negativas",
+        "tema_texto": "CGI e visual desagradável",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "se incomoda com soluções convenientes e diálogos que prejudicam a coerência",
+        "tema_origem": "NEG-B",
+        "bucket_origem": "negativas",
+        "tema_texto": "Roteiro fraco e conveniências",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "evita uma experiência vazia, sem emoção e entediante",
+        "tema_origem": "NEG-C",
+        "bucket_origem": "negativas",
+        "tema_texto": "Falta de alma e tédio",
+        "rotulo_forca": "alguns"
+      },
+      {
+        "texto": "se incomoda com um vilão carismático de motivações inconsistentes e rasa profundidade",
+        "tema_origem": "NEG-F",
+        "bucket_origem": "negativas",
+        "tema_texto": "Thanos e sua lógica",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 85,
+        "peso_texto": "~85% das notas",
+        "nota_de_amostra": "amostra pequena"
+      },
+      "talvez_evite": {
+        "peso_pct": 3,
+        "peso_texto": "~3% das notas",
+        "nota_de_amostra": "amostra pequena"
+      }
+    },
+    "peso_meio": null,
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C",
+        "NEG-F"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [],
+      "talvez_evite": []
+    },
+    "descartadas": [],
+    "sem_condicao_publicavel": [
+      {
+        "tema_origem": "POS-C",
+        "lado": "vale_a_pena",
+        "regra": "R6",
+        "motivo": "Só há lastro descrevendo o desfecho chocante e seu efeito devastador, o que instrui o leitor.",
+        "origem": "modelo"
+      }
+    ],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": {
+      "n_reprovadas": 1,
+      "n_aplicadas": 1,
+      "n_saltadas_pelo_modelo": 0,
+      "n_descartadas": 0,
+      "n_recusadas_pelo_modelo": 0
+    },
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 4,
+    "indice_escolhido": 0,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 6,
+        "n_flags": 1,
+        "flags": [
+          "condicao_invertida"
+        ],
+        "n_temas_cobertos": 6,
+        "n_temas_recusados": 1,
+        "n_temas_resolvidos": 7
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 6,
+        "n_flags": 2,
+        "flags": [
+          "condicao_invertida",
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 6,
+        "n_temas_recusados": 1,
+        "n_temas_resolvidos": 7
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 6,
+        "n_flags": 3,
+        "flags": [
+          "condicao_invertida",
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 6,
+        "n_temas_recusados": 1,
+        "n_temas_resolvidos": 7
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 17228,
+      "completion_tokens": 990,
+      "cache_hit_tokens": 11879,
+      "cache_miss_tokens": 5349
+    },
+    "latencia_s": 6.4,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

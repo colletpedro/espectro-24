@@ -1,0 +1,1358 @@
+{
+  "slug": "elite-squad-the-enemy-within",
+  "data_coleta": "2026-12-07T02:13:27-03:00",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 113300,
+  "reviews_url": "https://letterboxd.com/film/elite-squad-the-enemy-within/reviews/",
+  "ficha": {
+    "titulo": "Tropa de Elite 2: O Inimigo Agora é Outro",
+    "sinopse_oficial": "O destino da cidade do Rio de Janeiro e de Nascimento se cruzam em \"Tropa de Elite 2\", quando suas obrigações de pai se chocam com as de policial. Mais maduro, estratégico e solitário, o agora Coronel Nascimento faz o bope crescer e coloca o tráfico de drogas de joelho. Isto apenas para descobrir que na segurança pública do Rio de Janeiro nada é o que parece. O sistema se reinventa e descobre como lucrar sem o intermédio do tráfico. Em perseguição ao caminho trilhado pelo sistema, Nascimento vai além dos limites do quartel, revelando as ligações das milícias com o Estado. E o preço por essa descoberta é alto: o inimigo agora é outro.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Drama",
+      "Ação",
+      "Crime"
+    ],
+    "duracao_min": 115,
+    "diretor": "José Padilha",
+    "diretor_transliterado": false,
+    "ano": 2010,
+    "data_estreia": "2010-10-08",
+    "fonte": "tmdb",
+    "tmdb_id": 47931,
+    "tmdb_fetched_at": "2026-12-07T05:39:52+00:00",
+    "poster_path": "/gW2JzWuOKHkKOr33slfBEQJYYeS.jpg",
+    "poster_largura": 2000,
+    "poster_altura": 3000,
+    "backdrop_paths": [
+      "/tmowA51oykuOdiyqRCP0jGYU1mB.jpg",
+      "/2ZK6v3mkbesS4DVZ3reqYT9Lx3f.jpg",
+      "/jkkw7YyfWO1Vc0i6YFU1JQef8DV.jpg",
+      "/nFLP0AL8bGQncX7UCbvUQMVsS8J.jpg",
+      "/yWWzmKaprNL9CFhed0WW9TMvvCO.jpg",
+      "/kossSlZHf1REOhDkhRvrz9UgAnf.jpg",
+      "/6Cu3ei1Vb3QJXCFWNAki9iWJp3R.jpg",
+      "/nhJXisl366b4Bw5bEm7ep7Emzjv.jpg",
+      "/ivFof4LxW1T142piy14YF1V5IU7.jpg",
+      "/p9eqIVA1uO1LC0aTlnnfbox7uEa.jpg"
+    ],
+    "backdrop_path": "/tmowA51oykuOdiyqRCP0jGYU1mB.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160,
+    "poster_sem_texto_path": "/frVxXNjphC4rNwslUusrV8zyIMR.jpg",
+    "poster_sem_texto_largura": 1067,
+    "poster_sem_texto_altura": 1600,
+    "galeria_stills": [
+      {
+        "still_path": "/tmowA51oykuOdiyqRCP0jGYU1mB.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/jkkw7YyfWO1Vc0i6YFU1JQef8DV.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/nFLP0AL8bGQncX7UCbvUQMVsS8J.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/6Cu3ei1Vb3QJXCFWNAki9iWJp3R.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/ivFof4LxW1T142piy14YF1V5IU7.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/kossSlZHf1REOhDkhRvrz9UgAnf.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/nhJXisl366b4Bw5bEm7ep7Emzjv.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/p9eqIVA1uO1LC0aTlnnfbox7uEa.jpg",
+        "still_largura": 1600,
+        "still_altura": 900
+      },
+      {
+        "still_path": "/1ey5LnGjCX6XZYSY21XJNdKdxyL.jpg",
+        "still_largura": 1916,
+        "still_altura": 1078
+      },
+      {
+        "still_path": "/3OCsJ4EBJzKikUfhL5P1nzMvVlI.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/kIpGyPLXCVZsUTp42KXc6Dnq4JO.jpg",
+        "still_largura": 1916,
+        "still_altura": 1078
+      },
+      {
+        "still_path": "/oRrc5LY5mirHblp8Ry2Y3YQHAt4.jpg",
+        "still_largura": 1916,
+        "still_altura": 1078
+      }
+    ],
+    "ano_fonte": null,
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "elite-squad-the-enemy-within",
+      "titulo_letterboxd": "Elite Squad: The Enemy Within",
+      "ano_letterboxd": 2010,
+      "tmdb_id_letterboxd": 47931,
+      "tmdb_id_escolhido": 47931,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "alternative_title",
+      "titulo_tmdb_correspondente": "Elite Squad: The Enemy Within",
+      "ano_tmdb": 2010,
+      "ano_divergente": false
+    },
+    "paises": [
+      "BR"
+    ]
+  },
+  "distribuicao": {
+    "n_notas_total": 113300,
+    "por_nivel": {
+      "0.5": 184,
+      "1.0": 373,
+      "1.5": 343,
+      "2.0": 1576,
+      "2.5": 2335,
+      "3.0": 10837,
+      "3.5": 15611,
+      "4.0": 35867,
+      "4.5": 17000,
+      "5.0": 29174
+    },
+    "por_bucket": {
+      "negativas": 2,
+      "medianas": 12,
+      "positivas": 86
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "elite-squad-the-enemy-within",
+    "coletado_em": "2026-12-07T02:13:27-03:00",
+    "versao_coletor": "importacao_manual",
+    "ordenacao_usada": "importacao_manual",
+    "histograma_bruto": {
+      "0.5": 184,
+      "1.0": 373,
+      "1.5": 343,
+      "2.0": 1576,
+      "2.5": 2335,
+      "3.0": 10837,
+      "3.5": 15611,
+      "4.0": 35867,
+      "4.5": 17000,
+      "5.0": 29174
+    },
+    "total_notas": 113300,
+    "contagem_bruta_por_nivel": {
+      "0.5": 23,
+      "1.0": 36,
+      "1.5": 36,
+      "2.0": 36,
+      "2.5": 108,
+      "3.0": 108,
+      "3.5": 36,
+      "4.0": 36,
+      "4.5": 36,
+      "5.0": 36
+    },
+    "ano_lancamento": 2010,
+    "ano_fonte": "importacao_manual",
+    "identidade_letterboxd": {
+      "slug": "elite-squad-the-enemy-within",
+      "titulo": "Elite Squad: The Enemy Within",
+      "ano": 2010,
+      "tmdb_id_letterboxd": 47931,
+      "fonte": "importacao_manual"
+    },
+    "importacao_manual": {
+      "origem": "importacao_manual",
+      "importado_em": "2026-12-07T05:39:52+00:00",
+      "arquivos": {
+        "meta": {
+          "nome": "meta.json",
+          "sha256": "74c0a1b856a27ef4bb2fb871fd430757181c25ae12017e7f64c8403f62fac687"
+        },
+        "reviews": {
+          "nome": "reviews.jsonl",
+          "sha256": "95284de5cd31e0fdae215fabf58639cde5592f58a4cdf2eba85443a5a683c289"
+        }
+      },
+      "n_linhas_arquivo": 491,
+      "n_linhas_descartadas": 0,
+      "linhas_descartadas": [],
+      "n_duplicadas_no_arquivo": 0,
+      "n_ja_existentes_por_id": 0,
+      "n_ja_existentes_por_url": 0,
+      "n_novas": 491,
+      "formato": "espectro-export-v1",
+      "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+      "reviews_sem_data": 16,
+      "janela_temporal": "nao_calculada (depende de data)",
+      "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+      "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+      "texto": "integral declarado pelo exportador (truncada=false)",
+      "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+      "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+    },
+    "paises_tmdb": [
+      "BR"
+    ]
+  },
+  "origem_paginas": {},
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "0.5": 3,
+        "1.0": 6,
+        "1.5": 6,
+        "2.0": 25
+      },
+      "composicao_atingida": {
+        "0.5": 5,
+        "1.0": 12,
+        "1.5": 14,
+        "2.0": 9
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 16,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 37,
+        "min": "2024-05-29",
+        "max": "2026-11-18",
+        "p5": "2024-06-30",
+        "p50": "2026-01-16",
+        "p95": "2026-10-13"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 5,
+          "n_alvo": 3,
+          "n_brutas": 23,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 16,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 16,
+            "excedente_cota": 2,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 12,
+          "n_alvo": 6,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 22,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 22,
+            "excedente_cota": 2,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 14,
+          "n_alvo": 6,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 18,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 18,
+            "excedente_cota": 2,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 9,
+          "n_alvo": 25,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 26,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 26,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Narração em voice-over excessiva e didática",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A narração constante do protagonista é apontada como professoral e irritante, explicando ao público o que é óbvio e tratando o espectador como se precisasse de lições.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Tentativa de corrigir o primeiro filme e falha na autorreflexão",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O filme é visto como uma resposta envergonhada ao primeiro, tentando se redimir, mas soando como desculpa e reproduzindo os mesmos problemas que criticava.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Tom fascista e discurso anti-política ou pró-polícia",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Críticas mencionam que a obra flerta com uma visão de mundo fascista, seja pelo discurso antipolítico, seja pela idealização da polícia, e que isso é problemático.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Didatismo e roteiro raso ou caricato",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O roteiro é descrito como panfletário, maniqueísta e cheio de clichês, com personagens caricatos e uma trama que se perde em explicações óbvias.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Ritmo lento, arrastado e menos envolvente que o primeiro",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A sequência é considerada mais parada, longa e cansativa, perdendo a energia e a crueza do filme original.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Perda da ambiguidade e da crueza do primeiro filme",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A mudança de película para digital e a limpeza estética são vistas como perda da emoção e da ambiguidade que faziam o primeiro filme interessante.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews negativas deste grupo apontam para uma percepção de que a sequência falha ao tentar se distanciar do primeiro filme sem sucesso, soando didática, caricata e com um discurso político raso. A narração excessiva e a perda da crueza original são destacadas como os principais problemas.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 2
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "2.5": 7,
+        "3.0": 33
+      },
+      "composicao_atingida": {
+        "2.5": 17,
+        "3.0": 23
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 10,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 39,
+        "min": "2025-08-25",
+        "max": "2026-12-06",
+        "p5": "2026-02-19",
+        "p50": "2026-09-27",
+        "p95": "2026-11-20"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 17,
+          "n_alvo": 7,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 7,
+          "n_descartadas_curtas": 69,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 7,
+            "abaixo_min_chars": 69,
+            "excedente_cota": 15,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 23,
+          "n_alvo": 33,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 5,
+          "n_descartadas_curtas": 80,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 5,
+            "abaixo_min_chars": 80,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Comparação com o primeiro filme (pior, perde a essência)",
+          "mencoes_aproximadas": 21,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O segundo filme é visto como inferior ao original, com menos ação, ritmo mais lento e perda da essência que tornava o primeiro mais envolvente.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Corrupção política e o sistema",
+          "mencoes_aproximadas": 17,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A obra aborda a corrupção que contamina a política e as instituições, mostrando como o sistema se perpetua e envolve diferentes esferas de poder.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Excesso de narração em voz over",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A narração constante do protagonista é apontada como recurso excessivo que explica a tese do filme de forma repetitiva e cansativa.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Atuação de Wagner Moura",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Wagner Moura é elogiado pela atuação intensa e por sustentar o filme, sendo considerado um dos pontos altos da produção.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Ritmo arrastado e estrutura repetitiva",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A estrutura narrativa com flashbacks e a longa duração tornam o filme arrastado e repetitivo em relação ao anterior.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Mensagem política e discussão sobre segurança pública",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O filme é visto como mais político e ideológico, levantando questões sobre segurança pública, milícias e o papel do Estado.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews medianas destacam uma comparação desfavorável com o primeiro filme, apontando perda de essência, ritmo mais lento e excesso de narração. Ainda assim, reconhecem a competência da atuação de Wagner Moura e a relevância da crítica à corrupção política e ao sistema.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "quantidade_fallback": "aceito",
+      "share_real": 12
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "3.5": 6,
+        "4.0": 15,
+        "4.5": 7,
+        "5.0": 12
+      },
+      "composicao_atingida": {
+        "3.5": 10,
+        "4.0": 7,
+        "4.5": 11,
+        "5.0": 12
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 8,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 39,
+        "min": "2018-06-21",
+        "max": "2026-12-06",
+        "p5": "2026-10-25",
+        "p50": "2026-11-30",
+        "p95": "2026-12-05"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 10,
+          "n_alvo": 6,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 25,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 25,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 7,
+          "n_alvo": 15,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 28,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 28,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 11,
+          "n_alvo": 7,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 25,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 25,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 12,
+          "n_alvo": 12,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 24,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 24,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "crítica política e ao sistema",
+          "mencoes_aproximadas": 30,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As reviews destacam que o filme amplia a crítica para as estruturas políticas e econômicas que sustentam a corrupção, indo além do confronto policial e expondo a relação entre políticos e organizações criminosas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "comparação com o primeiro filme",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews comparam esta sequência ao original, considerando-a mais complexa e politicamente articulada, embora espectadores prefiram o primeiro pela ação ou ambientação.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitas reviews comparam esta sequência ao original, considerando-a mais complexa e politicamente articulada, embora alguns prefiram o primeiro pela ação ou ambientação."
+        },
+        {
+          "tema": "atuação de Wagner Moura",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Comentários elogiam a atuação de Wagner Moura, com espectadores afirmando que ele supera o desempenho do primeiro filme e é um dos pontos altos da produção.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Vários comentários elogiam a atuação de Wagner Moura, com alguns afirmando que ele supera o desempenho do primeiro filme e é um dos pontos altos da produção."
+        },
+        {
+          "tema": "complexidade e realismo da trama",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As reviews apontam que o filme aprofunda a trama ao mostrar a engrenagem real do crime organizado e da corrupção, com uma narrativa mais densa e menos maniqueísta.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "atualidade e relevância",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Comentários destacam que o filme continua atual mesmo anos após o lançamento, retratando problemas estruturais que persistem na sociedade brasileira.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "direção de José Padilha",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews elogiam a direção de José Padilha, considerando-a precisa e eficaz na condução da tensão dramática e na articulação entre entretenimento e crítica social.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews elogiam a direção de José Padilha, considerando-a precisa e eficaz na condução da tensão dramática e na articulação entre entretenimento e crítica social."
+        }
+      ],
+      "observacao_geral": "As reviews positivas destacam principalmente a crítica política e social do filme, a atuação de Wagner Moura e a evolução em relação ao primeiro, valorizando a profundidade e a atualidade da obra.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 86
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 40,
+      "limiar_pp": 22.83
+    },
+    "margem_lift_pp": 22.83,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 7,
+            "de_n": 40,
+            "freq_pct": 17.5,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": "Ritmo lento, arrastado e menos envolvente que o primeiro",
+            "exemplo_parafraseado": "A sequência é considerada mais parada, longa e cansativa, perdendo a energia e a crueza do filme original.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 8,
+            "de_n": 40,
+            "freq_pct": 20.0,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": "Ritmo arrastado e estrutura repetitiva",
+            "exemplo_parafraseado": "A estrutura narrativa com flashbacks e a longa duração tornam o filme arrastado e repetitivo em relação ao anterior.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 2,
+            "de_n": 40,
+            "freq_pct": 5.0,
+            "lift_pp": -15.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 4,
+            "de_n": 40,
+            "freq_pct": 10.0,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 6,
+            "de_n": 40,
+            "freq_pct": 15.0,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": "Atuação de Wagner Moura",
+            "exemplo_parafraseado": "Wagner Moura é elogiado pela atuação intensa e por sustentar o filme, sendo considerado um dos pontos altos da produção.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 9,
+            "de_n": 40,
+            "freq_pct": 22.5,
+            "lift_pp": 7.5,
+            "acima_da_margem": false,
+            "tema": "atuação de Wagner Moura",
+            "exemplo_parafraseado": "Comentários elogiam a atuação de Wagner Moura, com espectadores afirmando que ele supera o desempenho do primeiro filme e é um dos pontos altos da produção.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 4,
+            "de_n": 40,
+            "freq_pct": 10.0,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 8,
+            "de_n": 40,
+            "freq_pct": 20.0,
+            "lift_pp": 10.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 1,
+            "de_n": 40,
+            "freq_pct": 2.5,
+            "lift_pp": -17.5,
+            "acima_da_margem": false,
+            "tema": "direção de José Padilha",
+            "exemplo_parafraseado": "Reviews elogiam a direção de José Padilha, considerando-a precisa e eficaz na condução da tensão dramática e na articulação entre entretenimento e crítica social.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 32,
+            "de_n": 40,
+            "freq_pct": 80.0,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": "Narração em voice-over excessiva e didática",
+            "exemplo_parafraseado": "A narração constante do protagonista é apontada como professoral e irritante, explicando ao público o que é óbvio e tratando o espectador como se precisasse de lições.",
+            "temas_no_mesmo_eixo": [
+              "Didatismo e roteiro raso ou caricato"
+            ]
+          },
+          "medianas": {
+            "mencoes": 33,
+            "de_n": 40,
+            "freq_pct": 82.5,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 29,
+            "de_n": 40,
+            "freq_pct": 72.5,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": "complexidade e realismo da trama",
+            "exemplo_parafraseado": "As reviews apontam que o filme aprofunda a trama ao mostrar a engrenagem real do crime organizado e da corrupção, com uma narrativa mais densa e menos maniqueísta.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 3,
+            "de_n": 40,
+            "freq_pct": 7.5,
+            "lift_pp": 5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 0,
+            "de_n": 40,
+            "freq_pct": 0.0,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": "Excesso de narração em voz over",
+            "exemplo_parafraseado": "A narração constante do protagonista é apontada como recurso excessivo que explica a tese do filme de forma repetitiva e cansativa.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 1,
+            "de_n": 40,
+            "freq_pct": 2.5,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 6,
+            "de_n": 40,
+            "freq_pct": 15.0,
+            "lift_pp": 5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 4,
+            "de_n": 40,
+            "freq_pct": 10.0,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 2,
+            "de_n": 40,
+            "freq_pct": 5.0,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 6,
+            "de_n": 40,
+            "freq_pct": 15.0,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 5,
+            "de_n": 40,
+            "freq_pct": 12.5,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 5,
+            "de_n": 40,
+            "freq_pct": 12.5,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 30,
+            "de_n": 40,
+            "freq_pct": 75.0,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": "Tentativa de corrigir o primeiro filme e falha na autorreflexão",
+            "exemplo_parafraseado": "O filme é visto como uma resposta envergonhada ao primeiro, tentando se redimir, mas soando como desculpa e reproduzindo os mesmos problemas que criticava.",
+            "temas_no_mesmo_eixo": [
+              "Perda da ambiguidade e da crueza do primeiro filme"
+            ]
+          },
+          "medianas": {
+            "mencoes": 28,
+            "de_n": 40,
+            "freq_pct": 70.0,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": "Comparação com o primeiro filme (pior, perde a essência)",
+            "exemplo_parafraseado": "O segundo filme é visto como inferior ao original, com menos ação, ritmo mais lento e perda da essência que tornava o primeiro mais envolvente.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 29,
+            "de_n": 40,
+            "freq_pct": 72.5,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": "comparação com o primeiro filme",
+            "exemplo_parafraseado": "Reviews comparam esta sequência ao original, considerando-a mais complexa e politicamente articulada, embora espectadores prefiram o primeiro pela ação ou ambientação.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": "frequencia",
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 5,
+            "de_n": 40,
+            "freq_pct": 12.5,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 6,
+            "de_n": 40,
+            "freq_pct": 15.0,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 3,
+            "de_n": 40,
+            "freq_pct": 7.5,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 32,
+            "de_n": 40,
+            "freq_pct": 80.0,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": "Tom fascista e discurso anti-política ou pró-polícia",
+            "exemplo_parafraseado": "Críticas mencionam que a obra flerta com uma visão de mundo fascista, seja pelo discurso antipolítico, seja pela idealização da polícia, e que isso é problemático.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 27,
+            "de_n": 40,
+            "freq_pct": 67.5,
+            "lift_pp": -17.5,
+            "acima_da_margem": false,
+            "tema": "Corrupção política e o sistema",
+            "exemplo_parafraseado": "A obra aborda a corrupção que contamina a política e as instituições, mostrando como o sistema se perpetua e envolve diferentes esferas de poder.",
+            "temas_no_mesmo_eixo": [
+              "Mensagem política e discussão sobre segurança pública"
+            ]
+          },
+          "positivas": {
+            "mencoes": 34,
+            "de_n": 40,
+            "freq_pct": 85.0,
+            "lift_pp": 5.0,
+            "acima_da_margem": false,
+            "tema": "crítica política e ao sistema",
+            "exemplo_parafraseado": "As reviews destacam que o filme amplia a crítica para as estruturas políticas e econômicas que sustentam a corrupção, indo além do confronto policial e expondo a relação entre políticos e organizações criminosas.",
+            "temas_no_mesmo_eixo": [
+              "atualidade e relevância"
+            ]
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": null,
+          "positivas": "frequencia"
+        }
+      }
+    ],
+    "contraste": "valorativo",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "execucoes/lotes/13-2026-12-07/elite-squad-the-enemy-within/classificacao/consenso_verificado.jsonl",
+      "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  },
+  "proveniencia_llm": {
+    "sintese": {
+      "provider": "featherless",
+      "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "rotulagem": {
+      "provider": "featherless",
+      "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "classificacao": {
+      "fonte": "execucoes/lotes/13-2026-12-07/elite-squad-the-enemy-within/classificacao/consenso_verificado.jsonl",
+      "sha256": "ea4bd5b86cbc8f3b59f2ace42652995f1df419c6810cd6c6be711ad66b5d68e9"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "se interessa por uma crítica às estruturas políticas e econômicas por trás da corrupção",
+        "tema_origem": "POS-A",
+        "bucket_origem": "positivas",
+        "tema_texto": "crítica política e ao sistema",
+        "rotulo_forca": "a maioria"
+      },
+      {
+        "texto": "procura uma continuação mais elaborada e politicamente articulada, embora prefira o original pela ação",
+        "tema_origem": "POS-B",
+        "bucket_origem": "positivas",
+        "tema_texto": "comparação com o primeiro filme",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "valoriza uma atuação central elogiada como ponto alto e superior à do primeiro filme",
+        "tema_origem": "POS-C",
+        "bucket_origem": "positivas",
+        "tema_texto": "atuação de Wagner Moura",
+        "rotulo_forca": "alguns"
+      },
+      {
+        "texto": "busca um retrato de problemas estruturais que seguem atuais na sociedade brasileira",
+        "tema_origem": "POS-E",
+        "bucket_origem": "positivas",
+        "tema_texto": "atualidade e relevância",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "se incomoda com narração constante que explica o óbvio e soa professoral",
+        "tema_origem": "NEG-A",
+        "bucket_origem": "negativas",
+        "tema_texto": "Narração em voice-over excessiva e didática",
+        "rotulo_forca": "alguns"
+      },
+      {
+        "texto": "evite uma redenção envergonhada que soa como desculpa e repete os mesmos problemas",
+        "tema_origem": "NEG-B",
+        "bucket_origem": "negativas",
+        "tema_texto": "Tentativa de corrigir o primeiro filme e falha na autorreflexão",
+        "rotulo_forca": "alguns"
+      },
+      {
+        "texto": "se incomoda com um discurso antipolítico ou de idealização da polícia de viés fascista",
+        "tema_origem": "NEG-C",
+        "bucket_origem": "negativas",
+        "tema_texto": "Tom fascista e discurso anti-política ou pró-polícia",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 86,
+        "peso_texto": "~86% das notas",
+        "nota_de_amostra": null
+      },
+      "talvez_evite": {
+        "peso_pct": 2,
+        "peso_texto": "~2% das notas",
+        "nota_de_amostra": null
+      }
+    },
+    "peso_meio": null,
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C",
+        "POS-E"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C",
+        "NEG-E"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [],
+      "talvez_evite": [
+        "NEG-E"
+      ]
+    },
+    "descartadas": [
+      {
+        "texto": "se frustra com um ritmo mais parado e cansativo que perde a crueza do original",
+        "tema_origem": "NEG-E",
+        "lado": "talvez_evite",
+        "flags": [
+          "comprimento"
+        ]
+      }
+    ],
+    "sem_condicao_publicavel": [],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": {
+      "n_reprovadas": 3,
+      "n_aplicadas": 2,
+      "n_saltadas_pelo_modelo": 0,
+      "n_descartadas": 1,
+      "n_recusadas_pelo_modelo": 0
+    },
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 4,
+    "indice_escolhido": 2,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 8,
+        "n_flags": 6,
+        "flags": [
+          "comprimento",
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 8,
+        "n_flags": 6,
+        "flags": [
+          "comprimento",
+          "condicao_invertida",
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 8,
+        "n_flags": 3,
+        "flags": [
+          "comprimento",
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 17362,
+      "completion_tokens": 1253,
+      "cache_hit_tokens": 15307,
+      "cache_miss_tokens": 2055
+    },
+    "latencia_s": 7.41,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

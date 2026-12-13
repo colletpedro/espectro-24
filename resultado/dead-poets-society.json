@@ -1,0 +1,1359 @@
+{
+  "slug": "dead-poets-society",
+  "data_coleta": "2026-12-06T19:41:24-03:00",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 4271981,
+  "reviews_url": "https://letterboxd.com/film/dead-poets-society/reviews/",
+  "ficha": {
+    "titulo": "Sociedade dos Poetas Mortos",
+    "sinopse_oficial": "Em 1959 na Welton Academy, uma tradicional escola preparatória, um ex-aluno se torna o novo professor de literatura, mas logo seus métodos de incentivar os alunos a pensarem por si mesmos cria um choque com a ortodoxa direção do colégio, principalmente quando ele fala aos seus alunos sobre a \"Sociedade dos Poetas Mortos\".",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Drama"
+    ],
+    "duracao_min": 128,
+    "diretor": "Peter Weir",
+    "diretor_transliterado": false,
+    "ano": 1989,
+    "data_estreia": "1989-06-02",
+    "fonte": "tmdb",
+    "tmdb_id": 207,
+    "tmdb_fetched_at": "2026-12-07T05:09:13+00:00",
+    "poster_path": "/gMmbJEqEzupp4BYTcRkNsPDPvQE.jpg",
+    "poster_largura": 1000,
+    "poster_altura": 1500,
+    "backdrop_paths": [
+      "/IaglqOQN25OWcOVioWuiPw6FVq.jpg",
+      "/lFIXZpwwlF9hg8NM3RazaIJDuaj.jpg",
+      "/8Lt9ljQ5IruNXtci03Hm7VcDZKe.jpg",
+      "/spPwYKBjeVNzBeGQAzwJbzIxQKv.jpg",
+      "/hpzQHv8cA7j2Dn2CphOFYmllXzj.jpg",
+      "/yYvBNN96Ym3wtPxGCFl7F888WwB.jpg",
+      "/rSzDfniDjqh2TIP9uH7rwi2iRy3.jpg",
+      "/tJRToZBfb52NhF6SMGAe0bWQc6z.jpg",
+      "/foF16sOqopUtyZHEVTdn4owaLKY.jpg",
+      "/aG0K3uaajv0YgbEjqZGGV9skDta.jpg"
+    ],
+    "backdrop_path": "/lFIXZpwwlF9hg8NM3RazaIJDuaj.jpg",
+    "backdrop_largura": 1827,
+    "backdrop_altura": 1028,
+    "poster_sem_texto_path": "/yFALovhyoIEdFvjlCjLrT77W7U9.jpg",
+    "poster_sem_texto_largura": 2000,
+    "poster_sem_texto_altura": 3000,
+    "galeria_stills": [
+      {
+        "still_path": "/lFIXZpwwlF9hg8NM3RazaIJDuaj.jpg",
+        "still_largura": 1827,
+        "still_altura": 1028
+      },
+      {
+        "still_path": "/8Lt9ljQ5IruNXtci03Hm7VcDZKe.jpg",
+        "still_largura": 2631,
+        "still_altura": 1480
+      },
+      {
+        "still_path": "/o4wVY5q84aLD1rgLyavfFTqWP0Y.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/nWmBXOJLd99UaIlLRnAaukDcpR1.jpg",
+        "still_largura": 2364,
+        "still_altura": 1330
+      },
+      {
+        "still_path": "/uBx52GjfzeiLTGdDMwEURAS6z6m.jpg",
+        "still_largura": 1849,
+        "still_altura": 1040
+      },
+      {
+        "still_path": "/4Hs8xYBbeLpTzG5uHmZkIAr2jM0.jpg",
+        "still_largura": 1600,
+        "still_altura": 900
+      },
+      {
+        "still_path": "/5RUH6gtMMfy4iOGIdtSIWey1nJo.jpg",
+        "still_largura": 1842,
+        "still_altura": 1036
+      },
+      {
+        "still_path": "/a09JhRO0mO2RNjfv5d77s9Gayqx.jpg",
+        "still_largura": 2887,
+        "still_altura": 1626
+      },
+      {
+        "still_path": "/hApYoNu0vQBciRnGXAlOmrlc0aG.jpg",
+        "still_largura": 1842,
+        "still_altura": 1036
+      },
+      {
+        "still_path": "/m6wwLdkhaMhLTeQ52lJkhSEwfzg.jpg",
+        "still_largura": 2756,
+        "still_altura": 1550
+      },
+      {
+        "still_path": "/py4xjozNG7uRvxAqdrwfXIzDQar.jpg",
+        "still_largura": 1280,
+        "still_altura": 720
+      },
+      {
+        "still_path": "/vHXhqUA39wiojxbEad9ItdJhxz3.jpg",
+        "still_largura": 2756,
+        "still_altura": 1550
+      }
+    ],
+    "ano_fonte": null,
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "dead-poets-society",
+      "titulo_letterboxd": "Dead Poets Society",
+      "ano_letterboxd": 1989,
+      "tmdb_id_letterboxd": 207,
+      "tmdb_id_escolhido": 207,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "original_title",
+      "titulo_tmdb_correspondente": "Dead Poets Society",
+      "ano_tmdb": 1989,
+      "ano_divergente": false
+    },
+    "paises": [
+      "US"
+    ]
+  },
+  "distribuicao": {
+    "n_notas_total": 4271981,
+    "por_nivel": {
+      "0.5": 3573,
+      "1.0": 9360,
+      "1.5": 6623,
+      "2.0": 36623,
+      "2.5": 39903,
+      "3.0": 226747,
+      "3.5": 294969,
+      "4.0": 1003281,
+      "4.5": 628643,
+      "5.0": 2022259
+    },
+    "por_bucket": {
+      "negativas": 1,
+      "medianas": 6,
+      "positivas": 92
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "dead-poets-society",
+    "coletado_em": "2026-12-06T19:41:24-03:00",
+    "versao_coletor": "importacao_manual",
+    "ordenacao_usada": "importacao_manual",
+    "histograma_bruto": {
+      "0.5": 3573,
+      "1.0": 9360,
+      "1.5": 6623,
+      "2.0": 36623,
+      "2.5": 39903,
+      "3.0": 226747,
+      "3.5": 294969,
+      "4.0": 1003281,
+      "4.5": 628643,
+      "5.0": 2022259
+    },
+    "total_notas": 4271981,
+    "contagem_bruta_por_nivel": {
+      "0.5": 36,
+      "1.0": 36,
+      "1.5": 36,
+      "2.0": 36,
+      "2.5": 108,
+      "3.0": 108,
+      "3.5": 36,
+      "4.0": 36,
+      "4.5": 36,
+      "5.0": 32
+    },
+    "ano_lancamento": 1989,
+    "ano_fonte": "importacao_manual",
+    "identidade_letterboxd": {
+      "slug": "dead-poets-society",
+      "titulo": "Dead Poets Society",
+      "ano": 1989,
+      "tmdb_id_letterboxd": 207,
+      "fonte": "importacao_manual"
+    },
+    "importacao_manual": {
+      "origem": "importacao_manual",
+      "importado_em": "2026-12-07T05:39:42+00:00",
+      "arquivos": {
+        "meta": {
+          "nome": "meta.json",
+          "sha256": "32e4f929d44ed1aa744275dc6e2e064d6a77eaff56014776fa709a63dbb12a85"
+        },
+        "reviews": {
+          "nome": "reviews.jsonl",
+          "sha256": "07e22b77aab4264c5063830be1b5d91ac636dcdbc1679aab5952fb39b3324f8b"
+        }
+      },
+      "n_linhas_arquivo": 500,
+      "n_linhas_descartadas": 0,
+      "linhas_descartadas": [],
+      "n_duplicadas_no_arquivo": 0,
+      "n_ja_existentes_por_id": 0,
+      "n_ja_existentes_por_url": 0,
+      "n_novas": 500,
+      "formato": "espectro-export-v1",
+      "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+      "reviews_sem_data": 22,
+      "janela_temporal": "nao_calculada (depende de data)",
+      "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+      "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+      "texto": "integral declarado pelo exportador (truncada=false)",
+      "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+      "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+    },
+    "paises_tmdb": [
+      "US"
+    ]
+  },
+  "origem_paginas": {},
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "0.5": 2,
+        "1.0": 7,
+        "1.5": 5,
+        "2.0": 26
+      },
+      "composicao_atingida": {
+        "0.5": 7,
+        "1.0": 7,
+        "1.5": 11,
+        "2.0": 15
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 11,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 37,
+        "min": "2026-11-03",
+        "max": "2026-12-06",
+        "p5": "2026-11-15",
+        "p50": "2026-11-28",
+        "p95": "2026-12-05"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 7,
+          "n_alvo": 2,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 26,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 26,
+            "excedente_cota": 1,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 7,
+          "n_alvo": 7,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 26,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 26,
+            "excedente_cota": 1,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 11,
+          "n_alvo": 5,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 22,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 22,
+            "excedente_cota": 1,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 15,
+          "n_alvo": 26,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 21,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 21,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Ritmo lento e tédio",
+          "mencoes_aproximadas": 14,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Espectadores acham o filme arrastado e entediante, com cenas que consideram desnecessárias e longas, levando ao fastio.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitos espectadores acham o filme arrastado e entediante, com cenas que consideram desnecessárias e longas, levando ao fastio."
+        },
+        {
+          "tema": "Superestimado e hype excessivo",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Pessoas sentem que o filme é supervalorizado e não corresponde à fama que tem, especialmente entre fãs na internet.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias pessoas sentem que o filme é supervalorizado e não corresponde à fama que tem, especialmente entre fãs na internet."
+        },
+        {
+          "tema": "Personagens e relacionamentos problemáticos",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Espectadores criticam comportamentos dos personagens, como perseguição e assédio, e consideram os relacionamentos mal desenvolvidos ou desconfortáveis.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Alguns criticam comportamentos dos personagens, como perseguição e assédio, e consideram os relacionamentos mal desenvolvidos ou desconfortáveis."
+        },
+        {
+          "tema": "Desenvolvimento fraco e falta de profundidade",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Espectadores apontam que os personagens e suas histórias carecem de evolução convincente e que o conflito emocional não é bem construído.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Mensagem questionável ou mal executada",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Pessoas acham que a mensagem sobre carpe diem e rebeldia é simplista, irresponsável ou mal transmitida, beirando o clichê.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas pessoas acham que a mensagem sobre carpe diem e rebeldia é simplista, irresponsável ou mal transmitida, beirando o clichê."
+        },
+        {
+          "tema": "Atuações e aspectos técnicos",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Críticas mencionam atuações fracas ou irritantes, direção sem inspiração e fotografia sem destaque, apesar de elogios isolados a Robin Williams.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews negativas destacam tédio, superestimação e problemas de desenvolvimento, com vários espectadores considerando o filme arrastado e com mensagem questionável.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 1
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "2.5": 6,
+        "3.0": 34
+      },
+      "composicao_atingida": {
+        "2.5": 23,
+        "3.0": 17
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 17,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 37,
+        "min": "2017-07-07",
+        "max": "2026-12-06",
+        "p5": "2024-01-27",
+        "p50": "2026-11-28",
+        "p95": "2026-12-06"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 23,
+          "n_alvo": 6,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 4,
+          "n_descartadas_curtas": 79,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 4,
+            "abaixo_min_chars": 79,
+            "excedente_cota": 2,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 17,
+          "n_alvo": 34,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 5,
+          "n_descartadas_curtas": 86,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 5,
+            "abaixo_min_chars": 86,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Expectativa frustrada pela fama",
+          "mencoes_aproximadas": 18,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A expectativa criada pela fama e pelas recomendações não se confirmou, e o filme soou mais simples e menos impactante do que o esperado.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Ritmo lento e partes arrastadas",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O ritmo é inconsistente, com trechos arrastados e cenas que tornam a experiência entediante em certos momentos.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "O ritmo é inconsistente, com trechos arrastados e cenas que tornam a experiência entediante em vários momentos."
+        },
+        {
+          "tema": "Atuação de Robin Williams",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Robin Williams se destaca e traz carisma ao professor, sendo apontado como um dos pontos altos do filme.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Final impactante",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O desfecho é mencionado como forte e emocionante, capaz de redimir parte da experiência mesmo para quem não se envolveu antes.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Roteiro Didático e Personagens Rasos",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O roteiro é visto como simplista e os personagens secundários soam pouco desenvolvidos, o que enfraquece a mensagem.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Mensagem de Carpe Diem e Conformismo",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A mensagem de aproveitar o dia é percebida como superficial ou contraditória, e a abordagem do não conformismo gera debate.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews medianas apontam para uma experiência morna: a expectativa elevada não se sustenta, o ritmo é criticado, mas a atuação de Robin Williams e o final são vistos como pontos positivos. Este grupo destaca a desconexão entre a fama do filme e o impacto pessoal recebido.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "quantidade_fallback": "aceito",
+      "share_real": 6
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 27,
+      "composicao_alvo": {
+        "3.5": 3,
+        "4.0": 10,
+        "4.5": 6,
+        "5.0": 21
+      },
+      "composicao_atingida": {
+        "3.5": 9,
+        "4.0": 7,
+        "4.5": 6,
+        "5.0": 5
+      },
+      "cascata_por_degrau": {
+        "150": 27
+      },
+      "deficit_redistribuido": 6,
+      "distribuicao_pagina_origem": {
+        "n": 27,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 25,
+        "min": "2026-08-18",
+        "max": "2026-12-06",
+        "p5": "2026-09-25",
+        "p50": "2026-12-06",
+        "p95": "2026-12-06"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 9,
+          "n_alvo": 3,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 3,
+          "n_descartadas_curtas": 24,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 3,
+            "abaixo_min_chars": 24,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 7,
+          "n_alvo": 10,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 28,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 28,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 6,
+          "n_alvo": 6,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 30,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 30,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 5,
+          "n_alvo": 21,
+          "n_brutas": 32,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 25,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 25,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Impacto emocional e inspirador",
+          "mencoes_aproximadas": 20,
+          "n_reviews_analisadas": 27,
+          "exemplo_parafraseado": "As reviews deste grupo descrevem a obra como emocionante e transformadora, capaz de despertar reflexões duradouras e um desejo de viver de forma mais autêntica.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Atuação de Robin Williams",
+          "mencoes_aproximadas": 15,
+          "n_reviews_analisadas": 27,
+          "exemplo_parafraseado": "A interpretação de Robin Williams é amplamente elogiada por sua combinação de humor, delicadeza e profundidade, sendo considerada um dos pontos altos do filme.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Mensagem sobre educação e pensamento crítico",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 27,
+          "exemplo_parafraseado": "O filme é visto como uma poderosa crítica ao ensino tradicional e um elogio à educação que estimula a autonomia, a curiosidade e o questionamento.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Carpe Diem e viver intensamente",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 27,
+          "exemplo_parafraseado": "O lema Carpe Diem é destacado como um convite a aproveitar a vida, valorizar a poesia e a beleza, e não se deixar levar por uma existência automática.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Tragédia e carga dramática",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 27,
+          "exemplo_parafraseado": "As reviews mencionam o forte impacto dramático do filme, com momentos que comovem profundamente e deixam uma sensação de tristeza e reflexão.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Personagens e desenvolvimento do grupo",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 27,
+          "exemplo_parafraseado": "A química entre os jovens atores e o desenvolvimento dos personagens são elogiados, destacando a amizade e o apoio mútuo entre eles.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews positivas destacam a força emocional do filme, a atuação marcante de Robin Williams e a mensagem inspiradora sobre educação e liberdade. Este grupo de espectadores enfatiza como a obra provoca reflexões duradouras e um desejo de viver de forma mais intensa.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 92
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 27,
+      "limiar_pp": 27.79
+    },
+    "margem_lift_pp": 27.79,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 10,
+            "de_n": 40,
+            "freq_pct": 25.0,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": "Ritmo lento e tédio",
+            "exemplo_parafraseado": "Espectadores acham o filme arrastado e entediante, com cenas que consideram desnecessárias e longas, levando ao fastio.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 9,
+            "de_n": 40,
+            "freq_pct": 22.5,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": "Ritmo lento e partes arrastadas",
+            "exemplo_parafraseado": "O ritmo é inconsistente, com trechos arrastados e cenas que tornam a experiência entediante em certos momentos.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 0,
+            "de_n": 27,
+            "freq_pct": 0.0,
+            "lift_pp": -25.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 7,
+            "de_n": 40,
+            "freq_pct": 17.5,
+            "lift_pp": -19.5,
+            "acima_da_margem": false,
+            "tema": "Atuações e aspectos técnicos",
+            "exemplo_parafraseado": "Críticas mencionam atuações fracas ou irritantes, direção sem inspiração e fotografia sem destaque, apesar de elogios isolados a Robin Williams.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 13,
+            "de_n": 40,
+            "freq_pct": 32.5,
+            "lift_pp": -4.5,
+            "acima_da_margem": false,
+            "tema": "Atuação de Robin Williams",
+            "exemplo_parafraseado": "Robin Williams se destaca e traz carisma ao professor, sendo apontado como um dos pontos altos do filme.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 10,
+            "de_n": 27,
+            "freq_pct": 37.0,
+            "lift_pp": 4.5,
+            "acima_da_margem": false,
+            "tema": "Atuação de Robin Williams",
+            "exemplo_parafraseado": "A interpretação de Robin Williams é amplamente elogiada por sua combinação de humor, delicadeza e profundidade, sendo considerada um dos pontos altos do filme.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 1,
+            "de_n": 40,
+            "freq_pct": 2.5,
+            "lift_pp": -15.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 7,
+            "de_n": 40,
+            "freq_pct": 17.5,
+            "lift_pp": 2.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 4,
+            "de_n": 27,
+            "freq_pct": 14.8,
+            "lift_pp": -2.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 34,
+            "de_n": 40,
+            "freq_pct": 85.0,
+            "lift_pp": 10.0,
+            "acima_da_margem": false,
+            "tema": "Personagens e relacionamentos problemáticos",
+            "exemplo_parafraseado": "Espectadores criticam comportamentos dos personagens, como perseguição e assédio, e consideram os relacionamentos mal desenvolvidos ou desconfortáveis.",
+            "temas_no_mesmo_eixo": [
+              "Desenvolvimento fraco e falta de profundidade"
+            ]
+          },
+          "medianas": {
+            "mencoes": 30,
+            "de_n": 40,
+            "freq_pct": 75.0,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": "Roteiro Didático e Personagens Rasos",
+            "exemplo_parafraseado": "O roteiro é visto como simplista e os personagens secundários soam pouco desenvolvidos, o que enfraquece a mensagem.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 18,
+            "de_n": 27,
+            "freq_pct": 66.7,
+            "lift_pp": -18.3,
+            "acima_da_margem": false,
+            "tema": "Carpe Diem e viver intensamente",
+            "exemplo_parafraseado": "O lema Carpe Diem é destacado como um convite a aproveitar a vida, valorizar a poesia e a beleza, e não se deixar levar por uma existência automática.",
+            "temas_no_mesmo_eixo": [
+              "Personagens e desenvolvimento do grupo"
+            ]
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 2,
+            "de_n": 40,
+            "freq_pct": 5.0,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 1,
+            "de_n": 40,
+            "freq_pct": 2.5,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 0,
+            "de_n": 27,
+            "freq_pct": 0.0,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 8,
+            "de_n": 40,
+            "freq_pct": 20.0,
+            "lift_pp": -9.6,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 5,
+            "de_n": 40,
+            "freq_pct": 12.5,
+            "lift_pp": -17.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 8,
+            "de_n": 27,
+            "freq_pct": 29.6,
+            "lift_pp": 9.6,
+            "acima_da_margem": false,
+            "tema": "Tragédia e carga dramática",
+            "exemplo_parafraseado": "As reviews mencionam o forte impacto dramático do filme, com momentos que comovem profundamente e deixam uma sensação de tristeza e reflexão.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 15,
+            "de_n": 40,
+            "freq_pct": 37.5,
+            "lift_pp": -47.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 20,
+            "de_n": 40,
+            "freq_pct": 50.0,
+            "lift_pp": -35.2,
+            "acima_da_margem": false,
+            "tema": "Final impactante",
+            "exemplo_parafraseado": "O desfecho é mencionado como forte e emocionante, capaz de redimir parte da experiência mesmo para quem não se envolveu antes.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 23,
+            "de_n": 27,
+            "freq_pct": 85.2,
+            "lift_pp": 35.2,
+            "acima_da_margem": true,
+            "tema": "Impacto emocional e inspirador",
+            "exemplo_parafraseado": "As reviews deste grupo descrevem a obra como emocionante e transformadora, capaz de despertar reflexões duradouras e um desejo de viver de forma mais autêntica.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": "frequencia_e_contraste"
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 10,
+            "de_n": 40,
+            "freq_pct": 25.0,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 14,
+            "de_n": 40,
+            "freq_pct": 35.0,
+            "lift_pp": 10.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 6,
+            "de_n": 27,
+            "freq_pct": 22.2,
+            "lift_pp": -12.8,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 20,
+            "de_n": 40,
+            "freq_pct": 50.0,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": "Superestimado e hype excessivo",
+            "exemplo_parafraseado": "Pessoas sentem que o filme é supervalorizado e não corresponde à fama que tem, especialmente entre fãs na internet.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 24,
+            "de_n": 40,
+            "freq_pct": 60.0,
+            "lift_pp": 10.0,
+            "acima_da_margem": false,
+            "tema": "Expectativa frustrada pela fama",
+            "exemplo_parafraseado": "A expectativa criada pela fama e pelas recomendações não se confirmou, e o filme soou mais simples e menos impactante do que o esperado.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 12,
+            "de_n": 27,
+            "freq_pct": 44.4,
+            "lift_pp": -15.6,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 16,
+            "de_n": 40,
+            "freq_pct": 40.0,
+            "lift_pp": 10.4,
+            "acima_da_margem": false,
+            "tema": "Mensagem questionável ou mal executada",
+            "exemplo_parafraseado": "Pessoas acham que a mensagem sobre carpe diem e rebeldia é simplista, irresponsável ou mal transmitida, beirando o clichê.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 11,
+            "de_n": 40,
+            "freq_pct": 27.5,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": "Mensagem de Carpe Diem e Conformismo",
+            "exemplo_parafraseado": "A mensagem de aproveitar o dia é percebida como superficial ou contraditória, e a abordagem do não conformismo gera debate.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 8,
+            "de_n": 27,
+            "freq_pct": 29.6,
+            "lift_pp": -10.4,
+            "acima_da_margem": false,
+            "tema": "Mensagem sobre educação e pensamento crítico",
+            "exemplo_parafraseado": "O filme é visto como uma poderosa crítica ao ensino tradicional e um elogio à educação que estimula a autonomia, a curiosidade e o questionamento.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      }
+    ],
+    "contraste": "tematico",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "execucoes/lotes/10-11-12-2026-12-07/dead-poets-society/classificacao/consenso_verificado.jsonl",
+      "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  },
+  "proveniencia_llm": {
+    "sintese": {
+      "provider": "featherless",
+      "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "rotulagem": {
+      "provider": "featherless",
+      "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "classificacao": {
+      "fonte": "execucoes/lotes/10-11-12-2026-12-07/dead-poets-society/classificacao/consenso_verificado.jsonl",
+      "sha256": "8280aaf0c3824628c221ec6e0a44aaa18fc1ac8cb2722a9147bed9fce48b34a9"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "busca uma história capaz de emocionar e inspirar mudanças duradouras",
+        "tema_origem": "POS-A",
+        "bucket_origem": "positivas",
+        "tema_texto": "Impacto emocional e inspirador",
+        "rotulo_forca": "a maioria"
+      },
+      {
+        "texto": "aprecia uma atuação que mistura humor, delicadeza e profundidade",
+        "tema_origem": "POS-B",
+        "bucket_origem": "positivas",
+        "tema_texto": "Atuação de Robin Williams",
+        "rotulo_forca": "cerca de metade"
+      },
+      {
+        "texto": "valoriza uma crítica ao ensino tradicional que exalta curiosidade e autonomia",
+        "tema_origem": "POS-C",
+        "bucket_origem": "positivas",
+        "tema_texto": "Mensagem sobre educação e pensamento crítico",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "se envolve com a química entre jovens atores e vínculos de amizade e apoio",
+        "tema_origem": "POS-F",
+        "bucket_origem": "positivas",
+        "tema_texto": "Personagens e desenvolvimento do grupo",
+        "rotulo_forca": "muitos"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "se impacienta com ritmo arrastado e cenas longas que considera dispensáveis",
+        "tema_origem": "NEG-A",
+        "bucket_origem": "negativas",
+        "tema_texto": "Ritmo lento e tédio",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "se desagrada com condutas de perseguição e assédio e com vínculos pouco convincentes",
+        "tema_origem": "NEG-C",
+        "bucket_origem": "negativas",
+        "tema_texto": "Personagens e relacionamentos problemáticos",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 92,
+        "peso_texto": "~92% das notas",
+        "nota_de_amostra": "amostra pequena"
+      },
+      "talvez_evite": {
+        "peso_pct": 1,
+        "peso_texto": "~1% das notas",
+        "nota_de_amostra": null
+      }
+    },
+    "peso_meio": null,
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C",
+        "POS-F"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C",
+        "NEG-E",
+        "NEG-F"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [],
+      "talvez_evite": [
+        "NEG-E",
+        "NEG-F"
+      ]
+    },
+    "descartadas": [
+      {
+        "texto": "acha simplista e irresponsável a mensagem sobre carpe diem e rebeldia",
+        "tema_origem": "NEG-E",
+        "lado": "talvez_evite",
+        "flags": [
+          "exemplo_verbatim"
+        ]
+      },
+      {
+        "texto": "tolera atuações fracas e direção sem inspiração, embora haja elogios a Robin Williams",
+        "tema_origem": "NEG-F",
+        "lado": "talvez_evite",
+        "flags": [
+          "condicao_invertida"
+        ]
+      }
+    ],
+    "sem_condicao_publicavel": [],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": {
+      "n_reprovadas": 3,
+      "n_aplicadas": 1,
+      "n_saltadas_pelo_modelo": 0,
+      "n_descartadas": 2,
+      "n_recusadas_pelo_modelo": 0
+    },
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 4,
+    "indice_escolhido": 0,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 9,
+        "n_flags": 3,
+        "flags": [
+          "condicao_invertida",
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 9,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 9
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 9,
+        "n_flags": 5,
+        "flags": [
+          "comprimento",
+          "condicao_invertida",
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 9,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 9
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 9,
+        "n_flags": 4,
+        "flags": [
+          "condicao_invertida",
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 9,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 9
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 17303,
+      "completion_tokens": 1247,
+      "cache_hit_tokens": 15237,
+      "cache_miss_tokens": 2066
+    },
+    "latencia_s": 5.7,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

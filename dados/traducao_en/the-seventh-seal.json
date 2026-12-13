@@ -32,7 +32,6 @@
   "Temática da morte e da fé": "Theme of death and faith",
   "O filme é descrito como uma meditação sobre a mortalidade e a busca por significado, explorando o medo da morte e a relação do homem com o divino.": "The film is described as a meditation on mortality and the search for meaning, exploring the fear of death and humanity's relationship with the divine.",
   "As atuações são elogiadas, especialmente a de Max von Sydow, e os personagens secundários são vistos como interessantes e bem construídos, cada um com sua perspectiva única.": "The performances are praised, especially Max von Sydow's, and the secondary characters are seen as interesting and well constructed, each with a unique perspective.",
-  "Ritmo e estrutura": "Pacing and structure",
   "Reviews mencionam que o ritmo pode ser lento em certos momentos, mas a estrutura geral e a narrativa são consideradas eficazes.": "Reviews mention that the pace can be slow at times, but the overall structure and narrative are considered effective.",
   "A trilha sonora e o design de som são apontados como elementos que contribuem para a atmosfera envolvente e para a tensão em cenas-chave.": "The soundtrack and sound design are cited as elements that contribute to the immersive atmosphere and to the tension in key scenes.",
   "busca diálogos densos sobre fé, morte e o sentido da existência": "look for dense dialogue about faith, death and the meaning of existence",
@@ -43,5 +42,7 @@
   "evita meditações sobre vida e morte que soam ocos, mas com verniz de profundidade": "avoid meditations on life and death that sound hollow but carry a veneer of depth",
   "não se impressiona com composição visual quando o ritmo e o envolvimento falham": "are not impressed by visual composition when pacing and engagement fail"
  },
- "_orfaos": {}
+ "_orfaos": {
+  "Ritmo e estrutura": "Pacing and structure"
+ }
 }

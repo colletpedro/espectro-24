@@ -15,7 +15,6 @@
   "O casal central é visto como tóxico e o filme romantiza comportamentos questionáveis, com figuras femininas reduzidas a estereótipos.": "The central couple is seen as toxic and the film romanticizes questionable behavior, with female figures reduced to stereotypes.",
   "Expectativa frustrada e hype excessivo": "Frustrated expectations and excessive hype",
   "A obra não corresponde à fama que tem, e pessoas saíram decepcionadas por não sentir o impacto emocional prometido.": "The work doesn't live up to its reputation, and people came away disappointed at not feeling the promised emotional impact.",
-  "Conexão emocional limitada": "Limited emotional connection",
   "Reviews medianas relatam que, apesar de reconhecerem qualidades na obra, não conseguiram se envolver afetivamente com o casal nem se identificar com a história, descrevendo o filme como tecnicamente competente e ainda assim distante do ponto de vista sentimental.": "Mixed reviews report that, despite acknowledging the work's qualities, they couldn't get emotionally invested in the couple or identify with the story, describing the film as technically competent yet emotionally distant.",
   "O ritmo é percebido como lento e certas sequências soam prolongadas, o que prejudica o interesse de quem assiste.": "The pacing is perceived as slow and certain sequences feel drawn out, which hurts the viewer's interest.",
   "Relação central tóxica ou problemática": "Toxic or problematic central relationship",
@@ -42,5 +41,7 @@
   "evita um filme arrastado e repetitivo que dá sono": "avoid a drawn-out, repetitive film that puts you to sleep",
   "se perde com uma estrutura narrativa difícil de acompanhar": "get lost in a narrative structure that is hard to follow"
  },
- "_orfaos": {}
+ "_orfaos": {
+  "Conexão emocional limitada": "Limited emotional connection"
+ }
 }

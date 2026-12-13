@@ -190,7 +190,7 @@ def test_sem_veredito_a_linha_e_a_justificativa_da_home_e_woman_of_fire_mantem_o
         if v and v["classe"].startswith("verdict-absent"):
             # estado sem contraste: o aviso atual, no mesmo lugar
             assert v["texto"].startswith("A amostra analisada deste filme é pequena demais"), slug
-            assert slug in ("woman-of-fire", "teste-degradado"), slug
+            assert slug in ("woman-of-fire", "the-hangover", "teste-degradado"), slug  # the-hangover: 2026-12-13, aval do dono
         elif dados.get("veredito"):
             assert v["origem"] == "veredito"
             assert v["texto"] == dados["veredito"]["texto"], slug

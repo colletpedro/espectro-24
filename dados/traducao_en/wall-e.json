@@ -16,7 +16,6 @@
   "Mensagem ambiental panfletária e simplista": "Preachy, simplistic environmental message",
   "Reviews negativas afirmam que a crítica ao consumismo e ao meio ambiente é panfletária e não aborda causas sistêmicas, soando simplista.": "Negative reviews state that the critique of consumerism and the environment is preachy and does not address systemic causes, coming across as simplistic.",
   "Reviews medianas relatam que o filme arrasta, especialmente no segundo ato, e que chegaram a cochilar ou rewinder cenas por tédio.": "Middling reviews report that the film drags, especially in the second act, and that they even dozed off or rewound scenes out of boredom.",
-  "Expectativa frustrada pela fama": "Expectation frustrated by fame",
   "Este grupo destaca que o filme não corresponde ao hype exagerado, soando superestimado para quem o assistiu sem nostalgia de infância.": "This group highlights that the film does not live up to the exaggerated hype, coming across as overrated for those who watched it without childhood nostalgia.",
   "Robôs fofos, mas romance forçado": "Cute robots, but forced romance",
   "Reviews medianas consideram o casal de robôs adorável, porém o romance central soa exageradamente heterossexual ou obsessivo.": "Middling reviews consider the robot couple adorable, but the central romance comes across as excessively heterosexual or obsessive.",
@@ -46,5 +45,7 @@
   "considera forçada e sem química a história de amor entre os robôs": "find the love story between the robots forced and without chemistry",
   "rejeita crítica ambiental e ao consumismo vista como panfletária e simplista": "reject environmental and consumerism critique seen as preachy and simplistic"
  },
- "_orfaos": {}
+ "_orfaos": {
+  "Expectativa frustrada pela fama": "Expectation frustrated by fame"
+ }
 }

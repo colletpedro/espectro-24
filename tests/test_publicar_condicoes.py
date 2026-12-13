@@ -337,7 +337,13 @@ def test_a_regra_reproduz_as_oito_da_lista_e_so_retem_as_tres_medidas():
     e hype excessivo", `finding-nemo`/NEG-A "Assistido excessivamente, perdendo o encanto" e POS-D "Conexão
     nostálgica e pessoal", `ratatouille`/NEG-D "Superestimado e não é um clássico"). Mesmo diagnóstico, MEDIDO nos 4:
     eixo `expectativa` (inclusive o POS-D), o tema foi PEDIDO em `temas_pedidos`, a R13 o retém e NENHUMA condição
-    publicada do filme tem esse `tema_origem`. Igualdade exata: a regra não mudou uma linha, o catálogo mudou."""
+    publicada do filme tem esse `tema_origem`. Igualdade exata: a regra não mudou uma linha, o catálogo mudou.
+
+    [2026-12-13, lotes 10-13 importados à mão] +3 (`dead-poets-society`/NEG-B "Superestimado e hype excessivo",
+    `good-will-hunting`/NEG-A "superestimado", `inside-out-2015`/POS-C "Público de todas as idades e apelo
+    universal"). Mesmo diagnóstico, MEDIDO nos 3: eixo `expectativa`, o tema foi PEDIDO em `temas_pedidos`, a R13 o
+    retém e NENHUMA condição publicada do filme tem esse `tema_origem`. Igualdade exata: a regra não mudou uma linha,
+    o catálogo mudou."""
     if not (RAIZ / "resultado" / "votacao-3" / "consenso.jsonl").exists():
         pytest.skip("catálogo ausente neste checkout")
     retidos = _temas_retidos_no_catalogo()
@@ -372,6 +378,10 @@ def test_a_regra_reproduz_as_oito_da_lista_e_so_retem_as_tres_medidas():
         ("finding-nemo", "NEG-A"),
         ("finding-nemo", "POS-D"),
         ("ratatouille", "NEG-D"),
+        # os lotes 10-13 importados à mão (2026-12-13; ver o docstring)
+        ("dead-poets-society", "NEG-B"),
+        ("good-will-hunting", "NEG-A"),
+        ("inside-out-2015", "POS-C"),
     }
 
 

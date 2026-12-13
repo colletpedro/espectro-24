@@ -7,7 +7,6 @@
   "Reviews reclamam que o filme se arrasta, com cenas longas e pouca ação, tornando a experiência entediante.": "Reviews complain that the film drags, with long scenes and little action, making the experience boring.",
   "Foco excessivo em estatísticas e burocracia": "Excessive focus on statistics and bureaucracy",
   "O grupo critica que o longa se concentra demais em planilhas, reuniões administrativas e análise de dados, deixando de lado o esporte em si.": "The group criticizes the film for concentrating too much on spreadsheets, administrative meetings and data analysis, leaving the sport itself aside.",
-  "Personagem principal antipático": "Unlikable lead character",
   "O protagonista interpretado por Brad Pitt é descrito como alguém sem carisma e de difícil torcida, o que prejudica o envolvimento com a história.": "The protagonist played by Brad Pitt is described as lacking charisma and hard to root for, which hurts engagement with the story.",
   "Falta de emoção e conexão": "Lack of emotion and connection",
   "Espectadores sentiram que o filme não consegue criar vínculo emocional, com personagens superficiais e uma história que não desperta interesse.": "Viewers felt the film fails to create an emotional bond, with superficial characters and a story that does not spark interest.",
@@ -40,5 +39,7 @@
   "espera atuações fortes e mais espaço para os coadjuvantes": "expect strong performances and more room for the supporting cast",
   "busca uma trama original e diálogos memoráveis, não formulaicos": "look for an original plot and memorable, non-formulaic dialogue"
  },
- "_orfaos": {}
+ "_orfaos": {
+  "Personagem principal antipático": "Unlikable lead character"
+ }
 }
