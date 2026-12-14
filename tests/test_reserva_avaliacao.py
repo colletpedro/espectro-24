@@ -48,3 +48,17 @@ def test_sorteio_e_deterministico():
     a = RA.sortear(pool, perfil, n, 9, 1)
     b = RA.sortear(pool, perfil, n, 9, 1)
     assert a == b and len(a) == 9
+
+
+def test_auditar_candidatos_relata_reservado_e_dev_sem_editar(tmp_path):
+    d = json.loads(RA.RESERVA.read_text(encoding="utf-8"))
+    pasta = tmp_path / "dados_candidatos" / "lote-x"
+    pasta.mkdir(parents=True)
+    arq = pasta / "pares_candidatos.jsonl"
+    linhas = [{"slug": d["reservados"][0], "t": "a b"}, {"slug": d["dev"][0]}, {"slug": "12-angry-men"}]
+    arq.write_text("\n".join(json.dumps(x, ensure_ascii=False) for x in linhas) + "\n", encoding="utf-8")
+    antes = arq.read_bytes()
+    out = RA.auditar_candidatos([tmp_path / "dados_candidatos"])
+    (r,) = out.values()
+    assert r == {"filmes": 3, "reservados": [d["reservados"][0]], "dev": [d["dev"][0]]}
+    assert arq.read_bytes() == antes

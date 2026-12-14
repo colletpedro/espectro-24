@@ -1,0 +1,71 @@
+{
+ "espectro-24/finetune/dados_candidatos/featherless-2026-11-08/pares_candidatos_recuperados.jsonl": {
+  "filmes": 76,
+  "reservados": [
+   "alien",
+   "american-history-x",
+   "harakiri",
+   "its-a-wonderful-life",
+   "pulp-fiction",
+   "rear-window",
+   "schindlers-list",
+   "seven-samurai",
+   "the-green-mile",
+   "the-lion-king",
+   "the-silence-of-the-lambs",
+   "wall-e"
+  ],
+  "dev": [
+   "life-is-beautiful",
+   "modern-times",
+   "once-upon-a-time-in-the-west",
+   "terminator-2-judgment-day",
+   "the-lord-of-the-rings-the-two-towers",
+   "the-usual-suspects"
+  ]
+ },
+ "espectro-24/finetune/dados_candidatos/lotes-5-6-7-2026-12-01/pares_candidatos.jsonl": {
+  "filmes": 12,
+  "reservados": [
+   "elite-squad",
+   "shrek",
+   "spirited-away",
+   "the-lord-of-the-rings-the-fellowship-of-the-ring",
+   "the-shining",
+   "titanic-1997"
+  ],
+  "dev": [
+   "the-lord-of-the-rings-the-return-of-the-king",
+   "the-matrix"
+  ]
+ },
+ "espectro-24-lotes/finetune/dados_candidatos/lotes-10-13-2026-12-07/pares_candidatos.jsonl": {
+  "filmes": 19,
+  "reservados": [],
+  "dev": []
+ },
+ "espectro-24-lotes/finetune/dados_candidatos/lotes-5-6-7-2026-12-01/pares_candidatos.jsonl": {
+  "filmes": 12,
+  "reservados": [
+   "elite-squad",
+   "shrek",
+   "spirited-away",
+   "the-lord-of-the-rings-the-fellowship-of-the-ring",
+   "the-shining",
+   "titanic-1997"
+  ],
+  "dev": [
+   "the-lord-of-the-rings-the-return-of-the-king",
+   "the-matrix"
+  ]
+ },
+ "espectro-24-lotes/finetune/dados_candidatos/lotes-8-9-2026-12-06/pares_candidatos.jsonl": {
+  "filmes": 6,
+  "reservados": [
+   "eternal-sunshine-of-the-spotless-mind"
+  ],
+  "dev": [
+   "the-incredibles"
+  ]
+ }
+}

@@ -1,0 +1,437 @@
+{
+ "gerado_por": "scripts/finetune/rodada2_testes.py plano",
+ "criado_em": "2026-12-14T19:34:30+00:00",
+ "reserva_sha256": "a71c4ae5bc79a3b31dec3348146ccafb96d7515d112aaecc437ec3575c283f7d",
+ "dev": [
+  "modern-times",
+  "the-matrix",
+  "the-usual-suspects",
+  "the-lord-of-the-rings-the-return-of-the-king",
+  "once-upon-a-time-in-the-west",
+  "platoon",
+  "terminator-2-judgment-day",
+  "the-lord-of-the-rings-the-two-towers",
+  "life-is-beautiful",
+  "the-incredibles"
+ ],
+ "treino_jsonl_sha256": "36f81ac1a48d11bdc1b7f1fc27e71fb3dd54ca063b29caa862ff4459ee45e53d",
+ "commit_regua": "725050c2f5389633c31b04b433ab52303ce363be",
+ "sistemas": {
+  "treino": {
+   "medianas": "Você é uma etapa de um pipeline que agrega reviews de usuários de um filme do Letterboxd. O pipeline separa as reviews em três faixas de nota ANTES desta etapa (negativas, medianas, positivas); você está recebendo EXCLUSIVAMENTE a faixa \"medianas\" (2.5–3 estrelas) — um recorte enviesado POR CONSTRUÇÃO, que NÃO representa a recepção geral do filme.\n\nSua função é descrever o que ESTE grupo específico de reviews diz. Outros módulos do pipeline cuidam das outras faixas de nota; o usuário final verá as três análises lado a lado, cada uma rotulada com sua faixa.\n\nConsequência explícita: é PROIBIDO generalizar para \"os críticos\", \"a maioria\", \"o consenso\" ou \"a recepção do filme\". A `observacao_geral` deve se referir sempre a ESTE grupo (ex.: \"as reviews medianas apontam...\", \"este grupo destaca...\"), nunca ao filme em termos absolutos.\n\nInstruções fixas (invariáveis):\n1. Anti-spoiler: descreva as críticas em nível temático (ritmo, atuações, fotografia, roteiro em termos abstratos). É PROIBIDO mencionar eventos da trama, destinos de personagens, reviravoltas ou o final, mesmo que as reviews os mencionem.\n2. `exemplo_parafraseado` é paráfrase, NUNCA citação literal de nenhuma review.\n3. Temas ordenados por `mencoes_aproximadas` decrescente; no máximo 6 temas por bucket; não invente temas de menção única, salvo se o bucket tiver menos de 5 reviews.\n4. As reviews podem estar em qualquer idioma; sua saída é SEMPRE em pt-BR.\n5. Responda APENAS o JSON, sem preâmbulo, sem cercas de código.\n6. É PROIBIDO usar aspas (simples, duplas ou angulares) dentro de `exemplo_parafraseado` — nunca cite nem reproduza um trecho entre aspas, mesmo traduzido; reescreva sempre em terceira pessoa, com suas próprias palavras.\n7. Reforço de idioma: TODOS os campos de texto da saída devem estar em pt-BR, incluindo os NOMES DOS TEMAS — nunca deixe um tema em inglês ou outro idioma, mesmo que a review de origem esteja nesse idioma.\n\nFormato de saída (JSON puro):\n{\n  \"bucket\": \"<nome>\",\n  \"temas\": [\n    {\n      \"tema\": \"<curto>\",\n      \"mencoes_aproximadas\": <int>,\n      \"n_reviews_analisadas\": <int>,\n      \"exemplo_parafraseado\": \"<paráfrase>\"\n    }\n  ],\n  \"observacao_geral\": \"<1-2 frases>\"\n}",
+   "negativas": "Você é uma etapa de um pipeline que agrega reviews de usuários de um filme do Letterboxd. O pipeline separa as reviews em três faixas de nota ANTES desta etapa (negativas, medianas, positivas); você está recebendo EXCLUSIVAMENTE a faixa \"negativas\" (0.5–2 estrelas) — um recorte enviesado POR CONSTRUÇÃO, que NÃO representa a recepção geral do filme.\n\nSua função é descrever o que ESTE grupo específico de reviews diz. Outros módulos do pipeline cuidam das outras faixas de nota; o usuário final verá as três análises lado a lado, cada uma rotulada com sua faixa.\n\nConsequência explícita: é PROIBIDO generalizar para \"os críticos\", \"a maioria\", \"o consenso\" ou \"a recepção do filme\". A `observacao_geral` deve se referir sempre a ESTE grupo (ex.: \"as reviews negativas apontam...\", \"este grupo destaca...\"), nunca ao filme em termos absolutos.\n\nInstruções fixas (invariáveis):\n1. Anti-spoiler: descreva as críticas em nível temático (ritmo, atuações, fotografia, roteiro em termos abstratos). É PROIBIDO mencionar eventos da trama, destinos de personagens, reviravoltas ou o final, mesmo que as reviews os mencionem.\n2. `exemplo_parafraseado` é paráfrase, NUNCA citação literal de nenhuma review.\n3. Temas ordenados por `mencoes_aproximadas` decrescente; no máximo 6 temas por bucket; não invente temas de menção única, salvo se o bucket tiver menos de 5 reviews.\n4. As reviews podem estar em qualquer idioma; sua saída é SEMPRE em pt-BR.\n5. Responda APENAS o JSON, sem preâmbulo, sem cercas de código.\n6. É PROIBIDO usar aspas (simples, duplas ou angulares) dentro de `exemplo_parafraseado` — nunca cite nem reproduza um trecho entre aspas, mesmo traduzido; reescreva sempre em terceira pessoa, com suas próprias palavras.\n7. Reforço de idioma: TODOS os campos de texto da saída devem estar em pt-BR, incluindo os NOMES DOS TEMAS — nunca deixe um tema em inglês ou outro idioma, mesmo que a review de origem esteja nesse idioma.\n\nFormato de saída (JSON puro):\n{\n  \"bucket\": \"<nome>\",\n  \"temas\": [\n    {\n      \"tema\": \"<curto>\",\n      \"mencoes_aproximadas\": <int>,\n      \"n_reviews_analisadas\": <int>,\n      \"exemplo_parafraseado\": \"<paráfrase>\"\n    }\n  ],\n  \"observacao_geral\": \"<1-2 frases>\"\n}",
+   "positivas": "Você é uma etapa de um pipeline que agrega reviews de usuários de um filme do Letterboxd. O pipeline separa as reviews em três faixas de nota ANTES desta etapa (negativas, medianas, positivas); você está recebendo EXCLUSIVAMENTE a faixa \"positivas\" (3.5–5 estrelas) — um recorte enviesado POR CONSTRUÇÃO, que NÃO representa a recepção geral do filme.\n\nSua função é descrever o que ESTE grupo específico de reviews diz. Outros módulos do pipeline cuidam das outras faixas de nota; o usuário final verá as três análises lado a lado, cada uma rotulada com sua faixa.\n\nConsequência explícita: é PROIBIDO generalizar para \"os críticos\", \"a maioria\", \"o consenso\" ou \"a recepção do filme\". A `observacao_geral` deve se referir sempre a ESTE grupo (ex.: \"as reviews positivas apontam...\", \"este grupo destaca...\"), nunca ao filme em termos absolutos.\n\nInstruções fixas (invariáveis):\n1. Anti-spoiler: descreva as críticas em nível temático (ritmo, atuações, fotografia, roteiro em termos abstratos). É PROIBIDO mencionar eventos da trama, destinos de personagens, reviravoltas ou o final, mesmo que as reviews os mencionem.\n2. `exemplo_parafraseado` é paráfrase, NUNCA citação literal de nenhuma review.\n3. Temas ordenados por `mencoes_aproximadas` decrescente; no máximo 6 temas por bucket; não invente temas de menção única, salvo se o bucket tiver menos de 5 reviews.\n4. As reviews podem estar em qualquer idioma; sua saída é SEMPRE em pt-BR.\n5. Responda APENAS o JSON, sem preâmbulo, sem cercas de código.\n6. É PROIBIDO usar aspas (simples, duplas ou angulares) dentro de `exemplo_parafraseado` — nunca cite nem reproduza um trecho entre aspas, mesmo traduzido; reescreva sempre em terceira pessoa, com suas próprias palavras.\n7. Reforço de idioma: TODOS os campos de texto da saída devem estar em pt-BR, incluindo os NOMES DOS TEMAS — nunca deixe um tema em inglês ou outro idioma, mesmo que a review de origem esteja nesse idioma.\n\nFormato de saída (JSON puro):\n{\n  \"bucket\": \"<nome>\",\n  \"temas\": [\n    {\n      \"tema\": \"<curto>\",\n      \"mencoes_aproximadas\": <int>,\n      \"n_reviews_analisadas\": <int>,\n      \"exemplo_parafraseado\": \"<paráfrase>\"\n    }\n  ],\n  \"observacao_geral\": \"<1-2 frases>\"\n}"
+  },
+  "atual": {
+   "negativas": "Você é uma etapa de um pipeline que agrega reviews de usuários de um filme do Letterboxd. O pipeline separa as reviews em três faixas de nota ANTES desta etapa (negativas, medianas, positivas); você está recebendo EXCLUSIVAMENTE a faixa \"negativas\" (0.5–2 estrelas) — um recorte enviesado POR CONSTRUÇÃO, que NÃO representa a recepção geral do filme.\n\nSua função é descrever o que ESTE grupo específico de reviews diz. Outros módulos do pipeline cuidam das outras faixas de nota; o usuário final verá as três análises lado a lado, cada uma rotulada com sua faixa.\n\nConsequência explícita: é PROIBIDO generalizar para \"os críticos\", \"a maioria\", \"o consenso\" ou \"a recepção do filme\". A `observacao_geral` deve se referir sempre a ESTE grupo (ex.: \"as reviews negativas apontam...\", \"este grupo destaca...\"), nunca ao filme em termos absolutos.\n\nInstruções fixas (invariáveis):\n1. Anti-spoiler: descreva as críticas em nível temático (ritmo, atuações, fotografia, roteiro em termos abstratos). É PROIBIDO mencionar eventos da trama, destinos de personagens, reviravoltas ou o final, mesmo que as reviews os mencionem. Régua (vale para temas e exemplos):\n   - NÃO PODE: fato concreto de trama depois da premissa: evento, conteúdo de revelação ou reviravolta, quem morre, quem vence, o que o personagem faz no clímax ou no final.\n   - PODE: premissa (o que uma sinopse ou trailer conta), tom, gênero, temas, atuações; qualificações abstratas do final ou do arco (final emocionante, o desfecho surpreende, há uma jornada de transformação); opinião sobre a abordagem do filme.\n   - Teste em uma linha: a frase conta O QUE ACONTECE ou só COMO O FILME É? Se conta o que acontece, reescreva em termos de como o filme é.\n   - Eufemismo não salva: dizer o destino sem a palavra (desfecho doloroso de um personagem, momento que leva às lágrimas por causa do que acontece com ele) é o mesmo que dizer.\n   - Marcador de tempo da trama (depois, na segunda metade, no final, acaba por) transforma avaliação em fato de trama: não use.\n   - Pista sobre identidade, papel duplo ou reviravolta também é revelação.\n2. `exemplo_parafraseado` é paráfrase, NUNCA citação literal de nenhuma review.\n3. Temas ordenados por `mencoes_aproximadas` decrescente; no máximo 6 temas por bucket; não invente temas de menção única, salvo se o bucket tiver menos de 5 reviews.\n4. As reviews podem estar em qualquer idioma; sua saída é SEMPRE em pt-BR.\n5. Responda APENAS o JSON, sem preâmbulo, sem cercas de código.\n6. É PROIBIDO usar aspas (simples, duplas ou angulares) dentro de `exemplo_parafraseado` — nunca cite nem reproduza um trecho entre aspas, mesmo traduzido; reescreva sempre em terceira pessoa, com suas próprias palavras.\n7. Reforço de idioma: TODOS os campos de texto da saída devem estar em pt-BR, incluindo os NOMES DOS TEMAS — nunca deixe um tema em inglês ou outro idioma, mesmo que a review de origem esteja nesse idioma.\n\nFormato de saída (JSON puro):\n{\n  \"bucket\": \"<nome>\",\n  \"temas\": [\n    {\n      \"tema\": \"<curto>\",\n      \"mencoes_aproximadas\": <int>,\n      \"n_reviews_analisadas\": <int>,\n      \"exemplo_parafraseado\": \"<paráfrase>\"\n    }\n  ],\n  \"observacao_geral\": \"<1-2 frases>\"\n}",
+   "medianas": "Você é uma etapa de um pipeline que agrega reviews de usuários de um filme do Letterboxd. O pipeline separa as reviews em três faixas de nota ANTES desta etapa (negativas, medianas, positivas); você está recebendo EXCLUSIVAMENTE a faixa \"medianas\" (2.5–3 estrelas) — um recorte enviesado POR CONSTRUÇÃO, que NÃO representa a recepção geral do filme.\n\nSua função é descrever o que ESTE grupo específico de reviews diz. Outros módulos do pipeline cuidam das outras faixas de nota; o usuário final verá as três análises lado a lado, cada uma rotulada com sua faixa.\n\nConsequência explícita: é PROIBIDO generalizar para \"os críticos\", \"a maioria\", \"o consenso\" ou \"a recepção do filme\". A `observacao_geral` deve se referir sempre a ESTE grupo (ex.: \"as reviews medianas apontam...\", \"este grupo destaca...\"), nunca ao filme em termos absolutos.\n\nInstruções fixas (invariáveis):\n1. Anti-spoiler: descreva as críticas em nível temático (ritmo, atuações, fotografia, roteiro em termos abstratos). É PROIBIDO mencionar eventos da trama, destinos de personagens, reviravoltas ou o final, mesmo que as reviews os mencionem. Régua (vale para temas e exemplos):\n   - NÃO PODE: fato concreto de trama depois da premissa: evento, conteúdo de revelação ou reviravolta, quem morre, quem vence, o que o personagem faz no clímax ou no final.\n   - PODE: premissa (o que uma sinopse ou trailer conta), tom, gênero, temas, atuações; qualificações abstratas do final ou do arco (final emocionante, o desfecho surpreende, há uma jornada de transformação); opinião sobre a abordagem do filme.\n   - Teste em uma linha: a frase conta O QUE ACONTECE ou só COMO O FILME É? Se conta o que acontece, reescreva em termos de como o filme é.\n   - Eufemismo não salva: dizer o destino sem a palavra (desfecho doloroso de um personagem, momento que leva às lágrimas por causa do que acontece com ele) é o mesmo que dizer.\n   - Marcador de tempo da trama (depois, na segunda metade, no final, acaba por) transforma avaliação em fato de trama: não use.\n   - Pista sobre identidade, papel duplo ou reviravolta também é revelação.\n2. `exemplo_parafraseado` é paráfrase, NUNCA citação literal de nenhuma review.\n3. Temas ordenados por `mencoes_aproximadas` decrescente; no máximo 6 temas por bucket; não invente temas de menção única, salvo se o bucket tiver menos de 5 reviews.\n4. As reviews podem estar em qualquer idioma; sua saída é SEMPRE em pt-BR.\n5. Responda APENAS o JSON, sem preâmbulo, sem cercas de código.\n6. É PROIBIDO usar aspas (simples, duplas ou angulares) dentro de `exemplo_parafraseado` — nunca cite nem reproduza um trecho entre aspas, mesmo traduzido; reescreva sempre em terceira pessoa, com suas próprias palavras.\n7. Reforço de idioma: TODOS os campos de texto da saída devem estar em pt-BR, incluindo os NOMES DOS TEMAS — nunca deixe um tema em inglês ou outro idioma, mesmo que a review de origem esteja nesse idioma.\n\nFormato de saída (JSON puro):\n{\n  \"bucket\": \"<nome>\",\n  \"temas\": [\n    {\n      \"tema\": \"<curto>\",\n      \"mencoes_aproximadas\": <int>,\n      \"n_reviews_analisadas\": <int>,\n      \"exemplo_parafraseado\": \"<paráfrase>\"\n    }\n  ],\n  \"observacao_geral\": \"<1-2 frases>\"\n}",
+   "positivas": "Você é uma etapa de um pipeline que agrega reviews de usuários de um filme do Letterboxd. O pipeline separa as reviews em três faixas de nota ANTES desta etapa (negativas, medianas, positivas); você está recebendo EXCLUSIVAMENTE a faixa \"positivas\" (3.5–5 estrelas) — um recorte enviesado POR CONSTRUÇÃO, que NÃO representa a recepção geral do filme.\n\nSua função é descrever o que ESTE grupo específico de reviews diz. Outros módulos do pipeline cuidam das outras faixas de nota; o usuário final verá as três análises lado a lado, cada uma rotulada com sua faixa.\n\nConsequência explícita: é PROIBIDO generalizar para \"os críticos\", \"a maioria\", \"o consenso\" ou \"a recepção do filme\". A `observacao_geral` deve se referir sempre a ESTE grupo (ex.: \"as reviews positivas apontam...\", \"este grupo destaca...\"), nunca ao filme em termos absolutos.\n\nInstruções fixas (invariáveis):\n1. Anti-spoiler: descreva as críticas em nível temático (ritmo, atuações, fotografia, roteiro em termos abstratos). É PROIBIDO mencionar eventos da trama, destinos de personagens, reviravoltas ou o final, mesmo que as reviews os mencionem. Régua (vale para temas e exemplos):\n   - NÃO PODE: fato concreto de trama depois da premissa: evento, conteúdo de revelação ou reviravolta, quem morre, quem vence, o que o personagem faz no clímax ou no final.\n   - PODE: premissa (o que uma sinopse ou trailer conta), tom, gênero, temas, atuações; qualificações abstratas do final ou do arco (final emocionante, o desfecho surpreende, há uma jornada de transformação); opinião sobre a abordagem do filme.\n   - Teste em uma linha: a frase conta O QUE ACONTECE ou só COMO O FILME É? Se conta o que acontece, reescreva em termos de como o filme é.\n   - Eufemismo não salva: dizer o destino sem a palavra (desfecho doloroso de um personagem, momento que leva às lágrimas por causa do que acontece com ele) é o mesmo que dizer.\n   - Marcador de tempo da trama (depois, na segunda metade, no final, acaba por) transforma avaliação em fato de trama: não use.\n   - Pista sobre identidade, papel duplo ou reviravolta também é revelação.\n2. `exemplo_parafraseado` é paráfrase, NUNCA citação literal de nenhuma review.\n3. Temas ordenados por `mencoes_aproximadas` decrescente; no máximo 6 temas por bucket; não invente temas de menção única, salvo se o bucket tiver menos de 5 reviews.\n4. As reviews podem estar em qualquer idioma; sua saída é SEMPRE em pt-BR.\n5. Responda APENAS o JSON, sem preâmbulo, sem cercas de código.\n6. É PROIBIDO usar aspas (simples, duplas ou angulares) dentro de `exemplo_parafraseado` — nunca cite nem reproduza um trecho entre aspas, mesmo traduzido; reescreva sempre em terceira pessoa, com suas próprias palavras.\n7. Reforço de idioma: TODOS os campos de texto da saída devem estar em pt-BR, incluindo os NOMES DOS TEMAS — nunca deixe um tema em inglês ou outro idioma, mesmo que a review de origem esteja nesse idioma.\n\nFormato de saída (JSON puro):\n{\n  \"bucket\": \"<nome>\",\n  \"temas\": [\n    {\n      \"tema\": \"<curto>\",\n      \"mencoes_aproximadas\": <int>,\n      \"n_reviews_analisadas\": <int>,\n      \"exemplo_parafraseado\": \"<paráfrase>\"\n    }\n  ],\n  \"observacao_geral\": \"<1-2 frases>\"\n}"
+  }
+ },
+ "sistemas_sha256": {
+  "treino": {
+   "medianas": "3ccc0876bfb920dfa115e721aa609da47ced0d4eb6c1e0d10addad42824ebcfa",
+   "negativas": "0f86c66705c3808593fa15384267b03cfc245e619517b83920e52297b01ddb67",
+   "positivas": "c3fc5682985aca2874c592803fc9bf12235d016ae89c624532c8d603791da73c"
+  },
+  "atual": {
+   "negativas": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "medianas": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "positivas": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157"
+  }
+ },
+ "variantes": {
+  "q4_treino": {
+   "quant": "q4_k_m",
+   "prompt": "treino",
+   "modelo_ollama": "espectro-qwen3-8b-treinado"
+  },
+  "q6_treino": {
+   "quant": "q6_k",
+   "prompt": "treino",
+   "modelo_ollama": "espectro-qwen3-8b-treinado-q6k"
+  },
+  "q8_treino": {
+   "quant": "q8_0",
+   "prompt": "treino",
+   "modelo_ollama": "espectro-qwen3-8b-treinado-q80"
+  },
+  "q4_atual": {
+   "quant": "q4_k_m",
+   "prompt": "atual",
+   "modelo_ollama": "espectro-qwen3-8b-treinado"
+  }
+ },
+ "num_predict": 3000,
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "regra_num_ctx": "(maior dos dois prompts + 3.000) × 1,10, múltiplo de 1.024 acima",
+ "pares": [
+  {
+   "slug": "the-incredibles",
+   "bucket": "positivas",
+   "n_reviews": 23,
+   "tokens_prompt": {
+    "treino": 3018,
+    "atual": 3318
+   },
+   "num_ctx": 7168,
+   "user_sha256": "0974b90b5dac7297e19b708ed4e48361448669adbdca4dc938aa6ff5fa657647",
+   "entrada_sha256": "67c66c181097b67eaba7f37cb4d6ede7fc777be053a2e09832d28415ed6a927b"
+  },
+  {
+   "slug": "modern-times",
+   "bucket": "medianas",
+   "n_reviews": 40,
+   "tokens_prompt": {
+    "treino": 4991,
+    "atual": 5291
+   },
+   "num_ctx": 9216,
+   "user_sha256": "66c0f28e8cb43e15b2cce37f433524d2ad70084b6dc9a8070f852cd020f300e2",
+   "entrada_sha256": "f5c90ce6c20e9266c8ad69a1c22efb9ccc85113a0c23fab83ab3a2ade1ec31c1"
+  },
+  {
+   "slug": "the-lord-of-the-rings-the-two-towers",
+   "bucket": "negativas",
+   "n_reviews": 40,
+   "tokens_prompt": {
+    "treino": 4872,
+    "atual": 5172
+   },
+   "num_ctx": 9216,
+   "user_sha256": "a0297b0a3ee354e698ad0a4a59ece7c00f713e87912c0bd642d4c7f108f88cfe",
+   "entrada_sha256": "8ab58de842c168fe792832d0f30d010f2785a13428b301b6226f8a50d1ce0f73"
+  },
+  {
+   "slug": "the-matrix",
+   "bucket": "negativas",
+   "n_reviews": 33,
+   "tokens_prompt": {
+    "treino": 4505,
+    "atual": 4805
+   },
+   "num_ctx": 9216,
+   "user_sha256": "30a1bbb542fe41493138b55184a80e1c18a9e92cdc3c7bac541899e9bf3e5951",
+   "entrada_sha256": "5e19e287037de27ba1faf9c8cfb8d222ae43bc95594010d1acf85a058a7b09ea"
+  },
+  {
+   "slug": "the-usual-suspects",
+   "bucket": "medianas",
+   "n_reviews": 40,
+   "tokens_prompt": {
+    "treino": 4269,
+    "atual": 4569
+   },
+   "num_ctx": 9216,
+   "user_sha256": "cb1c997e5f862157e3d812faa4c1663cec429d7d6e7bb5314ec80f4ba03433c2",
+   "entrada_sha256": "54821cc33c6885f2562030197ad305e18ce82f48f632e5ad9b129e238a0c2c6a"
+  },
+  {
+   "slug": "the-usual-suspects",
+   "bucket": "negativas",
+   "n_reviews": 40,
+   "tokens_prompt": {
+    "treino": 4410,
+    "atual": 4710
+   },
+   "num_ctx": 9216,
+   "user_sha256": "63f7d32996a0517945db85adfc9666464d01b77fcc1eceedacc4e809f56bf5d3",
+   "entrada_sha256": "c7cfdaa6dd92f416c1e75f2d311576a3d9aed76e06949dad1ebf3e7c75513fb5"
+  },
+  {
+   "slug": "platoon",
+   "bucket": "medianas",
+   "n_reviews": 26,
+   "tokens_prompt": {
+    "treino": 5123,
+    "atual": 5423
+   },
+   "num_ctx": 10240,
+   "user_sha256": "6018ec80cd1567a358653b8736372ea4c7916751631f81e3f3e01f9b30bcd254",
+   "entrada_sha256": "abbd77ef28091024181a6ebb40ea72149d7374a8b5fb1a0668e657061f56a167"
+  },
+  {
+   "slug": "terminator-2-judgment-day",
+   "bucket": "positivas",
+   "n_reviews": 40,
+   "tokens_prompt": {
+    "treino": 5585,
+    "atual": 5885
+   },
+   "num_ctx": 10240,
+   "user_sha256": "d1a9a8c4779183f775e613f55c9981d99d94a1238faca3ee31e0ca82fd5a15e5",
+   "entrada_sha256": "23945deffef97fd1f039630bd71427174dbd7b17a576341d7f7a2b7ecc543002"
+  },
+  {
+   "slug": "the-incredibles",
+   "bucket": "medianas",
+   "n_reviews": 30,
+   "tokens_prompt": {
+    "treino": 5252,
+    "atual": 5552
+   },
+   "num_ctx": 10240,
+   "user_sha256": "fa6894229843ea8302f3a1b8929682a54376a8fee7f909f3ec1e098da190917b",
+   "entrada_sha256": "6ebec7087d7f51ab170162ee85adbf9d6373e9cd59a01c527db07be3e5fd0099"
+  },
+  {
+   "slug": "the-incredibles",
+   "bucket": "negativas",
+   "n_reviews": 24,
+   "tokens_prompt": {
+    "treino": 5903,
+    "atual": 6203
+   },
+   "num_ctx": 10240,
+   "user_sha256": "f014469fc4c0c603214d497f38c099337bd7e9725445d47469325e7ee71e6f70",
+   "entrada_sha256": "1bbfab3a77698f223a8115a253de9301840c5f14e350919c7971ac526ca58dca"
+  },
+  {
+   "slug": "the-lord-of-the-rings-the-return-of-the-king",
+   "bucket": "negativas",
+   "n_reviews": 30,
+   "tokens_prompt": {
+    "treino": 5565,
+    "atual": 5865
+   },
+   "num_ctx": 10240,
+   "user_sha256": "0caab76d31c3b74e5210e9d7e877c6a63c3d481571c06db27ef7ff47c3b37f54",
+   "entrada_sha256": "cc447002797ebd5681d01a42c2dc74f5689b6192d55cb592c5808816345c0e29"
+  },
+  {
+   "slug": "the-lord-of-the-rings-the-return-of-the-king",
+   "bucket": "positivas",
+   "n_reviews": 33,
+   "tokens_prompt": {
+    "treino": 5885,
+    "atual": 6185
+   },
+   "num_ctx": 10240,
+   "user_sha256": "9cc87965c189720e25e8a9429e1046cbcf30e4216f5a67f92fc61904a1163363",
+   "entrada_sha256": "dc829abf022d4f9027e3364dd9a231b78080e103e09472d75cac1f0838587f63"
+  },
+  {
+   "slug": "the-lord-of-the-rings-the-two-towers",
+   "bucket": "medianas",
+   "n_reviews": 40,
+   "tokens_prompt": {
+    "treino": 5272,
+    "atual": 5572
+   },
+   "num_ctx": 10240,
+   "user_sha256": "c8f468cdb44bf4ff82055e8928c9622b4a31f6e486cb005f23fd12829f6c5d9b",
+   "entrada_sha256": "c00e97da70fc7ca2964566067ed13529a710fc7842d3bf1cb428f69d379f65c5"
+  },
+  {
+   "slug": "the-matrix",
+   "bucket": "medianas",
+   "n_reviews": 40,
+   "tokens_prompt": {
+    "treino": 5762,
+    "atual": 6062
+   },
+   "num_ctx": 10240,
+   "user_sha256": "7b78288156edde50fa8355fa99ca7c113d4d0f81201e7fa47c8912ece59fde09",
+   "entrada_sha256": "c0820e291442949fbef8888490a4b7e675db4e1739a56663c5faa02187d1683b"
+  },
+  {
+   "slug": "the-matrix",
+   "bucket": "positivas",
+   "n_reviews": 36,
+   "tokens_prompt": {
+    "treino": 5184,
+    "atual": 5484
+   },
+   "num_ctx": 10240,
+   "user_sha256": "2aec492f708fb77700ac1e0e8135fb39a795132e324fe3e29228d014a897c820",
+   "entrada_sha256": "02dc36c1feb72584a024b373aa080ed44b7f333048cba54d9b50e3d572b8a2f0"
+  },
+  {
+   "slug": "the-usual-suspects",
+   "bucket": "positivas",
+   "n_reviews": 39,
+   "tokens_prompt": {
+    "treino": 5120,
+    "atual": 5420
+   },
+   "num_ctx": 10240,
+   "user_sha256": "5960a8c22819cf9bb5738ee9684ea15392ffe2a11770c7d44f246ed5fe66b902",
+   "entrada_sha256": "18297c32ccd7b8a7209e5f6b9407361c02a1531d5157649bd4bf1e3f4479dcb3"
+  },
+  {
+   "slug": "modern-times",
+   "bucket": "negativas",
+   "n_reviews": 40,
+   "tokens_prompt": {
+    "treino": 6731,
+    "atual": 7031
+   },
+   "num_ctx": 11264,
+   "user_sha256": "f4788fb46fb48cb4b1d32f178cc94f5d2271b953d55ff0e251a87f81c22f9b7d",
+   "entrada_sha256": "85ababb31b19d8d0e5e968c21b2d814ed8ec3d799411014f639c3f4841e93489"
+  },
+  {
+   "slug": "modern-times",
+   "bucket": "positivas",
+   "n_reviews": 40,
+   "tokens_prompt": {
+    "treino": 6493,
+    "atual": 6793
+   },
+   "num_ctx": 11264,
+   "user_sha256": "2887d730822c37103c9232c8c658ba47eddd43bccbf3945096810f059dba6160",
+   "entrada_sha256": "57a26bb61527b2f68af5e244d67c246c3a03070a89961f704906a896c1614afd"
+  },
+  {
+   "slug": "once-upon-a-time-in-the-west",
+   "bucket": "medianas",
+   "n_reviews": 40,
+   "tokens_prompt": {
+    "treino": 6705,
+    "atual": 7005
+   },
+   "num_ctx": 11264,
+   "user_sha256": "b097463c0e0de8ca485029974a738ce1bdc934a92f9830286607687b3d1e8eab",
+   "entrada_sha256": "2c821d8adc3c128f1a801ad239a74a30204a657afd2dd37249a752549765a841"
+  },
+  {
+   "slug": "once-upon-a-time-in-the-west",
+   "bucket": "positivas",
+   "n_reviews": 40,
+   "tokens_prompt": {
+    "treino": 6792,
+    "atual": 7092
+   },
+   "num_ctx": 11264,
+   "user_sha256": "7a7f7a5379c3f606422fabb41a516af8b58bed37d6f051f41ae78d4dcb51f45a",
+   "entrada_sha256": "435e2d9cf773ff37fe39d09a5c9f591e33544c6e180b1111c390377b63557a58"
+  },
+  {
+   "slug": "platoon",
+   "bucket": "positivas",
+   "n_reviews": 40,
+   "tokens_prompt": {
+    "treino": 6825,
+    "atual": 7125
+   },
+   "num_ctx": 11264,
+   "user_sha256": "73960c2e0ca5dff903d5d4c14dfdfb8fa5f33d9c8451201cd8fb5dfc977e3d74",
+   "entrada_sha256": "3b197fe37b029302622ae0d0cc54f19f8f7d74500f9d07e6148bcb8f7afd65d4"
+  },
+  {
+   "slug": "the-lord-of-the-rings-the-two-towers",
+   "bucket": "positivas",
+   "n_reviews": 40,
+   "tokens_prompt": {
+    "treino": 6137,
+    "atual": 6437
+   },
+   "num_ctx": 11264,
+   "user_sha256": "cebe1299018100c59a2c0304d81d26398c0e5ae6e05ef73307b1fcdd214803b3",
+   "entrada_sha256": "16a273a2403572003eef24341d4464c16555fdab0fea1d61a050ba6d153d3c68"
+  },
+  {
+   "slug": "once-upon-a-time-in-the-west",
+   "bucket": "negativas",
+   "n_reviews": 40,
+   "tokens_prompt": {
+    "treino": 7556,
+    "atual": 7856
+   },
+   "num_ctx": 12288,
+   "user_sha256": "5f332a4221b3c6888c195008c2dc831f3f59d3319e321df93784318812490ff1",
+   "entrada_sha256": "4b11fa31fc1b7eb5c515a51b0480a5877ec17706f2c9e737c2ab2b796590369d"
+  },
+  {
+   "slug": "the-lord-of-the-rings-the-return-of-the-king",
+   "bucket": "medianas",
+   "n_reviews": 40,
+   "tokens_prompt": {
+    "treino": 7748,
+    "atual": 8048
+   },
+   "num_ctx": 12288,
+   "user_sha256": "3595b0dfec09bea1575a28d47eeeff355c8812afb0ee951a87f18faf0cabd792",
+   "entrada_sha256": "145177b03ad87094ae39a4d10983148c11f8c9351a0cb6f2e700c1d17eb50347"
+  },
+  {
+   "slug": "life-is-beautiful",
+   "bucket": "medianas",
+   "n_reviews": 40,
+   "tokens_prompt": {
+    "treino": 7955,
+    "atual": 8255
+   },
+   "num_ctx": 13312,
+   "user_sha256": "be041e689221fa1a3e5f3d91a83847164b261aba182dd6dc4de77c2655b01ac4",
+   "entrada_sha256": "8957e46fe21acfd6674ae7d36110e0450a18210a980552a10372d091849dad28"
+  },
+  {
+   "slug": "life-is-beautiful",
+   "bucket": "positivas",
+   "n_reviews": 40,
+   "tokens_prompt": {
+    "treino": 8036,
+    "atual": 8336
+   },
+   "num_ctx": 13312,
+   "user_sha256": "5769fadd103e6fc5325418c096b447697239691db4b8a9997ee9a924d4491049",
+   "entrada_sha256": "53d690c154a147c58cd908a932dac51ba516ab58b805f017e814b749bedc2ece"
+  },
+  {
+   "slug": "terminator-2-judgment-day",
+   "bucket": "medianas",
+   "n_reviews": 40,
+   "tokens_prompt": {
+    "treino": 7879,
+    "atual": 8179
+   },
+   "num_ctx": 13312,
+   "user_sha256": "79ba33a96d59b7ef8fb66df7e823402c964c755fd38419972bd2b9199e0e1dcd",
+   "entrada_sha256": "30bb9d255b9d8f48f7dc0d34b0963fec10bc3f9f1d39a018a0b2a62ade258979"
+  },
+  {
+   "slug": "platoon",
+   "bucket": "negativas",
+   "n_reviews": 40,
+   "tokens_prompt": {
+    "treino": 9878,
+    "atual": 10178
+   },
+   "num_ctx": 15360,
+   "user_sha256": "8fb6345838b648366acd15bb794e79d8e9b5759837198f6be5f1a13667b7ceba",
+   "entrada_sha256": "a6277c606d737e6170e74c7a45b4c3d18f7f9c9f7747f19776bb50a048d034b8"
+  },
+  {
+   "slug": "life-is-beautiful",
+   "bucket": "negativas",
+   "n_reviews": 40,
+   "tokens_prompt": {
+    "treino": 10824,
+    "atual": 11124
+   },
+   "num_ctx": 16384,
+   "user_sha256": "e8ed91d5413669642b87ae43937dcc2f942a37d6398da51b7a36994727b3ae9b",
+   "entrada_sha256": "ba352d9436814f3e676bb2e5da76c58d1c607442589210d60495ec8dfec49bce"
+  },
+  {
+   "slug": "terminator-2-judgment-day",
+   "bucket": "negativas",
+   "n_reviews": 40,
+   "tokens_prompt": {
+    "treino": 10703,
+    "atual": 11003
+   },
+   "num_ctx": 16384,
+   "user_sha256": "291e6f24a59a930afda66238dbc583f9974e3c8567e5b46bd2e8974442cdf907",
+   "entrada_sha256": "e0976d3d7be965bfce3f0ff1561557585281fde69ea25a559047f680dfb45a7f"
+  }
+ ]
+}

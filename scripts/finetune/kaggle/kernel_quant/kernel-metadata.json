@@ -1,0 +1,15 @@
+{
+ "id": "USUARIO/espectro24-finetune-quant-qwen3",
+ "title": "espectro24 finetune quant qwen3",
+ "code_file": "exportar_quant.py",
+ "language": "python",
+ "kernel_type": "script",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_internet": true,
+ "machine_shape": "NvidiaTeslaT4",
+ "dataset_sources": [],
+ "competition_sources": [],
+ "kernel_sources": ["USUARIO/espectro24-finetune-treino-qwen3"],
+ "model_sources": []
+}

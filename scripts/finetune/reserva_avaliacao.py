@@ -169,13 +169,33 @@ def gerar(publicados_path: Path, bruto_dir: Path, consenso_path: Path) -> dict:
     }
 
 
+def auditar_candidatos(pastas: list[Path], caminho: Path = RESERVA) -> dict:
+    """Quais registros de `dados_candidatos/*/pares_candidatos*.jsonl` têm filme reservado ou dev.
+    Só relata: nenhum registro é editado (são de outra frente). A guarda que vale é `recusar_reservados`
+    no montador do dataset."""
+    d = ler(caminho)
+    res, dev = set(d["reservados"]), set(d["dev"])
+    out = {}
+    for pasta in pastas:
+        for arq in sorted(pasta.glob("*/pares_candidatos*.jsonl")):
+            slugs = {json.loads(l)["slug"] for l in arq.read_text(encoding="utf-8").split("\n") if l.strip()}
+            out[f"{pasta}/{arq.parent.name}/{arq.name}"] = {
+                "filmes": len(slugs), "reservados": sorted(slugs & res), "dev": sorted(slugs & dev)}
+    return out
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--gerar", action="store_true")
+    ap.add_argument("--auditar", nargs="+", type=Path, metavar="PASTA_DADOS_CANDIDATOS",
+                    help="relata registros candidatos com filme reservado ou dev (não edita nada)")
     ap.add_argument("--saida", type=Path, default=RESERVA)
     a = ap.parse_args()
+    if a.auditar:
+        print(json.dumps(auditar_candidatos(a.auditar), ensure_ascii=False, indent=1))
+        return
     if not a.gerar:
-        ap.error("use --gerar")
+        ap.error("use --gerar ou --auditar")
     d = gerar(PRINCIPAL / "dados" / "publicados.json",
               PRINCIPAL / "dados" / "bruto",
               PRINCIPAL / "resultado" / "votacao-3" / "consenso_verificado.jsonl")
