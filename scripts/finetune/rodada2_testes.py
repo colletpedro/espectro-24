@@ -60,7 +60,7 @@ MODELOS = {"q4_k_m": "espectro-qwen3-8b-treinado",
 VARIANTES = {"q4_treino": ("q4_k_m", "treino"), "q6_treino": ("q6_k", "treino"),
              "q8_treino": ("q8_0", "treino"), "q4_atual": ("q4_k_m", "atual")}
 # revisor LLM (indicador; negativo na validação, finetune/revisor/RELATORIO.md)
-TETO_REVISOR_USD = "0.10"
+TETO_REVISOR_USD = "0.05"     # aval do dono, 2026-12-14
 
 
 SRC_MAIN: Path | None = None
@@ -301,8 +301,10 @@ def cmd_gerar(a) -> None:
     quant, prompt = VARIANTES[a.variante]
     plano = ler(ARQ_PLANO)
     reserva = ler(ARQ_RESERVA)
-    if K.sha256_arquivo(ARQ_RESERVA) != plano["reserva_sha256"]:
-        raise SystemExit("a reserva mudou depois do plano")
+    # a reserva pode crescer (v2, 2026-12-14) sem invalidar o plano: o que conta é o dev ser o mesmo e
+    # nenhum filme do plano ter virado reservado
+    if sorted(reserva["dev"]) != sorted(plano["dev"]):
+        raise SystemExit("o dev da reserva mudou depois do plano")
     recusar_fora_do_dev({p["slug"] for p in plano["pares"]}, reserva)
     atual_aqui = {b: S.build_system_prompt(b) for b in BUCKETS}
     if {b: K.sha256_texto(t) for b, t in atual_aqui.items()} != plano["sistemas_sha256"]["atual"]:

@@ -1,12 +1,12 @@
 # Comandos — rodada 2, Fase 0: testes baratos (a) quantização e (b) descompasso de prompt
 
-Data: 2026-12-14. Quem roda é o dono. **Nada é treinado.** Etiquetas: **MEDIDO**, **ESTIMADO**.
+Data: 2026-12-14 (revisto depois das decisões do dono: reserva v2 de 40, revisor até US$ 0,05). Quem roda é o dono. **Nada é treinado.** Etiquetas: **MEDIDO**, **ESTIMADO**.
 Código: `scripts/finetune/rodada2_testes.py` e `scripts/finetune/kaggle/kernel_quant/` (branch `finetune`).
-Testes: `tests/test_rodada2_testes.py` (bloco do llama.cpp idêntico ao do `treino.py`, sha do adaptador e do Q4 = os
+Testes: `tests/test_rodada2_testes.py` e `tests/test_reserva_avaliacao.py`, 20 testes (bloco do llama.cpp idêntico ao do `treino.py`, sha do adaptador e do Q4 = os
 do `log.json` da rodada 1, plano só com `dev`, recusa de reservado, Modelfile só com o `FROM` trocado).
 
 **O plano já está feito (MEDIDO, Mac, 2026-12-14):** `finetune/rodada2/testes/plano.json`
-(sha256 `3685d5a3…`), 30 buckets dos 10 filmes `dev` da reserva, `num_ctx` de 7.168 a 16.384. As entradas
+(sha256 `3685d5a3…`), 30 buckets dos 10 filmes `dev` da reserva (o dev não mudou na v2; o `gerar` confere), `num_ctx` de 7.168 a 16.384. As entradas
 congeladas estão em `testes/entrada/` e são o que o Windows lê. Não refaça o plano.
 
 Variantes (30 buckets cada; ESTIMADO ~7 h de Windows no total, ver §4):
@@ -59,7 +59,7 @@ Remove-Item Env:GEMINI_API_KEY, Env:GEMINI_API_KEY_PROD, Env:TMDB_API_KEY, Env:D
 .\venv\Scripts\python.exe -m pytest -q tests/test_rodada2_testes.py tests/test_reserva_avaliacao.py
 ```
 
-A última linha tem de terminar em `16 passed`. Se não, ⏸ PARE.
+A última linha tem de terminar em `20 passed`. Se não, ⏸ PARE.
 
 Fecho, depois de cada commit no Windows:
 
@@ -136,7 +136,7 @@ livre mínima.
 
 Revisor congelado v2 (`finetune/revisor/congelado.json`; o script confere o sha do prompt), só nos bullets
 de `q4_treino` e `q4_atual` (20 chamadas + até 20 retentativas de formato). **ESTIMADO US$ 0,015–0,03**
-(57 chamadas custaram US$ 0,0401 em 01/12). Teto no código: US$ 0,10. Lembrete: na validação o revisor foi
+(57 chamadas custaram US$ 0,0401 em 01/12). Teto no código: **US$ 0,05** (aval do dono, 2026-12-14). Lembrete: na validação o revisor foi
 NEGATIVO para spoiler (recall 0,50, precisão 0,75; n = 6). O número serve só como indicador, nunca como gate.
 
 ```bash

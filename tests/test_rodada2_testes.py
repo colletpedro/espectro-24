@@ -103,3 +103,14 @@ def test_modelfile_so_troca_o_from(tmp_path):
 def test_revisor_exige_aval():
     with pytest.raises(SystemExit, match="aval"):
         T.cmd_revisor(type("A", (), {"aval_do_dono": False, "main": "."})())
+
+
+def test_teto_do_revisor_e_o_do_aval():
+    assert T.TETO_REVISOR_USD == "0.05"
+
+
+def test_plano_continua_valido_com_a_reserva_v2():
+    plano = json.loads(T.ARQ_PLANO.read_text(encoding="utf-8"))
+    reserva = json.loads(T.ARQ_RESERVA.read_text(encoding="utf-8"))
+    assert reserva["versao"] == 2 and sorted(reserva["dev"]) == sorted(plano["dev"])
+    T.recusar_fora_do_dev({p["slug"] for p in plano["pares"]}, reserva)

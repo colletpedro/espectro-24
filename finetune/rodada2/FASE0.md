@@ -397,3 +397,76 @@ Os números de §2.4 são de 07/12 e **não foram recontados**. Desde então, lo
 
 ⏸ **PARE: o dono decide §5, §8.2 (tamanho da reserva), o plano do Featherless (§8.3) e se roda os testes (a)/(b)
 (`COMANDOS_FASE0.md`) antes do gate da rodada 2.**
+
+---
+
+## 9. Decisões do dono sobre a Fase 0 (2026-12-14)
+
+### 9.1 Reserva v2: 40 filmes (FEITO, commit próprio `7116351`)
+
+- Leitura da decisão: a reserva **total** passa a 40. Os 23 da v1 e os 10 do dev ficam. Os **17 novos** foram
+  sorteados entre os **40 candidatos** que a decisão nomeia: os 19 dos lotes 10-13 e os 21 livres da v1.
+- Mesma semente (**20261207**) e mesma estratificação (perfil do consenso × tercil de `n_reviews`, tercis
+  calculados entre os candidatos, alocação pelo maior resto). Todos os candidatos estão `etapa2`, então o estrato
+  é só o tercil: 6 / 5 / 6.
+- Dados: árvore de `origin/main` `5e3c3b9`, extraída por `git archive`. Os brutos dos lotes 10-13 não estão no
+  checkout principal (`9a05baf`).
+- Sorteados: avengers-infinity-war, back-to-the-future, die-hard, hotel-rwanda, jurassic-park,
+  leon-the-professional, no-country-for-old-men, one-flew-over-the-cuckoos-nest, shrek-2, star-wars, the-batman,
+  the-intouchables, the-pianist, the-seventh-seal, the-sixth-sense, the-terminator, up. Dos 17, 7 são dos lotes 10-13.
+- O arquivo agora tem `reservado_desde` (a data de cada filme: 2026-12-07 ou 2026-12-14). Nenhum dos 50
+  (reserva + dev) foi visto por modelo local (testado). O plano dos testes baratos continua válido: o dev não mudou.
+- **Poder com 40 (ESTIMADO, §8.2):** a preferência cega detecta desvio de ±14,3 a ±16,2 pp em torno de 50% na
+  síntese (3 buckets por filme, ICC de 0 a 0,2) e de ±9,4 a ±13,0 pp nas condições (7 por filme).
+- **Limitação de recepção, declarada no TCC (MEDIDO, média do `histograma_bruto` do Letterboxd):** o pool de
+  candidatos (v1 + lotes 10-13, 73 filmes) vai de **3,73** (`the-conjuring`) a **4,59** estrelas. Os 40
+  reservados vão de **3,76 a 4,54**; 35 estão em ≥ 4,0 e 4 abaixo de 4,0, e `grave-of-the-fireflies` não tem
+  histograma. **A faixa de 3,74–4,59 de §8.1 era só o pool v1**; com os lotes 10-13 o mínimo do pool cai para
+  3,73. A reserva não tem filme mal recebido, e o resultado vale para filmes bem avaliados.
+
+### 9.2 Lotes revisados à mão (141 e 366): fora do treino (DECISÃO)
+
+- **Não entram em treino em nenhum papel**: nem como alvo de SFT, nem como lado "escolhido" de par de
+  preferência, porque derivam de texto do Gemini.
+- **Entram como referência de avaliação das condições** (`docs/arquivo-de-estudos/revisao-condicoes/`), ao lado
+  do gabarito.
+- PROPOSTO para a Fase 1: o montador do dataset da rodada 2 recusa qualquer texto desses lotes (pelo id do item),
+  como já recusa reservado. Hoje nenhum montador os lê.
+
+### 9.3 Trava da frente de lotes (FEITO em main `47adb6e`; suíte 3179 passed; autorizado pelo dono)
+
+- `scripts/gerar_candidatos_sintese_featherless.py` ganhou `reserva_avaliacao()`, que lê
+  `finetune/rodada2/AVALIACAO_RESERVADA.json` da árvore irmã (reservados e dev, com `reservado_desde`), e
+  `violacoes_reserva()`.
+- `tests/test_dados_candidatos.py` ganhou dois testes. Um reprova registro feito **no dia da reserva ou depois**
+  que contenha o filme, e também par de reservado marcado como incorporado ao treino. O outro, sintético, prova que
+  a trava pega os dois casos. `exclusoes()` não mudou, e os dados não foram tocados.
+- **`eternal-sunshine-of-the-spotless-mind` e `the-incredibles` continuam onde estão** (registro
+  `lotes-8-9-2026-12-06`). O registro foi feito em **2026-12-06** e os dois foram reservados em **2026-12-07**:
+  quando o registro nasceu, a reserva não existia. Editar o registro mudaria dado versionado, o que a decisão
+  proíbe. Eles não podem virar treino por duas barreiras: `incorporado_ao_treino: false` (testado) e
+  `recusar_reservados` no montador. Pelo mesmo motivo ficam:
+  - 8 filmes da v1 (6 reservados e 2 dev) e 2 da v2 no registro dos lotes 5-7 (2026-12-02);
+  - 1 da v2 (`no-country-for-old-men`) no registro dos lotes 8-9;
+  - 7 da v2 no registro dos lotes 10-13 (2026-12-13).
+  Qualquer registro novo com filme reservado agora reprova.
+- Limite: o montador da rodada 1 (`montar_dataset_treino.py`) recusa reservado só no split de treino e
+  validação, que é congelado. O montador da rodada 2 tem de chamar `recusar_reservados` sobre TODO slug que
+  ler, inclusive os dos registros candidatos (PROPOSTO, Fase 1).
+
+### 9.4 14B: fora da ablação (DECISÃO)
+
+Restrição de hardware registrada (conta em §8.5): o pico estimado é de ~15–16 GiB a 12.288 tokens, contra
+14,56 GiB utilizáveis numa T4. No notebook, o Q4_K_M de ~9,0 GB deixaria ~1,7 GB de RAM livre, abaixo da guarda
+de 2 GB. Sem E1 de memória: a decisão dispensa.
+
+### 9.5 Testes baratos: rodam antes do gate (DECISÃO)
+
+O roteiro é `COMANDOS_FASE0.md`. O revisor de spoiler está autorizado até **US$ 0,05**: é o teto no código
+(`TETO_REVISOR_USD`), e o ESTIMADO é US$ 0,015–0,03.
+
+### 9.6 Featherless: plano da conta (PENDENTE)
+
+A mensagem do dono veio com o campo em branco (`[PREENCHER com o plano do dono]`). Até a resposta, a
+elegibilidade das saídas via Featherless segue "sim pelo texto, com a ressalva do plano" (§8.3). Isso não bloqueia
+os testes baratos: eles não usam saída do Featherless em treino.
