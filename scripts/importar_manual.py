@@ -62,6 +62,7 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import html.parser
 import json
 import re
 import shutil
@@ -115,6 +116,51 @@ class IdentidadeDivergente(ImportacaoRecusada):
 # --------------------------------------------------------------------------
 # normalização e validação (funções puras)
 # --------------------------------------------------------------------------
+
+# HTML no texto da review (decisão da master, 2026-12-14). O lote 10 trouxe as reviews longas — as que
+# a listagem do Letterboxd recolhe, contadas como `cortadas` no manifesto — com o texto integral em HTML
+# cru (`<p>`, `<br />`, `<i>`, `<a href=...>`, `&#039;`, `&quot;`). A review com HTML é convertida para
+# texto puro ANTES de gravar o bruto, de forma determinística: `<p>` e `<br>` viram quebra de linha, as
+# demais tags saem (o link fica só com o texto dele) e as entidades são decodificadas. Se, depois da
+# conversão, sobrar qualquer tag (ex.: `&lt;p&gt;` decodificado), o arquivo é recusado.
+# Só NOMES DE ELEMENTO HTML contam como tag: texto do autor entre sinais de menor e maior ("<shrug>",
+# "<Todos moriremos>", "<waves hands vaguely at the distance>", achados na varredura de 2026-12-14) não é
+# HTML e fica como está.
+ELEMENTOS_HTML = ("a", "abbr", "b", "big", "blockquote", "br", "center", "cite", "code", "del", "div", "em",
+                  "font", "h1", "h2", "h3", "h4", "h5", "h6", "hr", "i", "iframe", "img", "ins", "li", "ol",
+                  "p", "pre", "q", "s", "small", "span", "strike", "strong", "sub", "sup", "table", "td",
+                  "th", "tr", "u", "ul")
+RE_TAG = re.compile(r"</?(?:" + "|".join(ELEMENTOS_HTML) + r")(?:\s[^<>]*)?/?>", re.IGNORECASE)
+RE_ENTIDADE = re.compile(r"&(?:#[0-9]+|#[xX][0-9A-Fa-f]+|[A-Za-z][A-Za-z0-9]{1,31});")
+
+
+class _TextoDeHtml(html.parser.HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.partes: list[str] = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag in ("p", "br"):
+            self.partes.append("\n")
+
+    def handle_startendtag(self, tag, attrs):
+        self.handle_starttag(tag, attrs)
+
+    def handle_data(self, data):
+        self.partes.append(data)
+
+
+def tem_html(texto: str) -> bool:
+    return bool(RE_TAG.search(texto) or RE_ENTIDADE.search(texto))
+
+
+def texto_de_html(texto: str) -> str:
+    """Texto puro de uma review em HTML. Função pura e determinística."""
+    conv = _TextoDeHtml()
+    conv.feed(texto)
+    conv.close()
+    return "".join(conv.partes).strip()
+
 
 def normalizar_slug(valor: str) -> str:
     """`/film/boogie-nights/` -> `boogie-nights` (também aceita URL completa)."""
@@ -321,7 +367,8 @@ def _normalizar_export_2026_12(linha: dict, n_linha: int,
 
 def validar_review(linha: dict, n_linha: int, slug: str,
                    ids_exportados: dict | None = None,
-                   formato: str | None = None) -> ReviewBruta:
+                   formato: str | None = None,
+                   convertidas: list | None = None) -> ReviewBruta:
     if not isinstance(linha, dict):
         raise ImportacaoRecusada(f"linha {n_linha}: não é um objeto")
     if formato == FORMATO_V1:
@@ -356,6 +403,15 @@ def validar_review(linha: dict, n_linha: int, slug: str,
         raise ImportacaoRecusada(
             f"linha {n_linha}: review_id de outro usuário ({m.group(1)!r} != {linha['usuario']!r})")
     texto = linha["review"]
+    if tem_html(texto):
+        texto = texto_de_html(texto)
+        if convertidas is not None:
+            convertidas.append(rid)
+    if RE_TAG.search(texto):
+        raise ImportacaoRecusada(
+            f"linha {n_linha}: sobrou tag HTML depois da conversão ({RE_TAG.search(texto).group(0)!r})")
+    if not texto.strip():
+        raise LinhaDescartada("review_vazia")
     return ReviewBruta(
         id=rid, nivel=nota, texto=texto, n_chars=len(texto),
         spoiler_flag=linha["spoiler"], pagina_origem=1,
@@ -367,7 +423,8 @@ def validar_review(linha: dict, n_linha: int, slug: str,
 def ler_reviews(caminho: Path, slug: str,
                 descartes: list[dict] | None = None,
                 ids_exportados: dict | None = None,
-                formato: str | None = None) -> list[ReviewBruta]:
+                formato: str | None = None,
+                convertidas: list | None = None) -> list[ReviewBruta]:
     """Lê o jsonl INTEIRO. Linha corrompida recusa o arquivo (aqui NÃO se ignora
     linha ruim em silêncio: o material é pequeno e foi feito à mão). A exceção
     estreita é `LinhaDescartada`: a linha sai e vai para `descartes` (linha e
@@ -388,7 +445,7 @@ def ler_reviews(caminho: Path, slug: str,
         except ValueError as e:
             raise ImportacaoRecusada(f"linha {i}: JSON inválido ({e})")
         try:
-            brutas.append(validar_review(obj, i, slug, ids_exportados, formato))
+            brutas.append(validar_review(obj, i, slug, ids_exportados, formato, convertidas))
         except LinhaDescartada as e:
             if descartes is not None:
                 descartes.append({"linha": i, "motivo": str(e)})
@@ -581,7 +638,8 @@ def importar(arq_meta: Path, arq_reviews: Path, *,
     if formato == FORMATO_V1 and arq_meta.parent.name != slug and arq_meta.name == "meta.json":
         raise ImportacaoRecusada(
             f"pasta {arq_meta.parent.name!r} não é o slug do meta ({slug!r})")
-    brutas = ler_reviews(arq_reviews, slug, descartes, ids_exportados, formato)
+    convertidas: list[str] = []
+    brutas = ler_reviews(arq_reviews, slug, descartes, ids_exportados, formato, convertidas)
 
     ids_no_arquivo: dict[str, ReviewBruta] = {}
     duplicadas_no_arquivo = 0
@@ -629,7 +687,8 @@ def importar(arq_meta: Path, arq_reviews: Path, *,
               "n_duplicadas_no_arquivo": duplicadas_no_arquivo,
               "n_ja_existentes_por_id": ja_por_id,
               "n_ja_existentes_por_url": ja_por_url,
-              "n_novas": len(novas)}
+              "n_novas": len(novas),
+              "n_reviews_convertidas_de_html": len(convertidas)}
     if formato:
         resumo["formato"] = formato
     if ids_exportados:

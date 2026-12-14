@@ -774,3 +774,81 @@ def test_cli_lote_valido_grava_todos(tmp_path, monkeypatch):
         ficha_fn=_ficha_ok, paises_fn=_paises_ok))
     assert IM.main(["--lote", str(pasta)]) == 0
     assert sorted(p.name for p in (tmp_path / "bruto").iterdir()) == ["a-filme", "b-filme"]
+
+
+# --- HTML no texto (decisão da master, 2026-12-14) -------------------------
+# Casos reais do lote 10 (`Lotes Letterboxd/lote-10`): as reviews longas, que a listagem do Letterboxd
+# recolhe (o `cortadas` do manifesto), vieram com o texto integral em HTML cru.
+
+LOTE10_AIW = (  # /hbyd1634/film/avengers-infinity-war/
+    "<p>On ne doit jamais occulter les mauvais coté de ce film : trop de blabla, aucun interet a ce que Hulk "
+    "ne se transforme pas, les tribus du Wakanda ne servent qu&#039;a faire le nombre, les méchants qui bossent "
+    "pour Thanos sont un peu en cartons...<br />Passé cela, ce film est exaltant et excitant pour tout fan de "
+    "comics qui se respecte.<br />Le charisme et l&#039;aura de Thanos y est pour beaucoup.</p>")
+LOTE10_AIW_TEXTO = (
+    "On ne doit jamais occulter les mauvais coté de ce film : trop de blabla, aucun interet a ce que Hulk "
+    "ne se transforme pas, les tribus du Wakanda ne servent qu'a faire le nombre, les méchants qui bossent "
+    "pour Thanos sont un peu en cartons...\nPassé cela, ce film est exaltant et excitant pour tout fan de "
+    "comics qui se respecte.\nLe charisme et l'aura de Thanos y est pour beaucoup.")
+LOTE10_NWH = (  # trecho de /ece_ece/film/spider-man-no-way-home/: blockquote, <i>, <b>, &lt;3
+    "<p>HE&#039;S A REALLY GOOD LAWYERRR smashed his twenty seconds of screentime &lt;3<br />i hadn&#039;t "
+    "even realized</p><blockquote><p><i>so get on your phones, scour the internet, and... scooby-doo this "
+    "shit</i></p></blockquote><p>can&#039;t believe this era was <b>5 YEARS AGO<br /></b>three spider-mans</p>")
+LOTE10_NWH_TEXTO = (
+    "HE'S A REALLY GOOD LAWYERRR smashed his twenty seconds of screentime <3\ni hadn't even realized\n"
+    "so get on your phones, scour the internet, and... scooby-doo this shit\ncan't believe this era was "
+    "5 YEARS AGO\nthree spider-mans")
+LOTE10_LINK = (  # início de /amm1040/film/spider-man-no-way-home/1/
+    "<p><b>Watch series: <a href=\"https://letterboxd.com/amm1040/tag/series:-stupid-fucking-mcu/diary/\" "
+    "rel=\"nofollow\">The Stupid fucking MCU (I am also stupid for doing this)</a>, #36</b></p>")
+
+
+@pytest.mark.parametrize("html,texto", [
+    (LOTE10_AIW, LOTE10_AIW_TEXTO),
+    (LOTE10_NWH, LOTE10_NWH_TEXTO),
+    (LOTE10_LINK, "Watch series: The Stupid fucking MCU (I am also stupid for doing this), #36"),
+    ("<p>uma estética <i>cozy</i>, mas</p><p>Y el &quot;quidditch&quot; &amp; tal</p>",
+     "uma estética cozy, mas\nY el \"quidditch\" & tal"),
+])
+def test_html_vira_texto_puro_de_forma_deterministica(html, texto):
+    assert IM.tem_html(html)
+    assert IM.texto_de_html(html) == texto
+    assert IM.texto_de_html(html) == IM.texto_de_html(html)
+    assert not IM.RE_TAG.search(texto)
+
+
+@pytest.mark.parametrize("plano", [
+    "Texto de teste com bastante conteudo.", "amo <3 demais", "nota 4 > nota 3", "R&D sem ponto e vírgula",
+    # texto do autor entre < > em brutos reais (varredura de 2026-12-14): não é HTML
+    "*<waves hands vaguely at the distance>*", "<Todos moriremos>", "Que lindo <shrug>"])
+def test_texto_sem_html_nao_e_tocado(plano, tmp_path):
+    assert not IM.tem_html(plano)
+    rel = _importar(tmp_path, _meta(), [_rev("ana", texto=plano)])
+    assert rel["n_reviews_convertidas_de_html"] == 0
+    _, reviews = carregar("filme-x", raiz=tmp_path / "bruto")
+    assert reviews[0].texto == plano
+
+
+def test_importacao_converte_antes_de_gravar_e_o_meta_conta(tmp_path):
+    rel = _importar(tmp_path, _meta(), [_rev("ana", texto=LOTE10_AIW), _rev("bia", texto=LOTE10_NWH),
+                                        _rev("cai")])
+    assert rel["n_reviews_convertidas_de_html"] == 2
+    meta, reviews = carregar("filme-x", raiz=tmp_path / "bruto")
+    assert meta["importacao_manual"]["n_reviews_convertidas_de_html"] == 2
+    por_id = {r.id.split("/")[1]: r for r in reviews}
+    assert por_id["ana"].texto == LOTE10_AIW_TEXTO and por_id["ana"].n_chars == len(LOTE10_AIW_TEXTO)
+    assert por_id["bia"].texto == LOTE10_NWH_TEXTO
+    bruto = (tmp_path / "bruto" / "filme-x" / "reviews.jsonl").read_text(encoding="utf-8")
+    assert "&#039;" not in bruto and "<p>" not in bruto and "<br" not in bruto
+
+
+def test_tag_que_sobra_depois_da_conversao_recusa_o_arquivo(tmp_path):
+    """`&lt;p&gt;` decodificado vira `<p>`: sobrou tag, o arquivo inteiro é recusado e nada é gravado."""
+    with pytest.raises(IM.ImportacaoRecusada, match="sobrou tag HTML"):
+        _importar(tmp_path, _meta(), [_rev("ana"), _rev("bia", texto="&lt;p&gt;oi&lt;/p&gt;")])
+    assert not (tmp_path / "bruto" / "filme-x").exists()
+
+
+def test_review_que_so_tinha_html_vazio_e_descartada(tmp_path):
+    rel = _importar(tmp_path, _meta(), [_rev("ana"), _rev("bia", texto="<p></p><br />")])
+    assert rel["n_novas"] == 1 and rel["n_linhas_descartadas"] == 1
