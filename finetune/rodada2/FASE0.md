@@ -1,6 +1,6 @@
 # FASE 0 — rodada 2 (inventário, licenças, reserva, testes baratos preparados)
 
-Data: 2026-12-07. Etiquetas: **MEDIDO** (lido de arquivo ou calculado sobre o disco), **ESTIMADO** (conta sobre preço ou tamanho registrado), **PROPOSTO** (decisão a tomar no gate), **NÃO VERIFICADO** (não foi possível checar nesta fase).
+Data: 2026-12-07; complemento em 2026-12-14 (§8), que fecha as pendências de §7 que não dependiam do dono. Etiquetas: **MEDIDO** (lido de arquivo ou calculado sobre o disco), **ESTIMADO** (conta sobre preço ou tamanho registrado), **PROPOSTO** (decisão a tomar no gate), **NÃO VERIFICADO** (não foi possível checar nesta fase).
 
 Nada foi treinado. Nenhuma chamada paga foi feita (teto de US$ 1,00 não usado; os preços vêm do catálogo do Featherless de 2026-11-08 já salvo no repositório). Nada foi publicado.
 
@@ -128,7 +128,7 @@ Os valores são ordens de grandeza: não contam repetições, retentativas e os 
 
 ## 4. Testes baratos (preparados; o dono roda no Windows; **nada rodado**)
 
-Os scripts e kernels ainda não foram escritos nesta fase. O que é necessário para cada um está abaixo; a escrita dos kernels fica para o próximo passo, depois do gate, para evitar código que mude com a decisão de §5 e §6.
+**Atualizado em 2026-12-14 (§8.4):** os scripts, o kernel e os comandos estão escritos, e o plano está feito: `finetune/rodada2/COMANDOS_FASE0.md`. O texto abaixo é o de 07/12.
 
 ### 4a. Quantização (Q4_K_M, Q6_K, Q8_0 do treinado da rodada 1)
 - Pré-requisito: adaptador da rodada 1 (`kaggle/treino_saida_qwen3/treino/qwen3-8b-treinado__12288`, checkpoint-70), **mesmo caminho de exportação** do Q4_K_M que já foi usado: llama.cpp commit `6d194531…`, base `unsloth/Qwen3-8B-unsloth-bnb-4bit` revisão `62efd7f9…`.
@@ -189,4 +189,211 @@ Os scripts e kernels ainda não foram escritos nesta fase. O que é necessário 
 7. Contar os pares local × API.
 8. Escrever os kernels de quantização e prompt (§4a, §4b) depois do gate.
 
-⏸ **PARE: o dono decide §5, o item 1 e o item 4 antes de qualquer código de teste.**
+Situação de cada item em 2026-12-14: §8.8.
+
+---
+
+## 8. Complemento (2026-12-14)
+
+Mesma frente, mesma worktree (`espectro-24-finetune`, branch `finetune`). A reserva v1 (`93142cd`) **não mudou**.
+Nada foi treinado. Gasto: **US$ 0** (nenhuma chamada paga; as consultas foram a páginas públicas). Nada foi
+publicado. Os arquivos da frente de lotes e da importação manual não foram tocados.
+
+### 8.1 Reserva: conferências depois de 07/12 (MEDIDO)
+
+- **Nenhum treino desde 07/12**, então nenhum reservado entrou em treino. A guarda `recusar_reservados` continua
+  nos 3 montadores de dataset.
+- **Registros candidatos de outras frentes com filme reservado ou dev** (`reserva_avaliacao.py --auditar`, saída
+  em `finetune/rodada2/auditoria_candidatos.json`). São candidatos **não incorporados** ao treino: só leitura,
+  nada editado.
+
+  | registro | filmes | reservados | dev |
+  |---|---|---|---|
+  | `featherless-2026-11-08/pares_candidatos_recuperados.jsonl` (checkout principal, fora do git) | 76 | 12 | 6 |
+  | `lotes-5-6-7-2026-12-01` | 12 | 6 | 2 |
+  | `lotes-8-9-2026-12-06` (versionado em `d46ec07`) | 6 | 1 (`eternal-sunshine-of-the-spotless-mind`) | 1 (`the-incredibles`) |
+  | `lotes-10-13-2026-12-07` (versionado em `d46ec07`) | 19 | 0 | 0 |
+
+  Somando os quatro: 101 filmes distintos; 20 são reservados ou dev, 47 já foram vistos pela rodada 1 em algum
+  papel (treino, validação, teste, C22 ou guarda) e 34 estão livres.
+- **Furo de trava (MEDIDO, não corrigido aqui):** a trava da frente de lotes
+  (`tests/test_dados_candidatos.py` → `gerar_candidatos_sintese_featherless.exclusoes()`) protege C22, split e
+  avaliações auxiliares, mas **não lê `AVALIACAO_RESERVADA.json`**. Por isso o registro dos lotes 8-9 entrou no git
+  com 1 reservado e 1 dev. Ainda não há dano: o montador do dataset recusaria. **PROPOSTO:** a frente de lotes
+  inclui a reserva em `exclusoes()`. O código é dela; esta frente não mexe.
+- **Recepção (MEDIDO por proxy):** o `perfil` do consenso continua `etapa2` nos 33 filmes de reserva + dev, e a
+  estratificação por recepção segue impossível pelo consenso. Proxy: média das notas do `histograma_bruto` do
+  Letterboxd. O pool inteiro fica entre **3,74 e 4,59 estrelas** (cortes de tercil 4,154 e 4,262). A reserva cai
+  em 5 / 9 / 8 por tercil, mais 1 sem histograma (`grave-of-the-fireflies`); o dev em 5 / 2 / 3.
+  **Limitação para o TCC:** a reserva não tem nenhum filme mal recebido. O resultado vale para clássicos bem
+  avaliados, e qualquer generalização tem de dizer isso.
+- **Amostra de entrada do teste:** o `plano` monta os buckets pelo `dados/bruto` **atual**. Parte dos brutos foi
+  reimportada à mão depois da publicação (ex.: `the-matrix`, `ordenacao_origem: importacao_manual`). A amostra do
+  teste pode não ser a publicada. Isso não afeta (a) nem (b), que comparam variantes locais entre si na MESMA
+  entrada congelada. Não conferido filme a filme.
+- **Pool novo (MEDIDO):** os lotes 10-13 (`4be0914`) publicaram 19 filmes pela API que nenhum modelo local viu.
+  Somados aos 21 `livres_nao_reservados`, há 40 candidatos para aumentar a reserva (§8.2).
+
+### 8.2 Poder da métrica principal (ESTIMADO)
+
+O cálculo de 07/12 era para a taxa "sem apoio". A preferência cega local × API é outra métrica: teste do sinal
+sobre os não-empates, efeito de desenho por filme (DEFF = 1 + (m − 1)·ICC), 20% de empates suposto, α 0,05
+bilateral, poder 0,80. O ICC da preferência **não foi medido** (o 0,023 é do "sem apoio"), então mostro uma faixa.
+Condições: mediana de **7 por filme** (MEDIDO em 197 resultados publicados; mín. 4, máx. 11).
+
+Menor desvio detectável em torno de 50% de preferência:
+
+| filmes | síntese (3 buckets/filme), ICC 0 → 0,2 | condições (7/filme), ICC 0 → 0,2 |
+|---|---|---|
+| 23 (reserva atual) | ±18,9 → ±21,3 pp | ±12,3 → ±17,1 pp |
+| 30 | ±16,5 → ±18,7 pp | ±10,8 → ±15,0 pp |
+| 40 | ±14,3 → ±16,2 pp | ±9,4 → ±13,0 pp |
+
+**Leitura:** com 23 filmes, a preferência por bucket só separa algo como 50% × 70%. Para o TCC isso é grosso.
+**PROPOSTO (decisão do dono):** reserva v2 com +17 filmes (para 40), sorteados com a mesma semente e regra entre
+os 40 candidatos de §8.1, gravada como versão nova em commit próprio, antes de qualquer treino. Custo: esses
+filmes saem do pool de treino da rodada 2, incluindo 17 dos 19 do registro dos lotes 10-13. Alternativa: manter
+os 23 e declarar o limite de poder.
+
+### 8.3 Licenças e termos (MEDIDO; consulta de 2026-12-14; sem parecer jurídico)
+
+**Featherless, termos de serviço** (<https://featherless.ai/terms>, HTTP 200, "Last updated: Monday June 10th, 2024").
+- §5: as saídas ("Model-Generated Content") contam como "Your Content", e o usuário mantém a titularidade delas.
+- §3: a Featherless não licencia os modelos ao usuário. Quem usa é "solely responsible for complying with the
+  terms of all models you use".
+- **Não há cláusula que restrinja usar saídas para treinar outro modelo** (nem destilação, nem "modelo
+  concorrente"). As cláusulas mais próximas proíbem fazer engenharia reversa dos modelos e extrair dados da
+  plataforma por raspagem; nenhuma das duas fala de saída como dado de treino.
+- §3 também diz: "Individual plans are for interactive use or proto-typing and experimentation by the purchaser."
+  **Pergunta ao dono:** qual é o plano da conta? Gerar dado de treino em lote cabe em "experimentation" num TCC,
+  mas o texto não diz isso de forma expressa.
+- Limite: li a página como texto extraído pelo fetch, não o HTML bruto. Para citar no TCC, conferir a página ao vivo.
+
+**Cartões no Hugging Face** (todos HTTP 200; LICENSE lido em cada um):
+
+| modelo | licença | observação |
+|---|---|---|
+| `deepseek-ai/DeepSeek-V4.1-Flash-1017` | MIT ("This repository and the model weights are licensed under the MIT License.") | é o professor atual da síntese e das condições pelo Featherless |
+| `deepseek-ai/DeepSeek-V4.1-Flash` | MIT (mesmo texto) | |
+| `openai/gpt-oss-20b` | Apache-2.0; `USAGE_POLICY` só pede cumprir a lei | 21B total / 3,6B ativos |
+| `Qwen/Qwen3-32B` | Apache-2.0 | "100+ languages" |
+| `Qwen/Qwen3-30B-A3B-Instruct-2507` | Apache-2.0 | MoE 30,5B / 3,3B ativos |
+| `Qwen/Qwen3-8B` (o aluno) | Apache-2.0 | o modelo ajustado herda Apache-2.0 |
+| `Qwen/Qwen3-14B` (aluno maior) | Apache-2.0 | |
+
+Nenhum cartão e nenhum LICENSE fala de usar saídas para treinar outro modelo. Nenhum cita o português pelo nome.
+
+**Resposta à pergunta da fase:** pelo texto, **as saídas do DeepSeek-V4.1-Flash via Featherless podem treinar
+outro modelo**. A licença MIT dos pesos não restringe as saídas, e os termos do Featherless dão a titularidade
+delas ao usuário, sem restrição de treino. Fica uma ressalva: o plano individual (pergunta acima). Como a
+licença não proíbe nem é ambígua, a lista de professores alternativos de §3.4 vira só plano B. Agora as
+licenças dela estão confirmadas (Apache-2.0).
+
+**Provedor da época V4-Flash (MEDIDO pelo código dos commits que publicaram):** em `31c4635` (catalogo-35),
+`1253eb7` (expansao-53) e `7d2fa09` (expansao-99), `synthesize.py` só chama `https://api.deepseek.com`. O cliente
+do Featherless só entra em `b3b33e8` (2026-11-24). Então **toda a síntese-alvo da rodada 1 veio da API oficial da
+DeepSeek**, e vale o §4.2(3) dos termos da DeepSeek Open Platform (registro de 2026-10-20, **não reconsultado
+hoje**): "training other models (such as model distillation)". Limite: isso é o caminho do código, não um log
+por chamada. Os 70 filmes que hoje marcam `provider: featherless` são regerações posteriores.
+
+**Elegibilidade atualizada (PROPOSTO, decide o dono):**
+
+| fonte | elegível? |
+|---|---|
+| síntese DeepSeek, API oficial (época V4 e V4.1 até 2026-09) | **sim** (§4.2(3)) |
+| síntese e condições DeepSeek via Featherless | **sim pelo texto**, com a ressalva do plano |
+| Gemini (narrativa, veredito, condições) | **não** |
+| revisões manuais 141 e 366 (base Gemini) | decisão do dono (§5) |
+| gabarito, N, ressalvas (leitura do dono) | sim |
+
+### 8.4 Testes baratos (a) e (b): preparados; o plano está feito (MEDIDO)
+
+- `scripts/finetune/rodada2_testes.py`: `plano` (Mac), `importar` e `gerar` (Windows), `medir` e `revisor`
+  (Mac). O `revisor` é pago e só roda com `--aval-do-dono`.
+- `scripts/finetune/kaggle/kernel_quant/`: reexporta Q4_K_M, Q6_K e Q8_0 a partir do `adaptador_escolhido/`
+  (checkpoint-70) pelo caminho do `treino.py`, com o llama.cpp `6d194531…` em bloco idêntico (testado).
+  O bloco 0 confere o sha256 dos 5 arquivos do adaptador antes de instalar qualquer coisa. O Q4 reexportado
+  serve só de prova de reprodutibilidade (`q4_reproduz`), porque os três juntos não cabem nos 20 GB de saída.
+- **Plano feito no Mac** (`finetune/rodada2/testes/plano.json`, sha256 `3685d5a3…`): 30 buckets dos 10 filmes
+  `dev`, de 23 a 40 reviews por bucket, prompt de 3.018 a 10.824 tokens (treino) e de 3.318 a 11.124 (atual,
+  +300 da régua), `num_ctx` de 7.168 a 16.384. O system do treino foi tirado do `treino.jsonl` e é único por
+  bucket. O de `negativas` tem o mesmo sha (`0f86c667…`) do par do E5 da viabilidade, o que confirma que é o
+  prompt com que o modelo treinou.
+- Guardas: o plano recusa filme fora do `dev` e filme reservado. O `gerar` recusa se o `src` não reproduzir o
+  system atual do plano, se a entrada ou a mensagem do usuário mudarem, ou se o GGUF não for o do log do kernel.
+- `tests/test_rodada2_testes.py` e `tests/test_reserva_avaliacao.py`: **16 passando**.
+- Comandos com bloco 0, guardas e ⏸ PARE: `finetune/rodada2/COMANDOS_FASE0.md`.
+- **Cabe no notebook? (ESTIMADO; Windows com 15,19 GB de RAM):** com o Q4_K_M (5,03 GB) a RAM livre mínima
+  medida foi 5,68 GB a 18k de contexto. O Q6_K (~6,7 GB) deve deixar ~4,0 GB livres; o Q8_0 (~8,7 GB), ~2,0 GB,
+  que é o limite da guarda. O Q8 provavelmente cai nos buckets de 15–16k; o `gerar` registra isso como
+  `fora_por_memoria`, e esse registro é a resposta.
+- **Tempo (ESTIMADO):** Kaggle 1 h a 1 h 20. Windows ~7 h ao todo: Q4 ~1,4 h por variante (mediana do C22,
+  168 s/bucket), Q6 ~1,9 h, Q8 ~2,4 h (escala pelo tamanho do arquivo, sem medida).
+- **Revisor (indicador de spoiler em (b)):** ESTIMADO US$ 0,015–0,03, teto de US$ 0,10 no código. Precisa do aval.
+
+### 8.5 Modelo de ~14B em QLoRA na T4 (fontes de 2026-12-14 + números da rodada 1)
+
+**Fontes (MEDIDO, Unsloth Docs, redirecionadas para `unsloth.ai/docs/…`; o blog `unsloth.ai/blog/qwen3` deu 403):**
+- Requirements: QLoRA 4-bit, **8B: 6 GB; 14B: 8,5 GB**, "these numbers are the absolute minimum". A tabela não
+  diz o comprimento de contexto.
+- Qwen3: "Qwen3 (14B) fits comfortably in a Google Colab 16GB VRAM Tesla T4 GPU", com `max_seq_length = 2048`
+  como padrão recomendado "for testing".
+- Benchmarks: há contexto por VRAM só para o Llama 3.1 8B (16 GB → 40.724 tokens). Não há linha de 14B.
+- Multi-GPU: "currently supports multi-GPU setups through libraries like Accelerate and DeepSpeed"; o suporte
+  oficial está "soon". A divisão do modelo é por `device_map = "balanced"`. Nada cita o Kaggle T4×2.
+
+**Conta (ESTIMADO) contra o medido da rodada 1:**
+- Qwen3-8B, QLoRA a 12.288 numa T4: coube. O pico medido do smoke foi 10,46 GiB a 14.336, de 14,56 GiB utilizáveis.
+- Qwen3-14B: pesos 4-bit ~+3,3 GB; embedding e `lm_head` 16-bit ~+0,6 GB; ativações ~×1,3 (hidden 5.120 × 4.096,
+  40 × 36 camadas). Pico estimado de **~15–16 GiB a 12.288, acima dos 14,56 GiB**: **não cabe numa T4 com o
+  comprimento da rodada 1** (o maior exemplo do treino tem 12.014 tokens). Para caber, seria preciso cortar
+  exemplos longos (muda o dataset) ou dividir o modelo nas 2 T4 (caminho sem suporte oficial, não testado).
+  Referência: o Gemma 4 12B caiu por OOM a 12.288 na T4 (14,30 GiB, MEDIDO em 22/10).
+- Tempo de treino, se coubesse: rodada 1 com 125,5 s/passo (13.176,5 s / 105 passos, MEDIDO). 14B a ~1,8× isso
+  dá ~226 s/passo, **~6,6 h** para 3 épocas. Fica dentro das 12 h do Kaggle; dividido nas 2 T4, mais lento.
+- Notebook: o Q4_K_M do 14B tem ~9,0 GB. A RAM livre cairia para ~1,7 GB, abaixo da guarda de 2 GB: **não cabe
+  no regime atual de inferência**. Com contexto menor, talvez. A geração cairia de 3,46 para ~1,9 tok/s, uns
+  **~400 s por bucket** (2,4× o 8B).
+- **PROPOSTO:** o 14B fica fora da ablação principal. Se o dono quiser a variante, o primeiro passo é um E1 de
+  memória no Kaggle (~1 h, US$ 0) a 12.288 e a 8.192, antes de qualquer outro gasto.
+
+### 8.6 Dados de preferência (MEDIDO)
+
+- **Gabarito (832 trechos; um trecho pode ter mais de um rótulo):** lado API 571 trechos e lado local (lote 1)
+  261. Defeitos: spoiler 29 (API 20, local 9), escrita 22 (13, 9), condição invertida 7 (5, 2), outro 15 (15, 0).
+  São 73 rótulos de defeito. Cada um é um **"rejeitado" sem "escolhido"**: para virar par, precisa de uma
+  versão corrigida (regeração aprovada pelo dono, ou correção manual dele).
+- **Pares local × API na MESMA entrada (C22, `c22/producao` × `c22-api-2026-12-01`):** 18 filmes publicados pela
+  API têm também a síntese local da mesma amostra, ou seja **54 pares de bucket**. Eles **não têm rótulo de
+  preferência**: o dono leu os dois lados só em 3 filmes (1917, conclave, dallas-buyers-club). Mais 5 filmes do
+  C22 não publicados podem ter os dois lados em `execucoes/` (não contado).
+- **Regeração dos 8 N** (`1e55ce9`): 4 viraram S. Original reprovado contra regerado aprovado no mesmo filme dá
+  até 4 pares naturais, todos do tipo spoiler.
+- **Condições:** 12 invertidas e 2 de eixo livre saíram do ar pela regra (`e0aa516`, `77e6098`), e a R13 retém
+  pares (+3 em `4be0914`). São "rejeitados" rotulados por regra. A contagem fina por tipo fica para a Fase 1.
+- **PROPOSTO:** DPO só com pares em que o "escolhido" passou pela leitura do dono. O resto fica fora do
+  DPO.
+
+### 8.7 Reamostragem
+
+Os números de §2.4 são de 07/12 e **não foram recontados**. Desde então, lotes 10-13 e reimportações mudaram
+`dados/bruto`. Recontar na Fase 1, antes de qualquer uso.
+
+### 8.8 Situação das pendências de §7
+
+| # | pendência | estado |
+|---|---|---|
+| 1 | termos do Featherless | **fechado** (§8.3); fica a pergunta do plano individual |
+| 2 | licenças das alternativas | **fechado** (§8.3; todas Apache-2.0) |
+| 3 | provedor da época V4-Flash | **fechado**: API oficial da DeepSeek (§8.3) |
+| 4 | recepção da reserva | **proxy medido** (§8.1); o consenso segue `etapa2`. Dono decide se basta |
+| 5 | `la-la-land`, `obsession`, `primetime-2026` | **dono** |
+| 6 | lotes 141 e 366 | **dono** (§5) |
+| 7 | pares local × API | **fechado**: 54 pares de bucket sem rótulo, 3 filmes lidos dos dois lados (§8.6) |
+| 8 | kernels e comandos de (a) e (b) | **fechado** (§8.4); falta o dono rodar |
+| novo | furo da trava dos candidatos | **PROPOSTO** à frente de lotes (§8.1) |
+| novo | tamanho da reserva (23 × 40) | **dono** (§8.2) |
+| novo | 14B | **PROPOSTO** fora da ablação; E1 opcional (§8.5) |
+
+⏸ **PARE: o dono decide §5, §8.2 (tamanho da reserva), o plano do Featherless (§8.3) e se roda os testes (a)/(b)
+(`COMANDOS_FASE0.md`) antes do gate da rodada 2.**
