@@ -39,7 +39,7 @@
   },
   "importacao_manual": {
     "origem": "importacao_manual",
-    "importado_em": "2026-12-07T05:39:53+00:00",
+    "importado_em": "2026-12-14T19:36:10+00:00",
     "arquivos": {
       "meta": {
         "nome": "meta.json",
@@ -57,6 +57,7 @@
     "n_ja_existentes_por_id": 0,
     "n_ja_existentes_por_url": 0,
     "n_novas": 504,
+    "n_reviews_convertidas_de_html": 21,
     "data_semantica": "diario: pode NAO ser a data de publicacao da review",
     "reviews_sem_data": 20,
     "janela_temporal": "nao_calculada (depende de data)",
