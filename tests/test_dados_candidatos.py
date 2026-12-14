@@ -9,7 +9,9 @@ contra slugs da C22 e dos conjuntos de avaliação continua valendo aqui:
   3. todo slug está publicado (`dados/publicados.json`): filme retido não tem registro;
   4. nenhum slug está nas exclusões de `gerar_candidatos_sintese_featherless.exclusoes()` (C22, split de
      validação e teste, avaliações auxiliares). Esta parte precisa da árvore irmã `espectro-24-finetune`
-     e é pulada sem ela, como em `test_candidatos_sintese_featherless.py`.
+     e é pulada sem ela, como em `test_candidatos_sintese_featherless.py`;
+  5. nenhum slug está na lista C22 de `espectro24.excecao_c22.SLUGS` (55 filmes). Essa lista NÃO está
+     contida nas exclusões do item 4 (só 35 dos 55 estão), e roda sempre, sem a árvore irmã.
 """
 import hashlib
 import json
@@ -30,7 +32,7 @@ def _ler(d):
 
 
 def test_ha_registros_versionados():
-    assert [d.name for d in REGISTROS][:2] == ["lotes-10-13-2026-12-07", "lotes-8-9-2026-12-06"]
+    assert {"lotes-5-6-7-2026-12-01", "lotes-8-9-2026-12-06", "lotes-10-13-2026-12-07"} <= {d.name for d in REGISTROS}
 
 
 @pytest.mark.parametrize("d", REGISTROS, ids=lambda d: d.name)
@@ -57,4 +59,13 @@ def test_nenhum_slug_da_c22_nem_de_avaliacao(d):
     motivos, _ = G.exclusoes()
     _, pares = _ler(d)
     proibidos = {p["slug"] for p in pares} & set(motivos)
+    assert not proibidos, sorted(proibidos)
+
+
+@pytest.mark.parametrize("d", REGISTROS, ids=lambda d: d.name)
+def test_nenhum_slug_da_lista_c22_de_55(d):
+    sys.path.insert(0, str(RAIZ / "src"))
+    from espectro24.excecao_c22 import SLUGS as C22
+    _, pares = _ler(d)
+    proibidos = {p["slug"] for p in pares} & set(C22)
     assert not proibidos, sorted(proibidos)

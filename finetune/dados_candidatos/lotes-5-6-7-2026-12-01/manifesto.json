@@ -1,0 +1,92 @@
+{
+  "utc": "2026-12-02T14:11:03.838389+00:00",
+  "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "origem": "execucoes/lotes/5-6-7-2026-12-01 (sessões A e B)",
+  "slugs": [
+    "the-matrix",
+    "titanic-1997",
+    "the-lord-of-the-rings-the-fellowship-of-the-ring",
+    "the-lord-of-the-rings-the-return-of-the-king",
+    "jurassic-park",
+    "back-to-the-future",
+    "shrek",
+    "toy-story",
+    "the-shining",
+    "spirited-away",
+    "a-dogs-will",
+    "elite-squad"
+  ],
+  "n_pares": 36,
+  "excluidos": {
+    "c22_e_avaliacao": "finetune/c22/escopo.json (repo espectro-24-finetune): nenhum slug do lote está lá",
+    "retidos": [
+      "forrest-gump",
+      "hotel-rwanda",
+      "primetime-2026"
+    ]
+  },
+  "fontes_sha256": {
+    "the-matrix": {
+      "resultado": "9a68d4998dcd5c54b56d125a3966f29d89d244c321701cf2f1e7e186540cff2d",
+      "consenso_execucao": "88517ea02a42c1fa0da0c15b51f8b16d6dd853977c09622263f5bae5d50f4029",
+      "pasta": "execucoes/lotes/5-6-7-2026-12-01/the-matrix"
+    },
+    "titanic-1997": {
+      "resultado": "444e11d652dd4e0140e96893d056a734f588475b2198ea90eac33fce9a17a2e6",
+      "consenso_execucao": "6be1aec90f8ae52d14c9025051b93a0fcc80c0dac160639665b152df59f76d57",
+      "pasta": "execucoes/lotes/5-6-7-2026-12-01/titanic-1997"
+    },
+    "the-lord-of-the-rings-the-fellowship-of-the-ring": {
+      "resultado": "2332386ebaf3285d0e7681cd1abf532d097adfb3cf1425440721d37d8784cc4b",
+      "consenso_execucao": "bbc26975a757ed7004c659b498a85485da9baed659ebe0b26093084b9e07af14",
+      "pasta": "execucoes/lotes/5-6-7-2026-12-01/the-lord-of-the-rings-the-fellowship-of-the-ring"
+    },
+    "the-lord-of-the-rings-the-return-of-the-king": {
+      "resultado": "db946c58809e71805b2facd0933c8d9785aaf6afe00fa514aa3c2c8c83996344",
+      "consenso_execucao": "03776d5d1daf3416a1095a97eb7b20f96b2826a76b8350cd8e6fd372d42b4d72",
+      "pasta": "execucoes/lotes/5-6-7-2026-12-01/the-lord-of-the-rings-the-return-of-the-king"
+    },
+    "jurassic-park": {
+      "resultado": "8fdad2f3ad684f2b231cf3a9a193730252e3d0a67da8d7d49bceae223c34b614",
+      "consenso_execucao": "ca5325642fd9da5558c0fb4608e8ed7c7bcda8c497152aee132642a93353c010",
+      "pasta": "execucoes/lotes/5-6-7-2026-12-01/jurassic-park"
+    },
+    "back-to-the-future": {
+      "resultado": "00bd1af7612804eed645f77ca97dd06bba9b7c90f5344578c9e80e4d68193bef",
+      "consenso_execucao": "ba72b93988386cc2a83131e34ec20c2206825010240a161b1c8166f415e377a2",
+      "pasta": "execucoes/lotes/5-6-7-2026-12-01/back-to-the-future"
+    },
+    "shrek": {
+      "resultado": "9c875a3b41e5857be97ef30fe119e83ca6a69e312da80f9b43418206734eb9b8",
+      "consenso_execucao": "de6f09f22ffe66236d9d2581c7c2b9767b52110ec64293990343c9c4843a82f1",
+      "pasta": "execucoes/lotes/5-6-7-2026-12-01/shrek"
+    },
+    "toy-story": {
+      "resultado": "75fb7bd8f10488e531f176518ac6167c99f6b302f9be381c54c971486376cdf5",
+      "consenso_execucao": "91e96c938213aec5e35a3cb81ad47e39c52e64da8ee9d1663ce9ada10e2e07e9",
+      "pasta": "execucoes/lotes/5-6-7-2026-12-01/toy-story"
+    },
+    "the-shining": {
+      "resultado": "8f66fa36d6d9acfe42df369d78ce5d5a08786ae1cee984cbacf6e1dddad7c501",
+      "consenso_execucao": "6ee581154d4d1928fb44c29288ed61642c6bdfab35a6705f796617f2b784114b",
+      "pasta": "execucoes/lotes/5-6-7-2026-12-01/sessao_b/the-shining"
+    },
+    "spirited-away": {
+      "resultado": "0e5c436d8263af3afec1b899ac85402a97b0bbb0e74b139ef82bdd1fe508f61d",
+      "consenso_execucao": "b3719bcb48d835185fa49c5ffc33978a5b6ea3f5c909bf4ab71c092ccca9e26d",
+      "pasta": "execucoes/lotes/5-6-7-2026-12-01/sessao_b/spirited-away"
+    },
+    "a-dogs-will": {
+      "resultado": "dfff2ba17e73e7a0bdeb62826570e95531d5aabd36455fd5e1a64ccc299d6d7d",
+      "consenso_execucao": "91fc9480f30860df83fc841b7423ae5d708d4c39f20ff450d8adfcbc380a619c",
+      "pasta": "execucoes/lotes/5-6-7-2026-12-01/sessao_b/a-dogs-will"
+    },
+    "elite-squad": {
+      "resultado": "fd80f4b312d70b20fb137785012b4229d9aa98629dfee97dd4c1d512048485f4",
+      "consenso_execucao": "82678551e14867985696f66dc46395c6a5f149d935a4078c90a680a6bedd2320",
+      "pasta": "execucoes/lotes/5-6-7-2026-12-01/sessao_b/elite-squad"
+    }
+  },
+  "pares_sha256": "1de9ee6fdfbe34019cf356a80ea359e7d3bdf7bbdc7b78edf7b726d3dad33654",
+  "incorporado_ao_treino": false
+}
