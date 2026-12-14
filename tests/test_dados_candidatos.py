@@ -69,3 +69,37 @@ def test_nenhum_slug_da_lista_c22_de_55(d):
     _, pares = _ler(d)
     proibidos = {p["slug"] for p in pares} & set(C22)
     assert not proibidos, sorted(proibidos)
+
+
+def _G():
+    sys.path.insert(0, str(RAIZ / "scripts"))
+    import gerar_candidatos_sintese_featherless as G
+    return G
+
+
+@pytest.mark.parametrize("d", REGISTROS, ids=lambda d: d.name)
+def test_reserva_de_avaliacao_da_rodada2(d):
+    G = _G()
+    reserva = G.reserva_avaliacao()
+    if reserva is None:
+        pytest.skip("precisa da árvore irmã espectro-24-finetune (branch finetune)")
+    m, pares = _ler(d)
+    assert G.violacoes_reserva(m, pares, reserva) == {"depois_da_reserva": [], "incorporados": []}
+
+
+def test_trava_da_reserva_pega_registro_posterior_e_incorporado(tmp_path):
+    G = _G()
+    arq = tmp_path / "reserva.json"
+    arq.write_text(json.dumps({"criado_em": "2026-12-07", "reservados": ["a", "b"], "dev": ["c"],
+                               "reservado_desde": {"a": "2026-12-07", "b": "2026-12-14", "c": "2026-12-07"}}),
+                   encoding="utf-8")
+    reserva = G.reserva_avaliacao(arq)
+    assert reserva == {"a": "2026-12-07", "b": "2026-12-14", "c": "2026-12-07"}
+    pares = [{"slug": s, "incorporado_ao_treino": False} for s in ("a", "b", "c", "x")]
+    antes = G.violacoes_reserva({"utc": "2026-12-06T23:00:00+00:00"}, pares, reserva)
+    assert antes == {"depois_da_reserva": [], "incorporados": []}
+    meio = G.violacoes_reserva({"utc": "2026-12-13T19:27:57+00:00"}, pares, reserva)
+    assert meio == {"depois_da_reserva": ["a", "c"], "incorporados": []}
+    pares[1]["incorporado_ao_treino"] = True
+    assert G.violacoes_reserva({"utc": "2026-12-01T00:00:00+00:00"}, pares, reserva)["incorporados"] == ["b"]
+    assert G.reserva_avaliacao(tmp_path / "nao_existe.json") is None

@@ -60,6 +60,24 @@ def exclusoes():
  for s in sp['excluidos']:motivos[s].append('exclusao_existente_do_split')
  return dict(motivos),{str(p):D.sha(p) for p in fontes}
 
+def reserva_avaliacao(arq=None):
+ """{slug: data em que foi reservado} da reserva de avaliação da rodada 2 (árvore irmã, branch finetune):
+ reservados e dev. Filme reservado nunca entra em treino; registro candidato feito A PARTIR dessa data não
+ pode contê-lo. Sem o arquivo: None (quem chama decide se pula)."""
+ arq=arq or FT/'rodada2/AVALIACAO_RESERVADA.json'
+ if not arq.exists():return None
+ d=D.ler(arq);desde=d.get('reservado_desde') or {}
+ return {s:desde.get(s,d['criado_em']) for s in set(d['reservados'])|set(d['dev'])}
+
+def violacoes_reserva(manifesto,pares,reserva):
+ """Slugs reservados num registro feito no dia da reserva ou depois, e pares de reservado marcados como
+ incorporados ao treino. Registro anterior à reserva fica como está (dado não se edita): a recusa é no
+ montador do dataset (`recusar_reservados`)."""
+ dia=manifesto['utc'][:10];slugs={p['slug'] for p in pares}&set(reserva)
+ depois=sorted(s for s in slugs if dia>=reserva[s])
+ incorporados=sorted({p['slug'] for p in pares if p['slug'] in reserva and p.get('incorporado_ao_treino') is not False})
+ return {'depois_da_reserva':depois,'incorporados':incorporados}
+
 def fonte(slug):
  p=D.pasta(slug);es=D.ler(p/'estado.json') if (p/'estado.json').exists() else {}
  pub=ROOT/'resultado'/f'{slug}.json';docpath=pub if pub.exists() else p/'bullets.json';doc=D.ler(docpath)
