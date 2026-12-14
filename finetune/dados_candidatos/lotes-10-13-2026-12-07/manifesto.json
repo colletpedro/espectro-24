@@ -1,0 +1,169 @@
+{
+  "utc": "2026-12-13T19:27:57.309024+00:00",
+  "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "origem": "execucoes/lotes/10-11-12-2026-12-07 e execucoes/lotes/13-2026-12-07",
+  "slugs": [
+    "avengers-infinity-war",
+    "spider-man-no-way-home",
+    "pirates-of-the-caribbean-the-curse-of-the-black-pearl",
+    "shrek-2",
+    "inside-out-2015",
+    "up",
+    "coco-2017",
+    "good-will-hunting",
+    "dead-poets-society",
+    "gone-girl",
+    "the-sixth-sense",
+    "the-terminator",
+    "die-hard",
+    "the-devil-wears-prada",
+    "the-hangover",
+    "the-conjuring",
+    "the-batman",
+    "taxi-driver",
+    "elite-squad-the-enemy-within"
+  ],
+  "n_pares": 57,
+  "excluidos": {
+    "c22_e_avaliacao": "finetune/c22/escopo.json (repo espectro-24-finetune): nenhum slug do lote está lá",
+    "retidos": [
+      "raiders-of-the-lost-ark",
+      "blade-runner",
+      "la-la-land",
+      "forrest-gump",
+      "hotel-rwanda",
+      "primetime-2026"
+    ]
+  },
+  "itens_regerados_condicoes": [
+    {
+      "slug": "avengers-infinity-war",
+      "tipo": "condicao",
+      "tema_origem": "POS-C",
+      "lado": "vale_a_pena",
+      "antes": "tolera um terceiro ato pesado e um desfecho doloroso, sem final feliz",
+      "depois": "busca um terceiro ato pesado e um desfecho doloroso, sem final feliz",
+      "tentativas": 1,
+      "em_utc": "2026-12-07T06:42:56.022145+00:00"
+    },
+    {
+      "slug": "avengers-infinity-war",
+      "tipo": "condicao",
+      "tema_origem": "NEG-F",
+      "lado": "talvez_evite",
+      "antes": "gosta do vilão, embora aceite motivações inconsistentes e pouca profundidade",
+      "depois": "gosta do vilão, mas se incomoda com motivações inconsistentes e rasa profundidade",
+      "tentativas": 1,
+      "em_utc": "2026-12-07T06:42:58.002567+00:00"
+    },
+    {
+      "slug": "up",
+      "tipo": "condicao",
+      "tema_origem": "NEG-E",
+      "lado": "talvez_evite",
+      "antes": "custa a se envolver com os personagens e com o após a introdução",
+      "depois": "não se envolve com os personagens nem com o que vem depois da introdução",
+      "tentativas": 1,
+      "em_utc": "2026-12-07T06:43:16.069575+00:00"
+    }
+  ],
+  "fontes_sha256": {
+    "avengers-infinity-war": {
+      "resultado": "0b5c2601f127c4af179fb43532fde8206cd7dfc303947c1b4d448b5eecae4161",
+      "consenso_execucao": "5f14d53c3d92b771f860e8c53cd63d12ed58ac3ccb3dc810a63805686ffb1ecb",
+      "pasta": "execucoes/lotes/10-11-12-2026-12-07/avengers-infinity-war"
+    },
+    "spider-man-no-way-home": {
+      "resultado": "7e1354942db6b73320ab9da8a7632dd3b6c212b856263e4b1f0bc562bc5f11e7",
+      "consenso_execucao": "edf3c7f64ff2740a5c46bde770f1dfbd110a10b9c994761c821b5dee286e757c",
+      "pasta": "execucoes/lotes/10-11-12-2026-12-07/spider-man-no-way-home"
+    },
+    "pirates-of-the-caribbean-the-curse-of-the-black-pearl": {
+      "resultado": "f76fe824c8eb085383b5b54f4cd36d331fb6f400883e166d1bc1a6d30b8d39fc",
+      "consenso_execucao": "bfb961021a5f88b5521def2a5dea5f0dc835eb06b362b100886c2c3937212af9",
+      "pasta": "execucoes/lotes/10-11-12-2026-12-07/pirates-of-the-caribbean-the-curse-of-the-black-pearl"
+    },
+    "shrek-2": {
+      "resultado": "f4c0c91f897b68dc12cffde3fddbfa6f79899fa91720558632cee65467768fac",
+      "consenso_execucao": "5f87234d4f19452818f7c6a56313ff81fc7a9b0ccb31b3785a5df8b7e6be0e27",
+      "pasta": "execucoes/lotes/10-11-12-2026-12-07/shrek-2"
+    },
+    "inside-out-2015": {
+      "resultado": "4e0220ff0e60ce5516bba2ceab2bfa6aea3529bd5ea0a932188bf801350c49d9",
+      "consenso_execucao": "39ef057d1c2b7a1fea4edb846fcf492744732a168f3ecf1de7c7becfc587e8b2",
+      "pasta": "execucoes/lotes/10-11-12-2026-12-07/inside-out-2015"
+    },
+    "up": {
+      "resultado": "6da699f58d9560a9c8025a13d849455794a293541195fd9e5b172c5e412fd438",
+      "consenso_execucao": "58aa821a1e4297044b2b4e3994a993ff7e7e9055a48d4539faa3e55dfe6f5766",
+      "pasta": "execucoes/lotes/10-11-12-2026-12-07/up"
+    },
+    "coco-2017": {
+      "resultado": "ff1f6b564758662c7bb573791d59a22af3db7d2044651c213a84834b868d2a2f",
+      "consenso_execucao": "c21dc137108740bc191da2d60d475bb76d6cad1464358f389e3db4589ac94527",
+      "pasta": "execucoes/lotes/10-11-12-2026-12-07/coco-2017"
+    },
+    "good-will-hunting": {
+      "resultado": "c5286ee11abcf36caf934df93edbbf2ee2f3f502a444b426c6f6f67fbbd65446",
+      "consenso_execucao": "616c173a5aaebb6d0e55358f2ec67437e8f21a010617a4833ef7cbf455f26200",
+      "pasta": "execucoes/lotes/10-11-12-2026-12-07/good-will-hunting"
+    },
+    "dead-poets-society": {
+      "resultado": "fdcf45adff5206bece1bcf6ad377f319c0691579988cca6018b52a38559ee40f",
+      "consenso_execucao": "5e6bf5b23b9deb6c3a2cabd6b1f6684e8336c0e994bd43e305d792d2e617b55a",
+      "pasta": "execucoes/lotes/10-11-12-2026-12-07/dead-poets-society"
+    },
+    "gone-girl": {
+      "resultado": "8f9b3188475972fc70394cf1f01f36d921cc6cead98347180220ecc4e3b4133f",
+      "consenso_execucao": "041fe3c313370212150c7ad703eca1fc051c6a73f208cf1abdb62c89b72da06d",
+      "pasta": "execucoes/lotes/10-11-12-2026-12-07/gone-girl"
+    },
+    "the-sixth-sense": {
+      "resultado": "55b6399b7969ffffa790e2d937ea3d8703683e0c77dfbb68c49f06da96c3ed89",
+      "consenso_execucao": "bbadac259c23ccc238f5fb312fae8df7c38e7881a5d2c2c2ec3e5ca4990f62f9",
+      "pasta": "execucoes/lotes/10-11-12-2026-12-07/the-sixth-sense"
+    },
+    "the-terminator": {
+      "resultado": "22e2a1146fa71d2a11ce0d05cd861b3428e8c8eecf606285adfb056848b0a954",
+      "consenso_execucao": "d5572d2cceb17c611778ea48147e363b2dd1bee67343b0f2f148d0f0a003935f",
+      "pasta": "execucoes/lotes/13-2026-12-07/the-terminator"
+    },
+    "die-hard": {
+      "resultado": "97c6598e0ce3f01039aaf7d789275894aba5482a91b04e529b0067ccd3d3022e",
+      "consenso_execucao": "dc8eea1abb204294ace419b6de4e2854f00d77e936443b4169f7e01b90db1a54",
+      "pasta": "execucoes/lotes/13-2026-12-07/die-hard"
+    },
+    "the-devil-wears-prada": {
+      "resultado": "87a959bb047f651c4f8b166f8c4be6d03ce7331cefacf294a00f1f2a6cbcab6f",
+      "consenso_execucao": "b44091437b2e2e305b79190f5d8d1fa7a95c810cc768915caa43db749390dc51",
+      "pasta": "execucoes/lotes/13-2026-12-07/the-devil-wears-prada"
+    },
+    "the-hangover": {
+      "resultado": "39cea60a200d71a6b71d9fd3315496860795f9c36a714f9aa488d0fe556d4307",
+      "consenso_execucao": "1fe2fc61c855db860a36d485dbcd8a91ebbd9359f2b12e660f05933086b96ae0",
+      "pasta": "execucoes/lotes/13-2026-12-07/the-hangover"
+    },
+    "the-conjuring": {
+      "resultado": "da574c9209d56c3db5a1099b7ccdedda7c5352afb4fd61ddf776de13ba4399d8",
+      "consenso_execucao": "e4fe6f8a5d807dea2ea956628e3772124ba346170095bdae663ac258751d77ea",
+      "pasta": "execucoes/lotes/13-2026-12-07/the-conjuring"
+    },
+    "the-batman": {
+      "resultado": "6b8e919542a18f2f51f9a90e3fff121be62038f055e5b3e4157a06eed9573920",
+      "consenso_execucao": "1f3a697a619cf0e9570141559f762bde0c269196d2f63db613b05ca719bfe04e",
+      "pasta": "execucoes/lotes/13-2026-12-07/the-batman"
+    },
+    "taxi-driver": {
+      "resultado": "3a97d5b451f400f1c1803c67c6397d6a8642f8117a0124467d3f2ba9e2c0945b",
+      "consenso_execucao": "412f71c0272f8aa469c53d0ea94bd683188d3efc3055bc59357d4a48239cee46",
+      "pasta": "execucoes/lotes/13-2026-12-07/taxi-driver"
+    },
+    "elite-squad-the-enemy-within": {
+      "resultado": "f835ab8515037c9ceca9ff0b4cea6284929a6db762f4b9e576a6fc54a5635658",
+      "consenso_execucao": "ca20b33436faaeb115ced42130eb732095c61ecd779f42b17f0c600126e54ed9",
+      "pasta": "execucoes/lotes/13-2026-12-07/elite-squad-the-enemy-within"
+    }
+  },
+  "pares_sha256": "b1d7e6ba51a345777e3685b082926e94c4e234e104445cec22447b3b58fd0bb3",
+  "incorporado_ao_treino": false
+}

@@ -1,0 +1,57 @@
+{
+  "utc": "2026-12-06T18:56:03.306082+00:00",
+  "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "origem": "execucoes/lotes/8-9-2026-12-06",
+  "slugs": [
+    "eternal-sunshine-of-the-spotless-mind",
+    "finding-nemo",
+    "ratatouille",
+    "the-incredibles",
+    "no-country-for-old-men",
+    "the-social-network"
+  ],
+  "n_pares": 18,
+  "excluidos": {
+    "c22_e_avaliacao": "finetune/c22/escopo.json (repo espectro-24-finetune): nenhum slug do lote está lá",
+    "retidos": [
+      "la-la-land",
+      "forrest-gump",
+      "hotel-rwanda",
+      "primetime-2026"
+    ]
+  },
+  "fontes_sha256": {
+    "eternal-sunshine-of-the-spotless-mind": {
+      "resultado": "7292e6fb11ff02abb33a7a0b71b1c31d021574edaa27dc405cc79732c298ba37",
+      "consenso_execucao": "0e224fe620070579cca038a24bc6964c57d3074b7c6c946364bb25d3fccf15b9",
+      "pasta": "execucoes/lotes/8-9-2026-12-06/eternal-sunshine-of-the-spotless-mind"
+    },
+    "finding-nemo": {
+      "resultado": "ed7a7cc37507bf7046c0d625fdd4057f09d732529c458eef6415161b106320a3",
+      "consenso_execucao": "59ec6643363faffaf5302ad70ca820a934327c1c78f31c17dae37fc1154feefc",
+      "pasta": "execucoes/lotes/8-9-2026-12-06/finding-nemo"
+    },
+    "ratatouille": {
+      "resultado": "fc48aa72aea6e8125805c0abbf902cc83997e68061f8fb63c632ce14e2d680bc",
+      "consenso_execucao": "a38eb1dab53bf6943d8988c57967a9f0d5fa1289581d5c55d0d854960a00cbd7",
+      "pasta": "execucoes/lotes/8-9-2026-12-06/ratatouille"
+    },
+    "the-incredibles": {
+      "resultado": "894df0494fd88bae648c3675af18a77d8a315b16dcd19359d7174b58c27b2fae",
+      "consenso_execucao": "802aca8f2399ced19c5b494e82d772f17f5015657c27bb07233fe7b6bb685029",
+      "pasta": "execucoes/lotes/8-9-2026-12-06/the-incredibles"
+    },
+    "no-country-for-old-men": {
+      "resultado": "497f660d503128e11366fff16786f3b7d7d6f4bfd61fb4acc04c4c25aebfc662",
+      "consenso_execucao": "dc6efeeb217ccd8707780da1d78d22717e9a013e5e7d36bdec340d0e187ce5b3",
+      "pasta": "execucoes/lotes/8-9-2026-12-06/no-country-for-old-men"
+    },
+    "the-social-network": {
+      "resultado": "cf29d4c1c36f765fa142c146d066ed3c630d5e562e04df15c1034002e62af2a7",
+      "consenso_execucao": "d3f0ab695a4a6662c3756e752bd94dd75dd045667f2d1d9e2a447feb38448783",
+      "pasta": "execucoes/lotes/8-9-2026-12-06/the-social-network"
+    }
+  },
+  "pares_sha256": "cca210834e271d68f808d91189486379693e2a5127fd44c8a05cd01d29fcdeae",
+  "incorporado_ao_treino": false
+}
