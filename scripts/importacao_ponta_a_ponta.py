@@ -226,7 +226,7 @@ def rodar_filme(slug):
     estado.update(estado="gerado", fim_utc=datetime.now(timezone.utc).isoformat())
     salvar(estado_p, estado)
     conferir_invariantes()
-    print(slug, "gerado", F.Sessao(OUT, teto_da_sessao(), etapa="1").resumo())
+    print(slug, "gerado", F.sessao_ambiente().resumo())
 
 
 def custo_por_estagio():
@@ -249,7 +249,7 @@ def custo_por_estagio():
 def relatorio():
     from espectro24 import featherless as F
     ambiente()
-    saida = {"sessao": F.Sessao(OUT, teto_da_sessao(), etapa="1").resumo()}
+    saida = {"sessao": F.sessao_ambiente().resumo()}
     saida["custo_por_estagio"], saida["custo_por_filme"] = custo_por_estagio()
     try:
         saida["saldo_final"] = conta("credits/balance")
