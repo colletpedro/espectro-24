@@ -62,3 +62,23 @@ def test_auditar_candidatos_relata_reservado_e_dev_sem_editar(tmp_path):
     (r,) = out.values()
     assert r == {"filmes": 3, "reservados": [d["reservados"][0]], "dev": [d["dev"][0]]}
     assert arq.read_bytes() == antes
+
+
+def test_reserva_v2_tem_40_e_preserva_a_v1():
+    d = json.loads(RESERVA.read_text(encoding="utf-8"))
+    assert d["versao"] == 2 and len(d["reservados"]) == 40 and len(d["dev"]) == 10
+    desde = d["reservado_desde"]
+    assert set(desde) == set(d["reservados"]) | set(d["dev"])
+    v1 = {s for s, x in desde.items() if x == RA.CRIADO_V1}
+    v2 = {s for s, x in desde.items() if x == RA.CRIADO_V2}
+    assert len(v1 - set(d["dev"])) == 23 and set(d["dev"]) <= v1
+    assert v2 == set(d["ampliacao_v2"]["sorteados"]) and len(v2) == 17
+    assert v2 <= set(d["ampliacao_v2"]["candidatos"]) and len(d["ampliacao_v2"]["candidatos"]) == 40
+    assert set(d["livres_nao_reservados"]) == set(d["ampliacao_v2"]["candidatos"]) - v2
+    assert set(RA.LOTES_10_13) <= set(d["ampliacao_v2"]["candidatos"])
+
+
+def test_nenhum_reservado_ou_dev_foi_visto_por_modelo_local():
+    d = json.loads(RESERVA.read_text(encoding="utf-8"))
+    vistos = RA.vistos_por_modelo_local()
+    assert not (set(d["reservados"]) | set(d["dev"])) & set(vistos)

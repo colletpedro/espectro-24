@@ -1,5 +1,5 @@
 {
-  "versao": 1,
+  "versao": 2,
   "criado_em": "2026-12-07",
   "semente": 20261207,
   "regra": "filme reservado nunca entra em treino, calibração ou ajuste, em nenhum estágio; todo script de montagem de dataset recusa reservado (recusar_reservados). Publicar reservado pela API é permitido: ele só não pode entrar em treino.",
@@ -15,7 +15,20 @@
       "25_filmes": 4.6,
       "30_filmes": 4.0
     },
-    "tamanho_escolhido": 23
+    "tamanho_escolhido": 40,
+    "preferencia_cega_v2": {
+      "fonte": "finetune/rodada2/FASE0.md §8.2 (ESTIMADO): teste do sinal, 20% de empates, DEFF por filme",
+      "menor_desvio_detectavel_pp_40_filmes": {
+        "sintese_icc_0_a_0.2": [
+          14.3,
+          16.2
+        ],
+        "condicoes_icc_0_a_0.2": [
+          9.4,
+          13.0
+        ]
+      }
+    }
   },
   "vistos_por_modelo_local": {
     "n": 153,
@@ -106,10 +119,28 @@
       "n_reviews": 576
     },
     {
+      "slug": "avengers-infinity-war",
+      "perfil_grupo": "etapa2",
+      "tercil_corpus": 1,
+      "n_reviews": 504
+    },
+    {
+      "slug": "back-to-the-future",
+      "perfil_grupo": "etapa2",
+      "tercil_corpus": 1,
+      "n_reviews": 503
+    },
+    {
       "slug": "boogie-nights",
       "perfil_grupo": "etapa2",
       "tercil_corpus": 1,
       "n_reviews": 360
+    },
+    {
+      "slug": "die-hard",
+      "perfil_grupo": "etapa2",
+      "tercil_corpus": 1,
+      "n_reviews": 504
     },
     {
       "slug": "elite-squad",
@@ -130,10 +161,40 @@
       "n_reviews": 516
     },
     {
+      "slug": "hotel-rwanda",
+      "perfil_grupo": "etapa2",
+      "tercil_corpus": 1,
+      "n_reviews": 351
+    },
+    {
       "slug": "its-a-wonderful-life",
       "perfil_grupo": "etapa2",
       "tercil_corpus": 3,
       "n_reviews": 612
+    },
+    {
+      "slug": "jurassic-park",
+      "perfil_grupo": "etapa2",
+      "tercil_corpus": 2,
+      "n_reviews": 504
+    },
+    {
+      "slug": "leon-the-professional",
+      "perfil_grupo": "etapa2",
+      "tercil_corpus": 3,
+      "n_reviews": 576
+    },
+    {
+      "slug": "no-country-for-old-men",
+      "perfil_grupo": "etapa2",
+      "tercil_corpus": 2,
+      "n_reviews": 504
+    },
+    {
+      "slug": "one-flew-over-the-cuckoos-nest",
+      "perfil_grupo": "etapa2",
+      "tercil_corpus": 3,
+      "n_reviews": 540
     },
     {
       "slug": "pulp-fiction",
@@ -166,16 +227,40 @@
       "n_reviews": 504
     },
     {
+      "slug": "shrek-2",
+      "perfil_grupo": "etapa2",
+      "tercil_corpus": 2,
+      "n_reviews": 504
+    },
+    {
       "slug": "spirited-away",
       "perfil_grupo": "etapa2",
       "tercil_corpus": 1,
       "n_reviews": 504
     },
     {
+      "slug": "star-wars",
+      "perfil_grupo": "etapa2",
+      "tercil_corpus": 3,
+      "n_reviews": 684
+    },
+    {
+      "slug": "the-batman",
+      "perfil_grupo": "etapa2",
+      "tercil_corpus": 1,
+      "n_reviews": 503
+    },
+    {
       "slug": "the-green-mile",
       "perfil_grupo": "etapa2",
       "tercil_corpus": 3,
       "n_reviews": 732
+    },
+    {
+      "slug": "the-intouchables",
+      "perfil_grupo": "etapa2",
+      "tercil_corpus": 3,
+      "n_reviews": 708
     },
     {
       "slug": "the-lion-king",
@@ -190,6 +275,18 @@
       "n_reviews": 504
     },
     {
+      "slug": "the-pianist",
+      "perfil_grupo": "etapa2",
+      "tercil_corpus": 3,
+      "n_reviews": 696
+    },
+    {
+      "slug": "the-seventh-seal",
+      "perfil_grupo": "etapa2",
+      "tercil_corpus": 1,
+      "n_reviews": 360
+    },
+    {
       "slug": "the-shining",
       "perfil_grupo": "etapa2",
       "tercil_corpus": 2,
@@ -202,9 +299,27 @@
       "n_reviews": 727
     },
     {
+      "slug": "the-sixth-sense",
+      "perfil_grupo": "etapa2",
+      "tercil_corpus": 2,
+      "n_reviews": 504
+    },
+    {
+      "slug": "the-terminator",
+      "perfil_grupo": "etapa2",
+      "tercil_corpus": 2,
+      "n_reviews": 504
+    },
+    {
       "slug": "titanic-1997",
       "perfil_grupo": "etapa2",
       "tercil_corpus": 2,
+      "n_reviews": 504
+    },
+    {
+      "slug": "up",
+      "perfil_grupo": "etapa2",
+      "tercil_corpus": 3,
       "n_reviews": 504
     },
     {
@@ -237,26 +352,43 @@
   "reservados": [
     "alien",
     "american-history-x",
+    "avengers-infinity-war",
+    "back-to-the-future",
     "boogie-nights",
+    "die-hard",
     "elite-squad",
     "eternal-sunshine-of-the-spotless-mind",
     "forrest-gump",
     "grave-of-the-fireflies",
     "harakiri",
+    "hotel-rwanda",
     "its-a-wonderful-life",
+    "jurassic-park",
     "la-la-land",
+    "leon-the-professional",
+    "no-country-for-old-men",
+    "one-flew-over-the-cuckoos-nest",
     "pulp-fiction",
     "rear-window",
     "schindlers-list",
     "seven-samurai",
     "shrek",
+    "shrek-2",
     "spirited-away",
+    "star-wars",
+    "the-batman",
     "the-green-mile",
+    "the-intouchables",
     "the-lion-king",
     "the-lord-of-the-rings-the-fellowship-of-the-ring",
+    "the-pianist",
+    "the-seventh-seal",
     "the-shining",
     "the-silence-of-the-lambs",
+    "the-sixth-sense",
+    "the-terminator",
     "titanic-1997",
+    "up",
     "wall-e"
   ],
   "dev": [
@@ -273,23 +405,25 @@
   ],
   "livres_nao_reservados": [
     "a-dogs-will",
-    "back-to-the-future",
     "casablanca",
     "cinema-paradiso",
+    "coco-2017",
+    "dead-poets-society",
+    "elite-squad-the-enemy-within",
     "finding-nemo",
-    "hotel-rwanda",
-    "jurassic-park",
-    "leon-the-professional",
-    "no-country-for-old-men",
-    "one-flew-over-the-cuckoos-nest",
+    "gone-girl",
+    "good-will-hunting",
+    "inside-out-2015",
+    "pirates-of-the-caribbean-the-curse-of-the-black-pearl",
     "psycho",
     "ratatouille",
-    "star-wars",
+    "spider-man-no-way-home",
+    "taxi-driver",
+    "the-conjuring",
     "the-departed",
+    "the-devil-wears-prada",
     "the-godfather-part-ii",
-    "the-intouchables",
-    "the-pianist",
-    "the-seventh-seal",
+    "the-hangover",
     "the-shawshank-redemption",
     "the-social-network",
     "toy-story"
@@ -299,5 +433,133 @@
     "obsession-2026": "família obsession (ABERTO C13)",
     "primetime-2026": "resultado não versionado no checkout principal"
   },
-  "perfil_fonte": "resultado/votacao-3/consenso_verificado.jsonl (primeiro perfil por slug)"
+  "perfil_fonte": "resultado/votacao-3/consenso_verificado.jsonl (primeiro perfil por slug)",
+  "ampliado_em": "2026-12-14",
+  "reservado_desde": {
+    "alien": "2026-12-07",
+    "american-history-x": "2026-12-07",
+    "avengers-infinity-war": "2026-12-14",
+    "back-to-the-future": "2026-12-14",
+    "boogie-nights": "2026-12-07",
+    "die-hard": "2026-12-14",
+    "elite-squad": "2026-12-07",
+    "eternal-sunshine-of-the-spotless-mind": "2026-12-07",
+    "forrest-gump": "2026-12-07",
+    "grave-of-the-fireflies": "2026-12-07",
+    "harakiri": "2026-12-07",
+    "hotel-rwanda": "2026-12-14",
+    "its-a-wonderful-life": "2026-12-07",
+    "jurassic-park": "2026-12-14",
+    "la-la-land": "2026-12-07",
+    "leon-the-professional": "2026-12-14",
+    "life-is-beautiful": "2026-12-07",
+    "modern-times": "2026-12-07",
+    "no-country-for-old-men": "2026-12-14",
+    "once-upon-a-time-in-the-west": "2026-12-07",
+    "one-flew-over-the-cuckoos-nest": "2026-12-14",
+    "platoon": "2026-12-07",
+    "pulp-fiction": "2026-12-07",
+    "rear-window": "2026-12-07",
+    "schindlers-list": "2026-12-07",
+    "seven-samurai": "2026-12-07",
+    "shrek": "2026-12-07",
+    "shrek-2": "2026-12-14",
+    "spirited-away": "2026-12-07",
+    "star-wars": "2026-12-14",
+    "terminator-2-judgment-day": "2026-12-07",
+    "the-batman": "2026-12-14",
+    "the-green-mile": "2026-12-07",
+    "the-incredibles": "2026-12-07",
+    "the-intouchables": "2026-12-14",
+    "the-lion-king": "2026-12-07",
+    "the-lord-of-the-rings-the-fellowship-of-the-ring": "2026-12-07",
+    "the-lord-of-the-rings-the-return-of-the-king": "2026-12-07",
+    "the-lord-of-the-rings-the-two-towers": "2026-12-07",
+    "the-matrix": "2026-12-07",
+    "the-pianist": "2026-12-14",
+    "the-seventh-seal": "2026-12-14",
+    "the-shining": "2026-12-07",
+    "the-silence-of-the-lambs": "2026-12-07",
+    "the-sixth-sense": "2026-12-14",
+    "the-terminator": "2026-12-14",
+    "the-usual-suspects": "2026-12-07",
+    "titanic-1997": "2026-12-07",
+    "up": "2026-12-14",
+    "wall-e": "2026-12-07"
+  },
+  "ampliacao_v2": {
+    "decisao": "dono, 2026-12-14: aumentar para 40, mesma semente e estratificação",
+    "candidatos": [
+      "a-dogs-will",
+      "avengers-infinity-war",
+      "back-to-the-future",
+      "casablanca",
+      "cinema-paradiso",
+      "coco-2017",
+      "dead-poets-society",
+      "die-hard",
+      "elite-squad-the-enemy-within",
+      "finding-nemo",
+      "gone-girl",
+      "good-will-hunting",
+      "hotel-rwanda",
+      "inside-out-2015",
+      "jurassic-park",
+      "leon-the-professional",
+      "no-country-for-old-men",
+      "one-flew-over-the-cuckoos-nest",
+      "pirates-of-the-caribbean-the-curse-of-the-black-pearl",
+      "psycho",
+      "ratatouille",
+      "shrek-2",
+      "spider-man-no-way-home",
+      "star-wars",
+      "taxi-driver",
+      "the-batman",
+      "the-conjuring",
+      "the-departed",
+      "the-devil-wears-prada",
+      "the-godfather-part-ii",
+      "the-hangover",
+      "the-intouchables",
+      "the-pianist",
+      "the-seventh-seal",
+      "the-shawshank-redemption",
+      "the-sixth-sense",
+      "the-social-network",
+      "the-terminator",
+      "toy-story",
+      "up"
+    ],
+    "n_candidatos": 40,
+    "sorteados": [
+      "avengers-infinity-war",
+      "back-to-the-future",
+      "die-hard",
+      "hotel-rwanda",
+      "jurassic-park",
+      "leon-the-professional",
+      "no-country-for-old-men",
+      "one-flew-over-the-cuckoos-nest",
+      "shrek-2",
+      "star-wars",
+      "the-batman",
+      "the-intouchables",
+      "the-pianist",
+      "the-seventh-seal",
+      "the-sixth-sense",
+      "the-terminator",
+      "up"
+    ],
+    "semente": 20261207,
+    "fonte_dados": {
+      "commit_main": "5e3c3b9e184607228444cc8e801ece6e57fadb55",
+      "arquivos": [
+        "dados/publicados.json",
+        "dados/bruto/*/reviews.jsonl",
+        "resultado/votacao-3/consenso_verificado.jsonl"
+      ]
+    },
+    "recepcao": "todo o pool entre 3,74 e 4,59 estrelas (média do histograma do Letterboxd, v1); limitação declarada no TCC"
+  }
 }

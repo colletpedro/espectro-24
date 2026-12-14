@@ -169,6 +169,66 @@ def gerar(publicados_path: Path, bruto_dir: Path, consenso_path: Path) -> dict:
     }
 
 
+# --- v2 (decisão do dono, 2026-12-14): reserva de 23 para 40 -------------------------------------------
+N_TOTAL_V2 = 40
+CRIADO_V1, CRIADO_V2 = "2026-12-07", "2026-12-14"
+LOTES_10_13 = ("avengers-infinity-war", "coco-2017", "dead-poets-society", "die-hard",
+               "elite-squad-the-enemy-within", "gone-girl", "good-will-hunting", "inside-out-2015",
+               "pirates-of-the-caribbean-the-curse-of-the-black-pearl", "shrek-2", "spider-man-no-way-home",
+               "taxi-driver", "the-batman", "the-conjuring", "the-devil-wears-prada", "the-hangover",
+               "the-sixth-sense", "the-terminator", "up")   # 4be0914 / manifesto lotes-10-13-2026-12-07
+
+
+def ampliar(v1: dict, raiz_main: Path, commit_main: str) -> dict:
+    """v2: mantém os 23 da v1 e o dev; sorteia N_TOTAL_V2 − 23 entre os 21 livres da v1 e os 19 dos lotes
+    10-13, com a MESMA semente e a mesma estratificação (perfil do consenso × tercil de n_reviews,
+    tercis calculados entre os candidatos), alocação pelo maior resto. Recusa candidato visto por modelo
+    local, já reservado/dev ou não publicado."""
+    pub = set(ler(raiz_main / "dados" / "publicados.json")["slugs"])
+    candidatos = sorted(set(v1["livres_nao_reservados"]) | set(LOTES_10_13))
+    visto = vistos_por_modelo_local()
+    ja = set(v1["reservados"]) | set(v1["dev"])
+    ruins = {s: m for s, m in ((s, [k for k, c in (("visto", s in visto), ("ja_reservado", s in ja),
+                                                   ("nao_publicado", s not in pub)) if c]) for s in candidatos) if m}
+    if ruins or len(candidatos) != 40:
+        raise SystemExit(f"candidatos inválidos para a v2: {ruins} (n={len(candidatos)})")
+    n_reviews = {}
+    for s in candidatos:
+        with (raiz_main / "dados" / "bruto" / s / "reviews.jsonl").open(encoding="utf-8") as f:
+            n_reviews[s] = sum(1 for _ in f)
+    perfil: dict[str, str] = {}
+    for linha in (raiz_main / "resultado" / "votacao-3" / "consenso_verificado.jsonl").read_text(
+            encoding="utf-8").split("\n"):
+        if linha.strip():
+            r = json.loads(linha)
+            perfil.setdefault(r["slug"], r["perfil"])
+    novos = sortear(candidatos, perfil, n_reviews, N_TOTAL_V2 - len(v1["reservados"]), SEMENTE)
+    d = json.loads(json.dumps(v1))
+    novos_slugs = {x["slug"] for x in novos}
+    d["versao"] = 2
+    d["criado_em"] = CRIADO_V1
+    d["ampliado_em"] = CRIADO_V2
+    d["reservados_publicados_api"] = sorted(d["reservados_publicados_api"] + novos, key=lambda x: x["slug"])
+    d["reservados"] = sorted(set(d["reservados"]) | novos_slugs)
+    d["livres_nao_reservados"] = sorted(set(candidatos) - novos_slugs)
+    d["reservado_desde"] = {s: (CRIADO_V2 if s in novos_slugs else CRIADO_V1)
+                            for s in sorted(set(d["reservados"]) | set(d["dev"]))}
+    d["poder"]["tamanho_escolhido"] = len(d["reservados"])
+    d["poder"]["preferencia_cega_v2"] = {
+        "fonte": "finetune/rodada2/FASE0.md §8.2 (ESTIMADO): teste do sinal, 20% de empates, DEFF por filme",
+        "menor_desvio_detectavel_pp_40_filmes": {"sintese_icc_0_a_0.2": [14.3, 16.2],
+                                                 "condicoes_icc_0_a_0.2": [9.4, 13.0]}}
+    d["ampliacao_v2"] = {
+        "decisao": "dono, 2026-12-14: aumentar para 40, mesma semente e estratificação",
+        "candidatos": candidatos, "n_candidatos": len(candidatos), "sorteados": sorted(novos_slugs),
+        "semente": SEMENTE, "fonte_dados": {"commit_main": commit_main,
+                                            "arquivos": ["dados/publicados.json", "dados/bruto/*/reviews.jsonl",
+                                                         "resultado/votacao-3/consenso_verificado.jsonl"]},
+        "recepcao": "todo o pool entre 3,74 e 4,59 estrelas (média do histograma do Letterboxd, v1); "
+                    "limitação declarada no TCC"}
+    return d
+
+
 def auditar_candidatos(pastas: list[Path], caminho: Path = RESERVA) -> dict:
     """Quais registros de `dados_candidatos/*/pares_candidatos*.jsonl` têm filme reservado ou dev.
     Só relata: nenhum registro é editado (são de outra frente). A guarda que vale é `recusar_reservados`
@@ -189,8 +249,19 @@ def main() -> None:
     ap.add_argument("--gerar", action="store_true")
     ap.add_argument("--auditar", nargs="+", type=Path, metavar="PASTA_DADOS_CANDIDATOS",
                     help="relata registros candidatos com filme reservado ou dev (não edita nada)")
+    ap.add_argument("--ampliar-v2", nargs=2, metavar=("RAIZ_MAIN", "COMMIT_MAIN"),
+                    help="v2: 23 → 40 (árvore de origin/main extraída por git archive, e o commit dela)")
     ap.add_argument("--saida", type=Path, default=RESERVA)
     a = ap.parse_args()
+    if a.ampliar_v2:
+        v1 = ler(RESERVA)
+        if v1.get("versao") != 1:
+            raise SystemExit(f"a reserva já está na versão {v1.get('versao')}")
+        d = ampliar(v1, Path(a.ampliar_v2[0]), a.ampliar_v2[1])
+        a.saida.write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        print(json.dumps({"reservados": len(d["reservados"]), "sorteados": d["ampliacao_v2"]["sorteados"]},
+                         ensure_ascii=False))
+        return
     if a.auditar:
         print(json.dumps(auditar_candidatos(a.auditar), ensure_ascii=False, indent=1))
         return
