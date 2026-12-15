@@ -28675,7 +28675,7 @@ window.ESPECTRO_DATA = {
         },
         "importacao_manual": {
           "origem": "importacao_manual",
-          "importado_em": "2026-12-07T05:39:52+00:00",
+          "importado_em": "2026-12-14T19:36:10+00:00",
           "arquivos": {
             "meta": {
               "nome": "meta.json",
@@ -28693,6 +28693,7 @@ window.ESPECTRO_DATA = {
           "n_ja_existentes_por_id": 0,
           "n_ja_existentes_por_url": 0,
           "n_novas": 504,
+          "n_reviews_convertidas_de_html": 55,
           "data_semantica": "diario: pode NAO ser a data de publicacao da review",
           "reviews_sem_data": 15,
           "janela_temporal": "nao_calculada (depende de data)",
@@ -28834,65 +28835,61 @@ window.ESPECTRO_DATA = {
           ],
           "temas": [
             {
-              "tema": "CGI e visual desagradável",
-              "mencoes_aproximadas": 12,
+              "tema": "CGI e visual pouco convincente",
+              "mencoes_aproximadas": 10,
               "n_reviews_analisadas": 34,
-              "exemplo_parafraseado": "As reviews criticam a dependência excessiva de efeitos visuais, descrevendo o resultado como artificial, feio e comparável a um videogame.",
+              "exemplo_parafraseado": "As reviews criticam o uso excessivo de efeitos visuais, dizendo que o filme parece um videogame ou um amontoado de CGI, com cenários de fundo verde que prejudicam a imersão.",
               "mencoes_clampadas": false,
               "mencoes_valor_original": null,
               "aspas_removidas": false
             },
             {
               "tema": "Roteiro fraco e conveniências",
-              "mencoes_aproximadas": 10,
+              "mencoes_aproximadas": 9,
               "n_reviews_analisadas": 34,
-              "exemplo_parafraseado": "O texto é considerado preguiçoso, cheio de soluções convenientes e diálogos ruins que prejudicam a coerência.",
+              "exemplo_parafraseado": "Apontam que a trama é cheia de furos, decisões ilógicas dos personagens e soluções convenientes, tornando a história previsível e sem substância.",
               "mencoes_clampadas": false,
               "mencoes_valor_original": null,
               "aspas_removidas": false
             },
             {
-              "tema": "Falta de alma e tédio",
+              "tema": "Tom de piadas inadequado",
               "mencoes_aproximadas": 8,
               "n_reviews_analisadas": 34,
-              "exemplo_parafraseado": "As reviews descrevem o filme como vazio, sem emoção e entediante, sem substância ou significado.",
+              "exemplo_parafraseado": "Destacam que o humor forçado e os comentários sarcásticos quebram o clima de tensão e soam deslocados em momentos supostamente dramáticos.",
               "mencoes_clampadas": false,
               "mencoes_valor_original": null,
               "aspas_removidas": false
             },
             {
-              "tema": "Personagens maltratados",
-              "mencoes_aproximadas": 8,
-              "n_reviews_analisadas": 34,
-              "exemplo_parafraseado": "Espectadores criticam a forma como personagens como Hulk, Thor e os Guardiões são tratados, agindo fora de personagem ou tendo arcos desperdiçados.",
-              "mencoes_clampadas": false,
-              "mencoes_valor_original": null,
-              "aspas_removidas": false,
-              "quantidade_reescrita": true,
-              "exemplo_antes_da_guarda": "Muitos criticam a forma como personagens como Hulk, Thor e os Guardiões são tratados, agindo fora de personagem ou tendo arcos desperdiçados."
-            },
-            {
-              "tema": "Humor fora de hora",
-              "mencoes_aproximadas": 8,
-              "n_reviews_analisadas": 34,
-              "exemplo_parafraseado": "O uso constante de piadas e alívio cômico é visto como inapropriado, quebrando o clima e soando forçado.",
-              "mencoes_clampadas": false,
-              "mencoes_valor_original": null,
-              "aspas_removidas": false
-            },
-            {
-              "tema": "Thanos e sua lógica",
+              "tema": "Personagens desfigurados",
               "mencoes_aproximadas": 7,
               "n_reviews_analisadas": 34,
-              "exemplo_parafraseado": "Reviews elogiam o vilão, mas reviews criticam suas motivações inconsistentes e a falta de profundidade.",
+              "exemplo_parafraseado": "Citam que personagens como Hulk, Visão e Senhor das Estrelas têm comportamentos inconsistentes com o que foi estabelecido antes, parecendo versões empobrecidas de si mesmos.",
               "mencoes_clampadas": false,
               "mencoes_valor_original": null,
-              "aspas_removidas": false,
-              "quantidade_reescrita": true,
-              "exemplo_antes_da_guarda": "Algumas reviews elogiam o vilão, mas muitas criticam suas motivações inconsistentes e a falta de profundidade."
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Falta de alma e diversão",
+              "mencoes_aproximadas": 6,
+              "n_reviews_analisadas": 34,
+              "exemplo_parafraseado": "Descrevem o filme como vazio, sem alma e entediante, comparando-o a um produto industrial feito para vender ingressos sem qualquer significado real.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Dependência de filmes anteriores",
+              "mencoes_aproximadas": 5,
+              "n_reviews_analisadas": 34,
+              "exemplo_parafraseado": "Reclamam que é preciso ter assistido a todas as outras produções do universo para entender a história, o que torna a experiência confusa para quem não acompanha a franquia.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
             }
           ],
-          "observacao_geral": "Este grupo de reviews negativas critica duramente o filme, apontando problemas técnicos, narrativos e de caracterização. A maioria destaca a ausência de alma, o excesso de CGI e a falta de coerência no roteiro.",
+          "observacao_geral": "As reviews negativas analisadas destacam principalmente problemas técnicos e narrativos, como o excesso de CGI, roteiro inconsistente e humor inadequado, além de criticarem a caracterização de personagens e a falta de substância do filme. Este grupo demonstra insatisfação com a abordagem genérica e industrial do longa.",
           "idioma_invalido": false,
           "escopo_suspeito": false,
           "share_real": 3
@@ -28978,69 +28975,65 @@ window.ESPECTRO_DATA = {
           ],
           "temas": [
             {
-              "tema": "Thanos e seus motivos",
-              "mencoes_aproximadas": 15,
+              "tema": "Thanos como vilão e sua lógica",
+              "mencoes_aproximadas": 22,
               "n_reviews_analisadas": 40,
-              "exemplo_parafraseado": "Thanos é um vilão carismático e bem interpretado, mas sua lógica genocida soa incoerente e pouco convincente para espectadores do grupo.",
-              "mencoes_clampadas": false,
-              "mencoes_valor_original": null,
-              "aspas_removidas": false,
-              "quantidade_reescrita": true,
-              "exemplo_antes_da_guarda": "Thanos é um vilão carismático e bem interpretado, mas sua lógica genocida soa incoerente e pouco convincente para parte do grupo."
-            },
-            {
-              "tema": "Sensação de mesmice e estrutura formulaica",
-              "mencoes_aproximadas": 12,
-              "n_reviews_analisadas": 40,
-              "exemplo_parafraseado": "O filme segue a fórmula de grandes eventos da Marvel, com piadas constantes e uma narrativa que parece se repetir, deixando a experiência menos marcante.",
+              "exemplo_parafraseado": "Este grupo considera Thanos o elemento mais forte do filme, com atuação marcante, mas aponta incoerências na sua motivação e no uso das joias, que soa frágil ou pouco convincente.",
               "mencoes_clampadas": false,
               "mencoes_valor_original": null,
               "aspas_removidas": false
             },
             {
-              "tema": "Falta de profundidade dos personagens",
+              "tema": "Estrutura de grande evento e excesso de personagens",
+              "mencoes_aproximadas": 15,
+              "n_reviews_analisadas": 40,
+              "exemplo_parafraseado": "As reviews medianas criticam a sensação de evento pelo evento, com subtramas e personagens que apenas cumprem tabela, resultando em pouca profundidade e desenvolvimento apressado.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "As reviews medianas criticam a sensação de evento pelo evento, com muitas subtramas e personagens que apenas cumprem tabela, resultando em pouca profundidade e desenvolvimento apressado."
+            },
+            {
+              "tema": "Humor e alívio cômico",
+              "mencoes_aproximadas": 13,
+              "n_reviews_analisadas": 40,
+              "exemplo_parafraseado": "Este grupo reclama que as piadas são frequentes e sem graça, quebrando o tom sério e atrapalhando os momentos de tensão, embora espectadores achem os Guardiões divertidos.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "Este grupo reclama que as piadas são frequentes e muitas vezes sem graça, quebrando o tom sério e atrapalhando os momentos de tensão, embora alguns achem os Guardiões divertidos."
+            },
+            {
+              "tema": "Ritmo e edição",
               "mencoes_aproximadas": 10,
               "n_reviews_analisadas": 40,
-              "exemplo_parafraseado": "Personagens parecem estar ali apenas para cumprir tabela, sem desenvolvimento ou interações significativas, o que torna o conjunto raso.",
+              "exemplo_parafraseado": "As reviews medianas apontam ritmo arrastado em partes, edição confusa e transições abruptas entre núcleos, com sequências de ação que cansam ou carecem de geografia clara.",
               "mencoes_clampadas": false,
               "mencoes_valor_original": null,
-              "aspas_removidas": false,
-              "quantidade_reescrita": true,
-              "exemplo_antes_da_guarda": "Muitos personagens parecem estar ali apenas para cumprir tabela, sem desenvolvimento ou interações significativas, o que torna o conjunto raso."
+              "aspas_removidas": false
             },
             {
-              "tema": "Efeitos visuais e CGI irregulares",
-              "mencoes_aproximadas": 8,
+              "tema": "Falta de peso emocional e química entre personagens",
+              "mencoes_aproximadas": 9,
               "n_reviews_analisadas": 40,
-              "exemplo_parafraseado": "O CGI é considerado superior ao de filmes anteriores da Marvel por espectadores, mas outros apontam cenas com aspecto pouco polido e falta de peso visual.",
+              "exemplo_parafraseado": "Reviews medianas apontam que os vínculos entre os personagens soam apressados e pouco convincentes, de modo que os momentos que deveriam emocionar não chegam a atingir o espectador, faltando profundidade e conexão genuína entre o elenco.",
               "mencoes_clampadas": false,
               "mencoes_valor_original": null,
-              "aspas_removidas": false,
-              "quantidade_reescrita": true,
-              "exemplo_antes_da_guarda": "O CGI é considerado superior ao de filmes anteriores da Marvel por alguns, mas outros apontam cenas com aspecto pouco polido e falta de peso visual."
+              "aspas_removidas": false
             },
             {
-              "tema": "Humor excessivo e deslocado",
-              "mencoes_aproximadas": 8,
-              "n_reviews_analisadas": 40,
-              "exemplo_parafraseado": "As piadas são vistas como frequentes demais e sem graça, quebrando o clima dramático e diminuindo o impacto emocional.",
-              "mencoes_clampadas": false,
-              "mencoes_valor_original": null,
-              "aspas_removidas": false,
-              "quantidade_reescrita": true,
-              "exemplo_antes_da_guarda": "As piadas são vistas como frequentes demais e muitas vezes sem graça, quebrando o clima dramático e diminuindo o impacto emocional."
-            },
-            {
-              "tema": "Impacto emocional aquém do esperado",
+              "tema": "Efeitos visuais e CGI",
               "mencoes_aproximadas": 7,
               "n_reviews_analisadas": 40,
-              "exemplo_parafraseado": "Momentos que deveriam ser emocionantes soam artificiais ou apressados, especialmente pela falta de construção prévia de certas relações.",
+              "exemplo_parafraseado": "As reviews medianas consideram o CGI irregular, com cenas de grande escala que parecem sem peso, elogiando apenas o visual de Thanos como ponto positivo.",
               "mencoes_clampadas": false,
               "mencoes_valor_original": null,
               "aspas_removidas": false
             }
           ],
-          "observacao_geral": "As reviews medianas destacam um filme divertido e culturalmente marcante, mas frequentemente criticam sua estrutura formulaica, a falta de profundidade dos personagens e o humor excessivo. Este grupo também aponta inconsistências no CGI e momentos emocionais que não atingem todo o seu potencial.",
+          "observacao_geral": "As reviews medianas apontam um filme divertido e ambicioso, mas que sofre com humor excessivo, desenvolvimento apressado e falta de profundidade emocional. Este grupo destaca Thanos como o melhor elemento, embora critique incoerências na sua lógica e no ritmo geral.",
           "idioma_invalido": false,
           "escopo_suspeito": false,
           "share_real": 12
@@ -29172,67 +29165,66 @@ window.ESPECTRO_DATA = {
           ],
           "temas": [
             {
-              "tema": "Thanos como vilão marcante",
-              "mencoes_aproximadas": 18,
-              "n_reviews_analisadas": 35,
-              "exemplo_parafraseado": "O Thanos é destacado como um antagonista imponente e carismático, com atuação elogiada e profundidade que o diferencia de outros vilões do gênero.",
-              "mencoes_clampadas": false,
-              "mencoes_valor_original": null,
-              "aspas_removidas": false
-            },
-            {
-              "tema": "Interação entre personagens e elenco",
+              "tema": "Reunião de personagens e química do elenco",
               "mencoes_aproximadas": 14,
               "n_reviews_analisadas": 35,
-              "exemplo_parafraseado": "As reviews positivas celebram o encontro de heróis de diferentes franquias, com dinâmicas divertidas e química entre eles.",
+              "exemplo_parafraseado": "O maior atrativo é ver os heróis de diferentes equipes contracenando e formando alianças, com interações que soam eletrizantes e divertidas.",
               "mencoes_clampadas": false,
               "mencoes_valor_original": null,
               "aspas_removidas": false
             },
             {
-              "tema": "Impacto do final e tom emocional",
-              "mencoes_aproximadas": 13,
+              "tema": "Thanos como vilão marcante",
+              "mencoes_aproximadas": 11,
               "n_reviews_analisadas": 35,
-              "exemplo_parafraseado": "O desfecho é descrito como chocante e emocionalmente devastador, sendo apontado como um dos pontos mais fortes do filme.",
+              "exemplo_parafraseado": "O antagonista se destaca pela presença imponente e pela atuação que lhe confere profundidade, tornando-o um dos melhores vilões do gênero.",
               "mencoes_clampadas": false,
               "mencoes_valor_original": null,
               "aspas_removidas": false
-            },
-            {
-              "tema": "Escalas e cenas de ação espetaculares",
-              "mencoes_aproximadas": 10,
-              "n_reviews_analisadas": 35,
-              "exemplo_parafraseado": "As sequências de luta são elogiadas pela grandiosidade e coreografia, especialmente as batalhas em grande escala.",
-              "mencoes_clampadas": false,
-              "mencoes_valor_original": null,
-              "aspas_removidas": false
-            },
-            {
-              "tema": "Ritmo e entretenimento",
-              "mencoes_aproximadas": 9,
-              "n_reviews_analisadas": 35,
-              "exemplo_parafraseado": "O filme é visto como ágil e envolvente, com certas ressalvas sobre momentos arrastados ou piadas que quebram a tensão.",
-              "mencoes_clampadas": false,
-              "mencoes_valor_original": null,
-              "aspas_removidas": false,
-              "quantidade_reescrita": true,
-              "exemplo_antes_da_guarda": "O filme é visto como ágil e envolvente, com algumas ressalvas sobre momentos arrastados ou piadas que quebram a tensão."
             },
             {
               "tema": "Humor e alívio cômico",
+              "mencoes_aproximadas": 10,
+              "n_reviews_analisadas": 35,
+              "exemplo_parafraseado": "As piadas e tiradas cômicas são elogiadas por aliviarem a tensão, embora haja quem sinta que elas às vezes quebram momentos sérios.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Impacto emocional do final",
+              "mencoes_aproximadas": 10,
+              "n_reviews_analisadas": 35,
+              "exemplo_parafraseado": "O desfecho é descrito como doloroso e chocante, deixando uma forte impressão emocional mesmo em quem já conhece a história.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Ritmo e construção da narrativa",
               "mencoes_aproximadas": 8,
               "n_reviews_analisadas": 35,
-              "exemplo_parafraseado": "O humor é citado como eficaz, embora haja críticas pontuais sobre seu uso excessivo em momentos sérios.",
+              "exemplo_parafraseado": "A trama é vista como envolvente e bem amarrada, com elogios à capacidade de coordenar tramas e personagens sem perder o fôlego.",
               "mencoes_clampadas": false,
               "mencoes_valor_original": null,
               "aspas_removidas": false,
               "quantidade_reescrita": true,
-              "exemplo_antes_da_guarda": "O humor é frequentemente citado como eficaz, embora haja críticas pontuais sobre seu uso excessivo em momentos sérios."
+              "exemplo_antes_da_guarda": "A trama é vista como envolvente e bem amarrada, com elogios à capacidade de coordenar várias tramas e personagens sem perder o fôlego."
+            },
+            {
+              "tema": "Fotografia e efeitos visuais",
+              "mencoes_aproximadas": 6,
+              "n_reviews_analisadas": 35,
+              "exemplo_parafraseado": "A grandiosidade visual e a qualidade dos efeitos, especialmente na caracterização do vilão, são apontadas como pontos altos da produção.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
             }
           ],
-          "observacao_geral": "As reviews positivas deste grupo enaltecem a grandiosidade do filme, destacando o vilão Thanos, as interações entre os heróis e o impacto emocional do desfecho. Algumas ressalvas aparecem, mas o tom geral é de entusiasmo e apreço pela obra.",
+          "observacao_geral": "As reviews positivas destacam a ousadia de reunir tantos personagens, o carisma do vilão e o peso emocional do desfecho, além de elogiarem o humor e o espetáculo visual. Este grupo aponta que a experiência é grandiosa, ainda que alguns reconheçam desequilíbrios pontuais no ritmo e no tom.",
           "idioma_invalido": false,
           "escopo_suspeito": false,
+          "quantidade_fallback": "aceito",
           "share_real": 85
         }
       ],
@@ -29253,10 +29245,10 @@ window.ESPECTRO_DATA = {
             "eixo": "ritmo",
             "por_bucket": {
               "negativas": {
-                "mencoes": 2,
+                "mencoes": 3,
                 "de_n": 34,
-                "freq_pct": 5.9,
-                "lift_pp": -11.6,
+                "freq_pct": 8.8,
+                "lift_pp": -8.7,
                 "acima_da_margem": false,
                 "tema": null,
                 "exemplo_parafraseado": null,
@@ -29266,20 +29258,20 @@ window.ESPECTRO_DATA = {
                 "mencoes": 7,
                 "de_n": 40,
                 "freq_pct": 17.5,
-                "lift_pp": 6.1,
+                "lift_pp": 3.2,
                 "acima_da_margem": false,
-                "tema": null,
-                "exemplo_parafraseado": null,
+                "tema": "Ritmo e edição",
+                "exemplo_parafraseado": "As reviews medianas apontam ritmo arrastado em partes, edição confusa e transições abruptas entre núcleos, com sequências de ação que cansam ou carecem de geografia clara.",
                 "temas_no_mesmo_eixo": []
               },
               "positivas": {
-                "mencoes": 4,
+                "mencoes": 5,
                 "de_n": 35,
-                "freq_pct": 11.4,
-                "lift_pp": -6.1,
+                "freq_pct": 14.3,
+                "lift_pp": -3.2,
                 "acima_da_margem": false,
-                "tema": "Ritmo e entretenimento",
-                "exemplo_parafraseado": "O filme é visto como ágil e envolvente, com certas ressalvas sobre momentos arrastados ou piadas que quebram a tensão.",
+                "tema": "Ritmo e construção da narrativa",
+                "exemplo_parafraseado": "A trama é vista como envolvente e bem amarrada, com elogios à capacidade de coordenar tramas e personagens sem perder o fôlego.",
                 "temas_no_mesmo_eixo": []
               }
             },
@@ -29293,33 +29285,33 @@ window.ESPECTRO_DATA = {
             "eixo": "atuacao",
             "por_bucket": {
               "negativas": {
-                "mencoes": 11,
+                "mencoes": 6,
                 "de_n": 34,
-                "freq_pct": 32.4,
-                "lift_pp": -4.8,
+                "freq_pct": 17.6,
+                "lift_pp": -12.4,
                 "acima_da_margem": false,
                 "tema": null,
                 "exemplo_parafraseado": null,
                 "temas_no_mesmo_eixo": []
               },
               "medianas": {
-                "mencoes": 13,
+                "mencoes": 12,
                 "de_n": 40,
-                "freq_pct": 32.5,
-                "lift_pp": -4.6,
+                "freq_pct": 30.0,
+                "lift_pp": 7.1,
                 "acima_da_margem": false,
                 "tema": null,
                 "exemplo_parafraseado": null,
                 "temas_no_mesmo_eixo": []
               },
               "positivas": {
-                "mencoes": 13,
+                "mencoes": 8,
                 "de_n": 35,
-                "freq_pct": 37.1,
-                "lift_pp": 4.6,
+                "freq_pct": 22.9,
+                "lift_pp": -7.1,
                 "acima_da_margem": false,
-                "tema": "Interação entre personagens e elenco",
-                "exemplo_parafraseado": "As reviews positivas celebram o encontro de heróis de diferentes franquias, com dinâmicas divertidas e química entre eles.",
+                "tema": "Reunião de personagens e química do elenco",
+                "exemplo_parafraseado": "O maior atrativo é ver os heróis de diferentes equipes contracenando e formando alianças, com interações que soam eletrizantes e divertidas.",
                 "temas_no_mesmo_eixo": []
               }
             },
@@ -29336,30 +29328,30 @@ window.ESPECTRO_DATA = {
                 "mencoes": 9,
                 "de_n": 34,
                 "freq_pct": 26.5,
-                "lift_pp": 6.5,
+                "lift_pp": 9.0,
                 "acima_da_margem": false,
-                "tema": "CGI e visual desagradável",
-                "exemplo_parafraseado": "As reviews criticam a dependência excessiva de efeitos visuais, descrevendo o resultado como artificial, feio e comparável a um videogame.",
+                "tema": "CGI e visual pouco convincente",
+                "exemplo_parafraseado": "As reviews criticam o uso excessivo de efeitos visuais, dizendo que o filme parece um videogame ou um amontoado de CGI, com cenários de fundo verde que prejudicam a imersão.",
                 "temas_no_mesmo_eixo": []
               },
               "medianas": {
-                "mencoes": 8,
+                "mencoes": 7,
                 "de_n": 40,
-                "freq_pct": 20.0,
-                "lift_pp": -6.5,
+                "freq_pct": 17.5,
+                "lift_pp": -9.0,
                 "acima_da_margem": false,
-                "tema": "Efeitos visuais e CGI irregulares",
-                "exemplo_parafraseado": "O CGI é considerado superior ao de filmes anteriores da Marvel por espectadores, mas outros apontam cenas com aspecto pouco polido e falta de peso visual.",
+                "tema": "Efeitos visuais e CGI",
+                "exemplo_parafraseado": "As reviews medianas consideram o CGI irregular, com cenas de grande escala que parecem sem peso, elogiando apenas o visual de Thanos como ponto positivo.",
                 "temas_no_mesmo_eixo": []
               },
               "positivas": {
-                "mencoes": 3,
+                "mencoes": 5,
                 "de_n": 35,
-                "freq_pct": 8.6,
-                "lift_pp": -17.9,
+                "freq_pct": 14.3,
+                "lift_pp": -12.2,
                 "acima_da_margem": false,
-                "tema": "Escalas e cenas de ação espetaculares",
-                "exemplo_parafraseado": "As sequências de luta são elogiadas pela grandiosidade e coreografia, especialmente as batalhas em grande escala.",
+                "tema": "Fotografia e efeitos visuais",
+                "exemplo_parafraseado": "A grandiosidade visual e a qualidade dos efeitos, especialmente na caracterização do vilão, são apontadas como pontos altos da produção.",
                 "temas_no_mesmo_eixo": []
               }
             },
@@ -29373,39 +29365,37 @@ window.ESPECTRO_DATA = {
             "eixo": "roteiro_estrutura",
             "por_bucket": {
               "negativas": {
-                "mencoes": 29,
+                "mencoes": 30,
                 "de_n": 34,
-                "freq_pct": 85.3,
-                "lift_pp": 5.3,
+                "freq_pct": 88.2,
+                "lift_pp": -3.2,
                 "acima_da_margem": false,
                 "tema": "Roteiro fraco e conveniências",
-                "exemplo_parafraseado": "O texto é considerado preguiçoso, cheio de soluções convenientes e diálogos ruins que prejudicam a coerência.",
+                "exemplo_parafraseado": "Apontam que a trama é cheia de furos, decisões ilógicas dos personagens e soluções convenientes, tornando a história previsível e sem substância.",
                 "temas_no_mesmo_eixo": [
-                  "Personagens maltratados",
-                  "Thanos e sua lógica"
+                  "Personagens desfigurados"
                 ]
               },
               "medianas": {
-                "mencoes": 30,
+                "mencoes": 31,
                 "de_n": 40,
-                "freq_pct": 75.0,
-                "lift_pp": -10.3,
+                "freq_pct": 77.5,
+                "lift_pp": -13.9,
                 "acima_da_margem": false,
-                "tema": "Thanos e seus motivos",
-                "exemplo_parafraseado": "Thanos é um vilão carismático e bem interpretado, mas sua lógica genocida soa incoerente e pouco convincente para espectadores do grupo.",
+                "tema": "Thanos como vilão e sua lógica",
+                "exemplo_parafraseado": "Este grupo considera Thanos o elemento mais forte do filme, com atuação marcante, mas aponta incoerências na sua motivação e no uso das joias, que soa frágil ou pouco convincente.",
                 "temas_no_mesmo_eixo": [
-                  "Sensação de mesmice e estrutura formulaica",
-                  "Falta de profundidade dos personagens"
+                  "Estrutura de grande evento e excesso de personagens"
                 ]
               },
               "positivas": {
-                "mencoes": 28,
+                "mencoes": 32,
                 "de_n": 35,
-                "freq_pct": 80.0,
-                "lift_pp": -5.3,
+                "freq_pct": 91.4,
+                "lift_pp": 3.2,
                 "acima_da_margem": false,
                 "tema": "Thanos como vilão marcante",
-                "exemplo_parafraseado": "O Thanos é destacado como um antagonista imponente e carismático, com atuação elogiada e profundidade que o diferencia de outros vilões do gênero.",
+                "exemplo_parafraseado": "O antagonista se destaca pela presença imponente e pela atuação que lhe confere profundidade, tornando-o um dos melhores vilões do gênero.",
                 "temas_no_mesmo_eixo": []
               }
             },
@@ -29459,33 +29449,35 @@ window.ESPECTRO_DATA = {
             "eixo": "tom_atmosfera",
             "por_bucket": {
               "negativas": {
-                "mencoes": 7,
+                "mencoes": 9,
                 "de_n": 34,
-                "freq_pct": 20.6,
-                "lift_pp": -10.8,
+                "freq_pct": 26.5,
+                "lift_pp": -3.5,
                 "acima_da_margem": false,
-                "tema": "Humor fora de hora",
-                "exemplo_parafraseado": "O uso constante de piadas e alívio cômico é visto como inapropriado, quebrando o clima e soando forçado.",
-                "temas_no_mesmo_eixo": []
+                "tema": "Tom de piadas inadequado",
+                "exemplo_parafraseado": "Destacam que o humor forçado e os comentários sarcásticos quebram o clima de tensão e soam deslocados em momentos supostamente dramáticos.",
+                "temas_no_mesmo_eixo": [
+                  "Falta de alma e diversão"
+                ]
               },
               "medianas": {
-                "mencoes": 9,
+                "mencoes": 12,
                 "de_n": 40,
-                "freq_pct": 22.5,
-                "lift_pp": -8.9,
+                "freq_pct": 30.0,
+                "lift_pp": 1.4,
                 "acima_da_margem": false,
-                "tema": "Humor excessivo e deslocado",
-                "exemplo_parafraseado": "As piadas são vistas como frequentes demais e sem graça, quebrando o clima dramático e diminuindo o impacto emocional.",
+                "tema": "Humor e alívio cômico",
+                "exemplo_parafraseado": "Este grupo reclama que as piadas são frequentes e sem graça, quebrando o tom sério e atrapalhando os momentos de tensão, embora espectadores achem os Guardiões divertidos.",
                 "temas_no_mesmo_eixo": []
               },
               "positivas": {
-                "mencoes": 11,
+                "mencoes": 10,
                 "de_n": 35,
-                "freq_pct": 31.4,
-                "lift_pp": 8.9,
+                "freq_pct": 28.6,
+                "lift_pp": -1.4,
                 "acima_da_margem": false,
                 "tema": "Humor e alívio cômico",
-                "exemplo_parafraseado": "O humor é citado como eficaz, embora haja críticas pontuais sobre seu uso excessivo em momentos sérios.",
+                "exemplo_parafraseado": "As piadas e tiradas cômicas são elogiadas por aliviarem a tensão, embora haja quem sinta que elas às vezes quebram momentos sérios.",
                 "temas_no_mesmo_eixo": []
               }
             },
@@ -29502,30 +29494,30 @@ window.ESPECTRO_DATA = {
                 "mencoes": 7,
                 "de_n": 34,
                 "freq_pct": 20.6,
-                "lift_pp": -33.7,
+                "lift_pp": -30.8,
                 "acima_da_margem": false,
-                "tema": "Falta de alma e tédio",
-                "exemplo_parafraseado": "As reviews descrevem o filme como vazio, sem emoção e entediante, sem substância ou significado.",
+                "tema": null,
+                "exemplo_parafraseado": null,
                 "temas_no_mesmo_eixo": []
               },
               "medianas": {
-                "mencoes": 18,
+                "mencoes": 17,
                 "de_n": 40,
-                "freq_pct": 45.0,
-                "lift_pp": -9.3,
+                "freq_pct": 42.5,
+                "lift_pp": -8.9,
                 "acima_da_margem": false,
-                "tema": "Impacto emocional aquém do esperado",
-                "exemplo_parafraseado": "Momentos que deveriam ser emocionantes soam artificiais ou apressados, especialmente pela falta de construção prévia de certas relações.",
+                "tema": "Falta de peso emocional e química entre personagens",
+                "exemplo_parafraseado": "Reviews medianas apontam que os vínculos entre os personagens soam apressados e pouco convincentes, de modo que os momentos que deveriam emocionar não chegam a atingir o espectador, faltando profundidade e conexão genuína entre o elenco.",
                 "temas_no_mesmo_eixo": []
               },
               "positivas": {
-                "mencoes": 19,
+                "mencoes": 18,
                 "de_n": 35,
-                "freq_pct": 54.3,
-                "lift_pp": 9.3,
+                "freq_pct": 51.4,
+                "lift_pp": 8.9,
                 "acima_da_margem": false,
-                "tema": "Impacto do final e tom emocional",
-                "exemplo_parafraseado": "O desfecho é descrito como chocante e emocionalmente devastador, sendo apontado como um dos pontos mais fortes do filme.",
+                "tema": "Impacto emocional do final",
+                "exemplo_parafraseado": "O desfecho é descrito como doloroso e chocante, deixando uma forte impressão emocional mesmo em quem já conhece a história.",
                 "temas_no_mesmo_eixo": []
               }
             },
@@ -29539,30 +29531,30 @@ window.ESPECTRO_DATA = {
             "eixo": "comparacoes",
             "por_bucket": {
               "negativas": {
-                "mencoes": 26,
+                "mencoes": 24,
                 "de_n": 34,
-                "freq_pct": 76.5,
-                "lift_pp": -0.7,
+                "freq_pct": 70.6,
+                "lift_pp": 8.1,
                 "acima_da_margem": false,
-                "tema": null,
-                "exemplo_parafraseado": null,
+                "tema": "Dependência de filmes anteriores",
+                "exemplo_parafraseado": "Reclamam que é preciso ter assistido a todas as outras produções do universo para entender a história, o que torna a experiência confusa para quem não acompanha a franquia.",
                 "temas_no_mesmo_eixo": []
               },
               "medianas": {
-                "mencoes": 30,
+                "mencoes": 25,
                 "de_n": 40,
-                "freq_pct": 75.0,
-                "lift_pp": -2.1,
+                "freq_pct": 62.5,
+                "lift_pp": -8.1,
                 "acima_da_margem": false,
                 "tema": null,
                 "exemplo_parafraseado": null,
                 "temas_no_mesmo_eixo": []
               },
               "positivas": {
-                "mencoes": 27,
+                "mencoes": 19,
                 "de_n": 35,
-                "freq_pct": 77.1,
-                "lift_pp": 0.7,
+                "freq_pct": 54.3,
+                "lift_pp": -16.3,
                 "acima_da_margem": false,
                 "tema": null,
                 "exemplo_parafraseado": null,
@@ -29579,30 +29571,30 @@ window.ESPECTRO_DATA = {
             "eixo": "expectativa",
             "por_bucket": {
               "negativas": {
-                "mencoes": 16,
+                "mencoes": 15,
                 "de_n": 34,
-                "freq_pct": 47.1,
-                "lift_pp": -2.9,
+                "freq_pct": 44.1,
+                "lift_pp": -13.4,
                 "acima_da_margem": false,
                 "tema": null,
                 "exemplo_parafraseado": null,
                 "temas_no_mesmo_eixo": []
               },
               "medianas": {
-                "mencoes": 20,
+                "mencoes": 23,
                 "de_n": 40,
-                "freq_pct": 50.0,
-                "lift_pp": 2.9,
+                "freq_pct": 57.5,
+                "lift_pp": 13.4,
                 "acima_da_margem": false,
                 "tema": null,
                 "exemplo_parafraseado": null,
                 "temas_no_mesmo_eixo": []
               },
               "positivas": {
-                "mencoes": 13,
+                "mencoes": 11,
                 "de_n": 35,
-                "freq_pct": 37.1,
-                "lift_pp": -12.9,
+                "freq_pct": 31.4,
+                "lift_pp": -26.1,
                 "acima_da_margem": false,
                 "tema": null,
                 "exemplo_parafraseado": null,
@@ -29619,30 +29611,30 @@ window.ESPECTRO_DATA = {
             "eixo": "critica_social",
             "por_bucket": {
               "negativas": {
-                "mencoes": 18,
+                "mencoes": 20,
                 "de_n": 34,
-                "freq_pct": 52.9,
-                "lift_pp": 32.9,
+                "freq_pct": 58.8,
+                "lift_pp": 36.3,
                 "acima_da_margem": true,
                 "tema": null,
                 "exemplo_parafraseado": null,
                 "temas_no_mesmo_eixo": []
               },
               "medianas": {
-                "mencoes": 8,
+                "mencoes": 9,
                 "de_n": 40,
-                "freq_pct": 20.0,
-                "lift_pp": -32.9,
+                "freq_pct": 22.5,
+                "lift_pp": -36.3,
                 "acima_da_margem": false,
                 "tema": null,
                 "exemplo_parafraseado": null,
                 "temas_no_mesmo_eixo": []
               },
               "positivas": {
-                "mencoes": 5,
+                "mencoes": 6,
                 "de_n": 35,
-                "freq_pct": 14.3,
-                "lift_pp": -38.7,
+                "freq_pct": 17.1,
+                "lift_pp": -41.7,
                 "acima_da_margem": false,
                 "tema": null,
                 "exemplo_parafraseado": null,
@@ -29666,54 +29658,61 @@ window.ESPECTRO_DATA = {
         "spec_version": "1.9.51",
         "verificador": {
           "aplicado": true,
-          "fonte": "execucoes/lotes/10-11-12-2026-12-07/avengers-infinity-war/classificacao/consenso_verificado.jsonl",
+          "fonte": "execucoes/lotes/10-html-2026-12-14/geracao3/avengers-infinity-war/classificacao/consenso_verificado.jsonl",
           "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
         }
       },
       "condicoes": {
         "vale_a_pena": [
           {
-            "texto": "aprecia um vilão imponente e carismático com atuação marcante",
+            "texto": "aprecia ver heróis de equipes distintas contracenando e formando alianças eletrizantes",
             "tema_origem": "POS-A",
             "bucket_origem": "positivas",
-            "tema_texto": "Thanos como vilão marcante",
-            "rotulo_forca": "cerca de metade"
+            "tema_texto": "Reunião de personagens e química do elenco",
+            "rotulo_forca": "muitos"
           },
           {
-            "texto": "curte o encontro de heróis de franquias diferentes e a química entre eles",
+            "texto": "se atrai por um antagonista imponente, aprofundado por uma atuação marcante",
             "tema_origem": "POS-B",
             "bucket_origem": "positivas",
-            "tema_texto": "Interação entre personagens e elenco",
+            "tema_texto": "Thanos como vilão marcante",
             "rotulo_forca": "muitos"
+          },
+          {
+            "texto": "busca uma trama envolvente e bem amarrada, que coordena personagens sem perder o fôlego",
+            "tema_origem": "POS-E",
+            "bucket_origem": "positivas",
+            "tema_texto": "Ritmo e construção da narrativa",
+            "rotulo_forca": "alguns"
+          },
+          {
+            "texto": "valoriza grandiosidade visual e efeitos de qualidade, sobretudo na caracterização do vilão",
+            "tema_origem": "POS-F",
+            "bucket_origem": "positivas",
+            "tema_texto": "Fotografia e efeitos visuais",
+            "rotulo_forca": "alguns"
           }
         ],
         "talvez_evite": [
           {
-            "texto": "evita efeitos visuais artificiais e com aparência de videogame",
+            "texto": "se incomoda com uso excessivo de efeitos visuais, cenários artificiais e aparência de videogame",
             "tema_origem": "NEG-A",
             "bucket_origem": "negativas",
-            "tema_texto": "CGI e visual desagradável",
+            "tema_texto": "CGI e visual pouco convincente",
             "rotulo_forca": "muitos"
           },
           {
-            "texto": "se incomoda com soluções convenientes e diálogos que prejudicam a coerência",
+            "texto": "se frustra com tramas cheias de furos, decisões ilógicas e soluções convenientes",
             "tema_origem": "NEG-B",
             "bucket_origem": "negativas",
             "tema_texto": "Roteiro fraco e conveniências",
             "rotulo_forca": "muitos"
           },
           {
-            "texto": "evita uma experiência vazia, sem emoção e entediante",
+            "texto": "evita humor forçado e sarcasmo deslocado em momentos que pedem tensão dramática",
             "tema_origem": "NEG-C",
             "bucket_origem": "negativas",
-            "tema_texto": "Falta de alma e tédio",
-            "rotulo_forca": "alguns"
-          },
-          {
-            "texto": "se incomoda com um vilão carismático de motivações inconsistentes e rasa profundidade",
-            "tema_origem": "NEG-F",
-            "bucket_origem": "negativas",
-            "tema_texto": "Thanos e sua lógica",
+            "tema_texto": "Tom de piadas inadequado",
             "rotulo_forca": "alguns"
           }
         ],
@@ -29739,86 +29738,90 @@ window.ESPECTRO_DATA = {
           "vale_a_pena": [
             "POS-A",
             "POS-B",
-            "POS-C"
+            "POS-C",
+            "POS-E",
+            "POS-F"
           ],
           "talvez_evite": [
             "NEG-A",
             "NEG-B",
-            "NEG-C",
-            "NEG-F"
+            "NEG-C"
           ]
         },
         "temas_saltados": {
-          "vale_a_pena": [],
+          "vale_a_pena": [
+            "POS-C"
+          ],
           "talvez_evite": []
         },
-        "descartadas": [],
-        "sem_condicao_publicavel": [
+        "descartadas": [
           {
+            "texto": "gosta de piadas que aliviem a tensão, embora aceite que às vezes quebrem o clima sério",
             "tema_origem": "POS-C",
             "lado": "vale_a_pena",
-            "regra": "R6",
-            "origem": "modelo"
+            "flags": [
+              "comprimento"
+            ]
           }
         ],
+        "sem_condicao_publicavel": [],
         "par_desfeito": [],
         "recusas_invalidas": [],
         "retry": {
           "n_reprovadas": 1,
-          "n_aplicadas": 1,
+          "n_aplicadas": 0,
           "n_saltadas_pelo_modelo": 0,
-          "n_descartadas": 0,
+          "n_descartadas": 1,
           "n_recusadas_pelo_modelo": 0
         },
         "provider": "featherless",
         "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
         "n_candidatos": 3,
         "n_chamadas": 4,
-        "indice_escolhido": 0,
+        "indice_escolhido": 1,
         "candidatos": [
           {
             "indice": 0,
-            "n_condicoes": 6,
-            "n_flags": 1,
+            "n_condicoes": 8,
+            "n_flags": 3,
             "flags": [
-              "condicao_invertida"
+              "comprimento"
             ],
-            "n_temas_cobertos": 6,
-            "n_temas_recusados": 1,
-            "n_temas_resolvidos": 7
+            "n_temas_cobertos": 8,
+            "n_temas_recusados": 0,
+            "n_temas_resolvidos": 8
           },
           {
             "indice": 1,
-            "n_condicoes": 6,
-            "n_flags": 2,
+            "n_condicoes": 8,
+            "n_flags": 1,
             "flags": [
-              "condicao_invertida",
-              "exemplo_verbatim"
+              "comprimento"
             ],
-            "n_temas_cobertos": 6,
-            "n_temas_recusados": 1,
-            "n_temas_resolvidos": 7
+            "n_temas_cobertos": 8,
+            "n_temas_recusados": 0,
+            "n_temas_resolvidos": 8
           },
           {
             "indice": 2,
-            "n_condicoes": 6,
-            "n_flags": 3,
+            "n_condicoes": 8,
+            "n_flags": 2,
             "flags": [
-              "condicao_invertida",
-              "exemplo_verbatim"
+              "exemplo_verbatim",
+              "sem_discriminacao"
             ],
-            "n_temas_cobertos": 6,
-            "n_temas_recusados": 1,
-            "n_temas_resolvidos": 7
+            "n_temas_cobertos": 8,
+            "n_temas_recusados": 0,
+            "n_temas_resolvidos": 8
           }
         ],
         "uso": {
-          "prompt_tokens": 17228,
-          "completion_tokens": 990,
-          "cache_hit_tokens": 11879,
-          "cache_miss_tokens": 5349
+          "prompt_tokens": 17602,
+          "completion_tokens": 1102,
+          "cache_hit_tokens": 15360,
+          "cache_miss_tokens": 2242
         },
-        "latencia_s": 6.4,
+        "latencia_s": 39.92,
         "spec_version": "1.9.51",
         "variante": "experimento-briefing"
       }
@@ -168511,7 +168514,7 @@ window.ESPECTRO_DATA = {
         },
         "importacao_manual": {
           "origem": "importacao_manual",
-          "importado_em": "2026-12-07T05:39:53+00:00",
+          "importado_em": "2026-12-14T19:36:10+00:00",
           "arquivos": {
             "meta": {
               "nome": "meta.json",
@@ -168529,6 +168532,7 @@ window.ESPECTRO_DATA = {
           "n_ja_existentes_por_id": 0,
           "n_ja_existentes_por_url": 0,
           "n_novas": 504,
+          "n_reviews_convertidas_de_html": 21,
           "data_semantica": "diario: pode NAO ser a data de publicacao da review",
           "reviews_sem_data": 20,
           "janela_temporal": "nao_calculada (depende de data)",
@@ -168670,67 +168674,69 @@ window.ESPECTRO_DATA = {
           ],
           "temas": [
             {
-              "tema": "Duração excessiva e ritmo arrastado",
-              "mencoes_aproximadas": 6,
+              "tema": "Ritmo arrastado e duração excessiva",
+              "mencoes_aproximadas": 9,
               "n_reviews_analisadas": 22,
-              "exemplo_parafraseado": "Pessoas descrevem o filme como longo demais, com uma primeira hora que dá vontade de desligar, e uma trama que parece não terminar nunca.",
+              "exemplo_parafraseado": "Reviews reclamam que o filme é longo demais e que a narrativa se arrasta, com momentos que parecem não levar a lugar nenhum, tornando a experiência entediante.",
               "mencoes_clampadas": false,
               "mencoes_valor_original": null,
               "aspas_removidas": false,
               "quantidade_reescrita": true,
-              "exemplo_antes_da_guarda": "Várias pessoas descrevem o filme como longo demais, com uma primeira hora que dá vontade de desligar, e uma trama que parece não terminar nunca."
+              "exemplo_antes_da_guarda": "Várias reviews reclamam que o filme é longo demais e que a narrativa se arrasta, com momentos que parecem não levar a lugar nenhum, tornando a experiência entediante."
             },
             {
-              "tema": "Atuação de Johnny Depp (exagerada ou problemática)",
-              "mencoes_aproximadas": 6,
+              "tema": "Atuação de Johnny Depp (exagerada/ruim)",
+              "mencoes_aproximadas": 7,
               "n_reviews_analisadas": 22,
-              "exemplo_parafraseado": "O trabalho de Johnny Depp é criticado por ser histriônico, repetitivo e sem alma, com espectadores mencionando questões pessoais do ator.",
+              "exemplo_parafraseado": "O desempenho de Johnny Depp é criticado por ser exagerado, repetitivo e às vezes equivocado, com espectadores descrevendo sua atuação como sem alma ou digna de vergonha.",
               "mencoes_clampadas": false,
               "mencoes_valor_original": null,
               "aspas_removidas": false,
               "quantidade_reescrita": true,
-              "exemplo_antes_da_guarda": "O trabalho de Johnny Depp é criticado por ser histriônico, repetitivo e sem alma, com alguns mencionando questões pessoais do ator."
+              "exemplo_antes_da_guarda": "O desempenho de Johnny Depp é criticado por ser exagerado, repetitivo e às vezes equivocado, com alguns descrevendo sua atuação como sem alma ou digna de vergonha."
             },
             {
-              "tema": "Roteiro previsível e clichê",
+              "tema": "Roteiro raso e previsível",
+              "mencoes_aproximadas": 6,
+              "n_reviews_analisadas": 22,
+              "exemplo_parafraseado": "O roteiro é visto como unidimensional e previsível, com uma trama que não se sustenta e personagens que carecem de profundidade.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Superestimado e decepcionante",
               "mencoes_aproximadas": 5,
               "n_reviews_analisadas": 22,
-              "exemplo_parafraseado": "O texto é visto como uma sucessão de eventos sem nexo, repleto de clichês de fantasia e reviravoltas óbvias, com desenvolvimento raso dos personagens.",
-              "mencoes_clampadas": false,
-              "mencoes_valor_original": null,
-              "aspas_removidas": false
-            },
-            {
-              "tema": "Conteúdo problemático (grooming, abuso, violência)",
-              "mencoes_aproximadas": 4,
-              "n_reviews_analisadas": 22,
-              "exemplo_parafraseado": "Reviews apontam desconforto com a relação entre um adulto e uma adolescente, além de cenas que sugerem violência e abuso, tratadas de forma leviana.",
+              "exemplo_parafraseado": "Espectadores expressam decepção, sentindo que o filme é superestimado e não corresponde à sua reputação de clássico ou à alta posição em rankings.",
               "mencoes_clampadas": false,
               "mencoes_valor_original": null,
               "aspas_removidas": false,
               "quantidade_reescrita": true,
-              "exemplo_antes_da_guarda": "Algumas reviews apontam desconforto com a relação entre um adulto e uma adolescente, além de cenas que sugerem violência e abuso, tratadas de forma leviana."
+              "exemplo_antes_da_guarda": "Muitos expressam decepção, sentindo que o filme é superestimado e não corresponde à sua reputação de clássico ou à alta posição em rankings."
             },
             {
-              "tema": "Direção e ação confusas",
+              "tema": "Direção de ação confusa",
               "mencoes_aproximadas": 3,
               "n_reviews_analisadas": 22,
-              "exemplo_parafraseado": "A direção de Gore Verbinski é criticada por cortes que tornam a geografia das cenas de ação incompreensível e por um estilo visual sem personalidade.",
+              "exemplo_parafraseado": "A direção das cenas de ação é criticada por ser confusa, com cortes que atrapalham a geografia e coreografias que não empolgam.",
               "mencoes_clampadas": false,
               "mencoes_valor_original": null,
               "aspas_removidas": false
             },
             {
-              "tema": "Superestimado e sem graça",
+              "tema": "Tom infantil e bobo",
               "mencoes_aproximadas": 3,
               "n_reviews_analisadas": 22,
-              "exemplo_parafraseado": "O filme é considerado superestimado, com humor que não funciona e uma reputação de clássico que não se sustenta.",
+              "exemplo_parafraseado": "Reviews consideram o tom do filme infantil e bobo, com humor que não funciona e uma abordagem que soa excessivamente familiar.",
               "mencoes_clampadas": false,
               "mencoes_valor_original": null,
-              "aspas_removidas": false
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "Algumas reviews consideram o tom do filme infantil e bobo, com humor que não funciona e uma abordagem que soa excessivamente familiar."
             }
           ],
-          "observacao_geral": "As reviews negativas destacam principalmente o ritmo arrastado e a duração excessiva, a atuação exagerada de Johnny Depp e o roteiro previsível e clichê. Este grupo também aponta desconforto com conteúdos problemáticos e critica a direção das cenas de ação.",
+          "observacao_geral": "Este grupo de reviews negativas destaca principalmente o ritmo arrastado, a atuação exagerada de Johnny Depp e o roteiro raso, considerando o filme superestimado e decepcionante.",
           "idioma_invalido": false,
           "escopo_suspeito": false,
           "share_real": 2
@@ -168816,67 +168822,71 @@ window.ESPECTRO_DATA = {
           ],
           "temas": [
             {
-              "tema": "Duração e ritmo",
+              "tema": "Duração excessiva e ritmo lento",
               "mencoes_aproximadas": 12,
               "n_reviews_analisadas": 33,
-              "exemplo_parafraseado": "Reviews medianas reclamam que o filme é longo demais e que o ritmo demora a engrenar, com trechos arrastados que tornam a experiência entediante.",
+              "exemplo_parafraseado": "Reviews medianas reclamam que o filme se arrasta e tem atos demais, com diálogos desnecessários que tornam a experiência cansativa.",
               "mencoes_clampadas": false,
               "mencoes_valor_original": null,
               "aspas_removidas": false,
               "quantidade_reescrita": true,
-              "exemplo_antes_da_guarda": "Várias reviews medianas reclamam que o filme é longo demais e que o ritmo demora a engrenar, com trechos arrastados que tornam a experiência entediante."
+              "exemplo_antes_da_guarda": "Várias reviews medianas reclamam que o filme se arrasta e tem atos demais, com diálogos desnecessários que tornam a experiência cansativa."
             },
             {
-              "tema": "Atuação de Johnny Depp",
-              "mencoes_aproximadas": 11,
+              "tema": "Atuação de Johnny Depp como destaque",
+              "mencoes_aproximadas": 10,
               "n_reviews_analisadas": 33,
-              "exemplo_parafraseado": "O destaque positivo é Johnny Depp como Jack Sparrow, descrito como carismático, engraçado e imprevisível, sendo o principal atrativo do filme.",
+              "exemplo_parafraseado": "Mesmo quando criticam outros aspectos, reviews medianas elogiam Johnny Depp como Jack Sparrow, considerando-o carismático e o principal motivo para assistir.",
               "mencoes_clampadas": false,
               "mencoes_valor_original": null,
-              "aspas_removidas": false
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "Mesmo quando criticam outros aspectos, muitas reviews medianas elogiam Johnny Depp como Jack Sparrow, considerando-o carismático e o principal motivo para assistir."
             },
             {
-              "tema": "Efeitos visuais datados",
-              "mencoes_aproximadas": 8,
-              "n_reviews_analisadas": 33,
-              "exemplo_parafraseado": "Os efeitos especiais, especialmente os esqueletos gerados por computador, são vistos como envelhecidos e menos convincentes hoje, embora o design de produção e os efeitos práticos ainda impressionem.",
-              "mencoes_clampadas": false,
-              "mencoes_valor_original": null,
-              "aspas_removidas": false
-            },
-            {
-              "tema": "Tom infantil e humor bobo",
+              "tema": "Efeitos visuais e maquiagem envelhecidos",
               "mencoes_aproximadas": 7,
               "n_reviews_analisadas": 33,
-              "exemplo_parafraseado": "Reviews medianas consideram o humor excessivamente bobo e o tom infantil, com piadas que não funcionam e situações repetitivas.",
+              "exemplo_parafraseado": "Reviews medianas apontam que os efeitos especiais e a caracterização dos esqueletos não envelheceram bem, prejudicando cenas noturnas.",
               "mencoes_clampadas": false,
               "mencoes_valor_original": null,
               "aspas_removidas": false,
               "quantidade_reescrita": true,
-              "exemplo_antes_da_guarda": "Algumas reviews medianas consideram o humor excessivamente bobo e o tom infantil, com piadas que não funcionam e situações repetitivas."
+              "exemplo_antes_da_guarda": "Algumas reviews medianas apontam que os efeitos especiais e a caracterização dos esqueletos não envelheceram bem, prejudicando cenas noturnas."
             },
             {
-              "tema": "Roteiro previsível e clichês",
+              "tema": "Roteiro previsível e repetitivo",
               "mencoes_aproximadas": 6,
               "n_reviews_analisadas": 33,
-              "exemplo_parafraseado": "O roteiro é criticado por ser previsível, repleto de clichês e com uma trama que se arrasta e às vezes se mostra confusa.",
+              "exemplo_parafraseado": "Este grupo considera a trama arrastada e cheia de clichês, com situações que se repetem e reviravoltas óbvias.",
               "mencoes_clampadas": false,
               "mencoes_valor_original": null,
               "aspas_removidas": false
             },
             {
-              "tema": "Nostalgia e reavaliação",
+              "tema": "Tom infantojuvenil e humor bobo",
               "mencoes_aproximadas": 5,
               "n_reviews_analisadas": 33,
-              "exemplo_parafraseado": "Reviews medianas mencionam que a nostalgia influencia a percepção do filme, que lhes pareceu melhor na infância e menos envolvente em revisitas.",
+              "exemplo_parafraseado": "Reviews medianas acham o humor excessivamente bobo e infantil, com piadas que não funcionam e um estilo pouco levado a sério.",
               "mencoes_clampadas": false,
               "mencoes_valor_original": null,
               "aspas_removidas": false,
               "quantidade_reescrita": true,
-              "exemplo_antes_da_guarda": "Diversas reviews medianas mencionam que a nostalgia influencia a percepção do filme, que lhes pareceu melhor na infância e menos envolvente em revisitas."
+              "exemplo_antes_da_guarda": "Algumas reviews medianas acham o humor excessivamente bobo e infantil, com piadas que não funcionam e um estilo pouco levado a sério."
+            },
+            {
+              "tema": "Nostalgia influencia a recepção",
+              "mencoes_aproximadas": 4,
+              "n_reviews_analisadas": 33,
+              "exemplo_parafraseado": "Reviews medianas sugerem que as avaliações mais altas vêm da nostalgia, enquanto uma revisão na idade adulta revela uma experiência menos empolgante.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "Certas reviews medianas sugerem que as avaliações mais altas vêm da nostalgia, enquanto uma revisão na idade adulta revela uma experiência menos empolgante."
             }
           ],
-          "observacao_geral": "As reviews medianas apontam para uma diversão leve e um Jack Sparrow carismático, mas destacam problemas de ritmo, duração excessiva e efeitos datados. Este grupo específico parece dividido entre a nostalgia e a falta de originalidade, sem consenso sobre o valor geral do filme.",
+          "observacao_geral": "As reviews medianas destacam a diversão e o carisma de Jack Sparrow, mas criticam a duração excessiva, o ritmo lento e o roteiro previsível. Este grupo vê o filme como uma aventura agradável, porém desgastada pelo tempo e pela falta de profundidade.",
           "idioma_invalido": false,
           "escopo_suspeito": false,
           "share_real": 13
@@ -169008,69 +169018,68 @@ window.ESPECTRO_DATA = {
           ],
           "temas": [
             {
-              "tema": "Carisma e atuação de Johnny Depp",
-              "mencoes_aproximadas": 14,
+              "tema": "Atuação de Johnny Depp como Jack Sparrow",
+              "mencoes_aproximadas": 12,
               "n_reviews_analisadas": 27,
-              "exemplo_parafraseado": "Fãs elogiam a performance de Johnny Depp como Jack Sparrow, destacando seu carisma único e presença de cena que torna cada momento mais divertido.",
+              "exemplo_parafraseado": "A performance de Johnny Depp é celebrada como o grande destaque, com sua presença carismática e maneirismos tornando cada cena mais divertida e memorável.",
               "mencoes_clampadas": false,
               "mencoes_valor_original": null,
               "aspas_removidas": false
             },
             {
               "tema": "Diversão e entretenimento",
-              "mencoes_aproximadas": 12,
+              "mencoes_aproximadas": 10,
               "n_reviews_analisadas": 27,
-              "exemplo_parafraseado": "Este grupo considera o filme uma aventura divertida e envolvente, que mistura ação, comédia e romance de forma eficaz.",
+              "exemplo_parafraseado": "O filme é descrito como uma aventura divertida e envolvente, que equilibra ação e humor de forma eficaz, proporcionando uma experiência leve e agradável.",
               "mencoes_clampadas": false,
               "mencoes_valor_original": null,
               "aspas_removidas": false
             },
             {
               "tema": "Trilha sonora marcante",
-              "mencoes_aproximadas": 9,
+              "mencoes_aproximadas": 6,
               "n_reviews_analisadas": 27,
-              "exemplo_parafraseado": "A trilha sonora é elogiada como icônica e essencial para criar a atmosfera de aventura e tensão.",
-              "mencoes_clampadas": false,
-              "mencoes_valor_original": null,
-              "aspas_removidas": false,
-              "quantidade_reescrita": true,
-              "exemplo_antes_da_guarda": "A trilha sonora é frequentemente elogiada como icônica e essencial para criar a atmosfera de aventura e tensão."
-            },
-            {
-              "tema": "Efeitos visuais e práticos de qualidade",
-              "mencoes_aproximadas": 8,
-              "n_reviews_analisadas": 27,
-              "exemplo_parafraseado": "As reviews positivas destacam os efeitos especiais e práticos, como cenários e navios, que envelheceram bem e contribuem para a autenticidade.",
+              "exemplo_parafraseado": "A trilha sonora é elogiada por sua grandiosidade e por intensificar as cenas de ação, sendo considerada icônica e essencial para o clima do filme.",
               "mencoes_clampadas": false,
               "mencoes_valor_original": null,
               "aspas_removidas": false
             },
             {
-              "tema": "Ritmo e duração",
+              "tema": "Efeitos visuais e qualidade técnica",
               "mencoes_aproximadas": 6,
               "n_reviews_analisadas": 27,
-              "exemplo_parafraseado": "Críticas mencionam que o filme é longo, mas o ritmo geral consegue manter o interesse, apesar de trechos que poderiam ser mais curtos.",
+              "exemplo_parafraseado": "Os efeitos visuais, especialmente os do navio e da tripulação amaldiçoada, são vistos como impressionantes e bem envelhecidos, contribuindo para a imersão.",
               "mencoes_clampadas": false,
               "mencoes_valor_original": null,
-              "aspas_removidas": false,
-              "quantidade_reescrita": true,
-              "exemplo_antes_da_guarda": "Algumas críticas mencionam que o filme é longo, mas o ritmo geral consegue manter o interesse, apesar de trechos que poderiam ser mais curtos."
+              "aspas_removidas": false
             },
             {
-              "tema": "Nostalgia e conexão emotional",
+              "tema": "Nostalgia e memória afetiva",
               "mencoes_aproximadas": 5,
               "n_reviews_analisadas": 27,
-              "exemplo_parafraseado": "Fãs relatam uma forte ligação nostálgica com o filme, lembrando-o como parte da infância ou juventude.",
+              "exemplo_parafraseado": "Para espectadores, o filme marca a infância ou adolescência e permanece como uma lembrança querida, mantendo o charme em revisões.",
               "mencoes_clampadas": false,
               "mencoes_valor_original": null,
               "aspas_removidas": false,
               "quantidade_reescrita": true,
-              "exemplo_antes_da_guarda": "Vários fãs relatam uma forte ligação nostálgica com o filme, lembrando-o como parte da infância ou juventude."
+              "exemplo_antes_da_guarda": "Para parte do público, o filme marca a infância ou adolescência e permanece como uma lembrança querida, mantendo o charme em revisões."
+            },
+            {
+              "tema": "Ritmo e duração",
+              "mencoes_aproximadas": 4,
+              "n_reviews_analisadas": 27,
+              "exemplo_parafraseado": "O ritmo é considerado dinâmico e empolgante, embora espectadores apontem que a duração poderia ser mais enxuta, com leve queda de ritmo em certos trechos.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "O ritmo é considerado dinâmico e empolgante, embora alguns apontem que a duração poderia ser mais enxuta, com leve queda de ritmo em certos trechos."
             }
           ],
-          "observacao_geral": "As reviews positivas destacam a diversão, o carisma de Johnny Depp e a qualidade técnica do filme, com muitos elogios à trilha sonora e aos efeitos visuais. Este grupo demonstra forte nostalgia e apreço pela abordagem aventureira e bem-humorada.",
+          "observacao_geral": "As reviews positivas destacam a atuação carismática de Johnny Depp, a diversão proporcionada pelo filme e a qualidade de sua trilha sonora e efeitos visuais. Este grupo também valoriza a nostalgia e a energia das cenas de ação, apontando apenas pequenas ressalvas quanto ao ritmo e à duração.",
           "idioma_invalido": false,
           "escopo_suspeito": false,
+          "quantidade_fallback": "aceito",
           "share_real": 85
         }
       ],
@@ -169091,33 +169100,33 @@ window.ESPECTRO_DATA = {
             "eixo": "ritmo",
             "por_bucket": {
               "negativas": {
-                "mencoes": 8,
+                "mencoes": 9,
                 "de_n": 22,
-                "freq_pct": 36.4,
-                "lift_pp": 3.0,
+                "freq_pct": 40.9,
+                "lift_pp": 13.6,
                 "acima_da_margem": false,
-                "tema": "Duração excessiva e ritmo arrastado",
-                "exemplo_parafraseado": "Pessoas descrevem o filme como longo demais, com uma primeira hora que dá vontade de desligar, e uma trama que parece não terminar nunca.",
+                "tema": "Ritmo arrastado e duração excessiva",
+                "exemplo_parafraseado": "Reviews reclamam que o filme é longo demais e que a narrativa se arrasta, com momentos que parecem não levar a lugar nenhum, tornando a experiência entediante.",
                 "temas_no_mesmo_eixo": []
               },
               "medianas": {
-                "mencoes": 11,
+                "mencoes": 9,
                 "de_n": 33,
-                "freq_pct": 33.3,
-                "lift_pp": -3.0,
+                "freq_pct": 27.3,
+                "lift_pp": -13.6,
                 "acima_da_margem": false,
-                "tema": "Duração e ritmo",
-                "exemplo_parafraseado": "Reviews medianas reclamam que o filme é longo demais e que o ritmo demora a engrenar, com trechos arrastados que tornam a experiência entediante.",
+                "tema": "Duração excessiva e ritmo lento",
+                "exemplo_parafraseado": "Reviews medianas reclamam que o filme se arrasta e tem atos demais, com diálogos desnecessários que tornam a experiência cansativa.",
                 "temas_no_mesmo_eixo": []
               },
               "positivas": {
                 "mencoes": 7,
                 "de_n": 27,
                 "freq_pct": 25.9,
-                "lift_pp": -10.4,
+                "lift_pp": -15.0,
                 "acima_da_margem": false,
                 "tema": "Ritmo e duração",
-                "exemplo_parafraseado": "Críticas mencionam que o filme é longo, mas o ritmo geral consegue manter o interesse, apesar de trechos que poderiam ser mais curtos.",
+                "exemplo_parafraseado": "O ritmo é considerado dinâmico e empolgante, embora espectadores apontem que a duração poderia ser mais enxuta, com leve queda de ritmo em certos trechos.",
                 "temas_no_mesmo_eixo": []
               }
             },
@@ -169131,13 +169140,13 @@ window.ESPECTRO_DATA = {
             "eixo": "atuacao",
             "por_bucket": {
               "negativas": {
-                "mencoes": 10,
+                "mencoes": 11,
                 "de_n": 22,
-                "freq_pct": 45.5,
-                "lift_pp": -17.5,
+                "freq_pct": 50.0,
+                "lift_pp": -13.0,
                 "acima_da_margem": false,
-                "tema": "Atuação de Johnny Depp (exagerada ou problemática)",
-                "exemplo_parafraseado": "O trabalho de Johnny Depp é criticado por ser histriônico, repetitivo e sem alma, com espectadores mencionando questões pessoais do ator.",
+                "tema": "Atuação de Johnny Depp (exagerada/ruim)",
+                "exemplo_parafraseado": "O desempenho de Johnny Depp é criticado por ser exagerado, repetitivo e às vezes equivocado, com espectadores descrevendo sua atuação como sem alma ou digna de vergonha.",
                 "temas_no_mesmo_eixo": []
               },
               "medianas": {
@@ -169146,23 +169155,23 @@ window.ESPECTRO_DATA = {
                 "freq_pct": 42.4,
                 "lift_pp": -20.5,
                 "acima_da_margem": false,
-                "tema": "Atuação de Johnny Depp",
-                "exemplo_parafraseado": "O destaque positivo é Johnny Depp como Jack Sparrow, descrito como carismático, engraçado e imprevisível, sendo o principal atrativo do filme.",
+                "tema": "Atuação de Johnny Depp como destaque",
+                "exemplo_parafraseado": "Mesmo quando criticam outros aspectos, reviews medianas elogiam Johnny Depp como Jack Sparrow, considerando-o carismático e o principal motivo para assistir.",
                 "temas_no_mesmo_eixo": []
               },
               "positivas": {
                 "mencoes": 17,
                 "de_n": 27,
                 "freq_pct": 63.0,
-                "lift_pp": 17.5,
+                "lift_pp": 13.0,
                 "acima_da_margem": false,
-                "tema": "Carisma e atuação de Johnny Depp",
-                "exemplo_parafraseado": "Fãs elogiam a performance de Johnny Depp como Jack Sparrow, destacando seu carisma único e presença de cena que torna cada momento mais divertido.",
+                "tema": "Atuação de Johnny Depp como Jack Sparrow",
+                "exemplo_parafraseado": "A performance de Johnny Depp é celebrada como o grande destaque, com sua presença carismática e maneirismos tornando cada cena mais divertida e memorável.",
                 "temas_no_mesmo_eixo": []
               }
             },
             "bullet_de": {
-              "negativas": null,
+              "negativas": "frequencia",
               "medianas": null,
               "positivas": null
             }
@@ -169176,28 +169185,28 @@ window.ESPECTRO_DATA = {
                 "freq_pct": 18.2,
                 "lift_pp": -30.0,
                 "acima_da_margem": false,
-                "tema": "Direção e ação confusas",
-                "exemplo_parafraseado": "A direção de Gore Verbinski é criticada por cortes que tornam a geografia das cenas de ação incompreensível e por um estilo visual sem personalidade.",
+                "tema": "Direção de ação confusa",
+                "exemplo_parafraseado": "A direção das cenas de ação é criticada por ser confusa, com cortes que atrapalham a geografia e coreografias que não empolgam.",
                 "temas_no_mesmo_eixo": []
               },
               "medianas": {
-                "mencoes": 10,
+                "mencoes": 9,
                 "de_n": 33,
-                "freq_pct": 30.3,
-                "lift_pp": -17.8,
+                "freq_pct": 27.3,
+                "lift_pp": -20.9,
                 "acima_da_margem": false,
-                "tema": "Efeitos visuais datados",
-                "exemplo_parafraseado": "Os efeitos especiais, especialmente os esqueletos gerados por computador, são vistos como envelhecidos e menos convincentes hoje, embora o design de produção e os efeitos práticos ainda impressionem.",
+                "tema": "Efeitos visuais e maquiagem envelhecidos",
+                "exemplo_parafraseado": "Reviews medianas apontam que os efeitos especiais e a caracterização dos esqueletos não envelheceram bem, prejudicando cenas noturnas.",
                 "temas_no_mesmo_eixo": []
               },
               "positivas": {
                 "mencoes": 13,
                 "de_n": 27,
                 "freq_pct": 48.1,
-                "lift_pp": 17.8,
+                "lift_pp": 20.9,
                 "acima_da_margem": false,
-                "tema": "Efeitos visuais e práticos de qualidade",
-                "exemplo_parafraseado": "As reviews positivas destacam os efeitos especiais e práticos, como cenários e navios, que envelheceram bem e contribuem para a autenticidade.",
+                "tema": "Efeitos visuais e qualidade técnica",
+                "exemplo_parafraseado": "Os efeitos visuais, especialmente os do navio e da tripulação amaldiçoada, são vistos como impressionantes e bem envelhecidos, contribuindo para a imersão.",
                 "temas_no_mesmo_eixo": []
               }
             },
@@ -169216,25 +169225,25 @@ window.ESPECTRO_DATA = {
                 "freq_pct": 50.0,
                 "lift_pp": -24.1,
                 "acima_da_margem": false,
-                "tema": "Roteiro previsível e clichê",
-                "exemplo_parafraseado": "O texto é visto como uma sucessão de eventos sem nexo, repleto de clichês de fantasia e reviravoltas óbvias, com desenvolvimento raso dos personagens.",
+                "tema": "Roteiro raso e previsível",
+                "exemplo_parafraseado": "O roteiro é visto como unidimensional e previsível, com uma trama que não se sustenta e personagens que carecem de profundidade.",
                 "temas_no_mesmo_eixo": []
               },
               "medianas": {
-                "mencoes": 23,
+                "mencoes": 24,
                 "de_n": 33,
-                "freq_pct": 69.7,
-                "lift_pp": -4.4,
+                "freq_pct": 72.7,
+                "lift_pp": -1.3,
                 "acima_da_margem": false,
-                "tema": "Roteiro previsível e clichês",
-                "exemplo_parafraseado": "O roteiro é criticado por ser previsível, repleto de clichês e com uma trama que se arrasta e às vezes se mostra confusa.",
+                "tema": "Roteiro previsível e repetitivo",
+                "exemplo_parafraseado": "Este grupo considera a trama arrastada e cheia de clichês, com situações que se repetem e reviravoltas óbvias.",
                 "temas_no_mesmo_eixo": []
               },
               "positivas": {
                 "mencoes": 20,
                 "de_n": 27,
                 "freq_pct": 74.1,
-                "lift_pp": 4.4,
+                "lift_pp": 1.3,
                 "acima_da_margem": false,
                 "tema": null,
                 "exemplo_parafraseado": null,
@@ -169277,7 +169286,7 @@ window.ESPECTRO_DATA = {
                 "lift_pp": 31.0,
                 "acima_da_margem": true,
                 "tema": "Trilha sonora marcante",
-                "exemplo_parafraseado": "A trilha sonora é elogiada como icônica e essencial para criar a atmosfera de aventura e tensão.",
+                "exemplo_parafraseado": "A trilha sonora é elogiada por sua grandiosidade e por intensificar as cenas de ação, sendo considerada icônica e essencial para o clima do filme.",
                 "temas_no_mesmo_eixo": []
               }
             },
@@ -169291,30 +169300,30 @@ window.ESPECTRO_DATA = {
             "eixo": "tom_atmosfera",
             "por_bucket": {
               "negativas": {
-                "mencoes": 3,
+                "mencoes": 5,
                 "de_n": 22,
-                "freq_pct": 13.6,
-                "lift_pp": -34.5,
+                "freq_pct": 22.7,
+                "lift_pp": -18.0,
                 "acima_da_margem": false,
-                "tema": null,
-                "exemplo_parafraseado": null,
+                "tema": "Tom infantil e bobo",
+                "exemplo_parafraseado": "Reviews consideram o tom do filme infantil e bobo, com humor que não funciona e uma abordagem que soa excessivamente familiar.",
                 "temas_no_mesmo_eixo": []
               },
               "medianas": {
-                "mencoes": 9,
+                "mencoes": 8,
                 "de_n": 33,
-                "freq_pct": 27.3,
-                "lift_pp": -20.9,
+                "freq_pct": 24.2,
+                "lift_pp": -16.5,
                 "acima_da_margem": false,
-                "tema": "Tom infantil e humor bobo",
-                "exemplo_parafraseado": "Reviews medianas consideram o humor excessivamente bobo e o tom infantil, com piadas que não funcionam e situações repetitivas.",
+                "tema": "Tom infantojuvenil e humor bobo",
+                "exemplo_parafraseado": "Reviews medianas acham o humor excessivamente bobo e infantil, com piadas que não funcionam e um estilo pouco levado a sério.",
                 "temas_no_mesmo_eixo": []
               },
               "positivas": {
-                "mencoes": 13,
+                "mencoes": 11,
                 "de_n": 27,
-                "freq_pct": 48.1,
-                "lift_pp": 20.9,
+                "freq_pct": 40.7,
+                "lift_pp": 16.5,
                 "acima_da_margem": false,
                 "tema": null,
                 "exemplo_parafraseado": null,
@@ -169331,35 +169340,35 @@ window.ESPECTRO_DATA = {
             "eixo": "impacto_emocional",
             "por_bucket": {
               "negativas": {
-                "mencoes": 6,
+                "mencoes": 7,
                 "de_n": 22,
-                "freq_pct": 27.3,
-                "lift_pp": -13.5,
+                "freq_pct": 31.8,
+                "lift_pp": -12.6,
                 "acima_da_margem": false,
                 "tema": null,
                 "exemplo_parafraseado": null,
                 "temas_no_mesmo_eixo": []
               },
               "medianas": {
-                "mencoes": 5,
+                "mencoes": 6,
                 "de_n": 33,
-                "freq_pct": 15.2,
-                "lift_pp": -25.6,
+                "freq_pct": 18.2,
+                "lift_pp": -26.3,
                 "acima_da_margem": false,
-                "tema": null,
-                "exemplo_parafraseado": null,
+                "tema": "Nostalgia influencia a recepção",
+                "exemplo_parafraseado": "Reviews medianas sugerem que as avaliações mais altas vêm da nostalgia, enquanto uma revisão na idade adulta revela uma experiência menos empolgante.",
                 "temas_no_mesmo_eixo": []
               },
               "positivas": {
-                "mencoes": 11,
+                "mencoes": 12,
                 "de_n": 27,
-                "freq_pct": 40.7,
-                "lift_pp": 13.5,
+                "freq_pct": 44.4,
+                "lift_pp": 12.6,
                 "acima_da_margem": false,
                 "tema": "Diversão e entretenimento",
-                "exemplo_parafraseado": "Este grupo considera o filme uma aventura divertida e envolvente, que mistura ação, comédia e romance de forma eficaz.",
+                "exemplo_parafraseado": "O filme é descrito como uma aventura divertida e envolvente, que equilibra ação e humor de forma eficaz, proporcionando uma experiência leve e agradável.",
                 "temas_no_mesmo_eixo": [
-                  "Nostalgia e conexão emotional"
+                  "Nostalgia e memória afetiva"
                 ]
               }
             },
@@ -169373,30 +169382,30 @@ window.ESPECTRO_DATA = {
             "eixo": "comparacoes",
             "por_bucket": {
               "negativas": {
-                "mencoes": 9,
+                "mencoes": 10,
                 "de_n": 22,
-                "freq_pct": 40.9,
-                "lift_pp": -36.9,
+                "freq_pct": 45.5,
+                "lift_pp": -28.6,
                 "acima_da_margem": false,
                 "tema": null,
                 "exemplo_parafraseado": null,
                 "temas_no_mesmo_eixo": []
               },
               "medianas": {
-                "mencoes": 16,
+                "mencoes": 14,
                 "de_n": 33,
-                "freq_pct": 48.5,
-                "lift_pp": -29.3,
+                "freq_pct": 42.4,
+                "lift_pp": -31.6,
                 "acima_da_margem": false,
                 "tema": null,
                 "exemplo_parafraseado": null,
                 "temas_no_mesmo_eixo": []
               },
               "positivas": {
-                "mencoes": 21,
+                "mencoes": 20,
                 "de_n": 27,
-                "freq_pct": 77.8,
-                "lift_pp": 29.3,
+                "freq_pct": 74.1,
+                "lift_pp": 28.6,
                 "acima_da_margem": false,
                 "tema": null,
                 "exemplo_parafraseado": null,
@@ -169413,30 +169422,30 @@ window.ESPECTRO_DATA = {
             "eixo": "expectativa",
             "por_bucket": {
               "negativas": {
-                "mencoes": 13,
+                "mencoes": 11,
                 "de_n": 22,
-                "freq_pct": 59.1,
-                "lift_pp": -1.5,
+                "freq_pct": 50.0,
+                "lift_pp": -13.6,
                 "acima_da_margem": false,
-                "tema": "Superestimado e sem graça",
-                "exemplo_parafraseado": "O filme é considerado superestimado, com humor que não funciona e uma reputação de clássico que não se sustenta.",
+                "tema": "Superestimado e decepcionante",
+                "exemplo_parafraseado": "Espectadores expressam decepção, sentindo que o filme é superestimado e não corresponde à sua reputação de clássico ou à alta posição em rankings.",
                 "temas_no_mesmo_eixo": []
               },
               "medianas": {
-                "mencoes": 20,
+                "mencoes": 21,
                 "de_n": 33,
-                "freq_pct": 60.6,
-                "lift_pp": 1.5,
+                "freq_pct": 63.6,
+                "lift_pp": 13.6,
                 "acima_da_margem": false,
-                "tema": "Nostalgia e reavaliação",
-                "exemplo_parafraseado": "Reviews medianas mencionam que a nostalgia influencia a percepção do filme, que lhes pareceu melhor na infância e menos envolvente em revisitas.",
+                "tema": null,
+                "exemplo_parafraseado": null,
                 "temas_no_mesmo_eixo": []
               },
               "positivas": {
-                "mencoes": 12,
+                "mencoes": 11,
                 "de_n": 27,
-                "freq_pct": 44.4,
-                "lift_pp": -16.2,
+                "freq_pct": 40.7,
+                "lift_pp": -22.9,
                 "acima_da_margem": false,
                 "tema": null,
                 "exemplo_parafraseado": null,
@@ -169444,7 +169453,7 @@ window.ESPECTRO_DATA = {
               }
             },
             "bullet_de": {
-              "negativas": "frequencia",
+              "negativas": null,
               "medianas": "frequencia",
               "positivas": null
             }
@@ -169453,30 +169462,30 @@ window.ESPECTRO_DATA = {
             "eixo": "critica_social",
             "por_bucket": {
               "negativas": {
-                "mencoes": 7,
+                "mencoes": 5,
                 "de_n": 22,
-                "freq_pct": 31.8,
-                "lift_pp": 13.3,
+                "freq_pct": 22.7,
+                "lift_pp": -3.2,
                 "acima_da_margem": false,
-                "tema": "Conteúdo problemático (grooming, abuso, violência)",
-                "exemplo_parafraseado": "Reviews apontam desconforto com a relação entre um adulto e uma adolescente, além de cenas que sugerem violência e abuso, tratadas de forma leviana.",
+                "tema": null,
+                "exemplo_parafraseado": null,
                 "temas_no_mesmo_eixo": []
               },
               "medianas": {
-                "mencoes": 5,
+                "mencoes": 4,
                 "de_n": 33,
-                "freq_pct": 15.2,
-                "lift_pp": -16.7,
+                "freq_pct": 12.1,
+                "lift_pp": -13.8,
                 "acima_da_margem": false,
                 "tema": null,
                 "exemplo_parafraseado": null,
                 "temas_no_mesmo_eixo": []
               },
               "positivas": {
-                "mencoes": 5,
+                "mencoes": 7,
                 "de_n": 27,
-                "freq_pct": 18.5,
-                "lift_pp": -13.3,
+                "freq_pct": 25.9,
+                "lift_pp": 3.2,
                 "acima_da_margem": false,
                 "tema": null,
                 "exemplo_parafraseado": null,
@@ -169500,36 +169509,36 @@ window.ESPECTRO_DATA = {
         "spec_version": "1.9.51",
         "verificador": {
           "aplicado": true,
-          "fonte": "execucoes/lotes/10-11-12-2026-12-07/pirates-of-the-caribbean-the-curse-of-the-black-pearl/classificacao/consenso_verificado.jsonl",
+          "fonte": "execucoes/lotes/10-html-2026-12-14/geracao3/pirates-of-the-caribbean-the-curse-of-the-black-pearl/classificacao/consenso_verificado.jsonl",
           "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
         }
       },
       "condicoes": {
         "vale_a_pena": [
           {
-            "texto": "aprecia o carisma e a presença de cena de Johnny Depp",
+            "texto": "aprecia uma presença carismática e maneirismos que tornam cada cena mais divertida",
             "tema_origem": "POS-A",
             "bucket_origem": "positivas",
-            "tema_texto": "Carisma e atuação de Johnny Depp",
-            "rotulo_forca": "cerca de metade"
+            "tema_texto": "Atuação de Johnny Depp como Jack Sparrow",
+            "rotulo_forca": "muitos"
           },
           {
-            "texto": "procura uma aventura envolvente em que ação, comédia e romance se equilibram",
+            "texto": "procura uma aventura leve em que ação e humor funcionem juntos",
             "tema_origem": "POS-B",
             "bucket_origem": "positivas",
             "tema_texto": "Diversão e entretenimento",
             "rotulo_forca": "muitos"
           },
           {
-            "texto": "valoriza uma trilha sonora icônica que sustenta a atmosfera de aventura",
+            "texto": "valoriza uma trilha grandiosa que intensifica as cenas de ação",
             "tema_origem": "POS-C",
             "bucket_origem": "positivas",
             "tema_texto": "Trilha sonora marcante",
-            "rotulo_forca": "muitos"
+            "rotulo_forca": "alguns"
           },
           {
-            "texto": "tolera uma longa duração porque o ritmo mantém o interesse",
-            "tema_origem": "POS-E",
+            "texto": "tolera uma leve queda de ritmo em troca de uma condução dinâmica e empolgante",
+            "tema_origem": "POS-F",
             "bucket_origem": "positivas",
             "tema_texto": "Ritmo e duração",
             "rotulo_forca": "alguns"
@@ -169537,18 +169546,32 @@ window.ESPECTRO_DATA = {
         ],
         "talvez_evite": [
           {
-            "texto": "se incomoda com longa duração e uma primeira hora arrastada",
+            "texto": "se incomoda com narrativas que se arrastam e momentos que levam a lugar nenhum",
             "tema_origem": "NEG-A",
             "bucket_origem": "negativas",
-            "tema_texto": "Duração excessiva e ritmo arrastado",
+            "tema_texto": "Ritmo arrastado e duração excessiva",
             "rotulo_forca": "muitos"
           },
           {
-            "texto": "evita uma atuação histriônica, repetitiva e sem alma",
+            "texto": "evita atuações exageradas e repetitivas, sentidas como sem alma",
             "tema_origem": "NEG-B",
             "bucket_origem": "negativas",
-            "tema_texto": "Atuação de Johnny Depp (exagerada ou problemática)",
+            "tema_texto": "Atuação de Johnny Depp (exagerada/ruim)",
             "rotulo_forca": "muitos"
+          },
+          {
+            "texto": "se frustra com uma trama previsível e personagens sem profundidade",
+            "tema_origem": "NEG-C",
+            "bucket_origem": "negativas",
+            "tema_texto": "Roteiro raso e previsível",
+            "rotulo_forca": "muitos"
+          },
+          {
+            "texto": "se irrita com cenas de ação de geografia confusa e cortes atrapalhados",
+            "tema_origem": "NEG-E",
+            "bucket_origem": "negativas",
+            "tema_texto": "Direção de ação confusa",
+            "rotulo_forca": "alguns"
           }
         ],
         "ordem_colunas": [
@@ -169574,12 +169597,13 @@ window.ESPECTRO_DATA = {
             "POS-A",
             "POS-B",
             "POS-C",
-            "POS-E"
+            "POS-F"
           ],
           "talvez_evite": [
             "NEG-A",
             "NEG-B",
-            "NEG-C"
+            "NEG-C",
+            "NEG-E"
           ]
         },
         "temas_saltados": {
@@ -169587,14 +169611,7 @@ window.ESPECTRO_DATA = {
           "talvez_evite": []
         },
         "descartadas": [],
-        "sem_condicao_publicavel": [
-          {
-            "tema_origem": "NEG-C",
-            "lado": "talvez_evite",
-            "regra": "R6/R12",
-            "origem": "modelo"
-          }
-        ],
+        "sem_condicao_publicavel": [],
         "par_desfeito": [],
         "recusas_invalidas": [],
         "retry": {
@@ -169612,46 +169629,47 @@ window.ESPECTRO_DATA = {
         "candidatos": [
           {
             "indice": 0,
-            "n_condicoes": 6,
+            "n_condicoes": 8,
             "n_flags": 1,
             "flags": [
               "exemplo_verbatim"
             ],
-            "n_temas_cobertos": 6,
-            "n_temas_recusados": 1,
-            "n_temas_resolvidos": 7
+            "n_temas_cobertos": 8,
+            "n_temas_recusados": 0,
+            "n_temas_resolvidos": 8
           },
           {
             "indice": 1,
-            "n_condicoes": 7,
-            "n_flags": 4,
+            "n_condicoes": 8,
+            "n_flags": 3,
             "flags": [
               "comprimento",
               "exemplo_verbatim"
             ],
-            "n_temas_cobertos": 7,
+            "n_temas_cobertos": 8,
             "n_temas_recusados": 0,
-            "n_temas_resolvidos": 7
+            "n_temas_resolvidos": 8
           },
           {
             "indice": 2,
-            "n_condicoes": 7,
-            "n_flags": 2,
+            "n_condicoes": 8,
+            "n_flags": 3,
             "flags": [
+              "comprimento",
               "exemplo_verbatim"
             ],
-            "n_temas_cobertos": 7,
+            "n_temas_cobertos": 8,
             "n_temas_recusados": 0,
-            "n_temas_resolvidos": 7
+            "n_temas_resolvidos": 8
           }
         ],
         "uso": {
-          "prompt_tokens": 17317,
-          "completion_tokens": 921,
-          "cache_hit_tokens": 15366,
-          "cache_miss_tokens": 1951
+          "prompt_tokens": 17702,
+          "completion_tokens": 1028,
+          "cache_hit_tokens": 16512,
+          "cache_miss_tokens": 1190
         },
-        "latencia_s": 5.07,
+        "latencia_s": 10.3,
         "spec_version": "1.9.51",
         "variante": "experimento-briefing"
       }
@@ -210609,7 +210627,7 @@ window.ESPECTRO_DATA = {
         },
         "importacao_manual": {
           "origem": "importacao_manual",
-          "importado_em": "2026-12-07T05:39:53+00:00",
+          "importado_em": "2026-12-14T19:36:10+00:00",
           "arquivos": {
             "meta": {
               "nome": "meta.json",
@@ -210627,6 +210645,7 @@ window.ESPECTRO_DATA = {
           "n_ja_existentes_por_id": 0,
           "n_ja_existentes_por_url": 0,
           "n_novas": 504,
+          "n_reviews_convertidas_de_html": 56,
           "data_semantica": "diario: pode NAO ser a data de publicacao da review",
           "reviews_sem_data": 21,
           "janela_temporal": "nao_calculada (depende de data)",
@@ -210768,65 +210787,61 @@ window.ESPECTRO_DATA = {
           ],
           "temas": [
             {
-              "tema": "Nostalgia e fan service como muleta",
-              "mencoes_aproximadas": 18,
+              "tema": "Fan service e nostalgia como muleta",
+              "mencoes_aproximadas": 22,
               "n_reviews_analisadas": 39,
-              "exemplo_parafraseado": "Reviews negativas afirmam que o filme existe apenas para explorar a nostalgia, com aparições e referências calculadas para agradar fãs, e que sem esse recurso não teria o mesmo apelo.",
-              "mencoes_clampadas": false,
-              "mencoes_valor_original": null,
-              "aspas_removidas": false,
-              "quantidade_reescrita": true,
-              "exemplo_antes_da_guarda": "Várias reviews negativas afirmam que o filme existe apenas para explorar a nostalgia, com aparições e referências calculadas para agradar fãs, e que sem esse recurso não teria o mesmo apelo."
-            },
-            {
-              "tema": "Roteiro incoerente e buracos de trama",
-              "mencoes_aproximadas": 16,
-              "n_reviews_analisadas": 39,
-              "exemplo_parafraseado": "Este grupo critica a escrita como preguiçosa e cheia de furos, com situações forçadas e decisões dos personagens que soam ilógicas ou mal justificadas.",
+              "exemplo_parafraseado": "As reviews negativas apontam que o filme se sustenta quase inteiramente em referências e no retorno de personagens antigos, sem construir uma história própria.",
               "mencoes_clampadas": false,
               "mencoes_valor_original": null,
               "aspas_removidas": false
             },
             {
-              "tema": "Personagens mal escritos e desperdiçados",
+              "tema": "Roteiro incoerente e mal escrito",
+              "mencoes_aproximadas": 20,
+              "n_reviews_analisadas": 39,
+              "exemplo_parafraseado": "Este grupo destaca furos de roteiro, motivações sem sentido e uma trama que parece colada com fita adesiva.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Personagens e atuações desperdiçados",
               "mencoes_aproximadas": 12,
               "n_reviews_analisadas": 39,
-              "exemplo_parafraseado": "As reviews negativas apontam que os personagens, incluindo os vilões vindos de outras franquias, são rasos e reduzidos a dispositivos de trama, perdendo a profundidade que tinham em seus filmes originais.",
-              "mencoes_clampadas": false,
-              "mencoes_valor_original": null,
-              "aspas_removidas": false
-            },
-            {
-              "tema": "CGI e direção criticados",
-              "mencoes_aproximadas": 11,
-              "n_reviews_analisadas": 39,
-              "exemplo_parafraseado": "Comentários mencionam efeitos visuais ruins, direção sem estilo e cenas de ação pouco inspiradas, com uso excessivo de tela verde e coreografia decepcionante.",
+              "exemplo_parafraseado": "As reviews negativas criticam que personagens do passado foram reduzidos a dispositivos de trama, perdendo a profundidade que tinham antes.",
               "mencoes_clampadas": false,
               "mencoes_valor_original": null,
               "aspas_removidas": false
             },
             {
               "tema": "Humor forçado e constrangedor",
-              "mencoes_aproximadas": 8,
+              "mencoes_aproximadas": 10,
               "n_reviews_analisadas": 39,
-              "exemplo_parafraseado": "O tom de humor da Marvel é visto como exagerado e sem graça, com piadas repetitivas e momentos emocionais interrompidos por alívio cômico inadequado.",
+              "exemplo_parafraseado": "O humor é descrito como forçado, com piadas repetitivas e um tom que quebra momentos sérios.",
               "mencoes_clampadas": false,
               "mencoes_valor_original": null,
               "aspas_removidas": false
             },
             {
-              "tema": "Ritmo lento e duração excessiva",
+              "tema": "Efeitos visuais e CGI ruins",
               "mencoes_aproximadas": 7,
               "n_reviews_analisadas": 39,
-              "exemplo_parafraseado": "Reviews reclamam que o filme é longo demais, com um primeiro ato arrastado e uma sensação de que a história poderia ser contada em menos tempo.",
+              "exemplo_parafraseado": "Este grupo critica o CGI tosco e os efeitos de tela verde que prejudicam a credibilidade das cenas.",
               "mencoes_clampadas": false,
               "mencoes_valor_original": null,
-              "aspas_removidas": false,
-              "quantidade_reescrita": true,
-              "exemplo_antes_da_guarda": "Algumas reviews reclamam que o filme é longo demais, com um primeiro ato arrastado e uma sensação de que a história poderia ser contada em menos tempo."
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Ritmo arrastado e montagem confusa",
+              "mencoes_aproximadas": 6,
+              "n_reviews_analisadas": 39,
+              "exemplo_parafraseado": "A montagem é apontada como confusa e o ritmo como lento, com momentos que parecem desconectados.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
             }
           ],
-          "observacao_geral": "As reviews negativas deste grupo destacam principalmente o uso excessivo de nostalgia e fan service, problemas de roteiro e personagens mal desenvolvidos, além de críticas técnicas à direção e aos efeitos visuais. Este recorte específico considera o filme arrastado e artificial, com humor forçado e pouca coerência interna.",
+          "observacao_geral": "As reviews negativas deste grupo destacam um forte descontentamento com o uso excessivo de nostalgia e fan service em detrimento de um roteiro coerente, personagens bem desenvolvidos e execução técnica satisfatória. Este recorte específico vê o filme como uma oportunidade desperdiçada, sustentada por referências vazias.",
           "idioma_invalido": false,
           "escopo_suspeito": false,
           "share_real": 4
@@ -210913,68 +210928,67 @@ window.ESPECTRO_DATA = {
           "temas": [
             {
               "tema": "Excesso de fan service e nostalgia",
-              "mencoes_aproximadas": 22,
+              "mencoes_aproximadas": 18,
               "n_reviews_analisadas": 40,
-              "exemplo_parafraseado": "Reviews criticam que o filme se apoia demais em referências e nostalgia, funcionando mais como um grande evento de fãs do que como uma obra cinematográfica coesa.",
+              "exemplo_parafraseado": "O filme depende demais de referências e aparições nostálgicas, o que acaba mascarando fragilidades do roteiro.",
               "mencoes_clampadas": false,
               "mencoes_valor_original": null,
-              "aspas_removidas": false,
-              "quantidade_reescrita": true,
-              "exemplo_antes_da_guarda": "Várias reviews criticam que o filme se apoia demais em referências e nostalgia, funcionando mais como um grande evento de fãs do que como uma obra cinematográfica coesa."
+              "aspas_removidas": false
             },
             {
               "tema": "Roteiro fraco e decisões questionáveis do protagonista",
-              "mencoes_aproximadas": 18,
+              "mencoes_aproximadas": 14,
               "n_reviews_analisadas": 40,
-              "exemplo_parafraseado": "O roteiro é descrito como mediano, com escolhas do Peter Parker soando infantis ou forçadas, o que compromete a lógica interna da história.",
+              "exemplo_parafraseado": "O protagonista toma atitudes impulsivas que geram consequências, e o roteiro parece forçar a trama com escolhas pouco convincentes.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Atuações e carisma do elenco de apoio",
+              "mencoes_aproximadas": 8,
+              "n_reviews_analisadas": 40,
+              "exemplo_parafraseado": "Willem Dafoe e os outros atores que retornam são destaques, mas o protagonista e certos coadjuvantes soam deslocados.",
               "mencoes_clampadas": false,
               "mencoes_valor_original": null,
               "aspas_removidas": false,
               "quantidade_reescrita": true,
-              "exemplo_antes_da_guarda": "O roteiro é frequentemente descrito como mediano, com escolhas do Peter Parker soando infantis ou forçadas, o que compromete a lógica interna da história."
+              "exemplo_antes_da_guarda": "Willem Dafoe e os outros atores que retornam são destaques, mas o protagonista e alguns coadjuvantes soam deslocados."
+            },
+            {
+              "tema": "Nostalgia não sustenta a narrativa",
+              "mencoes_aproximadas": 7,
+              "n_reviews_analisadas": 40,
+              "exemplo_parafraseado": "A reunião dos Homens-Aranha é emocionante, mas o impacto nostálgico se desgasta e revela um roteiro irregular.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
             },
             {
               "tema": "Efeitos visuais e CGI irregulares",
-              "mencoes_aproximadas": 9,
+              "mencoes_aproximadas": 6,
               "n_reviews_analisadas": 40,
-              "exemplo_parafraseado": "Reviews apontam que o CGI parece artificial ou mal acabado em certas cenas, prejudicando a experiência visual.",
+              "exemplo_parafraseado": "Certas cenas parecem artificiais, com um CGI que lembra cutscene de videogame e não se sustenta bem fora do cinema.",
               "mencoes_clampadas": false,
               "mencoes_valor_original": null,
               "aspas_removidas": false,
               "quantidade_reescrita": true,
-              "exemplo_antes_da_guarda": "Algumas reviews apontam que o CGI parece artificial ou mal acabado em certas cenas, prejudicando a experiência visual."
+              "exemplo_antes_da_guarda": "Algumas cenas parecem artificiais, com um CGI que lembra cutscene de videogame e não se sustenta bem fora do cinema."
             },
             {
-              "tema": "Tom Holland e elenco de apoio",
-              "mencoes_aproximadas": 8,
+              "tema": "Sensação de filme descartável ou irregular",
+              "mencoes_aproximadas": 5,
               "n_reviews_analisadas": 40,
-              "exemplo_parafraseado": "Há menções à atuação de Tom Holland e à química com Zendaya e Jacob Batalon, que agradam, embora o material nem sempre esteja à altura.",
-              "mencoes_clampadas": false,
-              "mencoes_valor_original": null,
-              "aspas_removidas": false
-            },
-            {
-              "tema": "Retorno de Tobey Maguire e Andrew Garfield",
-              "mencoes_aproximadas": 8,
-              "n_reviews_analisadas": 40,
-              "exemplo_parafraseado": "O reencontro dos Homens-Aranha anteriores é celebrado como um dos pontos altos, trazendo carisma e emoção para o filme.",
-              "mencoes_clampadas": false,
-              "mencoes_valor_original": null,
-              "aspas_removidas": false
-            },
-            {
-              "tema": "Willem Dafoe como destaque",
-              "mencoes_aproximadas": 6,
-              "n_reviews_analisadas": 40,
-              "exemplo_parafraseado": "Willem Dafoe é elogiado por sua atuação como Duende Verde, sendo considerado um dos melhores elementos do filme.",
+              "exemplo_parafraseado": "A experiência diverte no cinema, mas revendo em casa o filme parece menos especial e cheio de falhas.",
               "mencoes_clampadas": false,
               "mencoes_valor_original": null,
               "aspas_removidas": false
             }
           ],
-          "observacao_geral": "As reviews medianas destacam que o filme depende excessivamente de fan service e nostalgia, com um roteiro inconsistente e decisões questionáveis do protagonista, embora o retorno dos Homens-Aranha anteriores e atuações como a de Willem Dafoe sejam bem recebidos.",
+          "observacao_geral": "As reviews medianas apontam para um filme que diverte pelo fan service e pela nostalgia, mas que falha em sustentar uma narrativa sólida, com roteiro irregular e decisões do protagonista que incomodam. Este grupo destaca que a experiência se desgasta com o tempo e que os efeitos visuais e o desenvolvimento de personagens deixam a desejar.",
           "idioma_invalido": false,
           "escopo_suspeito": false,
+          "quantidade_fallback": "aceito",
           "share_real": 18
         },
         {
@@ -211104,61 +211118,63 @@ window.ESPECTRO_DATA = {
           ],
           "temas": [
             {
-              "tema": "Nostalgia e fanservice",
-              "mencoes_aproximadas": 18,
+              "tema": "Nostalgia e referências às franquias anteriores",
+              "mencoes_aproximadas": 20,
               "n_reviews_analisadas": 32,
-              "exemplo_parafraseado": "O filme é claramente uma celebração nostálgica que reúne elementos das franquias anteriores e proporciona uma experiência emocionante para os fãs de longa data.",
+              "exemplo_parafraseado": "As reviews positivas destacam o forte apelo nostálgico, com o retorno de personagens de outras eras do Homem-Aranha e referências que emocionam os fãs de longa data.",
               "mencoes_clampadas": false,
               "mencoes_valor_original": null,
               "aspas_removidas": false
             },
             {
-              "tema": "Reencontro dos três Homens-Aranha",
-              "mencoes_aproximadas": 14,
+              "tema": "O encontro dos três Homens-Aranha",
+              "mencoes_aproximadas": 15,
               "n_reviews_analisadas": 32,
-              "exemplo_parafraseado": "Ver Tobey Maguire, Andrew Garfield e Tom Holland juntos na tela é um momento especial e emocionante que coroa a história do personagem.",
+              "exemplo_parafraseado": "Ver Tobey Maguire, Andrew Garfield e Tom Holland contracenando é apontado como um dos pontos altos, gerando entusiasmo e emoção nos comentários.",
               "mencoes_clampadas": false,
               "mencoes_valor_original": null,
               "aspas_removidas": false
             },
             {
-              "tema": "Atuação de Willem Dafoe como Duende Verde",
+              "tema": "Atuação e carisma de Willem Dafoe como Duende Verde",
+              "mencoes_aproximadas": 10,
+              "n_reviews_analisadas": 32,
+              "exemplo_parafraseado": "Willem Dafoe é elogiado por sua atuação intensa e ameaçadora, sendo considerado um dos grandes destaques do filme.",
+              "mencoes_clampadas": false,
+              "mencoes_valor_original": null,
+              "aspas_removidas": false
+            },
+            {
+              "tema": "Desenvolvimento e amadurecimento do Peter Parker de Tom Holland",
               "mencoes_aproximadas": 9,
               "n_reviews_analisadas": 32,
-              "exemplo_parafraseado": "Willem Dafoe entrega uma performance intensa e assustadora, reafirmando o Duende Verde como um dos melhores vilões do gênero.",
+              "exemplo_parafraseado": "As reviews positivas enaltecem o arco de amadurecimento do Peter de Tom Holland, que assume responsabilidades e encara perdas de forma comovente.",
               "mencoes_clampadas": false,
               "mencoes_valor_original": null,
               "aspas_removidas": false
             },
             {
-              "tema": "Desenvolvimento e amadurecimento do Peter Parker",
-              "mencoes_aproximadas": 9,
-              "n_reviews_analisadas": 32,
-              "exemplo_parafraseado": "O arco do protagonista mostra um amadurecimento doloroso, em que ele aprende sobre responsabilidade e sacrifício.",
-              "mencoes_clampadas": false,
-              "mencoes_valor_original": null,
-              "aspas_removidas": false
-            },
-            {
-              "tema": "Carga emocional e tristeza",
+              "tema": "Fan service e entretenimento proporcionado",
               "mencoes_aproximadas": 8,
               "n_reviews_analisadas": 32,
-              "exemplo_parafraseado": "Resenhas relatam que a experiência provoca emoção intensa, com espectadores chorando em cenas específicas e descrevendo o filme como triste e impactante do início ao fim.",
+              "exemplo_parafraseado": "Mesmo reconhecendo o alto teor de fan service, este grupo considera o filme divertido e eficaz como evento cinematográfico.",
               "mencoes_clampadas": false,
               "mencoes_valor_original": null,
               "aspas_removidas": false
             },
             {
-              "tema": "Roteiro e conveniências da trama",
+              "tema": "Problemas de roteiro e conveniências narrativas",
               "mencoes_aproximadas": 7,
               "n_reviews_analisadas": 32,
-              "exemplo_parafraseado": "Apesar dos altos emocionais, o roteiro apresenta soluções convenientes e diálogos expositivos que prejudicam a fluidez da narrativa.",
+              "exemplo_parafraseado": "Reviews apontam furos e soluções convenientes na trama, especialmente no que diz respeito ao feitiço do Doutor Estranho, mas relevam esses defeitos em nome do espetáculo.",
               "mencoes_clampadas": false,
               "mencoes_valor_original": null,
-              "aspas_removidas": false
+              "aspas_removidas": false,
+              "quantidade_reescrita": true,
+              "exemplo_antes_da_guarda": "Algumas reviews apontam furos e soluções convenientes na trama, especialmente no que diz respeito ao feitiço do Doutor Estranho, mas relevam esses defeitos em nome do espetáculo."
             }
           ],
-          "observacao_geral": "Este grupo de reviews positivas destaca a nostálgica reunião dos três Homens-Aranha, a força das atuações e o amadurecimento do protagonista, ainda que aponte problemas pontuais de roteiro. A experiência é descrita como emocionante e memorável para os fãs.",
+          "observacao_geral": "As reviews positivas destacam o forte apelo nostálgico e emocional, com o encontro dos três Homens-Aranha e o amadurecimento do Peter de Tom Holland como principais virtudes. Este grupo reconhece problemas de roteiro e conveniências, mas os considera secundários diante da experiência proporcionada.",
           "idioma_invalido": false,
           "escopo_suspeito": false,
           "share_real": 78
@@ -211181,30 +211197,30 @@ window.ESPECTRO_DATA = {
             "eixo": "ritmo",
             "por_bucket": {
               "negativas": {
-                "mencoes": 5,
+                "mencoes": 3,
                 "de_n": 39,
-                "freq_pct": 12.8,
-                "lift_pp": 5.3,
+                "freq_pct": 7.7,
+                "lift_pp": 0.2,
                 "acima_da_margem": false,
-                "tema": "Ritmo lento e duração excessiva",
-                "exemplo_parafraseado": "Reviews reclamam que o filme é longo demais, com um primeiro ato arrastado e uma sensação de que a história poderia ser contada em menos tempo.",
+                "tema": "Ritmo arrastado e montagem confusa",
+                "exemplo_parafraseado": "A montagem é apontada como confusa e o ritmo como lento, com momentos que parecem desconectados.",
                 "temas_no_mesmo_eixo": []
               },
               "medianas": {
                 "mencoes": 3,
                 "de_n": 40,
                 "freq_pct": 7.5,
-                "lift_pp": -5.3,
+                "lift_pp": -0.2,
                 "acima_da_margem": false,
                 "tema": null,
                 "exemplo_parafraseado": null,
                 "temas_no_mesmo_eixo": []
               },
               "positivas": {
-                "mencoes": 1,
+                "mencoes": 0,
                 "de_n": 32,
-                "freq_pct": 3.1,
-                "lift_pp": -9.7,
+                "freq_pct": 0.0,
+                "lift_pp": -7.7,
                 "acima_da_margem": false,
                 "tema": null,
                 "exemplo_parafraseado": null,
@@ -211221,35 +211237,33 @@ window.ESPECTRO_DATA = {
             "eixo": "atuacao",
             "por_bucket": {
               "negativas": {
-                "mencoes": 13,
+                "mencoes": 15,
                 "de_n": 39,
-                "freq_pct": 33.3,
-                "lift_pp": -4.2,
+                "freq_pct": 38.5,
+                "lift_pp": -2.2,
                 "acima_da_margem": false,
-                "tema": null,
-                "exemplo_parafraseado": null,
+                "tema": "Personagens e atuações desperdiçados",
+                "exemplo_parafraseado": "As reviews negativas criticam que personagens do passado foram reduzidos a dispositivos de trama, perdendo a profundidade que tinham antes.",
                 "temas_no_mesmo_eixo": []
               },
               "medianas": {
-                "mencoes": 12,
+                "mencoes": 11,
                 "de_n": 40,
-                "freq_pct": 30.0,
-                "lift_pp": -7.5,
+                "freq_pct": 27.5,
+                "lift_pp": -13.1,
                 "acima_da_margem": false,
-                "tema": "Tom Holland e elenco de apoio",
-                "exemplo_parafraseado": "Há menções à atuação de Tom Holland e à química com Zendaya e Jacob Batalon, que agradam, embora o material nem sempre esteja à altura.",
-                "temas_no_mesmo_eixo": [
-                  "Willem Dafoe como destaque"
-                ]
+                "tema": "Atuações e carisma do elenco de apoio",
+                "exemplo_parafraseado": "Willem Dafoe e os outros atores que retornam são destaques, mas o protagonista e certos coadjuvantes soam deslocados.",
+                "temas_no_mesmo_eixo": []
               },
               "positivas": {
-                "mencoes": 12,
+                "mencoes": 13,
                 "de_n": 32,
-                "freq_pct": 37.5,
-                "lift_pp": 4.2,
+                "freq_pct": 40.6,
+                "lift_pp": 2.2,
                 "acima_da_margem": false,
-                "tema": "Atuação de Willem Dafoe como Duende Verde",
-                "exemplo_parafraseado": "Willem Dafoe entrega uma performance intensa e assustadora, reafirmando o Duende Verde como um dos melhores vilões do gênero.",
+                "tema": "Atuação e carisma de Willem Dafoe como Duende Verde",
+                "exemplo_parafraseado": "Willem Dafoe é elogiado por sua atuação intensa e ameaçadora, sendo considerado um dos grandes destaques do filme.",
                 "temas_no_mesmo_eixo": []
               }
             },
@@ -211268,8 +211282,8 @@ window.ESPECTRO_DATA = {
                 "freq_pct": 30.8,
                 "lift_pp": 13.3,
                 "acima_da_margem": false,
-                "tema": "CGI e direção criticados",
-                "exemplo_parafraseado": "Comentários mencionam efeitos visuais ruins, direção sem estilo e cenas de ação pouco inspiradas, com uso excessivo de tela verde e coreografia decepcionante.",
+                "tema": "Efeitos visuais e CGI ruins",
+                "exemplo_parafraseado": "Este grupo critica o CGI tosco e os efeitos de tela verde que prejudicam a credibilidade das cenas.",
                 "temas_no_mesmo_eixo": []
               },
               "medianas": {
@@ -211279,7 +211293,7 @@ window.ESPECTRO_DATA = {
                 "lift_pp": -13.3,
                 "acima_da_margem": false,
                 "tema": "Efeitos visuais e CGI irregulares",
-                "exemplo_parafraseado": "Reviews apontam que o CGI parece artificial ou mal acabado em certas cenas, prejudicando a experiência visual.",
+                "exemplo_parafraseado": "Certas cenas parecem artificiais, com um CGI que lembra cutscene de videogame e não se sustenta bem fora do cinema.",
                 "temas_no_mesmo_eixo": []
               },
               "positivas": {
@@ -211306,35 +211320,34 @@ window.ESPECTRO_DATA = {
                 "mencoes": 34,
                 "de_n": 39,
                 "freq_pct": 87.2,
-                "lift_pp": 12.2,
+                "lift_pp": 4.7,
                 "acima_da_margem": false,
-                "tema": "Nostalgia e fan service como muleta",
-                "exemplo_parafraseado": "Reviews negativas afirmam que o filme existe apenas para explorar a nostalgia, com aparições e referências calculadas para agradar fãs, e que sem esse recurso não teria o mesmo apelo.",
-                "temas_no_mesmo_eixo": [
-                  "Roteiro incoerente e buracos de trama",
-                  "Personagens mal escritos e desperdiçados"
-                ]
-              },
-              "medianas": {
-                "mencoes": 30,
-                "de_n": 40,
-                "freq_pct": 75.0,
-                "lift_pp": -12.2,
-                "acima_da_margem": false,
-                "tema": "Roteiro fraco e decisões questionáveis do protagonista",
-                "exemplo_parafraseado": "O roteiro é descrito como mediano, com escolhas do Peter Parker soando infantis ou forçadas, o que compromete a lógica interna da história.",
+                "tema": "Roteiro incoerente e mal escrito",
+                "exemplo_parafraseado": "Este grupo destaca furos de roteiro, motivações sem sentido e uma trama que parece colada com fita adesiva.",
                 "temas_no_mesmo_eixo": []
               },
-              "positivas": {
-                "mencoes": 24,
-                "de_n": 32,
-                "freq_pct": 75.0,
-                "lift_pp": -12.2,
+              "medianas": {
+                "mencoes": 33,
+                "de_n": 40,
+                "freq_pct": 82.5,
+                "lift_pp": -4.7,
                 "acima_da_margem": false,
-                "tema": "Desenvolvimento e amadurecimento do Peter Parker",
-                "exemplo_parafraseado": "O arco do protagonista mostra um amadurecimento doloroso, em que ele aprende sobre responsabilidade e sacrifício.",
+                "tema": "Roteiro fraco e decisões questionáveis do protagonista",
+                "exemplo_parafraseado": "O protagonista toma atitudes impulsivas que geram consequências, e o roteiro parece forçar a trama com escolhas pouco convincentes.",
                 "temas_no_mesmo_eixo": [
-                  "Roteiro e conveniências da trama"
+                  "Nostalgia não sustenta a narrativa"
+                ]
+              },
+              "positivas": {
+                "mencoes": 26,
+                "de_n": 32,
+                "freq_pct": 81.2,
+                "lift_pp": -5.9,
+                "acima_da_margem": false,
+                "tema": "Desenvolvimento e amadurecimento do Peter Parker de Tom Holland",
+                "exemplo_parafraseado": "As reviews positivas enaltecem o arco de amadurecimento do Peter de Tom Holland, que assume responsabilidades e encara perdas de forma comovente.",
+                "temas_no_mesmo_eixo": [
+                  "Problemas de roteiro e conveniências narrativas"
                 ]
               }
             },
@@ -211348,20 +211361,20 @@ window.ESPECTRO_DATA = {
             "eixo": "som_trilha",
             "por_bucket": {
               "negativas": {
-                "mencoes": 2,
+                "mencoes": 1,
                 "de_n": 39,
-                "freq_pct": 5.1,
-                "lift_pp": 5.1,
+                "freq_pct": 2.6,
+                "lift_pp": 0.1,
                 "acima_da_margem": false,
                 "tema": null,
                 "exemplo_parafraseado": null,
                 "temas_no_mesmo_eixo": []
               },
               "medianas": {
-                "mencoes": 0,
+                "mencoes": 1,
                 "de_n": 40,
-                "freq_pct": 0.0,
-                "lift_pp": -5.1,
+                "freq_pct": 2.5,
+                "lift_pp": -0.1,
                 "acima_da_margem": false,
                 "tema": null,
                 "exemplo_parafraseado": null,
@@ -211371,7 +211384,7 @@ window.ESPECTRO_DATA = {
                 "mencoes": 0,
                 "de_n": 32,
                 "freq_pct": 0.0,
-                "lift_pp": -5.1,
+                "lift_pp": -2.6,
                 "acima_da_margem": false,
                 "tema": null,
                 "exemplo_parafraseado": null,
@@ -211388,33 +211401,33 @@ window.ESPECTRO_DATA = {
             "eixo": "tom_atmosfera",
             "por_bucket": {
               "negativas": {
-                "mencoes": 7,
+                "mencoes": 6,
                 "de_n": 39,
-                "freq_pct": 17.9,
-                "lift_pp": 2.3,
+                "freq_pct": 15.4,
+                "lift_pp": -6.5,
                 "acima_da_margem": false,
                 "tema": "Humor forçado e constrangedor",
-                "exemplo_parafraseado": "O tom de humor da Marvel é visto como exagerado e sem graça, com piadas repetitivas e momentos emocionais interrompidos por alívio cômico inadequado.",
+                "exemplo_parafraseado": "O humor é descrito como forçado, com piadas repetitivas e um tom que quebra momentos sérios.",
                 "temas_no_mesmo_eixo": []
               },
               "medianas": {
-                "mencoes": 1,
+                "mencoes": 5,
                 "de_n": 40,
-                "freq_pct": 2.5,
-                "lift_pp": -15.4,
+                "freq_pct": 12.5,
+                "lift_pp": -9.4,
                 "acima_da_margem": false,
                 "tema": null,
                 "exemplo_parafraseado": null,
                 "temas_no_mesmo_eixo": []
               },
               "positivas": {
-                "mencoes": 5,
+                "mencoes": 7,
                 "de_n": 32,
-                "freq_pct": 15.6,
-                "lift_pp": -2.3,
+                "freq_pct": 21.9,
+                "lift_pp": 6.5,
                 "acima_da_margem": false,
-                "tema": "Nostalgia e fanservice",
-                "exemplo_parafraseado": "O filme é claramente uma celebração nostálgica que reúne elementos das franquias anteriores e proporciona uma experiência emocionante para os fãs de longa data.",
+                "tema": null,
+                "exemplo_parafraseado": null,
                 "temas_no_mesmo_eixo": []
               }
             },
@@ -211431,58 +211444,58 @@ window.ESPECTRO_DATA = {
                 "mencoes": 9,
                 "de_n": 39,
                 "freq_pct": 23.1,
-                "lift_pp": -39.4,
-                "acima_da_margem": false,
-                "tema": null,
-                "exemplo_parafraseado": null,
-                "temas_no_mesmo_eixo": []
-              },
-              "medianas": {
-                "mencoes": 13,
-                "de_n": 40,
-                "freq_pct": 32.5,
                 "lift_pp": -30.0,
                 "acima_da_margem": false,
                 "tema": null,
                 "exemplo_parafraseado": null,
                 "temas_no_mesmo_eixo": []
               },
+              "medianas": {
+                "mencoes": 12,
+                "de_n": 40,
+                "freq_pct": 30.0,
+                "lift_pp": -23.1,
+                "acima_da_margem": false,
+                "tema": "Sensação de filme descartável ou irregular",
+                "exemplo_parafraseado": "A experiência diverte no cinema, mas revendo em casa o filme parece menos especial e cheio de falhas.",
+                "temas_no_mesmo_eixo": []
+              },
               "positivas": {
-                "mencoes": 20,
+                "mencoes": 17,
                 "de_n": 32,
-                "freq_pct": 62.5,
-                "lift_pp": 30.0,
-                "acima_da_margem": true,
-                "tema": "Reencontro dos três Homens-Aranha",
-                "exemplo_parafraseado": "Ver Tobey Maguire, Andrew Garfield e Tom Holland juntos na tela é um momento especial e emocionante que coroa a história do personagem.",
+                "freq_pct": 53.1,
+                "lift_pp": 23.1,
+                "acima_da_margem": false,
+                "tema": "O encontro dos três Homens-Aranha",
+                "exemplo_parafraseado": "Ver Tobey Maguire, Andrew Garfield e Tom Holland contracenando é apontado como um dos pontos altos, gerando entusiasmo e emoção nos comentários.",
                 "temas_no_mesmo_eixo": [
-                  "Carga emocional e tristeza"
+                  "Fan service e entretenimento proporcionado"
                 ]
               }
             },
             "bullet_de": {
               "negativas": null,
               "medianas": null,
-              "positivas": "contraste"
+              "positivas": null
             }
           },
           {
             "eixo": "comparacoes",
             "por_bucket": {
               "negativas": {
-                "mencoes": 32,
+                "mencoes": 30,
                 "de_n": 39,
-                "freq_pct": 82.1,
-                "lift_pp": -2.3,
+                "freq_pct": 76.9,
+                "lift_pp": 1.9,
                 "acima_da_margem": false,
                 "tema": null,
                 "exemplo_parafraseado": null,
                 "temas_no_mesmo_eixo": []
               },
               "medianas": {
-                "mencoes": 31,
+                "mencoes": 28,
                 "de_n": 40,
-                "freq_pct": 77.5,
+                "freq_pct": 70.0,
                 "lift_pp": -6.9,
                 "acima_da_margem": false,
                 "tema": null,
@@ -211490,13 +211503,13 @@ window.ESPECTRO_DATA = {
                 "temas_no_mesmo_eixo": []
               },
               "positivas": {
-                "mencoes": 27,
+                "mencoes": 24,
                 "de_n": 32,
-                "freq_pct": 84.4,
-                "lift_pp": 2.3,
+                "freq_pct": 75.0,
+                "lift_pp": -1.9,
                 "acima_da_margem": false,
-                "tema": null,
-                "exemplo_parafraseado": null,
+                "tema": "Nostalgia e referências às franquias anteriores",
+                "exemplo_parafraseado": "As reviews positivas destacam o forte apelo nostálgico, com o retorno de personagens de outras eras do Homem-Aranha e referências que emocionam os fãs de longa data.",
                 "temas_no_mesmo_eixo": []
               }
             },
@@ -211510,30 +211523,30 @@ window.ESPECTRO_DATA = {
             "eixo": "expectativa",
             "por_bucket": {
               "negativas": {
-                "mencoes": 20,
+                "mencoes": 15,
                 "de_n": 39,
-                "freq_pct": 51.3,
-                "lift_pp": -14.3,
+                "freq_pct": 38.5,
+                "lift_pp": -19.0,
                 "acima_da_margem": false,
                 "tema": null,
                 "exemplo_parafraseado": null,
                 "temas_no_mesmo_eixo": []
               },
               "medianas": {
-                "mencoes": 22,
+                "mencoes": 23,
                 "de_n": 40,
-                "freq_pct": 55.0,
-                "lift_pp": -10.6,
+                "freq_pct": 57.5,
+                "lift_pp": 1.2,
                 "acima_da_margem": false,
-                "tema": "Retorno de Tobey Maguire e Andrew Garfield",
-                "exemplo_parafraseado": "O reencontro dos Homens-Aranha anteriores é celebrado como um dos pontos altos, trazendo carisma e emoção para o filme.",
+                "tema": null,
+                "exemplo_parafraseado": null,
                 "temas_no_mesmo_eixo": []
               },
               "positivas": {
-                "mencoes": 21,
+                "mencoes": 18,
                 "de_n": 32,
-                "freq_pct": 65.6,
-                "lift_pp": 10.6,
+                "freq_pct": 56.2,
+                "lift_pp": -1.2,
                 "acima_da_margem": false,
                 "tema": null,
                 "exemplo_parafraseado": null,
@@ -211550,30 +211563,30 @@ window.ESPECTRO_DATA = {
             "eixo": "critica_social",
             "por_bucket": {
               "negativas": {
-                "mencoes": 22,
+                "mencoes": 18,
                 "de_n": 39,
-                "freq_pct": 56.4,
-                "lift_pp": 28.9,
-                "acima_da_margem": true,
-                "tema": null,
-                "exemplo_parafraseado": null,
+                "freq_pct": 46.2,
+                "lift_pp": 23.7,
+                "acima_da_margem": false,
+                "tema": "Fan service e nostalgia como muleta",
+                "exemplo_parafraseado": "As reviews negativas apontam que o filme se sustenta quase inteiramente em referências e no retorno de personagens antigos, sem construir uma história própria.",
                 "temas_no_mesmo_eixo": []
               },
               "medianas": {
-                "mencoes": 11,
+                "mencoes": 9,
                 "de_n": 40,
-                "freq_pct": 27.5,
-                "lift_pp": -28.9,
+                "freq_pct": 22.5,
+                "lift_pp": -23.7,
                 "acima_da_margem": false,
                 "tema": "Excesso de fan service e nostalgia",
-                "exemplo_parafraseado": "Reviews criticam que o filme se apoia demais em referências e nostalgia, funcionando mais como um grande evento de fãs do que como uma obra cinematográfica coesa.",
+                "exemplo_parafraseado": "O filme depende demais de referências e aparições nostálgicas, o que acaba mascarando fragilidades do roteiro.",
                 "temas_no_mesmo_eixo": []
               },
               "positivas": {
                 "mencoes": 4,
                 "de_n": 32,
                 "freq_pct": 12.5,
-                "lift_pp": -43.9,
+                "lift_pp": -33.7,
                 "acima_da_margem": false,
                 "tema": null,
                 "exemplo_parafraseado": null,
@@ -211581,13 +211594,13 @@ window.ESPECTRO_DATA = {
               }
             },
             "bullet_de": {
-              "negativas": "contraste",
+              "negativas": null,
               "medianas": null,
               "positivas": null
             }
           }
         ],
-        "contraste": "tematico",
+        "contraste": "valorativo",
         "rotulagem": {
           "n_chamadas": 3,
           "falharam": [],
@@ -211597,69 +211610,62 @@ window.ESPECTRO_DATA = {
         "spec_version": "1.9.51",
         "verificador": {
           "aplicado": true,
-          "fonte": "execucoes/lotes/10-11-12-2026-12-07/spider-man-no-way-home/classificacao/consenso_verificado.jsonl",
+          "fonte": "execucoes/lotes/10-html-2026-12-14/geracao3/spider-man-no-way-home/classificacao/consenso_verificado.jsonl",
           "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
         }
       },
       "condicoes": {
         "vale_a_pena": [
           {
-            "texto": "busca uma celebração nostálgica que reúna elementos das franquias anteriores",
+            "texto": "sente emoção nostálgica ao reencontrar personagens de outras eras",
             "tema_origem": "POS-A",
             "bucket_origem": "positivas",
-            "tema_texto": "Nostalgia e fanservice",
-            "rotulo_forca": "cerca de metade"
+            "tema_texto": "Nostalgia e referências às franquias anteriores",
+            "rotulo_forca": "a maioria"
           },
           {
-            "texto": "se emociona com o reencontro dos três Homens-Aranha coroando a história do personagem",
+            "texto": "se entusiasma com o encontro dos três Homens-Aranha contracenando juntos",
             "tema_origem": "POS-B",
             "bucket_origem": "positivas",
-            "tema_texto": "Reencontro dos três Homens-Aranha",
+            "tema_texto": "O encontro dos três Homens-Aranha",
             "rotulo_forca": "muitos"
           },
           {
-            "texto": "aprecia uma atuação intensa e assustadora que reafirme um vilão marcante",
+            "texto": "aprecia uma atuação intensa e ameaçadora de Willem Dafoe como Duende Verde",
             "tema_origem": "POS-C",
             "bucket_origem": "positivas",
-            "tema_texto": "Atuação de Willem Dafoe como Duende Verde",
+            "tema_texto": "Atuação e carisma de Willem Dafoe como Duende Verde",
             "rotulo_forca": "muitos"
           },
           {
-            "texto": "aceita conveniências de roteiro e falas explicativas, contanto que haja emoção forte",
+            "texto": "tolera furos e conveniências no roteiro em nome do espetáculo",
             "tema_origem": "POS-F",
             "bucket_origem": "positivas",
-            "tema_texto": "Roteiro e conveniências da trama",
+            "tema_texto": "Problemas de roteiro e conveniências narrativas",
             "rotulo_forca": "alguns"
           }
         ],
         "talvez_evite": [
           {
-            "texto": "se incomoda com nostalgia calculada que sustenta o apelo do filme",
+            "texto": "dispensa histórias que se sustentam quase só em referências e retornos antigos",
             "tema_origem": "NEG-A",
             "bucket_origem": "negativas",
-            "tema_texto": "Nostalgia e fan service como muleta",
-            "rotulo_forca": "muitos"
+            "tema_texto": "Fan service e nostalgia como muleta",
+            "rotulo_forca": "cerca de metade"
           },
           {
-            "texto": "se irrita com roteiro cheio de furos e situações forçadas",
+            "texto": "se irrita com tramas cheias de furos e motivações que não se sustentam",
             "tema_origem": "NEG-B",
             "bucket_origem": "negativas",
-            "tema_texto": "Roteiro incoerente e buracos de trama",
-            "rotulo_forca": "muitos"
+            "tema_texto": "Roteiro incoerente e mal escrito",
+            "rotulo_forca": "cerca de metade"
           },
           {
-            "texto": "lamenta vilões reduzidos a dispositivos de trama, sem a profundidade original",
+            "texto": "lamenta personagens do passado reduzidos a dispositivos de trama",
             "tema_origem": "NEG-C",
             "bucket_origem": "negativas",
-            "tema_texto": "Personagens mal escritos e desperdiçados",
+            "tema_texto": "Personagens e atuações desperdiçados",
             "rotulo_forca": "muitos"
-          },
-          {
-            "texto": "evita humor repetitivo e alívio cômico que interrompe momentos emocionais",
-            "tema_origem": "NEG-E",
-            "bucket_origem": "negativas",
-            "tema_texto": "Humor forçado e constrangedor",
-            "rotulo_forca": "alguns"
           }
         ],
         "ordem_colunas": [
@@ -211690,8 +211696,7 @@ window.ESPECTRO_DATA = {
           "talvez_evite": [
             "NEG-A",
             "NEG-B",
-            "NEG-C",
-            "NEG-E"
+            "NEG-C"
           ]
         },
         "temas_saltados": {
@@ -211713,49 +211718,51 @@ window.ESPECTRO_DATA = {
         "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
         "n_candidatos": 3,
         "n_chamadas": 4,
-        "indice_escolhido": 2,
+        "indice_escolhido": 0,
         "candidatos": [
           {
             "indice": 0,
-            "n_condicoes": 8,
-            "n_flags": 2,
-            "flags": [
-              "exemplo_verbatim"
-            ],
-            "n_temas_cobertos": 8,
-            "n_temas_recusados": 0,
-            "n_temas_resolvidos": 8
-          },
-          {
-            "indice": 1,
-            "n_condicoes": 8,
-            "n_flags": 2,
-            "flags": [
-              "exemplo_verbatim"
-            ],
-            "n_temas_cobertos": 8,
-            "n_temas_recusados": 0,
-            "n_temas_resolvidos": 8
-          },
-          {
-            "indice": 2,
-            "n_condicoes": 8,
+            "n_condicoes": 7,
             "n_flags": 1,
             "flags": [
               "exemplo_verbatim"
             ],
-            "n_temas_cobertos": 8,
+            "n_temas_cobertos": 7,
             "n_temas_recusados": 0,
-            "n_temas_resolvidos": 8
+            "n_temas_resolvidos": 7
+          },
+          {
+            "indice": 1,
+            "n_condicoes": 7,
+            "n_flags": 4,
+            "flags": [
+              "comprimento",
+              "exemplo_verbatim"
+            ],
+            "n_temas_cobertos": 7,
+            "n_temas_recusados": 0,
+            "n_temas_resolvidos": 7
+          },
+          {
+            "indice": 2,
+            "n_condicoes": 7,
+            "n_flags": 3,
+            "flags": [
+              "comprimento",
+              "exemplo_verbatim"
+            ],
+            "n_temas_cobertos": 7,
+            "n_temas_recusados": 0,
+            "n_temas_resolvidos": 7
           }
         ],
         "uso": {
-          "prompt_tokens": 17435,
-          "completion_tokens": 1073,
-          "cache_hit_tokens": 15409,
-          "cache_miss_tokens": 2026
+          "prompt_tokens": 16942,
+          "completion_tokens": 956,
+          "cache_hit_tokens": 8192,
+          "cache_miss_tokens": 8750
         },
-        "latencia_s": 6.13,
+        "latencia_s": 22.48,
         "spec_version": "1.9.51",
         "variante": "experimento-briefing"
       }

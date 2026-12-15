@@ -885,5 +885,40 @@
     "n_removidas": 0
    }
   ]
+ },
+ "substituicao_importacao_geracao3": {
+  "descricao": "Filmes já publicados, gerados de novo do zero (geracao3) com DeepSeek-V4.1-Flash-1017 via Featherless (3 passadas + verificador); as linhas do filme foram SUBSTITUÍDAS em consenso.jsonl e consenso_verificado.jsonl.",
+  "filmes": [
+   {
+    "origem": "regeneracao_importacao_manual",
+    "slug": "avengers-infinity-war",
+    "consenso": "execucoes/lotes/10-html-2026-12-14/geracao3/avengers-infinity-war/classificacao/consenso.jsonl",
+    "consenso_sha256": "2f76bd6d2601e05bd48e39b535f58e0b060eba1198f0339d93a3ca791b90ca5f",
+    "consenso_verificado": "execucoes/lotes/10-html-2026-12-14/geracao3/avengers-infinity-war/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "816aba163d6f04e108098595cb04374a18e3a163aec9979c67ef663408cfb3cc",
+    "n_linhas": 109,
+    "n_removidas": 109
+   },
+   {
+    "origem": "regeneracao_importacao_manual",
+    "slug": "spider-man-no-way-home",
+    "consenso": "execucoes/lotes/10-html-2026-12-14/geracao3/spider-man-no-way-home/classificacao/consenso.jsonl",
+    "consenso_sha256": "5dd9c1a781ca17cd7b25300f6f0a70d1602e5fae21e0038b230033c0b5357846",
+    "consenso_verificado": "execucoes/lotes/10-html-2026-12-14/geracao3/spider-man-no-way-home/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "12380378d9168c58cfa502c7084b052d0245a5853d6f29fdd45cfc785cdb018d",
+    "n_linhas": 111,
+    "n_removidas": 111
+   },
+   {
+    "origem": "regeneracao_importacao_manual",
+    "slug": "pirates-of-the-caribbean-the-curse-of-the-black-pearl",
+    "consenso": "execucoes/lotes/10-html-2026-12-14/geracao3/pirates-of-the-caribbean-the-curse-of-the-black-pearl/classificacao/consenso.jsonl",
+    "consenso_sha256": "e2ad4901dbfea92528ba80b0769b9751e177358bbacdb2d46dcd4ab93becd8ba",
+    "consenso_verificado": "execucoes/lotes/10-html-2026-12-14/geracao3/pirates-of-the-caribbean-the-curse-of-the-black-pearl/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "2c66079c6fcc689923d41cd1a2bcc9bc409d39b29bfa4d242e12d3438d0c4a1a",
+    "n_linhas": 82,
+    "n_removidas": 82
+   }
+  ]
  }
 }

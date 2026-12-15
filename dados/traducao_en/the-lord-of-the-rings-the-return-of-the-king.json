@@ -7,7 +7,6 @@
   "Personagens sem profundidade ou desenvolvimento": "Characters lacking depth or development",
   "As reviews negativas apontam que os personagens são genéricos e carentes de desenvolvimento, com motivações superficiais que não despertam envolvimento emocional.": "Negative reviews point out that the characters are generic and underdeveloped, with superficial motivations that fail to spark emotional engagement.",
   "Este grupo destaca que a trilogia é longa demais, com cenas arrastadas e um ritmo lento que torna a experiência cansativa e entediante.": "This group points out that the trilogy is too long, with drawn-out scenes and slow pacing that make the experience tiring and tedious.",
-  "Roteiro raso e previsível": "Shallow, predictable script",
   "As críticas negativas mencionam que a trama é simplória, com uma estrutura maniqueísta de bem contra o mal e falta de complexidade narrativa.": "Negative reviews mention that the plot is simplistic, with a Manichean good-versus-evil structure and a lack of narrative complexity.",
   "Efeitos especiais datados ou irregulares": "Dated or uneven special effects",
   "Reviews negativas consideram que os efeitos visuais, embora impressionantes para a época, hoje parecem ultrapassados ou mal executados em certas cenas.": "Negative reviews find that the visual effects, although impressive for their time, now look outdated or poorly executed in certain scenes.",
@@ -40,5 +39,7 @@
   "desconfia de efeitos ultrapassados, embora impressionantes para a época": "are wary of outdated effects, even if impressive for their time",
   "se cansa de batalhas longas e repetitivas que dominam o filme": "get tired of long, repetitive battles that dominate the film"
  },
- "_orfaos": {}
+ "_orfaos": {
+  "Roteiro raso e previsível": "Shallow, predictable script"
+ }
 }

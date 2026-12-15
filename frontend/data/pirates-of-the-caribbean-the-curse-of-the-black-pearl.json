@@ -187,7 +187,7 @@
     },
     "importacao_manual": {
       "origem": "importacao_manual",
-      "importado_em": "2026-12-07T05:39:53+00:00",
+      "importado_em": "2026-12-14T19:36:10+00:00",
       "arquivos": {
         "meta": {
           "nome": "meta.json",
@@ -205,6 +205,7 @@
       "n_ja_existentes_por_id": 0,
       "n_ja_existentes_por_url": 0,
       "n_novas": 504,
+      "n_reviews_convertidas_de_html": 21,
       "data_semantica": "diario: pode NAO ser a data de publicacao da review",
       "reviews_sem_data": 20,
       "janela_temporal": "nao_calculada (depende de data)",
@@ -346,67 +347,69 @@
       ],
       "temas": [
         {
-          "tema": "Duração excessiva e ritmo arrastado",
-          "mencoes_aproximadas": 6,
+          "tema": "Ritmo arrastado e duração excessiva",
+          "mencoes_aproximadas": 9,
           "n_reviews_analisadas": 22,
-          "exemplo_parafraseado": "Pessoas descrevem o filme como longo demais, com uma primeira hora que dá vontade de desligar, e uma trama que parece não terminar nunca.",
+          "exemplo_parafraseado": "Reviews reclamam que o filme é longo demais e que a narrativa se arrasta, com momentos que parecem não levar a lugar nenhum, tornando a experiência entediante.",
           "mencoes_clampadas": false,
           "mencoes_valor_original": null,
           "aspas_removidas": false,
           "quantidade_reescrita": true,
-          "exemplo_antes_da_guarda": "Várias pessoas descrevem o filme como longo demais, com uma primeira hora que dá vontade de desligar, e uma trama que parece não terminar nunca."
+          "exemplo_antes_da_guarda": "Várias reviews reclamam que o filme é longo demais e que a narrativa se arrasta, com momentos que parecem não levar a lugar nenhum, tornando a experiência entediante."
         },
         {
-          "tema": "Atuação de Johnny Depp (exagerada ou problemática)",
-          "mencoes_aproximadas": 6,
+          "tema": "Atuação de Johnny Depp (exagerada/ruim)",
+          "mencoes_aproximadas": 7,
           "n_reviews_analisadas": 22,
-          "exemplo_parafraseado": "O trabalho de Johnny Depp é criticado por ser histriônico, repetitivo e sem alma, com espectadores mencionando questões pessoais do ator.",
+          "exemplo_parafraseado": "O desempenho de Johnny Depp é criticado por ser exagerado, repetitivo e às vezes equivocado, com espectadores descrevendo sua atuação como sem alma ou digna de vergonha.",
           "mencoes_clampadas": false,
           "mencoes_valor_original": null,
           "aspas_removidas": false,
           "quantidade_reescrita": true,
-          "exemplo_antes_da_guarda": "O trabalho de Johnny Depp é criticado por ser histriônico, repetitivo e sem alma, com alguns mencionando questões pessoais do ator."
+          "exemplo_antes_da_guarda": "O desempenho de Johnny Depp é criticado por ser exagerado, repetitivo e às vezes equivocado, com alguns descrevendo sua atuação como sem alma ou digna de vergonha."
         },
         {
-          "tema": "Roteiro previsível e clichê",
+          "tema": "Roteiro raso e previsível",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 22,
+          "exemplo_parafraseado": "O roteiro é visto como unidimensional e previsível, com uma trama que não se sustenta e personagens que carecem de profundidade.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Superestimado e decepcionante",
           "mencoes_aproximadas": 5,
           "n_reviews_analisadas": 22,
-          "exemplo_parafraseado": "O texto é visto como uma sucessão de eventos sem nexo, repleto de clichês de fantasia e reviravoltas óbvias, com desenvolvimento raso dos personagens.",
-          "mencoes_clampadas": false,
-          "mencoes_valor_original": null,
-          "aspas_removidas": false
-        },
-        {
-          "tema": "Conteúdo problemático (grooming, abuso, violência)",
-          "mencoes_aproximadas": 4,
-          "n_reviews_analisadas": 22,
-          "exemplo_parafraseado": "Reviews apontam desconforto com a relação entre um adulto e uma adolescente, além de cenas que sugerem violência e abuso, tratadas de forma leviana.",
+          "exemplo_parafraseado": "Espectadores expressam decepção, sentindo que o filme é superestimado e não corresponde à sua reputação de clássico ou à alta posição em rankings.",
           "mencoes_clampadas": false,
           "mencoes_valor_original": null,
           "aspas_removidas": false,
           "quantidade_reescrita": true,
-          "exemplo_antes_da_guarda": "Algumas reviews apontam desconforto com a relação entre um adulto e uma adolescente, além de cenas que sugerem violência e abuso, tratadas de forma leviana."
+          "exemplo_antes_da_guarda": "Muitos expressam decepção, sentindo que o filme é superestimado e não corresponde à sua reputação de clássico ou à alta posição em rankings."
         },
         {
-          "tema": "Direção e ação confusas",
+          "tema": "Direção de ação confusa",
           "mencoes_aproximadas": 3,
           "n_reviews_analisadas": 22,
-          "exemplo_parafraseado": "A direção de Gore Verbinski é criticada por cortes que tornam a geografia das cenas de ação incompreensível e por um estilo visual sem personalidade.",
+          "exemplo_parafraseado": "A direção das cenas de ação é criticada por ser confusa, com cortes que atrapalham a geografia e coreografias que não empolgam.",
           "mencoes_clampadas": false,
           "mencoes_valor_original": null,
           "aspas_removidas": false
         },
         {
-          "tema": "Superestimado e sem graça",
+          "tema": "Tom infantil e bobo",
           "mencoes_aproximadas": 3,
           "n_reviews_analisadas": 22,
-          "exemplo_parafraseado": "O filme é considerado superestimado, com humor que não funciona e uma reputação de clássico que não se sustenta.",
+          "exemplo_parafraseado": "Reviews consideram o tom do filme infantil e bobo, com humor que não funciona e uma abordagem que soa excessivamente familiar.",
           "mencoes_clampadas": false,
           "mencoes_valor_original": null,
-          "aspas_removidas": false
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews consideram o tom do filme infantil e bobo, com humor que não funciona e uma abordagem que soa excessivamente familiar."
         }
       ],
-      "observacao_geral": "As reviews negativas destacam principalmente o ritmo arrastado e a duração excessiva, a atuação exagerada de Johnny Depp e o roteiro previsível e clichê. Este grupo também aponta desconforto com conteúdos problemáticos e critica a direção das cenas de ação.",
+      "observacao_geral": "Este grupo de reviews negativas destaca principalmente o ritmo arrastado, a atuação exagerada de Johnny Depp e o roteiro raso, considerando o filme superestimado e decepcionante.",
       "idioma_invalido": false,
       "escopo_suspeito": false,
       "share_real": 2
@@ -492,67 +495,71 @@
       ],
       "temas": [
         {
-          "tema": "Duração e ritmo",
+          "tema": "Duração excessiva e ritmo lento",
           "mencoes_aproximadas": 12,
           "n_reviews_analisadas": 33,
-          "exemplo_parafraseado": "Reviews medianas reclamam que o filme é longo demais e que o ritmo demora a engrenar, com trechos arrastados que tornam a experiência entediante.",
+          "exemplo_parafraseado": "Reviews medianas reclamam que o filme se arrasta e tem atos demais, com diálogos desnecessários que tornam a experiência cansativa.",
           "mencoes_clampadas": false,
           "mencoes_valor_original": null,
           "aspas_removidas": false,
           "quantidade_reescrita": true,
-          "exemplo_antes_da_guarda": "Várias reviews medianas reclamam que o filme é longo demais e que o ritmo demora a engrenar, com trechos arrastados que tornam a experiência entediante."
+          "exemplo_antes_da_guarda": "Várias reviews medianas reclamam que o filme se arrasta e tem atos demais, com diálogos desnecessários que tornam a experiência cansativa."
         },
         {
-          "tema": "Atuação de Johnny Depp",
-          "mencoes_aproximadas": 11,
+          "tema": "Atuação de Johnny Depp como destaque",
+          "mencoes_aproximadas": 10,
           "n_reviews_analisadas": 33,
-          "exemplo_parafraseado": "O destaque positivo é Johnny Depp como Jack Sparrow, descrito como carismático, engraçado e imprevisível, sendo o principal atrativo do filme.",
+          "exemplo_parafraseado": "Mesmo quando criticam outros aspectos, reviews medianas elogiam Johnny Depp como Jack Sparrow, considerando-o carismático e o principal motivo para assistir.",
           "mencoes_clampadas": false,
           "mencoes_valor_original": null,
-          "aspas_removidas": false
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Mesmo quando criticam outros aspectos, muitas reviews medianas elogiam Johnny Depp como Jack Sparrow, considerando-o carismático e o principal motivo para assistir."
         },
         {
-          "tema": "Efeitos visuais datados",
-          "mencoes_aproximadas": 8,
-          "n_reviews_analisadas": 33,
-          "exemplo_parafraseado": "Os efeitos especiais, especialmente os esqueletos gerados por computador, são vistos como envelhecidos e menos convincentes hoje, embora o design de produção e os efeitos práticos ainda impressionem.",
-          "mencoes_clampadas": false,
-          "mencoes_valor_original": null,
-          "aspas_removidas": false
-        },
-        {
-          "tema": "Tom infantil e humor bobo",
+          "tema": "Efeitos visuais e maquiagem envelhecidos",
           "mencoes_aproximadas": 7,
           "n_reviews_analisadas": 33,
-          "exemplo_parafraseado": "Reviews medianas consideram o humor excessivamente bobo e o tom infantil, com piadas que não funcionam e situações repetitivas.",
+          "exemplo_parafraseado": "Reviews medianas apontam que os efeitos especiais e a caracterização dos esqueletos não envelheceram bem, prejudicando cenas noturnas.",
           "mencoes_clampadas": false,
           "mencoes_valor_original": null,
           "aspas_removidas": false,
           "quantidade_reescrita": true,
-          "exemplo_antes_da_guarda": "Algumas reviews medianas consideram o humor excessivamente bobo e o tom infantil, com piadas que não funcionam e situações repetitivas."
+          "exemplo_antes_da_guarda": "Algumas reviews medianas apontam que os efeitos especiais e a caracterização dos esqueletos não envelheceram bem, prejudicando cenas noturnas."
         },
         {
-          "tema": "Roteiro previsível e clichês",
+          "tema": "Roteiro previsível e repetitivo",
           "mencoes_aproximadas": 6,
           "n_reviews_analisadas": 33,
-          "exemplo_parafraseado": "O roteiro é criticado por ser previsível, repleto de clichês e com uma trama que se arrasta e às vezes se mostra confusa.",
+          "exemplo_parafraseado": "Este grupo considera a trama arrastada e cheia de clichês, com situações que se repetem e reviravoltas óbvias.",
           "mencoes_clampadas": false,
           "mencoes_valor_original": null,
           "aspas_removidas": false
         },
         {
-          "tema": "Nostalgia e reavaliação",
+          "tema": "Tom infantojuvenil e humor bobo",
           "mencoes_aproximadas": 5,
           "n_reviews_analisadas": 33,
-          "exemplo_parafraseado": "Reviews medianas mencionam que a nostalgia influencia a percepção do filme, que lhes pareceu melhor na infância e menos envolvente em revisitas.",
+          "exemplo_parafraseado": "Reviews medianas acham o humor excessivamente bobo e infantil, com piadas que não funcionam e um estilo pouco levado a sério.",
           "mencoes_clampadas": false,
           "mencoes_valor_original": null,
           "aspas_removidas": false,
           "quantidade_reescrita": true,
-          "exemplo_antes_da_guarda": "Diversas reviews medianas mencionam que a nostalgia influencia a percepção do filme, que lhes pareceu melhor na infância e menos envolvente em revisitas."
+          "exemplo_antes_da_guarda": "Algumas reviews medianas acham o humor excessivamente bobo e infantil, com piadas que não funcionam e um estilo pouco levado a sério."
+        },
+        {
+          "tema": "Nostalgia influencia a recepção",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 33,
+          "exemplo_parafraseado": "Reviews medianas sugerem que as avaliações mais altas vêm da nostalgia, enquanto uma revisão na idade adulta revela uma experiência menos empolgante.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Certas reviews medianas sugerem que as avaliações mais altas vêm da nostalgia, enquanto uma revisão na idade adulta revela uma experiência menos empolgante."
         }
       ],
-      "observacao_geral": "As reviews medianas apontam para uma diversão leve e um Jack Sparrow carismático, mas destacam problemas de ritmo, duração excessiva e efeitos datados. Este grupo específico parece dividido entre a nostalgia e a falta de originalidade, sem consenso sobre o valor geral do filme.",
+      "observacao_geral": "As reviews medianas destacam a diversão e o carisma de Jack Sparrow, mas criticam a duração excessiva, o ritmo lento e o roteiro previsível. Este grupo vê o filme como uma aventura agradável, porém desgastada pelo tempo e pela falta de profundidade.",
       "idioma_invalido": false,
       "escopo_suspeito": false,
       "share_real": 13
@@ -684,69 +691,68 @@
       ],
       "temas": [
         {
-          "tema": "Carisma e atuação de Johnny Depp",
-          "mencoes_aproximadas": 14,
+          "tema": "Atuação de Johnny Depp como Jack Sparrow",
+          "mencoes_aproximadas": 12,
           "n_reviews_analisadas": 27,
-          "exemplo_parafraseado": "Fãs elogiam a performance de Johnny Depp como Jack Sparrow, destacando seu carisma único e presença de cena que torna cada momento mais divertido.",
+          "exemplo_parafraseado": "A performance de Johnny Depp é celebrada como o grande destaque, com sua presença carismática e maneirismos tornando cada cena mais divertida e memorável.",
           "mencoes_clampadas": false,
           "mencoes_valor_original": null,
           "aspas_removidas": false
         },
         {
           "tema": "Diversão e entretenimento",
-          "mencoes_aproximadas": 12,
+          "mencoes_aproximadas": 10,
           "n_reviews_analisadas": 27,
-          "exemplo_parafraseado": "Este grupo considera o filme uma aventura divertida e envolvente, que mistura ação, comédia e romance de forma eficaz.",
+          "exemplo_parafraseado": "O filme é descrito como uma aventura divertida e envolvente, que equilibra ação e humor de forma eficaz, proporcionando uma experiência leve e agradável.",
           "mencoes_clampadas": false,
           "mencoes_valor_original": null,
           "aspas_removidas": false
         },
         {
           "tema": "Trilha sonora marcante",
-          "mencoes_aproximadas": 9,
+          "mencoes_aproximadas": 6,
           "n_reviews_analisadas": 27,
-          "exemplo_parafraseado": "A trilha sonora é elogiada como icônica e essencial para criar a atmosfera de aventura e tensão.",
-          "mencoes_clampadas": false,
-          "mencoes_valor_original": null,
-          "aspas_removidas": false,
-          "quantidade_reescrita": true,
-          "exemplo_antes_da_guarda": "A trilha sonora é frequentemente elogiada como icônica e essencial para criar a atmosfera de aventura e tensão."
-        },
-        {
-          "tema": "Efeitos visuais e práticos de qualidade",
-          "mencoes_aproximadas": 8,
-          "n_reviews_analisadas": 27,
-          "exemplo_parafraseado": "As reviews positivas destacam os efeitos especiais e práticos, como cenários e navios, que envelheceram bem e contribuem para a autenticidade.",
+          "exemplo_parafraseado": "A trilha sonora é elogiada por sua grandiosidade e por intensificar as cenas de ação, sendo considerada icônica e essencial para o clima do filme.",
           "mencoes_clampadas": false,
           "mencoes_valor_original": null,
           "aspas_removidas": false
         },
         {
-          "tema": "Ritmo e duração",
+          "tema": "Efeitos visuais e qualidade técnica",
           "mencoes_aproximadas": 6,
           "n_reviews_analisadas": 27,
-          "exemplo_parafraseado": "Críticas mencionam que o filme é longo, mas o ritmo geral consegue manter o interesse, apesar de trechos que poderiam ser mais curtos.",
+          "exemplo_parafraseado": "Os efeitos visuais, especialmente os do navio e da tripulação amaldiçoada, são vistos como impressionantes e bem envelhecidos, contribuindo para a imersão.",
           "mencoes_clampadas": false,
           "mencoes_valor_original": null,
-          "aspas_removidas": false,
-          "quantidade_reescrita": true,
-          "exemplo_antes_da_guarda": "Algumas críticas mencionam que o filme é longo, mas o ritmo geral consegue manter o interesse, apesar de trechos que poderiam ser mais curtos."
+          "aspas_removidas": false
         },
         {
-          "tema": "Nostalgia e conexão emotional",
+          "tema": "Nostalgia e memória afetiva",
           "mencoes_aproximadas": 5,
           "n_reviews_analisadas": 27,
-          "exemplo_parafraseado": "Fãs relatam uma forte ligação nostálgica com o filme, lembrando-o como parte da infância ou juventude.",
+          "exemplo_parafraseado": "Para espectadores, o filme marca a infância ou adolescência e permanece como uma lembrança querida, mantendo o charme em revisões.",
           "mencoes_clampadas": false,
           "mencoes_valor_original": null,
           "aspas_removidas": false,
           "quantidade_reescrita": true,
-          "exemplo_antes_da_guarda": "Vários fãs relatam uma forte ligação nostálgica com o filme, lembrando-o como parte da infância ou juventude."
+          "exemplo_antes_da_guarda": "Para parte do público, o filme marca a infância ou adolescência e permanece como uma lembrança querida, mantendo o charme em revisões."
+        },
+        {
+          "tema": "Ritmo e duração",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 27,
+          "exemplo_parafraseado": "O ritmo é considerado dinâmico e empolgante, embora espectadores apontem que a duração poderia ser mais enxuta, com leve queda de ritmo em certos trechos.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "O ritmo é considerado dinâmico e empolgante, embora alguns apontem que a duração poderia ser mais enxuta, com leve queda de ritmo em certos trechos."
         }
       ],
-      "observacao_geral": "As reviews positivas destacam a diversão, o carisma de Johnny Depp e a qualidade técnica do filme, com muitos elogios à trilha sonora e aos efeitos visuais. Este grupo demonstra forte nostalgia e apreço pela abordagem aventureira e bem-humorada.",
+      "observacao_geral": "As reviews positivas destacam a atuação carismática de Johnny Depp, a diversão proporcionada pelo filme e a qualidade de sua trilha sonora e efeitos visuais. Este grupo também valoriza a nostalgia e a energia das cenas de ação, apontando apenas pequenas ressalvas quanto ao ritmo e à duração.",
       "idioma_invalido": false,
       "escopo_suspeito": false,
+      "quantidade_fallback": "aceito",
       "share_real": 85
     }
   ],
@@ -767,33 +773,33 @@
         "eixo": "ritmo",
         "por_bucket": {
           "negativas": {
-            "mencoes": 8,
+            "mencoes": 9,
             "de_n": 22,
-            "freq_pct": 36.4,
-            "lift_pp": 3.0,
+            "freq_pct": 40.9,
+            "lift_pp": 13.6,
             "acima_da_margem": false,
-            "tema": "Duração excessiva e ritmo arrastado",
-            "exemplo_parafraseado": "Pessoas descrevem o filme como longo demais, com uma primeira hora que dá vontade de desligar, e uma trama que parece não terminar nunca.",
+            "tema": "Ritmo arrastado e duração excessiva",
+            "exemplo_parafraseado": "Reviews reclamam que o filme é longo demais e que a narrativa se arrasta, com momentos que parecem não levar a lugar nenhum, tornando a experiência entediante.",
             "temas_no_mesmo_eixo": []
           },
           "medianas": {
-            "mencoes": 11,
+            "mencoes": 9,
             "de_n": 33,
-            "freq_pct": 33.3,
-            "lift_pp": -3.0,
+            "freq_pct": 27.3,
+            "lift_pp": -13.6,
             "acima_da_margem": false,
-            "tema": "Duração e ritmo",
-            "exemplo_parafraseado": "Reviews medianas reclamam que o filme é longo demais e que o ritmo demora a engrenar, com trechos arrastados que tornam a experiência entediante.",
+            "tema": "Duração excessiva e ritmo lento",
+            "exemplo_parafraseado": "Reviews medianas reclamam que o filme se arrasta e tem atos demais, com diálogos desnecessários que tornam a experiência cansativa.",
             "temas_no_mesmo_eixo": []
           },
           "positivas": {
             "mencoes": 7,
             "de_n": 27,
             "freq_pct": 25.9,
-            "lift_pp": -10.4,
+            "lift_pp": -15.0,
             "acima_da_margem": false,
             "tema": "Ritmo e duração",
-            "exemplo_parafraseado": "Críticas mencionam que o filme é longo, mas o ritmo geral consegue manter o interesse, apesar de trechos que poderiam ser mais curtos.",
+            "exemplo_parafraseado": "O ritmo é considerado dinâmico e empolgante, embora espectadores apontem que a duração poderia ser mais enxuta, com leve queda de ritmo em certos trechos.",
             "temas_no_mesmo_eixo": []
           }
         },
@@ -807,13 +813,13 @@
         "eixo": "atuacao",
         "por_bucket": {
           "negativas": {
-            "mencoes": 10,
+            "mencoes": 11,
             "de_n": 22,
-            "freq_pct": 45.5,
-            "lift_pp": -17.5,
+            "freq_pct": 50.0,
+            "lift_pp": -13.0,
             "acima_da_margem": false,
-            "tema": "Atuação de Johnny Depp (exagerada ou problemática)",
-            "exemplo_parafraseado": "O trabalho de Johnny Depp é criticado por ser histriônico, repetitivo e sem alma, com espectadores mencionando questões pessoais do ator.",
+            "tema": "Atuação de Johnny Depp (exagerada/ruim)",
+            "exemplo_parafraseado": "O desempenho de Johnny Depp é criticado por ser exagerado, repetitivo e às vezes equivocado, com espectadores descrevendo sua atuação como sem alma ou digna de vergonha.",
             "temas_no_mesmo_eixo": []
           },
           "medianas": {
@@ -822,23 +828,23 @@
             "freq_pct": 42.4,
             "lift_pp": -20.5,
             "acima_da_margem": false,
-            "tema": "Atuação de Johnny Depp",
-            "exemplo_parafraseado": "O destaque positivo é Johnny Depp como Jack Sparrow, descrito como carismático, engraçado e imprevisível, sendo o principal atrativo do filme.",
+            "tema": "Atuação de Johnny Depp como destaque",
+            "exemplo_parafraseado": "Mesmo quando criticam outros aspectos, reviews medianas elogiam Johnny Depp como Jack Sparrow, considerando-o carismático e o principal motivo para assistir.",
             "temas_no_mesmo_eixo": []
           },
           "positivas": {
             "mencoes": 17,
             "de_n": 27,
             "freq_pct": 63.0,
-            "lift_pp": 17.5,
+            "lift_pp": 13.0,
             "acima_da_margem": false,
-            "tema": "Carisma e atuação de Johnny Depp",
-            "exemplo_parafraseado": "Fãs elogiam a performance de Johnny Depp como Jack Sparrow, destacando seu carisma único e presença de cena que torna cada momento mais divertido.",
+            "tema": "Atuação de Johnny Depp como Jack Sparrow",
+            "exemplo_parafraseado": "A performance de Johnny Depp é celebrada como o grande destaque, com sua presença carismática e maneirismos tornando cada cena mais divertida e memorável.",
             "temas_no_mesmo_eixo": []
           }
         },
         "bullet_de": {
-          "negativas": null,
+          "negativas": "frequencia",
           "medianas": null,
           "positivas": null
         }
@@ -852,28 +858,28 @@
             "freq_pct": 18.2,
             "lift_pp": -30.0,
             "acima_da_margem": false,
-            "tema": "Direção e ação confusas",
-            "exemplo_parafraseado": "A direção de Gore Verbinski é criticada por cortes que tornam a geografia das cenas de ação incompreensível e por um estilo visual sem personalidade.",
+            "tema": "Direção de ação confusa",
+            "exemplo_parafraseado": "A direção das cenas de ação é criticada por ser confusa, com cortes que atrapalham a geografia e coreografias que não empolgam.",
             "temas_no_mesmo_eixo": []
           },
           "medianas": {
-            "mencoes": 10,
+            "mencoes": 9,
             "de_n": 33,
-            "freq_pct": 30.3,
-            "lift_pp": -17.8,
+            "freq_pct": 27.3,
+            "lift_pp": -20.9,
             "acima_da_margem": false,
-            "tema": "Efeitos visuais datados",
-            "exemplo_parafraseado": "Os efeitos especiais, especialmente os esqueletos gerados por computador, são vistos como envelhecidos e menos convincentes hoje, embora o design de produção e os efeitos práticos ainda impressionem.",
+            "tema": "Efeitos visuais e maquiagem envelhecidos",
+            "exemplo_parafraseado": "Reviews medianas apontam que os efeitos especiais e a caracterização dos esqueletos não envelheceram bem, prejudicando cenas noturnas.",
             "temas_no_mesmo_eixo": []
           },
           "positivas": {
             "mencoes": 13,
             "de_n": 27,
             "freq_pct": 48.1,
-            "lift_pp": 17.8,
+            "lift_pp": 20.9,
             "acima_da_margem": false,
-            "tema": "Efeitos visuais e práticos de qualidade",
-            "exemplo_parafraseado": "As reviews positivas destacam os efeitos especiais e práticos, como cenários e navios, que envelheceram bem e contribuem para a autenticidade.",
+            "tema": "Efeitos visuais e qualidade técnica",
+            "exemplo_parafraseado": "Os efeitos visuais, especialmente os do navio e da tripulação amaldiçoada, são vistos como impressionantes e bem envelhecidos, contribuindo para a imersão.",
             "temas_no_mesmo_eixo": []
           }
         },
@@ -892,25 +898,25 @@
             "freq_pct": 50.0,
             "lift_pp": -24.1,
             "acima_da_margem": false,
-            "tema": "Roteiro previsível e clichê",
-            "exemplo_parafraseado": "O texto é visto como uma sucessão de eventos sem nexo, repleto de clichês de fantasia e reviravoltas óbvias, com desenvolvimento raso dos personagens.",
+            "tema": "Roteiro raso e previsível",
+            "exemplo_parafraseado": "O roteiro é visto como unidimensional e previsível, com uma trama que não se sustenta e personagens que carecem de profundidade.",
             "temas_no_mesmo_eixo": []
           },
           "medianas": {
-            "mencoes": 23,
+            "mencoes": 24,
             "de_n": 33,
-            "freq_pct": 69.7,
-            "lift_pp": -4.4,
+            "freq_pct": 72.7,
+            "lift_pp": -1.3,
             "acima_da_margem": false,
-            "tema": "Roteiro previsível e clichês",
-            "exemplo_parafraseado": "O roteiro é criticado por ser previsível, repleto de clichês e com uma trama que se arrasta e às vezes se mostra confusa.",
+            "tema": "Roteiro previsível e repetitivo",
+            "exemplo_parafraseado": "Este grupo considera a trama arrastada e cheia de clichês, com situações que se repetem e reviravoltas óbvias.",
             "temas_no_mesmo_eixo": []
           },
           "positivas": {
             "mencoes": 20,
             "de_n": 27,
             "freq_pct": 74.1,
-            "lift_pp": 4.4,
+            "lift_pp": 1.3,
             "acima_da_margem": false,
             "tema": null,
             "exemplo_parafraseado": null,
@@ -953,7 +959,7 @@
             "lift_pp": 31.0,
             "acima_da_margem": true,
             "tema": "Trilha sonora marcante",
-            "exemplo_parafraseado": "A trilha sonora é elogiada como icônica e essencial para criar a atmosfera de aventura e tensão.",
+            "exemplo_parafraseado": "A trilha sonora é elogiada por sua grandiosidade e por intensificar as cenas de ação, sendo considerada icônica e essencial para o clima do filme.",
             "temas_no_mesmo_eixo": []
           }
         },
@@ -967,30 +973,30 @@
         "eixo": "tom_atmosfera",
         "por_bucket": {
           "negativas": {
-            "mencoes": 3,
+            "mencoes": 5,
             "de_n": 22,
-            "freq_pct": 13.6,
-            "lift_pp": -34.5,
+            "freq_pct": 22.7,
+            "lift_pp": -18.0,
             "acima_da_margem": false,
-            "tema": null,
-            "exemplo_parafraseado": null,
+            "tema": "Tom infantil e bobo",
+            "exemplo_parafraseado": "Reviews consideram o tom do filme infantil e bobo, com humor que não funciona e uma abordagem que soa excessivamente familiar.",
             "temas_no_mesmo_eixo": []
           },
           "medianas": {
-            "mencoes": 9,
+            "mencoes": 8,
             "de_n": 33,
-            "freq_pct": 27.3,
-            "lift_pp": -20.9,
+            "freq_pct": 24.2,
+            "lift_pp": -16.5,
             "acima_da_margem": false,
-            "tema": "Tom infantil e humor bobo",
-            "exemplo_parafraseado": "Reviews medianas consideram o humor excessivamente bobo e o tom infantil, com piadas que não funcionam e situações repetitivas.",
+            "tema": "Tom infantojuvenil e humor bobo",
+            "exemplo_parafraseado": "Reviews medianas acham o humor excessivamente bobo e infantil, com piadas que não funcionam e um estilo pouco levado a sério.",
             "temas_no_mesmo_eixo": []
           },
           "positivas": {
-            "mencoes": 13,
+            "mencoes": 11,
             "de_n": 27,
-            "freq_pct": 48.1,
-            "lift_pp": 20.9,
+            "freq_pct": 40.7,
+            "lift_pp": 16.5,
             "acima_da_margem": false,
             "tema": null,
             "exemplo_parafraseado": null,
@@ -1007,35 +1013,35 @@
         "eixo": "impacto_emocional",
         "por_bucket": {
           "negativas": {
-            "mencoes": 6,
+            "mencoes": 7,
             "de_n": 22,
-            "freq_pct": 27.3,
-            "lift_pp": -13.5,
+            "freq_pct": 31.8,
+            "lift_pp": -12.6,
             "acima_da_margem": false,
             "tema": null,
             "exemplo_parafraseado": null,
             "temas_no_mesmo_eixo": []
           },
           "medianas": {
-            "mencoes": 5,
+            "mencoes": 6,
             "de_n": 33,
-            "freq_pct": 15.2,
-            "lift_pp": -25.6,
+            "freq_pct": 18.2,
+            "lift_pp": -26.3,
             "acima_da_margem": false,
-            "tema": null,
-            "exemplo_parafraseado": null,
+            "tema": "Nostalgia influencia a recepção",
+            "exemplo_parafraseado": "Reviews medianas sugerem que as avaliações mais altas vêm da nostalgia, enquanto uma revisão na idade adulta revela uma experiência menos empolgante.",
             "temas_no_mesmo_eixo": []
           },
           "positivas": {
-            "mencoes": 11,
+            "mencoes": 12,
             "de_n": 27,
-            "freq_pct": 40.7,
-            "lift_pp": 13.5,
+            "freq_pct": 44.4,
+            "lift_pp": 12.6,
             "acima_da_margem": false,
             "tema": "Diversão e entretenimento",
-            "exemplo_parafraseado": "Este grupo considera o filme uma aventura divertida e envolvente, que mistura ação, comédia e romance de forma eficaz.",
+            "exemplo_parafraseado": "O filme é descrito como uma aventura divertida e envolvente, que equilibra ação e humor de forma eficaz, proporcionando uma experiência leve e agradável.",
             "temas_no_mesmo_eixo": [
-              "Nostalgia e conexão emotional"
+              "Nostalgia e memória afetiva"
             ]
           }
         },
@@ -1049,30 +1055,30 @@
         "eixo": "comparacoes",
         "por_bucket": {
           "negativas": {
-            "mencoes": 9,
+            "mencoes": 10,
             "de_n": 22,
-            "freq_pct": 40.9,
-            "lift_pp": -36.9,
+            "freq_pct": 45.5,
+            "lift_pp": -28.6,
             "acima_da_margem": false,
             "tema": null,
             "exemplo_parafraseado": null,
             "temas_no_mesmo_eixo": []
           },
           "medianas": {
-            "mencoes": 16,
+            "mencoes": 14,
             "de_n": 33,
-            "freq_pct": 48.5,
-            "lift_pp": -29.3,
+            "freq_pct": 42.4,
+            "lift_pp": -31.6,
             "acima_da_margem": false,
             "tema": null,
             "exemplo_parafraseado": null,
             "temas_no_mesmo_eixo": []
           },
           "positivas": {
-            "mencoes": 21,
+            "mencoes": 20,
             "de_n": 27,
-            "freq_pct": 77.8,
-            "lift_pp": 29.3,
+            "freq_pct": 74.1,
+            "lift_pp": 28.6,
             "acima_da_margem": false,
             "tema": null,
             "exemplo_parafraseado": null,
@@ -1089,30 +1095,30 @@
         "eixo": "expectativa",
         "por_bucket": {
           "negativas": {
-            "mencoes": 13,
+            "mencoes": 11,
             "de_n": 22,
-            "freq_pct": 59.1,
-            "lift_pp": -1.5,
+            "freq_pct": 50.0,
+            "lift_pp": -13.6,
             "acima_da_margem": false,
-            "tema": "Superestimado e sem graça",
-            "exemplo_parafraseado": "O filme é considerado superestimado, com humor que não funciona e uma reputação de clássico que não se sustenta.",
+            "tema": "Superestimado e decepcionante",
+            "exemplo_parafraseado": "Espectadores expressam decepção, sentindo que o filme é superestimado e não corresponde à sua reputação de clássico ou à alta posição em rankings.",
             "temas_no_mesmo_eixo": []
           },
           "medianas": {
-            "mencoes": 20,
+            "mencoes": 21,
             "de_n": 33,
-            "freq_pct": 60.6,
-            "lift_pp": 1.5,
+            "freq_pct": 63.6,
+            "lift_pp": 13.6,
             "acima_da_margem": false,
-            "tema": "Nostalgia e reavaliação",
-            "exemplo_parafraseado": "Reviews medianas mencionam que a nostalgia influencia a percepção do filme, que lhes pareceu melhor na infância e menos envolvente em revisitas.",
+            "tema": null,
+            "exemplo_parafraseado": null,
             "temas_no_mesmo_eixo": []
           },
           "positivas": {
-            "mencoes": 12,
+            "mencoes": 11,
             "de_n": 27,
-            "freq_pct": 44.4,
-            "lift_pp": -16.2,
+            "freq_pct": 40.7,
+            "lift_pp": -22.9,
             "acima_da_margem": false,
             "tema": null,
             "exemplo_parafraseado": null,
@@ -1120,7 +1126,7 @@
           }
         },
         "bullet_de": {
-          "negativas": "frequencia",
+          "negativas": null,
           "medianas": "frequencia",
           "positivas": null
         }
@@ -1129,30 +1135,30 @@
         "eixo": "critica_social",
         "por_bucket": {
           "negativas": {
-            "mencoes": 7,
+            "mencoes": 5,
             "de_n": 22,
-            "freq_pct": 31.8,
-            "lift_pp": 13.3,
+            "freq_pct": 22.7,
+            "lift_pp": -3.2,
             "acima_da_margem": false,
-            "tema": "Conteúdo problemático (grooming, abuso, violência)",
-            "exemplo_parafraseado": "Reviews apontam desconforto com a relação entre um adulto e uma adolescente, além de cenas que sugerem violência e abuso, tratadas de forma leviana.",
+            "tema": null,
+            "exemplo_parafraseado": null,
             "temas_no_mesmo_eixo": []
           },
           "medianas": {
-            "mencoes": 5,
+            "mencoes": 4,
             "de_n": 33,
-            "freq_pct": 15.2,
-            "lift_pp": -16.7,
+            "freq_pct": 12.1,
+            "lift_pp": -13.8,
             "acima_da_margem": false,
             "tema": null,
             "exemplo_parafraseado": null,
             "temas_no_mesmo_eixo": []
           },
           "positivas": {
-            "mencoes": 5,
+            "mencoes": 7,
             "de_n": 27,
-            "freq_pct": 18.5,
-            "lift_pp": -13.3,
+            "freq_pct": 25.9,
+            "lift_pp": 3.2,
             "acima_da_margem": false,
             "tema": null,
             "exemplo_parafraseado": null,
@@ -1176,36 +1182,36 @@
     "spec_version": "1.9.51",
     "verificador": {
       "aplicado": true,
-      "fonte": "execucoes/lotes/10-11-12-2026-12-07/pirates-of-the-caribbean-the-curse-of-the-black-pearl/classificacao/consenso_verificado.jsonl",
+      "fonte": "execucoes/lotes/10-html-2026-12-14/geracao3/pirates-of-the-caribbean-the-curse-of-the-black-pearl/classificacao/consenso_verificado.jsonl",
       "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
     }
   },
   "condicoes": {
     "vale_a_pena": [
       {
-        "texto": "aprecia o carisma e a presença de cena de Johnny Depp",
+        "texto": "aprecia uma presença carismática e maneirismos que tornam cada cena mais divertida",
         "tema_origem": "POS-A",
         "bucket_origem": "positivas",
-        "tema_texto": "Carisma e atuação de Johnny Depp",
-        "rotulo_forca": "cerca de metade"
+        "tema_texto": "Atuação de Johnny Depp como Jack Sparrow",
+        "rotulo_forca": "muitos"
       },
       {
-        "texto": "procura uma aventura envolvente em que ação, comédia e romance se equilibram",
+        "texto": "procura uma aventura leve em que ação e humor funcionem juntos",
         "tema_origem": "POS-B",
         "bucket_origem": "positivas",
         "tema_texto": "Diversão e entretenimento",
         "rotulo_forca": "muitos"
       },
       {
-        "texto": "valoriza uma trilha sonora icônica que sustenta a atmosfera de aventura",
+        "texto": "valoriza uma trilha grandiosa que intensifica as cenas de ação",
         "tema_origem": "POS-C",
         "bucket_origem": "positivas",
         "tema_texto": "Trilha sonora marcante",
-        "rotulo_forca": "muitos"
+        "rotulo_forca": "alguns"
       },
       {
-        "texto": "tolera uma longa duração porque o ritmo mantém o interesse",
-        "tema_origem": "POS-E",
+        "texto": "tolera uma leve queda de ritmo em troca de uma condução dinâmica e empolgante",
+        "tema_origem": "POS-F",
         "bucket_origem": "positivas",
         "tema_texto": "Ritmo e duração",
         "rotulo_forca": "alguns"
@@ -1213,18 +1219,32 @@
     ],
     "talvez_evite": [
       {
-        "texto": "se incomoda com longa duração e uma primeira hora arrastada",
+        "texto": "se incomoda com narrativas que se arrastam e momentos que levam a lugar nenhum",
         "tema_origem": "NEG-A",
         "bucket_origem": "negativas",
-        "tema_texto": "Duração excessiva e ritmo arrastado",
+        "tema_texto": "Ritmo arrastado e duração excessiva",
         "rotulo_forca": "muitos"
       },
       {
-        "texto": "evita uma atuação histriônica, repetitiva e sem alma",
+        "texto": "evita atuações exageradas e repetitivas, sentidas como sem alma",
         "tema_origem": "NEG-B",
         "bucket_origem": "negativas",
-        "tema_texto": "Atuação de Johnny Depp (exagerada ou problemática)",
+        "tema_texto": "Atuação de Johnny Depp (exagerada/ruim)",
         "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "se frustra com uma trama previsível e personagens sem profundidade",
+        "tema_origem": "NEG-C",
+        "bucket_origem": "negativas",
+        "tema_texto": "Roteiro raso e previsível",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "se irrita com cenas de ação de geografia confusa e cortes atrapalhados",
+        "tema_origem": "NEG-E",
+        "bucket_origem": "negativas",
+        "tema_texto": "Direção de ação confusa",
+        "rotulo_forca": "alguns"
       }
     ],
     "ordem_colunas": [
@@ -1250,12 +1270,13 @@
         "POS-A",
         "POS-B",
         "POS-C",
-        "POS-E"
+        "POS-F"
       ],
       "talvez_evite": [
         "NEG-A",
         "NEG-B",
-        "NEG-C"
+        "NEG-C",
+        "NEG-E"
       ]
     },
     "temas_saltados": {
@@ -1263,14 +1284,7 @@
       "talvez_evite": []
     },
     "descartadas": [],
-    "sem_condicao_publicavel": [
-      {
-        "tema_origem": "NEG-C",
-        "lado": "talvez_evite",
-        "regra": "R6/R12",
-        "origem": "modelo"
-      }
-    ],
+    "sem_condicao_publicavel": [],
     "par_desfeito": [],
     "recusas_invalidas": [],
     "retry": {
@@ -1288,46 +1302,47 @@
     "candidatos": [
       {
         "indice": 0,
-        "n_condicoes": 6,
+        "n_condicoes": 8,
         "n_flags": 1,
         "flags": [
           "exemplo_verbatim"
         ],
-        "n_temas_cobertos": 6,
-        "n_temas_recusados": 1,
-        "n_temas_resolvidos": 7
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
       },
       {
         "indice": 1,
-        "n_condicoes": 7,
-        "n_flags": 4,
+        "n_condicoes": 8,
+        "n_flags": 3,
         "flags": [
           "comprimento",
           "exemplo_verbatim"
         ],
-        "n_temas_cobertos": 7,
+        "n_temas_cobertos": 8,
         "n_temas_recusados": 0,
-        "n_temas_resolvidos": 7
+        "n_temas_resolvidos": 8
       },
       {
         "indice": 2,
-        "n_condicoes": 7,
-        "n_flags": 2,
+        "n_condicoes": 8,
+        "n_flags": 3,
         "flags": [
+          "comprimento",
           "exemplo_verbatim"
         ],
-        "n_temas_cobertos": 7,
+        "n_temas_cobertos": 8,
         "n_temas_recusados": 0,
-        "n_temas_resolvidos": 7
+        "n_temas_resolvidos": 8
       }
     ],
     "uso": {
-      "prompt_tokens": 17317,
-      "completion_tokens": 921,
-      "cache_hit_tokens": 15366,
-      "cache_miss_tokens": 1951
+      "prompt_tokens": 17702,
+      "completion_tokens": 1028,
+      "cache_hit_tokens": 16512,
+      "cache_miss_tokens": 1190
     },
-    "latencia_s": 5.07,
+    "latencia_s": 10.3,
     "spec_version": "1.9.51",
     "variante": "experimento-briefing"
   }

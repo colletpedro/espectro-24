@@ -965,7 +965,7 @@ window.ESPECTRO_INDICE = {
    "eixos_acima": [
     {
      "eixo": "critica_social",
-     "lift_pp": 32.9
+     "lift_pp": 36.3
     }
    ],
    "assunto_comum": "comparacoes",
@@ -7024,17 +7024,8 @@ window.ESPECTRO_INDICE = {
     "medianas": 18,
     "positivas": 78
    },
-   "contraste": "tematico",
-   "eixos_acima": [
-    {
-     "eixo": "impacto_emocional",
-     "lift_pp": 30.0
-    },
-    {
-     "eixo": "critica_social",
-     "lift_pp": 28.9
-    }
-   ],
+   "contraste": "valorativo",
+   "eixos_acima": [],
    "assunto_comum": "comparacoes",
    "estreia": "2021-12-15",
    "entrada": "2026-12-13",

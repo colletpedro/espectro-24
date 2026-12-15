@@ -185,7 +185,7 @@
     },
     "importacao_manual": {
       "origem": "importacao_manual",
-      "importado_em": "2026-12-07T05:39:52+00:00",
+      "importado_em": "2026-12-14T19:36:10+00:00",
       "arquivos": {
         "meta": {
           "nome": "meta.json",
@@ -203,6 +203,7 @@
       "n_ja_existentes_por_id": 0,
       "n_ja_existentes_por_url": 0,
       "n_novas": 504,
+      "n_reviews_convertidas_de_html": 55,
       "data_semantica": "diario: pode NAO ser a data de publicacao da review",
       "reviews_sem_data": 15,
       "janela_temporal": "nao_calculada (depende de data)",
@@ -345,65 +346,61 @@
       ],
       "temas": [
         {
-          "tema": "CGI e visual desagradável",
-          "mencoes_aproximadas": 12,
+          "tema": "CGI e visual pouco convincente",
+          "mencoes_aproximadas": 10,
           "n_reviews_analisadas": 34,
-          "exemplo_parafraseado": "As reviews criticam a dependência excessiva de efeitos visuais, descrevendo o resultado como artificial, feio e comparável a um videogame.",
+          "exemplo_parafraseado": "As reviews criticam o uso excessivo de efeitos visuais, dizendo que o filme parece um videogame ou um amontoado de CGI, com cenários de fundo verde que prejudicam a imersão.",
           "mencoes_clampadas": false,
           "mencoes_valor_original": null,
           "aspas_removidas": false
         },
         {
           "tema": "Roteiro fraco e conveniências",
-          "mencoes_aproximadas": 10,
+          "mencoes_aproximadas": 9,
           "n_reviews_analisadas": 34,
-          "exemplo_parafraseado": "O texto é considerado preguiçoso, cheio de soluções convenientes e diálogos ruins que prejudicam a coerência.",
+          "exemplo_parafraseado": "Apontam que a trama é cheia de furos, decisões ilógicas dos personagens e soluções convenientes, tornando a história previsível e sem substância.",
           "mencoes_clampadas": false,
           "mencoes_valor_original": null,
           "aspas_removidas": false
         },
         {
-          "tema": "Falta de alma e tédio",
+          "tema": "Tom de piadas inadequado",
           "mencoes_aproximadas": 8,
           "n_reviews_analisadas": 34,
-          "exemplo_parafraseado": "As reviews descrevem o filme como vazio, sem emoção e entediante, sem substância ou significado.",
+          "exemplo_parafraseado": "Destacam que o humor forçado e os comentários sarcásticos quebram o clima de tensão e soam deslocados em momentos supostamente dramáticos.",
           "mencoes_clampadas": false,
           "mencoes_valor_original": null,
           "aspas_removidas": false
         },
         {
-          "tema": "Personagens maltratados",
-          "mencoes_aproximadas": 8,
-          "n_reviews_analisadas": 34,
-          "exemplo_parafraseado": "Espectadores criticam a forma como personagens como Hulk, Thor e os Guardiões são tratados, agindo fora de personagem ou tendo arcos desperdiçados.",
-          "mencoes_clampadas": false,
-          "mencoes_valor_original": null,
-          "aspas_removidas": false,
-          "quantidade_reescrita": true,
-          "exemplo_antes_da_guarda": "Muitos criticam a forma como personagens como Hulk, Thor e os Guardiões são tratados, agindo fora de personagem ou tendo arcos desperdiçados."
-        },
-        {
-          "tema": "Humor fora de hora",
-          "mencoes_aproximadas": 8,
-          "n_reviews_analisadas": 34,
-          "exemplo_parafraseado": "O uso constante de piadas e alívio cômico é visto como inapropriado, quebrando o clima e soando forçado.",
-          "mencoes_clampadas": false,
-          "mencoes_valor_original": null,
-          "aspas_removidas": false
-        },
-        {
-          "tema": "Thanos e sua lógica",
+          "tema": "Personagens desfigurados",
           "mencoes_aproximadas": 7,
           "n_reviews_analisadas": 34,
-          "exemplo_parafraseado": "Reviews elogiam o vilão, mas reviews criticam suas motivações inconsistentes e a falta de profundidade.",
+          "exemplo_parafraseado": "Citam que personagens como Hulk, Visão e Senhor das Estrelas têm comportamentos inconsistentes com o que foi estabelecido antes, parecendo versões empobrecidas de si mesmos.",
           "mencoes_clampadas": false,
           "mencoes_valor_original": null,
-          "aspas_removidas": false,
-          "quantidade_reescrita": true,
-          "exemplo_antes_da_guarda": "Algumas reviews elogiam o vilão, mas muitas criticam suas motivações inconsistentes e a falta de profundidade."
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Falta de alma e diversão",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 34,
+          "exemplo_parafraseado": "Descrevem o filme como vazio, sem alma e entediante, comparando-o a um produto industrial feito para vender ingressos sem qualquer significado real.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Dependência de filmes anteriores",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 34,
+          "exemplo_parafraseado": "Reclamam que é preciso ter assistido a todas as outras produções do universo para entender a história, o que torna a experiência confusa para quem não acompanha a franquia.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
         }
       ],
-      "observacao_geral": "Este grupo de reviews negativas critica duramente o filme, apontando problemas técnicos, narrativos e de caracterização. A maioria destaca a ausência de alma, o excesso de CGI e a falta de coerência no roteiro.",
+      "observacao_geral": "As reviews negativas analisadas destacam principalmente problemas técnicos e narrativos, como o excesso de CGI, roteiro inconsistente e humor inadequado, além de criticarem a caracterização de personagens e a falta de substância do filme. Este grupo demonstra insatisfação com a abordagem genérica e industrial do longa.",
       "idioma_invalido": false,
       "escopo_suspeito": false,
       "share_real": 3
@@ -489,69 +486,65 @@
       ],
       "temas": [
         {
-          "tema": "Thanos e seus motivos",
-          "mencoes_aproximadas": 15,
+          "tema": "Thanos como vilão e sua lógica",
+          "mencoes_aproximadas": 22,
           "n_reviews_analisadas": 40,
-          "exemplo_parafraseado": "Thanos é um vilão carismático e bem interpretado, mas sua lógica genocida soa incoerente e pouco convincente para espectadores do grupo.",
-          "mencoes_clampadas": false,
-          "mencoes_valor_original": null,
-          "aspas_removidas": false,
-          "quantidade_reescrita": true,
-          "exemplo_antes_da_guarda": "Thanos é um vilão carismático e bem interpretado, mas sua lógica genocida soa incoerente e pouco convincente para parte do grupo."
-        },
-        {
-          "tema": "Sensação de mesmice e estrutura formulaica",
-          "mencoes_aproximadas": 12,
-          "n_reviews_analisadas": 40,
-          "exemplo_parafraseado": "O filme segue a fórmula de grandes eventos da Marvel, com piadas constantes e uma narrativa que parece se repetir, deixando a experiência menos marcante.",
+          "exemplo_parafraseado": "Este grupo considera Thanos o elemento mais forte do filme, com atuação marcante, mas aponta incoerências na sua motivação e no uso das joias, que soa frágil ou pouco convincente.",
           "mencoes_clampadas": false,
           "mencoes_valor_original": null,
           "aspas_removidas": false
         },
         {
-          "tema": "Falta de profundidade dos personagens",
+          "tema": "Estrutura de grande evento e excesso de personagens",
+          "mencoes_aproximadas": 15,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As reviews medianas criticam a sensação de evento pelo evento, com subtramas e personagens que apenas cumprem tabela, resultando em pouca profundidade e desenvolvimento apressado.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "As reviews medianas criticam a sensação de evento pelo evento, com muitas subtramas e personagens que apenas cumprem tabela, resultando em pouca profundidade e desenvolvimento apressado."
+        },
+        {
+          "tema": "Humor e alívio cômico",
+          "mencoes_aproximadas": 13,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Este grupo reclama que as piadas são frequentes e sem graça, quebrando o tom sério e atrapalhando os momentos de tensão, embora espectadores achem os Guardiões divertidos.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Este grupo reclama que as piadas são frequentes e muitas vezes sem graça, quebrando o tom sério e atrapalhando os momentos de tensão, embora alguns achem os Guardiões divertidos."
+        },
+        {
+          "tema": "Ritmo e edição",
           "mencoes_aproximadas": 10,
           "n_reviews_analisadas": 40,
-          "exemplo_parafraseado": "Personagens parecem estar ali apenas para cumprir tabela, sem desenvolvimento ou interações significativas, o que torna o conjunto raso.",
+          "exemplo_parafraseado": "As reviews medianas apontam ritmo arrastado em partes, edição confusa e transições abruptas entre núcleos, com sequências de ação que cansam ou carecem de geografia clara.",
           "mencoes_clampadas": false,
           "mencoes_valor_original": null,
-          "aspas_removidas": false,
-          "quantidade_reescrita": true,
-          "exemplo_antes_da_guarda": "Muitos personagens parecem estar ali apenas para cumprir tabela, sem desenvolvimento ou interações significativas, o que torna o conjunto raso."
+          "aspas_removidas": false
         },
         {
-          "tema": "Efeitos visuais e CGI irregulares",
-          "mencoes_aproximadas": 8,
+          "tema": "Falta de peso emocional e química entre personagens",
+          "mencoes_aproximadas": 9,
           "n_reviews_analisadas": 40,
-          "exemplo_parafraseado": "O CGI é considerado superior ao de filmes anteriores da Marvel por espectadores, mas outros apontam cenas com aspecto pouco polido e falta de peso visual.",
+          "exemplo_parafraseado": "Reviews medianas apontam que os vínculos entre os personagens soam apressados e pouco convincentes, de modo que os momentos que deveriam emocionar não chegam a atingir o espectador, faltando profundidade e conexão genuína entre o elenco.",
           "mencoes_clampadas": false,
           "mencoes_valor_original": null,
-          "aspas_removidas": false,
-          "quantidade_reescrita": true,
-          "exemplo_antes_da_guarda": "O CGI é considerado superior ao de filmes anteriores da Marvel por alguns, mas outros apontam cenas com aspecto pouco polido e falta de peso visual."
+          "aspas_removidas": false
         },
         {
-          "tema": "Humor excessivo e deslocado",
-          "mencoes_aproximadas": 8,
-          "n_reviews_analisadas": 40,
-          "exemplo_parafraseado": "As piadas são vistas como frequentes demais e sem graça, quebrando o clima dramático e diminuindo o impacto emocional.",
-          "mencoes_clampadas": false,
-          "mencoes_valor_original": null,
-          "aspas_removidas": false,
-          "quantidade_reescrita": true,
-          "exemplo_antes_da_guarda": "As piadas são vistas como frequentes demais e muitas vezes sem graça, quebrando o clima dramático e diminuindo o impacto emocional."
-        },
-        {
-          "tema": "Impacto emocional aquém do esperado",
+          "tema": "Efeitos visuais e CGI",
           "mencoes_aproximadas": 7,
           "n_reviews_analisadas": 40,
-          "exemplo_parafraseado": "Momentos que deveriam ser emocionantes soam artificiais ou apressados, especialmente pela falta de construção prévia de certas relações.",
+          "exemplo_parafraseado": "As reviews medianas consideram o CGI irregular, com cenas de grande escala que parecem sem peso, elogiando apenas o visual de Thanos como ponto positivo.",
           "mencoes_clampadas": false,
           "mencoes_valor_original": null,
           "aspas_removidas": false
         }
       ],
-      "observacao_geral": "As reviews medianas destacam um filme divertido e culturalmente marcante, mas frequentemente criticam sua estrutura formulaica, a falta de profundidade dos personagens e o humor excessivo. Este grupo também aponta inconsistências no CGI e momentos emocionais que não atingem todo o seu potencial.",
+      "observacao_geral": "As reviews medianas apontam um filme divertido e ambicioso, mas que sofre com humor excessivo, desenvolvimento apressado e falta de profundidade emocional. Este grupo destaca Thanos como o melhor elemento, embora critique incoerências na sua lógica e no ritmo geral.",
       "idioma_invalido": false,
       "escopo_suspeito": false,
       "share_real": 12
@@ -683,67 +676,66 @@
       ],
       "temas": [
         {
-          "tema": "Thanos como vilão marcante",
-          "mencoes_aproximadas": 18,
-          "n_reviews_analisadas": 35,
-          "exemplo_parafraseado": "O Thanos é destacado como um antagonista imponente e carismático, com atuação elogiada e profundidade que o diferencia de outros vilões do gênero.",
-          "mencoes_clampadas": false,
-          "mencoes_valor_original": null,
-          "aspas_removidas": false
-        },
-        {
-          "tema": "Interação entre personagens e elenco",
+          "tema": "Reunião de personagens e química do elenco",
           "mencoes_aproximadas": 14,
           "n_reviews_analisadas": 35,
-          "exemplo_parafraseado": "As reviews positivas celebram o encontro de heróis de diferentes franquias, com dinâmicas divertidas e química entre eles.",
+          "exemplo_parafraseado": "O maior atrativo é ver os heróis de diferentes equipes contracenando e formando alianças, com interações que soam eletrizantes e divertidas.",
           "mencoes_clampadas": false,
           "mencoes_valor_original": null,
           "aspas_removidas": false
         },
         {
-          "tema": "Impacto do final e tom emocional",
-          "mencoes_aproximadas": 13,
+          "tema": "Thanos como vilão marcante",
+          "mencoes_aproximadas": 11,
           "n_reviews_analisadas": 35,
-          "exemplo_parafraseado": "O desfecho é descrito como chocante e emocionalmente devastador, sendo apontado como um dos pontos mais fortes do filme.",
+          "exemplo_parafraseado": "O antagonista se destaca pela presença imponente e pela atuação que lhe confere profundidade, tornando-o um dos melhores vilões do gênero.",
           "mencoes_clampadas": false,
           "mencoes_valor_original": null,
           "aspas_removidas": false
-        },
-        {
-          "tema": "Escalas e cenas de ação espetaculares",
-          "mencoes_aproximadas": 10,
-          "n_reviews_analisadas": 35,
-          "exemplo_parafraseado": "As sequências de luta são elogiadas pela grandiosidade e coreografia, especialmente as batalhas em grande escala.",
-          "mencoes_clampadas": false,
-          "mencoes_valor_original": null,
-          "aspas_removidas": false
-        },
-        {
-          "tema": "Ritmo e entretenimento",
-          "mencoes_aproximadas": 9,
-          "n_reviews_analisadas": 35,
-          "exemplo_parafraseado": "O filme é visto como ágil e envolvente, com certas ressalvas sobre momentos arrastados ou piadas que quebram a tensão.",
-          "mencoes_clampadas": false,
-          "mencoes_valor_original": null,
-          "aspas_removidas": false,
-          "quantidade_reescrita": true,
-          "exemplo_antes_da_guarda": "O filme é visto como ágil e envolvente, com algumas ressalvas sobre momentos arrastados ou piadas que quebram a tensão."
         },
         {
           "tema": "Humor e alívio cômico",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 35,
+          "exemplo_parafraseado": "As piadas e tiradas cômicas são elogiadas por aliviarem a tensão, embora haja quem sinta que elas às vezes quebram momentos sérios.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Impacto emocional do final",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 35,
+          "exemplo_parafraseado": "O desfecho é descrito como doloroso e chocante, deixando uma forte impressão emocional mesmo em quem já conhece a história.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Ritmo e construção da narrativa",
           "mencoes_aproximadas": 8,
           "n_reviews_analisadas": 35,
-          "exemplo_parafraseado": "O humor é citado como eficaz, embora haja críticas pontuais sobre seu uso excessivo em momentos sérios.",
+          "exemplo_parafraseado": "A trama é vista como envolvente e bem amarrada, com elogios à capacidade de coordenar tramas e personagens sem perder o fôlego.",
           "mencoes_clampadas": false,
           "mencoes_valor_original": null,
           "aspas_removidas": false,
           "quantidade_reescrita": true,
-          "exemplo_antes_da_guarda": "O humor é frequentemente citado como eficaz, embora haja críticas pontuais sobre seu uso excessivo em momentos sérios."
+          "exemplo_antes_da_guarda": "A trama é vista como envolvente e bem amarrada, com elogios à capacidade de coordenar várias tramas e personagens sem perder o fôlego."
+        },
+        {
+          "tema": "Fotografia e efeitos visuais",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 35,
+          "exemplo_parafraseado": "A grandiosidade visual e a qualidade dos efeitos, especialmente na caracterização do vilão, são apontadas como pontos altos da produção.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
         }
       ],
-      "observacao_geral": "As reviews positivas deste grupo enaltecem a grandiosidade do filme, destacando o vilão Thanos, as interações entre os heróis e o impacto emocional do desfecho. Algumas ressalvas aparecem, mas o tom geral é de entusiasmo e apreço pela obra.",
+      "observacao_geral": "As reviews positivas destacam a ousadia de reunir tantos personagens, o carisma do vilão e o peso emocional do desfecho, além de elogiarem o humor e o espetáculo visual. Este grupo aponta que a experiência é grandiosa, ainda que alguns reconheçam desequilíbrios pontuais no ritmo e no tom.",
       "idioma_invalido": false,
       "escopo_suspeito": false,
+      "quantidade_fallback": "aceito",
       "share_real": 85
     }
   ],
@@ -764,10 +756,10 @@
         "eixo": "ritmo",
         "por_bucket": {
           "negativas": {
-            "mencoes": 2,
+            "mencoes": 3,
             "de_n": 34,
-            "freq_pct": 5.9,
-            "lift_pp": -11.6,
+            "freq_pct": 8.8,
+            "lift_pp": -8.7,
             "acima_da_margem": false,
             "tema": null,
             "exemplo_parafraseado": null,
@@ -777,20 +769,20 @@
             "mencoes": 7,
             "de_n": 40,
             "freq_pct": 17.5,
-            "lift_pp": 6.1,
+            "lift_pp": 3.2,
             "acima_da_margem": false,
-            "tema": null,
-            "exemplo_parafraseado": null,
+            "tema": "Ritmo e edição",
+            "exemplo_parafraseado": "As reviews medianas apontam ritmo arrastado em partes, edição confusa e transições abruptas entre núcleos, com sequências de ação que cansam ou carecem de geografia clara.",
             "temas_no_mesmo_eixo": []
           },
           "positivas": {
-            "mencoes": 4,
+            "mencoes": 5,
             "de_n": 35,
-            "freq_pct": 11.4,
-            "lift_pp": -6.1,
+            "freq_pct": 14.3,
+            "lift_pp": -3.2,
             "acima_da_margem": false,
-            "tema": "Ritmo e entretenimento",
-            "exemplo_parafraseado": "O filme é visto como ágil e envolvente, com certas ressalvas sobre momentos arrastados ou piadas que quebram a tensão.",
+            "tema": "Ritmo e construção da narrativa",
+            "exemplo_parafraseado": "A trama é vista como envolvente e bem amarrada, com elogios à capacidade de coordenar tramas e personagens sem perder o fôlego.",
             "temas_no_mesmo_eixo": []
           }
         },
@@ -804,33 +796,33 @@
         "eixo": "atuacao",
         "por_bucket": {
           "negativas": {
-            "mencoes": 11,
+            "mencoes": 6,
             "de_n": 34,
-            "freq_pct": 32.4,
-            "lift_pp": -4.8,
+            "freq_pct": 17.6,
+            "lift_pp": -12.4,
             "acima_da_margem": false,
             "tema": null,
             "exemplo_parafraseado": null,
             "temas_no_mesmo_eixo": []
           },
           "medianas": {
-            "mencoes": 13,
+            "mencoes": 12,
             "de_n": 40,
-            "freq_pct": 32.5,
-            "lift_pp": -4.6,
+            "freq_pct": 30.0,
+            "lift_pp": 7.1,
             "acima_da_margem": false,
             "tema": null,
             "exemplo_parafraseado": null,
             "temas_no_mesmo_eixo": []
           },
           "positivas": {
-            "mencoes": 13,
+            "mencoes": 8,
             "de_n": 35,
-            "freq_pct": 37.1,
-            "lift_pp": 4.6,
+            "freq_pct": 22.9,
+            "lift_pp": -7.1,
             "acima_da_margem": false,
-            "tema": "Interação entre personagens e elenco",
-            "exemplo_parafraseado": "As reviews positivas celebram o encontro de heróis de diferentes franquias, com dinâmicas divertidas e química entre eles.",
+            "tema": "Reunião de personagens e química do elenco",
+            "exemplo_parafraseado": "O maior atrativo é ver os heróis de diferentes equipes contracenando e formando alianças, com interações que soam eletrizantes e divertidas.",
             "temas_no_mesmo_eixo": []
           }
         },
@@ -847,30 +839,30 @@
             "mencoes": 9,
             "de_n": 34,
             "freq_pct": 26.5,
-            "lift_pp": 6.5,
+            "lift_pp": 9.0,
             "acima_da_margem": false,
-            "tema": "CGI e visual desagradável",
-            "exemplo_parafraseado": "As reviews criticam a dependência excessiva de efeitos visuais, descrevendo o resultado como artificial, feio e comparável a um videogame.",
+            "tema": "CGI e visual pouco convincente",
+            "exemplo_parafraseado": "As reviews criticam o uso excessivo de efeitos visuais, dizendo que o filme parece um videogame ou um amontoado de CGI, com cenários de fundo verde que prejudicam a imersão.",
             "temas_no_mesmo_eixo": []
           },
           "medianas": {
-            "mencoes": 8,
+            "mencoes": 7,
             "de_n": 40,
-            "freq_pct": 20.0,
-            "lift_pp": -6.5,
+            "freq_pct": 17.5,
+            "lift_pp": -9.0,
             "acima_da_margem": false,
-            "tema": "Efeitos visuais e CGI irregulares",
-            "exemplo_parafraseado": "O CGI é considerado superior ao de filmes anteriores da Marvel por espectadores, mas outros apontam cenas com aspecto pouco polido e falta de peso visual.",
+            "tema": "Efeitos visuais e CGI",
+            "exemplo_parafraseado": "As reviews medianas consideram o CGI irregular, com cenas de grande escala que parecem sem peso, elogiando apenas o visual de Thanos como ponto positivo.",
             "temas_no_mesmo_eixo": []
           },
           "positivas": {
-            "mencoes": 3,
+            "mencoes": 5,
             "de_n": 35,
-            "freq_pct": 8.6,
-            "lift_pp": -17.9,
+            "freq_pct": 14.3,
+            "lift_pp": -12.2,
             "acima_da_margem": false,
-            "tema": "Escalas e cenas de ação espetaculares",
-            "exemplo_parafraseado": "As sequências de luta são elogiadas pela grandiosidade e coreografia, especialmente as batalhas em grande escala.",
+            "tema": "Fotografia e efeitos visuais",
+            "exemplo_parafraseado": "A grandiosidade visual e a qualidade dos efeitos, especialmente na caracterização do vilão, são apontadas como pontos altos da produção.",
             "temas_no_mesmo_eixo": []
           }
         },
@@ -884,39 +876,37 @@
         "eixo": "roteiro_estrutura",
         "por_bucket": {
           "negativas": {
-            "mencoes": 29,
+            "mencoes": 30,
             "de_n": 34,
-            "freq_pct": 85.3,
-            "lift_pp": 5.3,
+            "freq_pct": 88.2,
+            "lift_pp": -3.2,
             "acima_da_margem": false,
             "tema": "Roteiro fraco e conveniências",
-            "exemplo_parafraseado": "O texto é considerado preguiçoso, cheio de soluções convenientes e diálogos ruins que prejudicam a coerência.",
+            "exemplo_parafraseado": "Apontam que a trama é cheia de furos, decisões ilógicas dos personagens e soluções convenientes, tornando a história previsível e sem substância.",
             "temas_no_mesmo_eixo": [
-              "Personagens maltratados",
-              "Thanos e sua lógica"
+              "Personagens desfigurados"
             ]
           },
           "medianas": {
-            "mencoes": 30,
+            "mencoes": 31,
             "de_n": 40,
-            "freq_pct": 75.0,
-            "lift_pp": -10.3,
+            "freq_pct": 77.5,
+            "lift_pp": -13.9,
             "acima_da_margem": false,
-            "tema": "Thanos e seus motivos",
-            "exemplo_parafraseado": "Thanos é um vilão carismático e bem interpretado, mas sua lógica genocida soa incoerente e pouco convincente para espectadores do grupo.",
+            "tema": "Thanos como vilão e sua lógica",
+            "exemplo_parafraseado": "Este grupo considera Thanos o elemento mais forte do filme, com atuação marcante, mas aponta incoerências na sua motivação e no uso das joias, que soa frágil ou pouco convincente.",
             "temas_no_mesmo_eixo": [
-              "Sensação de mesmice e estrutura formulaica",
-              "Falta de profundidade dos personagens"
+              "Estrutura de grande evento e excesso de personagens"
             ]
           },
           "positivas": {
-            "mencoes": 28,
+            "mencoes": 32,
             "de_n": 35,
-            "freq_pct": 80.0,
-            "lift_pp": -5.3,
+            "freq_pct": 91.4,
+            "lift_pp": 3.2,
             "acima_da_margem": false,
             "tema": "Thanos como vilão marcante",
-            "exemplo_parafraseado": "O Thanos é destacado como um antagonista imponente e carismático, com atuação elogiada e profundidade que o diferencia de outros vilões do gênero.",
+            "exemplo_parafraseado": "O antagonista se destaca pela presença imponente e pela atuação que lhe confere profundidade, tornando-o um dos melhores vilões do gênero.",
             "temas_no_mesmo_eixo": []
           }
         },
@@ -970,33 +960,35 @@
         "eixo": "tom_atmosfera",
         "por_bucket": {
           "negativas": {
-            "mencoes": 7,
+            "mencoes": 9,
             "de_n": 34,
-            "freq_pct": 20.6,
-            "lift_pp": -10.8,
+            "freq_pct": 26.5,
+            "lift_pp": -3.5,
             "acima_da_margem": false,
-            "tema": "Humor fora de hora",
-            "exemplo_parafraseado": "O uso constante de piadas e alívio cômico é visto como inapropriado, quebrando o clima e soando forçado.",
-            "temas_no_mesmo_eixo": []
+            "tema": "Tom de piadas inadequado",
+            "exemplo_parafraseado": "Destacam que o humor forçado e os comentários sarcásticos quebram o clima de tensão e soam deslocados em momentos supostamente dramáticos.",
+            "temas_no_mesmo_eixo": [
+              "Falta de alma e diversão"
+            ]
           },
           "medianas": {
-            "mencoes": 9,
+            "mencoes": 12,
             "de_n": 40,
-            "freq_pct": 22.5,
-            "lift_pp": -8.9,
+            "freq_pct": 30.0,
+            "lift_pp": 1.4,
             "acima_da_margem": false,
-            "tema": "Humor excessivo e deslocado",
-            "exemplo_parafraseado": "As piadas são vistas como frequentes demais e sem graça, quebrando o clima dramático e diminuindo o impacto emocional.",
+            "tema": "Humor e alívio cômico",
+            "exemplo_parafraseado": "Este grupo reclama que as piadas são frequentes e sem graça, quebrando o tom sério e atrapalhando os momentos de tensão, embora espectadores achem os Guardiões divertidos.",
             "temas_no_mesmo_eixo": []
           },
           "positivas": {
-            "mencoes": 11,
+            "mencoes": 10,
             "de_n": 35,
-            "freq_pct": 31.4,
-            "lift_pp": 8.9,
+            "freq_pct": 28.6,
+            "lift_pp": -1.4,
             "acima_da_margem": false,
             "tema": "Humor e alívio cômico",
-            "exemplo_parafraseado": "O humor é citado como eficaz, embora haja críticas pontuais sobre seu uso excessivo em momentos sérios.",
+            "exemplo_parafraseado": "As piadas e tiradas cômicas são elogiadas por aliviarem a tensão, embora haja quem sinta que elas às vezes quebram momentos sérios.",
             "temas_no_mesmo_eixo": []
           }
         },
@@ -1013,30 +1005,30 @@
             "mencoes": 7,
             "de_n": 34,
             "freq_pct": 20.6,
-            "lift_pp": -33.7,
+            "lift_pp": -30.8,
             "acima_da_margem": false,
-            "tema": "Falta de alma e tédio",
-            "exemplo_parafraseado": "As reviews descrevem o filme como vazio, sem emoção e entediante, sem substância ou significado.",
+            "tema": null,
+            "exemplo_parafraseado": null,
             "temas_no_mesmo_eixo": []
           },
           "medianas": {
-            "mencoes": 18,
+            "mencoes": 17,
             "de_n": 40,
-            "freq_pct": 45.0,
-            "lift_pp": -9.3,
+            "freq_pct": 42.5,
+            "lift_pp": -8.9,
             "acima_da_margem": false,
-            "tema": "Impacto emocional aquém do esperado",
-            "exemplo_parafraseado": "Momentos que deveriam ser emocionantes soam artificiais ou apressados, especialmente pela falta de construção prévia de certas relações.",
+            "tema": "Falta de peso emocional e química entre personagens",
+            "exemplo_parafraseado": "Reviews medianas apontam que os vínculos entre os personagens soam apressados e pouco convincentes, de modo que os momentos que deveriam emocionar não chegam a atingir o espectador, faltando profundidade e conexão genuína entre o elenco.",
             "temas_no_mesmo_eixo": []
           },
           "positivas": {
-            "mencoes": 19,
+            "mencoes": 18,
             "de_n": 35,
-            "freq_pct": 54.3,
-            "lift_pp": 9.3,
+            "freq_pct": 51.4,
+            "lift_pp": 8.9,
             "acima_da_margem": false,
-            "tema": "Impacto do final e tom emocional",
-            "exemplo_parafraseado": "O desfecho é descrito como chocante e emocionalmente devastador, sendo apontado como um dos pontos mais fortes do filme.",
+            "tema": "Impacto emocional do final",
+            "exemplo_parafraseado": "O desfecho é descrito como doloroso e chocante, deixando uma forte impressão emocional mesmo em quem já conhece a história.",
             "temas_no_mesmo_eixo": []
           }
         },
@@ -1050,30 +1042,30 @@
         "eixo": "comparacoes",
         "por_bucket": {
           "negativas": {
-            "mencoes": 26,
+            "mencoes": 24,
             "de_n": 34,
-            "freq_pct": 76.5,
-            "lift_pp": -0.7,
+            "freq_pct": 70.6,
+            "lift_pp": 8.1,
             "acima_da_margem": false,
-            "tema": null,
-            "exemplo_parafraseado": null,
+            "tema": "Dependência de filmes anteriores",
+            "exemplo_parafraseado": "Reclamam que é preciso ter assistido a todas as outras produções do universo para entender a história, o que torna a experiência confusa para quem não acompanha a franquia.",
             "temas_no_mesmo_eixo": []
           },
           "medianas": {
-            "mencoes": 30,
+            "mencoes": 25,
             "de_n": 40,
-            "freq_pct": 75.0,
-            "lift_pp": -2.1,
+            "freq_pct": 62.5,
+            "lift_pp": -8.1,
             "acima_da_margem": false,
             "tema": null,
             "exemplo_parafraseado": null,
             "temas_no_mesmo_eixo": []
           },
           "positivas": {
-            "mencoes": 27,
+            "mencoes": 19,
             "de_n": 35,
-            "freq_pct": 77.1,
-            "lift_pp": 0.7,
+            "freq_pct": 54.3,
+            "lift_pp": -16.3,
             "acima_da_margem": false,
             "tema": null,
             "exemplo_parafraseado": null,
@@ -1090,30 +1082,30 @@
         "eixo": "expectativa",
         "por_bucket": {
           "negativas": {
-            "mencoes": 16,
+            "mencoes": 15,
             "de_n": 34,
-            "freq_pct": 47.1,
-            "lift_pp": -2.9,
+            "freq_pct": 44.1,
+            "lift_pp": -13.4,
             "acima_da_margem": false,
             "tema": null,
             "exemplo_parafraseado": null,
             "temas_no_mesmo_eixo": []
           },
           "medianas": {
-            "mencoes": 20,
+            "mencoes": 23,
             "de_n": 40,
-            "freq_pct": 50.0,
-            "lift_pp": 2.9,
+            "freq_pct": 57.5,
+            "lift_pp": 13.4,
             "acima_da_margem": false,
             "tema": null,
             "exemplo_parafraseado": null,
             "temas_no_mesmo_eixo": []
           },
           "positivas": {
-            "mencoes": 13,
+            "mencoes": 11,
             "de_n": 35,
-            "freq_pct": 37.1,
-            "lift_pp": -12.9,
+            "freq_pct": 31.4,
+            "lift_pp": -26.1,
             "acima_da_margem": false,
             "tema": null,
             "exemplo_parafraseado": null,
@@ -1130,30 +1122,30 @@
         "eixo": "critica_social",
         "por_bucket": {
           "negativas": {
-            "mencoes": 18,
+            "mencoes": 20,
             "de_n": 34,
-            "freq_pct": 52.9,
-            "lift_pp": 32.9,
+            "freq_pct": 58.8,
+            "lift_pp": 36.3,
             "acima_da_margem": true,
             "tema": null,
             "exemplo_parafraseado": null,
             "temas_no_mesmo_eixo": []
           },
           "medianas": {
-            "mencoes": 8,
+            "mencoes": 9,
             "de_n": 40,
-            "freq_pct": 20.0,
-            "lift_pp": -32.9,
+            "freq_pct": 22.5,
+            "lift_pp": -36.3,
             "acima_da_margem": false,
             "tema": null,
             "exemplo_parafraseado": null,
             "temas_no_mesmo_eixo": []
           },
           "positivas": {
-            "mencoes": 5,
+            "mencoes": 6,
             "de_n": 35,
-            "freq_pct": 14.3,
-            "lift_pp": -38.7,
+            "freq_pct": 17.1,
+            "lift_pp": -41.7,
             "acima_da_margem": false,
             "tema": null,
             "exemplo_parafraseado": null,
@@ -1177,7 +1169,7 @@
     "spec_version": "1.9.51",
     "verificador": {
       "aplicado": true,
-      "fonte": "execucoes/lotes/10-11-12-2026-12-07/avengers-infinity-war/classificacao/consenso_verificado.jsonl",
+      "fonte": "execucoes/lotes/10-html-2026-12-14/geracao3/avengers-infinity-war/classificacao/consenso_verificado.jsonl",
       "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
     }
   },
@@ -1191,54 +1183,61 @@
       "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
     },
     "classificacao": {
-      "fonte": "execucoes/lotes/10-11-12-2026-12-07/avengers-infinity-war/classificacao/consenso_verificado.jsonl",
-      "sha256": "7c601074fe95ce9391de476d1343af9ab4e290634ca203837020c95dbb4b1e2f"
+      "fonte": "execucoes/lotes/10-html-2026-12-14/geracao3/avengers-infinity-war/classificacao/consenso_verificado.jsonl",
+      "sha256": "816aba163d6f04e108098595cb04374a18e3a163aec9979c67ef663408cfb3cc"
     }
   },
   "condicoes": {
     "vale_a_pena": [
       {
-        "texto": "aprecia um vilão imponente e carismático com atuação marcante",
+        "texto": "aprecia ver heróis de equipes distintas contracenando e formando alianças eletrizantes",
         "tema_origem": "POS-A",
         "bucket_origem": "positivas",
-        "tema_texto": "Thanos como vilão marcante",
-        "rotulo_forca": "cerca de metade"
+        "tema_texto": "Reunião de personagens e química do elenco",
+        "rotulo_forca": "muitos"
       },
       {
-        "texto": "curte o encontro de heróis de franquias diferentes e a química entre eles",
+        "texto": "se atrai por um antagonista imponente, aprofundado por uma atuação marcante",
         "tema_origem": "POS-B",
         "bucket_origem": "positivas",
-        "tema_texto": "Interação entre personagens e elenco",
+        "tema_texto": "Thanos como vilão marcante",
         "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "busca uma trama envolvente e bem amarrada, que coordena personagens sem perder o fôlego",
+        "tema_origem": "POS-E",
+        "bucket_origem": "positivas",
+        "tema_texto": "Ritmo e construção da narrativa",
+        "rotulo_forca": "alguns"
+      },
+      {
+        "texto": "valoriza grandiosidade visual e efeitos de qualidade, sobretudo na caracterização do vilão",
+        "tema_origem": "POS-F",
+        "bucket_origem": "positivas",
+        "tema_texto": "Fotografia e efeitos visuais",
+        "rotulo_forca": "alguns"
       }
     ],
     "talvez_evite": [
       {
-        "texto": "evita efeitos visuais artificiais e com aparência de videogame",
+        "texto": "se incomoda com uso excessivo de efeitos visuais, cenários artificiais e aparência de videogame",
         "tema_origem": "NEG-A",
         "bucket_origem": "negativas",
-        "tema_texto": "CGI e visual desagradável",
+        "tema_texto": "CGI e visual pouco convincente",
         "rotulo_forca": "muitos"
       },
       {
-        "texto": "se incomoda com soluções convenientes e diálogos que prejudicam a coerência",
+        "texto": "se frustra com tramas cheias de furos, decisões ilógicas e soluções convenientes",
         "tema_origem": "NEG-B",
         "bucket_origem": "negativas",
         "tema_texto": "Roteiro fraco e conveniências",
         "rotulo_forca": "muitos"
       },
       {
-        "texto": "evita uma experiência vazia, sem emoção e entediante",
+        "texto": "evita humor forçado e sarcasmo deslocado em momentos que pedem tensão dramática",
         "tema_origem": "NEG-C",
         "bucket_origem": "negativas",
-        "tema_texto": "Falta de alma e tédio",
-        "rotulo_forca": "alguns"
-      },
-      {
-        "texto": "se incomoda com um vilão carismático de motivações inconsistentes e rasa profundidade",
-        "tema_origem": "NEG-F",
-        "bucket_origem": "negativas",
-        "tema_texto": "Thanos e sua lógica",
+        "tema_texto": "Tom de piadas inadequado",
         "rotulo_forca": "alguns"
       }
     ],
@@ -1264,87 +1263,90 @@
       "vale_a_pena": [
         "POS-A",
         "POS-B",
-        "POS-C"
+        "POS-C",
+        "POS-E",
+        "POS-F"
       ],
       "talvez_evite": [
         "NEG-A",
         "NEG-B",
-        "NEG-C",
-        "NEG-F"
+        "NEG-C"
       ]
     },
     "temas_saltados": {
-      "vale_a_pena": [],
+      "vale_a_pena": [
+        "POS-C"
+      ],
       "talvez_evite": []
     },
-    "descartadas": [],
-    "sem_condicao_publicavel": [
+    "descartadas": [
       {
+        "texto": "gosta de piadas que aliviem a tensão, embora aceite que às vezes quebrem o clima sério",
         "tema_origem": "POS-C",
         "lado": "vale_a_pena",
-        "regra": "R6",
-        "motivo": "Só há lastro descrevendo o desfecho chocante e seu efeito devastador, o que instrui o leitor.",
-        "origem": "modelo"
+        "flags": [
+          "comprimento"
+        ]
       }
     ],
+    "sem_condicao_publicavel": [],
     "par_desfeito": [],
     "recusas_invalidas": [],
     "retry": {
       "n_reprovadas": 1,
-      "n_aplicadas": 1,
+      "n_aplicadas": 0,
       "n_saltadas_pelo_modelo": 0,
-      "n_descartadas": 0,
+      "n_descartadas": 1,
       "n_recusadas_pelo_modelo": 0
     },
     "provider": "featherless",
     "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
     "n_candidatos": 3,
     "n_chamadas": 4,
-    "indice_escolhido": 0,
+    "indice_escolhido": 1,
     "candidatos": [
       {
         "indice": 0,
-        "n_condicoes": 6,
-        "n_flags": 1,
+        "n_condicoes": 8,
+        "n_flags": 3,
         "flags": [
-          "condicao_invertida"
+          "comprimento"
         ],
-        "n_temas_cobertos": 6,
-        "n_temas_recusados": 1,
-        "n_temas_resolvidos": 7
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
       },
       {
         "indice": 1,
-        "n_condicoes": 6,
-        "n_flags": 2,
+        "n_condicoes": 8,
+        "n_flags": 1,
         "flags": [
-          "condicao_invertida",
-          "exemplo_verbatim"
+          "comprimento"
         ],
-        "n_temas_cobertos": 6,
-        "n_temas_recusados": 1,
-        "n_temas_resolvidos": 7
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
       },
       {
         "indice": 2,
-        "n_condicoes": 6,
-        "n_flags": 3,
+        "n_condicoes": 8,
+        "n_flags": 2,
         "flags": [
-          "condicao_invertida",
-          "exemplo_verbatim"
+          "exemplo_verbatim",
+          "sem_discriminacao"
         ],
-        "n_temas_cobertos": 6,
-        "n_temas_recusados": 1,
-        "n_temas_resolvidos": 7
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
       }
     ],
     "uso": {
-      "prompt_tokens": 17228,
-      "completion_tokens": 990,
-      "cache_hit_tokens": 11879,
-      "cache_miss_tokens": 5349
+      "prompt_tokens": 17602,
+      "completion_tokens": 1102,
+      "cache_hit_tokens": 15360,
+      "cache_miss_tokens": 2242
     },
-    "latencia_s": 6.4,
+    "latencia_s": 39.92,
     "spec_version": "1.9.51",
     "variante": "experimento-briefing"
   }
