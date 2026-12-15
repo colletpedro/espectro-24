@@ -28,6 +28,15 @@
    "data": "2026-12-15",
    "commit": null,
    "fonte": "execucoes/lotes/14-19-2026-12-15/the-notebook"
+  },
+  {
+   "texto": "não suporta críticas ao filme mesmo reconhecendo química e atuação da protagonista",
+   "texto_en": null,
+   "campo": "condicoes.talvez_evite[NEG-F]",
+   "motivo": "substituído por regenerar_item (condição)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/the-notebook"
   }
  ]
 }
