@@ -59,7 +59,7 @@ def arvore(tmp_path, monkeypatch):
     monkeypatch.setattr(INC, "RAIZ", raiz)
     monkeypatch.setattr(A, "VOTACAO", vot)
     monkeypatch.setattr(A, "OUT", out)
-    monkeypatch.setattr(P, "ids_analisados_do_bruto", lambda s: {"x"})
+    monkeypatch.setattr(P, "ids_analisados_do_bruto", lambda s: {"negativas": {"x"}})  # forma real: bucket -> ids
     monkeypatch.setattr(E, "carregar_classificacao", lambda p: {"novo": {}})
     monkeypatch.setattr(E, "checar_amostra_classificada", lambda *a, **k: None)
     return raiz, vot, out
@@ -135,3 +135,68 @@ def test_regravar_resultado_recusa_slug_nao_incorporado(arvore):
     _, _, out = arvore
     with pytest.raises(AssertionError, match="não bate"):
         INC.regravar_resultado(out, ["novo"], dry_run=False)
+
+
+# --- `--substituir`: filme JÁ publicado, gerado de novo do zero (master, 2026-12-14) ---
+
+def _regerado(raiz: Path, nome="regerado"):
+    out2 = raiz / "execucoes" / nome
+    _filme(out2, "novo", exemplo="Texto da geração nova.")
+    for n in ("consenso.jsonl", "consenso_verificado.jsonl"):
+        _jl(out2 / "novo" / "classificacao" / n,
+            [{"slug": "novo", "review_id": f"novo-n{i}", "x": n} for i in range(2)])
+    return out2
+
+
+def test_substituir_troca_linhas_manifesto_e_resultado(arvore):
+    raiz, vot, out = arvore
+    INC.incorporar(out, ["novo"], dry_run=False)
+    out2 = _regerado(raiz)
+    rel = INC.substituir(out2, ["novo"], dry_run=False)
+    for n in ("consenso.jsonl", "consenso_verificado.jsonl"):
+        ls = A.linhas(vot / n)
+        assert ls[0] == {"slug": "antigo", "review_id": "a-1", "x": n}       # os outros filmes não mudam
+        assert [l["review_id"] for l in ls if l["slug"] == "novo"] == ["novo-n0", "novo-n1"]  # nada das antigas
+        assert rel["filmes"]["novo"][n] == {"n_removidas": 3, "n_novas": 2}
+    man = A.ler(vot / "verificador_manifesto.json")
+    assert man["fonte_n_linhas"] == 3
+    assert "incorporacao_importacao_lote" in man                             # o registro anterior fica
+    f = man["substituicao_importacao_regerado"]["filmes"][0]
+    assert f["slug"] == "novo" and f["n_linhas"] == 2 and f["n_removidas"] == 3
+    assert A.ler(raiz / "resultado" / "novo.json")["exemplo"] == "Texto da geração nova."
+
+
+def test_substituir_dry_run_nao_escreve(arvore):
+    raiz, vot, out = arvore
+    INC.incorporar(out, ["novo"], dry_run=False)
+    antes = {p.name: p.read_bytes() for p in vot.iterdir()}
+    res = (raiz / "resultado" / "novo.json").read_bytes()
+    INC.substituir(_regerado(raiz), ["novo"], dry_run=True)
+    assert {p.name: p.read_bytes() for p in vot.iterdir()} == antes
+    assert (raiz / "resultado" / "novo.json").read_bytes() == res
+
+
+def test_substituir_recusa_filme_nao_publicado(arvore):
+    raiz, _, out = arvore
+    with pytest.raises(AssertionError, match="não está publicado"):
+        INC.substituir(out, ["novo"], dry_run=False)
+
+
+def test_substituir_recusa_chaves_diferentes_do_publicado(arvore):
+    raiz, _, out = arvore
+    INC.incorporar(out, ["novo"], dry_run=False)
+    out2 = _regerado(raiz)
+    b = json.loads((out2 / "novo" / "bullets.json").read_text())
+    b["campo_novo"] = 1
+    (out2 / "novo" / "bullets.json").write_text(json.dumps(b), encoding="utf-8")
+    with pytest.raises(AssertionError, match="chaves diferem"):
+        INC.substituir(out2, ["novo"], dry_run=False)
+
+
+def test_substituir_nao_roda_duas_vezes_com_a_mesma_pasta(arvore):
+    raiz, _, out = arvore
+    INC.incorporar(out, ["novo"], dry_run=False)
+    out2 = _regerado(raiz)
+    INC.substituir(out2, ["novo"], dry_run=False)
+    with pytest.raises(AssertionError, match="não roda duas vezes"):
+        INC.substituir(out2, ["novo"], dry_run=False)
