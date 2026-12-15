@@ -1,0 +1,96 @@
+{
+ "slug": "the-seventh-seal",
+ "_leia": "Textos vetados deste filme (trava da master, 2026-12-14; src/espectro24/vetados.py). Só cresce. Gerado por scripts/popular_vetados.py e acrescido a cada regeneração ou ✗.",
+ "vetados": [
+  {
+   "texto": "expectativa frustrada e sensação de supervalorização",
+   "texto_en": null,
+   "campo": "buckets[medianas].tema",
+   "motivo": "substituído por regeneração de bucket (medianas)",
+   "data": "2026-11-29",
+   "commit": null,
+   "fonte": "execucoes/lote-2026-11-29/the-seventh-seal/anteriores/bucket_medianas_063021"
+  },
+  {
+   "texto": "fotografia e iluminação elogiadas",
+   "texto_en": null,
+   "campo": "buckets[medianas].tema",
+   "motivo": "substituído por regeneração de bucket (medianas)",
+   "data": "2026-11-29",
+   "commit": null,
+   "fonte": "execucoes/lote-2026-11-29/the-seventh-seal/anteriores/bucket_medianas_063021"
+  },
+  {
+   "texto": "subtramas e núcleos secundários desinteressantes",
+   "texto_en": null,
+   "campo": "buckets[medianas].tema",
+   "motivo": "substituído por regeneração de bucket (medianas)",
+   "data": "2026-11-29",
+   "commit": null,
+   "fonte": "execucoes/lote-2026-11-29/the-seventh-seal/anteriores/bucket_medianas_063021"
+  },
+  {
+   "texto": "tom pretencioso e excessivamente filosófico",
+   "texto_en": null,
+   "campo": "buckets[medianas].tema",
+   "motivo": "substituído por regeneração de bucket (medianas)",
+   "data": "2026-11-29",
+   "commit": null,
+   "fonte": "execucoes/lote-2026-11-29/the-seventh-seal/anteriores/bucket_medianas_063021"
+  },
+  {
+   "texto": "xadrez com a morte como ponto alto",
+   "texto_en": null,
+   "campo": "buckets[medianas].tema",
+   "motivo": "substituído por regeneração de bucket (medianas)",
+   "data": "2026-11-29",
+   "commit": null,
+   "fonte": "execucoes/lote-2026-11-29/the-seventh-seal/anteriores/bucket_medianas_063021"
+  },
+  {
+   "texto": "Reviews medianas afirmam que o filme não corresponde à fama que tem e sai menor do que o esperado.",
+   "texto_en": null,
+   "campo": "buckets[medianas].temas[expectativa frustrada e sensação de supervalorização].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (medianas)",
+   "data": "2026-11-29",
+   "commit": null,
+   "fonte": "execucoes/lote-2026-11-29/the-seventh-seal/anteriores/bucket_medianas_063021"
+  },
+  {
+   "texto": "A fotografia em preto e branco e a iluminação são destacadas como aspectos técnicos muito bons, com planos visualmente marcantes.",
+   "texto_en": null,
+   "campo": "buckets[medianas].temas[fotografia e iluminação elogiadas].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (medianas)",
+   "data": "2026-11-29",
+   "commit": null,
+   "fonte": "execucoes/lote-2026-11-29/the-seventh-seal/anteriores/bucket_medianas_063021"
+  },
+  {
+   "texto": "Reviews medianas reclamam que o filme demora a engrenar e tem momentos arrastados, com certos trechos que chegam a entediar.",
+   "texto_en": null,
+   "campo": "buckets[medianas].temas[ritmo lento e arrastado].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (medianas)",
+   "data": "2026-11-29",
+   "commit": null,
+   "fonte": "execucoes/lote-2026-11-29/the-seventh-seal/anteriores/bucket_medianas_063021"
+  },
+  {
+   "texto": "As histórias paralelas envolvendo os plebeus e a trupe de atores são vistas como desconexas e menos envolventes que o núcleo principal.",
+   "texto_en": null,
+   "campo": "buckets[medianas].temas[subtramas e núcleos secundários desinteressantes].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (medianas)",
+   "data": "2026-11-29",
+   "commit": null,
+   "fonte": "execucoes/lote-2026-11-29/the-seventh-seal/anteriores/bucket_medianas_063021"
+  },
+  {
+   "texto": "O duelo de xadrez entre o cavaleiro e a Morte é citado como a parte mais interessante e memorável do filme.",
+   "texto_en": null,
+   "campo": "buckets[medianas].temas[xadrez com a morte como ponto alto].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (medianas)",
+   "data": "2026-11-29",
+   "commit": null,
+   "fonte": "execucoes/lote-2026-11-29/the-seventh-seal/anteriores/bucket_medianas_063021"
+  }
+ ]
+}

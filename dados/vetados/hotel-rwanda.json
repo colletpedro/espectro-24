@@ -1,0 +1,24 @@
+{
+ "slug": "hotel-rwanda",
+ "_leia": "Textos vetados deste filme (trava da master, 2026-12-14; src/espectro24/vetados.py). Só cresce. Gerado por scripts/popular_vetados.py e acrescido a cada regeneração ou ✗.",
+ "vetados": [
+  {
+   "texto": "Espectadores deste grupo consideram que a narrativa fica presa em um ciclo de situações parecidas, alternando entre esconder-se, negociar e pagar por vidas, sem que isso desenvolva o restante da história; também apontam ritmo lento e direção que força intensidade em cenas que já teriam tensão própria.",
+   "texto_en": null,
+   "campo": "buckets[medianas].temas[Ritmo e roteiro repetitivos].exemplo_parafraseado",
+   "motivo": "substituído por regenerar_item (exemplo)",
+   "data": "2026-12-01",
+   "commit": null,
+   "fonte": "execucoes/lote-2026-11-29/hotel-rwanda"
+  },
+  {
+   "texto": "Reviews medianas consideram o roteiro fraco e repetitivo, com a trama girando em torno das mesmas situações de fuga, negociação e esconderijo, sem desenvolver outros aspectos da história.",
+   "texto_en": null,
+   "campo": "buckets[medianas].temas[Ritmo e roteiro repetitivos].exemplo_parafraseado",
+   "motivo": "substituído por regenerar_item (exemplo)",
+   "data": "2026-12-01",
+   "commit": null,
+   "fonte": "execucoes/lote-2026-11-29/hotel-rwanda"
+  }
+ ]
+}

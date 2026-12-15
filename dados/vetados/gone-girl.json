@@ -1,0 +1,150 @@
+{
+ "slug": "gone-girl",
+ "_leia": "Textos vetados deste filme (trava da master, 2026-12-14; src/espectro24/vetados.py). Só cresce. Gerado por scripts/popular_vetados.py e acrescido a cada regeneração ou ✗.",
+ "vetados": [
+  {
+   "texto": "personagem Amy e complexidade feminina",
+   "texto_en": null,
+   "campo": "buckets[positivas].tema",
+   "motivo": "substituído por regeneração de bucket (positivas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/10-11-12-2026-12-07/gone-girl/anteriores/bucket_positivas_162407"
+  },
+  {
+   "texto": "relacionamento tóxico e manipulação",
+   "texto_en": null,
+   "campo": "buckets[positivas].tema",
+   "motivo": "substituído por regeneração de bucket (positivas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/10-11-12-2026-12-07/gone-girl/anteriores/bucket_positivas_162407"
+  },
+  {
+   "texto": "roteiro e estrutura narrativa",
+   "texto_en": null,
+   "campo": "buckets[positivas].tema",
+   "motivo": "substituído por regeneração de bucket (positivas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/10-11-12-2026-12-07/gone-girl/anteriores/bucket_positivas_162407"
+  },
+  {
+   "texto": "Reviews elogiam a performance de Rosamund Pike, descrevendo-a como fascinante e digna de prêmios, com uma personagem complexa e magnética.",
+   "texto_en": null,
+   "campo": "buckets[positivas].temas[atuação de Rosamund Pike].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (positivas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/10-11-12-2026-12-07/gone-girl/anteriores/bucket_positivas_162407"
+  },
+  {
+   "texto": "A marca de Fincher é exaltada, com elogios à sua habilidade de criar thrillers sombrios e bem realizados, mesmo que não seja seu melhor trabalho para espectadores.",
+   "texto_en": null,
+   "campo": "buckets[positivas].temas[direção de David Fincher].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (positivas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/10-11-12-2026-12-07/gone-girl/anteriores/bucket_positivas_162407"
+  },
+  {
+   "texto": "Amy é descrita como uma personagem fascinante e contraditória, levantando questões sobre a imagem da mulher ideal e as expectativas sociais sobre as mulheres.",
+   "texto_en": null,
+   "campo": "buckets[positivas].temas[personagem Amy e complexidade feminina].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (positivas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/10-11-12-2026-12-07/gone-girl/anteriores/bucket_positivas_162407"
+  },
+  {
+   "texto": "O casal central é visto como um dos mais tóxicos do cinema, e o filme explora de forma perturbadora a manipulação e os jogos de poder na relação.",
+   "texto_en": null,
+   "campo": "buckets[positivas].temas[relacionamento tóxico e manipulação].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (positivas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/10-11-12-2026-12-07/gone-girl/anteriores/bucket_positivas_162407"
+  },
+  {
+   "texto": "A trama é considerada envolvente, com reviravoltas bem colocadas e uma estrutura que prende a atenção, embora espectadores achem o plot twist revelado cedo demais.",
+   "texto_en": null,
+   "campo": "buckets[positivas].temas[roteiro e estrutura narrativa].exemplo_parafraseado",
+   "motivo": "substituído por regenerar_item (exemplo)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/10-11-12-2026-12-07/gone-girl"
+  },
+  {
+   "texto": "O roteiro é elogiado pela construção em camadas, com uma virada de perspectiva no meio que reconfigura o que o espectador acreditava saber; a narrativa alterna entre o presente da investigação e flashbacks do relacionamento do casal, mantendo o ritmo envolvente e reservando surpresas até o desfecho.",
+   "texto_en": null,
+   "campo": "buckets[positivas].temas[roteiro e estrutura narrativa].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (positivas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/10-11-12-2026-12-07/gone-girl/anteriores/bucket_positivas_162407"
+  },
+  {
+   "texto": "O filme é descrito como extremamente tenso e angustiante, mantendo o espectador na dúvida sobre em quem confiar e sem fôlego do início ao fim.",
+   "texto_en": null,
+   "campo": "buckets[positivas].temas[tensão e clima de suspense].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (positivas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/10-11-12-2026-12-07/gone-girl/anteriores/bucket_positivas_162407"
+  },
+  {
+   "texto": "se incomoda com narrativa arrastada e longa que torna a experiência cansativa",
+   "texto_en": null,
+   "campo": "condicoes.talvez_evite[NEG-A]",
+   "motivo": "substituído por regeneração de bucket (positivas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/10-11-12-2026-12-07/gone-girl/anteriores/bucket_positivas_162407"
+  },
+  {
+   "texto": "evita diálogos artificiais e histórias sem personagens com quem torcer",
+   "texto_en": null,
+   "campo": "condicoes.talvez_evite[NEG-B]",
+   "motivo": "substituído por regeneração de bucket (positivas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/10-11-12-2026-12-07/gone-girl/anteriores/bucket_positivas_162407"
+  },
+  {
+   "texto": "busca uma atuação fascinante e complexa, com porte de prêmio",
+   "texto_en": null,
+   "campo": "condicoes.vale_a_pena[POS-A]",
+   "motivo": "substituído por regeneração de bucket (positivas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/10-11-12-2026-12-07/gone-girl/anteriores/bucket_positivas_162407"
+  },
+  {
+   "texto": "quer um suspense angustiante que mantenha a dúvida sobre em quem confiar",
+   "texto_en": null,
+   "campo": "condicoes.vale_a_pena[POS-B]",
+   "motivo": "substituído por regeneração de bucket (positivas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/10-11-12-2026-12-07/gone-girl/anteriores/bucket_positivas_162407"
+  },
+  {
+   "texto": "aprecia thrillers sombrios e bem realizados assinados por Fincher",
+   "texto_en": null,
+   "campo": "condicoes.vale_a_pena[POS-C]",
+   "motivo": "substituído por regeneração de bucket (positivas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/10-11-12-2026-12-07/gone-girl/anteriores/bucket_positivas_162407"
+  },
+  {
+   "texto": "se interessa por uma personagem feminina contraditória e pelas expectativas sobre a mulher ideal",
+   "texto_en": null,
+   "campo": "condicoes.vale_a_pena[POS-F]",
+   "motivo": "substituído por regeneração de bucket (positivas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/10-11-12-2026-12-07/gone-girl/anteriores/bucket_positivas_162407"
+  }
+ ]
+}

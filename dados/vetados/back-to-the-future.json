@@ -1,0 +1,168 @@
+{
+ "slug": "back-to-the-future",
+ "_leia": "Textos vetados deste filme (trava da master, 2026-12-14; src/espectro24/vetados.py). Só cresce. Gerado por scripts/popular_vetados.py e acrescido a cada regeneração ou ✗.",
+ "vetados": [
+  {
+   "texto": "apologia a valores conservadores e meritocracia",
+   "texto_en": null,
+   "campo": "buckets[negativas].tema",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/back-to-the-future/anteriores/bucket_negativas_024614"
+  },
+  {
+   "texto": "narrativa desconfortável e problemática",
+   "texto_en": null,
+   "campo": "buckets[negativas].tema",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/back-to-the-future/anteriores/bucket_negativas_024614"
+  },
+  {
+   "texto": "nostalgia excessiva e referências oitentistas",
+   "texto_en": null,
+   "campo": "buckets[negativas].tema",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/back-to-the-future/anteriores/bucket_negativas_024614"
+  },
+  {
+   "texto": "propaganda política e jingoísmo",
+   "texto_en": null,
+   "campo": "buckets[negativas].tema",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/back-to-the-future/anteriores/bucket_negativas_024614"
+  },
+  {
+   "texto": "ritmo e direção deficientes",
+   "texto_en": null,
+   "campo": "buckets[negativas].tema",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/back-to-the-future/anteriores/bucket_negativas_024614"
+  },
+  {
+   "texto": "roteiro confuso e moralmente questionável",
+   "texto_en": null,
+   "campo": "buckets[negativas].tema",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/back-to-the-future/anteriores/bucket_negativas_024614"
+  },
+  {
+   "texto": "O filme promove uma visão de mundo baseada em winners e losers, sugerindo que quem não é empresário ou rico terá uma vida frustrante, além de exaltar um estilo de vida adolescente secular.",
+   "texto_en": null,
+   "campo": "buckets[negativas].temas[apologia a valores conservadores e meritocracia].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/back-to-the-future/anteriores/bucket_negativas_024614"
+  },
+  {
+   "texto": "A trama envolvendo o interesse romântico da mãe pelo protagonista é desconfortável e levanta questões de assédio e incesto, tratadas de forma leviana.",
+   "texto_en": null,
+   "campo": "buckets[negativas].temas[narrativa desconfortável e problemática].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/back-to-the-future/anteriores/bucket_negativas_024614"
+  },
+  {
+   "texto": "O filme se apoia demais em referências à cultura pop dos anos 80, o que soa datado e apelativo, sustentando-se apenas na nostalgia.",
+   "texto_en": null,
+   "campo": "buckets[negativas].temas[nostalgia excessiva e referências oitentistas].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/back-to-the-future/anteriores/bucket_negativas_024614"
+  },
+  {
+   "texto": "Há uma exaltação ufanista americana e propaganda antilibanesa embutida na trama, típica do cinema de Spielberg.",
+   "texto_en": null,
+   "campo": "buckets[negativas].temas[propaganda política e jingoísmo].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/back-to-the-future/anteriores/bucket_negativas_024614"
+  },
+  {
+   "texto": "A direção de Zemeckis é comparada desfavoravelmente à de Spielberg, com planos e inserções que prejudicam a fluidez e a execução das ideias.",
+   "texto_en": null,
+   "campo": "buckets[negativas].temas[ritmo e direção deficientes].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/back-to-the-future/anteriores/bucket_negativas_024614"
+  },
+  {
+   "texto": "As regras da viagem no tempo são difíceis de acompanhar e a trama levanta questões éticas desconfortáveis, com personagens tomando decisões imprudentes.",
+   "texto_en": null,
+   "campo": "buckets[negativas].temas[roteiro confuso e moralmente questionável].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/back-to-the-future/anteriores/bucket_negativas_024614"
+  },
+  {
+   "texto": "rejeita uma visão de mundo que exalta empresários e meritocracia",
+   "texto_en": null,
+   "campo": "condicoes.talvez_evite[NEG-B]",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/back-to-the-future/anteriores/bucket_negativas_024614"
+  },
+  {
+   "texto": "se sente desconfortável com uma trama que trata assédio e incesto de forma leviana",
+   "texto_en": null,
+   "campo": "condicoes.talvez_evite[NEG-C]",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/back-to-the-future/anteriores/bucket_negativas_024614"
+  },
+  {
+   "texto": "quer reencontrar o encanto de um clássico adorado desde a infância ou juventude",
+   "texto_en": null,
+   "campo": "condicoes.vale_a_pena[POS-A]",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/back-to-the-future/anteriores/bucket_negativas_024614"
+  },
+  {
+   "texto": "procura uma comédia de aventura movimentada que sustaina o interesse sem cair no arrasto",
+   "texto_en": null,
+   "campo": "condicoes.vale_a_pena[POS-B]",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/back-to-the-future/anteriores/bucket_negativas_024614"
+  },
+  {
+   "texto": "valoriza carisma e química entre os protagonistas",
+   "texto_en": null,
+   "campo": "condicoes.vale_a_pena[POS-C]",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/back-to-the-future/anteriores/bucket_negativas_024614"
+  },
+  {
+   "texto": "aprecia uma abordagem criativa e bem executada da viagem no tempo",
+   "texto_en": null,
+   "campo": "condicoes.vale_a_pena[POS-E]",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/back-to-the-future/anteriores/bucket_negativas_024614"
+  }
+ ]
+}

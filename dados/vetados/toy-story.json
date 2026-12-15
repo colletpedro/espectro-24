@@ -1,0 +1,168 @@
+{
+ "slug": "toy-story",
+ "_leia": "Textos vetados deste filme (trava da master, 2026-12-14; src/espectro24/vetados.py). Só cresce. Gerado por scripts/popular_vetados.py e acrescido a cada regeneração ou ✗.",
+ "vetados": [
+  {
+   "texto": "Aparência visual e animação datada",
+   "texto_en": null,
+   "campo": "buckets[negativas].tema",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/toy-story/anteriores/bucket_negativas_024724"
+  },
+  {
+   "texto": "Avaliação negativa da história, roteiro e ritmo",
+   "texto_en": null,
+   "campo": "buckets[negativas].tema",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/toy-story/anteriores/bucket_negativas_024724"
+  },
+  {
+   "texto": "Efeito assustador ou inadequado para crianças",
+   "texto_en": null,
+   "campo": "buckets[negativas].tema",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/toy-story/anteriores/bucket_negativas_024724"
+  },
+  {
+   "texto": "Falta de representatividade feminina e personagens femininas relevantes",
+   "texto_en": null,
+   "campo": "buckets[negativas].tema",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/toy-story/anteriores/bucket_negativas_024724"
+  },
+  {
+   "texto": "Personagens e figuras principais considerados irritantes ou desagradáveis",
+   "texto_en": null,
+   "campo": "buckets[negativas].tema",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/toy-story/anteriores/bucket_negativas_024724"
+  },
+  {
+   "texto": "A animação é criticada por parecer feia ou assustadora, com espectadores mencionando que envelheceu mal e que os brinquedos têm um visual bizarro que causa desconforto.",
+   "texto_en": null,
+   "campo": "buckets[negativas].temas[Aparência visual e animação datada].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/toy-story/anteriores/bucket_negativas_024724"
+  },
+  {
+   "texto": "O filme é descrito como entediante, com desenvolvimento morno, ideias fracas e uma narrativa que não prende, sendo considerado superestimado por espectadores.",
+   "texto_en": null,
+   "campo": "buckets[negativas].temas[Avaliação negativa da história, roteiro e ritmo].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/toy-story/anteriores/bucket_negativas_024724"
+  },
+  {
+   "texto": "O filme é visto como assustador por pessoas, que relatam medo dos brinquedos quando crianças e consideram certas cenas ou personagens, como Sid e suas criações, perturbadores para o público infantil.",
+   "texto_en": null,
+   "campo": "buckets[negativas].temas[Efeito assustador ou inadequado para crianças].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/toy-story/anteriores/bucket_negativas_024724"
+  },
+  {
+   "texto": "Duas reviews notam a ausência de personagens femininas importantes, com uma delas mencionando que a única garota no grupo nem participa das decisões.",
+   "texto_en": null,
+   "campo": "buckets[negativas].temas[Falta de representatividade feminina e personagens femininas relevantes].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/toy-story/anteriores/bucket_negativas_024724"
+  },
+  {
+   "texto": "Críticas apontam que o longa normaliza comportamentos egoístas, glorifica o militarismo ou transmite uma moral superficial sobre crianças pobres, como no caso de Sid.",
+   "texto_en": null,
+   "campo": "buckets[negativas].temas[Mensagens e valores questionáveis].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/toy-story/anteriores/bucket_negativas_024724"
+  },
+  {
+   "texto": "Espectadores consideram Woody narcisista, inseguro e chato, enquanto Buzz é visto como arrogante ou irritante, e até o menino Sid é descrito como um valentão sádico ou personagem perturbador.",
+   "texto_en": null,
+   "campo": "buckets[negativas].temas[Personagens e figuras principais considerados irritantes ou desagradáveis].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/toy-story/anteriores/bucket_negativas_024724"
+  },
+  {
+   "texto": "se incomoda com protagonistas tidos como narcisistas, inseguros e irritantes",
+   "texto_en": null,
+   "campo": "condicoes.talvez_evite[NEG-A]",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/toy-story/anteriores/bucket_negativas_024724"
+  },
+  {
+   "texto": "evita narrativas que considera entediantes, de desenvolvimento morno e superestimadas",
+   "texto_en": null,
+   "campo": "condicoes.talvez_evite[NEG-B]",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/toy-story/anteriores/bucket_negativas_024724"
+  },
+  {
+   "texto": "se incomoda com animação considerada feia ou assustadora, de visual bizarro que envelheceu mal",
+   "texto_en": null,
+   "campo": "condicoes.talvez_evite[NEG-C]",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/toy-story/anteriores/bucket_negativas_024724"
+  },
+  {
+   "texto": "aprecia revisitar uma obra que reaviva lembranças da infância e dos tempos simples",
+   "texto_en": null,
+   "campo": "condicoes.vale_a_pena[POS-A]",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/toy-story/anteriores/bucket_negativas_024724"
+  },
+  {
+   "texto": "busca um humor que diverte crianças e adultos em registros diferentes",
+   "texto_en": null,
+   "campo": "condicoes.vale_a_pena[POS-B]",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/toy-story/anteriores/bucket_negativas_024724"
+  },
+  {
+   "texto": "valoriza personagens carismáticos e marcantes sustentados por uma dublagem memorável",
+   "texto_en": null,
+   "campo": "condicoes.vale_a_pena[POS-C]",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/toy-story/anteriores/bucket_negativas_024724"
+  },
+  {
+   "texto": "se comove com uma amizade tocante que celebra companheirismo e aceitação",
+   "texto_en": null,
+   "campo": "condicoes.vale_a_pena[POS-E]",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/toy-story/anteriores/bucket_negativas_024724"
+  }
+ ]
+}

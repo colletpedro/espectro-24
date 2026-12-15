@@ -1,0 +1,15 @@
+{
+ "slug": "a-dogs-will",
+ "_leia": "Textos vetados deste filme (trava da master, 2026-12-14; src/espectro24/vetados.py). Só cresce. Gerado por scripts/popular_vetados.py e acrescido a cada regeneração ou ✗.",
+ "vetados": [
+  {
+   "texto": "Espectadores consideram que as piadas envelheceram e que o tom exagerado soa mais bobo do que engraçado, embora reconheça o valor cultural da obra.",
+   "texto_en": null,
+   "campo": "buckets[medianas].temas[Humor datado ou pouco engraçado].exemplo_parafraseado",
+   "motivo": "substituído por regenerar_item (exemplo)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/sessao_b/a-dogs-will"
+  }
+ ]
+}

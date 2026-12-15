@@ -1,0 +1,15 @@
+{
+ "slug": "eternal-sunshine-of-the-spotless-mind",
+ "_leia": "Textos vetados deste filme (trava da master, 2026-12-14; src/espectro24/vetados.py). Só cresce. Gerado por scripts/popular_vetados.py e acrescido a cada regeneração ou ✗.",
+ "vetados": [
+  {
+   "texto": "A espectadora relata que, apesar de reconhecer qualidades técnicas, não se sentiu envolvida emocionalmente e não vivenciou uma ligação pessoal com a história.",
+   "texto_en": null,
+   "campo": "buckets[medianas].temas[Conexão emocional limitada].exemplo_parafraseado",
+   "motivo": "substituído por regenerar_item (exemplo)",
+   "data": "2026-12-06",
+   "commit": null,
+   "fonte": "execucoes/lotes/8-9-2026-12-06/eternal-sunshine-of-the-spotless-mind"
+  }
+ ]
+}

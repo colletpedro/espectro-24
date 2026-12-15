@@ -1,0 +1,96 @@
+{
+ "slug": "blade-runner",
+ "_leia": "Textos vetados deste filme (trava da master, 2026-12-14; src/espectro24/vetados.py). Só cresce. Gerado por scripts/popular_vetados.py e acrescido a cada regeneração ou ✗.",
+ "vetados": [
+  {
+   "texto": "Filosofia pouco explorada",
+   "texto_en": null,
+   "campo": "buckets[medianas].tema",
+   "motivo": "substituído por regeneração de bucket (medianas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/13-2026-12-07/blade-runner/anteriores/bucket_medianas_064316"
+  },
+  {
+   "texto": "Romance problemático e consentimento dúbio",
+   "texto_en": null,
+   "campo": "buckets[medianas].tema",
+   "motivo": "substituído por regeneração de bucket (medianas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/13-2026-12-07/blade-runner/anteriores/bucket_medianas_064316"
+  },
+  {
+   "texto": "Tratamento de minorias e sexismo",
+   "texto_en": null,
+   "campo": "buckets[medianas].tema",
+   "motivo": "substituído por regeneração de bucket (medianas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/13-2026-12-07/blade-runner/anteriores/bucket_medianas_064316"
+  },
+  {
+   "texto": "Visual e fotografia elogiados",
+   "texto_en": null,
+   "campo": "buckets[medianas].tema",
+   "motivo": "substituído por regeneração de bucket (medianas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/13-2026-12-07/blade-runner/anteriores/bucket_medianas_064316"
+  },
+  {
+   "texto": "Reviewers sentem que o filme levanta questões interessantes sobre humanidade e replicantes, mas não as aprofunda, deixando a filosofia subdesenvolvida.",
+   "texto_en": null,
+   "campo": "buckets[medianas].temas[Filosofia pouco explorada].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (medianas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/13-2026-12-07/blade-runner/anteriores/bucket_medianas_064316"
+  },
+  {
+   "texto": "Críticas apontam que os personagens, incluindo o protagonista, são unidimensionais e não despertam empatia, com exceção de Roy Batty.",
+   "texto_en": null,
+   "campo": "buckets[medianas].temas[Personagens rasos e falta de desenvolvimento].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (medianas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/13-2026-12-07/blade-runner/anteriores/bucket_medianas_064316"
+  },
+  {
+   "texto": "Reviews descrevem a trama como arrastada, sem substância ou desenvolvimento insuficiente dos personagens, resultando em tédio.",
+   "texto_en": null,
+   "campo": "buckets[medianas].temas[Ritmo lento e roteiro fraco].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (medianas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/13-2026-12-07/blade-runner/anteriores/bucket_medianas_064316"
+  },
+  {
+   "texto": "Reviews criticam a relação entre Deckard e Rachael, apontando falta de química, coerção e uma cena de sexo desconfortável que não parece consensual, tratada como romance.",
+   "texto_en": null,
+   "campo": "buckets[medianas].temas[Romance problemático e consentimento dúbio].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (medianas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/13-2026-12-07/blade-runner/anteriores/bucket_medianas_064316"
+  },
+  {
+   "texto": "Reviews mencionam estereótipos raciais e sexistas, como a objetificação feminina e a representação problemática de asiáticos.",
+   "texto_en": null,
+   "campo": "buckets[medianas].temas[Tratamento de minorias e sexismo].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (medianas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/13-2026-12-07/blade-runner/anteriores/bucket_medianas_064316"
+  },
+  {
+   "texto": "As reviews medianas elogiam a fotografia, o design de produção e a atmosfera cyberpunk, considerando esses os pontos mais fortes do filme.",
+   "texto_en": null,
+   "campo": "buckets[medianas].temas[Visual e fotografia elogiados].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (medianas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/13-2026-12-07/blade-runner/anteriores/bucket_medianas_064316"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "up",
+ "_leia": "Textos vetados deste filme (trava da master, 2026-12-14; src/espectro24/vetados.py). Só cresce. Gerado por scripts/popular_vetados.py e acrescido a cada regeneração ou ✗.",
+ "vetados": [
+  {
+   "texto": "custa a se envolver com os personagens e com o após a introdução",
+   "texto_en": null,
+   "campo": "condicoes.talvez_evite[NEG-E]",
+   "motivo": "substituído por regenerar_item (condição)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/10-11-12-2026-12-07/up"
+  }
+ ]
+}

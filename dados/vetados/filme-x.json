@@ -1,0 +1,15 @@
+{
+ "slug": "filme-x",
+ "_leia": "Textos vetados deste filme (trava da master, 2026-12-14; src/espectro24/vetados.py). Só cresce.",
+ "vetados": [
+  {
+   "texto": "A produção valoriza o significado do filmepara o público da época.",
+   "texto_en": null,
+   "campo": "buckets[positivas].temas[Contexto histórico e mensagem].exemplo_parafraseado",
+   "motivo": "substituído por regenerar_item (exemplo)",
+   "data": "2026-12-14",
+   "commit": null,
+   "fonte": "/private/var/folders/7t/l3c1txvj58x4rfm4njhyb_8h0000gn/T/pytest-of-pedrocollet/pytest-54/test_reescreve_so_o_campo_pedi0/exec/filme-x"
+  }
+ ]
+}

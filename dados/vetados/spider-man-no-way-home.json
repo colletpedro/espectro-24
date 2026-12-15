@@ -1,0 +1,15 @@
+{
+ "slug": "spider-man-no-way-home",
+ "_leia": "Textos vetados deste filme (trava da master, 2026-12-14; src/espectro24/vetados.py). Só cresce. Gerado por scripts/popular_vetados.py e acrescido a cada regeneração ou ✗.",
+ "vetados": [
+  {
+   "texto": "A história é emocionalmente pesada, com momentos que comovem e deixam o público refletindo sobre as perdas do herói.",
+   "texto_en": null,
+   "campo": "buckets[positivas].temas[Carga emocional e tristeza].exemplo_parafraseado",
+   "motivo": "substituído por regenerar_item (exemplo)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/10-11-12-2026-12-07/spider-man-no-way-home"
+  }
+ ]
+}

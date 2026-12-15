@@ -1,0 +1,15 @@
+{
+ "slug": "elite-squad",
+ "_leia": "Textos vetados deste filme (trava da master, 2026-12-14; src/espectro24/vetados.py). Só cresce. Gerado por scripts/popular_vetados.py e acrescido a cada regeneração ou ✗.",
+ "vetados": [
+  {
+   "texto": "Reviews criticam que o filme enaltece o BOPE e a tortura, retratando a polícia como heroica e justificando a violência como necessário, o que acaba por romantizar abusos e reforçar uma visão fascista da segurança pública.",
+   "texto_en": null,
+   "campo": "buckets[negativas].temas[Glorificação da violência policial e do BOPE].exemplo_parafraseado",
+   "motivo": "substituído por regenerar_item (exemplo)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/sessao_b/elite-squad"
+  }
+ ]
+}

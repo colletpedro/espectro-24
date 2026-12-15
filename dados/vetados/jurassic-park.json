@@ -1,0 +1,24 @@
+{
+ "slug": "jurassic-park",
+ "_leia": "Textos vetados deste filme (trava da master, 2026-12-14; src/espectro24/vetados.py). Só cresce. Gerado por scripts/popular_vetados.py e acrescido a cada regeneração ou ✗.",
+ "vetados": [
+  {
+   "texto": "A história é buraco e mal amarrada, com diálogos ruins e situações sem sentido que beiram o absurdo.",
+   "texto_en": null,
+   "campo": "buckets[negativas].temas[Roteiro fraco e falta de lógica].exemplo_parafraseado",
+   "motivo": "substituído por regenerar_item (exemplo)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/jurassic-park"
+  },
+  {
+   "texto": "tolera efeitos que impressionaram na época, embora hoje soem datados e pouco convincentes",
+   "texto_en": null,
+   "campo": "condicoes.talvez_evite[NEG-A]",
+   "motivo": "substituído por regenerar_item (condição)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/jurassic-park"
+  }
+ ]
+}

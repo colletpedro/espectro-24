@@ -1,0 +1,15 @@
+{
+ "slug": "no-country-for-old-men",
+ "_leia": "Textos vetados deste filme (trava da master, 2026-12-14; src/espectro24/vetados.py). Só cresce. Gerado por scripts/popular_vetados.py e acrescido a cada regeneração ou ✗.",
+ "vetados": [
+  {
+   "texto": "O antagonista é descrito como alguém que mata sem propósito ou profundidade, e sua invencibilidade soa implausível ou frustrante.",
+   "texto_en": null,
+   "campo": "buckets[negativas].temas[Vilão unidimensional ou sem motivação].exemplo_parafraseado",
+   "motivo": "substituído por regenerar_item (exemplo)",
+   "data": "2026-12-06",
+   "commit": null,
+   "fonte": "execucoes/lotes/8-9-2026-12-06/no-country-for-old-men"
+  }
+ ]
+}

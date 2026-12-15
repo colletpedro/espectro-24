@@ -1,0 +1,24 @@
+{
+ "slug": "finding-nemo",
+ "_leia": "Textos vetados deste filme (trava da master, 2026-12-14; src/espectro24/vetados.py). Só cresce. Gerado por scripts/popular_vetados.py e acrescido a cada regeneração ou ✗.",
+ "vetados": [
+  {
+   "texto": "O espectador relata não conseguir se conectar com os personagens nem se importar com eles, achando o arco do pai pouco desenvolvido e a relação entre ele e Dory sem a química esperada.",
+   "texto_en": null,
+   "campo": "buckets[medianas].temas[Personagens e vínculo emocional pouco envolventes].exemplo_parafraseado",
+   "motivo": "substituído por regenerar_item (exemplo)",
+   "data": "2026-12-06",
+   "commit": null,
+   "fonte": "execucoes/lotes/8-9-2026-12-06/finding-nemo"
+  },
+  {
+   "texto": "Reviews medianas relatam dificuldade em se importar com os personagens ou criar laços afetivos com a jornada, mencionando que o vínculo entre os protagonistas soa artificial e que a história não provoca a emoção esperada; há ainda quem deseje torcer por eles, mas sem se envolver, e quem veja a dupla central como desequilibrada, com Tom e personagens secundários ora agradáveis, ora vistos como rasos e pouco memoráveis.",
+   "texto_en": null,
+   "campo": "buckets[medianas].temas[Personagens e vínculo emocional pouco envolventes].exemplo_parafraseado",
+   "motivo": "substituído por regenerar_item (exemplo)",
+   "data": "2026-12-06",
+   "commit": null,
+   "fonte": "execucoes/lotes/8-9-2026-12-06/finding-nemo"
+  }
+ ]
+}

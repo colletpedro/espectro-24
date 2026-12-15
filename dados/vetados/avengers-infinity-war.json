@@ -1,0 +1,393 @@
+{
+ "slug": "avengers-infinity-war",
+ "_leia": "Textos vetados deste filme (trava da master, 2026-12-14; src/espectro24/vetados.py). Só cresce. Gerado por scripts/popular_vetados.py e acrescido a cada regeneração ou ✗.",
+ "vetados": [
+  {
+   "texto": "Desfecho impactante e ousado",
+   "texto_en": null,
+   "campo": "buckets[positivas].tema",
+   "motivo": "regeneração descartada (✗ pela régua)",
+   "data": null,
+   "commit": null,
+   "fonte": "execucoes/lotes/10-html-2026-12-14/geracao3/avengers-infinity-war/anteriores/descartada_2a_regeneracao_bucket_positivas"
+  },
+  {
+   "texto": "Momentos emocionais e arcos dos personagens",
+   "texto_en": null,
+   "campo": "buckets[positivas].tema",
+   "motivo": "regeneração descartada (✗ pela régua)",
+   "data": null,
+   "commit": null,
+   "fonte": "execucoes/lotes/10-html-2026-12-14/geracao3/avengers-infinity-war/anteriores/descartada_2a_regeneracao_bucket_positivas"
+  },
+  {
+   "texto": "Reunião e interação entre os personagens",
+   "texto_en": null,
+   "campo": "buckets[positivas].tema",
+   "motivo": "regeneração descartada (✗ pela régua)",
+   "data": null,
+   "commit": null,
+   "fonte": "execucoes/lotes/10-html-2026-12-14/geracao3/avengers-infinity-war/anteriores/descartada_2a_regeneracao_bucket_positivas"
+  },
+  {
+   "texto": "Roteiro e execução do crossover",
+   "texto_en": null,
+   "campo": "buckets[positivas].tema",
+   "motivo": "regeneração descartada (✗ pela régua)",
+   "data": null,
+   "commit": null,
+   "fonte": "execucoes/lotes/10-html-2026-12-14/geracao3/avengers-infinity-war/anteriores/descartada_2a_regeneracao_bucket_positivas"
+  },
+  {
+   "texto": "Thanos como vilão",
+   "texto_en": null,
+   "campo": "buckets[positivas].tema",
+   "motivo": "regeneração descartada (✗ pela régua)",
+   "data": null,
+   "commit": null,
+   "fonte": "execucoes/lotes/10-html-2026-12-14/geracao3/avengers-infinity-war/anteriores/descartada_2a_regeneracao_bucket_positivas"
+  },
+  {
+   "texto": "Reviews destacam que o encerramento foge da fórmula de final feliz típica do gênero, causando choque e emoção duradoura mesmo em quem já sabia o que viria.",
+   "texto_en": null,
+   "campo": "buckets[positivas].temas[Desfecho impactante e ousado].exemplo_parafraseado",
+   "motivo": "regeneração descartada (✗ pela régua)",
+   "data": null,
+   "commit": null,
+   "fonte": "execucoes/lotes/10-html-2026-12-14/geracao3/avengers-infinity-war/anteriores/descartada_2a_regeneracao_bucket_positivas"
+  },
+  {
+   "texto": "As piadas e tiradas são vistas como parte do charme, embora pessoas achem que o tom galhofeiro por vezes enfraquece momentos de tensão.",
+   "texto_en": null,
+   "campo": "buckets[positivas].temas[Humor e alívio cômico].exemplo_parafraseado",
+   "motivo": "regeneração descartada (✗ pela régua)",
+   "data": null,
+   "commit": null,
+   "fonte": "execucoes/lotes/10-html-2026-12-14/geracao3/avengers-infinity-war/anteriores/descartada_2a_regeneracao_bucket_positivas"
+  },
+  {
+   "texto": "Sequências de perda e sacrifício, especialmente envolvendo os Guardiões e os Vingadores, são descritas como dolorosas e marcantes, elevando o peso dramático do filme.",
+   "texto_en": null,
+   "campo": "buckets[positivas].temas[Momentos emocionais e arcos dos personagens].exemplo_parafraseado",
+   "motivo": "regeneração descartada (✗ pela régua)",
+   "data": null,
+   "commit": null,
+   "fonte": "execucoes/lotes/10-html-2026-12-14/geracao3/avengers-infinity-war/anteriores/descartada_2a_regeneracao_bucket_positivas"
+  },
+  {
+   "texto": "O grande atrativo é ver heróis de diferentes franquias contracenando e formando alianças, com dinâmicas que rendem momentos genuinamente divertidos e eletrizantes.",
+   "texto_en": null,
+   "campo": "buckets[positivas].temas[Reunião e interação entre os personagens].exemplo_parafraseado",
+   "motivo": "regeneração descartada (✗ pela régua)",
+   "data": null,
+   "commit": null,
+   "fonte": "execucoes/lotes/10-html-2026-12-14/geracao3/avengers-infinity-war/anteriores/descartada_2a_regeneracao_bucket_positivas"
+  },
+  {
+   "texto": "A capacidade de entrelaçar uma década de tramas e personagens em uma narrativa coesa e envolvente é bastante enaltecida, com elogios à coordenação e ao ritmo.",
+   "texto_en": null,
+   "campo": "buckets[positivas].temas[Roteiro e execução do crossover].exemplo_parafraseado",
+   "motivo": "regeneração descartada (✗ pela régua)",
+   "data": null,
+   "commit": null,
+   "fonte": "execucoes/lotes/10-html-2026-12-14/geracao3/avengers-infinity-war/anteriores/descartada_2a_regeneracao_bucket_positivas"
+  },
+  {
+   "texto": "O antagonista é elogiado pela presença imponente, pela atuação que lhe confere profundidade e pela premissa perturbadora de um vilão que efetivamente alcança seu objetivo.",
+   "texto_en": null,
+   "campo": "buckets[positivas].temas[Thanos como vilão].exemplo_parafraseado",
+   "motivo": "regeneração descartada (✗ pela régua)",
+   "data": null,
+   "commit": null,
+   "fonte": "execucoes/lotes/10-html-2026-12-14/geracao3/avengers-infinity-war/anteriores/descartada_2a_regeneracao_bucket_positivas"
+  },
+  {
+   "texto": "se incomoda com efeitos visuais excessivos que lembram videogame e fundos verdes",
+   "texto_en": null,
+   "campo": "condicoes.talvez_evite[NEG-A]",
+   "motivo": "regeneração descartada (✗ pela régua)",
+   "data": null,
+   "commit": null,
+   "fonte": "execucoes/lotes/10-html-2026-12-14/geracao3/avengers-infinity-war/anteriores/descartada_2a_regeneracao_bucket_positivas"
+  },
+  {
+   "texto": "dispensa tramas com furos, decisões ilógicas e soluções convenientes que soam previsíveis",
+   "texto_en": null,
+   "campo": "condicoes.talvez_evite[NEG-B]",
+   "motivo": "regeneração descartada (✗ pela régua)",
+   "data": null,
+   "commit": null,
+   "fonte": "execucoes/lotes/10-html-2026-12-14/geracao3/avengers-infinity-war/anteriores/descartada_2a_regeneracao_bucket_positivas"
+  },
+  {
+   "texto": "evita humor forçado e sarcasmo que quebram a tensão em momentos dramáticos",
+   "texto_en": null,
+   "campo": "condicoes.talvez_evite[NEG-C]",
+   "motivo": "regeneração descartada (✗ pela régua)",
+   "data": null,
+   "commit": null,
+   "fonte": "execucoes/lotes/10-html-2026-12-14/geracao3/avengers-infinity-war/anteriores/descartada_2a_regeneracao_bucket_positivas"
+  },
+  {
+   "texto": "aprecia ver heróis de franquias distintas contracenando e formando alianças divertidas",
+   "texto_en": null,
+   "campo": "condicoes.vale_a_pena[POS-A]",
+   "motivo": "regeneração descartada (✗ pela régua)",
+   "data": null,
+   "commit": null,
+   "fonte": "execucoes/lotes/10-html-2026-12-14/geracao3/avengers-infinity-war/anteriores/descartada_2a_regeneracao_bucket_positivas"
+  },
+  {
+   "texto": "procura um antagonista imponente, com atuação que lhe dá profundidade e objetivo alcançado",
+   "texto_en": null,
+   "campo": "condicoes.vale_a_pena[POS-B]",
+   "motivo": "regeneração descartada (✗ pela régua)",
+   "data": null,
+   "commit": null,
+   "fonte": "execucoes/lotes/10-html-2026-12-14/geracao3/avengers-infinity-war/anteriores/descartada_2a_regeneracao_bucket_positivas"
+  },
+  {
+   "texto": "procura um desfecho que rompe com o desfecho previsível do gênero",
+   "texto_en": null,
+   "campo": "condicoes.vale_a_pena[POS-C]",
+   "motivo": "regeneração descartada (✗ pela régua)",
+   "data": null,
+   "commit": null,
+   "fonte": "execucoes/lotes/10-html-2026-12-14/geracao3/avengers-infinity-war/anteriores/descartada_2a_regeneracao_bucket_positivas"
+  },
+  {
+   "texto": "gosta de piadas e tiradas como charme, embora o tom galhofeiro enfraqueça a tensão",
+   "texto_en": null,
+   "campo": "condicoes.vale_a_pena[POS-D]",
+   "motivo": "regeneração descartada (✗ pela régua)",
+   "data": null,
+   "commit": null,
+   "fonte": "execucoes/lotes/10-html-2026-12-14/geracao3/avengers-infinity-war/anteriores/descartada_2a_regeneracao_bucket_positivas"
+  },
+  {
+   "texto": "Fidelidade e construção do universo Marvel",
+   "texto_en": null,
+   "campo": "buckets[positivas].tema",
+   "motivo": "substituído por regeneração de bucket (positivas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/10-11-12-2026-12-07/avengers-infinity-war/anteriores/bucket_positivas_162355"
+  },
+  {
+   "texto": "Impacto emocional e final devastador",
+   "texto_en": null,
+   "campo": "buckets[positivas].tema",
+   "motivo": "substituído por regeneração de bucket (positivas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/10-11-12-2026-12-07/avengers-infinity-war/anteriores/bucket_positivas_162355"
+  },
+  {
+   "texto": "Interação entre personagens e times",
+   "texto_en": null,
+   "campo": "buckets[positivas].tema",
+   "motivo": "substituído por regeneração de bucket (positivas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/10-11-12-2026-12-07/avengers-infinity-war/anteriores/bucket_positivas_162355"
+  },
+  {
+   "texto": "Ritmo e grandiosidade épica",
+   "texto_en": null,
+   "campo": "buckets[positivas].tema",
+   "motivo": "substituído por regeneração de bucket (positivas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/10-11-12-2026-12-07/avengers-infinity-war/anteriores/bucket_positivas_162355"
+  },
+  {
+   "texto": "Reviews elogiam a capacidade de amarrar tramas de dez anos do MCU, a coerência do roteiro e a sensação de culminância de uma jornada, considerando o filme um marco da franquia.",
+   "texto_en": null,
+   "campo": "buckets[positivas].temas[Fidelidade e construção do universo Marvel].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (positivas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/10-11-12-2026-12-07/avengers-infinity-war/anteriores/bucket_positivas_162355"
+  },
+  {
+   "texto": "As piadas e tiradas rápidas são citadas como pontos altos por espectadores, que riram com as interações, enquanto outros criticam o excesso de humor em momentos sérios.",
+   "texto_en": null,
+   "campo": "buckets[positivas].temas[Humor e alívio cômico].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (positivas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/10-11-12-2026-12-07/avengers-infinity-war/anteriores/bucket_positivas_162355"
+  },
+  {
+   "texto": "Comentários mencionam o peso emocional do terceiro ato, a sensação de perda e o choque causado pelo desfecho, descrito como doloroso e corajoso por fugir do final feliz tradicional.",
+   "texto_en": null,
+   "campo": "buckets[positivas].temas[Impacto emocional e final devastador].exemplo_parafraseado",
+   "motivo": "substituído por regenerar_item (exemplo)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/10-11-12-2026-12-07/avengers-infinity-war"
+  },
+  {
+   "texto": "Reviews positivas descrevem o desfecho como um golpe emocional potente, que ainda atinge o espectador mesmo em revisões, com uma carga de perda e choque que contrasta com o formato tradicional de final feliz dos filmes de super-herói.",
+   "texto_en": null,
+   "campo": "buckets[positivas].temas[Impacto emocional e final devastador].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (positivas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/10-11-12-2026-12-07/avengers-infinity-war/anteriores/bucket_positivas_162355"
+  },
+  {
+   "texto": "O destaque vai para os encontros e a química entre heróis de diferentes franquias, como Doutor Estranho e Tony Stark, Thor e Rocket, ou os Guardiões com os Vingadores, gerando momentos divertidos e eletrizantes.",
+   "texto_en": null,
+   "campo": "buckets[positivas].temas[Interação entre personagens e times].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (positivas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/10-11-12-2026-12-07/avengers-infinity-war/anteriores/bucket_positivas_162355"
+  },
+  {
+   "texto": "O filme é descrito como uma experiência grandiosa e cheia de ação, com sequências de luta impressionantes e uma sensação de espetáculo que mantém o interesse, apesar de críticas pontuais ao ritmo.",
+   "texto_en": null,
+   "campo": "buckets[positivas].temas[Ritmo e grandiosidade épica].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (positivas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/10-11-12-2026-12-07/avengers-infinity-war/anteriores/bucket_positivas_162355"
+  },
+  {
+   "texto": "Reviews elogiam a presença imponente de Thanos, a atuação de Josh Brolin e o fato de ele ser um antagonista com profundidade e motivações compreensíveis, mesmo que horríveis.",
+   "texto_en": null,
+   "campo": "buckets[positivas].temas[Thanos como vilão marcante].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (positivas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/10-11-12-2026-12-07/avengers-infinity-war/anteriores/bucket_positivas_162355"
+  },
+  {
+   "texto": "se incomoda com efeitos visuais artificiais, com aparência de videogame",
+   "texto_en": null,
+   "campo": "condicoes.talvez_evite[NEG-A]",
+   "motivo": "substituído por regeneração de bucket (positivas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/10-11-12-2026-12-07/avengers-infinity-war/anteriores/bucket_positivas_162355"
+  },
+  {
+   "texto": "evita roteiro preguiçoso, cheio de conveniências e diálogos ruins",
+   "texto_en": null,
+   "campo": "condicoes.talvez_evite[NEG-B]",
+   "motivo": "substituído por regeneração de bucket (positivas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/10-11-12-2026-12-07/avengers-infinity-war/anteriores/bucket_positivas_162355"
+  },
+  {
+   "texto": "dispensa filme vazio, sem emoção e entediante",
+   "texto_en": null,
+   "campo": "condicoes.talvez_evite[NEG-C]",
+   "motivo": "substituído por regeneração de bucket (positivas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/10-11-12-2026-12-07/avengers-infinity-war/anteriores/bucket_positivas_162355"
+  },
+  {
+   "texto": "se irrita com personagens fora de personagem e arcos desperdiçados",
+   "texto_en": null,
+   "campo": "condicoes.talvez_evite[NEG-D]",
+   "motivo": "substituído por regeneração de bucket (positivas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/10-11-12-2026-12-07/avengers-infinity-war/anteriores/bucket_positivas_162355"
+  },
+  {
+   "texto": "gosta do vilão, embora aceite motivações inconsistentes e pouca profundidade",
+   "texto_en": null,
+   "campo": "condicoes.talvez_evite[NEG-F]",
+   "motivo": "substituído por regenerar_item (condição)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/10-11-12-2026-12-07/avengers-infinity-war"
+  },
+  {
+   "texto": "gosta do vilão, mas se incomoda com motivações inconsistentes e rasa profundidade",
+   "texto_en": null,
+   "campo": "condicoes.talvez_evite[NEG-F]",
+   "motivo": "substituído por regeneração de bucket (positivas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/10-11-12-2026-12-07/avengers-infinity-war/anteriores/bucket_positivas_162355"
+  },
+  {
+   "texto": "aprecia um antagonista imponente, com motivações compreensíveis ainda que horríveis",
+   "texto_en": null,
+   "campo": "condicoes.vale_a_pena[POS-A]",
+   "motivo": "substituído por regeneração de bucket (positivas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/10-11-12-2026-12-07/avengers-infinity-war/anteriores/bucket_positivas_162355"
+  },
+  {
+   "texto": "busca química e encontros divertidos entre heróis de franquias diferentes",
+   "texto_en": null,
+   "campo": "condicoes.vale_a_pena[POS-B]",
+   "motivo": "substituído por regeneração de bucket (positivas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/10-11-12-2026-12-07/avengers-infinity-war/anteriores/bucket_positivas_162355"
+  },
+  {
+   "texto": "busca um terceiro ato pesado e um desfecho doloroso, sem final feliz",
+   "texto_en": null,
+   "campo": "condicoes.vale_a_pena[POS-C]",
+   "motivo": "substituído por regeneração de bucket (positivas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/10-11-12-2026-12-07/avengers-infinity-war/anteriores/bucket_positivas_162355"
+  },
+  {
+   "texto": "tolera um terceiro ato pesado e um desfecho doloroso, sem final feliz",
+   "texto_en": null,
+   "campo": "condicoes.vale_a_pena[POS-C]",
+   "motivo": "substituído por regenerar_item (condição)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/10-11-12-2026-12-07/avengers-infinity-war"
+  },
+  {
+   "texto": "valoriza uma trama que amarra anos de jornada e culmina uma franquia",
+   "texto_en": null,
+   "campo": "condicoes.vale_a_pena[POS-F]",
+   "motivo": "substituído por regeneração de bucket (positivas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/10-11-12-2026-12-07/avengers-infinity-war/anteriores/bucket_positivas_162355"
+  },
+  {
+   "texto": "Este grupo sente que as relações não são bem construídas, resultando em momentos emocionantes que não convencem, e que personagens como Wanda e Visão carecem de base para o arco trágico.",
+   "texto_en": null,
+   "campo": "buckets[medianas].temas[Falta de peso emocional e química entre personagens].exemplo_parafraseado",
+   "motivo": "substituído por regenerar_item (exemplo)",
+   "data": "2026-12-14",
+   "commit": null,
+   "fonte": "execucoes/lotes/10-html-2026-12-14/geracao3/avengers-infinity-war"
+  },
+  {
+   "texto": "As reviews positivas descrevem o desfecho como devastador e chocante, elogiando a coragem de fugir da fórmula tradicional de final feliz e provocar uma forte reação emocional.",
+   "texto_en": null,
+   "campo": "buckets[positivas].temas[Final impactante e emocional].exemplo_parafraseado",
+   "motivo": "substituído por regenerar_item (exemplo)",
+   "data": "2026-12-14",
+   "commit": null,
+   "fonte": "execucoes/lotes/10-html-2026-12-14/geracao3/avengers-infinity-war"
+  },
+  {
+   "texto": "Reviews elogiam o desfecho por sua força dramática, descrevendo-o como um golpe emocional que surpreende mesmo em revisões e que foge da fórmula usual de final feliz dos filmes de super-herói.",
+   "texto_en": null,
+   "campo": "buckets[positivas].temas[Final impactante e emocional].exemplo_parafraseado",
+   "motivo": "substituído por regenerar_item (exemplo)",
+   "data": "2026-12-14",
+   "commit": null,
+   "fonte": "execucoes/lotes/10-html-2026-12-14/geracao3/avengers-infinity-war"
+  }
+ ]
+}

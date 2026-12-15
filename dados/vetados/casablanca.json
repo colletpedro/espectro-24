@@ -1,0 +1,15 @@
+{
+ "slug": "casablanca",
+ "_leia": "Textos vetados deste filme (trava da master, 2026-12-14; src/espectro24/vetados.py). Só cresce. Gerado por scripts/popular_vetados.py e acrescido a cada regeneração ou ✗.",
+ "vetados": [
+  {
+   "texto": "A produção realizada durante a Segunda Guerra Mundial é valorizada por retratar a resistência e o sacrifício, dando profundidade ao significado do filmepara o público da época e atual.",
+   "texto_en": "The production made during World War II is valued for portraying resistance and sacrifice, giving depth to the film's meaning for audiences of the time and today.",
+   "campo": "buckets[positivas].temas[Contexto histórico e mensagem].exemplo_parafraseado",
+   "motivo": "substituído por regenerar_item (exemplo)",
+   "data": "2026-11-26",
+   "commit": null,
+   "fonte": "execucoes/regeneracao-r2-2026-11-26/casablanca"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "pirates-of-the-caribbean-the-curse-of-the-black-pearl",
+ "_leia": "Textos vetados deste filme (trava da master, 2026-12-14; src/espectro24/vetados.py). Só cresce. Gerado por scripts/popular_vetados.py e acrescido a cada regeneração ou ✗.",
+ "vetados": [
+  {
+   "texto": "tolera uma leve queda de ritmo em troca de um ritmo dinâmico e empolgante",
+   "texto_en": null,
+   "campo": "condicoes.vale_a_pena[POS-F]",
+   "motivo": "substituído por regenerar_item (condição)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/10-html-2026-12-14/geracao3/pirates-of-the-caribbean-the-curse-of-the-black-pearl"
+  }
+ ]
+}

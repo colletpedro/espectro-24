@@ -1,0 +1,15 @@
+{
+ "slug": "shrek",
+ "_leia": "Textos vetados deste filme (trava da master, 2026-12-14; src/espectro24/vetados.py). Só cresce. Gerado por scripts/popular_vetados.py e acrescido a cada regeneração ou ✗.",
+ "vetados": [
+  {
+   "texto": "O filme é acusado de reforçar estereótipos de gênero, propagar a ideia de que a mulher precisa abrir mão de sua identidade pelo casamento e apresentar uma amizade tóxica como modelo.",
+   "texto_en": null,
+   "campo": "buckets[negativas].temas[mensagens problemáticas].exemplo_parafraseado",
+   "motivo": "substituído por regenerar_item (exemplo)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/shrek"
+  }
+ ]
+}

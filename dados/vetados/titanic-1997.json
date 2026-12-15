@@ -1,0 +1,24 @@
+{
+ "slug": "titanic-1997",
+ "_leia": "Textos vetados deste filme (trava da master, 2026-12-14; src/espectro24/vetados.py). Só cresce. Gerado por scripts/popular_vetados.py e acrescido a cada regeneração ou ✗.",
+ "vetados": [
+  {
+   "texto": "Reviews destacam a força da história de amor entre Jack e Rose, mencionando que a química entre os atores torna a relação convincente e emocionante, além de elogiarem o sacrifício mútuo do casal.",
+   "texto_en": null,
+   "campo": "buckets[positivas].temas[impacto emocional e romance].exemplo_parafraseado",
+   "motivo": "substituído por regenerar_item (exemplo)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/titanic-1997"
+  },
+  {
+   "texto": "se envolve com uma história de amor convincente e um sacrifício mútuo comovente",
+   "texto_en": null,
+   "campo": "condicoes.vale_a_pena[POS-A]",
+   "motivo": "substituído por regenerar_item (condição)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/titanic-1997"
+  }
+ ]
+}

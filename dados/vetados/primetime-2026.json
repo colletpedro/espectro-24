@@ -1,0 +1,15 @@
+{
+ "slug": "primetime-2026",
+ "_leia": "Textos vetados deste filme (trava da master, 2026-12-14; src/espectro24/vetados.py). Só cresce. Gerado por scripts/popular_vetados.py e acrescido a cada regeneração ou ✗.",
+ "vetados": [
+  {
+   "texto": "tolera atuações elogiadas mas direção que não extrai o melhor do elenco",
+   "texto_en": null,
+   "campo": "condicoes.talvez_evite[NEG-E]",
+   "motivo": "substituído por regenerar_item (condição)",
+   "data": "2026-11-26",
+   "commit": null,
+   "fonte": "execucoes/regeneracao-r2-2026-11-26/primetime-2026"
+  }
+ ]
+}

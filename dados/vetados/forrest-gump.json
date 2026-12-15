@@ -1,0 +1,339 @@
+{
+ "slug": "forrest-gump",
+ "_leia": "Textos vetados deste filme (trava da master, 2026-12-14; src/espectro24/vetados.py). Só cresce. Gerado por scripts/popular_vetados.py e acrescido a cada regeneração ou ✗.",
+ "vetados": [
+  {
+   "texto": "Atuação e caracterização do protagonista",
+   "texto_en": null,
+   "campo": "buckets[negativas].tema",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/forrest-gump/anteriores/bucket_negativas_024659"
+  },
+  {
+   "texto": "Crítica à abordagem superficial e despolitizada da história dos EUA",
+   "texto_en": null,
+   "campo": "buckets[negativas].tema",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/forrest-gump/anteriores/bucket_negativas_024801"
+  },
+  {
+   "texto": "Crítica à romantização simplista de eventos históricos",
+   "texto_en": null,
+   "campo": "buckets[negativas].tema",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/forrest-gump/anteriores/bucket_negativas_024659"
+  },
+  {
+   "texto": "Duração excessiva e ritmo arrastado",
+   "texto_en": null,
+   "campo": "buckets[negativas].tema",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/forrest-gump/anteriores/bucket_negativas_024659"
+  },
+  {
+   "texto": "Mensagem de conformidade e obediência acrítica",
+   "texto_en": null,
+   "campo": "buckets[negativas].tema",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/forrest-gump/anteriores/bucket_negativas_024659"
+  },
+  {
+   "texto": "Mensagem política de que conformismo é recompensado e rebeldia é castigada",
+   "texto_en": null,
+   "campo": "buckets[negativas].tema",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/forrest-gump/anteriores/bucket_negativas_024801"
+  },
+  {
+   "texto": "Personagem principal vazio e passivo, com representação problemática",
+   "texto_en": null,
+   "campo": "buckets[negativas].tema",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/forrest-gump/anteriores/bucket_negativas_024801"
+  },
+  {
+   "texto": "Propaganda conservadora e exaltação do american dream",
+   "texto_en": null,
+   "campo": "buckets[negativas].tema",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/forrest-gump/anteriores/bucket_negativas_024659"
+  },
+  {
+   "texto": "Propaganda conservadora e exaltação do american way of life",
+   "texto_en": null,
+   "campo": "buckets[negativas].tema",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/forrest-gump/anteriores/bucket_negativas_024801"
+  },
+  {
+   "texto": "Ritmo arrastado e duração excessiva",
+   "texto_en": null,
+   "campo": "buckets[negativas].tema",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/forrest-gump/anteriores/bucket_negativas_024801"
+  },
+  {
+   "texto": "Tratamento misógino da personagem Jenny",
+   "texto_en": null,
+   "campo": "buckets[negativas].tema",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/forrest-gump/anteriores/bucket_negativas_024659"
+  },
+  {
+   "texto": "Há menções à atuação de Tom Hanks e à construção do personagem, com críticas à forma como a ingenuidade é retratada, seja como desrespeitosa ou como simplista.",
+   "texto_en": null,
+   "campo": "buckets[negativas].temas[Atuação e caracterização do protagonista].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/forrest-gump/anteriores/bucket_negativas_024659"
+  },
+  {
+   "texto": "O longa é criticado por transformar eventos históricos complexos em cenário nostálgico, sem aprofundar causas ou responsabilidades, e por retratar movimentos sociais de forma caricata.",
+   "texto_en": null,
+   "campo": "buckets[negativas].temas[Crítica à abordagem superficial e despolitizada da história dos EUA].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/forrest-gump/anteriores/bucket_negativas_024801"
+  },
+  {
+   "texto": "As reviews apontam que o longa retrata momentos históricos de forma superficial e acrítica, transformando tragédias e lutas sociais em meros cenários para o protagonista, sem reflexão ou consequência.",
+   "texto_en": null,
+   "campo": "buckets[negativas].temas[Crítica à romantização simplista de eventos históricos].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/forrest-gump/anteriores/bucket_negativas_024659"
+  },
+  {
+   "texto": "Críticas reclamam que o filme é longo demais, com uma parte central que se arrasta sem desenvolvimento de personagem ou trama, tornando a experiência cansativa.",
+   "texto_en": null,
+   "campo": "buckets[negativas].temas[Duração excessiva e ritmo arrastado].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/forrest-gump/anteriores/bucket_negativas_024659"
+  },
+  {
+   "texto": "O filme é interpretado como uma defesa da passividade e da submissão às autoridades, sugerindo que não questionar o sistema leva ao sucesso, enquanto a rebeldia é castigada.",
+   "texto_en": null,
+   "campo": "buckets[negativas].temas[Mensagem de conformidade e obediência acrítica].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/forrest-gump/anteriores/bucket_negativas_024659"
+  },
+  {
+   "texto": "O filme é acusado de transmitir a ideia de que quem não questiona o sistema é premiado, enquanto quem protesta ou busca liberdade termina sofrendo consequências trágicas.",
+   "texto_en": null,
+   "campo": "buckets[negativas].temas[Mensagem política de que conformismo é recompensado e rebeldia é castigada].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/forrest-gump/anteriores/bucket_negativas_024801"
+  },
+  {
+   "texto": "Forrest é descrito como um protagonista sem agência, cuja inocência é usada para justificar uma visão acrítica do mundo, e sua caracterização é considerada ofensiva ou limitante.",
+   "texto_en": null,
+   "campo": "buckets[negativas].temas[Personagem principal vazio e passivo, com representação problemática].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/forrest-gump/anteriores/bucket_negativas_024801"
+  },
+  {
+   "texto": "As reviews descrevem o filme como uma peça de propaganda que romantiza o sonho americano, retratando os EUA como terra de oportunidades e recompensando a obediência ao sistema em detrimento de qualquer questionamento.",
+   "texto_en": null,
+   "campo": "buckets[negativas].temas[Propaganda conservadora e exaltação do american dream].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/forrest-gump/anteriores/bucket_negativas_024659"
+  },
+  {
+   "texto": "Reviews classificam o filme como uma peça de propaganda reaganista que romantiza o sonho americano e apresenta a obediência ao sistema como virtude, enquanto a rebeldia é punida.",
+   "texto_en": null,
+   "campo": "buckets[negativas].temas[Propaganda conservadora e exaltação do american way of life].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/forrest-gump/anteriores/bucket_negativas_024801"
+  },
+  {
+   "texto": "Reviews mencionam que o filme é longo demais e que o trecho do meio se estende sem desenvolvimento significativo, tornando a experiência cansativa.",
+   "texto_en": null,
+   "campo": "buckets[negativas].temas[Ritmo arrastado e duração excessiva].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/forrest-gump/anteriores/bucket_negativas_024801"
+  },
+  {
+   "texto": "A personagem feminina é vista como punida por sua independência e sexualidade, sendo retratada de forma estereotipada e moralista, em contraste com a passividade do protagonista.",
+   "texto_en": null,
+   "campo": "buckets[negativas].temas[Tratamento misógino da personagem Jenny].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/forrest-gump/anteriores/bucket_negativas_024801"
+  },
+  {
+   "texto": "Críticas acusam o roteiro de punir a personagem feminina por sua independência e liberdade sexual, associando suas escolhas a sofrimento e morte, enquanto o protagonista conformista é recompensado.",
+   "texto_en": null,
+   "campo": "buckets[negativas].temas[Tratamento misógino da personagem Jenny].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/forrest-gump/anteriores/bucket_negativas_024659"
+  },
+  {
+   "texto": "rejeita obras que romantizam o sonho americano e recompensam a obediência ao sistema",
+   "texto_en": null,
+   "campo": "condicoes.talvez_evite[NEG-A]",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/forrest-gump/anteriores/bucket_negativas_024659"
+  },
+  {
+   "texto": "rejeita obras que romantizam o sonho americano e tratam a obediência como virtude",
+   "texto_en": null,
+   "campo": "condicoes.talvez_evite[NEG-A]",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/forrest-gump/anteriores/bucket_negativas_024801"
+  },
+  {
+   "texto": "se incomoda com a ideia de que conformismo é premiado e rebeldia sofre punição",
+   "texto_en": null,
+   "campo": "condicoes.talvez_evite[NEG-B]",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/forrest-gump/anteriores/bucket_negativas_024801"
+  },
+  {
+   "texto": "se incomoda com roteiros que punem a independência e a liberdade sexual feminina",
+   "texto_en": null,
+   "campo": "condicoes.talvez_evite[NEG-B]",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/forrest-gump/anteriores/bucket_negativas_024659"
+  },
+  {
+   "texto": "evita narrativas que defendem a passividade e castigam a rebeldia",
+   "texto_en": null,
+   "campo": "condicoes.talvez_evite[NEG-C]",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/forrest-gump/anteriores/bucket_negativas_024659"
+  },
+  {
+   "texto": "evita personagens femininas punidas por sua independência e sexualidade, retratadas de forma moralista",
+   "texto_en": null,
+   "campo": "condicoes.talvez_evite[NEG-C]",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/forrest-gump/anteriores/bucket_negativas_024801"
+  },
+  {
+   "texto": "se impacienta com longa duração e um trecho central arrastado e sem desenvolvimento",
+   "texto_en": null,
+   "campo": "condicoes.talvez_evite[NEG-E]",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/forrest-gump/anteriores/bucket_negativas_024659"
+  },
+  {
+   "texto": "desconfia de uma ingenuidade retratada de forma desrespeitosa ou simplista",
+   "texto_en": null,
+   "campo": "condicoes.talvez_evite[NEG-F]",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/forrest-gump/anteriores/bucket_negativas_024659"
+  },
+  {
+   "texto": "procura emoções intensas que alternem humor e tristeza e rendam reflexão sobre a vida",
+   "texto_en": null,
+   "campo": "condicoes.vale_a_pena[POS-A]",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/forrest-gump/anteriores/bucket_negativas_024659"
+  },
+  {
+   "texto": "valoriza uma atuação de Tom Hanks decisiva para o impacto emocional do filme",
+   "texto_en": null,
+   "campo": "condicoes.vale_a_pena[POS-B]",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/forrest-gump/anteriores/bucket_negativas_024659"
+  },
+  {
+   "texto": "valoriza uma atuação de Tom Hanks que sustenta o impacto emocional do protagonista",
+   "texto_en": null,
+   "campo": "condicoes.vale_a_pena[POS-B]",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/forrest-gump/anteriores/bucket_negativas_024801"
+  },
+  {
+   "texto": "se interessa por uma personagem dividida entre escolhas criticáveis e traumas que a explicam",
+   "texto_en": null,
+   "campo": "condicoes.vale_a_pena[POS-C]",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/forrest-gump/anteriores/bucket_negativas_024801"
+  },
+  {
+   "texto": "se interessa por uma personagem feminina de escolhas controversas e traumas",
+   "texto_en": null,
+   "campo": "condicoes.vale_a_pena[POS-C]",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/forrest-gump/anteriores/bucket_negativas_024659"
+  },
+  {
+   "texto": "aprecia um protagonista simples e bondoso, embora marcado por dificuldades",
+   "texto_en": null,
+   "campo": "condicoes.vale_a_pena[POS-D]",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/forrest-gump/anteriores/bucket_negativas_024659"
+  }
+ ]
+}

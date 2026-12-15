@@ -1,0 +1,15 @@
+{
+ "slug": "vertigo",
+ "_leia": "Textos vetados deste filme (trava da master, 2026-12-14; src/espectro24/vetados.py). Só cresce. Gerado por scripts/popular_vetados.py e acrescido a cada regeneração ou ✗.",
+ "vetados": [
+  {
+   "texto": "se incomoda com a representação da obsessão masculina que manipula e molda a mulher",
+   "texto_en": "are bothered by the portrayal of a male obsession that manipulates and molds the woman",
+   "campo": "condição `talvez_evite` NEG-D",
+   "motivo": "régua de spoiler, NÃO PODE do dono (docs/LEITURA_TRAMA.md #10): idem 9; formular como preferência do espectador mantém a mesma informação",
+   "data": "2026-12-01",
+   "commit": null,
+   "fonte": "docs/LEITURA_TRAMA.md"
+  }
+ ]
+}

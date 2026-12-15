@@ -1,0 +1,15 @@
+{
+ "slug": "the-incredibles",
+ "_leia": "Textos vetados deste filme (trava da master, 2026-12-14; src/espectro24/vetados.py). Só cresce. Gerado por scripts/popular_vetados.py e acrescido a cada regeneração ou ✗.",
+ "vetados": [
+  {
+   "texto": "Reviews acusam o filme de defender meritocracia e hierarquia natural, com vilão que quer igualar poderes e herói que não reflete sobre seus privilégios, soando como propaganda política.",
+   "texto_en": null,
+   "campo": "buckets[negativas].temas[mensagem política conservadora e meritocrática].exemplo_parafraseado",
+   "motivo": "substituído por regenerar_item (exemplo)",
+   "data": "2026-12-06",
+   "commit": null,
+   "fonte": "execucoes/lotes/8-9-2026-12-06/the-incredibles"
+  }
+ ]
+}

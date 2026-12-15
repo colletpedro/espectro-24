@@ -1,0 +1,168 @@
+{
+ "slug": "the-social-network",
+ "_leia": "Textos vetados deste filme (trava da master, 2026-12-14; src/espectro24/vetados.py). Só cresce. Gerado por scripts/popular_vetados.py e acrescido a cada regeneração ou ✗.",
+ "vetados": [
+  {
+   "texto": "Desinteresse pela história de Zuckerberg/Facebook",
+   "texto_en": null,
+   "campo": "buckets[negativas].tema",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-06",
+   "commit": null,
+   "fonte": "execucoes/lotes/8-9-2026-12-06/the-social-network/anteriores/bucket_negativas_183838"
+  },
+  {
+   "texto": "Elenco desperdiçado / atuações fracas",
+   "texto_en": null,
+   "campo": "buckets[negativas].tema",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-06",
+   "commit": null,
+   "fonte": "execucoes/lotes/8-9-2026-12-06/the-social-network/anteriores/bucket_negativas_183838"
+  },
+  {
+   "texto": "Estrutura de flashbacks/processos cansativa",
+   "texto_en": null,
+   "campo": "buckets[negativas].tema",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-06",
+   "commit": null,
+   "fonte": "execucoes/lotes/8-9-2026-12-06/the-social-network/anteriores/bucket_negativas_183838"
+  },
+  {
+   "texto": "Personagens desagradáveis e misoginia",
+   "texto_en": null,
+   "campo": "buckets[negativas].tema",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-06",
+   "commit": null,
+   "fonte": "execucoes/lotes/8-9-2026-12-06/the-social-network/anteriores/bucket_negativas_183838"
+  },
+  {
+   "texto": "Ritmo arrastrado e tédio",
+   "texto_en": null,
+   "campo": "buckets[negativas].tema",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-06",
+   "commit": null,
+   "fonte": "execucoes/lotes/8-9-2026-12-06/the-social-network/anteriores/bucket_negativas_183838"
+  },
+  {
+   "texto": "Roteiro artificial e montagem ruim",
+   "texto_en": null,
+   "campo": "buckets[negativas].tema",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-06",
+   "commit": null,
+   "fonte": "execucoes/lotes/8-9-2026-12-06/the-social-network/anteriores/bucket_negativas_183838"
+  },
+  {
+   "texto": "Uma review afirma não ter interesse na trajetória do criador do Facebook e considera a premissa pouco atrativa, preferindo outros temas.",
+   "texto_en": null,
+   "campo": "buckets[negativas].temas[Desinteresse pela história de Zuckerberg/Facebook].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-06",
+   "commit": null,
+   "fonte": "execucoes/lotes/8-9-2026-12-06/the-social-network/anteriores/bucket_negativas_183838"
+  },
+  {
+   "texto": "Uma review menciona que atores talentosos foram mal utilizados e que certas atuações soam canastronas ou fora de tom.",
+   "texto_en": null,
+   "campo": "buckets[negativas].temas[Elenco desperdiçado / atuações fracas].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-06",
+   "commit": null,
+   "fonte": "execucoes/lotes/8-9-2026-12-06/the-social-network/anteriores/bucket_negativas_183838"
+  },
+  {
+   "texto": "Uma review comenta que a alternância constante entre cenas de depoimento e a narrativa principal não funciona e torna o filme cansativo.",
+   "texto_en": null,
+   "campo": "buckets[negativas].temas[Estrutura de flashbacks/processos cansativa].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-06",
+   "commit": null,
+   "fonte": "execucoes/lotes/8-9-2026-12-06/the-social-network/anteriores/bucket_negativas_183838"
+  },
+  {
+   "texto": "Uma review destaca que os protagonistas são odiáveis e que o filme trata as mulheres como objetos, sem profundidade ou propósito além de servir ao arco masculino.",
+   "texto_en": null,
+   "campo": "buckets[negativas].temas[Personagens desagradáveis e misoginia].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-06",
+   "commit": null,
+   "fonte": "execucoes/lotes/8-9-2026-12-06/the-social-network/anteriores/bucket_negativas_183838"
+  },
+  {
+   "texto": "A review comenta que o filme é lento e entediante, com longos trechos sem nada que desperte interesse, e que a experiência se torna arrastada.",
+   "texto_en": null,
+   "campo": "buckets[negativas].temas[Ritmo arrastrado e tédio].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-06",
+   "commit": null,
+   "fonte": "execucoes/lotes/8-9-2026-12-06/the-social-network/anteriores/bucket_negativas_183838"
+  },
+  {
+   "texto": "Uma review critica os diálogos que soam falsos e a montagem acelerada como recursos que não tornam o roteiro interessante.",
+   "texto_en": null,
+   "campo": "buckets[negativas].temas[Roteiro artificial e montagem ruim].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-06",
+   "commit": null,
+   "fonte": "execucoes/lotes/8-9-2026-12-06/the-social-network/anteriores/bucket_negativas_183838"
+  },
+  {
+   "texto": "se incomoda com protagonistas odiáveis e mulheres tratadas como objetos",
+   "texto_en": null,
+   "campo": "condicoes.talvez_evite[NEG-B]",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-06",
+   "commit": null,
+   "fonte": "execucoes/lotes/8-9-2026-12-06/the-social-network/anteriores/bucket_negativas_183838"
+  },
+  {
+   "texto": "evita atuações canastronas e atores talentosos mal utilizados",
+   "texto_en": null,
+   "campo": "condicoes.talvez_evite[NEG-E]",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-06",
+   "commit": null,
+   "fonte": "execucoes/lotes/8-9-2026-12-06/the-social-network/anteriores/bucket_negativas_183838"
+  },
+  {
+   "texto": "aprecia um elenco de qualidade, com uma figura desagradável e outra carismática",
+   "texto_en": null,
+   "campo": "condicoes.vale_a_pena[POS-A]",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-06",
+   "commit": null,
+   "fonte": "execucoes/lotes/8-9-2026-12-06/the-social-network/anteriores/bucket_negativas_183838"
+  },
+  {
+   "texto": "aprecia uma direção precisa e tensa que torna burocrático em elegante",
+   "texto_en": null,
+   "campo": "condicoes.vale_a_pena[POS-B]",
+   "motivo": "substituído por regenerar_item (condição)",
+   "data": "2026-12-06",
+   "commit": null,
+   "fonte": "execucoes/lotes/8-9-2026-12-06/the-social-network"
+  },
+  {
+   "texto": "busca uma direção precisa que torna tensa até uma história burocrática",
+   "texto_en": null,
+   "campo": "condicoes.vale_a_pena[POS-B]",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-06",
+   "commit": null,
+   "fonte": "execucoes/lotes/8-9-2026-12-06/the-social-network/anteriores/bucket_negativas_183838"
+  },
+  {
+   "texto": "valoriza diálogos inteligentes e ágeis que sustentam cenas de tribunal e discussões",
+   "texto_en": null,
+   "campo": "condicoes.vale_a_pena[POS-C]",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-06",
+   "commit": null,
+   "fonte": "execucoes/lotes/8-9-2026-12-06/the-social-network/anteriores/bucket_negativas_183838"
+  }
+ ]
+}

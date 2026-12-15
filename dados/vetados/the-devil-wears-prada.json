@@ -1,0 +1,177 @@
+{
+ "slug": "the-devil-wears-prada",
+ "_leia": "Textos vetados deste filme (trava da master, 2026-12-14; src/espectro24/vetados.py). Só cresce. Gerado por scripts/popular_vetados.py e acrescido a cada regeneração ou ✗.",
+ "vetados": [
+  {
+   "texto": "Duração arrastada e tédio",
+   "texto_en": null,
+   "campo": "buckets[negativas].tema",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/13-2026-12-07/the-devil-wears-prada/anteriores/bucket_negativas_064325"
+  },
+  {
+   "texto": "Moralidade e escolhas da protagonista",
+   "texto_en": null,
+   "campo": "buckets[negativas].tema",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/13-2026-12-07/the-devil-wears-prada/anteriores/bucket_negativas_064325"
+  },
+  {
+   "texto": "Retrato da indústria da moda",
+   "texto_en": null,
+   "campo": "buckets[negativas].tema",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/13-2026-12-07/the-devil-wears-prada/anteriores/bucket_negativas_064325"
+  },
+  {
+   "texto": "Roteiro raso e previsível",
+   "texto_en": null,
+   "campo": "buckets[negativas].tema",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/13-2026-12-07/the-devil-wears-prada/anteriores/bucket_negativas_064325"
+  },
+  {
+   "texto": "Trama romântica insatisfatória",
+   "texto_en": null,
+   "campo": "buckets[negativas].tema",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/13-2026-12-07/the-devil-wears-prada/anteriores/bucket_negativas_064325"
+  },
+  {
+   "texto": "Este grupo menciona que o filme é entediante e longo, com momentos que parecem se arrastar sem interesse.",
+   "texto_en": null,
+   "campo": "buckets[negativas].temas[Duração arrastada e tédio].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/13-2026-12-07/the-devil-wears-prada/anteriores/bucket_negativas_064325"
+  },
+  {
+   "texto": "As reviews questionam a falta de consequências para as atitudes da protagonista, que trai o namorado e prejudica colegas sem sofrer penalidades.",
+   "texto_en": null,
+   "campo": "buckets[negativas].temas[Moralidade e escolhas da protagonista].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/13-2026-12-07/the-devil-wears-prada/anteriores/bucket_negativas_064325"
+  },
+  {
+   "texto": "As reviews negativas descrevem personagens mesquinhos, cruéis e unidimensionais, incluindo a chefe e o grupo de amigos, que tornam a experiência irritante.",
+   "texto_en": null,
+   "campo": "buckets[negativas].temas[Personagens desagradáveis e sem carisma].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/13-2026-12-07/the-devil-wears-prada/anteriores/bucket_negativas_064325"
+  },
+  {
+   "texto": "Reviews consideram que a sátira à moda é superficial e acaba glamourizando um ambiente de trabalho abusivo.",
+   "texto_en": null,
+   "campo": "buckets[negativas].temas[Retrato da indústria da moda].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/13-2026-12-07/the-devil-wears-prada/anteriores/bucket_negativas_064325"
+  },
+  {
+   "texto": "Este grupo critica a narrativa por ser simplória, sem profundidade, com desenvolvimento decepcionante e resolução anticlimática.",
+   "texto_en": null,
+   "campo": "buckets[negativas].temas[Roteiro raso e previsível].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/13-2026-12-07/the-devil-wears-prada/anteriores/bucket_negativas_064325"
+  },
+  {
+   "texto": "O romance é visto como mal desenvolvido, com um desfecho que parece recompensar o namorado sem justificativa e contrariar o crescimento da personagem.",
+   "texto_en": null,
+   "campo": "buckets[negativas].temas[Trama romântica insatisfatória].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/13-2026-12-07/the-devil-wears-prada/anteriores/bucket_negativas_064325"
+  },
+  {
+   "texto": "se irrita com figuras de conduta mesquinha e cruel, sem nuances",
+   "texto_en": null,
+   "campo": "condicoes.talvez_evite[NEG-A]",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/13-2026-12-07/the-devil-wears-prada/anteriores/bucket_negativas_064325"
+  },
+  {
+   "texto": "evita narrativa simplória, sem profundidade, com resolução anticlimática",
+   "texto_en": null,
+   "campo": "condicoes.talvez_evite[NEG-B]",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/13-2026-12-07/the-devil-wears-prada/anteriores/bucket_negativas_064325"
+  },
+  {
+   "texto": "se irrita com uma protagonista poupada de consequências por traições e prejuízos",
+   "texto_en": null,
+   "campo": "condicoes.talvez_evite[NEG-C]",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/13-2026-12-07/the-devil-wears-prada/anteriores/bucket_negativas_064325"
+  },
+  {
+   "texto": "espera uma crítica à moda que não celebre um local de trabalho abusivo",
+   "texto_en": null,
+   "campo": "condicoes.talvez_evite[NEG-E]",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/13-2026-12-07/the-devil-wears-prada/anteriores/bucket_negativas_064325"
+  },
+  {
+   "texto": "aprecia figuras de autoridade fascinantes, temidas e ainda assim compreensíveis",
+   "texto_en": null,
+   "campo": "condicoes.vale_a_pena[POS-A]",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/13-2026-12-07/the-devil-wears-prada/anteriores/bucket_negativas_064325"
+  },
+  {
+   "texto": "valoriza um elenco carismático com presenças fortes e memoráveis",
+   "texto_en": null,
+   "campo": "condicoes.vale_a_pena[POS-B]",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/13-2026-12-07/the-devil-wears-prada/anteriores/bucket_negativas_064325"
+  },
+  {
+   "texto": "busca figurinos impecáveis e uma moda que comunique hierarquia e transformação",
+   "texto_en": null,
+   "campo": "condicoes.vale_a_pena[POS-C]",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/13-2026-12-07/the-devil-wears-prada/anteriores/bucket_negativas_064325"
+  },
+  {
+   "texto": "tolera amigos e namorado irritantes ou injustos entre escolhas afetivas lamentáveis",
+   "texto_en": null,
+   "campo": "condicoes.vale_a_pena[POS-E]",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/13-2026-12-07/the-devil-wears-prada/anteriores/bucket_negativas_064325"
+  }
+ ]
+}

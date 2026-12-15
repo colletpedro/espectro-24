@@ -1,0 +1,123 @@
+{
+ "slug": "la-la-land",
+ "_leia": "Textos vetados deste filme (trava da master, 2026-12-14; src/espectro24/vetados.py). Só cresce. Gerado por scripts/popular_vetados.py e acrescido a cada regeneração ou ✗.",
+ "vetados": [
+  {
+   "texto": "Desfecho e separação do casal",
+   "texto_en": null,
+   "campo": "buckets[medianas].tema",
+   "motivo": "substituído por regeneração de bucket (medianas)",
+   "data": "2026-12-06",
+   "commit": null,
+   "fonte": "execucoes/lotes/8-9-2026-12-06/la-la-land/anteriores/bucket_medianas_183831"
+  },
+  {
+   "texto": "Fotografia, cores e trilha sonora",
+   "texto_en": null,
+   "campo": "buckets[medianas].tema",
+   "motivo": "substituído por regeneração de bucket (medianas)",
+   "data": "2026-12-06",
+   "commit": null,
+   "fonte": "execucoes/lotes/8-9-2026-12-06/la-la-land/anteriores/bucket_medianas_183831"
+  },
+  {
+   "texto": "Números musicais e estilo musical",
+   "texto_en": null,
+   "campo": "buckets[medianas].tema",
+   "motivo": "substituído por regeneração de bucket (medianas)",
+   "data": "2026-12-06",
+   "commit": null,
+   "fonte": "execucoes/lotes/8-9-2026-12-06/la-la-land/anteriores/bucket_medianas_183831"
+  },
+  {
+   "texto": "Química e desenvolvimento do casal",
+   "texto_en": null,
+   "campo": "buckets[medianas].tema",
+   "motivo": "substituído por regeneração de bucket (medianas)",
+   "data": "2026-12-06",
+   "commit": null,
+   "fonte": "execucoes/lotes/8-9-2026-12-06/la-la-land/anteriores/bucket_medianas_183831"
+  },
+  {
+   "texto": "Ritmo lento e trama clichê",
+   "texto_en": null,
+   "campo": "buckets[medianas].tema",
+   "motivo": "substituído por regeneração de bucket (medianas)",
+   "data": "2026-12-06",
+   "commit": null,
+   "fonte": "execucoes/lotes/8-9-2026-12-06/la-la-land/anteriores/bucket_medianas_183831"
+  },
+  {
+   "texto": "Superestimado / expectativa frustrada",
+   "texto_en": null,
+   "campo": "buckets[medianas].tema",
+   "motivo": "substituído por regeneração de bucket (medianas)",
+   "data": "2026-12-06",
+   "commit": null,
+   "fonte": "execucoes/lotes/8-9-2026-12-06/la-la-land/anteriores/bucket_medianas_183831"
+  },
+  {
+   "texto": "Este grupo critica o final por não unir o casal, com espectadores lamentando o desfecho triste e outros questionando a necessidade desse rumo.",
+   "texto_en": null,
+   "campo": "buckets[medianas].temas[Desfecho e separação do casal].exemplo_parafraseado",
+   "motivo": "substituído por regenerar_item (exemplo)",
+   "data": "2026-12-06",
+   "commit": null,
+   "fonte": "execucoes/lotes/8-9-2026-12-06/la-la-land"
+  },
+  {
+   "texto": "Este grupo de reviews medianas critica bastante a opção do filme de não terminar com os dois protagonistas juntos, e pessoas dizem que esse desfecho as deixou insatisfeitas ou até irritadas, chegando a afirmar que preferiam um final feliz para o casal.",
+   "texto_en": null,
+   "campo": "buckets[medianas].temas[Desfecho e separação do casal].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (medianas)",
+   "data": "2026-12-06",
+   "commit": null,
+   "fonte": "execucoes/lotes/8-9-2026-12-06/la-la-land/anteriores/bucket_medianas_183831"
+  },
+  {
+   "texto": "Apesar das ressalvas, reviews elogiam a fotografia, as cores e a trilha sonora como pontos tecnicamente belos e marcantes.",
+   "texto_en": null,
+   "campo": "buckets[medianas].temas[Fotografia, cores e trilha sonora].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (medianas)",
+   "data": "2026-12-06",
+   "commit": null,
+   "fonte": "execucoes/lotes/8-9-2026-12-06/la-la-land/anteriores/bucket_medianas_183831"
+  },
+  {
+   "texto": "As reviews medianas apontam que as partes cantadas e dançadas não funcionam para quem não gosta de musicais, quebrando o envolvimento com a história.",
+   "texto_en": null,
+   "campo": "buckets[medianas].temas[Números musicais e estilo musical].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (medianas)",
+   "data": "2026-12-06",
+   "commit": null,
+   "fonte": "execucoes/lotes/8-9-2026-12-06/la-la-land/anteriores/bucket_medianas_183831"
+  },
+  {
+   "texto": "Este grupo questiona a química entre os protagonistas e considera o romance superficial ou forçado, com pouco desenvolvimento dos personagens.",
+   "texto_en": null,
+   "campo": "buckets[medianas].temas[Química e desenvolvimento do casal].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (medianas)",
+   "data": "2026-12-06",
+   "commit": null,
+   "fonte": "execucoes/lotes/8-9-2026-12-06/la-la-land/anteriores/bucket_medianas_183831"
+  },
+  {
+   "texto": "Reviews medianas acham o ritmo arrastado e a história previsível, classificando-a como mais um romance comum.",
+   "texto_en": null,
+   "campo": "buckets[medianas].temas[Ritmo lento e trama clichê].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (medianas)",
+   "data": "2026-12-06",
+   "commit": null,
+   "fonte": "execucoes/lotes/8-9-2026-12-06/la-la-land/anteriores/bucket_medianas_183831"
+  },
+  {
+   "texto": "Reviews medianas consideram o filme superestimado e não entendem o hype, achando que não corresponde à fama que tem.",
+   "texto_en": null,
+   "campo": "buckets[medianas].temas[Superestimado / expectativa frustrada].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (medianas)",
+   "data": "2026-12-06",
+   "commit": null,
+   "fonte": "execucoes/lotes/8-9-2026-12-06/la-la-land/anteriores/bucket_medianas_183831"
+  }
+ ]
+}

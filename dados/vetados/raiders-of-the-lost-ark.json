@@ -1,0 +1,123 @@
+{
+ "slug": "raiders-of-the-lost-ark",
+ "_leia": "Textos vetados deste filme (trava da master, 2026-12-14; src/espectro24/vetados.py). Só cresce. Gerado por scripts/popular_vetados.py e acrescido a cada regeneração ou ✗.",
+ "vetados": [
+  {
+   "texto": "Atuações e direção",
+   "texto_en": null,
+   "campo": "buckets[medianas].tema",
+   "motivo": "substituído por regeneração de bucket (medianas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/13-2026-12-07/raiders-of-the-lost-ark/anteriores/bucket_medianas_162421"
+  },
+  {
+   "texto": "Efeitos visuais e de maquiagem",
+   "texto_en": null,
+   "campo": "buckets[medianas].tema",
+   "motivo": "substituído por regeneração de bucket (medianas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/13-2026-12-07/raiders-of-the-lost-ark/anteriores/bucket_medianas_162421"
+  },
+  {
+   "texto": "Falta de originalidade e comparações",
+   "texto_en": null,
+   "campo": "buckets[medianas].tema",
+   "motivo": "substituído por regeneração de bucket (medianas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/13-2026-12-07/raiders-of-the-lost-ark/anteriores/bucket_medianas_162421"
+  },
+  {
+   "texto": "Moralidade e política",
+   "texto_en": null,
+   "campo": "buckets[medianas].tema",
+   "motivo": "substituído por regeneração de bucket (medianas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/13-2026-12-07/raiders-of-the-lost-ark/anteriores/bucket_medianas_162421"
+  },
+  {
+   "texto": "Personagem Marion Ravenwood (roteiro e representação)",
+   "texto_en": null,
+   "campo": "buckets[medianas].tema",
+   "motivo": "substituído por regeneração de bucket (medianas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/13-2026-12-07/raiders-of-the-lost-ark/anteriores/bucket_medianas_162421"
+  },
+  {
+   "texto": "Ritmo e estrutura narrativa",
+   "texto_en": null,
+   "campo": "buckets[medianas].tema",
+   "motivo": "substituído por regeneração de bucket (medianas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/13-2026-12-07/raiders-of-the-lost-ark/anteriores/bucket_medianas_162421"
+  },
+  {
+   "texto": "Há comentários sobre atuações irregulares, com destaque para a atuação canastrona de certos coadjuvantes, mas também elogios à direção de Spielberg e ao carisma de Harrison Ford.",
+   "texto_en": null,
+   "campo": "buckets[medianas].temas[Atuações e direção].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (medianas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/13-2026-12-07/raiders-of-the-lost-ark/anteriores/bucket_medianas_162421"
+  },
+  {
+   "texto": "Os efeitos especiais, especialmente os da cena final, dividem opiniões: espectadores os consideram impressionantes para a época, outros os acham datados ou exagerados.",
+   "texto_en": null,
+   "campo": "buckets[medianas].temas[Efeitos visuais e de maquiagem].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (medianas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/13-2026-12-07/raiders-of-the-lost-ark/anteriores/bucket_medianas_162421"
+  },
+  {
+   "texto": "Pessoas mencionam que o filme parece derivativo ou que já viram seus momentos icônicos parodiados em outros lugares, perdendo parte do impacto.",
+   "texto_en": null,
+   "campo": "buckets[medianas].temas[Falta de originalidade e comparações].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (medianas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/13-2026-12-07/raiders-of-the-lost-ark/anteriores/bucket_medianas_162421"
+  },
+  {
+   "texto": "Reviews apontam a presença de estereótipos racistas e uma visão colonialista na trama, além de criticarem a representação dos nazistas como vilões unidimensionais.",
+   "texto_en": null,
+   "campo": "buckets[medianas].temas[Moralidade e política].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (medianas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/13-2026-12-07/raiders-of-the-lost-ark/anteriores/bucket_medianas_162421"
+  },
+  {
+   "texto": "Reviews criticam a construção da personagem Marion, vista como inicialmente forte mas reduzida a um papel passivo e dependente do protagonista, com diálogos considerados irritantes e falta de desenvolvimento.",
+   "texto_en": null,
+   "campo": "buckets[medianas].temas[Personagem Marion Ravenwood (roteiro e representação)].exemplo_parafraseado",
+   "motivo": "substituído por regenerar_item (exemplo)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/13-2026-12-07/raiders-of-the-lost-ark"
+  },
+  {
+   "texto": "Reviews medianas reclamam que Marion começa como uma mulher forte e independente, mas o roteiro a reduz a uma figura que grita pelo protagonista, é carregada e precisa ser salva, perdendo o potencial que a personagem prometia.",
+   "texto_en": null,
+   "campo": "buckets[medianas].temas[Personagem Marion Ravenwood (roteiro e representação)].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (medianas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/13-2026-12-07/raiders-of-the-lost-ark/anteriores/bucket_medianas_162421"
+  },
+  {
+   "texto": "Pessoas acham o filme arrastado ou composto por cenas de ação desconexas, enquanto outras o consideram repetitivo ou com altos e baixos.",
+   "texto_en": null,
+   "campo": "buckets[medianas].temas[Ritmo e estrutura narrativa].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (medianas)",
+   "data": "2026-12-07",
+   "commit": null,
+   "fonte": "execucoes/lotes/13-2026-12-07/raiders-of-the-lost-ark/anteriores/bucket_medianas_162421"
+  }
+ ]
+}

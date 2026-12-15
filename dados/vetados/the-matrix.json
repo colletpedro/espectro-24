@@ -1,0 +1,24 @@
+{
+ "slug": "the-matrix",
+ "_leia": "Textos vetados deste filme (trava da master, 2026-12-14; src/espectro24/vetados.py). Só cresce. Gerado por scripts/popular_vetados.py e acrescido a cada regeneração ou ✗.",
+ "vetados": [
+  {
+   "texto": "Reviews afirmam que o filme é superestimado e que sua pretensão filosófica não se sustenta, soando vazio e pseudoprofunddo.",
+   "texto_en": null,
+   "campo": "buckets[negativas].temas[Superestimado e pretensioso].exemplo_parafraseado",
+   "motivo": "substituído por regenerar_item (exemplo)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/the-matrix"
+  },
+  {
+   "texto": "Este grupo ressalta como O Matrix permanece relevante e influente, especialmente em tempos de inteligência artificial, e como suas ideias e imagens icônicas continuam a ressoar na cultura popular.",
+   "texto_en": null,
+   "campo": "buckets[positivas].temas[Impacto cultural e atemporalidade].exemplo_parafraseado",
+   "motivo": "substituído por regenerar_item (exemplo)",
+   "data": "2026-12-02",
+   "commit": null,
+   "fonte": "execucoes/lotes/5-6-7-2026-12-01/the-matrix"
+  }
+ ]
+}
