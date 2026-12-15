@@ -414,6 +414,55 @@ window.ESPECTRO_INDICE = {
    "titulo_difere_do_logo": false
   },
   {
+   "slug": "about-time",
+   "titulo": "Questão de Tempo",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "About Time",
+   "chave_slug": "about time",
+   "ano": 2013,
+   "diretor": "Richard Curtis",
+   "generos": [
+    "Drama",
+    "Romance",
+    "Fantasia"
+   ],
+   "imagens": {
+    "backdrop_path": "/fUmbOLgASynNe4nSoLCciMyC17t.jpg",
+    "backdrop_largura": 1920,
+    "backdrop_altura": 1080
+   },
+   "stills": [
+    "/fUmbOLgASynNe4nSoLCciMyC17t.jpg",
+    "/einbto9qLXFx9QXxEHylaxDbKPx.jpg",
+    "/e1ObK9DrpXxqlpTWGKhGdAUuljd.jpg",
+    "/rc1IUET1dg6GUAwyhcjBIpZtzGW.jpg",
+    "/erXaqSKECENEr9yBYXEF4zJ43RU.jpg",
+    "/gfwiI66pkNA6EGgKNZiAsDnnoYc.jpg",
+    "/sjMZgKUHNlRtUrBLXd9K5KgsgxR.jpg",
+    "/7HNenBQvqiy3u1zdSN8t5chxq6A.jpg",
+    "/8iK4Ju9HB6BwRARY5B7bD4xHOau.jpg",
+    "/fkJgVJXznOYp3bJHaU0YUpY1Gu6.jpg",
+    "/mU7NMz6gygY2TOPmpWwUMpzaZJY.jpg",
+    "/tYwJTMKNCOs6FyxevT7EegdCJ3u.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 3,
+    "medianas": 12,
+    "positivas": 85
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "roteiro_estrutura",
+   "estreia": "2013-06-27",
+   "entrada": "2026-12-15",
+   "paises": [
+    "GB",
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
    "slug": "aftersun",
    "titulo": "Aftersun",
    "titulo_nativo": null,
@@ -563,6 +612,54 @@ window.ESPECTRO_INDICE = {
    "titulo_difere_do_logo": false
   },
   {
+   "slug": "aliens",
+   "titulo": "Aliens: O Resgate",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Aliens",
+   "chave_slug": "aliens",
+   "ano": 1986,
+   "diretor": "James Cameron",
+   "generos": [
+    "Ação",
+    "Thriller",
+    "Ficção científica"
+   ],
+   "imagens": {
+    "backdrop_path": "/4kix6fAblJIH6eMs0Ku2loyZJXK.jpg",
+    "backdrop_largura": 1920,
+    "backdrop_altura": 1080
+   },
+   "stills": [
+    "/4kix6fAblJIH6eMs0Ku2loyZJXK.jpg",
+    "/3NZ5y4oLwvm1KF99m0DPQoqpEAP.jpg",
+    "/6ca1kes3fIYIZt3Kyi2xq8GF4U8.jpg",
+    "/zA5qGOQAgKhn3PLazgFmyMI4esc.jpg",
+    "/6vdSLP8tyvS99hpnQ6MeajbgGXC.jpg",
+    "/7rRwm8d2gM0JTZCvMj487nUBZtg.jpg",
+    "/3dPRdgtn0RHe8AP7d4hhUbyzDKx.jpg",
+    "/9kNf4CHxrYIN7kCYDh47hyTsJ1v.jpg",
+    "/dZNBn6G4WgKpfUr55vgLiCSOPn8.jpg",
+    "/jwMIxIHq4FVI7Svtqdw8wHQIebL.jpg",
+    "/rtgCvFZncqiu9VhSWdLUJNxSEiq.jpg",
+    "/uelLVhx92tRU7wkmjVHX434VXFe.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 2,
+    "medianas": 12,
+    "positivas": 86
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "comparacoes",
+   "estreia": "1986-07-18",
+   "entrada": "2026-12-15",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
    "slug": "all-quiet-on-the-western-front-2022",
    "titulo": "Nada de Novo no Front",
    "titulo_nativo": null,
@@ -612,6 +709,59 @@ window.ESPECTRO_INDICE = {
     "classe": "claro",
     "titulo": "Nada de Novo no Front"
    },
+   "titulo_difere_do_logo": false
+  },
+  {
+   "slug": "amelie",
+   "titulo": "O Fabuloso Destino de Amélie Poulain",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Amélie",
+   "chave_slug": "amelie",
+   "ano": 2001,
+   "diretor": "Jean-Pierre Jeunet",
+   "generos": [
+    "Comédia",
+    "Romance"
+   ],
+   "imagens": {
+    "backdrop_path": "/6n53UI4mX9QMfe2S0Pgt8mGebY1.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/6n53UI4mX9QMfe2S0Pgt8mGebY1.jpg",
+    "/sylBlnpwqI9LAcyw7jH3oqazbAx.jpg",
+    "/hIyZ5xcmXKZlvNwbKVQc8iHfPkB.jpg",
+    "/lfaeBbHwpbgayFHruszeJzVxenE.jpg",
+    "/pLm13JEsLUupIbezr87n0WRr89x.jpg",
+    "/b4v4BLuqKYZLoQ0506LraXoh9ir.jpg",
+    "/23hVEXkdvltPWDZT83nS8XwMu3e.jpg",
+    "/3kZw4cSQdbp8FHN82jFzqVziIPu.jpg",
+    "/AdqjkPJ8e3cG6fesUoEA9Gp55Gu.jpg",
+    "/h1cd0GlCGGEqNjIeFt8KMaHqICR.jpg",
+    "/oPWxpq5ps4oAV0EUjoZm2z66b9w.jpg",
+    "/vhiFPWUh4jLqhXYjCfCm4x3TXKT.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 4,
+    "medianas": 11,
+    "positivas": 86
+   },
+   "contraste": "tematico",
+   "eixos_acima": [
+    {
+     "eixo": "tom_atmosfera",
+     "lift_pp": 28.3
+    }
+   ],
+   "assunto_comum": "tom_atmosfera",
+   "estreia": "2001-04-25",
+   "entrada": "2026-12-15",
+   "paises": [
+    "FR",
+    "DE"
+   ],
+   "logo": null,
    "titulo_difere_do_logo": false
   },
   {
@@ -1085,6 +1235,102 @@ window.ESPECTRO_INDICE = {
    "titulo_difere_do_logo": true
   },
   {
+   "slug": "black-panther",
+   "titulo": "Pantera Negra",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Black Panther",
+   "chave_slug": "black panther",
+   "ano": 2018,
+   "diretor": "Ryan Coogler",
+   "generos": [
+    "Ação",
+    "Aventura",
+    "Ficção científica"
+   ],
+   "imagens": {
+    "backdrop_path": "/b6ZJZHUdMEFECvGiDpJjlfUWela.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/b6ZJZHUdMEFECvGiDpJjlfUWela.jpg",
+    "/19Ed4XgjahPm4U8JT7SnntERIlt.jpg",
+    "/qa19iadlQM0qoNTuyd3ZgHIZ70i.jpg",
+    "/1t4fv4sYce7vV8m2uOwyKr4xHhU.jpg",
+    "/4ixKwZvOaAtFVdlj8q5E408QLO1.jpg",
+    "/8iBM1g0dQroU08QopWcYtQqLFGX.jpg",
+    "/bJbCtLQRwPqRNHoX5pTMDPFyTfn.jpg",
+    "/gmz6IbzpKeYArMl1CsibZtFeWBO.jpg",
+    "/ktES1b5LCT6PHmtn4HXPfBjqmcu.jpg",
+    "/pigBMvADhjpkHRokFBQ5T6Nq0tn.jpg",
+    "/sulbLKvAZ6PmiV1B6LydcSllMDv.jpg",
+    "/wbIzRz0ERKOgKlOBaeA8dKqB7nA.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 5,
+    "medianas": 22,
+    "positivas": 73
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "direcao_imagem",
+   "estreia": "2018-02-13",
+   "entrada": "2026-12-15",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
+   "slug": "black-swan",
+   "titulo": "Cisne Negro",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Black Swan",
+   "chave_slug": "black swan",
+   "ano": 2010,
+   "diretor": "Darren Aronofsky",
+   "generos": [
+    "Drama",
+    "Thriller",
+    "Terror"
+   ],
+   "imagens": {
+    "backdrop_path": "/eDLp4uFdqP1gpy9oMrutwH6Q64I.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/eDLp4uFdqP1gpy9oMrutwH6Q64I.jpg",
+    "/qxTw8OKJLRX1Xb5nR5CcIDnLKoq.jpg",
+    "/nkddSGbXXre3YyCQJCDAaDm17UF.jpg",
+    "/11g7PPHyGEsfAIu2GMhqKRqlY2v.jpg",
+    "/4NqBqeNFEET5objoMYybxFoPPKk.jpg",
+    "/Ae0VKNxGTnfcmEd8zqbKAJ41oEW.jpg",
+    "/bms9DKYbIqutxja4tmdoVOn14jj.jpg",
+    "/edVAPMPzW4h096OdgEKNK8ICMMg.jpg",
+    "/iwiEHQ6ju7xP45AIhDLJhOa8L3h.jpg",
+    "/lXPijE6D8toJPJS62CQiiJNc9ZM.jpg",
+    "/nzUaXIE3dgK5ficzW55kG24Rjav.jpg",
+    "/tdjIlXbIaTjZt29qVP6JlIfhuYz.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 2,
+    "medianas": 10,
+    "positivas": 87
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "roteiro_estrutura",
+   "estreia": "2010-12-03",
+   "entrada": "2026-12-15",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
    "slug": "blackkklansman",
    "titulo": "Infiltrado Na Klan",
    "titulo_nativo": null,
@@ -1227,6 +1473,53 @@ window.ESPECTRO_INDICE = {
    "assunto_comum": "atuacao",
    "estreia": "1997-10-07",
    "entrada": "2026-11-26",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
+   "slug": "bruce-almighty",
+   "titulo": "Todo Poderoso",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Bruce Almighty",
+   "chave_slug": "bruce almighty",
+   "ano": 2003,
+   "diretor": "Tom Shadyac",
+   "generos": [
+    "Fantasia",
+    "Comédia"
+   ],
+   "imagens": {
+    "backdrop_path": "/m0eJc9CwCy5nowYQdNEaxkHHmj4.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/m0eJc9CwCy5nowYQdNEaxkHHmj4.jpg",
+    "/c5tdADP7emP6EvKdQi3Ir4V6E4t.jpg",
+    "/vZh2ZoBMyAiH8vYGqadyMBX50Gc.jpg",
+    "/5rCTT8bHWRWRjGYwFKOuPOFfuYg.jpg",
+    "/k65ElchI7U5bCysT5nGPGtID5sJ.jpg",
+    "/mgWXVfSelNlKipUg3D5B4V7rbqr.jpg",
+    "/mTmELtUOWKi6Kv5DDKIMPbIDerg.jpg",
+    "/3I41dyZih2ntqxC3LY77ZtgBdFm.jpg",
+    "/eBCRE9jy0jynUVVHw4YNSmyAwT9.jpg",
+    "/rM67wZAB2fcVfquSGwVBcnfYJ0U.jpg",
+    "/y7IYya6Jeh52AMAybaOyPcEXcSW.jpg",
+    "/1u7d9eob9D7FYLq8aclaCew0DwO.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 10,
+    "medianas": 41,
+    "positivas": 49
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "atuacao",
+   "estreia": "2003-05-23",
+   "entrada": "2026-12-15",
    "paises": [
     "US"
    ],
@@ -1965,6 +2258,56 @@ window.ESPECTRO_INDICE = {
    "assunto_comum": "expectativa",
    "estreia": "1989-06-02",
    "entrada": "2026-12-13",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
+   "slug": "despicable-me",
+   "titulo": "Meu Malvado Favorito",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Despicable Me",
+   "chave_slug": "despicable me",
+   "ano": 2010,
+   "diretor": "Chris Renaud",
+   "generos": [
+    "Animação",
+    "Comédia",
+    "Crime",
+    "Ficção científica",
+    "Família"
+   ],
+   "imagens": {
+    "backdrop_path": "/2XSeKDmIa2KxaiJy4J9e8FrIZhk.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/2XSeKDmIa2KxaiJy4J9e8FrIZhk.jpg",
+    "/b0kOBpReVQxfOnza0XLVF1Bv2l6.jpg",
+    "/l9yEaPPKFgKgg2WRvMyGl8sCkeM.jpg",
+    "/hZEm6zRiZcJXomoPf3hq2XQTGWv.jpg",
+    "/rsGmofDRBai2ML91mjQHGGkidQY.jpg",
+    "/dm5WJFGfY4LxSQYEbTOofqwGVSO.jpg",
+    "/7LuYujytHPCwS6ZKreKacmTSkyf.jpg",
+    "/mRQnw1tQZDxgsE4BYVtzcOyhrIJ.jpg",
+    "/Aezbhyxjmk99yXsimmiAHDYZyOF.jpg",
+    "/cp4VqdO4g6XbtY8M6OazQTljvVL.jpg",
+    "/fmqdvPyvDOWdWsKgLRMNu5f32Dv.jpg",
+    "/t45Tp7ApGwJNvMGJNzeXcX7baZQ.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 5,
+    "medianas": 26,
+    "positivas": 70
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "tom_atmosfera",
+   "estreia": "2010-07-08",
+   "entrada": "2026-12-15",
    "paises": [
     "US"
    ],
@@ -2914,7 +3257,7 @@ window.ESPECTRO_INDICE = {
      "lift_pp": 25.0
     }
    ],
-   "assunto_comum": "roteiro_estrutura",
+   "assunto_comum": "direcao_imagem",
    "estreia": "2014-08-15",
    "entrada": "2026-09-14",
    "paises": [
@@ -3038,6 +3381,55 @@ window.ESPECTRO_INDICE = {
     "classe": "claro",
     "titulo": "Sexta-Feira 13"
    },
+   "titulo_difere_do_logo": false
+  },
+  {
+   "slug": "frozen-2013",
+   "titulo": "Frozen: Uma Aventura Congelante",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Frozen",
+   "chave_slug": "frozen",
+   "ano": 2013,
+   "diretor": "Chris Buck",
+   "generos": [
+    "Animação",
+    "Família",
+    "Aventura",
+    "Fantasia"
+   ],
+   "imagens": {
+    "backdrop_path": "/rj58WQ9ImI0mYDptXdM7euX1Wjt.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/rj58WQ9ImI0mYDptXdM7euX1Wjt.jpg",
+    "/kPbnoN6vpwiq5OCYedCjnphkXkX.jpg",
+    "/1FoN7G9HZschKUxxelVvHNivFTz.jpg",
+    "/jUPyfp07H2PXBSeFGw8BVMHfBV8.jpg",
+    "/zzAIBGWIsXd6CfquFIkhEAzuYf.jpg",
+    "/rTPtXGY7mpt47VMw3G6J3hBkNm.jpg",
+    "/4iJfodoF0LUkqwGC9EZZQvOzwcb.jpg",
+    "/achIXYUz77ne8TsmfRglcRurYmH.jpg",
+    "/t5Gmwmi1SxlQiW42CpadIDkY90T.jpg",
+    "/3TBG9Hv1cGAsuDlztFLEVrjhWZk.jpg",
+    "/eCmcosDRcwnGhlFiZl2XccRH1JM.jpg",
+    "/mAZP18MFhll93EmcyFuFGGypF4S.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 9,
+    "medianas": 28,
+    "positivas": 63
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "som_trilha",
+   "estreia": "2013-11-20",
+   "entrada": "2026-12-15",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
    "titulo_difere_do_logo": false
   },
   {
@@ -3344,6 +3736,55 @@ window.ESPECTRO_INDICE = {
     "classe": "claro",
     "titulo": "Os Bons Companheiros"
    },
+   "titulo_difere_do_logo": false
+  },
+  {
+   "slug": "gravity-2013",
+   "titulo": "Gravidade",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Gravity",
+   "chave_slug": "gravity",
+   "ano": 2013,
+   "diretor": "Alfonso Cuarón",
+   "generos": [
+    "Ficção científica",
+    "Thriller",
+    "Drama"
+   ],
+   "imagens": {
+    "backdrop_path": "/a2n6bKD7qhCPCAEALgsAhWOAQcc.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/a2n6bKD7qhCPCAEALgsAhWOAQcc.jpg",
+    "/npFPqZeHlEPOlLEpykP6kuSsi6v.jpg",
+    "/b1yXVhXXfK7qQTeAIvtSHovFImg.jpg",
+    "/AdWf6ZqKduTHEpPPydbxPqbErjH.jpg",
+    "/jP4Z9Jy1NhfpDRjoFNmvlvSlzMd.jpg",
+    "/bW8Qv0umLVwLsbjpgQqge3mJPWu.jpg",
+    "/1r852RqT6qRNsANITufI4EladuU.jpg",
+    "/3kIElmfKLDjDuPcpSdjBg0eqFWu.jpg",
+    "/97198mrsigjmTAEqdvAI0xwbu6p.jpg",
+    "/bDm257qhqu4KVQBEzmxSTtsPgd.jpg",
+    "/ibG2711GsUcT4kg4vHoXiCLkOzs.jpg",
+    "/n8eHgmppQ98ODlJjpKWJVgfy1tY.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 10,
+    "medianas": 29,
+    "positivas": 61
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "direcao_imagem",
+   "estreia": "2013-10-03",
+   "entrada": "2026-12-15",
+   "paises": [
+    "GB",
+    "US"
+   ],
+   "logo": null,
    "titulo_difere_do_logo": false
   },
   {
@@ -3687,7 +4128,7 @@ window.ESPECTRO_INDICE = {
    },
    "contraste": "valorativo",
    "eixos_acima": [],
-   "assunto_comum": "tom_atmosfera",
+   "assunto_comum": "impacto_emocional",
    "estreia": "2018-06-07",
    "entrada": "2026-08-22",
    "paises": [
@@ -3967,6 +4408,55 @@ window.ESPECTRO_INDICE = {
    "titulo_difere_do_logo": false
   },
   {
+   "slug": "inside-out-2-2024",
+   "titulo": "Divertida Mente 2",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Inside Out 2",
+   "chave_slug": "inside out 2",
+   "ano": 2024,
+   "diretor": "Kelsey Mann",
+   "generos": [
+    "Animação",
+    "Aventura",
+    "Comédia",
+    "Família"
+   ],
+   "imagens": {
+    "backdrop_path": "/p5ozvmdgsmbWe0H8Xk7Rc8SCwAB.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/p5ozvmdgsmbWe0H8Xk7Rc8SCwAB.jpg",
+    "/xg27NrXi7VXCGUr7MG75UqLl6Vg.jpg",
+    "/28BlTwd1znjHKaC9TBSaAqvMdvu.jpg",
+    "/92fIUrdP2tFNkiPEgqthGqH678e.jpg",
+    "/8yv5VtWX1gBMWZLiekEBaygJj3S.jpg",
+    "/liJYqTiZrvsyRviNrYR3GMQiaOr.jpg",
+    "/AujAUbaU1pawmo4oCTRgUoLU6s0.jpg",
+    "/ynzBbgpHPZ1mFJoG24vJs2eutMA.jpg",
+    "/6TbedtB6dHGqX7IE1m3QaRRisST.jpg",
+    "/cG5sqKUR7sCBazmKQKkB5dozqrB.jpg",
+    "/kysvv3KUHvUOkbYsC1ghKhb95SC.jpg",
+    "/puZnXDlvTiX8ZhWiNlKfx7jhdv9.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 7,
+    "medianas": 27,
+    "positivas": 65
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "impacto_emocional",
+   "estreia": "2024-06-11",
+   "entrada": "2026-12-15",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
    "slug": "inside-out-2015",
    "titulo": "Divertida Mente",
    "titulo_nativo": null,
@@ -4071,6 +4561,107 @@ window.ESPECTRO_INDICE = {
    "titulo_difere_do_logo": false
   },
   {
+   "slug": "iron-man-2008",
+   "titulo": "Homem de Ferro",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Iron Man",
+   "chave_slug": "iron man",
+   "ano": 2008,
+   "diretor": "Jon Favreau",
+   "generos": [
+    "Ação",
+    "Ficção científica",
+    "Aventura"
+   ],
+   "imagens": {
+    "backdrop_path": "/cKvDv2LpwVEqbdXWoQl4XgGN6le.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/cKvDv2LpwVEqbdXWoQl4XgGN6le.jpg",
+    "/5pbuaQ0BHVMzoOK4yNU8T1DGWu4.jpg",
+    "/cdsjxSR55VS80IiJfrQ9i9pWqrp.jpg",
+    "/rRZottTJLnIpcDp6cbMidJbOdA6.jpg",
+    "/raL07Akg9iTNejmT9X6atebdLBD.jpg",
+    "/1Za3g0CMUf5eSw9jjXNWEpCZ7cp.jpg",
+    "/7vMqYIHu2E5CbvWr6tmNhYulDfS.jpg",
+    "/nwtvQJaNunEQROYyvjbXDGLcbsv.jpg",
+    "/4AoGFCo5jqVxT6f7AXTLJAXWXvW.jpg",
+    "/jb0FJCfaOsCHpvvmqs6Wr9XmIp8.jpg",
+    "/muXSWuosq2zxUz46abQf9s3eSdo.jpg",
+    "/xaMKxjUH0UEj3UukJotfKzXj0HH.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 3,
+    "medianas": 18,
+    "positivas": 79
+   },
+   "contraste": "tematico",
+   "eixos_acima": [
+    {
+     "eixo": "critica_social",
+     "lift_pp": 43.0
+    }
+   ],
+   "assunto_comum": "critica_social",
+   "estreia": "2008-04-30",
+   "entrada": "2026-12-15",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
+   "slug": "it-2017",
+   "titulo": "It: A Coisa",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "It",
+   "chave_slug": "it",
+   "ano": 2017,
+   "diretor": "Andy Muschietti",
+   "generos": [
+    "Terror",
+    "Thriller",
+    "Drama"
+   ],
+   "imagens": {
+    "backdrop_path": "/tcheoA2nPATCm2vvXw2hVQoaEFD.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/tcheoA2nPATCm2vvXw2hVQoaEFD.jpg",
+    "/qVGpxnjrGlHaSTCqTQI6viBDSfp.jpg",
+    "/1j5Rf7D4EabBDSQUOLpXunmiQUn.jpg",
+    "/aliCyBqHsOOVHk9OdGAI5I63YWv.jpg",
+    "/qi17EuoMUhbYGpni6EGPhHqb3Hg.jpg",
+    "/yUTOAj90tlJH11Cx2lMUj4eoFzc.jpg",
+    "/kzh4v2y8399jf5C4kzotxN2pe1c.jpg",
+    "/yY7fTIaqBYF8GeL0Fgc4UT3X6rw.jpg",
+    "/71OsqEggImsLdlvwNQ5nUGZtdCb.jpg",
+    "/cbuvnApIrbdpVN3Ng6aJplqDUV0.jpg",
+    "/mMjhowIlueT5AlPqmnXkJ6w43UA.jpg",
+    "/rOBXOiXLcOoQfNYJggb1Qz0skk8.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 8,
+    "medianas": 28,
+    "positivas": 64
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "tom_atmosfera",
+   "estreia": "2017-09-06",
+   "entrada": "2026-12-15",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
    "slug": "its-a-wonderful-life",
    "titulo": "A Felicidade Não Se Compra",
    "titulo_nativo": null,
@@ -4109,9 +4700,109 @@ window.ESPECTRO_INDICE = {
    },
    "contraste": "valorativo",
    "eixos_acima": [],
-   "assunto_comum": "expectativa",
+   "assunto_comum": "critica_social",
    "estreia": "1946-12-20",
    "entrada": "2026-11-08",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
+   "slug": "jaws",
+   "titulo": "Tubarão",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Jaws",
+   "chave_slug": "jaws",
+   "ano": 1975,
+   "diretor": "Steven Spielberg",
+   "generos": [
+    "Terror",
+    "Thriller",
+    "Aventura"
+   ],
+   "imagens": {
+    "backdrop_path": "/i1yf91svRHX45l9BXL8rVFzLoPH.jpg",
+    "backdrop_largura": 1920,
+    "backdrop_altura": 1080
+   },
+   "stills": [
+    "/i1yf91svRHX45l9BXL8rVFzLoPH.jpg",
+    "/i81949wTuXe4fsUSV9Yu0D9ezJ8.jpg",
+    "/8DqjUEFjRHwrBrQKRl4dM0Onofn.jpg",
+    "/lDCDFUTp9rK6wyigZxqa7Xqc540.jpg",
+    "/3ENoKOAcfJYC6gTYzTAmXNOOtpF.jpg",
+    "/3Gy9dbgBkfmB2QkKmUTPPdKGyI6.jpg",
+    "/5lDdCsDS9DCf6Be3i20iOOsOrC7.jpg",
+    "/am7J8UQRX5enVKpIpLqs4uxarS.jpg",
+    "/fyc3DM0RH4OpnRatoVgZhZh80kY.jpg",
+    "/jgVdZq2xsNQPEYWz64quIXY413x.jpg",
+    "/qV35SY0tMNaoEoYnsaB04aW5xjY.jpg",
+    "/ua3iAkhcTfUZ3o4EhzpA3vOXTtG.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 5,
+    "medianas": 18,
+    "positivas": 77
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "impacto_emocional",
+   "estreia": "1975-06-20",
+   "entrada": "2026-12-15",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
+   "slug": "john-wick",
+   "titulo": "John Wick - De Volta ao Jogo",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "John Wick",
+   "chave_slug": "john wick",
+   "ano": 2014,
+   "diretor": "Chad Stahelski",
+   "generos": [
+    "Ação",
+    "Thriller"
+   ],
+   "imagens": {
+    "backdrop_path": "/ff2ti5DkA9UYLzyqhQfI2kZqEuh.jpg",
+    "backdrop_largura": 1920,
+    "backdrop_altura": 1080
+   },
+   "stills": [
+    "/1TLpGlzbZTlunoO8E8LIoURPSO.jpg",
+    "/ipyxbPJrLB1g9AfHq4xH5nLWmew.jpg",
+    "/iheet74M0ktRbQiZY2abyciSBwv.jpg",
+    "/mVf9K23LbBfPrXzefHuVitxdd1x.jpg",
+    "/4LqTz99IMflMkHUcwUguEbLvTuU.jpg",
+    "/JiAvMZ969xP3NKKxDV9eFXNkXA.jpg",
+    "/h3G3TMyl9rABNtN3EfDfPQy4kC9.jpg",
+    "/pMeoUuEyfSt4JztO9mZCKS5HQ3B.jpg",
+    "/b53kVotpyNklNBnljMpzLWjrDp9.jpg",
+    "/k9eNUUwTVx6LFdzTWFde09y6hsO.jpg",
+    "/qVN2c8Pq8OqOIPtxj7yoSpxqUw4.jpg",
+    "/v9OrseSRcCsvsWUbbDV4iq63b8U.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 3,
+    "medianas": 17,
+    "positivas": 80
+   },
+   "contraste": "tematico",
+   "eixos_acima": [
+    {
+     "eixo": "critica_social",
+     "lift_pp": 35.4
+    }
+   ],
+   "assunto_comum": "atuacao",
+   "estreia": "2014-10-16",
+   "entrada": "2026-12-15",
    "paises": [
     "US"
    ],
@@ -4314,6 +5005,55 @@ window.ESPECTRO_INDICE = {
    "assunto_comum": "comparacoes",
    "estreia": "2004-04-16",
    "entrada": "2026-12-02",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
+   "slug": "kung-fu-panda",
+   "titulo": "Kung Fu Panda",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Kung Fu Panda",
+   "chave_slug": "kung fu panda",
+   "ano": 2008,
+   "diretor": "Mark Osborne",
+   "generos": [
+    "Ação",
+    "Animação",
+    "Comédia",
+    "Família"
+   ],
+   "imagens": {
+    "backdrop_path": "/qdthf9WrRDSaIkGVQGhhJ9pz1hn.jpg",
+    "backdrop_largura": 1920,
+    "backdrop_altura": 1080
+   },
+   "stills": [
+    "/qdthf9WrRDSaIkGVQGhhJ9pz1hn.jpg",
+    "/d1RHScaZc7I8j0lDke1c4AxI435.jpg",
+    "/6A74hNVUvnsWHUUbRt374jBL4Kt.jpg",
+    "/ahTluOLnlwJlW3oRX4SB9lOey7C.jpg",
+    "/kXIdnr2GJ8cx0hQjWE6EaJspOqk.jpg",
+    "/vxDDCY5PEPNhFXRtXaB444ISMgw.jpg",
+    "/jOL2HQvP8P1HgWnwXsg81dz3DU5.jpg",
+    "/i4EaGm0yAgpxgTYeLgDmkqBPeyM.jpg",
+    "/cMnu2JE9zyytH6xijXsDkuPQxR1.jpg",
+    "/AqCKzmR3AY6RIQToxYK7ftdN1KF.jpg",
+    "/hGkO7YINPlsBvt2y8T9DdTMv7Nh.jpg",
+    "/wIQatzayaSHGUjJMlIeVnmyxTa9.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 3,
+    "medianas": 17,
+    "positivas": 80
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "expectativa",
+   "estreia": "2008-06-04",
+   "entrada": "2026-12-15",
    "paises": [
     "US"
    ],
@@ -4698,6 +5438,53 @@ window.ESPECTRO_INDICE = {
    "titulo_difere_do_logo": true
   },
   {
+   "slug": "mean-girls",
+   "titulo": "Meninas Malvadas",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Mean Girls",
+   "chave_slug": "mean girls",
+   "ano": 2004,
+   "diretor": "Mark Waters",
+   "generos": [
+    "Drama",
+    "Comédia"
+   ],
+   "imagens": {
+    "backdrop_path": "/nP3y0TkR6XniFs9J53qQkg4Bnnk.jpg",
+    "backdrop_largura": 1920,
+    "backdrop_altura": 1080
+   },
+   "stills": [
+    "/nP3y0TkR6XniFs9J53qQkg4Bnnk.jpg",
+    "/8VNg6cXOKyqLNLlsUXnRTslZCvn.jpg",
+    "/aRT4HJzhkgZqOLvWn4PmuNn0OXq.jpg",
+    "/ktrkGrKwohg0chGe02yQO1B2apZ.jpg",
+    "/vriYsExEf9yRYsrLAvOJXNm4pgy.jpg",
+    "/1aIb7lfV9Cch7p28dv7ujr6RniF.jpg",
+    "/8Nnjr496guq37e67rCaIL2S8JV5.jpg",
+    "/aViIlPU7qLW00KDXVybEmWlmuCD.jpg",
+    "/iYzfFxJ578bxg9kakDsTDgzVuRf.jpg",
+    "/lYsuxhqyNPmMe6fRU56HO2UDr3Z.jpg",
+    "/stffMCeMONpMcYpotQJlF8x1VOl.jpg",
+    "/uKXZR1WGLrdH8JysQwP5HIh4zSv.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 4,
+    "medianas": 20,
+    "positivas": 77
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "tom_atmosfera",
+   "estreia": "2004-04-30",
+   "entrada": "2026-12-15",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
    "slug": "memento",
    "titulo": "Amnésia",
    "titulo_nativo": null,
@@ -4852,6 +5639,54 @@ window.ESPECTRO_INDICE = {
    "titulo_difere_do_logo": false
   },
   {
+   "slug": "minority-report",
+   "titulo": "Minority Report: A Nova Lei",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Minority Report",
+   "chave_slug": "minority report",
+   "ano": 2002,
+   "diretor": "Steven Spielberg",
+   "generos": [
+    "Ficção científica",
+    "Ação",
+    "Thriller"
+   ],
+   "imagens": {
+    "backdrop_path": "/PrMb3oeEluauy0q9ZO5xL33A6C.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/PrMb3oeEluauy0q9ZO5xL33A6C.jpg",
+    "/2UIPA84jbkGymemiy1cXGJVE62p.jpg",
+    "/qq4H9JfBKQ5DarMLI6lhUQjn9D7.jpg",
+    "/h1OjuNloqmNL93qv8DrGZH5kkV0.jpg",
+    "/3wdZeHmNGa5OjSOADdz1RUsRQkb.jpg",
+    "/7DwuXh7wgDGggIOisjtn4JlLlTt.jpg",
+    "/jJZJPdQQdH6Xft2FNmNyV10F0YK.jpg",
+    "/sG9xLT9B3P8Ee6bzhddkqH9Rb58.jpg",
+    "/wtzPt4eAKjKfCv46mnXzTcYSAKk.jpg",
+    "/AfZMGY5BIlzWTLFEVnzBrfoqjxN.jpg",
+    "/h5hnjvO1G2pptobi9KBuE3dluJM.jpg",
+    "/kyp6zgcIBt83RqcaytM2LCrZLkr.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 3,
+    "medianas": 20,
+    "positivas": 77
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "direcao_imagem",
+   "estreia": "2002-06-20",
+   "entrada": "2026-12-15",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
    "slug": "modern-times",
    "titulo": "Tempos Modernos",
    "titulo_nativo": null,
@@ -4951,6 +5786,55 @@ window.ESPECTRO_INDICE = {
    "titulo_difere_do_logo": false
   },
   {
+   "slug": "monsters-inc",
+   "titulo": "Monstros S.A.",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Monsters, Inc.",
+   "chave_slug": "monsters inc",
+   "ano": 2001,
+   "diretor": "Pete Docter",
+   "generos": [
+    "Animação",
+    "Comédia",
+    "Família",
+    "Fantasia"
+   ],
+   "imagens": {
+    "backdrop_path": "/c7VbRPlev1bRfKvTxr98erw5T7B.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/c7VbRPlev1bRfKvTxr98erw5T7B.jpg",
+    "/pGK0oaeIVxpIroNHu1wDqXf4vv5.jpg",
+    "/dbCbexfNY1P1z0InxKA6EC0nrMg.jpg",
+    "/2g9Qd55yn0HY1cWxAqIuZgXCFOq.jpg",
+    "/6sSUBXW3kXumP5zfM3D4w95mvK9.jpg",
+    "/9dA2al15sPYvEa7IiwENTguOc7l.jpg",
+    "/afv5JpDssPJnv0qd8uZauHac6YM.jpg",
+    "/ghK6ntBSARtkjHfYu8p0TsnR30f.jpg",
+    "/kkc6vy2yHhXOgcoEHKq0Th5gkVz.jpg",
+    "/mplj4Qkabay4TI8eiC5ZOClCvmH.jpg",
+    "/qpaTAyFCtHlBUQsfCZDGlaBxa8b.jpg",
+    "/u7oWzqGE897AW1Y9xEmLNoDjC3R.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 2,
+    "medianas": 14,
+    "positivas": 84
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "roteiro_estrutura",
+   "estreia": "2001-11-01",
+   "entrada": "2026-12-15",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
    "slug": "mother-2017",
    "titulo": "mãe!",
    "titulo_nativo": null,
@@ -5001,6 +5885,59 @@ window.ESPECTRO_INDICE = {
     "titulo": "mother!"
    },
    "titulo_difere_do_logo": true
+  },
+  {
+   "slug": "my-neighbor-totoro",
+   "titulo": "Meu Amigo Totoro",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "My Neighbor Totoro",
+   "chave_slug": "my neighbor totoro",
+   "ano": 1988,
+   "diretor": "Hayao Miyazaki",
+   "generos": [
+    "Fantasia",
+    "Animação",
+    "Família"
+   ],
+   "imagens": {
+    "backdrop_path": "/zkThiZAaAie8Lw7RAc5yPTOewBV.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/zkThiZAaAie8Lw7RAc5yPTOewBV.jpg",
+    "/95ozIP0A2fKaAXxwDxUEVn74Iux.jpg",
+    "/2kOpEq6mYjrDXnTMorGh5342qaW.jpg",
+    "/bnGeCmWoGRjmjWSiyr2BU0bzkFG.jpg",
+    "/mvpPslST6buOd5UmVE8lPkfqTk3.jpg",
+    "/qrGyNSxJkHuE2higPI4fNTWQBqk.jpg",
+    "/voTcUUuiwYMbF7WybJN8aZU6lCk.jpg",
+    "/lbhsrTLnXS1MZTYQ0doZXyOWFlR.jpg",
+    "/u3M1i7nmrY3g9Gqk1UpoF50ql14.jpg",
+    "/KT2TrpDohZEIWiIXOkk6D8hPli.jpg",
+    "/bTM2kK5XldiI313KfmVE6RnunLd.jpg",
+    "/kr5l0P1SBNEfhuuWI28dnwxHD8g.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 2,
+    "medianas": 10,
+    "positivas": 88
+   },
+   "contraste": "tematico",
+   "eixos_acima": [
+    {
+     "eixo": "impacto_emocional",
+     "lift_pp": 31.5
+    }
+   ],
+   "assunto_comum": "tom_atmosfera",
+   "estreia": "1988-04-16",
+   "entrada": "2026-12-15",
+   "paises": [
+    "JP"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
   },
   {
    "slug": "napoleon-2023",
@@ -5637,7 +6574,7 @@ window.ESPECTRO_INDICE = {
      "lift_pp": 31.0
     }
    ],
-   "assunto_comum": "expectativa",
+   "assunto_comum": "atuacao",
    "estreia": "2003-07-09",
    "entrada": "2026-12-13",
    "paises": [
@@ -5851,6 +6788,55 @@ window.ESPECTRO_INDICE = {
    "titulo_difere_do_logo": false
   },
   {
+   "slug": "pride-prejudice",
+   "titulo": "Orgulho e Preconceito",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Pride & Prejudice",
+   "chave_slug": "pride prejudice",
+   "ano": 2005,
+   "diretor": "Joe Wright",
+   "generos": [
+    "Drama",
+    "Romance"
+   ],
+   "imagens": {
+    "backdrop_path": "/1Onam6oWyFAUCcoxtdWkACtEiNr.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/1Onam6oWyFAUCcoxtdWkACtEiNr.jpg",
+    "/3nSA1OeUViewHLqHVHgRx6vl1Dh.jpg",
+    "/22BPY9iLMd8rLdRQdOr22ujfVVb.jpg",
+    "/7rGXK7C6KXKX3CgpwzxVOZFlEDC.jpg",
+    "/hgCC1jUNypOR8quZpIJF2968nvk.jpg",
+    "/mzOuHLe4x4ppnNGg7KBJAZiPdZd.jpg",
+    "/pifhdCCasXILy4AG6MuXJ963k73.jpg",
+    "/uZrcT8oMWH0yxz9akLXZMHYpZN.jpg",
+    "/2GCbqABqs9DUBLEOB7TgNYTNYEC.jpg",
+    "/aRh2pEBifrbN41iOf3ezjnZqzY5.jpg",
+    "/lR2tXjjOUwUfDRWRNGdmdJBnWbv.jpg",
+    "/uehaX6ICjjoLuxKCeMpMM9h6lkZ.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 3,
+    "medianas": 11,
+    "positivas": 85
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "roteiro_estrutura",
+   "estreia": "2005-09-16",
+   "entrada": "2026-12-15",
+   "paises": [
+    "FR",
+    "GB",
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
    "slug": "princess-mononoke",
    "titulo": "Princesa Mononoke",
    "titulo_nativo": null,
@@ -5889,7 +6875,7 @@ window.ESPECTRO_INDICE = {
    },
    "contraste": "valorativo",
    "eixos_acima": [],
-   "assunto_comum": "expectativa",
+   "assunto_comum": "direcao_imagem",
    "estreia": "1997-07-12",
    "entrada": "2026-09-17",
    "paises": [
@@ -6303,7 +7289,7 @@ window.ESPECTRO_INDICE = {
      "lift_pp": 32.5
     }
    ],
-   "assunto_comum": "direcao_imagem",
+   "assunto_comum": "ritmo",
    "estreia": "1954-08-01",
    "entrada": "2026-11-08",
    "paises": [
@@ -6885,6 +7871,54 @@ window.ESPECTRO_INDICE = {
    "titulo_difere_do_logo": true
   },
   {
+   "slug": "spider-man-2",
+   "titulo": "Homem-Aranha 2",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Spider-Man 2",
+   "chave_slug": "spider man 2",
+   "ano": 2004,
+   "diretor": "Sam Raimi",
+   "generos": [
+    "Ação",
+    "Aventura",
+    "Ficção científica"
+   ],
+   "imagens": {
+    "backdrop_path": "/6al048Lat3eLVQOuKtc9h6Tu94d.jpg",
+    "backdrop_largura": 1920,
+    "backdrop_altura": 1080
+   },
+   "stills": [
+    "/8G6HCS82vNxgg5wp7oBDSk32XpF.jpg",
+    "/vqZnytUpDDAZI6JU7WtCqdq84L.jpg",
+    "/cnfqojGmJBmCcrKk52NdGOYnAfU.jpg",
+    "/s4JfUHumwKgi557mWpZlRPb3yQB.jpg",
+    "/x05jaeTW2AaVIrEwOphz1XtKxzZ.jpg",
+    "/lvDg9yS2y7MffNc4Ynt003ZxaDJ.jpg",
+    "/470wUTyUyd08zzuR7JlHehuxDV1.jpg",
+    "/RAOBnpNuUKmtvw7vMCQQIUjuCj.jpg",
+    "/fhSzSMAHHDo8U2tmikp8x4cFsPO.jpg",
+    "/jfbch5Kr3fBktTc7GfMhYcPTIhm.jpg",
+    "/o9F2lr6Lj8FpLUV3BYk8SZw1mIl.jpg",
+    "/uXeHGNdLDdOyMKBHxYZuna8Fjg9.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 4,
+    "medianas": 17,
+    "positivas": 79
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "comparacoes",
+   "estreia": "2004-06-25",
+   "entrada": "2026-12-15",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
    "slug": "spider-man-across-the-spider-verse",
    "titulo": "Homem-Aranha: Através do Aranhaverso",
    "titulo_nativo": null,
@@ -7237,6 +8271,55 @@ window.ESPECTRO_INDICE = {
    "titulo_difere_do_logo": false
   },
   {
+   "slug": "tenet",
+   "titulo": "Tenet",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Tenet",
+   "chave_slug": "tenet",
+   "ano": 2020,
+   "diretor": "Christopher Nolan",
+   "generos": [
+    "Ação",
+    "Thriller",
+    "Ficção científica"
+   ],
+   "imagens": {
+    "backdrop_path": "/7BYtnXUfweV6EryNYDpZFeS31Ia.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/7BYtnXUfweV6EryNYDpZFeS31Ia.jpg",
+    "/mQOUyqDybTqxl73hO5LujCZsM1o.jpg",
+    "/62kBisTm7o2rLkyJnNt20CcnrGp.jpg",
+    "/nDCGa1h5IEFVxgKIyX3dRTox0xi.jpg",
+    "/g5hIWYC46G1eVYPNkwaX5AisIcc.jpg",
+    "/d67rRfWFgux5ZA0a6zwMj4yZCKO.jpg",
+    "/8Gunxbwt9B0Ijx21PMkBXNH0hsW.jpg",
+    "/dJ7O0sp7NPE9yJXLNcEIMjp6ekN.jpg",
+    "/gkUIYeDk5fnE0HdIYFgkel0qUZm.jpg",
+    "/lXIhiBPsX05jH8WaC1Tbt8Cuw0S.jpg",
+    "/umJ21ThdaZPJuEVXCvHYXyCMcsK.jpg",
+    "/waMFhkB3mMlgOPuBzv8NgjVj5dT.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 11,
+    "medianas": 27,
+    "positivas": 62
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "comparacoes",
+   "estreia": "2020-08-22",
+   "entrada": "2026-12-15",
+   "paises": [
+    "GB",
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
    "slug": "terminator-2-judgment-day",
    "titulo": "O Exterminador do Futuro 2: O Julgamento Final",
    "titulo_nativo": null,
@@ -7280,6 +8363,54 @@ window.ESPECTRO_INDICE = {
    "entrada": "2026-11-08",
    "paises": [
     "FR",
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
+   "slug": "the-avengers-2012",
+   "titulo": "Os Vingadores: The Avengers",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "The Avengers",
+   "chave_slug": "the avengers",
+   "ano": 2012,
+   "diretor": "Joss Whedon",
+   "generos": [
+    "Ficção científica",
+    "Ação",
+    "Aventura"
+   ],
+   "imagens": {
+    "backdrop_path": "/9BBTo63ANSmhC4e6r62OJFuK2GL.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/9BBTo63ANSmhC4e6r62OJFuK2GL.jpg",
+    "/nNmJRkg8wWnRmzQDe2FwKbPIsJV.jpg",
+    "/gNDkw0SK7H5PkxgFHnuJt0VwqNy.jpg",
+    "/v3A0T4fAz8xRugAkfUVkxGLd377.jpg",
+    "/dIIfUfKjOIEZ1Rij0gfybh2VMyl.jpg",
+    "/8xonEDkmqUXNtPYS50qqMqPuyPf.jpg",
+    "/cEWjJID8r7dG1KPhCuNw7K4Sb1J.jpg",
+    "/gHSnOd3jQ4ylE37gKcSccB9UcdJ.jpg",
+    "/kRl1YHVAYw4yHy0j9bIQn3XPCB3.jpg",
+    "/nVWKpEt6jjhPwtxbV87Z2df6C8B.jpg",
+    "/pqHltWKiECNh5j1MO1zU7X3j54a.jpg",
+    "/vW6nrkNv2HV8aVEeNGOyyiNPaDb.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 4,
+    "medianas": 20,
+    "positivas": 76
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "comparacoes",
+   "estreia": "2012-04-25",
+   "entrada": "2026-12-15",
+   "paises": [
     "US"
    ],
    "logo": null,
@@ -8100,6 +9231,55 @@ window.ESPECTRO_INDICE = {
    "titulo_difere_do_logo": false
   },
   {
+   "slug": "the-hunger-games",
+   "titulo": "Jogos Vorazes",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "The Hunger Games",
+   "chave_slug": "the hunger games",
+   "ano": 2012,
+   "diretor": "Gary Ross",
+   "generos": [
+    "Ficção científica",
+    "Aventura",
+    "Ação",
+    "Thriller"
+   ],
+   "imagens": {
+    "backdrop_path": "/eVYChqJavS1DCXFeJE2lzVUMLKp.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/eVYChqJavS1DCXFeJE2lzVUMLKp.jpg",
+    "/3sndNmvdF0R8AeyCmVoNv8LKtNy.jpg",
+    "/4TnTvSvANCxkVRMJSYTC2Y0i4b1.jpg",
+    "/dK1653nyZ32ojGqO59P6m6cwHEf.jpg",
+    "/kISa8rR1DPaEH0y6kDCIU6L4WhA.jpg",
+    "/oMTICKEez4ujaOrUMSa3ttQIUl4.jpg",
+    "/8RYdQBLUqYC8WMoqxYlCTsjQmk6.jpg",
+    "/2uutVGIeaWVrT2xRFDX5rbwonqm.jpg",
+    "/9xIyyLMRbASStC0fxDacwD8iPQV.jpg",
+    "/fP4GZ3duLkWnB9egL8g6ijczORU.jpg",
+    "/lvMpUdm8E27txj1pc8eJwHerJd2.jpg",
+    "/uThcoXnqzbZd3YIpJZrrj6kEBAc.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 3,
+    "medianas": 17,
+    "positivas": 79
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "expectativa",
+   "estreia": "2012-03-12",
+   "entrada": "2026-12-15",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
    "slug": "the-incredibles",
    "titulo": "Os Incríveis",
    "titulo_nativo": null,
@@ -8292,7 +9472,7 @@ window.ESPECTRO_INDICE = {
    },
    "contraste": "valorativo",
    "eixos_acima": [],
-   "assunto_comum": "expectativa",
+   "assunto_comum": "ritmo",
    "estreia": "2001-12-18",
    "entrada": "2026-12-02",
    "paises": [
@@ -8400,6 +9580,55 @@ window.ESPECTRO_INDICE = {
    "entrada": "2026-11-08",
    "paises": [
     "NZ",
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
+  },
+  {
+   "slug": "the-mask-1994",
+   "titulo": "O Máskara",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "The Mask",
+   "chave_slug": "the mask",
+   "ano": 1994,
+   "diretor": "Chuck Russell",
+   "generos": [
+    "Comédia",
+    "Fantasia",
+    "Crime",
+    "Romance"
+   ],
+   "imagens": {
+    "backdrop_path": "/bQlw59HncOXX9alFlOYKHAvSnm.jpg",
+    "backdrop_largura": 2048,
+    "backdrop_altura": 1152
+   },
+   "stills": [
+    "/bQlw59HncOXX9alFlOYKHAvSnm.jpg",
+    "/80uHK2xWwjlOxmfJ1wQB09omAht.jpg",
+    "/dgRBKFdXOBn1fRKNaLbg0282Pfx.jpg",
+    "/qZkDZPYXMimZNF1x0jGYrgEnu0a.jpg",
+    "/74tAWSYLzfZIUo3u6zc4RqgYtzp.jpg",
+    "/inzBuXZjhonBylijoVwF4npG85G.jpg",
+    "/2mALxzlQxGKGIXaJkxxysIAqv2C.jpg",
+    "/56QmDDF80j7XWp0CSCjQEkkEFPO.jpg",
+    "/bvqxIYlqSsSNLZz1Gv9IpNLhqgX.jpg",
+    "/ixKu2i5RBM6mYlAVyd9C5Nrk68j.jpg",
+    "/pABkMNNxLDvh88E8V3dIONYwG2J.jpg",
+    "/sq81FpoY6Mprjxq4Pt18E0qOJha.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 9,
+    "medianas": 32,
+    "positivas": 59
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "atuacao",
+   "estreia": "1994-07-29",
+   "entrada": "2026-12-15",
+   "paises": [
     "US"
    ],
    "logo": null,
@@ -8799,7 +10028,7 @@ window.ESPECTRO_INDICE = {
    },
    "contraste": "valorativo",
    "eixos_acima": [],
-   "assunto_comum": "expectativa",
+   "assunto_comum": "tom_atmosfera",
    "estreia": "1957-02-16",
    "entrada": "2026-11-30",
    "paises": [
@@ -10262,6 +11491,55 @@ window.ESPECTRO_INDICE = {
     "titulo": "Zama"
    },
    "titulo_difere_do_logo": true
+  },
+  {
+   "slug": "zootopia",
+   "titulo": "Zootopia: Essa Cidade é o Bicho",
+   "titulo_nativo": null,
+   "titulo_letterboxd": "Zootopia",
+   "chave_slug": "zootopia",
+   "ano": 2016,
+   "diretor": "Byron Howard",
+   "generos": [
+    "Animação",
+    "Aventura",
+    "Família",
+    "Comédia"
+   ],
+   "imagens": {
+    "backdrop_path": "/9tOkjBEiiGcaClgJFtwocStZvIT.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160
+   },
+   "stills": [
+    "/9tOkjBEiiGcaClgJFtwocStZvIT.jpg",
+    "/p2fRZzxla6NoRbIH2KOZq0gHb5S.jpg",
+    "/6MiNruSzZI3EUlqTW9VdESmNgTK.jpg",
+    "/zUtjxddTcU3FjTlxPMwHyr27h7V.jpg",
+    "/ApJNL95MywEPMIg05Cd5Uo1meIP.jpg",
+    "/5aXKpLlgtyW14i9dl1Chj75RXeo.jpg",
+    "/9alksxPvecZKSHbH38qvZTnx1BG.jpg",
+    "/cNIaDYuo6GxK5uDA26C4GQdE3lL.jpg",
+    "/eMDN5wqiF9Hrm7qTsssKEPGSo3S.jpg",
+    "/jQnl3LNjQqrhYEY7TvaaPN3PzbZ.jpg",
+    "/pfj9o3viwl5lGgREBiZEWlRIhEI.jpg",
+    "/rgcgV2Qyd0cVu8SasknQfLUyEgd.jpg"
+   ],
+   "distribuicao": {
+    "negativas": 4,
+    "medianas": 21,
+    "positivas": 75
+   },
+   "contraste": "valorativo",
+   "eixos_acima": [],
+   "assunto_comum": "critica_social",
+   "estreia": "2016-02-11",
+   "entrada": "2026-12-15",
+   "paises": [
+    "US"
+   ],
+   "logo": null,
+   "titulo_difere_do_logo": false
   }
  ]
 };

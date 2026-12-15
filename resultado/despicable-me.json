@@ -1,0 +1,1356 @@
+{
+  "slug": "despicable-me",
+  "data_coleta": "2026-12-13T17:13:02-03:00",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 1446186,
+  "reviews_url": "https://letterboxd.com/film/despicable-me/reviews/",
+  "ficha": {
+    "titulo": "Meu Malvado Favorito",
+    "sinopse_oficial": "Um homem que adora todas as coisas diabólicas, o supervilão Gru traça um plano para roubar a lua. Rodeado de um exército de pequenos ajudantes e seu arsenal de armas e máquinas de guerra, Gru se prepara para destruir quem atravessar seu caminho. Mas ele não esperava pelo seu maior desafio: três adoráveis órfãs que querem ter Gru como pai.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Animação",
+      "Comédia",
+      "Crime",
+      "Ficção científica",
+      "Família"
+    ],
+    "duracao_min": 95,
+    "diretor": "Chris Renaud",
+    "diretor_transliterado": false,
+    "ano": 2010,
+    "data_estreia": "2010-07-08",
+    "fonte": "tmdb",
+    "tmdb_id": 20352,
+    "tmdb_fetched_at": "2026-12-15T03:16:40+00:00",
+    "poster_path": "/rYZzutMXxvirK9gK01iLo3Blaj3.jpg",
+    "poster_largura": 800,
+    "poster_altura": 1200,
+    "backdrop_paths": [
+      "/2XSeKDmIa2KxaiJy4J9e8FrIZhk.jpg",
+      "/b0kOBpReVQxfOnza0XLVF1Bv2l6.jpg",
+      "/l538TtaY6OgZmaFO7XHTfTMd65J.jpg",
+      "/oCFBzoJTke5NoyzK0E2EoBC52l6.jpg",
+      "/l9yEaPPKFgKgg2WRvMyGl8sCkeM.jpg",
+      "/xVEBLD278GuFZoPFskpD3dvdJlV.jpg",
+      "/4Q7QfL0NSapNWKW5ZOIliJ0tSc1.jpg",
+      "/hZEm6zRiZcJXomoPf3hq2XQTGWv.jpg",
+      "/akEYOvyvt1WhloOFG8bSXBYzDR4.jpg",
+      "/v4W554WRfWdWn1P9WJ9XYbXz36l.jpg"
+    ],
+    "backdrop_path": "/2XSeKDmIa2KxaiJy4J9e8FrIZhk.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160,
+    "poster_sem_texto_path": "/lHKWYswtJ1auQaeZQWjlwwWONuI.jpg",
+    "poster_sem_texto_largura": 2000,
+    "poster_sem_texto_altura": 3000,
+    "galeria_stills": [
+      {
+        "still_path": "/2XSeKDmIa2KxaiJy4J9e8FrIZhk.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/b0kOBpReVQxfOnza0XLVF1Bv2l6.jpg",
+        "still_largura": 2048,
+        "still_altura": 1152
+      },
+      {
+        "still_path": "/l9yEaPPKFgKgg2WRvMyGl8sCkeM.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/hZEm6zRiZcJXomoPf3hq2XQTGWv.jpg",
+        "still_largura": 2048,
+        "still_altura": 1152
+      },
+      {
+        "still_path": "/rsGmofDRBai2ML91mjQHGGkidQY.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/dm5WJFGfY4LxSQYEbTOofqwGVSO.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/7LuYujytHPCwS6ZKreKacmTSkyf.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/mRQnw1tQZDxgsE4BYVtzcOyhrIJ.jpg",
+        "still_largura": 2048,
+        "still_altura": 1152
+      },
+      {
+        "still_path": "/Aezbhyxjmk99yXsimmiAHDYZyOF.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/cp4VqdO4g6XbtY8M6OazQTljvVL.jpg",
+        "still_largura": 1280,
+        "still_altura": 720
+      },
+      {
+        "still_path": "/fmqdvPyvDOWdWsKgLRMNu5f32Dv.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/t45Tp7ApGwJNvMGJNzeXcX7baZQ.jpg",
+        "still_largura": 3200,
+        "still_altura": 1800
+      }
+    ],
+    "ano_fonte": null,
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "despicable-me",
+      "titulo_letterboxd": "Despicable Me",
+      "ano_letterboxd": 2010,
+      "tmdb_id_letterboxd": 20352,
+      "tmdb_id_escolhido": 20352,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "original_title",
+      "titulo_tmdb_correspondente": "Despicable Me",
+      "ano_tmdb": 2010,
+      "ano_divergente": false
+    },
+    "paises": [
+      "US"
+    ]
+  },
+  "distribuicao": {
+    "n_notas_total": 1446186,
+    "por_nivel": {
+      "0.5": 2956,
+      "1.0": 8990,
+      "1.5": 8222,
+      "2.0": 48228,
+      "2.5": 63757,
+      "3.0": 306377,
+      "3.5": 301704,
+      "4.0": 415874,
+      "4.5": 80584,
+      "5.0": 209494
+    },
+    "por_bucket": {
+      "negativas": 5,
+      "medianas": 26,
+      "positivas": 70
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "despicable-me",
+    "coletado_em": "2026-12-13T17:13:02-03:00",
+    "versao_coletor": "importacao_manual",
+    "ordenacao_usada": "importacao_manual",
+    "histograma_bruto": {
+      "0.5": 2956,
+      "1.0": 8990,
+      "1.5": 8222,
+      "2.0": 48228,
+      "2.5": 63757,
+      "3.0": 306377,
+      "3.5": 301704,
+      "4.0": 415874,
+      "4.5": 80584,
+      "5.0": 209494
+    },
+    "total_notas": 1446186,
+    "contagem_bruta_por_nivel": {
+      "0.5": 36,
+      "1.0": 36,
+      "1.5": 36,
+      "2.0": 36,
+      "2.5": 108,
+      "3.0": 108,
+      "3.5": 36,
+      "4.0": 36,
+      "4.5": 36,
+      "5.0": 36
+    },
+    "ano_lancamento": 2010,
+    "ano_fonte": "importacao_manual",
+    "identidade_letterboxd": {
+      "slug": "despicable-me",
+      "titulo": "Despicable Me",
+      "ano": 2010,
+      "tmdb_id_letterboxd": 20352,
+      "fonte": "importacao_manual"
+    },
+    "importacao_manual": {
+      "origem": "importacao_manual",
+      "importado_em": "2026-12-15T03:44:30+00:00",
+      "arquivos": {
+        "meta": {
+          "nome": "meta.json",
+          "sha256": "c29f311863288a608c18de9c54dc6f58c1baa371c72cb0358d3aeb96dc95c8a4"
+        },
+        "reviews": {
+          "nome": "reviews.jsonl",
+          "sha256": "4c963e7bfff963baf7b8e038366646f6833420416eca8a4c1b338e1942470d3f"
+        }
+      },
+      "n_linhas_arquivo": 504,
+      "n_linhas_descartadas": 0,
+      "linhas_descartadas": [],
+      "n_duplicadas_no_arquivo": 0,
+      "n_ja_existentes_por_id": 0,
+      "n_ja_existentes_por_url": 0,
+      "n_novas": 504,
+      "n_reviews_convertidas_de_html": 0,
+      "formato": "espectro-export-v1",
+      "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+      "reviews_sem_data": 30,
+      "janela_temporal": "nao_calculada (depende de data)",
+      "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+      "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+      "texto": "integral declarado pelo exportador (truncada=false)",
+      "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+      "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+    },
+    "paises_tmdb": [
+      "US"
+    ]
+  },
+  "origem_paginas": {},
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 27,
+      "composicao_alvo": {
+        "0.5": 2,
+        "1.0": 5,
+        "1.5": 5,
+        "2.0": 28
+      },
+      "composicao_atingida": {
+        "0.5": 7,
+        "1.0": 3,
+        "1.5": 9,
+        "2.0": 8
+      },
+      "cascata_por_degrau": {
+        "150": 27
+      },
+      "deficit_redistribuido": 9,
+      "distribuicao_pagina_origem": {
+        "n": 27,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 25,
+        "min": "2014-06-14",
+        "max": "2026-12-11",
+        "p5": "2021-03-05",
+        "p50": "2026-08-14",
+        "p95": "2026-11-30"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 7,
+          "n_alvo": 2,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 29,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 29,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 3,
+          "n_alvo": 5,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 32,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 32,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 9,
+          "n_alvo": 5,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 27,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 27,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 8,
+          "n_alvo": 28,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 28,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 28,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Humor e alívio cômico",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 27,
+          "exemplo_parafraseado": "As piadas são vazias e dependem de palhaçada física sem graça, e os Minions são vistos como barulhentos e irritantes em vez de engraçados.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Animação e estilo visual",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 27,
+          "exemplo_parafraseado": "A animação parece feia e datada, com movimentos rígidos e modelos de personagens desajeitados que não se comparam a outros estúdios.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Personagens e atuações de voz",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 27,
+          "exemplo_parafraseado": "Gru é criticado por ser sem graça e unidimensional, e a atuação de Steve Carell é considerada irritante e baseada apenas em sotaque.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Roteiro e desenvolvimento da história",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 27,
+          "exemplo_parafraseado": "O enredo é sem substância, cheio de eventos sem lógica e carece de tensão ou ritmo inteligente.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Arco de redenção e sentimentalismo",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 27,
+          "exemplo_parafraseado": "A transformação de Gru parece artificial e apressada, com o lado emocional soando falso e não convincente.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Os Minions",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 27,
+          "exemplo_parafraseado": "Os Minions são vistos como mascotes de marketing barulhentos e sem propósito narrativo, que atrapalham os momentos emocionais.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews negativas apontam para uma insatisfação generalizada com o humor, a animação datada e o desenvolvimento raso dos personagens. Este grupo destaca que o filme carece de substância, com piadas sem graça e um sentimentalismo forçado que não convence.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 5
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 32,
+      "composicao_alvo": {
+        "2.5": 7,
+        "3.0": 33
+      },
+      "composicao_atingida": {
+        "2.5": 16,
+        "3.0": 16
+      },
+      "cascata_por_degrau": {
+        "150": 32
+      },
+      "deficit_redistribuido": 9,
+      "distribuicao_pagina_origem": {
+        "n": 32,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 31,
+        "min": "2026-09-06",
+        "max": "2026-12-13",
+        "p5": "2026-10-04",
+        "p50": "2026-12-05",
+        "p95": "2026-12-11"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 16,
+          "n_alvo": 7,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 92,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 92,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 16,
+          "n_alvo": 33,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 92,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 92,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Humor e tom",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 32,
+          "exemplo_parafraseado": "O humor é visto como irregular, com piadas que às vezes funcionam e outras soam forçadas ou infantis, mas ainda assim diverte em certos momentos.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "O humor é visto como irregular, com piadas que às vezes funcionam e outras soam forçadas ou infantis, mas ainda assim diverte em alguns momentos."
+        },
+        {
+          "tema": "Nostalgia e infância",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 32,
+          "exemplo_parafraseado": "Reviews medianas destacam a nostalgia de ter assistido na infância, mas dizem que a experiência adulta é menos envolvente.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitas reviews medianas destacam a nostalgia de ter assistido na infância, mas dizem que a experiência adulta é menos envolvente."
+        },
+        {
+          "tema": "Personagens e relacionamentos",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 32,
+          "exemplo_parafraseado": "A relação de Gru com as meninas é elogiada como um dos pontos fortes, enquanto os Minions dividem opiniões e o vilão Vector é considerado fraco por espectadores.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A relação de Gru com as meninas é elogiada como um dos pontos fortes, enquanto os Minions dividem opiniões e o vilão Vector é considerado fraco por alguns."
+        },
+        {
+          "tema": "Animação e estilo visual",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 32,
+          "exemplo_parafraseado": "A animação é descrita como datada ou pouco polida, embora espectadores achem o estilo colorido e não convencional agradável.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A animação é descrita como datada ou pouco polida, embora alguns achem o estilo colorido e não convencional agradável."
+        },
+        {
+          "tema": "Roteiro e originalidade",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 32,
+          "exemplo_parafraseado": "O roteiro é visto como previsível, com uma trama que parece derivativa de outras animações e carece de profundidade.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Trilha sonora",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 32,
+          "exemplo_parafraseado": "A música é elogiada por espectadores como marcante, mas criticada por outros como irritante, especialmente a canção tema.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A música é elogiada por alguns como marcante, mas criticada por outros como irritante, especialmente a canção tema."
+        }
+      ],
+      "observacao_geral": "As reviews medianas apontam uma recepção morna: reconhecem o apelo nostálgico e alguns momentos divertidos, mas criticam o humor irregular, a animação datada e a falta de originalidade. Este grupo destaca que o filme funciona melhor para crianças ou para quem tem memórias afetivas, sem gerar entusiasmo generalizado.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 26
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 23,
+      "composicao_alvo": {
+        "3.5": 12,
+        "4.0": 17,
+        "4.5": 3,
+        "5.0": 8
+      },
+      "composicao_atingida": {
+        "3.5": 7,
+        "4.0": 5,
+        "4.5": 7,
+        "5.0": 4
+      },
+      "cascata_por_degrau": {
+        "150": 23
+      },
+      "deficit_redistribuido": 4,
+      "distribuicao_pagina_origem": {
+        "n": 23,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 22,
+        "min": "2026-11-29",
+        "max": "2026-12-13",
+        "p5": "2026-12-08",
+        "p50": "2026-12-11",
+        "p95": "2026-12-13"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 7,
+          "n_alvo": 12,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 28,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 28,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 5,
+          "n_alvo": 17,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 31,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 31,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 7,
+          "n_alvo": 3,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 28,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 28,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 4,
+          "n_alvo": 8,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 32,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 32,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Humor e diversão",
+          "mencoes_aproximadas": 14,
+          "n_reviews_analisadas": 23,
+          "exemplo_parafraseado": "Este grupo considera o filme engraçado tanto para crianças quanto para adultos, com destaque para as piadas dos Minions e para o vilão Vector.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Minions",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 23,
+          "exemplo_parafraseado": "As reviews positivas apontam os Minions como criaturas inspiradas e divertidas, que roubam a cena e são um dos pontos altos do longa.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Nostalgia e infância",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 23,
+          "exemplo_parafraseado": "Pessoas destacam que o filme marcou sua infância e continua sendo uma memória afetiva querida mesmo depois de anos.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias pessoas destacam que o filme marcou sua infância e continua sendo uma memória afetiva querida mesmo depois de anos."
+        },
+        {
+          "tema": "Arco do Gru e as meninas",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 23,
+          "exemplo_parafraseado": "Este grupo elogia a relação entre o protagonista e as filhas adotivas, vista como doce, madura e com um desenvolvimento emocional eficaz.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Vilão Vector",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 23,
+          "exemplo_parafraseado": "O antagonista Vector é citado como um dos melhores elementos do filme, sendo considerado muito engraçado.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "O antagonista Vector é frequentemente citado como um dos melhores elementos do filme, sendo considerado muito engraçado."
+        },
+        {
+          "tema": "Animação e visual",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 23,
+          "exemplo_parafraseado": "As reviews positivas destacam a qualidade da animação, descrita como bonita e eficaz, e apreciam o design dos personagens.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews positivas destacam principalmente o humor acessível a todas as idades, o carisma dos Minions e a nostalgia que o filme desperta em quem o assistiu na infância. Este grupo também elogia o arco emocional do protagonista e a química com as filhas adotivas, tratando a obra como um clássico divertido e afetivo.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 70
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 23,
+      "limiar_pp": 30.11
+    },
+    "margem_lift_pp": 30.11,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 5,
+            "de_n": 27,
+            "freq_pct": 18.5,
+            "lift_pp": 5.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 1,
+            "de_n": 32,
+            "freq_pct": 3.1,
+            "lift_pp": -15.4,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 3,
+            "de_n": 23,
+            "freq_pct": 13.0,
+            "lift_pp": -5.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 6,
+            "de_n": 27,
+            "freq_pct": 22.2,
+            "lift_pp": 9.2,
+            "acima_da_margem": false,
+            "tema": "Personagens e atuações de voz",
+            "exemplo_parafraseado": "Gru é criticado por ser sem graça e unidimensional, e a atuação de Steve Carell é considerada irritante e baseada apenas em sotaque.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 3,
+            "de_n": 32,
+            "freq_pct": 9.4,
+            "lift_pp": -12.8,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 3,
+            "de_n": 23,
+            "freq_pct": 13.0,
+            "lift_pp": -9.2,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 11,
+            "de_n": 27,
+            "freq_pct": 40.7,
+            "lift_pp": 25.1,
+            "acima_da_margem": false,
+            "tema": "Animação e estilo visual",
+            "exemplo_parafraseado": "A animação parece feia e datada, com movimentos rígidos e modelos de personagens desajeitados que não se comparam a outros estúdios.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 5,
+            "de_n": 32,
+            "freq_pct": 15.6,
+            "lift_pp": -25.1,
+            "acima_da_margem": false,
+            "tema": "Animação e estilo visual",
+            "exemplo_parafraseado": "A animação é descrita como datada ou pouco polida, embora espectadores achem o estilo colorido e não convencional agradável.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 3,
+            "de_n": 23,
+            "freq_pct": 13.0,
+            "lift_pp": -27.7,
+            "acima_da_margem": false,
+            "tema": "Animação e visual",
+            "exemplo_parafraseado": "As reviews positivas destacam a qualidade da animação, descrita como bonita e eficaz, e apreciam o design dos personagens.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 17,
+            "de_n": 27,
+            "freq_pct": 63.0,
+            "lift_pp": -5.8,
+            "acima_da_margem": false,
+            "tema": "Roteiro e desenvolvimento da história",
+            "exemplo_parafraseado": "O enredo é sem substância, cheio de eventos sem lógica e carece de tensão ou ritmo inteligente.",
+            "temas_no_mesmo_eixo": [
+              "Arco de redenção e sentimentalismo",
+              "Os Minions"
+            ]
+          },
+          "medianas": {
+            "mencoes": 22,
+            "de_n": 32,
+            "freq_pct": 68.8,
+            "lift_pp": 5.8,
+            "acima_da_margem": false,
+            "tema": "Personagens e relacionamentos",
+            "exemplo_parafraseado": "A relação de Gru com as meninas é elogiada como um dos pontos fortes, enquanto os Minions dividem opiniões e o vilão Vector é considerado fraco por espectadores.",
+            "temas_no_mesmo_eixo": [
+              "Roteiro e originalidade"
+            ]
+          },
+          "positivas": {
+            "mencoes": 14,
+            "de_n": 23,
+            "freq_pct": 60.9,
+            "lift_pp": -7.9,
+            "acima_da_margem": false,
+            "tema": "Minions",
+            "exemplo_parafraseado": "As reviews positivas apontam os Minions como criaturas inspiradas e divertidas, que roubam a cena e são um dos pontos altos do longa.",
+            "temas_no_mesmo_eixo": [
+              "Arco do Gru e as meninas",
+              "Vilão Vector"
+            ]
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 3,
+            "de_n": 27,
+            "freq_pct": 11.1,
+            "lift_pp": -4.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 5,
+            "de_n": 32,
+            "freq_pct": 15.6,
+            "lift_pp": 4.5,
+            "acima_da_margem": false,
+            "tema": "Trilha sonora",
+            "exemplo_parafraseado": "A música é elogiada por espectadores como marcante, mas criticada por outros como irritante, especialmente a canção tema.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 1,
+            "de_n": 23,
+            "freq_pct": 4.3,
+            "lift_pp": -11.3,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 10,
+            "de_n": 27,
+            "freq_pct": 37.0,
+            "lift_pp": -2.1,
+            "acima_da_margem": false,
+            "tema": "Humor e alívio cômico",
+            "exemplo_parafraseado": "As piadas são vazias e dependem de palhaçada física sem graça, e os Minions são vistos como barulhentos e irritantes em vez de engraçados.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 11,
+            "de_n": 32,
+            "freq_pct": 34.4,
+            "lift_pp": -4.8,
+            "acima_da_margem": false,
+            "tema": "Humor e tom",
+            "exemplo_parafraseado": "O humor é visto como irregular, com piadas que às vezes funcionam e outras soam forçadas ou infantis, mas ainda assim diverte em certos momentos.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 9,
+            "de_n": 23,
+            "freq_pct": 39.1,
+            "lift_pp": 2.1,
+            "acima_da_margem": false,
+            "tema": "Humor e diversão",
+            "exemplo_parafraseado": "Este grupo considera o filme engraçado tanto para crianças quanto para adultos, com destaque para as piadas dos Minions e para o vilão Vector.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 8,
+            "de_n": 27,
+            "freq_pct": 29.6,
+            "lift_pp": -9.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 10,
+            "de_n": 32,
+            "freq_pct": 31.2,
+            "lift_pp": -7.9,
+            "acima_da_margem": false,
+            "tema": "Nostalgia e infância",
+            "exemplo_parafraseado": "Reviews medianas destacam a nostalgia de ter assistido na infância, mas dizem que a experiência adulta é menos envolvente.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 9,
+            "de_n": 23,
+            "freq_pct": 39.1,
+            "lift_pp": 7.9,
+            "acima_da_margem": false,
+            "tema": "Nostalgia e infância",
+            "exemplo_parafraseado": "Pessoas destacam que o filme marcou sua infância e continua sendo uma memória afetiva querida mesmo depois de anos.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 13,
+            "de_n": 27,
+            "freq_pct": 48.1,
+            "lift_pp": -1.9,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 16,
+            "de_n": 32,
+            "freq_pct": 50.0,
+            "lift_pp": 1.9,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 10,
+            "de_n": 23,
+            "freq_pct": 43.5,
+            "lift_pp": -6.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 7,
+            "de_n": 27,
+            "freq_pct": 25.9,
+            "lift_pp": -8.4,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 11,
+            "de_n": 32,
+            "freq_pct": 34.4,
+            "lift_pp": 8.4,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 4,
+            "de_n": 23,
+            "freq_pct": 17.4,
+            "lift_pp": -17.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 11,
+            "de_n": 27,
+            "freq_pct": 40.7,
+            "lift_pp": 19.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 6,
+            "de_n": 32,
+            "freq_pct": 18.8,
+            "lift_pp": -22.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 5,
+            "de_n": 23,
+            "freq_pct": 21.7,
+            "lift_pp": -19.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      }
+    ],
+    "contraste": "valorativo",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "execucoes/lotes/14-19-2026-12-15/despicable-me/classificacao/consenso_verificado.jsonl",
+      "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  },
+  "proveniencia_llm": {
+    "sintese": {
+      "provider": "featherless",
+      "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "rotulagem": {
+      "provider": "featherless",
+      "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "classificacao": {
+      "fonte": "execucoes/lotes/14-19-2026-12-15/despicable-me/classificacao/consenso_verificado.jsonl",
+      "sha256": "16d6c26baeafc4435c0799f5b9892ee06ab3a03999f7e202e9ca6806bd3f92c5"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "busca graça que agrade à criançada e também aos adultos",
+        "tema_origem": "POS-A",
+        "bucket_origem": "positivas",
+        "tema_texto": "Humor e diversão",
+        "rotulo_forca": "a maioria"
+      },
+      {
+        "texto": "aprecia criaturas cômicas inspiradas que roubam a cena",
+        "tema_origem": "POS-B",
+        "bucket_origem": "positivas",
+        "tema_texto": "Minions",
+        "rotulo_forca": "cerca de metade"
+      },
+      {
+        "texto": "guarda carinho por um filme que marcou sua infância",
+        "tema_origem": "POS-C",
+        "bucket_origem": "positivas",
+        "tema_texto": "Nostalgia e infância",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "valoriza animação bonita e eficaz com design de personagens caprichado",
+        "tema_origem": "POS-F",
+        "bucket_origem": "positivas",
+        "tema_texto": "Animação e visual",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "dispensa piadas vazias e palhaçada física sem graça",
+        "tema_origem": "NEG-A",
+        "bucket_origem": "negativas",
+        "tema_texto": "Humor e alívio cômico",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "se incomoda com animação de aparência datada e movimentos rígidos",
+        "tema_origem": "NEG-B",
+        "bucket_origem": "negativas",
+        "tema_texto": "Animação e estilo visual",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "evita protagonista sem graça e atuação de voz irritante e monocromática",
+        "tema_origem": "NEG-C",
+        "bucket_origem": "negativas",
+        "tema_texto": "Personagens e atuações de voz",
+        "rotulo_forca": "muitos"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 70,
+        "peso_texto": "~70% das notas",
+        "nota_de_amostra": "amostra pequena"
+      },
+      "talvez_evite": {
+        "peso_pct": 5,
+        "peso_texto": "~5% das notas",
+        "nota_de_amostra": "amostra pequena"
+      }
+    },
+    "peso_meio": {
+      "pct": 26,
+      "texto": "~26% das notas ficaram no meio-termo"
+    },
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C",
+        "POS-F"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [],
+      "talvez_evite": []
+    },
+    "descartadas": [],
+    "sem_condicao_publicavel": [],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": {
+      "n_reprovadas": 1,
+      "n_aplicadas": 1,
+      "n_saltadas_pelo_modelo": 0,
+      "n_descartadas": 0,
+      "n_recusadas_pelo_modelo": 0
+    },
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 4,
+    "indice_escolhido": 1,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 7,
+        "n_flags": 6,
+        "flags": [
+          "comprimento",
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 7,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 7
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 7,
+        "n_flags": 1,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 7,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 7
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 7,
+        "n_flags": 2,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 7,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 7
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 16290,
+      "completion_tokens": 891,
+      "cache_hit_tokens": 15360,
+      "cache_miss_tokens": 930
+    },
+    "latencia_s": 13.62,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

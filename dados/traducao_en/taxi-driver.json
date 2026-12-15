@@ -4,7 +4,6 @@
  "fonte_sha256": "3a97d5b451f400f1c1803c67c6397d6a8642f8117a0124467d3f2ba9e2c0945b",
  "titulo_en": "Taxi Driver",
  "textos": {
-  "ritmo lento e tédio": "slow pace and boredom",
   "O filme é arrastado e entediante, com diálogos monótonos e uma sensação de que nada acontece, levando o espectador a acelerar a reprodução ou quase dormir.": "The film is dragging and boring, with monotonous dialogue and a feeling that nothing happens, leading viewers to speed up playback or nearly fall asleep.",
   "protagonista moralmente repulsivo": "morally repulsive protagonist",
   "O personagem principal é visto como doentio, nojento e desconectado da realidade, gerando desconforto e preocupação em quem admira o filme.": "The main character is seen as sick, disgusting and disconnected from reality, causing discomfort and concern about those who admire the film.",
@@ -44,5 +43,7 @@
   "rejeita narrativas que normalizam obsessão violenta e fantasia masculina": "reject narratives that normalize violent obsession and male fantasy",
   "mesmo com boa fotografia e música, considera esses elementos insuficientes": "find good cinematography and music not enough to make up for the rest"
  },
- "_orfaos": {}
+ "_orfaos": {
+  "ritmo lento e tédio": "slow pace and boredom"
+ }
 }

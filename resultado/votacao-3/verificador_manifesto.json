@@ -3,7 +3,7 @@
  "passada": 1,
  "eixo": "impacto_emocional",
  "fonte": "resultado/votacao-3/consenso.jsonl",
- "fonte_n_linhas": 25201,
+ "fonte_n_linhas": 27621,
  "n_candidatas": 11825,
  "n_verificadas": 11798,
  "n_falharam": 37,
@@ -918,6 +918,271 @@
     "consenso_verificado_sha256": "2c66079c6fcc689923d41cd1a2bcc9bc409d39b29bfa4d242e12d3438d0c4a1a",
     "n_linhas": 82,
     "n_removidas": 82
+   }
+  ]
+ },
+ "incorporacao_importacao_14-19-2026-12-15": {
+  "descricao": "Filmes importados à mão (14-19-2026-12-15), classificados por filme com DeepSeek-V4.1-Flash-1017 via Featherless (3 passadas + verificador); linhas ACRESCENTADAS aos dois consensos.",
+  "filmes": [
+   {
+    "origem": "importacao_manual",
+    "slug": "about-time",
+    "consenso": "execucoes/lotes/14-19-2026-12-15/about-time/classificacao/consenso.jsonl",
+    "consenso_sha256": "73e00e70efbfa418e49a242ecc68817d4d41614cae12243738800c3a97af44d1",
+    "consenso_verificado": "execucoes/lotes/14-19-2026-12-15/about-time/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "0e6bcae0867344d5769352a46a87f7427a45a7d73afe90f8fb4b6a569fcaf469",
+    "n_linhas": 109,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "aliens",
+    "consenso": "execucoes/lotes/14-19-2026-12-15/aliens/classificacao/consenso.jsonl",
+    "consenso_sha256": "30da7a5acdafff34e5e4321d19b7f4052ec60f28758d223016c35550611e0b8d",
+    "consenso_verificado": "execucoes/lotes/14-19-2026-12-15/aliens/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "e3a16c2c97ff7ccb85d45ad688fd4754e062342b75b8e72836823892edbb48ba",
+    "n_linhas": 120,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "amelie",
+    "consenso": "execucoes/lotes/14-19-2026-12-15/amelie/classificacao/consenso.jsonl",
+    "consenso_sha256": "f0e8b3bcd87f23599fa9c6bee8e02c663d6d594884aa125c35a5ecb3f678530c",
+    "consenso_verificado": "execucoes/lotes/14-19-2026-12-15/amelie/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "9b6ec8aa6827c8e44bf3b254b9616b3bb3ef222a916c2626f6c5f02ecfa63b2d",
+    "n_linhas": 93,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "black-panther",
+    "consenso": "execucoes/lotes/14-19-2026-12-15/black-panther/classificacao/consenso.jsonl",
+    "consenso_sha256": "cc2352046c73ff1138ddc2d6958ca90d4bab3bba35c60cfa795aeada2ba64cab",
+    "consenso_verificado": "execucoes/lotes/14-19-2026-12-15/black-panther/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "49585343e8060f9c3b12493ed956b9d9e2b6062c35f898d3b206e0f093c74472",
+    "n_linhas": 105,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "black-swan",
+    "consenso": "execucoes/lotes/14-19-2026-12-15/black-swan/classificacao/consenso.jsonl",
+    "consenso_sha256": "6865e71f10b41766d6b1f7e8931a47488aa05b12aee2411f7944a426957274c7",
+    "consenso_verificado": "execucoes/lotes/14-19-2026-12-15/black-swan/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "f22ad2a4c493d94de3cb32b3cf3640c902f0d29cd2fb7f4ddeb5a140ad8a420f",
+    "n_linhas": 108,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "bruce-almighty",
+    "consenso": "execucoes/lotes/14-19-2026-12-15/bruce-almighty/classificacao/consenso.jsonl",
+    "consenso_sha256": "1849f43998712543c3ab890dddb8dc87007326f416f24e4fd11f36d702edad03",
+    "consenso_verificado": "execucoes/lotes/14-19-2026-12-15/bruce-almighty/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "98d4f2b02d51ef485e7290fd7c385ab9db0444f6d3b357db4ebc3af905cc75ea",
+    "n_linhas": 90,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "despicable-me",
+    "consenso": "execucoes/lotes/14-19-2026-12-15/despicable-me/classificacao/consenso.jsonl",
+    "consenso_sha256": "36bf4eedfcdb61097aaa96fdaee1ac225b30a7851e14e625d4793aa8ca18826a",
+    "consenso_verificado": "execucoes/lotes/14-19-2026-12-15/despicable-me/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "16d6c26baeafc4435c0799f5b9892ee06ab3a03999f7e202e9ca6806bd3f92c5",
+    "n_linhas": 82,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "frozen-2013",
+    "consenso": "execucoes/lotes/14-19-2026-12-15/frozen-2013/classificacao/consenso.jsonl",
+    "consenso_sha256": "233da2453778e06b6a3e15934f46f51ba5b680f167767811eb85e4087807394b",
+    "consenso_verificado": "execucoes/lotes/14-19-2026-12-15/frozen-2013/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "9b29a4421df41bb6e5a23790f86191543d961a139e79ec2e045878b77948ab3b",
+    "n_linhas": 83,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "gravity-2013",
+    "consenso": "execucoes/lotes/14-19-2026-12-15/gravity-2013/classificacao/consenso.jsonl",
+    "consenso_sha256": "bcffdcbab8788621b77f434fadcb27b3eefbd67dfc988b75c9393b25d8085d75",
+    "consenso_verificado": "execucoes/lotes/14-19-2026-12-15/gravity-2013/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "19408f78b2fb9bd3fd52c75441ff08da4755558aa715e1a76e2fb2e5508c362b",
+    "n_linhas": 116,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "inside-out-2-2024",
+    "consenso": "execucoes/lotes/14-19-2026-12-15/inside-out-2-2024/classificacao/consenso.jsonl",
+    "consenso_sha256": "df44c206f0789e92dae722b815857bd4da37ae56e148126c3a8a1df2db79b0e6",
+    "consenso_verificado": "execucoes/lotes/14-19-2026-12-15/inside-out-2-2024/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "30f5a64287a7a577f69962f63c68d836aadbfb749f9b7257553fa0b32169009b",
+    "n_linhas": 62,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "iron-man-2008",
+    "consenso": "execucoes/lotes/14-19-2026-12-15/iron-man-2008/classificacao/consenso.jsonl",
+    "consenso_sha256": "1d6a2fc42ca20e2bd79ddab75602cbf8963110a8305c2c1760a59f6e92e8a4d9",
+    "consenso_verificado": "execucoes/lotes/14-19-2026-12-15/iron-man-2008/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "bde0cd07884ad4c1c58d06b931b5f2d7272b6f3f10b6aedaac4ed961485624da",
+    "n_linhas": 101,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "it-2017",
+    "consenso": "execucoes/lotes/14-19-2026-12-15/it-2017/classificacao/consenso.jsonl",
+    "consenso_sha256": "2ac00dbb826636558bdf230a267b709d604e42d65c42bd9ec040d156ebc92291",
+    "consenso_verificado": "execucoes/lotes/14-19-2026-12-15/it-2017/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "24cf411f228ed2472a56c915fbd9516af44be5a931aaf73e097333d1f6bf5220",
+    "n_linhas": 76,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "jaws",
+    "consenso": "execucoes/lotes/14-19-2026-12-15/jaws/classificacao/consenso.jsonl",
+    "consenso_sha256": "eb32beb14dbfa6da3a04abab6ce919f4ae059e083e991c6e72530e04d18f67c8",
+    "consenso_verificado": "execucoes/lotes/14-19-2026-12-15/jaws/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "2d163d10634442292ba228a0fd91e17075397a95020fdd39f9c13ce7e67de762",
+    "n_linhas": 91,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "john-wick",
+    "consenso": "execucoes/lotes/14-19-2026-12-15/john-wick/classificacao/consenso.jsonl",
+    "consenso_sha256": "420d8589118b9293ae26e381caf6b9c125443cf8327d09a0c68b2f1cef49e027",
+    "consenso_verificado": "execucoes/lotes/14-19-2026-12-15/john-wick/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "8aacb52c69ee752ac39ce8e2b919ff557de22baeeda5d5d8fd417415da8f7211",
+    "n_linhas": 83,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "kung-fu-panda",
+    "consenso": "execucoes/lotes/14-19-2026-12-15/kung-fu-panda/classificacao/consenso.jsonl",
+    "consenso_sha256": "73d62d96f51e868893faad80148b9e5bdaa89c2fc4fae7baedcfca07450421b0",
+    "consenso_verificado": "execucoes/lotes/14-19-2026-12-15/kung-fu-panda/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "9f4a510b2a86f802fbf8f85959e5f35dab1deedef80591041fcb250dfff7c815",
+    "n_linhas": 85,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "mean-girls",
+    "consenso": "execucoes/lotes/14-19-2026-12-15/mean-girls/classificacao/consenso.jsonl",
+    "consenso_sha256": "b3d981308c057c709df306236a677e2dc4b9f3ed0776a4a322f8d83fe486d322",
+    "consenso_verificado": "execucoes/lotes/14-19-2026-12-15/mean-girls/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "558f0fba96c17001440901c940cdaf6b3c837f1533d39a01fe22d6c4d6334c48",
+    "n_linhas": 62,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "minority-report",
+    "consenso": "execucoes/lotes/14-19-2026-12-15/minority-report/classificacao/consenso.jsonl",
+    "consenso_sha256": "ed5ddb7aeab5edfa7713c0a36436a26bb2a3a1727c858c5e79e549a2f088234f",
+    "consenso_verificado": "execucoes/lotes/14-19-2026-12-15/minority-report/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "ed0620b847a5b4ae18c596be564dad769685488a3a10e4b85c9369a2b49e4164",
+    "n_linhas": 120,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "monsters-inc",
+    "consenso": "execucoes/lotes/14-19-2026-12-15/monsters-inc/classificacao/consenso.jsonl",
+    "consenso_sha256": "fa2fa7119093798c6076c271b1be2e139edfb9b946d94a92817e1758a23da15c",
+    "consenso_verificado": "execucoes/lotes/14-19-2026-12-15/monsters-inc/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "943806921559e43479a9dcc50b2d3509b8e499abfe63d2a8bf0e3111010b1724",
+    "n_linhas": 55,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "my-neighbor-totoro",
+    "consenso": "execucoes/lotes/14-19-2026-12-15/my-neighbor-totoro/classificacao/consenso.jsonl",
+    "consenso_sha256": "081dd3787d7d280a3f1268a19a30eb70580d5d141fb95bbb97af207d8433b3da",
+    "consenso_verificado": "execucoes/lotes/14-19-2026-12-15/my-neighbor-totoro/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "18e48078c5dc3390430d8f3eab2b29cd7f7d270c530306356a1cf2d791f091cc",
+    "n_linhas": 92,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "pride-prejudice",
+    "consenso": "execucoes/lotes/14-19-2026-12-15/pride-prejudice/classificacao/consenso.jsonl",
+    "consenso_sha256": "a2c7532dba75d26c7c633279dadbea5a0534db0c92e88583855068f468dcc533",
+    "consenso_verificado": "execucoes/lotes/14-19-2026-12-15/pride-prejudice/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "4e3d2783f1a5203fbdb2911f2f198bfb9b1be654e4a82391ab397b93122a2833",
+    "n_linhas": 104,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "spider-man-2",
+    "consenso": "execucoes/lotes/14-19-2026-12-15/spider-man-2/classificacao/consenso.jsonl",
+    "consenso_sha256": "6619641c1caf66e287c3f85b2ab8aac5be27701ffdff30dfa9aa4cce2ae1e5c8",
+    "consenso_verificado": "execucoes/lotes/14-19-2026-12-15/spider-man-2/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "7b16d28064bd6325a16e47c3aec514f62a38973527a244e24e12e96fff35bab4",
+    "n_linhas": 102,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "tenet",
+    "consenso": "execucoes/lotes/14-19-2026-12-15/tenet/classificacao/consenso.jsonl",
+    "consenso_sha256": "d49514bc4333491b3e0d41357c5d4ffaf773e325f8f54e2d7bc62163e4b75bfb",
+    "consenso_verificado": "execucoes/lotes/14-19-2026-12-15/tenet/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "e511838d7374bdc2d6a5983cf187641af741b4f8c40f54fa723a174d4d61bfe7",
+    "n_linhas": 111,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "the-avengers-2012",
+    "consenso": "execucoes/lotes/14-19-2026-12-15/the-avengers-2012/classificacao/consenso.jsonl",
+    "consenso_sha256": "ba97badde1e4eff0aeb9f8f6e6b8590df0077216928d6999032cea6daa99c597",
+    "consenso_verificado": "execucoes/lotes/14-19-2026-12-15/the-avengers-2012/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "ac5d045acca518c905d81bbb5f043a1715d412924b9b5bbd42d0bb3ff1ae9fc6",
+    "n_linhas": 108,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "the-hunger-games",
+    "consenso": "execucoes/lotes/14-19-2026-12-15/the-hunger-games/classificacao/consenso.jsonl",
+    "consenso_sha256": "66de6a985eb887bd2c92c9efa9cfbbccbaddb08e6445c93965d21b0c337dfa66",
+    "consenso_verificado": "execucoes/lotes/14-19-2026-12-15/the-hunger-games/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "5261082fd2cb25a6b4194531a5bd9178e9f0675f753c79501d3752bb7c2440dc",
+    "n_linhas": 105,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "the-mask-1994",
+    "consenso": "execucoes/lotes/14-19-2026-12-15/the-mask-1994/classificacao/consenso.jsonl",
+    "consenso_sha256": "c62a15cf605155e8c2c3f64d1b70c55bd0a30db427847c438f6f5cb3189805bb",
+    "consenso_verificado": "execucoes/lotes/14-19-2026-12-15/the-mask-1994/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "f39c99660a9e707f80c0e61efcfe5838f62846d8ccd4a1a04e329b7d6273de06",
+    "n_linhas": 95,
+    "n_removidas": 0
+   },
+   {
+    "origem": "importacao_manual",
+    "slug": "zootopia",
+    "consenso": "execucoes/lotes/14-19-2026-12-15/zootopia/classificacao/consenso.jsonl",
+    "consenso_sha256": "afc446b4081d8ce58c407f293b2c2e6e92f1a76f685a917f0dc8b0c33c3e0820",
+    "consenso_verificado": "execucoes/lotes/14-19-2026-12-15/zootopia/classificacao/consenso_verificado.jsonl",
+    "consenso_verificado_sha256": "e75dff70f6ff6062d76994f501760ea9a867a63ce979cb10df7edbeca5770374",
+    "n_linhas": 62,
+    "n_removidas": 0
    }
   ]
  }

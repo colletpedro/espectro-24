@@ -1,0 +1,1334 @@
+{
+  "slug": "black-panther",
+  "data_coleta": "2026-12-07T02:39:24-03:00",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 3253038,
+  "reviews_url": "https://letterboxd.com/film/black-panther/reviews/",
+  "ficha": {
+    "titulo": "Pantera Negra",
+    "sinopse_oficial": "O príncipe T'Challa retorna a Wakanda para ser coroado rei. Assumindo o manto de Pantera Negra, ele vai à caça de um vilão que roubou um precioso metal de seu país.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Ação",
+      "Aventura",
+      "Ficção científica"
+    ],
+    "duracao_min": 134,
+    "diretor": "Ryan Coogler",
+    "diretor_transliterado": false,
+    "ano": 2018,
+    "data_estreia": "2018-02-13",
+    "fonte": "tmdb",
+    "tmdb_id": 284054,
+    "tmdb_fetched_at": "2026-12-15T03:11:30+00:00",
+    "poster_path": "/ubXNpxL2ASSzY0f8Hxv08pOsV2L.jpg",
+    "poster_largura": 2000,
+    "poster_altura": 3000,
+    "backdrop_paths": [
+      "/b6ZJZHUdMEFECvGiDpJjlfUWela.jpg",
+      "/19Ed4XgjahPm4U8JT7SnntERIlt.jpg",
+      "/6ELJEzQJ3Y45HczvreC3dg0GV5R.jpg",
+      "/AlFqBwJnokrp9zWTXOUv7uhkaeq.jpg",
+      "/tM5BDQvwh9QiHC6f57EFpFKrtDW.jpg",
+      "/sIwFcU1pql5a3LdZGxsRKi9JfTL.jpg",
+      "/ut3n6iLMF79vDqyKFU6PeojZZpQ.jpg",
+      "/4K92giNstjy4Waz35bAsqt83J1F.jpg",
+      "/mjVIlewPMlmTR6PCggsasmaMcac.jpg",
+      "/rEiSqfegPxnWsCkmn8BmYCeJLBF.jpg"
+    ],
+    "backdrop_path": "/b6ZJZHUdMEFECvGiDpJjlfUWela.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160,
+    "poster_sem_texto_path": "/8xx5qgBlWqJ29w2j0349k9g1FTR.jpg",
+    "poster_sem_texto_largura": 2000,
+    "poster_sem_texto_altura": 3000,
+    "galeria_stills": [
+      {
+        "still_path": "/b6ZJZHUdMEFECvGiDpJjlfUWela.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/19Ed4XgjahPm4U8JT7SnntERIlt.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/qa19iadlQM0qoNTuyd3ZgHIZ70i.jpg",
+        "still_largura": 1500,
+        "still_altura": 843
+      },
+      {
+        "still_path": "/1t4fv4sYce7vV8m2uOwyKr4xHhU.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/4ixKwZvOaAtFVdlj8q5E408QLO1.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/8iBM1g0dQroU08QopWcYtQqLFGX.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/bJbCtLQRwPqRNHoX5pTMDPFyTfn.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/gmz6IbzpKeYArMl1CsibZtFeWBO.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/ktES1b5LCT6PHmtn4HXPfBjqmcu.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/pigBMvADhjpkHRokFBQ5T6Nq0tn.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/sulbLKvAZ6PmiV1B6LydcSllMDv.jpg",
+        "still_largura": 1424,
+        "still_altura": 801
+      },
+      {
+        "still_path": "/wbIzRz0ERKOgKlOBaeA8dKqB7nA.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      }
+    ],
+    "ano_fonte": null,
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "black-panther",
+      "titulo_letterboxd": "Black Panther",
+      "ano_letterboxd": 2018,
+      "tmdb_id_letterboxd": 284054,
+      "tmdb_id_escolhido": 284054,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "original_title",
+      "titulo_tmdb_correspondente": "Black Panther",
+      "ano_tmdb": 2018,
+      "ano_divergente": false
+    },
+    "paises": [
+      "US"
+    ],
+    "logo": null,
+    "titulo_difere_do_logo": false
+  },
+  "distribuicao": {
+    "n_notas_total": 3253038,
+    "por_nivel": {
+      "0.5": 9082,
+      "1.0": 25889,
+      "1.5": 19887,
+      "2.0": 115182,
+      "2.5": 130379,
+      "3.0": 576057,
+      "3.5": 532384,
+      "4.0": 997664,
+      "4.5": 263788,
+      "5.0": 582726
+    },
+    "por_bucket": {
+      "negativas": 5,
+      "medianas": 22,
+      "positivas": 73
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "black-panther",
+    "coletado_em": "2026-12-07T02:39:24-03:00",
+    "versao_coletor": "importacao_manual",
+    "ordenacao_usada": "importacao_manual",
+    "histograma_bruto": {
+      "0.5": 9082,
+      "1.0": 25889,
+      "1.5": 19887,
+      "2.0": 115182,
+      "2.5": 130379,
+      "3.0": 576057,
+      "3.5": 532384,
+      "4.0": 997664,
+      "4.5": 263788,
+      "5.0": 582726
+    },
+    "total_notas": 3253038,
+    "contagem_bruta_por_nivel": {
+      "0.5": 36,
+      "1.0": 36,
+      "1.5": 36,
+      "2.0": 36,
+      "2.5": 108,
+      "3.0": 108,
+      "3.5": 36,
+      "4.0": 36,
+      "4.5": 36,
+      "5.0": 36
+    },
+    "ano_lancamento": 2018,
+    "ano_fonte": "importacao_manual",
+    "identidade_letterboxd": {
+      "slug": "black-panther",
+      "titulo": "Black Panther",
+      "ano": 2018,
+      "tmdb_id_letterboxd": 284054,
+      "fonte": "importacao_manual"
+    },
+    "importacao_manual": {
+      "origem": "importacao_manual",
+      "importado_em": "2026-12-15T03:31:47+00:00",
+      "arquivos": {
+        "meta": {
+          "nome": "meta.json",
+          "sha256": "e14be030e8a7c852f54cb44b35f1db858dd097b423264ddad943f678ab90a1a7"
+        },
+        "reviews": {
+          "nome": "reviews.jsonl",
+          "sha256": "a17fce9874e3005aeab3c0085e3cacc7998709c623ad712e679c84053c555ce2"
+        }
+      },
+      "n_linhas_arquivo": 504,
+      "n_linhas_descartadas": 0,
+      "linhas_descartadas": [],
+      "n_duplicadas_no_arquivo": 0,
+      "n_ja_existentes_por_id": 0,
+      "n_ja_existentes_por_url": 0,
+      "n_novas": 504,
+      "n_reviews_convertidas_de_html": 0,
+      "formato": "espectro-export-v1",
+      "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+      "reviews_sem_data": 15,
+      "janela_temporal": "nao_calculada (depende de data)",
+      "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+      "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+      "texto": "integral declarado pelo exportador (truncada=false)",
+      "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+      "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+    },
+    "paises_tmdb": [
+      "US"
+    ]
+  },
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 31,
+      "composicao_alvo": {
+        "0.5": 2,
+        "1.0": 6,
+        "1.5": 5,
+        "2.0": 27
+      },
+      "composicao_atingida": {
+        "0.5": 9,
+        "1.0": 7,
+        "1.5": 10,
+        "2.0": 5
+      },
+      "cascata_por_degrau": {
+        "150": 31
+      },
+      "deficit_redistribuido": 13,
+      "distribuicao_pagina_origem": {
+        "n": 31,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 30,
+        "min": "2018-02-22",
+        "max": "2026-12-07",
+        "p5": "2018-11-04",
+        "p50": "2026-11-28",
+        "p95": "2026-12-06"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 9,
+          "n_alvo": 2,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 27,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 27,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 7,
+          "n_alvo": 6,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 28,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 28,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 10,
+          "n_alvo": 5,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 26,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 26,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 5,
+          "n_alvo": 27,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 30,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 30,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "CGI e efeitos visuais de baixa qualidade",
+          "mencoes_aproximadas": 15,
+          "n_reviews_analisadas": 31,
+          "exemplo_parafraseado": "Os efeitos especiais são criticados como fracos, com telas verdes evidentes e CGI que chega a ser descrito como o pior do universo Marvel.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Ritmo lento e longa duração",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 31,
+          "exemplo_parafraseado": "As reviews apontam que o filme é arrastado e longo demais, com cenas que parecem se estender sem necessidade e tornam a experiência cansativa.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Roteiro fraco e falta de desenvolvimento",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 31,
+          "exemplo_parafraseado": "O roteiro é considerado pobre, com motivações confusas e uma trama que não se sustenta, além de diálogos e escolhas narrativas pouco convincentes.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Atuações ruins (exceto Michael B. Jordan)",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 31,
+          "exemplo_parafraseado": "As atuações são criticadas como fracas, com destaque negativo para o elenco de apoio e para o protagonista, enquanto Michael B. Jordan é poupado como único ponto positivo.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Críticas políticas e representação cultural",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 31,
+          "exemplo_parafraseado": "Reviews acusam o filme de propaganda e de reforçar estereótipos racistas, além de considerar a representação de Wakanda problemática e superficial.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews acusam o filme de propaganda e de reforçar estereótipos racistas, além de considerar a representação de Wakanda problemática e superficial."
+        },
+        {
+          "tema": "Trilha sonora e som mal utilizados",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 31,
+          "exemplo_parafraseado": "A mistura de sons tradicionais com rap é vista como desarmônica, e problemas de áudio e mixagem são mencionados como falhas que prejudicam a experiência.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews negativas analisadas destacam principalmente falhas técnicas, como CGI ruim e ritmo arrastado, além de críticas ao roteiro e às atuações. Este grupo também aponta problemas políticos e de representação, demonstrando uma insatisfação generalizada com a execução do filme.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 5
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "2.5": 7,
+        "3.0": 33
+      },
+      "composicao_atingida": {
+        "2.5": 18,
+        "3.0": 22
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 11,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2026-09-20",
+        "max": "2026-12-06",
+        "p5": "2026-11-27",
+        "p50": "2026-12-04",
+        "p95": "2026-12-06"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 18,
+          "n_alvo": 7,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 80,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 80,
+            "excedente_cota": 8,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 22,
+          "n_alvo": 33,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 3,
+          "n_descartadas_curtas": 83,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 3,
+            "abaixo_min_chars": 83,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "efeitos visuais e CGI problemáticos",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Os efeitos especiais são apontados como falhos em certos momentos, especialmente nas cenas de luta e nos fundos verdes, prejudicando a experiência visual.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Os efeitos especiais são apontados como falhos em vários momentos, especialmente nas cenas de luta e nos fundos verdes, prejudicando a experiência visual."
+        },
+        {
+          "tema": "Killmonger como destaque",
+          "mencoes_aproximadas": 11,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O vilão é elogiado por sua complexidade e presença, sendo considerado por espectadores o ponto alto do filme, ofuscando o protagonista.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "O vilão é frequentemente elogiado por sua complexidade e presença, sendo considerado por muitos o ponto alto do filme, ofuscando o protagonista."
+        },
+        {
+          "tema": "construção de mundo e identidade visual de Wakanda",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A criação do universo de Wakanda, com seus figurinos, cenários e riqueza cultural, é vista como um dos grandes méritos da produção.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "trilha sonora marcante",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A música, assinada por Ludwig Göransson, é destacada como um dos elementos mais fortes, contribuindo para a atmosfera e a identidade do filme.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "roteiro irregular e ritmo",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Críticas apontam que a história tem momentos arrastados, resoluções preguiçosas e falta de foco, especialmente no terceiro ato.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "atuação de Michael B. Jordan",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A interpretação do ator divide opiniões: espectadores a consideram exagerada ou uniforme, enquanto outros a elogiam como um dos pontos fortes.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A interpretação do ator divide opiniões: alguns a consideram exagerada ou uniforme, enquanto outros a elogiam como um dos pontos fortes."
+        }
+      ],
+      "observacao_geral": "As reviews medianas destacam a construção de mundo de Wakanda, a trilha sonora e o vilão, mas criticam os efeitos visuais, o roteiro e a falta de profundidade de alguns personagens. Este grupo vê o filme como competente, porém irregular e aquém do hype que o cerca.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 22
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 34,
+      "composicao_alvo": {
+        "3.5": 9,
+        "4.0": 17,
+        "4.5": 4,
+        "5.0": 10
+      },
+      "composicao_atingida": {
+        "3.5": 8,
+        "4.0": 6,
+        "4.5": 13,
+        "5.0": 7
+      },
+      "cascata_por_degrau": {
+        "150": 34
+      },
+      "deficit_redistribuido": 9,
+      "distribuicao_pagina_origem": {
+        "n": 34,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 33,
+        "min": "2026-11-23",
+        "max": "2026-12-07",
+        "p5": "2026-12-04",
+        "p50": "2026-12-06",
+        "p95": "2026-12-07"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 8,
+          "n_alvo": 9,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 27,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 27,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 6,
+          "n_alvo": 17,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 29,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 29,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 13,
+          "n_alvo": 4,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 21,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 21,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 7,
+          "n_alvo": 10,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 29,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 29,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Vilão complexo e carismático",
+          "mencoes_aproximadas": 22,
+          "n_reviews_analisadas": 34,
+          "exemplo_parafraseado": "O antagonista é elogiado como um dos melhores da Marvel, com motivações compreensíveis e uma presença de tela magnética, sendo considerado um dos pontos altos do filme.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "O antagonista é frequentemente elogiado como um dos melhores da Marvel, com motivações compreensíveis e uma presença de tela magnética, sendo considerado um dos pontos altos do filme."
+        },
+        {
+          "tema": "Elenco e atuações",
+          "mencoes_aproximadas": 18,
+          "n_reviews_analisadas": 34,
+          "exemplo_parafraseado": "As atuações são amplamente destacadas, especialmente a do protagonista e do vilão, além do elenco de apoio, que é descrito como talentoso e carismático.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Trilha sonora e música",
+          "mencoes_aproximadas": 15,
+          "n_reviews_analisadas": 34,
+          "exemplo_parafraseado": "A trilha sonora e a música são muito elogiadas, sendo consideradas memoráveis e um dos melhores aspectos do filme, contribuindo para a atmosfera.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Representatividade e cultura negra",
+          "mencoes_aproximadas": 14,
+          "n_reviews_analisadas": 34,
+          "exemplo_parafraseado": "A representação da cultura africana e negra é celebrada como importante e bem-feita, trazendo autenticidade e orgulho.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Design de produção e visuais",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 34,
+          "exemplo_parafraseado": "Os cenários, figurinos e a estética afrofuturista são bastante elogiados, criando um mundo visualmente deslumbrante e imersivo.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Temas políticos e sociais",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 34,
+          "exemplo_parafraseado": "O filme é elogiado por abordar temas como legado, responsabilidade e questões raciais de forma instigante, agregando profundidade à narrativa.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews positivas destacam especialmente o vilão complexo, o elenco talentoso e a representatividade cultural, além da trilha sonora marcante e do design visual afrofuturista. Este grupo também valoriza os temas políticos e sociais, que consideram um diferencial do filme dentro do universo Marvel.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 73
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 31,
+      "limiar_pp": 25.94
+    },
+    "margem_lift_pp": 25.94,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 11,
+            "de_n": 31,
+            "freq_pct": 35.5,
+            "lift_pp": 18.0,
+            "acima_da_margem": false,
+            "tema": "Ritmo lento e longa duração",
+            "exemplo_parafraseado": "As reviews apontam que o filme é arrastado e longo demais, com cenas que parecem se estender sem necessidade e tornam a experiência cansativa.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 7,
+            "de_n": 40,
+            "freq_pct": 17.5,
+            "lift_pp": -18.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 2,
+            "de_n": 34,
+            "freq_pct": 5.9,
+            "lift_pp": -29.6,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 13,
+            "de_n": 31,
+            "freq_pct": 41.9,
+            "lift_pp": -16.9,
+            "acima_da_margem": false,
+            "tema": "Atuações ruins (exceto Michael B. Jordan)",
+            "exemplo_parafraseado": "As atuações são criticadas como fracas, com destaque negativo para o elenco de apoio e para o protagonista, enquanto Michael B. Jordan é poupado como único ponto positivo.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 21,
+            "de_n": 40,
+            "freq_pct": 52.5,
+            "lift_pp": -6.3,
+            "acima_da_margem": false,
+            "tema": "atuação de Michael B. Jordan",
+            "exemplo_parafraseado": "A interpretação do ator divide opiniões: espectadores a consideram exagerada ou uniforme, enquanto outros a elogiam como um dos pontos fortes.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 20,
+            "de_n": 34,
+            "freq_pct": 58.8,
+            "lift_pp": 6.3,
+            "acima_da_margem": false,
+            "tema": "Elenco e atuações",
+            "exemplo_parafraseado": "As atuações são amplamente destacadas, especialmente a do protagonista e do vilão, além do elenco de apoio, que é descrito como talentoso e carismático.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 15,
+            "de_n": 31,
+            "freq_pct": 48.4,
+            "lift_pp": -6.6,
+            "acima_da_margem": false,
+            "tema": "CGI e efeitos visuais de baixa qualidade",
+            "exemplo_parafraseado": "Os efeitos especiais são criticados como fracos, com telas verdes evidentes e CGI que chega a ser descrito como o pior do universo Marvel.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 22,
+            "de_n": 40,
+            "freq_pct": 55.0,
+            "lift_pp": 2.1,
+            "acima_da_margem": false,
+            "tema": "efeitos visuais e CGI problemáticos",
+            "exemplo_parafraseado": "Os efeitos especiais são apontados como falhos em certos momentos, especialmente nas cenas de luta e nos fundos verdes, prejudicando a experiência visual.",
+            "temas_no_mesmo_eixo": [
+              "construção de mundo e identidade visual de Wakanda"
+            ]
+          },
+          "positivas": {
+            "mencoes": 18,
+            "de_n": 34,
+            "freq_pct": 52.9,
+            "lift_pp": -2.1,
+            "acima_da_margem": false,
+            "tema": "Design de produção e visuais",
+            "exemplo_parafraseado": "Os cenários, figurinos e a estética afrofuturista são bastante elogiados, criando um mundo visualmente deslumbrante e imersivo.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": "frequencia",
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 21,
+            "de_n": 31,
+            "freq_pct": 67.7,
+            "lift_pp": -14.8,
+            "acima_da_margem": false,
+            "tema": "Roteiro fraco e falta de desenvolvimento",
+            "exemplo_parafraseado": "O roteiro é considerado pobre, com motivações confusas e uma trama que não se sustenta, além de diálogos e escolhas narrativas pouco convincentes.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 33,
+            "de_n": 40,
+            "freq_pct": 82.5,
+            "lift_pp": 6.0,
+            "acima_da_margem": false,
+            "tema": "Killmonger como destaque",
+            "exemplo_parafraseado": "O vilão é elogiado por sua complexidade e presença, sendo considerado por espectadores o ponto alto do filme, ofuscando o protagonista.",
+            "temas_no_mesmo_eixo": [
+              "roteiro irregular e ritmo"
+            ]
+          },
+          "positivas": {
+            "mencoes": 26,
+            "de_n": 34,
+            "freq_pct": 76.5,
+            "lift_pp": -6.0,
+            "acima_da_margem": false,
+            "tema": "Vilão complexo e carismático",
+            "exemplo_parafraseado": "O antagonista é elogiado como um dos melhores da Marvel, com motivações compreensíveis e uma presença de tela magnética, sendo considerado um dos pontos altos do filme.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 7,
+            "de_n": 31,
+            "freq_pct": 22.6,
+            "lift_pp": -9.8,
+            "acima_da_margem": false,
+            "tema": "Trilha sonora e som mal utilizados",
+            "exemplo_parafraseado": "A mistura de sons tradicionais com rap é vista como desarmônica, e problemas de áudio e mixagem são mencionados como falhas que prejudicam a experiência.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 11,
+            "de_n": 40,
+            "freq_pct": 27.5,
+            "lift_pp": -4.9,
+            "acima_da_margem": false,
+            "tema": "trilha sonora marcante",
+            "exemplo_parafraseado": "A música, assinada por Ludwig Göransson, é destacada como um dos elementos mais fortes, contribuindo para a atmosfera e a identidade do filme.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 11,
+            "de_n": 34,
+            "freq_pct": 32.4,
+            "lift_pp": 4.9,
+            "acima_da_margem": false,
+            "tema": "Trilha sonora e música",
+            "exemplo_parafraseado": "A trilha sonora e a música são muito elogiadas, sendo consideradas memoráveis e um dos melhores aspectos do filme, contribuindo para a atmosfera.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 1,
+            "de_n": 31,
+            "freq_pct": 3.2,
+            "lift_pp": -17.4,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 3,
+            "de_n": 40,
+            "freq_pct": 7.5,
+            "lift_pp": -13.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 7,
+            "de_n": 34,
+            "freq_pct": 20.6,
+            "lift_pp": 13.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 6,
+            "de_n": 31,
+            "freq_pct": 19.4,
+            "lift_pp": -1.2,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 6,
+            "de_n": 40,
+            "freq_pct": 15.0,
+            "lift_pp": -5.6,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 7,
+            "de_n": 34,
+            "freq_pct": 20.6,
+            "lift_pp": 1.2,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 18,
+            "de_n": 31,
+            "freq_pct": 58.1,
+            "lift_pp": 5.6,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 21,
+            "de_n": 40,
+            "freq_pct": 52.5,
+            "lift_pp": -5.6,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 16,
+            "de_n": 34,
+            "freq_pct": 47.1,
+            "lift_pp": -11.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 11,
+            "de_n": 31,
+            "freq_pct": 35.5,
+            "lift_pp": -5.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 9,
+            "de_n": 40,
+            "freq_pct": 22.5,
+            "lift_pp": -18.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 14,
+            "de_n": 34,
+            "freq_pct": 41.2,
+            "lift_pp": 5.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 17,
+            "de_n": 31,
+            "freq_pct": 54.8,
+            "lift_pp": 4.8,
+            "acima_da_margem": false,
+            "tema": "Críticas políticas e representação cultural",
+            "exemplo_parafraseado": "Reviews acusam o filme de propaganda e de reforçar estereótipos racistas, além de considerar a representação de Wakanda problemática e superficial.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 19,
+            "de_n": 40,
+            "freq_pct": 47.5,
+            "lift_pp": -7.3,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 17,
+            "de_n": 34,
+            "freq_pct": 50.0,
+            "lift_pp": -4.8,
+            "acima_da_margem": false,
+            "tema": "Representatividade e cultura negra",
+            "exemplo_parafraseado": "A representação da cultura africana e negra é celebrada como importante e bem-feita, trazendo autenticidade e orgulho.",
+            "temas_no_mesmo_eixo": [
+              "Temas políticos e sociais"
+            ]
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      }
+    ],
+    "contraste": "valorativo",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "execucoes/lotes/14-19-2026-12-15/black-panther/classificacao/consenso_verificado.jsonl",
+      "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "busca um vilão de motivações compreensíveis e presença magnética em cena",
+        "tema_origem": "POS-A",
+        "bucket_origem": "positivas",
+        "tema_texto": "Vilão complexo e carismático",
+        "rotulo_forca": "a maioria"
+      },
+      {
+        "texto": "valoriza um elenco talentoso e carismático, do protagonista ao apoio",
+        "tema_origem": "POS-B",
+        "bucket_origem": "positivas",
+        "tema_texto": "Elenco e atuações",
+        "rotulo_forca": "cerca de metade"
+      },
+      {
+        "texto": "procura uma trilha memorável que contribua para a atmosfera do filme",
+        "tema_origem": "POS-C",
+        "bucket_origem": "positivas",
+        "tema_texto": "Trilha sonora e música",
+        "rotulo_forca": "muitos"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "se incomoda com efeitos fracos, telas verdes visíveis e CGI sofrível",
+        "tema_origem": "NEG-A",
+        "bucket_origem": "negativas",
+        "tema_texto": "CGI e efeitos visuais de baixa qualidade",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "evita uma experiência arrastada, com cenas estendidas e duração cansativa",
+        "tema_origem": "NEG-B",
+        "bucket_origem": "negativas",
+        "tema_texto": "Ritmo lento e longa duração",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "se desanima com roteiro pobre, motivações confusas e diálogos pouco convincentes",
+        "tema_origem": "NEG-C",
+        "bucket_origem": "negativas",
+        "tema_texto": "Roteiro fraco e falta de desenvolvimento",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "não tolera atuações fracas no elenco de apoio e no protagonista",
+        "tema_origem": "NEG-D",
+        "bucket_origem": "negativas",
+        "tema_texto": "Atuações ruins (exceto Michael B. Jordan)",
+        "rotulo_forca": "alguns"
+      },
+      {
+        "texto": "se irrita com mixagem problemática e mistura desarmônica de sons e rap",
+        "tema_origem": "NEG-F",
+        "bucket_origem": "negativas",
+        "tema_texto": "Trilha sonora e som mal utilizados",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 73,
+        "peso_texto": "~73% das notas",
+        "nota_de_amostra": "amostra pequena"
+      },
+      "talvez_evite": {
+        "peso_pct": 5,
+        "peso_texto": "~5% das notas",
+        "nota_de_amostra": "amostra pequena"
+      }
+    },
+    "peso_meio": {
+      "pct": 22,
+      "texto": "~22% das notas ficaram no meio-termo"
+    },
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C",
+        "NEG-D",
+        "NEG-F"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [],
+      "talvez_evite": []
+    },
+    "descartadas": [],
+    "sem_condicao_publicavel": [],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": null,
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 3,
+    "indice_escolhido": 2,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 8,
+        "n_flags": 1,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 8,
+        "n_flags": 1,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 8,
+        "n_flags": 0,
+        "flags": [],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 12444,
+      "completion_tokens": 972,
+      "cache_hit_tokens": 11648,
+      "cache_miss_tokens": 796
+    },
+    "latencia_s": 11.79,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

@@ -1,0 +1,1337 @@
+{
+  "slug": "mean-girls",
+  "data_coleta": "2026-12-13T17:30:37-03:00",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 3683414,
+  "reviews_url": "https://letterboxd.com/film/mean-girls/reviews/",
+  "ficha": {
+    "titulo": "Meninas Malvadas",
+    "sinopse_oficial": "Criada na selva africana por seus pais zoólogos, Cady acha que sabe tudo sobre \"sobrevivência dos mais bem dotados\". Mas a lei da selva toma um significado totalmente novo, quando a garota, entra na escola pública.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Drama",
+      "Comédia"
+    ],
+    "duracao_min": 96,
+    "diretor": "Mark Waters",
+    "diretor_transliterado": false,
+    "ano": 2004,
+    "data_estreia": "2004-04-30",
+    "fonte": "tmdb",
+    "tmdb_id": 10625,
+    "tmdb_fetched_at": "2026-12-15T03:22:06+00:00",
+    "poster_path": "/iV7YxvjdmRZo0amjGA2BZW5kkAu.jpg",
+    "poster_largura": 1000,
+    "poster_altura": 1500,
+    "backdrop_paths": [
+      "/nP3y0TkR6XniFs9J53qQkg4Bnnk.jpg",
+      "/9qsYXNfV9UfLY9bipzV0pJByrjn.jpg",
+      "/8VNg6cXOKyqLNLlsUXnRTslZCvn.jpg",
+      "/3PiKtDl1s0tGHmqRjnWZbBVgEEr.jpg",
+      "/6DqzZaTAzFrT53JtRt3MLKs0Y9i.jpg",
+      "/ae9ejrheEC0OTII08DvOQ1l1lNt.jpg",
+      "/2ZFFqPj4yvfhdC9IE6HhWPUFjFA.jpg",
+      "/cgFV761wxNtPxfVsEVSAM5xEkcG.jpg",
+      "/7abnm2P9G4AWojSPHB9sP6BkFQx.jpg",
+      "/itzgR9nLDfpr1JFqdT4J2oicsGO.jpg"
+    ],
+    "backdrop_path": "/nP3y0TkR6XniFs9J53qQkg4Bnnk.jpg",
+    "backdrop_largura": 1920,
+    "backdrop_altura": 1080,
+    "poster_sem_texto_path": "/8Eh8YzKtrH6es8fsiEUKYNudkJr.jpg",
+    "poster_sem_texto_largura": 631,
+    "poster_sem_texto_altura": 946,
+    "galeria_stills": [
+      {
+        "still_path": "/nP3y0TkR6XniFs9J53qQkg4Bnnk.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/8VNg6cXOKyqLNLlsUXnRTslZCvn.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/aRT4HJzhkgZqOLvWn4PmuNn0OXq.jpg",
+        "still_largura": 3839,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/ktrkGrKwohg0chGe02yQO1B2apZ.jpg",
+        "still_largura": 2511,
+        "still_altura": 1412
+      },
+      {
+        "still_path": "/vriYsExEf9yRYsrLAvOJXNm4pgy.jpg",
+        "still_largura": 2550,
+        "still_altura": 1434
+      },
+      {
+        "still_path": "/1aIb7lfV9Cch7p28dv7ujr6RniF.jpg",
+        "still_largura": 1500,
+        "still_altura": 844
+      },
+      {
+        "still_path": "/8Nnjr496guq37e67rCaIL2S8JV5.jpg",
+        "still_largura": 3691,
+        "still_altura": 2076
+      },
+      {
+        "still_path": "/aViIlPU7qLW00KDXVybEmWlmuCD.jpg",
+        "still_largura": 3691,
+        "still_altura": 2076
+      },
+      {
+        "still_path": "/iYzfFxJ578bxg9kakDsTDgzVuRf.jpg",
+        "still_largura": 3691,
+        "still_altura": 2076
+      },
+      {
+        "still_path": "/lYsuxhqyNPmMe6fRU56HO2UDr3Z.jpg",
+        "still_largura": 1280,
+        "still_altura": 720
+      },
+      {
+        "still_path": "/stffMCeMONpMcYpotQJlF8x1VOl.jpg",
+        "still_largura": 3690,
+        "still_altura": 2076
+      },
+      {
+        "still_path": "/uKXZR1WGLrdH8JysQwP5HIh4zSv.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      }
+    ],
+    "ano_fonte": null,
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "mean-girls",
+      "titulo_letterboxd": "Mean Girls",
+      "ano_letterboxd": 2004,
+      "tmdb_id_letterboxd": 10625,
+      "tmdb_id_escolhido": 10625,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "original_title",
+      "titulo_tmdb_correspondente": "Mean Girls",
+      "ano_tmdb": 2004,
+      "ano_divergente": false
+    },
+    "paises": [
+      "US"
+    ]
+  },
+  "distribuicao": {
+    "n_notas_total": 3683414,
+    "por_nivel": {
+      "0.5": 5809,
+      "1.0": 17318,
+      "1.5": 15071,
+      "2.0": 96602,
+      "2.5": 112412,
+      "3.0": 610361,
+      "3.5": 529042,
+      "4.0": 1115501,
+      "4.5": 268137,
+      "5.0": 913161
+    },
+    "por_bucket": {
+      "negativas": 4,
+      "medianas": 20,
+      "positivas": 77
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "mean-girls",
+    "coletado_em": "2026-12-13T17:30:37-03:00",
+    "versao_coletor": "importacao_manual",
+    "ordenacao_usada": "importacao_manual",
+    "histograma_bruto": {
+      "0.5": 5809,
+      "1.0": 17318,
+      "1.5": 15071,
+      "2.0": 96602,
+      "2.5": 112412,
+      "3.0": 610361,
+      "3.5": 529042,
+      "4.0": 1115501,
+      "4.5": 268137,
+      "5.0": 913161
+    },
+    "total_notas": 3683414,
+    "contagem_bruta_por_nivel": {
+      "0.5": 36,
+      "1.0": 36,
+      "1.5": 36,
+      "2.0": 36,
+      "2.5": 108,
+      "3.0": 108,
+      "3.5": 36,
+      "4.0": 36,
+      "4.5": 36,
+      "5.0": 36
+    },
+    "ano_lancamento": 2004,
+    "ano_fonte": "importacao_manual",
+    "identidade_letterboxd": {
+      "slug": "mean-girls",
+      "titulo": "Mean Girls",
+      "ano": 2004,
+      "tmdb_id_letterboxd": 10625,
+      "fonte": "importacao_manual"
+    },
+    "importacao_manual": {
+      "origem": "importacao_manual",
+      "importado_em": "2026-12-15T03:44:31+00:00",
+      "arquivos": {
+        "meta": {
+          "nome": "meta.json",
+          "sha256": "e2d8d1bac3470a90437c11842f334e1c2ddde6e47c360ce9bd25df26a9054a49"
+        },
+        "reviews": {
+          "nome": "reviews.jsonl",
+          "sha256": "f2fa63a8f1a1ad401fc7c516699e83084c5e71de2d23ab300bcdceed43e1cbc0"
+        }
+      },
+      "n_linhas_arquivo": 504,
+      "n_linhas_descartadas": 0,
+      "linhas_descartadas": [],
+      "n_duplicadas_no_arquivo": 0,
+      "n_ja_existentes_por_id": 0,
+      "n_ja_existentes_por_url": 0,
+      "n_novas": 504,
+      "n_reviews_convertidas_de_html": 0,
+      "formato": "espectro-export-v1",
+      "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+      "reviews_sem_data": 27,
+      "janela_temporal": "nao_calculada (depende de data)",
+      "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+      "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+      "texto": "integral declarado pelo exportador (truncada=false)",
+      "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+      "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+    },
+    "paises_tmdb": [
+      "US"
+    ]
+  },
+  "origem_paginas": {},
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 22,
+      "composicao_alvo": {
+        "0.5": 2,
+        "1.0": 5,
+        "1.5": 4,
+        "2.0": 29
+      },
+      "composicao_atingida": {
+        "0.5": 6,
+        "1.0": 6,
+        "1.5": 6,
+        "2.0": 4
+      },
+      "cascata_por_degrau": {
+        "150": 22
+      },
+      "deficit_redistribuido": 7,
+      "distribuicao_pagina_origem": {
+        "n": 22,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 19,
+        "min": "2019-12-31",
+        "max": "2026-12-13",
+        "p5": "2026-10-21",
+        "p50": "2026-11-23",
+        "p95": "2026-12-13"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 6,
+          "n_alvo": 2,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 29,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 29,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 6,
+          "n_alvo": 5,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 30,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 30,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 6,
+          "n_alvo": 4,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 30,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 30,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 4,
+          "n_alvo": 29,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 32,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 32,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Personagens estereotipados e superficiais",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 22,
+          "exemplo_parafraseado": "As reviews criticam a construção rasa dos personagens, presos a arquétipos como a loira burra e a patricinha mimada, sem qualquer aprofundamento ou nuance.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Humor problemático e piadas ofensivas",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 22,
+          "exemplo_parafraseado": "O humor é apontado como racista, homofóbico e misógino, com piadas que normalizam estereótipos e preconceitos em vez de criticá-los.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Roteiro genérico e previsível",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 22,
+          "exemplo_parafraseado": "A história é descrita como clichê e sem originalidade, seguindo fórmulas batidas de filmes adolescentes sem trazer nada novo ou envolvente.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Moral contraditória e hipócrita",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 22,
+          "exemplo_parafraseado": "O filme é criticado por condenar o bullying enquanto o glorifica durante a maior parte da projeção, sem consequências reais para os personagens.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_pendente": true
+        },
+        {
+          "tema": "Personagens irritantes e antipáticos",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 22,
+          "exemplo_parafraseado": "As reviews destacam que é difícil se importar com qualquer personagem, já que todos são chatos, mimados ou desagradáveis, sem um arco redentor.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Tédio e falta de envolvimento",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 22,
+          "exemplo_parafraseado": "O filme é visto como entediante e arrastado, levando espectadores a se distrair ou perder o interesse antes do final.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "O filme é visto como entediante e arrastado, levando alguns espectadores a se distrair ou perder o interesse antes do final."
+        }
+      ],
+      "observacao_geral": "As reviews negativas apontam para um filme que, para este grupo, falha em entregar uma sátira eficaz, recorrendo a estereótipos e humor ofensivo sem consequências, resultando em uma experiência entediante e moralmente contraditória.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "quantidade_fallback": "recusado_sem_ganho",
+      "share_real": 4
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 24,
+      "composicao_alvo": {
+        "2.5": 6,
+        "3.0": 34
+      },
+      "composicao_atingida": {
+        "2.5": 14,
+        "3.0": 10
+      },
+      "cascata_por_degrau": {
+        "150": 24
+      },
+      "deficit_redistribuido": 8,
+      "distribuicao_pagina_origem": {
+        "n": 24,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 22,
+        "min": "2020-04-05",
+        "max": "2026-12-13",
+        "p5": "2022-08-31",
+        "p50": "2026-12-04",
+        "p95": "2026-12-12"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 14,
+          "n_alvo": 6,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 94,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 94,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 10,
+          "n_alvo": 34,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 97,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 97,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Superestimado e abaixo das expectativas",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 24,
+          "exemplo_parafraseado": "As reviews medianas comentam que o filme é bom, mas não tão bom quanto o hype sugere, e que a experiência não corresponde ao que se esperava.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Personagens e elenco",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 24,
+          "exemplo_parafraseado": "Este grupo destaca atuações marcantes, especialmente a de Regina George, e menciona personagens como Cady e Janis, com opiniões sobre como são retratados.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Humor e diversão",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 24,
+          "exemplo_parafraseado": "Este grupo considera o filme engraçado e divertido, com momentos cômicos e canções que agradam, mas isso não basta para uma nota maior.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Crítica social e estereótipos",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 24,
+          "exemplo_parafraseado": "Este grupo destaca a abordagem dos estereótipos adolescentes e da hierarquia social, notando que o filme retrata a toxicidade e o bullying de forma exagerada, mas nem sempre de maneira eficaz.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Evolução da protagonista",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 24,
+          "exemplo_parafraseado": "As reviews medianas comentam a mudança de personalidade da protagonista, com opiniões divididas sobre se essa transformação é positiva ou problemática.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Ritmo e estrutura",
+          "mencoes_aproximadas": 3,
+          "n_reviews_analisadas": 24,
+          "exemplo_parafraseado": "As reviews medianas apontam falhas no ritmo, sugerindo que uma cadência mais lenta poderia ter desenvolvido melhor os personagens.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews medianas apontam um filme divertido e icônico, mas que não atende completamente às expectativas, com críticas ao ritmo e à evolução dos personagens. Este grupo reconhece o valor cultural e o humor, mas considera a obra superestimada.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "quantidade_fallback": "aceito",
+      "share_real": 20
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 16,
+      "composicao_alvo": {
+        "3.5": 7,
+        "4.0": 16,
+        "4.5": 4,
+        "5.0": 13
+      },
+      "composicao_atingida": {
+        "3.5": 3,
+        "4.0": 3,
+        "4.5": 5,
+        "5.0": 5
+      },
+      "cascata_por_degrau": {
+        "150": 16
+      },
+      "deficit_redistribuido": 1,
+      "distribuicao_pagina_origem": {
+        "n": 16,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 15,
+        "min": "2026-09-19",
+        "max": "2026-12-13",
+        "p5": "2026-12-12",
+        "p50": "2026-12-13",
+        "p95": "2026-12-13"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 3,
+          "n_alvo": 7,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 33,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 33,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 3,
+          "n_alvo": 16,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 33,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 33,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 5,
+          "n_alvo": 4,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 31,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 31,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 5,
+          "n_alvo": 13,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 30,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 30,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Humor e piadas",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 16,
+          "exemplo_parafraseado": "As reviews destacam o humor como um dos pontos mais fortes, com piadas memoráveis que funcionam logo na primeira vez e aliviam o tom crítico.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Personagens icônicos",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 16,
+          "exemplo_parafraseado": "A construção de figuras como Regina George é apontada como complexa e carismática, despertando reações que vão da admiração ao afeto intenso.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Dinâmicas sociais no ensino médio",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 16,
+          "exemplo_parafraseado": "O filme é elogiado por retratar hierarquias escolares, competição entre garotas e o papel do privilégio de forma satírica e ainda atual.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Diálogo e roteiro",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 16,
+          "exemplo_parafraseado": "A qualidade dos diálogos e a escrita afiada são ressaltadas como capazes de sustentar cenas inteiras com falas marcantes.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Atuações do elenco",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 16,
+          "exemplo_parafraseado": "As atuações, especialmente as das protagonistas e coadjuvantes, recebem elogios por dar vida a personagens vibrantes e divertidos.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Elementos datados e piadas problemáticas",
+          "mencoes_aproximadas": 3,
+          "n_reviews_analisadas": 16,
+          "exemplo_parafraseado": "Reviews positivas pontuam que certas piadas e referências do início dos anos 2000 envelheceram mal, mas isso não compromete o prazer de assistir.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews positivas pontuam que certas piadas e referências do início dos anos 2000 envelheceram mal, mas isso não compromete o prazer de assistir."
+        }
+      ],
+      "observacao_geral": "As reviews positivas destacam principalmente o humor afiado, os personagens carismáticos e a crítica social embalada em comédia, com algumas ressalvas sobre piadas datadas. Este grupo mostra forte entusiasmo e conexão afetiva com o filme, sem que isso represente a recepção geral.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 77
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 16,
+      "limiar_pp": 36.1
+    },
+    "margem_lift_pp": 36.1,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 2,
+            "de_n": 22,
+            "freq_pct": 9.1,
+            "lift_pp": -3.4,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 3,
+            "de_n": 24,
+            "freq_pct": 12.5,
+            "lift_pp": 3.4,
+            "acima_da_margem": false,
+            "tema": "Ritmo e estrutura",
+            "exemplo_parafraseado": "As reviews medianas apontam falhas no ritmo, sugerindo que uma cadência mais lenta poderia ter desenvolvido melhor os personagens.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 0,
+            "de_n": 16,
+            "freq_pct": 0.0,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 3,
+            "de_n": 22,
+            "freq_pct": 13.6,
+            "lift_pp": -17.6,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 4,
+            "de_n": 24,
+            "freq_pct": 16.7,
+            "lift_pp": -14.6,
+            "acima_da_margem": false,
+            "tema": "Personagens e elenco",
+            "exemplo_parafraseado": "Este grupo destaca atuações marcantes, especialmente a de Regina George, e menciona personagens como Cady e Janis, com opiniões sobre como são retratados.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 5,
+            "de_n": 16,
+            "freq_pct": 31.2,
+            "lift_pp": 14.6,
+            "acima_da_margem": false,
+            "tema": "Atuações do elenco",
+            "exemplo_parafraseado": "As atuações, especialmente as das protagonistas e coadjuvantes, recebem elogios por dar vida a personagens vibrantes e divertidos.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 1,
+            "de_n": 22,
+            "freq_pct": 4.5,
+            "lift_pp": -8.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 0,
+            "de_n": 24,
+            "freq_pct": 0.0,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 2,
+            "de_n": 16,
+            "freq_pct": 12.5,
+            "lift_pp": 8.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 15,
+            "de_n": 22,
+            "freq_pct": 68.2,
+            "lift_pp": -13.1,
+            "acima_da_margem": false,
+            "tema": "Personagens estereotipados e superficiais",
+            "exemplo_parafraseado": "As reviews criticam a construção rasa dos personagens, presos a arquétipos como a loira burra e a patricinha mimada, sem qualquer aprofundamento ou nuance.",
+            "temas_no_mesmo_eixo": [
+              "Roteiro genérico e previsível",
+              "Personagens irritantes e antipáticos"
+            ]
+          },
+          "medianas": {
+            "mencoes": 15,
+            "de_n": 24,
+            "freq_pct": 62.5,
+            "lift_pp": -18.8,
+            "acima_da_margem": false,
+            "tema": "Evolução da protagonista",
+            "exemplo_parafraseado": "As reviews medianas comentam a mudança de personalidade da protagonista, com opiniões divididas sobre se essa transformação é positiva ou problemática.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 13,
+            "de_n": 16,
+            "freq_pct": 81.2,
+            "lift_pp": 13.1,
+            "acima_da_margem": false,
+            "tema": "Personagens icônicos",
+            "exemplo_parafraseado": "A construção de figuras como Regina George é apontada como complexa e carismática, despertando reações que vão da admiração ao afeto intenso.",
+            "temas_no_mesmo_eixo": [
+              "Diálogo e roteiro"
+            ]
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 2,
+            "de_n": 22,
+            "freq_pct": 9.1,
+            "lift_pp": 0.8,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 2,
+            "de_n": 24,
+            "freq_pct": 8.3,
+            "lift_pp": -0.8,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 0,
+            "de_n": 16,
+            "freq_pct": 0.0,
+            "lift_pp": -9.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 9,
+            "de_n": 22,
+            "freq_pct": 40.9,
+            "lift_pp": 7.6,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 8,
+            "de_n": 24,
+            "freq_pct": 33.3,
+            "lift_pp": -7.6,
+            "acima_da_margem": false,
+            "tema": "Humor e diversão",
+            "exemplo_parafraseado": "Este grupo considera o filme engraçado e divertido, com momentos cômicos e canções que agradam, mas isso não basta para uma nota maior.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 5,
+            "de_n": 16,
+            "freq_pct": 31.2,
+            "lift_pp": -9.7,
+            "acima_da_margem": false,
+            "tema": "Humor e piadas",
+            "exemplo_parafraseado": "As reviews destacam o humor como um dos pontos mais fortes, com piadas memoráveis que funcionam logo na primeira vez e aliviam o tom crítico.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 12,
+            "de_n": 22,
+            "freq_pct": 54.5,
+            "lift_pp": 23.3,
+            "acima_da_margem": false,
+            "tema": "Tédio e falta de envolvimento",
+            "exemplo_parafraseado": "O filme é visto como entediante e arrastado, levando espectadores a se distrair ou perder o interesse antes do final.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 6,
+            "de_n": 24,
+            "freq_pct": 25.0,
+            "lift_pp": -29.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 5,
+            "de_n": 16,
+            "freq_pct": 31.2,
+            "lift_pp": -23.3,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 6,
+            "de_n": 22,
+            "freq_pct": 27.3,
+            "lift_pp": 2.3,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 5,
+            "de_n": 24,
+            "freq_pct": 20.8,
+            "lift_pp": -6.4,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 4,
+            "de_n": 16,
+            "freq_pct": 25.0,
+            "lift_pp": -2.3,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 8,
+            "de_n": 22,
+            "freq_pct": 36.4,
+            "lift_pp": -5.3,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 10,
+            "de_n": 24,
+            "freq_pct": 41.7,
+            "lift_pp": 5.3,
+            "acima_da_margem": false,
+            "tema": "Superestimado e abaixo das expectativas",
+            "exemplo_parafraseado": "As reviews medianas comentam que o filme é bom, mas não tão bom quanto o hype sugere, e que a experiência não corresponde ao que se esperava.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 4,
+            "de_n": 16,
+            "freq_pct": 25.0,
+            "lift_pp": -16.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": "frequencia",
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 9,
+            "de_n": 22,
+            "freq_pct": 40.9,
+            "lift_pp": 9.7,
+            "acima_da_margem": false,
+            "tema": "Humor problemático e piadas ofensivas",
+            "exemplo_parafraseado": "O humor é apontado como racista, homofóbico e misógino, com piadas que normalizam estereótipos e preconceitos em vez de criticá-los.",
+            "temas_no_mesmo_eixo": [
+              "Moral contraditória e hipócrita"
+            ]
+          },
+          "medianas": {
+            "mencoes": 6,
+            "de_n": 24,
+            "freq_pct": 25.0,
+            "lift_pp": -15.9,
+            "acima_da_margem": false,
+            "tema": "Crítica social e estereótipos",
+            "exemplo_parafraseado": "Este grupo destaca a abordagem dos estereótipos adolescentes e da hierarquia social, notando que o filme retrata a toxicidade e o bullying de forma exagerada, mas nem sempre de maneira eficaz.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 5,
+            "de_n": 16,
+            "freq_pct": 31.2,
+            "lift_pp": -9.7,
+            "acima_da_margem": false,
+            "tema": "Dinâmicas sociais no ensino médio",
+            "exemplo_parafraseado": "O filme é elogiado por retratar hierarquias escolares, competição entre garotas e o papel do privilégio de forma satírica e ainda atual.",
+            "temas_no_mesmo_eixo": [
+              "Elementos datados e piadas problemáticas"
+            ]
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      }
+    ],
+    "contraste": "valorativo",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "execucoes/lotes/14-19-2026-12-15/mean-girls/classificacao/consenso_verificado.jsonl",
+      "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  },
+  "proveniencia_llm": {
+    "sintese": {
+      "provider": "featherless",
+      "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "rotulagem": {
+      "provider": "featherless",
+      "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "classificacao": {
+      "fonte": "execucoes/lotes/14-19-2026-12-15/mean-girls/classificacao/consenso_verificado.jsonl",
+      "sha256": "558f0fba96c17001440901c940cdaf6b3c837f1533d39a01fe22d6c4d6334c48"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "busca humor afiado com piadas que acertam de primeira e aliviam a crítica",
+        "tema_origem": "POS-A",
+        "bucket_origem": "positivas",
+        "tema_texto": "Humor e piadas",
+        "rotulo_forca": "cerca de metade"
+      },
+      {
+        "texto": "se interessa por figuras carismáticas e complexas que despertam admiração e afeto",
+        "tema_origem": "POS-B",
+        "bucket_origem": "positivas",
+        "tema_texto": "Personagens icônicos",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "procura uma sátira das hierarquias escolares, da competição e do privilégio ainda atual",
+        "tema_origem": "POS-C",
+        "bucket_origem": "positivas",
+        "tema_texto": "Dinâmicas sociais no ensino médio",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "tolera piadas e referências datadas, embora reconheça que envelheceram mal",
+        "tema_origem": "POS-F",
+        "bucket_origem": "positivas",
+        "tema_texto": "Elementos datados e piadas problemáticas",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "se incomoda com personagens rasos presos a arquétipos sem nuance",
+        "tema_origem": "NEG-A",
+        "bucket_origem": "negativas",
+        "tema_texto": "Personagens estereotipados e superficiais",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "evita humor racista, homofóbico e misógino que normaliza preconceitos",
+        "tema_origem": "NEG-B",
+        "bucket_origem": "negativas",
+        "tema_texto": "Humor problemático e piadas ofensivas",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "dispensa tramas clichês que seguem fórmulas de filmes adolescentes sem novidade",
+        "tema_origem": "NEG-C",
+        "bucket_origem": "negativas",
+        "tema_texto": "Roteiro genérico e previsível",
+        "rotulo_forca": "muitos"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 77,
+        "peso_texto": "~77% das notas",
+        "nota_de_amostra": "amostra pequena"
+      },
+      "talvez_evite": {
+        "peso_pct": 4,
+        "peso_texto": "~4% das notas",
+        "nota_de_amostra": "amostra pequena"
+      }
+    },
+    "peso_meio": null,
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C",
+        "POS-F"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [],
+      "talvez_evite": []
+    },
+    "descartadas": [],
+    "sem_condicao_publicavel": [],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": null,
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 3,
+    "indice_escolhido": 0,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 7,
+        "n_flags": 0,
+        "flags": [],
+        "n_temas_cobertos": 7,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 7
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 7,
+        "n_flags": 2,
+        "flags": [
+          "comprimento",
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 7,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 7
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 7,
+        "n_flags": 2,
+        "flags": [
+          "comprimento",
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 7,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 7
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 12492,
+      "completion_tokens": 929,
+      "cache_hit_tokens": 11648,
+      "cache_miss_tokens": 844
+    },
+    "latencia_s": 12.49,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

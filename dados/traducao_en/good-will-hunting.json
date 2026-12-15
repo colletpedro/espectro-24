@@ -4,7 +4,6 @@
  "fonte_sha256": "c5286ee11abcf36caf934df93edbbf2ee2f3f502a444b426c6f6f67fbbd65446",
  "titulo_en": "Good Will Hunting",
  "textos": {
-  "superestimado": "overrated",
   "O filme é visto como superestimado, com expectativas muito altas que não se sustentam, e a reputação parece maior do que o conteúdo entregue.": "The film is seen as overrated, with very high expectations that do not hold up, and its reputation seems bigger than what it delivers.",
   "roteiro raso e previsível": "shallow, predictable script",
   "O roteiro é criticado por ser raso, previsível e por não desenvolver bem os temas que propõe, deixando a narrativa superficial.": "The script is criticized as shallow and predictable and for not developing the themes it sets out well, leaving the narrative superficial.",
@@ -38,5 +37,7 @@
   "evita ritmo lento que torna a experiência entediante": "avoid a slow pace that makes the experience boring",
   "estranha um retrato simplista da genialidade e da psicoterapia": "find a simplistic portrayal of genius and psychotherapy off-putting"
  },
- "_orfaos": {}
+ "_orfaos": {
+  "superestimado": "overrated"
+ }
 }

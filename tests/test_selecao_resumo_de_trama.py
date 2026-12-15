@@ -140,16 +140,17 @@ def test_os_resumos_conhecidos_do_corpus_abrem_com_h3_e_nenhum_ensaio_cai():
     (back-to-the-future, spirited-away, os dois Senhor dos Anéis e the-matrix; arquivados em
     `dados/bruto/_arquivados/`), e a exportação manual traz 4: jurassic-park, return-of-the-king, the-matrix e
     toy-story; 12 em 2026-12-06: o lote 9 traz 1 em the-social-network, nota 1,5, 18.417 caracteres;
-    13 em 2026-12-07: o lote 13 traz 1 em raiders-of-the-lost-ark, nota 2,5, 14.866 caracteres)."""
+    13 em 2026-12-07: o lote 13 traz 1 em raiders-of-the-lost-ark, nota 2,5, 14.866 caracteres;
+    14 em 2026-12-15: o lote 19 traz 1 em amelie, nota 0,5, 14.931 caracteres, mesmo autor e formato)."""
     achados = []
     for d in sorted(BRUTO.iterdir()):
         if (d / "reviews.jsonl").exists():
             _, rs = carregar(d.name, raiz=BRUTO)
             achados += [(d.name, r.n_chars) for r in rs if S.e_resumo_de_trama(r.texto)]
-    assert len(achados) == 13
+    assert len(achados) == 14
     assert all(n >= 13000 for _, n in achados)
     assert {s for s, _ in achados} >= {"boogie-nights", "casablanca", "its-a-wonderful-life",
                                        "modern-times", "seven-samurai", "rear-window", "platoon",
                                        "jurassic-park", "the-lord-of-the-rings-the-return-of-the-king",
                                        "the-matrix", "toy-story", "the-social-network",
-                                       "raiders-of-the-lost-ark"}
+                                       "raiders-of-the-lost-ark", "amelie"}

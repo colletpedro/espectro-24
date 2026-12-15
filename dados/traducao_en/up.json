@@ -33,7 +33,6 @@
   "O filme consegue misturar momentos profundamente emocionais com uma aventura divertida e cheia de imaginação.": "The film manages to mix deeply emotional moments with a fun adventure full of imagination.",
   "Temas maduros (luto, envelhecimento, solidão)": "Mature themes (grief, aging, loneliness)",
   "A obra aborda de forma sensível a perda, a solidão na velhice e a dificuldade de seguir em frente, tocando espectadores de todas as idades.": "The film sensitively addresses loss, loneliness in old age and the difficulty of moving on, touching viewers of all ages.",
-  "Trilha sonora e animação": "Soundtrack and animation",
   "A música de Michael Giacchino e a qualidade da animação são elogiadas por intensificar a carga emocional e a beleza visual do filme.": "Michael Giacchino's music and the quality of the animation are praised for heightening the emotional weight and visual beauty of the film.",
   "Relação entre Carl e Russell": "The relationship between Carl and Russell",
   "A dinâmica entre o idoso rabugento e o garoto escoteiro é destacada como divertida e comovente, mostrando uma bela amizade.": "The dynamic between the grumpy old man and the scout boy stands out as fun and moving, showing a beautiful friendship.",
@@ -47,5 +46,7 @@
   "se incomoda com tramas sem lógica e escolhas implausíveis dos personagens": "are bothered by illogical plots and implausible character choices",
   "não se envolve com os personagens nem com o que vem depois da introdução": "do not engage with the characters or with what comes after the introduction"
  },
- "_orfaos": {}
+ "_orfaos": {
+  "Trilha sonora e animação": "Soundtrack and animation"
+ }
 }

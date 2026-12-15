@@ -1,0 +1,1358 @@
+{
+  "slug": "tenet",
+  "data_coleta": "2026-12-08T08:54:58-03:00",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 2014725,
+  "reviews_url": "https://letterboxd.com/film/tenet/reviews/",
+  "ficha": {
+    "titulo": "Tenet",
+    "sinopse_oficial": "Armado com apenas uma palavra – Tenet – e lutando pela sobrevivência do mundo inteiro, o Protagonista viaja através de um mundo crepuscular de espionagem internacional em uma missão que irá desenrolar em algo para além do tempo real.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Ação",
+      "Thriller",
+      "Ficção científica"
+    ],
+    "duracao_min": 152,
+    "diretor": "Christopher Nolan",
+    "diretor_transliterado": false,
+    "ano": 2020,
+    "data_estreia": "2020-08-22",
+    "fonte": "tmdb",
+    "tmdb_id": 577922,
+    "tmdb_fetched_at": "2026-12-15T03:25:01+00:00",
+    "poster_path": "/Ae0pbv4E6YfqfN3UjKWIfQSzP9v.jpg",
+    "poster_largura": 2000,
+    "poster_altura": 3000,
+    "backdrop_paths": [
+      "/7BYtnXUfweV6EryNYDpZFeS31Ia.jpg",
+      "/mQOUyqDybTqxl73hO5LujCZsM1o.jpg",
+      "/gPucRIw0n3MPv7r1FEdMpngNXr7.jpg",
+      "/s2i74aEODBPUWO9xY4ZpUAzP6ug.jpg",
+      "/1g7n02DNWOyrYl8WzXViloEHdSC.jpg",
+      "/9mXKnIgDVxSqRvg89HX98cXxaN5.jpg",
+      "/ojWwXilVkFcuTrjqwMhLgEUvwHg.jpg",
+      "/62kBisTm7o2rLkyJnNt20CcnrGp.jpg",
+      "/5pLwZqvdqUBaG5vaxcSZdoBGWoZ.jpg",
+      "/xMCyWTQR50d0UGbDyeADQr6Vapj.jpg"
+    ],
+    "backdrop_path": "/7BYtnXUfweV6EryNYDpZFeS31Ia.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160,
+    "poster_sem_texto_path": "/bHUmjIqaAAjrQ0p8RqagHgCmG7N.jpg",
+    "poster_sem_texto_largura": 2000,
+    "poster_sem_texto_altura": 3000,
+    "galeria_stills": [
+      {
+        "still_path": "/7BYtnXUfweV6EryNYDpZFeS31Ia.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/mQOUyqDybTqxl73hO5LujCZsM1o.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/62kBisTm7o2rLkyJnNt20CcnrGp.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/nDCGa1h5IEFVxgKIyX3dRTox0xi.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/g5hIWYC46G1eVYPNkwaX5AisIcc.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/d67rRfWFgux5ZA0a6zwMj4yZCKO.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/8Gunxbwt9B0Ijx21PMkBXNH0hsW.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/dJ7O0sp7NPE9yJXLNcEIMjp6ekN.jpg",
+        "still_largura": 1280,
+        "still_altura": 720
+      },
+      {
+        "still_path": "/gkUIYeDk5fnE0HdIYFgkel0qUZm.jpg",
+        "still_largura": 1280,
+        "still_altura": 720
+      },
+      {
+        "still_path": "/lXIhiBPsX05jH8WaC1Tbt8Cuw0S.jpg",
+        "still_largura": 1280,
+        "still_altura": 720
+      },
+      {
+        "still_path": "/umJ21ThdaZPJuEVXCvHYXyCMcsK.jpg",
+        "still_largura": 1817,
+        "still_altura": 1022
+      },
+      {
+        "still_path": "/waMFhkB3mMlgOPuBzv8NgjVj5dT.jpg",
+        "still_largura": 1280,
+        "still_altura": 720
+      }
+    ],
+    "ano_fonte": null,
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "tenet",
+      "titulo_letterboxd": "Tenet",
+      "ano_letterboxd": 2020,
+      "tmdb_id_letterboxd": 577922,
+      "tmdb_id_escolhido": 577922,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "original_title",
+      "titulo_tmdb_correspondente": "Tenet",
+      "ano_tmdb": 2020,
+      "ano_divergente": false
+    },
+    "paises": [
+      "GB",
+      "US"
+    ]
+  },
+  "distribuicao": {
+    "n_notas_total": 2014725,
+    "por_nivel": {
+      "0.5": 17053,
+      "1.0": 44623,
+      "1.5": 32162,
+      "2.0": 137477,
+      "2.5": 142030,
+      "3.0": 399382,
+      "3.5": 385759,
+      "4.0": 498206,
+      "4.5": 165148,
+      "5.0": 192885
+    },
+    "por_bucket": {
+      "negativas": 11,
+      "medianas": 27,
+      "positivas": 62
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "tenet",
+    "coletado_em": "2026-12-08T08:54:58-03:00",
+    "versao_coletor": "importacao_manual",
+    "ordenacao_usada": "importacao_manual",
+    "histograma_bruto": {
+      "0.5": 17053,
+      "1.0": 44623,
+      "1.5": 32162,
+      "2.0": 137477,
+      "2.5": 142030,
+      "3.0": 399382,
+      "3.5": 385759,
+      "4.0": 498206,
+      "4.5": 165148,
+      "5.0": 192885
+    },
+    "total_notas": 2014725,
+    "contagem_bruta_por_nivel": {
+      "0.5": 36,
+      "1.0": 36,
+      "1.5": 36,
+      "2.0": 36,
+      "2.5": 108,
+      "3.0": 108,
+      "3.5": 36,
+      "4.0": 36,
+      "4.5": 36,
+      "5.0": 36
+    },
+    "ano_lancamento": 2020,
+    "ano_fonte": "importacao_manual",
+    "identidade_letterboxd": {
+      "slug": "tenet",
+      "titulo": "Tenet",
+      "ano": 2020,
+      "tmdb_id_letterboxd": 577922,
+      "fonte": "importacao_manual"
+    },
+    "importacao_manual": {
+      "origem": "importacao_manual",
+      "importado_em": "2026-12-15T03:44:30+00:00",
+      "arquivos": {
+        "meta": {
+          "nome": "meta.json",
+          "sha256": "5a1ebcfa559b40d7ecbf720e1a38e833b270be48a8dc4f4cb12073e5b3072474"
+        },
+        "reviews": {
+          "nome": "reviews.jsonl",
+          "sha256": "63f64b8d3f2bf63e4b58ad32f823d56087f2e65a317a688d5b269fa301c7f401"
+        }
+      },
+      "n_linhas_arquivo": 504,
+      "n_linhas_descartadas": 0,
+      "linhas_descartadas": [],
+      "n_duplicadas_no_arquivo": 0,
+      "n_ja_existentes_por_id": 0,
+      "n_ja_existentes_por_url": 0,
+      "n_novas": 504,
+      "n_reviews_convertidas_de_html": 0,
+      "formato": "espectro-export-v1",
+      "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+      "reviews_sem_data": 14,
+      "janela_temporal": "nao_calculada (depende de data)",
+      "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+      "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+      "texto": "integral declarado pelo exportador (truncada=false)",
+      "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+      "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+    },
+    "paises_tmdb": [
+      "GB",
+      "US"
+    ]
+  },
+  "origem_paginas": {},
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 31,
+      "composicao_alvo": {
+        "0.5": 3,
+        "1.0": 8,
+        "1.5": 5,
+        "2.0": 24
+      },
+      "composicao_atingida": {
+        "0.5": 8,
+        "1.0": 7,
+        "1.5": 9,
+        "2.0": 7
+      },
+      "cascata_por_degrau": {
+        "150": 31
+      },
+      "deficit_redistribuido": 9,
+      "distribuicao_pagina_origem": {
+        "n": 31,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 30,
+        "min": "2021-02-23",
+        "max": "2026-12-08",
+        "p5": "2026-02-20",
+        "p50": "2026-12-02",
+        "p95": "2026-12-07"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 8,
+          "n_alvo": 3,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 28,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 28,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 7,
+          "n_alvo": 8,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 28,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 28,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 9,
+          "n_alvo": 5,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 27,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 27,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 7,
+          "n_alvo": 24,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 29,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 29,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Roteiro confuso e complicado",
+          "mencoes_aproximadas": 16,
+          "n_reviews_analisadas": 31,
+          "exemplo_parafraseado": "Reviews consideram a trama excessivamente complicada e difícil de acompanhar, com exposição arrastada e reviravoltas que não se sustentam.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitas reviews consideram a trama excessivamente complicada e difícil de acompanhar, com exposição arrastada e reviravoltas que não se sustentam."
+        },
+        {
+          "tema": "Personagens sem profundidade",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 31,
+          "exemplo_parafraseado": "O grupo critica a falta de desenvolvimento dos personagens, que soam vazios e sem carisma, servindo apenas para avançar a trama.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Atuação fraca do protagonista",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 31,
+          "exemplo_parafraseado": "O desempenho do ator principal é apontado como apático e pouco convincente, com uma entrega que não convence.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Mixagem de som problemática",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 31,
+          "exemplo_parafraseado": "As reviews reclamam que a trilha sonora e os efeitos sonoros abafam os diálogos, tornando falas inaudíveis.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "As reviews reclamam que a trilha sonora e os efeitos sonoros abafam os diálogos, tornando várias falas inaudíveis."
+        },
+        {
+          "tema": "Ritmo acelerado e cansativo",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 31,
+          "exemplo_parafraseado": "A rapidez com que as cenas se sucedem é vista como exaustiva, sem dar tempo para o espectador assimilar o que acontece.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Conceito de inversão temporal mal explorado",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 31,
+          "exemplo_parafraseado": "A ideia de reversão temporal é considerada confusa e mal executada, soando mais como um artifício do que como um elemento integrado à narrativa.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews negativas apontam principalmente para um roteiro confuso e personagens sem profundidade, além de problemas técnicos como a mixagem de som. Este grupo destaca que, apesar de algumas ideias interessantes, a execução não consegue envolver ou fazer sentido para quem assiste.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 11
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "2.5": 10,
+        "3.0": 30
+      },
+      "composicao_atingida": {
+        "2.5": 18,
+        "3.0": 22
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 8,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2020-09-10",
+        "max": "2026-12-08",
+        "p5": "2026-11-27",
+        "p50": "2026-12-06",
+        "p95": "2026-12-08"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 18,
+          "n_alvo": 10,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 77,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 77,
+            "excedente_cota": 12,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 22,
+          "n_alvo": 30,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 3,
+          "n_descartadas_curtas": 83,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 3,
+            "abaixo_min_chars": 83,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Complexidade excessiva e confusão",
+          "mencoes_aproximadas": 28,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews medianas relatam dificuldade em acompanhar a trama, precisando de vídeos explicativos ou de uma segunda sessão para compreender minimamente o que se passa.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitas reviews medianas relatam dificuldade em acompanhar a trama, precisando de vídeos explicativos ou de uma segunda sessão para compreender minimamente o que se passa."
+        },
+        {
+          "tema": "Roteiro expositivo e pouco claro",
+          "mencoes_aproximadas": 18,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O excesso de exposição e a falta de clareza no desenvolvimento são apontados como falhas, com diálogos que explicam demasiado sem tornar a história envolvente.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Falta de envolvimento emocional e personagens rasos",
+          "mencoes_aproximadas": 15,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Este grupo destaca que os personagens são superficiais e pouco memoráveis, dificultando a criação de vínculo emocional com a história.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Elogios à fotografia e aos efeitos visuais",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Apesar das críticas ao roteiro, reviews medianas elogiam a cinematografia e os efeitos visuais, considerando-os impressionantes e bem executados.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Apesar das críticas ao roteiro, muitas reviews medianas elogiam a cinematografia e os efeitos visuais, considerando-os impressionantes e bem executados."
+        },
+        {
+          "tema": "Robert Pattinson como destaque",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews medianas mencionam a atuação de Robert Pattinson como um dos pontos altos do filme, trazendo carisma e versatilidade ao elenco.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Diversas reviews medianas mencionam a atuação de Robert Pattinson como um dos pontos altos do filme, trazendo carisma e versatilidade ao elenco."
+        },
+        {
+          "tema": "Trilha sonora marcante",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A trilha sonora, por vezes descrita como intensa e imersiva, é citada como um elemento positivo por reviews medianas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A trilha sonora, por vezes descrita como intensa e imersiva, é citada como um elemento positivo por várias reviews medianas."
+        }
+      ],
+      "observacao_geral": "As reviews medianas analisadas apontam uma experiência dividida: o conceito de inversão temporal e os aspectos visuais são elogiados, mas a complexidade excessiva e a falta de clareza no roteiro dificultam o envolvimento. Este grupo destaca ainda personagens pouco desenvolvidos, enquanto atuações como a de Robert Pattinson e a trilha sonora recebem menções positivas.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 27
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "3.5": 13,
+        "4.0": 16,
+        "4.5": 5,
+        "5.0": 6
+      },
+      "composicao_atingida": {
+        "3.5": 13,
+        "4.0": 11,
+        "4.5": 7,
+        "5.0": 9
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 5,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 39,
+        "min": "2020-12-31",
+        "max": "2026-12-08",
+        "p5": "2026-12-03",
+        "p50": "2026-12-07",
+        "p95": "2026-12-08"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 13,
+          "n_alvo": 13,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 21,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 21,
+            "excedente_cota": 1,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 11,
+          "n_alvo": 16,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 25,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 25,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 7,
+          "n_alvo": 5,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 28,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 28,
+            "excedente_cota": 1,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 9,
+          "n_alvo": 6,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 27,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 27,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Complexidade e confusão do roteiro",
+          "mencoes_aproximadas": 24,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews positivas destacam que a trama é difícil de acompanhar, exigindo atenção redobrada e, por vezes, pausas ou revistas para assimilar o que acontece.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitas reviews positivas destacam que a trama é difícil de acompanhar, exigindo atenção redobrada e, por vezes, pausas ou revistas para assimilar o que acontece."
+        },
+        {
+          "tema": "Sequências de ação e efeitos visuais",
+          "mencoes_aproximadas": 20,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As cenas de ação são elogiadas pela inventividade e grandiosidade, com destaque para as coreografias e para o uso de efeitos práticos, como a sequência do avião.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "As cenas de ação são frequentemente elogiadas pela inventividade e grandiosidade, com destaque para as coreografias e para o uso de efeitos práticos, como a sequência do avião."
+        },
+        {
+          "tema": "Conceito ambicioso de viagem no tempo",
+          "mencoes_aproximadas": 17,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O grupo valoriza a originalidade da premissa envolvendo inversão temporal e a ousadia de Nolan em construir uma narrativa complexa em torno desse conceito.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Trilha sonora marcante",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A música é elogiada por sua intensidade e por reforçar a urgência e a grandiosidade das cenas, sendo considerada um dos pontos altos do filme.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Elenco e atuações",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As atuações recebem elogios, especialmente as de Robert Pattinson e Kenneth Branagh, que trazem carisma e intensidade aos respectivos papéis.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Diversão e experiência cinematográfica",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Apesar da confusão, espectadores descrevem o filme como uma experiência divertida e imersiva, que recompensa a atenção e convida a reassistir.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Apesar da confusão, muitos descrevem o filme como uma experiência divertida e imersiva, que recompensa a atenção e convida a reassistir."
+        }
+      ],
+      "observacao_geral": "As reviews positivas analisadas destacam a ousadia conceitual e o espetáculo visual de Tenet, mas frequentemente apontam a trama como confusa e de difícil compreensão. Este grupo de notas mais altas valoriza a originalidade e a execução técnica, ainda que reconheça a complexidade como um obstáculo para a fruição.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 62
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 31,
+      "limiar_pp": 25.94
+    },
+    "margem_lift_pp": 25.94,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 8,
+            "de_n": 31,
+            "freq_pct": 25.8,
+            "lift_pp": -4.2,
+            "acima_da_margem": false,
+            "tema": "Ritmo acelerado e cansativo",
+            "exemplo_parafraseado": "A rapidez com que as cenas se sucedem é vista como exaustiva, sem dar tempo para o espectador assimilar o que acontece.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 12,
+            "de_n": 40,
+            "freq_pct": 30.0,
+            "lift_pp": 4.2,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 8,
+            "de_n": 40,
+            "freq_pct": 20.0,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 9,
+            "de_n": 31,
+            "freq_pct": 29.0,
+            "lift_pp": -1.0,
+            "acima_da_margem": false,
+            "tema": "Atuação fraca do protagonista",
+            "exemplo_parafraseado": "O desempenho do ator principal é apontado como apático e pouco convincente, com uma entrega que não convence.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 12,
+            "de_n": 40,
+            "freq_pct": 30.0,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": "Robert Pattinson como destaque",
+            "exemplo_parafraseado": "Reviews medianas mencionam a atuação de Robert Pattinson como um dos pontos altos do filme, trazendo carisma e versatilidade ao elenco.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 12,
+            "de_n": 40,
+            "freq_pct": 30.0,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": "Elenco e atuações",
+            "exemplo_parafraseado": "As atuações recebem elogios, especialmente as de Robert Pattinson e Kenneth Branagh, que trazem carisma e intensidade aos respectivos papéis.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 6,
+            "de_n": 31,
+            "freq_pct": 19.4,
+            "lift_pp": -13.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 13,
+            "de_n": 40,
+            "freq_pct": 32.5,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": "Elogios à fotografia e aos efeitos visuais",
+            "exemplo_parafraseado": "Apesar das críticas ao roteiro, reviews medianas elogiam a cinematografia e os efeitos visuais, considerando-os impressionantes e bem executados.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 13,
+            "de_n": 40,
+            "freq_pct": 32.5,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": "Sequências de ação e efeitos visuais",
+            "exemplo_parafraseado": "As cenas de ação são elogiadas pela inventividade e grandiosidade, com destaque para as coreografias e para o uso de efeitos práticos, como a sequência do avião.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 27,
+            "de_n": 31,
+            "freq_pct": 87.1,
+            "lift_pp": -7.9,
+            "acima_da_margem": false,
+            "tema": "Roteiro confuso e complicado",
+            "exemplo_parafraseado": "Reviews consideram a trama excessivamente complicada e difícil de acompanhar, com exposição arrastada e reviravoltas que não se sustentam.",
+            "temas_no_mesmo_eixo": [
+              "Personagens sem profundidade",
+              "Conceito de inversão temporal mal explorado"
+            ]
+          },
+          "medianas": {
+            "mencoes": 38,
+            "de_n": 40,
+            "freq_pct": 95.0,
+            "lift_pp": 7.9,
+            "acima_da_margem": false,
+            "tema": "Complexidade excessiva e confusão",
+            "exemplo_parafraseado": "Reviews medianas relatam dificuldade em acompanhar a trama, precisando de vídeos explicativos ou de uma segunda sessão para compreender minimamente o que se passa.",
+            "temas_no_mesmo_eixo": [
+              "Roteiro expositivo e pouco claro"
+            ]
+          },
+          "positivas": {
+            "mencoes": 32,
+            "de_n": 40,
+            "freq_pct": 80.0,
+            "lift_pp": -15.0,
+            "acima_da_margem": false,
+            "tema": "Complexidade e confusão do roteiro",
+            "exemplo_parafraseado": "Reviews positivas destacam que a trama é difícil de acompanhar, exigindo atenção redobrada e, por vezes, pausas ou revistas para assimilar o que acontece.",
+            "temas_no_mesmo_eixo": [
+              "Conceito ambicioso de viagem no tempo"
+            ]
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 5,
+            "de_n": 31,
+            "freq_pct": 16.1,
+            "lift_pp": -8.9,
+            "acima_da_margem": false,
+            "tema": "Mixagem de som problemática",
+            "exemplo_parafraseado": "As reviews reclamam que a trilha sonora e os efeitos sonoros abafam os diálogos, tornando falas inaudíveis.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 8,
+            "de_n": 40,
+            "freq_pct": 20.0,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": "Trilha sonora marcante",
+            "exemplo_parafraseado": "A trilha sonora, por vezes descrita como intensa e imersiva, é citada como um elemento positivo por reviews medianas.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 10,
+            "de_n": 40,
+            "freq_pct": 25.0,
+            "lift_pp": 5.0,
+            "acima_da_margem": false,
+            "tema": "Trilha sonora marcante",
+            "exemplo_parafraseado": "A música é elogiada por sua intensidade e por reforçar a urgência e a grandiosidade das cenas, sendo considerada um dos pontos altos do filme.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 4,
+            "de_n": 31,
+            "freq_pct": 12.9,
+            "lift_pp": -2.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 4,
+            "de_n": 40,
+            "freq_pct": 10.0,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 6,
+            "de_n": 40,
+            "freq_pct": 15.0,
+            "lift_pp": 2.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 10,
+            "de_n": 31,
+            "freq_pct": 32.3,
+            "lift_pp": -15.2,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 9,
+            "de_n": 40,
+            "freq_pct": 22.5,
+            "lift_pp": -25.0,
+            "acima_da_margem": false,
+            "tema": "Falta de envolvimento emocional e personagens rasos",
+            "exemplo_parafraseado": "Este grupo destaca que os personagens são superficiais e pouco memoráveis, dificultando a criação de vínculo emocional com a história.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 19,
+            "de_n": 40,
+            "freq_pct": 47.5,
+            "lift_pp": 15.2,
+            "acima_da_margem": false,
+            "tema": "Diversão e experiência cinematográfica",
+            "exemplo_parafraseado": "Apesar da confusão, espectadores descrevem o filme como uma experiência divertida e imersiva, que recompensa a atenção e convida a reassistir.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 18,
+            "de_n": 31,
+            "freq_pct": 58.1,
+            "lift_pp": -6.9,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 26,
+            "de_n": 40,
+            "freq_pct": 65.0,
+            "lift_pp": 6.9,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 22,
+            "de_n": 40,
+            "freq_pct": 55.0,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 11,
+            "de_n": 31,
+            "freq_pct": 35.5,
+            "lift_pp": -17.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 21,
+            "de_n": 40,
+            "freq_pct": 52.5,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 21,
+            "de_n": 40,
+            "freq_pct": 52.5,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 7,
+            "de_n": 31,
+            "freq_pct": 22.6,
+            "lift_pp": 12.6,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 4,
+            "de_n": 40,
+            "freq_pct": 10.0,
+            "lift_pp": -12.6,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 4,
+            "de_n": 40,
+            "freq_pct": 10.0,
+            "lift_pp": -12.6,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      }
+    ],
+    "contraste": "valorativo",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "execucoes/lotes/14-19-2026-12-15/tenet/classificacao/consenso_verificado.jsonl",
+      "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  },
+  "proveniencia_llm": {
+    "sintese": {
+      "provider": "featherless",
+      "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "rotulagem": {
+      "provider": "featherless",
+      "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "classificacao": {
+      "fonte": "execucoes/lotes/14-19-2026-12-15/tenet/classificacao/consenso_verificado.jsonl",
+      "sha256": "e511838d7374bdc2d6a5983cf187641af741b4f8c40f54fa723a174d4d61bfe7"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "gosta de tramas que exigem atenção redobrada e revisões para assimilar",
+        "tema_origem": "POS-A",
+        "bucket_origem": "positivas",
+        "tema_texto": "Complexidade e confusão do roteiro",
+        "rotulo_forca": "cerca de metade"
+      },
+      {
+        "texto": "aprecia cenas de ação inventivas e grandiosas, com coreografias e efeitos práticos",
+        "tema_origem": "POS-B",
+        "bucket_origem": "positivas",
+        "tema_texto": "Sequências de ação e efeitos visuais",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "valoriza premissas originais de inversão temporal e narrativas complexas em torno do conceito",
+        "tema_origem": "POS-C",
+        "bucket_origem": "positivas",
+        "tema_texto": "Conceito ambicioso de viagem no tempo",
+        "rotulo_forca": "muitos"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "se incomoda com tramas excessivamente complicadas, de exposição arrastada e viradas frágeis",
+        "tema_origem": "NEG-A",
+        "bucket_origem": "negativas",
+        "tema_texto": "Roteiro confuso e complicado",
+        "rotulo_forca": "cerca de metade"
+      },
+      {
+        "texto": "precisa de personagens com desenvolvimento, carisma e profundidade",
+        "tema_origem": "NEG-B",
+        "bucket_origem": "negativas",
+        "tema_texto": "Personagens sem profundidade",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "espera um protagonista de atuação convincente, não apática",
+        "tema_origem": "NEG-C",
+        "bucket_origem": "negativas",
+        "tema_texto": "Atuação fraca do protagonista",
+        "rotulo_forca": "alguns"
+      },
+      {
+        "texto": "se cansa com cenas que se sucedem rápido demais, sem tempo de assimilar",
+        "tema_origem": "NEG-E",
+        "bucket_origem": "negativas",
+        "tema_texto": "Ritmo acelerado e cansativo",
+        "rotulo_forca": "alguns"
+      },
+      {
+        "texto": "evita ideias de reversão temporal que soam confusas e mal integradas à narrativa",
+        "tema_origem": "NEG-F",
+        "bucket_origem": "negativas",
+        "tema_texto": "Conceito de inversão temporal mal explorado",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 62,
+        "peso_texto": "~62% das notas",
+        "nota_de_amostra": null
+      },
+      "talvez_evite": {
+        "peso_pct": 11,
+        "peso_texto": "~11% das notas",
+        "nota_de_amostra": "amostra pequena"
+      }
+    },
+    "peso_meio": {
+      "pct": 27,
+      "texto": "~27% das notas ficaram no meio-termo"
+    },
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C",
+        "NEG-E",
+        "NEG-F"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [],
+      "talvez_evite": []
+    },
+    "descartadas": [],
+    "sem_condicao_publicavel": [],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": null,
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 3,
+    "indice_escolhido": 2,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 8,
+        "n_flags": 1,
+        "flags": [
+          "comprimento"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 8,
+        "n_flags": 1,
+        "flags": [
+          "comprimento"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 8,
+        "n_flags": 0,
+        "flags": [],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 12456,
+      "completion_tokens": 1006,
+      "cache_hit_tokens": 11648,
+      "cache_miss_tokens": 808
+    },
+    "latencia_s": 12.79,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

@@ -1,0 +1,1357 @@
+{
+  "slug": "pride-prejudice",
+  "data_coleta": "2026-12-13T19:56:06-03:00",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 2444212,
+  "reviews_url": "https://letterboxd.com/film/pride-prejudice/reviews/",
+  "ficha": {
+    "titulo": "Orgulho e Preconceito",
+    "sinopse_oficial": "Elizabeth Bennet vive com sua mãe, pai e irmãs no campo, na Inglaterra. Por ser a filha mais velha, ela enfrenta uma crescente pressão de seus pais para se casar. Quando Elizabeth é apresentada ao belo e rico Darcy, faíscas voam. Embora haja uma química óbvia entre os dois, a natureza excessivamente reservada de Darcy ameaça a relação.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Drama",
+      "Romance"
+    ],
+    "duracao_min": 128,
+    "diretor": "Joe Wright",
+    "diretor_transliterado": false,
+    "ano": 2005,
+    "data_estreia": "2005-09-16",
+    "fonte": "tmdb",
+    "tmdb_id": 4348,
+    "tmdb_fetched_at": "2026-12-15T03:24:30+00:00",
+    "poster_path": "/dmnY0Zs8uMSHkMiol7M3xOlvvkK.jpg",
+    "poster_largura": 1000,
+    "poster_altura": 1500,
+    "backdrop_paths": [
+      "/1Onam6oWyFAUCcoxtdWkACtEiNr.jpg",
+      "/x4OYcZVHggyZHOrvkCo2HH9kLkF.jpg",
+      "/ilgqNJgcfY4mXz8IKPIwCq4ovjU.jpg",
+      "/2OZ2pTZNjso16ZnXEgyBW6ocENz.jpg",
+      "/q4jf2bwTHPJakXKS12lhICWX0Np.jpg",
+      "/5eOPzKm2xGUXwfs6pa7Goap4vWF.jpg",
+      "/3nSA1OeUViewHLqHVHgRx6vl1Dh.jpg",
+      "/x8xlGwqNRtnyMX9hDLnzxzYFy1D.jpg",
+      "/yBq4jWZLaEJIssuVx2fAysEwJnt.jpg",
+      "/nGD77oA0DDzg7sMGLO0OTnrDxND.jpg"
+    ],
+    "backdrop_path": "/1Onam6oWyFAUCcoxtdWkACtEiNr.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160,
+    "poster_sem_texto_path": "/fWhjw9mXsy3bipswVZHVcrdWDCf.jpg",
+    "poster_sem_texto_largura": 1000,
+    "poster_sem_texto_altura": 1500,
+    "galeria_stills": [
+      {
+        "still_path": "/1Onam6oWyFAUCcoxtdWkACtEiNr.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/3nSA1OeUViewHLqHVHgRx6vl1Dh.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/22BPY9iLMd8rLdRQdOr22ujfVVb.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/7rGXK7C6KXKX3CgpwzxVOZFlEDC.jpg",
+        "still_largura": 3287,
+        "still_altura": 1849
+      },
+      {
+        "still_path": "/hgCC1jUNypOR8quZpIJF2968nvk.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/mzOuHLe4x4ppnNGg7KBJAZiPdZd.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/pifhdCCasXILy4AG6MuXJ963k73.jpg",
+        "still_largura": 3264,
+        "still_altura": 1836
+      },
+      {
+        "still_path": "/uZrcT8oMWH0yxz9akLXZMHYpZN.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/2GCbqABqs9DUBLEOB7TgNYTNYEC.jpg",
+        "still_largura": 1280,
+        "still_altura": 720
+      },
+      {
+        "still_path": "/aRh2pEBifrbN41iOf3ezjnZqzY5.jpg",
+        "still_largura": 2278,
+        "still_altura": 1281
+      },
+      {
+        "still_path": "/lR2tXjjOUwUfDRWRNGdmdJBnWbv.jpg",
+        "still_largura": 1940,
+        "still_altura": 1091
+      },
+      {
+        "still_path": "/uehaX6ICjjoLuxKCeMpMM9h6lkZ.jpg",
+        "still_largura": 1280,
+        "still_altura": 720
+      }
+    ],
+    "ano_fonte": null,
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "pride-prejudice",
+      "titulo_letterboxd": "Pride & Prejudice",
+      "ano_letterboxd": 2005,
+      "tmdb_id_letterboxd": 4348,
+      "tmdb_id_escolhido": 4348,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "original_title",
+      "titulo_tmdb_correspondente": "Pride & Prejudice",
+      "ano_tmdb": 2005,
+      "ano_divergente": false
+    },
+    "paises": [
+      "FR",
+      "GB",
+      "US"
+    ]
+  },
+  "distribuicao": {
+    "n_notas_total": 2444212,
+    "por_nivel": {
+      "0.5": 5598,
+      "1.0": 14179,
+      "1.5": 9283,
+      "2.0": 50248,
+      "2.5": 50273,
+      "3.0": 226570,
+      "3.5": 235403,
+      "4.0": 586567,
+      "4.5": 265455,
+      "5.0": 1000636
+    },
+    "por_bucket": {
+      "negativas": 3,
+      "medianas": 11,
+      "positivas": 85
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "pride-prejudice",
+    "coletado_em": "2026-12-13T19:56:06-03:00",
+    "versao_coletor": "importacao_manual",
+    "ordenacao_usada": "importacao_manual",
+    "histograma_bruto": {
+      "0.5": 5598,
+      "1.0": 14179,
+      "1.5": 9283,
+      "2.0": 50248,
+      "2.5": 50273,
+      "3.0": 226570,
+      "3.5": 235403,
+      "4.0": 586567,
+      "4.5": 265455,
+      "5.0": 1000636
+    },
+    "total_notas": 2444212,
+    "contagem_bruta_por_nivel": {
+      "0.5": 36,
+      "1.0": 36,
+      "1.5": 36,
+      "2.0": 36,
+      "2.5": 108,
+      "3.0": 108,
+      "3.5": 36,
+      "4.0": 36,
+      "4.5": 36,
+      "5.0": 36
+    },
+    "ano_lancamento": 2005,
+    "ano_fonte": "importacao_manual",
+    "identidade_letterboxd": {
+      "slug": "pride-prejudice",
+      "titulo": "Pride & Prejudice",
+      "ano": 2005,
+      "tmdb_id_letterboxd": 4348,
+      "fonte": "importacao_manual"
+    },
+    "importacao_manual": {
+      "origem": "importacao_manual",
+      "importado_em": "2026-12-15T03:44:32+00:00",
+      "arquivos": {
+        "meta": {
+          "nome": "meta.json",
+          "sha256": "ffbc3a15a425d0f9a9e436e00fe615c73a7147ce8cdd078650474996aef5e436"
+        },
+        "reviews": {
+          "nome": "reviews.jsonl",
+          "sha256": "98b880869d55e6648e23f88913d43d8521e7051fa0af702eda5e06edaef90e92"
+        }
+      },
+      "n_linhas_arquivo": 504,
+      "n_linhas_descartadas": 0,
+      "linhas_descartadas": [],
+      "n_duplicadas_no_arquivo": 0,
+      "n_ja_existentes_por_id": 0,
+      "n_ja_existentes_por_url": 0,
+      "n_novas": 504,
+      "n_reviews_convertidas_de_html": 0,
+      "formato": "espectro-export-v1",
+      "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+      "reviews_sem_data": 13,
+      "janela_temporal": "nao_calculada (depende de data)",
+      "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+      "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+      "texto": "integral declarado pelo exportador (truncada=false)",
+      "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+      "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+    },
+    "paises_tmdb": [
+      "FR",
+      "GB",
+      "US"
+    ]
+  },
+  "origem_paginas": {},
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 31,
+      "composicao_alvo": {
+        "0.5": 3,
+        "1.0": 7,
+        "1.5": 5,
+        "2.0": 25
+      },
+      "composicao_atingida": {
+        "0.5": 4,
+        "1.0": 9,
+        "1.5": 7,
+        "2.0": 11
+      },
+      "cascata_por_degrau": {
+        "150": 31
+      },
+      "deficit_redistribuido": 5,
+      "distribuicao_pagina_origem": {
+        "n": 31,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 30,
+        "min": "2023-01-14",
+        "max": "2026-12-13",
+        "p5": "2026-10-29",
+        "p50": "2026-12-06",
+        "p95": "2026-12-12"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 4,
+          "n_alvo": 3,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 32,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 32,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 9,
+          "n_alvo": 7,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 27,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 27,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 7,
+          "n_alvo": 5,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 29,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 29,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 11,
+          "n_alvo": 25,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 24,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 24,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "química e desenvolvimento do casal",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 31,
+          "exemplo_parafraseado": "Reviews apontam que a relação central não convence, com transições bruscas entre cenas e uma química que parece forçada ou pouco desenvolvida, tornando a história de amor difícil de acreditar.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias reviews apontam que a relação central não convence, com transições bruscas entre cenas e uma química que parece forçada ou pouco desenvolvida, tornando a história de amor difícil de acreditar."
+        },
+        {
+          "tema": "ritmo arrastado ou apressado",
+          "mencoes_aproximadas": 11,
+          "n_reviews_analisadas": 31,
+          "exemplo_parafraseado": "O ritmo é criticado por ser ora lento e entediante, ora corrido demais, com cenas que se sucedem sem tempo para o público assimilar o que acontece ou se conectar emocionalmente.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "personagens rasos ou irritantes",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 31,
+          "exemplo_parafraseado": "Reviews reclamam que os personagens são superficiais ou desagradáveis, especialmente a mãe obcecada por casamentos e o protagonista masculino, descrito como mal-humorado e pouco expressivo.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitas reviews reclamam que os personagens são superficiais ou desagradáveis, especialmente a mãe obcecada por casamentos e o protagonista masculino, descrito como mal-humorado e pouco expressivo."
+        },
+        {
+          "tema": "expectativa frustrada / superestimado",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 31,
+          "exemplo_parafraseado": "O filme é classificado como superestimado, com espectadores dizendo que esperavam mais com base na fama e nas recomendações, mas se decepcionaram com o resultado.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "O filme é frequentemente classificado como superestimado, com espectadores dizendo que esperavam mais com base na fama e nas recomendações, mas se decepcionaram com o resultado."
+        },
+        {
+          "tema": "adaptação mal feita do livro",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 31,
+          "exemplo_parafraseado": "Críticas comparam a obra ao livro e consideram a adaptação falha, com personagens descaracterizados, subtramas omitidas e uma abordagem que tenta abarcar demais em pouco tempo.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas críticas comparam a obra ao livro e consideram a adaptação falha, com personagens descaracterizados, subtramas omitidas e uma abordagem que tenta abarcar demais em pouco tempo."
+        },
+        {
+          "tema": "figura masculina problemática",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 31,
+          "exemplo_parafraseado": "O protagonista masculino é criticado por seu comportamento orgulhoso, indiferente e por vezes grosseiro, com reviews questionando a romantização desse tipo de atitude.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "O protagonista masculino é criticado por seu comportamento orgulhoso, indiferente e por vezes grosseiro, com algumas reviews questionando a romantização desse tipo de atitude."
+        }
+      ],
+      "observacao_geral": "As reviews negativas analisadas destacam principalmente problemas de química entre o casal, ritmo irregular e personagens considerados rasos ou irritantes, além de uma decepção com a fama do filme. Este grupo também aponta falhas na adaptação do livro e desconforto com a figura masculina central.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 3
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "2.5": 7,
+        "3.0": 33
+      },
+      "composicao_atingida": {
+        "2.5": 20,
+        "3.0": 20
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 13,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 39,
+        "min": "2024-05-09",
+        "max": "2026-12-13",
+        "p5": "2026-12-06",
+        "p50": "2026-12-11",
+        "p95": "2026-12-13"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 20,
+          "n_alvo": 7,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 78,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 78,
+            "excedente_cota": 9,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 20,
+          "n_alvo": 33,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 87,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 87,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "química e desenvolvimento do casal",
+          "mencoes_aproximadas": 15,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews medianas consideram que a relação entre os protagonistas carece de construção, com uma transição abrupta do desprezo para o amor e pouca interação significativa antes da declaração.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias reviews medianas consideram que a relação entre os protagonistas carece de construção, com uma transição abrupta do desprezo para o amor e pouca interação significativa antes da declaração."
+        },
+        {
+          "tema": "ritmo acelerado e adaptação superficial",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Este grupo aponta que o filme é corrido e deixa de aprofundar detalhes da história original, com exposição apressada e cortes que comprometem o entendimento.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "fotografia e atmosfera",
+          "mencoes_aproximadas": 11,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As reviews medianas elogiam a beleza visual, com boas cores e cenários, mas reviews criticam o excesso de zooms e cortes que prejudicam a imersão.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "As reviews medianas elogiam a beleza visual, com boas cores e cenários, mas algumas criticam o excesso de zooms e cortes que prejudicam a imersão."
+        },
+        {
+          "tema": "comparações com outras adaptações",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Comparações com a série de 1995 e outras versões são frequentes, e este grupo costuma considerar a minissérie mais detalhada e superior na construção dos personagens.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "atuações e caracterização",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Há menções a atuações irregulares, com destaque para a química entre os protagonistas, mas também críticas à falta de conexão com os personagens e ao tom teatral de certas performances.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Há menções a atuações irregulares, com destaque para a química entre os protagonistas, mas também críticas à falta de conexão com os personagens e ao tom teatral de algumas performances."
+        },
+        {
+          "tema": "figurinos e época retratada",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews medianas apreciam a recriação de época, os figurinos e a ambientação, mas outras acham a estética datada ou pouco envolvente.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews medianas apreciam a recriação de época, os figurinos e a ambientação, mas outras acham a estética datada ou pouco envolvente."
+        }
+      ],
+      "observacao_geral": "As reviews medianas apontam uma recepção morna: reconhecem a beleza visual e o charme de época, mas criticam a falta de desenvolvimento do romance central, o ritmo apressado e a superficialidade da adaptação em relação ao livro e a outras versões.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 11
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 33,
+      "composicao_alvo": {
+        "3.5": 5,
+        "4.0": 11,
+        "4.5": 5,
+        "5.0": 19
+      },
+      "composicao_atingida": {
+        "3.5": 6,
+        "4.0": 10,
+        "4.5": 10,
+        "5.0": 7
+      },
+      "cascata_por_degrau": {
+        "150": 33
+      },
+      "deficit_redistribuido": 6,
+      "distribuicao_pagina_origem": {
+        "n": 33,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 33,
+        "min": "2026-01-13",
+        "max": "2026-12-13",
+        "p5": "2026-12-11",
+        "p50": "2026-12-13",
+        "p95": "2026-12-13"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 6,
+          "n_alvo": 5,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 30,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 30,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 10,
+          "n_alvo": 11,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 26,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 26,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 10,
+          "n_alvo": 5,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 25,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 25,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 7,
+          "n_alvo": 19,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 29,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 29,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "química e tensão romântica do casal principal",
+          "mencoes_aproximadas": 18,
+          "n_reviews_analisadas": 33,
+          "exemplo_parafraseado": "Este grupo celebra a química entre Elizabeth e Darcy, destacando a tensão, os olhares e a construção gradual do afeto entre eles.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "fotografia, figurino e direção de arte",
+          "mencoes_aproximadas": 14,
+          "n_reviews_analisadas": 33,
+          "exemplo_parafraseado": "As reviews positivas elogiam a beleza visual do filme, com cores, paisagens e figurinos que transmitem serenidade e elegância.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "atuações e carisma dos personagens",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 33,
+          "exemplo_parafraseado": "Este grupo enaltece as atuações, especialmente a de Keira Knightley e a de Matthew Macfadyen, apontando carisma e convicção nos papéis.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "adaptação de Jane Austen e comparação com outras versões",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 33,
+          "exemplo_parafraseado": "As reviews positivas comparam esta versão a outras adaptações e à obra literária, elogiando o que conseguiu capturar da história original, ainda que com concessões de tempo.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "romance, ambientação de época e atmosfera aconchegante",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 33,
+          "exemplo_parafraseado": "Este grupo destaca o clima romântico e a ambientação de época, que torna a experiência imersiva e acolhedora.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "ritmo e desenvolvimento do roteiro",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 33,
+          "exemplo_parafraseado": "Reviews positivas mencionam um início mais lento ou um desenvolvimento apressado em certos pontos, mas ainda assim consideram a obra envolvente.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews positivas mencionam um início mais lento ou um desenvolvimento apressado em certos pontos, mas ainda assim consideram a obra envolvente."
+        }
+      ],
+      "observacao_geral": "As reviews positivas destacam a beleza visual, a química do casal e a atmosfera romântica de época como principais trunfos do filme, com algumas ressalvas pontuais sobre o ritmo e o aprofundamento dos personagens. Este grupo demonstra forte apego afetivo à obra e às atuações, recorrendo frequentemente a comparações com outras adaptações e com o livro.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 85
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 31,
+      "limiar_pp": 25.94
+    },
+    "margem_lift_pp": 25.94,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 9,
+            "de_n": 31,
+            "freq_pct": 29.0,
+            "lift_pp": 21.5,
+            "acima_da_margem": false,
+            "tema": "ritmo arrastado ou apressado",
+            "exemplo_parafraseado": "O ritmo é criticado por ser ora lento e entediante, ora corrido demais, com cenas que se sucedem sem tempo para o público assimilar o que acontece ou se conectar emocionalmente.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 3,
+            "de_n": 40,
+            "freq_pct": 7.5,
+            "lift_pp": -21.5,
+            "acima_da_margem": false,
+            "tema": "ritmo acelerado e adaptação superficial",
+            "exemplo_parafraseado": "Este grupo aponta que o filme é corrido e deixa de aprofundar detalhes da história original, com exposição apressada e cortes que comprometem o entendimento.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 1,
+            "de_n": 33,
+            "freq_pct": 3.0,
+            "lift_pp": -26.0,
+            "acima_da_margem": false,
+            "tema": "ritmo e desenvolvimento do roteiro",
+            "exemplo_parafraseado": "Reviews positivas mencionam um início mais lento ou um desenvolvimento apressado em certos pontos, mas ainda assim consideram a obra envolvente.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 6,
+            "de_n": 31,
+            "freq_pct": 19.4,
+            "lift_pp": -18.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 15,
+            "de_n": 40,
+            "freq_pct": 37.5,
+            "lift_pp": 4.2,
+            "acima_da_margem": false,
+            "tema": "atuações e caracterização",
+            "exemplo_parafraseado": "Há menções a atuações irregulares, com destaque para a química entre os protagonistas, mas também críticas à falta de conexão com os personagens e ao tom teatral de certas performances.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 11,
+            "de_n": 33,
+            "freq_pct": 33.3,
+            "lift_pp": -4.2,
+            "acima_da_margem": false,
+            "tema": "química e tensão romântica do casal principal",
+            "exemplo_parafraseado": "Este grupo celebra a química entre Elizabeth e Darcy, destacando a tensão, os olhares e a construção gradual do afeto entre eles.",
+            "temas_no_mesmo_eixo": [
+              "atuações e carisma dos personagens"
+            ]
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 4,
+            "de_n": 31,
+            "freq_pct": 12.9,
+            "lift_pp": -22.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 14,
+            "de_n": 40,
+            "freq_pct": 35.0,
+            "lift_pp": 10.8,
+            "acima_da_margem": false,
+            "tema": "fotografia e atmosfera",
+            "exemplo_parafraseado": "As reviews medianas elogiam a beleza visual, com boas cores e cenários, mas reviews criticam o excesso de zooms e cortes que prejudicam a imersão.",
+            "temas_no_mesmo_eixo": [
+              "figurinos e época retratada"
+            ]
+          },
+          "positivas": {
+            "mencoes": 8,
+            "de_n": 33,
+            "freq_pct": 24.2,
+            "lift_pp": -10.8,
+            "acima_da_margem": false,
+            "tema": "fotografia, figurino e direção de arte",
+            "exemplo_parafraseado": "As reviews positivas elogiam a beleza visual do filme, com cores, paisagens e figurinos que transmitem serenidade e elegância.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 25,
+            "de_n": 31,
+            "freq_pct": 80.6,
+            "lift_pp": -4.2,
+            "acima_da_margem": false,
+            "tema": "química e desenvolvimento do casal",
+            "exemplo_parafraseado": "Reviews apontam que a relação central não convence, com transições bruscas entre cenas e uma química que parece forçada ou pouco desenvolvida, tornando a história de amor difícil de acreditar.",
+            "temas_no_mesmo_eixo": [
+              "personagens rasos ou irritantes"
+            ]
+          },
+          "medianas": {
+            "mencoes": 33,
+            "de_n": 40,
+            "freq_pct": 82.5,
+            "lift_pp": -2.3,
+            "acima_da_margem": false,
+            "tema": "química e desenvolvimento do casal",
+            "exemplo_parafraseado": "Reviews medianas consideram que a relação entre os protagonistas carece de construção, com uma transição abrupta do desprezo para o amor e pouca interação significativa antes da declaração.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 28,
+            "de_n": 33,
+            "freq_pct": 84.8,
+            "lift_pp": 2.3,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 0,
+            "de_n": 31,
+            "freq_pct": 0.0,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 2,
+            "de_n": 40,
+            "freq_pct": 5.0,
+            "lift_pp": 2.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 1,
+            "de_n": 33,
+            "freq_pct": 3.0,
+            "lift_pp": -2.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 1,
+            "de_n": 31,
+            "freq_pct": 3.2,
+            "lift_pp": -19.3,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 9,
+            "de_n": 40,
+            "freq_pct": 22.5,
+            "lift_pp": 4.3,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 6,
+            "de_n": 33,
+            "freq_pct": 18.2,
+            "lift_pp": -4.3,
+            "acima_da_margem": false,
+            "tema": "romance, ambientação de época e atmosfera aconchegante",
+            "exemplo_parafraseado": "Este grupo destaca o clima romântico e a ambientação de época, que torna a experiência imersiva e acolhedora.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 11,
+            "de_n": 31,
+            "freq_pct": 35.5,
+            "lift_pp": -0.9,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 11,
+            "de_n": 40,
+            "freq_pct": 27.5,
+            "lift_pp": -8.9,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 12,
+            "de_n": 33,
+            "freq_pct": 36.4,
+            "lift_pp": 0.9,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 12,
+            "de_n": 31,
+            "freq_pct": 38.7,
+            "lift_pp": -18.8,
+            "acima_da_margem": false,
+            "tema": "adaptação mal feita do livro",
+            "exemplo_parafraseado": "Críticas comparam a obra ao livro e consideram a adaptação falha, com personagens descaracterizados, subtramas omitidas e uma abordagem que tenta abarcar demais em pouco tempo.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 23,
+            "de_n": 40,
+            "freq_pct": 57.5,
+            "lift_pp": 18.8,
+            "acima_da_margem": false,
+            "tema": "comparações com outras adaptações",
+            "exemplo_parafraseado": "Comparações com a série de 1995 e outras versões são frequentes, e este grupo costuma considerar a minissérie mais detalhada e superior na construção dos personagens.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 11,
+            "de_n": 33,
+            "freq_pct": 33.3,
+            "lift_pp": -24.2,
+            "acima_da_margem": false,
+            "tema": "adaptação de Jane Austen e comparação com outras versões",
+            "exemplo_parafraseado": "As reviews positivas comparam esta versão a outras adaptações e à obra literária, elogiando o que conseguiu capturar da história original, ainda que com concessões de tempo.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 10,
+            "de_n": 31,
+            "freq_pct": 32.3,
+            "lift_pp": -12.7,
+            "acima_da_margem": false,
+            "tema": "expectativa frustrada / superestimado",
+            "exemplo_parafraseado": "O filme é classificado como superestimado, com espectadores dizendo que esperavam mais com base na fama e nas recomendações, mas se decepcionaram com o resultado.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 18,
+            "de_n": 40,
+            "freq_pct": 45.0,
+            "lift_pp": 12.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 7,
+            "de_n": 33,
+            "freq_pct": 21.2,
+            "lift_pp": -23.8,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 11,
+            "de_n": 31,
+            "freq_pct": 35.5,
+            "lift_pp": 17.3,
+            "acima_da_margem": false,
+            "tema": "figura masculina problemática",
+            "exemplo_parafraseado": "O protagonista masculino é criticado por seu comportamento orgulhoso, indiferente e por vezes grosseiro, com reviews questionando a romantização desse tipo de atitude.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 7,
+            "de_n": 40,
+            "freq_pct": 17.5,
+            "lift_pp": -18.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 6,
+            "de_n": 33,
+            "freq_pct": 18.2,
+            "lift_pp": -17.3,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      }
+    ],
+    "contraste": "valorativo",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "execucoes/lotes/14-19-2026-12-15/pride-prejudice/classificacao/consenso_verificado.jsonl",
+      "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  },
+  "proveniencia_llm": {
+    "sintese": {
+      "provider": "featherless",
+      "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "rotulagem": {
+      "provider": "featherless",
+      "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "classificacao": {
+      "fonte": "execucoes/lotes/14-19-2026-12-15/pride-prejudice/classificacao/consenso_verificado.jsonl",
+      "sha256": "4e3d2783f1a5203fbdb2911f2f198bfb9b1be654e4a82391ab397b93122a2833"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "aprecia a tensão romântica e os olhares que constroem o afeto do casal",
+        "tema_origem": "POS-A",
+        "bucket_origem": "positivas",
+        "tema_texto": "química e tensão romântica do casal principal",
+        "rotulo_forca": "cerca de metade"
+      },
+      {
+        "texto": "aprecia uma estética visual que transmite serenidade e elegância",
+        "tema_origem": "POS-B",
+        "bucket_origem": "positivas",
+        "tema_texto": "fotografia, figurino e direção de arte",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "valoriza atuações com carisma e convicção nos papéis",
+        "tema_origem": "POS-C",
+        "bucket_origem": "positivas",
+        "tema_texto": "atuações e carisma dos personagens",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "tolera um início lento e pontos apressados, desde que a obra envolva",
+        "tema_origem": "POS-F",
+        "bucket_origem": "positivas",
+        "tema_texto": "ritmo e desenvolvimento do roteiro",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "se incomoda com transições bruscas e uma química romântica pouco convincente",
+        "tema_origem": "NEG-A",
+        "bucket_origem": "negativas",
+        "tema_texto": "química e desenvolvimento do casal",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "evita ritmo que alterna lentidão entediante e cenas corridas demais",
+        "tema_origem": "NEG-B",
+        "bucket_origem": "negativas",
+        "tema_texto": "ritmo arrastado ou apressado",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "se irrita com personagens superficiais, como a mãe obcecada por casamentos",
+        "tema_origem": "NEG-C",
+        "bucket_origem": "negativas",
+        "tema_texto": "personagens rasos ou irritantes",
+        "rotulo_forca": "muitos"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 85,
+        "peso_texto": "~85% das notas",
+        "nota_de_amostra": "amostra pequena"
+      },
+      "talvez_evite": {
+        "peso_pct": 3,
+        "peso_texto": "~3% das notas",
+        "nota_de_amostra": "amostra pequena"
+      }
+    },
+    "peso_meio": null,
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C",
+        "POS-F"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [],
+      "talvez_evite": []
+    },
+    "descartadas": [],
+    "sem_condicao_publicavel": [],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": {
+      "n_reprovadas": 1,
+      "n_aplicadas": 1,
+      "n_saltadas_pelo_modelo": 0,
+      "n_descartadas": 0,
+      "n_recusadas_pelo_modelo": 0
+    },
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 4,
+    "indice_escolhido": 0,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 7,
+        "n_flags": 1,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 7,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 7
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 7,
+        "n_flags": 2,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 7,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 7
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 7,
+        "n_flags": 1,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 7,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 7
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 16931,
+      "completion_tokens": 916,
+      "cache_hit_tokens": 15744,
+      "cache_miss_tokens": 1187
+    },
+    "latencia_s": 14.44,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

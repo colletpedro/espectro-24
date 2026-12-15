@@ -1,0 +1,1376 @@
+{
+  "slug": "it-2017",
+  "data_coleta": "2026-12-13T20:41:47-03:00",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 3279609,
+  "reviews_url": "https://letterboxd.com/film/it-2017/reviews/",
+  "ficha": {
+    "titulo": "It: A Coisa",
+    "sinopse_oficial": "Na cidade de Derry, no Maine, sete jovens se juntam para combater uma criatura sobrenatural que está assombrando a sua cidade por séculos. Chamado de Pennywise – O Palhaço Dançarino, a Coisa é um monstro de força absoluta que toma a forma dos medos mais horrorosos das pessoas. Ameaçados por seus piores pesadelos, a única maneira dos jovens amigos sobreviverem à Coisa é se continuarem juntos.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Terror",
+      "Thriller",
+      "Drama"
+    ],
+    "duracao_min": 134,
+    "diretor": "Andy Muschietti",
+    "diretor_transliterado": false,
+    "ano": 2017,
+    "data_estreia": "2017-09-06",
+    "fonte": "tmdb",
+    "tmdb_id": 346364,
+    "tmdb_fetched_at": "2026-12-15T03:19:26+00:00",
+    "poster_path": "/uYxz0lIiNgErrPhQbSjUdwYxtFc.jpg",
+    "poster_largura": 2000,
+    "poster_altura": 3000,
+    "backdrop_paths": [
+      "/tcheoA2nPATCm2vvXw2hVQoaEFD.jpg",
+      "/qVGpxnjrGlHaSTCqTQI6viBDSfp.jpg",
+      "/rAQcPrEaPzDRVNX7XX5TWyxCGFN.jpg",
+      "/zr6NdlckEffWTB70mqtG1ocWvaz.jpg",
+      "/g8wnyyR6vlZjfdePD2v1lKGLUix.jpg",
+      "/fAf4I3h8kDcvm5wQyxyrBmTeDcv.jpg",
+      "/ApPBMGy8uWkDiPYAAMxgdC0j0gv.jpg",
+      "/57JVcCcVCrU9zLUiuumAcNmutgu.jpg",
+      "/aliCyBqHsOOVHk9OdGAI5I63YWv.jpg",
+      "/7gg3VfjqNJ69JiK35WdnDxf2OuW.jpg"
+    ],
+    "backdrop_path": "/tcheoA2nPATCm2vvXw2hVQoaEFD.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160,
+    "poster_sem_texto_path": "/2gcKxNRImLNYF9DVAaX7rYNcFEz.jpg",
+    "poster_sem_texto_largura": 2000,
+    "poster_sem_texto_altura": 3000,
+    "galeria_stills": [
+      {
+        "still_path": "/tcheoA2nPATCm2vvXw2hVQoaEFD.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/qVGpxnjrGlHaSTCqTQI6viBDSfp.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/1j5Rf7D4EabBDSQUOLpXunmiQUn.jpg",
+        "still_largura": 2000,
+        "still_altura": 1125
+      },
+      {
+        "still_path": "/aliCyBqHsOOVHk9OdGAI5I63YWv.jpg",
+        "still_largura": 1280,
+        "still_altura": 720
+      },
+      {
+        "still_path": "/qi17EuoMUhbYGpni6EGPhHqb3Hg.jpg",
+        "still_largura": 2000,
+        "still_altura": 1125
+      },
+      {
+        "still_path": "/yUTOAj90tlJH11Cx2lMUj4eoFzc.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/kzh4v2y8399jf5C4kzotxN2pe1c.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/yY7fTIaqBYF8GeL0Fgc4UT3X6rw.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/71OsqEggImsLdlvwNQ5nUGZtdCb.jpg",
+        "still_largura": 1500,
+        "still_altura": 844
+      },
+      {
+        "still_path": "/cbuvnApIrbdpVN3Ng6aJplqDUV0.jpg",
+        "still_largura": 2205,
+        "still_altura": 1240
+      },
+      {
+        "still_path": "/mMjhowIlueT5AlPqmnXkJ6w43UA.jpg",
+        "still_largura": 2000,
+        "still_altura": 1125
+      },
+      {
+        "still_path": "/rOBXOiXLcOoQfNYJggb1Qz0skk8.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      }
+    ],
+    "ano_fonte": null,
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "it-2017",
+      "titulo_letterboxd": "It",
+      "ano_letterboxd": 2017,
+      "tmdb_id_letterboxd": 346364,
+      "tmdb_id_escolhido": 346364,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "original_title",
+      "titulo_tmdb_correspondente": "IT",
+      "ano_tmdb": 2017,
+      "ano_divergente": false
+    },
+    "paises": [
+      "US"
+    ]
+  },
+  "distribuicao": {
+    "n_notas_total": 3279609,
+    "por_nivel": {
+      "0.5": 14897,
+      "1.0": 46379,
+      "1.5": 33789,
+      "2.0": 181365,
+      "2.5": 181660,
+      "3.0": 732785,
+      "3.5": 594006,
+      "4.0": 874044,
+      "4.5": 186171,
+      "5.0": 434513
+    },
+    "por_bucket": {
+      "negativas": 8,
+      "medianas": 28,
+      "positivas": 64
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "it-2017",
+    "coletado_em": "2026-12-13T20:41:47-03:00",
+    "versao_coletor": "importacao_manual",
+    "ordenacao_usada": "importacao_manual",
+    "histograma_bruto": {
+      "0.5": 14897,
+      "1.0": 46379,
+      "1.5": 33789,
+      "2.0": 181365,
+      "2.5": 181660,
+      "3.0": 732785,
+      "3.5": 594006,
+      "4.0": 874044,
+      "4.5": 186171,
+      "5.0": 434513
+    },
+    "total_notas": 3279609,
+    "contagem_bruta_por_nivel": {
+      "0.5": 36,
+      "1.0": 36,
+      "1.5": 36,
+      "2.0": 36,
+      "2.5": 108,
+      "3.0": 108,
+      "3.5": 36,
+      "4.0": 36,
+      "4.5": 36,
+      "5.0": 36
+    },
+    "ano_lancamento": 2017,
+    "ano_fonte": "importacao_manual",
+    "identidade_letterboxd": {
+      "slug": "it-2017",
+      "titulo": "It",
+      "ano": 2017,
+      "tmdb_id_letterboxd": 346364,
+      "fonte": "importacao_manual"
+    },
+    "importacao_manual": {
+      "origem": "importacao_manual",
+      "importado_em": "2026-12-15T03:44:32+00:00",
+      "arquivos": {
+        "meta": {
+          "nome": "meta.json",
+          "sha256": "5e1e3039770355d39ffbd8b98eae99b9ba119498b25b2ac9a6d2eda2831b52b2"
+        },
+        "reviews": {
+          "nome": "reviews.jsonl",
+          "sha256": "ec0580c34eba763a4f3e9c6f922312ba09bd963245614df9d396e1b3c8ecaf2a"
+        }
+      },
+      "n_linhas_arquivo": 504,
+      "n_linhas_descartadas": 0,
+      "linhas_descartadas": [],
+      "n_duplicadas_no_arquivo": 0,
+      "n_ja_existentes_por_id": 0,
+      "n_ja_existentes_por_url": 0,
+      "n_novas": 504,
+      "n_reviews_convertidas_de_html": 0,
+      "formato": "espectro-export-v1",
+      "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+      "reviews_sem_data": 19,
+      "janela_temporal": "nao_calculada (depende de data)",
+      "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+      "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+      "texto": "integral declarado pelo exportador (truncada=false)",
+      "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+      "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+    },
+    "paises_tmdb": [
+      "US"
+    ]
+  },
+  "origem_paginas": {},
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 24,
+      "composicao_alvo": {
+        "0.5": 2,
+        "1.0": 7,
+        "1.5": 5,
+        "2.0": 26
+      },
+      "composicao_atingida": {
+        "0.5": 7,
+        "1.0": 4,
+        "1.5": 9,
+        "2.0": 4
+      },
+      "cascata_por_degrau": {
+        "150": 24
+      },
+      "deficit_redistribuido": 9,
+      "distribuicao_pagina_origem": {
+        "n": 24,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 24,
+        "min": "2025-02-07",
+        "max": "2026-12-13",
+        "p5": "2026-02-18",
+        "p50": "2026-12-06",
+        "p95": "2026-12-12"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 7,
+          "n_alvo": 2,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 29,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 29,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 4,
+          "n_alvo": 7,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 31,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 31,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 9,
+          "n_alvo": 5,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 27,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 27,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 4,
+          "n_alvo": 26,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 31,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 31,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "falta de terror",
+          "mencoes_aproximadas": 11,
+          "n_reviews_analisadas": 24,
+          "exemplo_parafraseado": "Este grupo considera o filme pouco assustador, com sustos previsíveis e uma atmosfera que não gera tensão, apostando mais em piadas do que em horror psicológico.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "roteiro e estrutura",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 24,
+          "exemplo_parafraseado": "As reviews negativas apontam problemas de ritmo, repetição de situações, cenas que se arrastam e uma narrativa que não se sustenta, com uma estrutura que parece episódica ou arrastada.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "adaptação da obra de Stephen King",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 24,
+          "exemplo_parafraseado": "Este grupo critica a infidelidade ao livro, mencionando que a adaptação descaracteriza personagens, suaviza temas e perde o sentido original da obra.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "personagens e atuações",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 24,
+          "exemplo_parafraseado": "As reviews negativas destacam personagens pouco cativantes, reduzidos a estereótipos, e atuações irregulares, com figuras femininas mal desenvolvidas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "tom de comédia involuntária",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 24,
+          "exemplo_parafraseado": "Este grupo considera o humor do filme forçado ou deslocado, fazendo com que o palhaço e as cenas de terror provoquem mais risadas do que medo.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Pennywise pouco ameaçador",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 24,
+          "exemplo_parafraseado": "As reviews negativas criticam a caracterização de Pennywise, que lhes parece infantil, pouco assustador e inconsistente, com uso excessivo de CGI.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews negativas deste grupo destacam a falta de terror genuíno, problemas de roteiro e ritmo, e uma adaptação que consideram infiel e mal desenvolvida em relação à obra original.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "quantidade_fallback": "aceito",
+      "share_real": 8
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 31,
+      "composicao_alvo": {
+        "2.5": 8,
+        "3.0": 32
+      },
+      "composicao_atingida": {
+        "2.5": 19,
+        "3.0": 12
+      },
+      "cascata_por_degrau": {
+        "150": 31
+      },
+      "deficit_redistribuido": 11,
+      "distribuicao_pagina_origem": {
+        "n": 31,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 29,
+        "min": "2019-10-11",
+        "max": "2026-12-12",
+        "p5": "2025-10-30",
+        "p50": "2026-12-08",
+        "p95": "2026-12-12"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 19,
+          "n_alvo": 8,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 5,
+          "n_descartadas_curtas": 84,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 5,
+            "abaixo_min_chars": 84,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 12,
+          "n_alvo": 32,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 95,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 95,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Falta de medo e uso excessivo de sustos",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 31,
+          "exemplo_parafraseado": "As reviews medianas apontam que o filme não consegue assustar de verdade, apostando em sustos previsíveis e barulhos repentinos que soam repetitivos e pouco eficazes.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Efeitos visuais e CGI problemáticos",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 31,
+          "exemplo_parafraseado": "Este grupo destaca que o CGI cartunesco e os monstros digitais quebram a tensão, tornando certas cenas mais cômicas do que assustadoras.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Este grupo destaca que o CGI cartunesco e os monstros digitais quebram a tensão, tornando algumas cenas mais cômicas do que assustadoras."
+        },
+        {
+          "tema": "Atuações do elenco infantil",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 31,
+          "exemplo_parafraseado": "As reviews medianas elogiam o desempenho das crianças, especialmente pela naturalidade e carisma, embora haja quem critique a atuação infantil.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Ritmo arrastado e desequilibrado",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 31,
+          "exemplo_parafraseado": "Este grupo menciona que o filme fica lento e entediante em certos trechos, com uma narrativa que demora a engrenar, alternando momentos bons e outros fracos.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Química do grupo de amigos",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 31,
+          "exemplo_parafraseado": "As reviews medianas sentem que o vínculo entre os personagens principais é fraco, não convencendo que eles arriscariam tudo uns pelos outros.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Comparação com outras obras e nostalgia",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 31,
+          "exemplo_parafraseado": "Este grupo compara o filme a produções como Stranger Things e à versão de 1990, notando que a nostalgia não se sustenta em uma revisão.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews medianas destacam que o filme tem boas atuações infantis e um vilão marcante, mas falha em assustar, abusa de CGI e sustos previsíveis, e apresenta ritmo irregular. Este grupo também aponta fraqueza na amizade entre os personagens e comparações pouco favoráveis com outras obras.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "quantidade_fallback": "aceito",
+      "share_real": 28
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 21,
+      "composicao_alvo": {
+        "3.5": 11,
+        "4.0": 17,
+        "4.5": 4,
+        "5.0": 8
+      },
+      "composicao_atingida": {
+        "3.5": 1,
+        "4.0": 5,
+        "4.5": 4,
+        "5.0": 11
+      },
+      "cascata_por_degrau": {
+        "150": 21
+      },
+      "deficit_redistribuido": 3,
+      "distribuicao_pagina_origem": {
+        "n": 21,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 20,
+        "min": "2017-07-13",
+        "max": "2026-12-14",
+        "p5": "2017-10-04",
+        "p50": "2026-12-13",
+        "p95": "2026-12-14"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 1,
+          "n_alvo": 11,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 35,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 35,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 5,
+          "n_alvo": 17,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 31,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 31,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 4,
+          "n_alvo": 4,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 30,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 30,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 11,
+          "n_alvo": 8,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 25,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 25,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "química e carisma do elenco infantil",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 21,
+          "exemplo_parafraseado": "O grupo de crianças funciona muito bem junto, com uma química natural que torna os personagens cativantes e divertidos.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "mistura de terror e comédia",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 21,
+          "exemplo_parafraseado": "O filme equilibra sustos e risadas, e esse contraste é apontado como um dos seus maiores acertos.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "atuação de Bill Skarsgård como Pennywise",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 21,
+          "exemplo_parafraseado": "Bill Skarsgård é elogiado por criar uma versão assustadora e marcante do palhaço, sendo comparado favoravelmente a Tim Curry.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "nostalgia e afeto pessoal",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 21,
+          "exemplo_parafraseado": "Reviews expressam carinho pelo filme, associando-o a memórias de infância ou adolescência e a experiências que marcaram.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitas reviews expressam carinho pelo filme, associando-o a memórias de infância ou adolescência e a experiências que marcaram."
+        },
+        {
+          "tema": "ambientação e atmosfera",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 21,
+          "exemplo_parafraseado": "A ambientação oitentista e a construção de uma atmosfera de tensão são destacadas como pontos fortes.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "amizade e desenvolvimento dos personagens",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 21,
+          "exemplo_parafraseado": "A relação de amizade entre as crianças é vista como o coração do filme, tornando a experiência mais envolvente.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews positivas destacam com frequência a química do elenco infantil, a mistura eficaz de terror e comédia e a atuação de Bill Skarsgård, além de um forte apego nostálgico ao filme. Este grupo também valoriza a atmosfera oitentista e a amizade entre os personagens, apontando algumas falhas de roteiro sem que isso comprometa o entusiasmo geral.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 64
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 21,
+      "limiar_pp": 31.51
+    },
+    "margem_lift_pp": 31.51,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 3,
+            "de_n": 24,
+            "freq_pct": 12.5,
+            "lift_pp": -0.4,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 4,
+            "de_n": 31,
+            "freq_pct": 12.9,
+            "lift_pp": 0.4,
+            "acima_da_margem": false,
+            "tema": "Ritmo arrastado e desequilibrado",
+            "exemplo_parafraseado": "Este grupo menciona que o filme fica lento e entediante em certos trechos, com uma narrativa que demora a engrenar, alternando momentos bons e outros fracos.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 0,
+            "de_n": 21,
+            "freq_pct": 0.0,
+            "lift_pp": -12.9,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 7,
+            "de_n": 24,
+            "freq_pct": 29.2,
+            "lift_pp": -13.7,
+            "acima_da_margem": false,
+            "tema": "personagens e atuações",
+            "exemplo_parafraseado": "As reviews negativas destacam personagens pouco cativantes, reduzidos a estereótipos, e atuações irregulares, com figuras femininas mal desenvolvidas.",
+            "temas_no_mesmo_eixo": [
+              "Pennywise pouco ameaçador"
+            ]
+          },
+          "medianas": {
+            "mencoes": 8,
+            "de_n": 31,
+            "freq_pct": 25.8,
+            "lift_pp": -17.1,
+            "acima_da_margem": false,
+            "tema": "Atuações do elenco infantil",
+            "exemplo_parafraseado": "As reviews medianas elogiam o desempenho das crianças, especialmente pela naturalidade e carisma, embora haja quem critique a atuação infantil.",
+            "temas_no_mesmo_eixo": [
+              "Química do grupo de amigos"
+            ]
+          },
+          "positivas": {
+            "mencoes": 9,
+            "de_n": 21,
+            "freq_pct": 42.9,
+            "lift_pp": 13.7,
+            "acima_da_margem": false,
+            "tema": "química e carisma do elenco infantil",
+            "exemplo_parafraseado": "O grupo de crianças funciona muito bem junto, com uma química natural que torna os personagens cativantes e divertidos.",
+            "temas_no_mesmo_eixo": [
+              "atuação de Bill Skarsgård como Pennywise"
+            ]
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 3,
+            "de_n": 24,
+            "freq_pct": 12.5,
+            "lift_pp": -10.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 7,
+            "de_n": 31,
+            "freq_pct": 22.6,
+            "lift_pp": 10.1,
+            "acima_da_margem": false,
+            "tema": "Efeitos visuais e CGI problemáticos",
+            "exemplo_parafraseado": "Este grupo destaca que o CGI cartunesco e os monstros digitais quebram a tensão, tornando certas cenas mais cômicas do que assustadoras.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 2,
+            "de_n": 21,
+            "freq_pct": 9.5,
+            "lift_pp": -13.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 16,
+            "de_n": 24,
+            "freq_pct": 66.7,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": "roteiro e estrutura",
+            "exemplo_parafraseado": "As reviews negativas apontam problemas de ritmo, repetição de situações, cenas que se arrastam e uma narrativa que não se sustenta, com uma estrutura que parece episódica ou arrastada.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 23,
+            "de_n": 31,
+            "freq_pct": 74.2,
+            "lift_pp": 7.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 14,
+            "de_n": 21,
+            "freq_pct": 66.7,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": "amizade e desenvolvimento dos personagens",
+            "exemplo_parafraseado": "A relação de amizade entre as crianças é vista como o coração do filme, tornando a experiência mais envolvente.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 0,
+            "de_n": 24,
+            "freq_pct": 0.0,
+            "lift_pp": -3.2,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 1,
+            "de_n": 31,
+            "freq_pct": 3.2,
+            "lift_pp": 3.2,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 0,
+            "de_n": 21,
+            "freq_pct": 0.0,
+            "lift_pp": -3.2,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 9,
+            "de_n": 24,
+            "freq_pct": 37.5,
+            "lift_pp": -14.9,
+            "acima_da_margem": false,
+            "tema": "falta de terror",
+            "exemplo_parafraseado": "Este grupo considera o filme pouco assustador, com sustos previsíveis e uma atmosfera que não gera tensão, apostando mais em piadas do que em horror psicológico.",
+            "temas_no_mesmo_eixo": [
+              "tom de comédia involuntária"
+            ]
+          },
+          "medianas": {
+            "mencoes": 13,
+            "de_n": 31,
+            "freq_pct": 41.9,
+            "lift_pp": -10.4,
+            "acima_da_margem": false,
+            "tema": "Falta de medo e uso excessivo de sustos",
+            "exemplo_parafraseado": "As reviews medianas apontam que o filme não consegue assustar de verdade, apostando em sustos previsíveis e barulhos repentinos que soam repetitivos e pouco eficazes.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 11,
+            "de_n": 21,
+            "freq_pct": 52.4,
+            "lift_pp": 10.4,
+            "acima_da_margem": false,
+            "tema": "mistura de terror e comédia",
+            "exemplo_parafraseado": "O filme equilibra sustos e risadas, e esse contraste é apontado como um dos seus maiores acertos.",
+            "temas_no_mesmo_eixo": [
+              "ambientação e atmosfera"
+            ]
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 9,
+            "de_n": 24,
+            "freq_pct": 37.5,
+            "lift_pp": -19.6,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 7,
+            "de_n": 31,
+            "freq_pct": 22.6,
+            "lift_pp": -34.6,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 12,
+            "de_n": 21,
+            "freq_pct": 57.1,
+            "lift_pp": 19.6,
+            "acima_da_margem": false,
+            "tema": "nostalgia e afeto pessoal",
+            "exemplo_parafraseado": "Reviews expressam carinho pelo filme, associando-o a memórias de infância ou adolescência e a experiências que marcaram.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 12,
+            "de_n": 24,
+            "freq_pct": 50.0,
+            "lift_pp": -1.6,
+            "acima_da_margem": false,
+            "tema": "adaptação da obra de Stephen King",
+            "exemplo_parafraseado": "Este grupo critica a infidelidade ao livro, mencionando que a adaptação descaracteriza personagens, suaviza temas e perde o sentido original da obra.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 16,
+            "de_n": 31,
+            "freq_pct": 51.6,
+            "lift_pp": 1.6,
+            "acima_da_margem": false,
+            "tema": "Comparação com outras obras e nostalgia",
+            "exemplo_parafraseado": "Este grupo compara o filme a produções como Stranger Things e à versão de 1990, notando que a nostalgia não se sustenta em uma revisão.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 10,
+            "de_n": 21,
+            "freq_pct": 47.6,
+            "lift_pp": -4.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 11,
+            "de_n": 24,
+            "freq_pct": 45.8,
+            "lift_pp": 12.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 8,
+            "de_n": 31,
+            "freq_pct": 25.8,
+            "lift_pp": -20.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 7,
+            "de_n": 21,
+            "freq_pct": 33.3,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 4,
+            "de_n": 24,
+            "freq_pct": 16.7,
+            "lift_pp": 7.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 3,
+            "de_n": 31,
+            "freq_pct": 9.7,
+            "lift_pp": -7.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 0,
+            "de_n": 21,
+            "freq_pct": 0.0,
+            "lift_pp": -16.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      }
+    ],
+    "contraste": "valorativo",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "execucoes/lotes/14-19-2026-12-15/it-2017/classificacao/consenso_verificado.jsonl",
+      "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  },
+  "proveniencia_llm": {
+    "sintese": {
+      "provider": "featherless",
+      "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "rotulagem": {
+      "provider": "featherless",
+      "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "classificacao": {
+      "fonte": "execucoes/lotes/14-19-2026-12-15/it-2017/classificacao/consenso_verificado.jsonl",
+      "sha256": "24cf411f228ed2472a56c915fbd9516af44be5a931aaf73e097333d1f6bf5220"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "gosta de crianças em cena que se entrosam de forma espontânea e divertida",
+        "tema_origem": "POS-A",
+        "bucket_origem": "positivas",
+        "tema_texto": "química e carisma do elenco infantil",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "procura uma obra que equilibre sustos e risadas como acerto central",
+        "tema_origem": "POS-B",
+        "bucket_origem": "positivas",
+        "tema_texto": "mistura de terror e comédia",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "se interessa por um palhaço sinistro que sustenta comparações com a encarnação anterior",
+        "tema_origem": "POS-C",
+        "bucket_origem": "positivas",
+        "tema_texto": "atuação de Bill Skarsgård como Pennywise",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "busca ambientação oitentista com uma atmosfera de tensão construída",
+        "tema_origem": "POS-E",
+        "bucket_origem": "positivas",
+        "tema_texto": "ambientação e atmosfera",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "quer terror psicológico em vez de sustos previsíveis e piadas",
+        "tema_origem": "NEG-A",
+        "bucket_origem": "negativas",
+        "tema_texto": "falta de terror",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "se incomoda com ritmo arrastado, repetição e estrutura episódica",
+        "tema_origem": "NEG-B",
+        "bucket_origem": "negativas",
+        "tema_texto": "roteiro e estrutura",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "espera fidelidade ao livro de Stephen King no sentido original",
+        "tema_origem": "NEG-C",
+        "bucket_origem": "negativas",
+        "tema_texto": "adaptação da obra de Stephen King",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "procura personagens cativantes e figuras femininas bem desenvolvidas",
+        "tema_origem": "NEG-D",
+        "bucket_origem": "negativas",
+        "tema_texto": "personagens e atuações",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "evita humor forçado que faz o terror provocar risadas em vez de medo",
+        "tema_origem": "NEG-E",
+        "bucket_origem": "negativas",
+        "tema_texto": "tom de comédia involuntária",
+        "rotulo_forca": "alguns"
+      },
+      {
+        "texto": "espera um Pennywise realmente assustador, sem infantilidade nem CGI excessivo",
+        "tema_origem": "NEG-F",
+        "bucket_origem": "negativas",
+        "tema_texto": "Pennywise pouco ameaçador",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 64,
+        "peso_texto": "~64% das notas",
+        "nota_de_amostra": "amostra pequena"
+      },
+      "talvez_evite": {
+        "peso_pct": 8,
+        "peso_texto": "~8% das notas",
+        "nota_de_amostra": "amostra pequena"
+      }
+    },
+    "peso_meio": {
+      "pct": 28,
+      "texto": "~28% das notas ficaram no meio-termo"
+    },
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C",
+        "POS-E"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C",
+        "NEG-D",
+        "NEG-E",
+        "NEG-F"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [],
+      "talvez_evite": []
+    },
+    "descartadas": [],
+    "sem_condicao_publicavel": [],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": {
+      "n_reprovadas": 2,
+      "n_aplicadas": 2,
+      "n_saltadas_pelo_modelo": 0,
+      "n_descartadas": 0,
+      "n_recusadas_pelo_modelo": 0
+    },
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 4,
+    "indice_escolhido": 1,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 10,
+        "n_flags": 3,
+        "flags": [
+          "comprimento",
+          "exemplo_verbatim",
+          "sem_discriminacao"
+        ],
+        "n_temas_cobertos": 10,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 10
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 10,
+        "n_flags": 2,
+        "flags": [
+          "exemplo_verbatim",
+          "tema_verbatim"
+        ],
+        "n_temas_cobertos": 10,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 10
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 10,
+        "n_flags": 4,
+        "flags": [
+          "comprimento",
+          "exemplo_verbatim",
+          "sem_discriminacao"
+        ],
+        "n_temas_cobertos": 10,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 10
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 17291,
+      "completion_tokens": 1293,
+      "cache_hit_tokens": 16128,
+      "cache_miss_tokens": 1163
+    },
+    "latencia_s": 16.24,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

@@ -1,0 +1,1348 @@
+{
+  "slug": "frozen-2013",
+  "data_coleta": "2026-12-08T08:58:40-03:00",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 2057306,
+  "reviews_url": "https://letterboxd.com/film/frozen-2013/reviews/",
+  "ficha": {
+    "titulo": "Frozen: Uma Aventura Congelante",
+    "sinopse_oficial": "A destemida e otimista Anna sai em uma jornada épica, ao lado de Kristoff e sua leal rena Sven, para encontrar sua irmã Elsa, cujos poderes congelantes aprisionaram o reino de Arendelle em um inverno eterno. Encontrando condições de Everest, trolls místicos e um hilário boneco de neve chamado Olaf, Anna e Kristoff enfrentam obstáculos em uma corrida para salvar o reino.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Animação",
+      "Família",
+      "Aventura",
+      "Fantasia"
+    ],
+    "duracao_min": 102,
+    "diretor": "Chris Buck",
+    "diretor_transliterado": false,
+    "ano": 2013,
+    "data_estreia": "2013-11-20",
+    "fonte": "tmdb",
+    "tmdb_id": 109445,
+    "tmdb_fetched_at": "2026-12-15T03:17:19+00:00",
+    "poster_path": "/hOZKUJGN0m717LRSQDxhgABqWrf.jpg",
+    "poster_largura": 2000,
+    "poster_altura": 3000,
+    "backdrop_paths": [
+      "/cBeP4gkMmlPuCCZdTgCOPi1rUHZ.jpg",
+      "/rj58WQ9ImI0mYDptXdM7euX1Wjt.jpg",
+      "/u2bZhH3nTf0So0UIC1QxAqBvC07.jpg",
+      "/8wljpESP1YTtC0wWRK4eVIPcD3B.jpg",
+      "/wrQn30V7at7JibFc5GqeThBfvL4.jpg",
+      "/vfkUC9sV1LoReuz1QuTIKTj8XpK.jpg",
+      "/9WHM084AoskcHCObAy4QnJg01eM.jpg",
+      "/fydUcbkqLyESCFa9U5XKqi8dIVj.jpg",
+      "/jUPyfp07H2PXBSeFGw8BVMHfBV8.jpg",
+      "/zzAIBGWIsXd6CfquFIkhEAzuYf.jpg"
+    ],
+    "backdrop_path": "/rj58WQ9ImI0mYDptXdM7euX1Wjt.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160,
+    "poster_sem_texto_path": "/rQEifAiO5jxRkoTfaJdk6eOmxVc.jpg",
+    "poster_sem_texto_largura": 2000,
+    "poster_sem_texto_altura": 3000,
+    "galeria_stills": [
+      {
+        "still_path": "/rj58WQ9ImI0mYDptXdM7euX1Wjt.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/kPbnoN6vpwiq5OCYedCjnphkXkX.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/1FoN7G9HZschKUxxelVvHNivFTz.jpg",
+        "still_largura": 3831,
+        "still_altura": 2155
+      },
+      {
+        "still_path": "/jUPyfp07H2PXBSeFGw8BVMHfBV8.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/zzAIBGWIsXd6CfquFIkhEAzuYf.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/rTPtXGY7mpt47VMw3G6J3hBkNm.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/4iJfodoF0LUkqwGC9EZZQvOzwcb.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/achIXYUz77ne8TsmfRglcRurYmH.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/t5Gmwmi1SxlQiW42CpadIDkY90T.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/3TBG9Hv1cGAsuDlztFLEVrjhWZk.jpg",
+        "still_largura": 1920,
+        "still_altura": 1081
+      },
+      {
+        "still_path": "/eCmcosDRcwnGhlFiZl2XccRH1JM.jpg",
+        "still_largura": 1280,
+        "still_altura": 720
+      },
+      {
+        "still_path": "/mAZP18MFhll93EmcyFuFGGypF4S.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      }
+    ],
+    "ano_fonte": null,
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "frozen-2013",
+      "titulo_letterboxd": "Frozen",
+      "ano_letterboxd": 2013,
+      "tmdb_id_letterboxd": 109445,
+      "tmdb_id_escolhido": 109445,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "original_title",
+      "titulo_tmdb_correspondente": "Frozen",
+      "ano_tmdb": 2013,
+      "ano_divergente": false
+    },
+    "paises": [
+      "US"
+    ],
+    "logo": null,
+    "titulo_difere_do_logo": false
+  },
+  "distribuicao": {
+    "n_notas_total": 2057306,
+    "por_nivel": {
+      "0.5": 12458,
+      "1.0": 30355,
+      "1.5": 23279,
+      "2.0": 117537,
+      "2.5": 124054,
+      "3.0": 458860,
+      "3.5": 331709,
+      "4.0": 482820,
+      "4.5": 109417,
+      "5.0": 366817
+    },
+    "por_bucket": {
+      "negativas": 9,
+      "medianas": 28,
+      "positivas": 63
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "frozen-2013",
+    "coletado_em": "2026-12-08T08:58:40-03:00",
+    "versao_coletor": "importacao_manual",
+    "ordenacao_usada": "importacao_manual",
+    "histograma_bruto": {
+      "0.5": 12458,
+      "1.0": 30355,
+      "1.5": 23279,
+      "2.0": 117537,
+      "2.5": 124054,
+      "3.0": 458860,
+      "3.5": 331709,
+      "4.0": 482820,
+      "4.5": 109417,
+      "5.0": 366817
+    },
+    "total_notas": 2057306,
+    "contagem_bruta_por_nivel": {
+      "0.5": 36,
+      "1.0": 36,
+      "1.5": 36,
+      "2.0": 36,
+      "2.5": 108,
+      "3.0": 108,
+      "3.5": 36,
+      "4.0": 36,
+      "4.5": 36,
+      "5.0": 36
+    },
+    "ano_lancamento": 2013,
+    "ano_fonte": "importacao_manual",
+    "identidade_letterboxd": {
+      "slug": "frozen-2013",
+      "titulo": "Frozen",
+      "ano": 2013,
+      "tmdb_id_letterboxd": 109445,
+      "fonte": "importacao_manual"
+    },
+    "importacao_manual": {
+      "origem": "importacao_manual",
+      "importado_em": "2026-12-15T03:44:30+00:00",
+      "arquivos": {
+        "meta": {
+          "nome": "meta.json",
+          "sha256": "6d94a66c39c6dde32e8ad35c4fdf4630b5651820f41d00ea6707956d30e63017"
+        },
+        "reviews": {
+          "nome": "reviews.jsonl",
+          "sha256": "46e225386373a413b68f8d10fac1b4764c63149860e35f26fbc6c981f6c97716"
+        }
+      },
+      "n_linhas_arquivo": 504,
+      "n_linhas_descartadas": 0,
+      "linhas_descartadas": [],
+      "n_duplicadas_no_arquivo": 0,
+      "n_ja_existentes_por_id": 0,
+      "n_ja_existentes_por_url": 0,
+      "n_novas": 504,
+      "n_reviews_convertidas_de_html": 0,
+      "formato": "espectro-export-v1",
+      "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+      "reviews_sem_data": 33,
+      "janela_temporal": "nao_calculada (depende de data)",
+      "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+      "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+      "texto": "integral declarado pelo exportador (truncada=false)",
+      "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+      "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+    },
+    "paises_tmdb": [
+      "US"
+    ]
+  },
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 30,
+      "composicao_alvo": {
+        "0.5": 3,
+        "1.0": 7,
+        "1.5": 5,
+        "2.0": 25
+      },
+      "composicao_atingida": {
+        "0.5": 9,
+        "1.0": 6,
+        "1.5": 7,
+        "2.0": 8
+      },
+      "cascata_por_degrau": {
+        "150": 30
+      },
+      "deficit_redistribuido": 8,
+      "distribuicao_pagina_origem": {
+        "n": 30,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 29,
+        "min": "2015-07-06",
+        "max": "2026-12-07",
+        "p5": "2024-12-24",
+        "p50": "2026-11-22",
+        "p95": "2026-12-07"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 9,
+          "n_alvo": 3,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 26,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 26,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 6,
+          "n_alvo": 7,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 29,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 29,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 7,
+          "n_alvo": 5,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 28,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 28,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 8,
+          "n_alvo": 25,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 28,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 28,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Frieza emocional e falta de magia",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 30,
+          "exemplo_parafraseado": "Este grupo considera o filme sem sal, sem a magia e o encanto que costumam associar às produções Disney, com uma narrativa que não consegue envolver ou despertar emoção.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Canções irritantes e genéricas",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 30,
+          "exemplo_parafraseado": "As reviews negativas criticam as canções por serem repetitivas, grudentas e excessivas, com destaque para a mais famosa, que é apontada como insuportável.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "As reviews negativas criticam as canções por serem repetitivas, grudentas e excessivas, com destaque para a mais famosa, que muitas vezes é apontada como insuportável."
+        },
+        {
+          "tema": "Personagens rasos e irritantes",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 30,
+          "exemplo_parafraseado": "As irmãs protagonistas são descritas como chatas e inconsistentes, enquanto o boneco de neve é visto como forçado e os personagens masculinos como piadas sem graça ou mal construídos.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Roteiro fraco e previsível",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 30,
+          "exemplo_parafraseado": "Este grupo aponta problemas de construção da história, decisões sem lógica, viradas óbvias e um desfecho que soa simplista, com romance acelerado e subtramas mal desenvolvidas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Excesso de marketing e superexposição",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 30,
+          "exemplo_parafraseado": "As reviews negativas mencionam o excesso de comercialização, a onipresença do filme e sua presença massiva no imaginário infantil como um ponto negativo.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Animação bonita, mas design questionável",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 30,
+          "exemplo_parafraseado": "Ainda que espectadores reconheçam a qualidade da animação de neve e gelo, há críticas ao design dos personagens, considerado estranho e padronizado, e à falta de criatividade visual.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Ainda que alguns reconheçam a qualidade da animação de neve e gelo, há críticas ao design dos personagens, considerado estranho e padronizado, e à falta de criatividade visual."
+        }
+      ],
+      "observacao_geral": "As reviews negativas deste grupo destacam principalmente a falta de carisma, as canções irritantes e o roteiro previsível, com vários comentários sobre personagens superficiais e uma sensação de frieza emocional. A superexposição do filme e sua comercialização também são criticadas, assim como escolhas de design e a dependência de fórmulas do estúdio.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 9
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 38,
+      "composicao_alvo": {
+        "2.5": 9,
+        "3.0": 31
+      },
+      "composicao_atingida": {
+        "2.5": 22,
+        "3.0": 16
+      },
+      "cascata_por_degrau": {
+        "150": 38
+      },
+      "deficit_redistribuido": 13,
+      "distribuicao_pagina_origem": {
+        "n": 38,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 36,
+        "min": "2013-12-21",
+        "max": "2026-12-07",
+        "p5": "2026-11-07",
+        "p50": "2026-12-01",
+        "p95": "2026-12-06"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 22,
+          "n_alvo": 9,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 85,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 85,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 16,
+          "n_alvo": 31,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 90,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 90,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "trilha sonora marcante e onipresente",
+          "mencoes_aproximadas": 16,
+          "n_reviews_analisadas": 38,
+          "exemplo_parafraseado": "As músicas são reconhecidamente memoráveis e grudentas, mas esse mesmo destaque faz com que soem repetitivas ou difíceis de levar a sério após anos de reprodução excessiva.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "enredo raso ou com furos",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 38,
+          "exemplo_parafraseado": "Espectadores do grupo consideram a história pouco desenvolvida, com soluções fáceis e motivações frágeis, especialmente em relação a certas escolhas narrativas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Parte do grupo considera a história pouco desenvolvida, com soluções fáceis e motivações frágeis, especialmente em relação a certas escolhas narrativas."
+        },
+        {
+          "tema": "personagens secundários irritantes",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 38,
+          "exemplo_parafraseado": "Certos personagens de apoio, como o boneco de neve e a protagonista Anna, são vistos como caricatos ou cansativos por parte de quem escreveu as reviews.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Alguns personagens de apoio, como o boneco de neve e a protagonista Anna, são vistos como caricatos ou cansativos por parte de quem escreveu as reviews."
+        },
+        {
+          "tema": "nostalgia e fator infantil",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 38,
+          "exemplo_parafraseado": "Pessoas relatam que a obra funciona bem para crianças ou desperta memórias afetivas, mas não sustenta o mesmo encanto quando assistida na vida adulta.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias pessoas relatam que a obra funciona bem para crianças ou desperta memórias afetivas, mas não sustenta o mesmo encanto quando assistida na vida adulta."
+        },
+        {
+          "tema": "animação e visual datados",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 38,
+          "exemplo_parafraseado": "O estilo de animação é descrito como envelhecido ou excessivamente padronizado, com desenhos de personagens que hoje causam estranheza.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "subtexto e relações familiares",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 38,
+          "exemplo_parafraseado": "Este grupo nota que o filme aborda medo, isolamento e o vínculo entre irmãs, com o amor familiar sendo apresentado como alternativa ao romance tradicional.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews medianas demonstram uma relação ambivalente com o filme: reconhecem a qualidade das músicas, a beleza visual e o valor afetivo, mas apontam ritmo irregular, personagens irritantes e um enredo que não se sustenta para o público adulto. Este grupo específico destaca mais os defeitos do que os méritos, embora vários ainda vejam a obra como um clássico infantil digno de nostalgia.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 28
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 15,
+      "composicao_alvo": {
+        "3.5": 10,
+        "4.0": 15,
+        "4.5": 4,
+        "5.0": 11
+      },
+      "composicao_atingida": {
+        "3.5": 4,
+        "4.0": 2,
+        "4.5": 5,
+        "5.0": 4
+      },
+      "cascata_por_degrau": {
+        "150": 15
+      },
+      "deficit_redistribuido": 1,
+      "distribuicao_pagina_origem": {
+        "n": 15,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 14,
+        "min": "2026-11-29",
+        "max": "2026-12-08",
+        "p5": "2026-12-06",
+        "p50": "2026-12-07",
+        "p95": "2026-12-08"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 4,
+          "n_alvo": 10,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 32,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 32,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 2,
+          "n_alvo": 15,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 34,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 34,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 5,
+          "n_alvo": 4,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 30,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 30,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 4,
+          "n_alvo": 11,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 32,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 32,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "trilha sonora marcante",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 15,
+          "exemplo_parafraseado": "As canções são descritas como memoráveis e poderosas, com destaque para o impacto duradouro que tiveram no público.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "vínculo entre irmãs",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 15,
+          "exemplo_parafraseado": "A relação de afeto e cuidado entre as duas irmãs é apontada como o coração emocional do filme, substituindo o romance tradicional por um laço familiar forte.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "personagens carismáticos",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 15,
+          "exemplo_parafraseado": "O boneco de neve é citado como favorito pelo seu charme, e a protagonista é elogiada por sua personalidade brincalhona e divertida.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "O boneco de neve é frequentemente citado como favorito pelo seu charme, e a protagonista é elogiada por sua personalidade brincalhona e divertida."
+        },
+        {
+          "tema": "animação e visuais belos",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 15,
+          "exemplo_parafraseado": "A qualidade da animação e a beleza das cenas de gelo e neve são destacadas como pontos altos da produção.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "mensagem de amor e aceitação",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 15,
+          "exemplo_parafraseado": "O filme é elogiado por transmitir lições sobre amor, família, sacrifício e autoaceitação, com os poderes da personagem principal sendo interpretados como metáfora para dificuldades internas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "nostalgia e conexão pessoal",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 15,
+          "exemplo_parafraseado": "Reviews mencionam que o filme marcou a infância ou desperta memórias afetivas, sendo reassistido com carinho ao longo dos anos.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitas reviews mencionam que o filme marcou a infância ou desperta memórias afetivas, sendo reassistido com carinho ao longo dos anos."
+        }
+      ],
+      "observacao_geral": "As reviews positivas destacam a força emocional da relação entre as irmãs, a qualidade das canções e da animação, além de uma mensagem de autoaceitação que ressoa com o público. Este grupo também expressa forte apego nostálgico, tratando o filme como um clássico querido da Disney.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 63
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 15,
+      "limiar_pp": 37.28
+    },
+    "margem_lift_pp": 37.28,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 1,
+            "de_n": 30,
+            "freq_pct": 3.3,
+            "lift_pp": -3.3,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 1,
+            "de_n": 38,
+            "freq_pct": 2.6,
+            "lift_pp": -4.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 1,
+            "de_n": 15,
+            "freq_pct": 6.7,
+            "lift_pp": 3.3,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 2,
+            "de_n": 30,
+            "freq_pct": 6.7,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 1,
+            "de_n": 38,
+            "freq_pct": 2.6,
+            "lift_pp": -4.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 1,
+            "de_n": 15,
+            "freq_pct": 6.7,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 7,
+            "de_n": 30,
+            "freq_pct": 23.3,
+            "lift_pp": -8.2,
+            "acima_da_margem": false,
+            "tema": "Animação bonita, mas design questionável",
+            "exemplo_parafraseado": "Ainda que espectadores reconheçam a qualidade da animação de neve e gelo, há críticas ao design dos personagens, considerado estranho e padronizado, e à falta de criatividade visual.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 12,
+            "de_n": 38,
+            "freq_pct": 31.6,
+            "lift_pp": 4.9,
+            "acima_da_margem": false,
+            "tema": "animação e visual datados",
+            "exemplo_parafraseado": "O estilo de animação é descrito como envelhecido ou excessivamente padronizado, com desenhos de personagens que hoje causam estranheza.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 4,
+            "de_n": 15,
+            "freq_pct": 26.7,
+            "lift_pp": -4.9,
+            "acima_da_margem": false,
+            "tema": "animação e visuais belos",
+            "exemplo_parafraseado": "A qualidade da animação e a beleza das cenas de gelo e neve são destacadas como pontos altos da produção.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 20,
+            "de_n": 30,
+            "freq_pct": 66.7,
+            "lift_pp": -13.3,
+            "acima_da_margem": false,
+            "tema": "Personagens rasos e irritantes",
+            "exemplo_parafraseado": "As irmãs protagonistas são descritas como chatas e inconsistentes, enquanto o boneco de neve é visto como forçado e os personagens masculinos como piadas sem graça ou mal construídos.",
+            "temas_no_mesmo_eixo": [
+              "Roteiro fraco e previsível"
+            ]
+          },
+          "medianas": {
+            "mencoes": 27,
+            "de_n": 38,
+            "freq_pct": 71.1,
+            "lift_pp": -8.9,
+            "acima_da_margem": false,
+            "tema": "enredo raso ou com furos",
+            "exemplo_parafraseado": "Espectadores do grupo consideram a história pouco desenvolvida, com soluções fáceis e motivações frágeis, especialmente em relação a certas escolhas narrativas.",
+            "temas_no_mesmo_eixo": [
+              "personagens secundários irritantes",
+              "subtexto e relações familiares"
+            ]
+          },
+          "positivas": {
+            "mencoes": 12,
+            "de_n": 15,
+            "freq_pct": 80.0,
+            "lift_pp": 8.9,
+            "acima_da_margem": false,
+            "tema": "vínculo entre irmãs",
+            "exemplo_parafraseado": "A relação de afeto e cuidado entre as duas irmãs é apontada como o coração emocional do filme, substituindo o romance tradicional por um laço familiar forte.",
+            "temas_no_mesmo_eixo": [
+              "personagens carismáticos"
+            ]
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 13,
+            "de_n": 30,
+            "freq_pct": 43.3,
+            "lift_pp": -11.9,
+            "acima_da_margem": false,
+            "tema": "Canções irritantes e genéricas",
+            "exemplo_parafraseado": "As reviews negativas criticam as canções por serem repetitivas, grudentas e excessivas, com destaque para a mais famosa, que é apontada como insuportável.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 21,
+            "de_n": 38,
+            "freq_pct": 55.3,
+            "lift_pp": 1.9,
+            "acima_da_margem": false,
+            "tema": "trilha sonora marcante e onipresente",
+            "exemplo_parafraseado": "As músicas são reconhecidamente memoráveis e grudentas, mas esse mesmo destaque faz com que soem repetitivas ou difíceis de levar a sério após anos de reprodução excessiva.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 8,
+            "de_n": 15,
+            "freq_pct": 53.3,
+            "lift_pp": -1.9,
+            "acima_da_margem": false,
+            "tema": "trilha sonora marcante",
+            "exemplo_parafraseado": "As canções são descritas como memoráveis e poderosas, com destaque para o impacto duradouro que tiveram no público.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 2,
+            "de_n": 30,
+            "freq_pct": 6.7,
+            "lift_pp": -6.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 5,
+            "de_n": 38,
+            "freq_pct": 13.2,
+            "lift_pp": -0.2,
+            "acima_da_margem": false,
+            "tema": "nostalgia e fator infantil",
+            "exemplo_parafraseado": "Pessoas relatam que a obra funciona bem para crianças ou desperta memórias afetivas, mas não sustenta o mesmo encanto quando assistida na vida adulta.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 2,
+            "de_n": 15,
+            "freq_pct": 13.3,
+            "lift_pp": 0.2,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 10,
+            "de_n": 30,
+            "freq_pct": 33.3,
+            "lift_pp": 1.8,
+            "acima_da_margem": false,
+            "tema": "Frieza emocional e falta de magia",
+            "exemplo_parafraseado": "Este grupo considera o filme sem sal, sem a magia e o encanto que costumam associar às produções Disney, com uma narrativa que não consegue envolver ou despertar emoção.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 12,
+            "de_n": 38,
+            "freq_pct": 31.6,
+            "lift_pp": -1.8,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 4,
+            "de_n": 15,
+            "freq_pct": 26.7,
+            "lift_pp": -6.7,
+            "acima_da_margem": false,
+            "tema": "nostalgia e conexão pessoal",
+            "exemplo_parafraseado": "Reviews mencionam que o filme marcou a infância ou desperta memórias afetivas, sendo reassistido com carinho ao longo dos anos.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 12,
+            "de_n": 30,
+            "freq_pct": 40.0,
+            "lift_pp": -12.6,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 20,
+            "de_n": 38,
+            "freq_pct": 52.6,
+            "lift_pp": 12.6,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 2,
+            "de_n": 15,
+            "freq_pct": 13.3,
+            "lift_pp": -39.3,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 11,
+            "de_n": 30,
+            "freq_pct": 36.7,
+            "lift_pp": -10.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 18,
+            "de_n": 38,
+            "freq_pct": 47.4,
+            "lift_pp": 10.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 4,
+            "de_n": 15,
+            "freq_pct": 26.7,
+            "lift_pp": -20.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 14,
+            "de_n": 30,
+            "freq_pct": 46.7,
+            "lift_pp": 12.5,
+            "acima_da_margem": false,
+            "tema": "Excesso de marketing e superexposição",
+            "exemplo_parafraseado": "As reviews negativas mencionam o excesso de comercialização, a onipresença do filme e sua presença massiva no imaginário infantil como um ponto negativo.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 13,
+            "de_n": 38,
+            "freq_pct": 34.2,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 4,
+            "de_n": 15,
+            "freq_pct": 26.7,
+            "lift_pp": -20.0,
+            "acima_da_margem": false,
+            "tema": "mensagem de amor e aceitação",
+            "exemplo_parafraseado": "O filme é elogiado por transmitir lições sobre amor, família, sacrifício e autoaceitação, com os poderes da personagem principal sendo interpretados como metáfora para dificuldades internas.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": null,
+          "positivas": null
+        }
+      }
+    ],
+    "contraste": "valorativo",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "execucoes/lotes/14-19-2026-12-15/frozen-2013/classificacao/consenso_verificado.jsonl",
+      "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "valoriza canções memoráveis e poderosas que permanecem com você",
+        "tema_origem": "POS-A",
+        "bucket_origem": "positivas",
+        "tema_texto": "trilha sonora marcante",
+        "rotulo_forca": "cerca de metade"
+      },
+      {
+        "texto": "busca o afeto e o cuidado entre irmãs como cerne emocional",
+        "tema_origem": "POS-B",
+        "bucket_origem": "positivas",
+        "tema_texto": "vínculo entre irmãs",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "aprecia uma protagonista brincalhona e divertida ao lado de um boneco de neve charmoso",
+        "tema_origem": "POS-C",
+        "bucket_origem": "positivas",
+        "tema_texto": "personagens carismáticos",
+        "rotulo_forca": "muitos"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "espera a magia e o encanto associados às produções Disney, ausentes aqui",
+        "tema_origem": "NEG-A",
+        "bucket_origem": "negativas",
+        "tema_texto": "Frieza emocional e falta de magia",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "se irrita com protagonistas inconsistentes e personagens masculinos sem graça",
+        "tema_origem": "NEG-C",
+        "bucket_origem": "negativas",
+        "tema_texto": "Personagens rasos e irritantes",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "embora reconheça a animação de neve e gelo, estranha o design padronizado dos personagens",
+        "tema_origem": "NEG-F",
+        "bucket_origem": "negativas",
+        "tema_texto": "Animação bonita, mas design questionável",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 63,
+        "peso_texto": "~63% das notas",
+        "nota_de_amostra": "amostra pequena"
+      },
+      "talvez_evite": {
+        "peso_pct": 9,
+        "peso_texto": "~9% das notas",
+        "nota_de_amostra": "amostra pequena"
+      }
+    },
+    "peso_meio": {
+      "pct": 28,
+      "texto": "~28% das notas ficaram no meio-termo"
+    },
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C",
+        "NEG-F"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [],
+      "talvez_evite": [
+        "NEG-B"
+      ]
+    },
+    "descartadas": [
+      {
+        "texto": "se incomoda com canções repetitivas, grudentas e em excesso",
+        "tema_origem": "NEG-B",
+        "lado": "talvez_evite",
+        "flags": [
+          "sem_discriminacao"
+        ]
+      }
+    ],
+    "sem_condicao_publicavel": [],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": {
+      "n_reprovadas": 1,
+      "n_aplicadas": 0,
+      "n_saltadas_pelo_modelo": 0,
+      "n_descartadas": 1,
+      "n_recusadas_pelo_modelo": 0
+    },
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 4,
+    "indice_escolhido": 0,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 7,
+        "n_flags": 1,
+        "flags": [
+          "sem_discriminacao"
+        ],
+        "n_temas_cobertos": 7,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 7
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 7,
+        "n_flags": 4,
+        "flags": [
+          "comprimento",
+          "condicao_invertida",
+          "exemplo_verbatim",
+          "sem_discriminacao"
+        ],
+        "n_temas_cobertos": 7,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 7
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 7,
+        "n_flags": 2,
+        "flags": [
+          "condicao_invertida",
+          "sem_discriminacao"
+        ],
+        "n_temas_cobertos": 7,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 7
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 17024,
+      "completion_tokens": 926,
+      "cache_hit_tokens": 15744,
+      "cache_miss_tokens": 1280
+    },
+    "latencia_s": 13.89,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

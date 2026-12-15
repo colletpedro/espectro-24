@@ -1,0 +1,1352 @@
+{
+  "slug": "the-mask-1994",
+  "data_coleta": "2026-12-13T17:24:00-03:00",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 1056385,
+  "reviews_url": "https://letterboxd.com/film/the-mask-1994/reviews/",
+  "ficha": {
+    "titulo": "O Máskara",
+    "sinopse_oficial": "Em Edge City vive Stanley Ipkiss, um cara decente que trabalha em um banco, mas é socialmente desajeitado e sem muito sucesso com as mulheres. Após um dos piores dias da sua vida, ele acha no mar a estranha máscara de Loki, um deus escandinavo. Quando Stanley coloca a máscara, se transforma em \"O Máskara\", um ser com o rosto verde que possui a coragem para fazer as coisas mais arriscadas e divertidas que Stanley receia fazer, inclusive flertar com Tina Carlyle, a bela e sensual cantora que se apresenta no Coco Bongo, a discoteca do momento. O Máskara tem velocidade sobre-humana e um humor não-convencional e, enquanto isto, o gângster Dorian Tyrrell, que namora Tina, se esforça para destruir o Máskara e se apoderar da máscara para usar seus poderes para o mal.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Comédia",
+      "Fantasia",
+      "Crime",
+      "Romance"
+    ],
+    "duracao_min": 101,
+    "diretor": "Chuck Russell",
+    "diretor_transliterado": false,
+    "ano": 1994,
+    "data_estreia": "1994-07-29",
+    "fonte": "tmdb",
+    "tmdb_id": 854,
+    "tmdb_fetched_at": "2026-12-15T03:26:33+00:00",
+    "poster_path": "/zLLC7AldfrYUot7lsw3ePFSs87e.jpg",
+    "poster_largura": 2000,
+    "poster_altura": 3000,
+    "backdrop_paths": [
+      "/bQlw59HncOXX9alFlOYKHAvSnm.jpg",
+      "/80uHK2xWwjlOxmfJ1wQB09omAht.jpg",
+      "/7ZvfdaFhqALOAb7pd4YNpucikMK.jpg",
+      "/dgRBKFdXOBn1fRKNaLbg0282Pfx.jpg",
+      "/m4VcJBRomnegFYBJz6EIgISVfVq.jpg",
+      "/qZkDZPYXMimZNF1x0jGYrgEnu0a.jpg",
+      "/7JEzuvmqR5Iji8bc06bXIXoF7o.jpg",
+      "/7n6mkgTtIY2GHLXBNpttGBe6CLR.jpg",
+      "/hErBbcbtKOrRP7loPVnu4tdL6WI.jpg",
+      "/bdhA6nWf5IIyfiGjdegYPu0iK9e.jpg"
+    ],
+    "backdrop_path": "/bQlw59HncOXX9alFlOYKHAvSnm.jpg",
+    "backdrop_largura": 2048,
+    "backdrop_altura": 1152,
+    "poster_sem_texto_path": "/hM1unN2USi9LFbsrblFUv5QKicC.jpg",
+    "poster_sem_texto_largura": 2000,
+    "poster_sem_texto_altura": 3000,
+    "galeria_stills": [
+      {
+        "still_path": "/bQlw59HncOXX9alFlOYKHAvSnm.jpg",
+        "still_largura": 2048,
+        "still_altura": 1152
+      },
+      {
+        "still_path": "/80uHK2xWwjlOxmfJ1wQB09omAht.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/dgRBKFdXOBn1fRKNaLbg0282Pfx.jpg",
+        "still_largura": 1300,
+        "still_altura": 731
+      },
+      {
+        "still_path": "/qZkDZPYXMimZNF1x0jGYrgEnu0a.jpg",
+        "still_largura": 1280,
+        "still_altura": 720
+      },
+      {
+        "still_path": "/74tAWSYLzfZIUo3u6zc4RqgYtzp.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/inzBuXZjhonBylijoVwF4npG85G.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/2mALxzlQxGKGIXaJkxxysIAqv2C.jpg",
+        "still_largura": 2899,
+        "still_altura": 1631
+      },
+      {
+        "still_path": "/56QmDDF80j7XWp0CSCjQEkkEFPO.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/bvqxIYlqSsSNLZz1Gv9IpNLhqgX.jpg",
+        "still_largura": 2637,
+        "still_altura": 1483
+      },
+      {
+        "still_path": "/ixKu2i5RBM6mYlAVyd9C5Nrk68j.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/pABkMNNxLDvh88E8V3dIONYwG2J.jpg",
+        "still_largura": 2887,
+        "still_altura": 1624
+      },
+      {
+        "still_path": "/sq81FpoY6Mprjxq4Pt18E0qOJha.jpg",
+        "still_largura": 2688,
+        "still_altura": 1512
+      }
+    ],
+    "ano_fonte": null,
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "the-mask-1994",
+      "titulo_letterboxd": "The Mask",
+      "ano_letterboxd": 1994,
+      "tmdb_id_letterboxd": 854,
+      "tmdb_id_escolhido": 854,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "original_title",
+      "titulo_tmdb_correspondente": "The Mask",
+      "ano_tmdb": 1994,
+      "ano_divergente": false
+    },
+    "paises": [
+      "US"
+    ],
+    "logo": null,
+    "titulo_difere_do_logo": false
+  },
+  "distribuicao": {
+    "n_notas_total": 1056385,
+    "por_nivel": {
+      "0.5": 5229,
+      "1.0": 14805,
+      "1.5": 12802,
+      "2.0": 60238,
+      "2.5": 74124,
+      "3.0": 267948,
+      "3.5": 220631,
+      "4.0": 241699,
+      "4.5": 49120,
+      "5.0": 109789
+    },
+    "por_bucket": {
+      "negativas": 9,
+      "medianas": 32,
+      "positivas": 59
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "the-mask-1994",
+    "coletado_em": "2026-12-13T17:24:00-03:00",
+    "versao_coletor": "importacao_manual",
+    "ordenacao_usada": "importacao_manual",
+    "histograma_bruto": {
+      "0.5": 5229,
+      "1.0": 14805,
+      "1.5": 12802,
+      "2.0": 60238,
+      "2.5": 74124,
+      "3.0": 267948,
+      "3.5": 220631,
+      "4.0": 241699,
+      "4.5": 49120,
+      "5.0": 109789
+    },
+    "total_notas": 1056385,
+    "contagem_bruta_por_nivel": {
+      "0.5": 36,
+      "1.0": 36,
+      "1.5": 36,
+      "2.0": 36,
+      "2.5": 108,
+      "3.0": 108,
+      "3.5": 36,
+      "4.0": 36,
+      "4.5": 36,
+      "5.0": 36
+    },
+    "ano_lancamento": 1994,
+    "ano_fonte": "importacao_manual",
+    "identidade_letterboxd": {
+      "slug": "the-mask-1994",
+      "titulo": "The Mask",
+      "ano": 1994,
+      "tmdb_id_letterboxd": 854,
+      "fonte": "importacao_manual"
+    },
+    "importacao_manual": {
+      "origem": "importacao_manual",
+      "importado_em": "2026-12-15T03:44:31+00:00",
+      "arquivos": {
+        "meta": {
+          "nome": "meta.json",
+          "sha256": "77435bb179c9e7aa50da82ccc5a50159575b619267b2d8a3ab43ac691734ef97"
+        },
+        "reviews": {
+          "nome": "reviews.jsonl",
+          "sha256": "124015a0029d817206ce4689d69bb17577a4dfcdce29b2faceb7cd431d1a621b"
+        }
+      },
+      "n_linhas_arquivo": 504,
+      "n_linhas_descartadas": 0,
+      "linhas_descartadas": [],
+      "n_duplicadas_no_arquivo": 0,
+      "n_ja_existentes_por_id": 0,
+      "n_ja_existentes_por_url": 0,
+      "n_novas": 504,
+      "n_reviews_convertidas_de_html": 0,
+      "formato": "espectro-export-v1",
+      "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+      "reviews_sem_data": 26,
+      "janela_temporal": "nao_calculada (depende de data)",
+      "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+      "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+      "texto": "integral declarado pelo exportador (truncada=false)",
+      "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+      "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+    },
+    "paises_tmdb": [
+      "US"
+    ]
+  },
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "0.5": 2,
+        "1.0": 6,
+        "1.5": 6,
+        "2.0": 26
+      },
+      "composicao_atingida": {
+        "0.5": 19,
+        "1.0": 4,
+        "1.5": 9,
+        "2.0": 8
+      },
+      "cascata_por_degrau": {
+        "50": 19,
+        "150": 21
+      },
+      "deficit_redistribuido": 20,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 36,
+        "min": "2022-07-15",
+        "max": "2026-12-11",
+        "p5": "2025-12-12",
+        "p50": "2026-11-23",
+        "p95": "2026-12-08"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 19,
+          "n_alvo": 2,
+          "n_brutas": 36,
+          "filtro_aplicado": 50,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 16,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 16,
+            "excedente_cota": 1,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 4,
+          "n_alvo": 6,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 32,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 32,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 9,
+          "n_alvo": 6,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 26,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 26,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 8,
+          "n_alvo": 26,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 27,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 27,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Humor sem graça e piadas que não funcionam",
+          "mencoes_aproximadas": 18,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As reviews negativas apontam que o humor é infantil, exagerado e raramente engraçado, com piadas que soam forçadas ou datadas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Atuação de Jim Carrey exagerada",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Críticas consideram a performance de Jim Carrey exagerada demais, com expressões e trejeitos que cansam ou irritam.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias críticas consideram a performance de Jim Carrey exagerada demais, com expressões e trejeitos que cansam ou irritam."
+        },
+        {
+          "tema": "Tom e roteiro confusos ou clichês",
+          "mencoes_aproximadas": 11,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O grupo destaca que a mistura de comédia pastelão com momentos familiares e subtramas policiais resulta em um roteiro fraco e previsível.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Efeitos visuais e CGI datados",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As reviews negativas criticam os efeitos digitais e a estética cartunesca, que envelheceram mal e limitam o impacto do filme.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Olhar masculino e tratamento problemático das mulheres",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Críticas condenam o olhar masculino sobre as personagens femininas e situações de assédio tratadas como humor.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas críticas condenam o olhar masculino sobre as personagens femininas e situações de assédio tratadas como humor."
+        },
+        {
+          "tema": "Experiência traumática ou assustadora na infância",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Certos usuários relatam que o filme causou medo ou pesadelos quando eram crianças, e que a máscara continua assustadora.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews negativas destacam humor infantil e sem graça, atuação exagerada de Jim Carrey e roteiro fraco. Este grupo também critica o olhar masculino e relata experiências traumáticas na infância.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 9
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 39,
+      "composicao_alvo": {
+        "2.5": 9,
+        "3.0": 31
+      },
+      "composicao_atingida": {
+        "2.5": 19,
+        "3.0": 20
+      },
+      "cascata_por_degrau": {
+        "150": 39
+      },
+      "deficit_redistribuido": 10,
+      "distribuicao_pagina_origem": {
+        "n": 39,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 38,
+        "min": "2026-03-01",
+        "max": "2026-12-13",
+        "p5": "2026-11-13",
+        "p50": "2026-12-06",
+        "p95": "2026-12-12"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 19,
+          "n_alvo": 9,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 89,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 89,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 20,
+          "n_alvo": 31,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 87,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 87,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Atuação de Jim Carrey",
+          "mencoes_aproximadas": 25,
+          "n_reviews_analisadas": 39,
+          "exemplo_parafraseado": "Reviews medianas destacam que Jim Carrey sustenta o filme com uma performance energética e exagerada, sendo o principal motivo para assistir, ainda que seu estilo de humor divida opiniões.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitas reviews medianas destacam que Jim Carrey sustenta o filme com uma performance energética e exagerada, sendo o principal motivo para assistir, ainda que seu estilo de humor divida opiniões."
+        },
+        {
+          "tema": "Humor pastelão e cartunesco",
+          "mencoes_aproximadas": 22,
+          "n_reviews_analisadas": 39,
+          "exemplo_parafraseado": "O humor exagerado e a estética de desenho animado são vistos como divertidos por espectadores, mas excessivos e repetitivos por outros, que consideram as piadas cansativas ou datadas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "O humor exagerado e a estética de desenho animado são vistos como divertidos por alguns, mas excessivos e repetitivos por outros, que consideram as piadas cansativas ou datadas."
+        },
+        {
+          "tema": "Roteiro e desenvolvimento da história",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 39,
+          "exemplo_parafraseado": "O roteiro é descrito como fraco, especialmente na reta final, com uma trama previsível e situações forçadas que comprometem o ritmo.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "O roteiro é frequentemente descrito como fraco, especialmente na reta final, com uma trama previsível e situações forçadas que comprometem o ritmo."
+        },
+        {
+          "tema": "Efeitos visuais e maquiagem",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 39,
+          "exemplo_parafraseado": "Os efeitos práticos e a caracterização são elogiados por ainda se sustentarem bem, embora críticas apontem que certos efeitos envelheceram mal.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Os efeitos práticos e a caracterização são elogiados por ainda se sustentarem bem, embora algumas críticas apontem que certos efeitos envelheceram mal."
+        },
+        {
+          "tema": "Nostalgia e infância",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 39,
+          "exemplo_parafraseado": "Para espectadores, o filme funciona melhor como uma lembrança afetiva da infância do que como uma experiência satisfatória para adultos, que notam seu envelhecimento.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Para muitos, o filme funciona melhor como uma lembrança afetiva da infância do que como uma experiência satisfatória para adultos, que notam seu envelhecimento."
+        },
+        {
+          "tema": "Representação feminina e machismo",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 39,
+          "exemplo_parafraseado": "Reviews criticam a forma como as mulheres são retratadas, com personagens femininas reduzidas a interesses amorosos e um olhar masculino excessivo.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews criticam a forma como as mulheres são retratadas, com personagens femininas reduzidas a interesses amorosos e um olhar masculino excessivo."
+        }
+      ],
+      "observacao_geral": "As reviews medianas apontam para uma experiência dividida: a atuação de Jim Carrey e o humor cartunesco são os pontos mais elogiados, mas o roteiro irregular, o tratamento das personagens femininas e o excesso de piadas comprometem o resultado. Este grupo destaca que o filme funciona melhor como nostalgia infantil do que como comédia que se sustenta para adultos.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 32
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 16,
+      "composicao_alvo": {
+        "3.5": 14,
+        "4.0": 16,
+        "4.5": 3,
+        "5.0": 7
+      },
+      "composicao_atingida": {
+        "3.5": 6,
+        "4.0": 2,
+        "4.5": 7,
+        "5.0": 1
+      },
+      "cascata_por_degrau": {
+        "150": 16
+      },
+      "deficit_redistribuido": 4,
+      "distribuicao_pagina_origem": {
+        "n": 16,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 14,
+        "min": "2015-11-14",
+        "max": "2026-12-13",
+        "p5": "2026-04-21",
+        "p50": "2026-12-10",
+        "p95": "2026-12-13"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 6,
+          "n_alvo": 14,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 30,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 30,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 2,
+          "n_alvo": 16,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 34,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 34,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 7,
+          "n_alvo": 3,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 29,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 29,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 1,
+          "n_alvo": 7,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 35,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 35,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Atuação de Jim Carrey",
+          "mencoes_aproximadas": 13,
+          "n_reviews_analisadas": 16,
+          "exemplo_parafraseado": "As reviews elogiam a performance física e facial de Jim Carrey, destacando sua energia, expressividade e talento para a comédia, considerando-o perfeito para o papel.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Humor e diversão",
+          "mencoes_aproximadas": 11,
+          "n_reviews_analisadas": 16,
+          "exemplo_parafraseado": "O filme é descrito como extremamente engraçado, divertido e capaz de proporcionar uma experiência leve e alegre, com piadas e situações cômicas que garantem o entretenimento.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Cameron Diaz em destaque",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 16,
+          "exemplo_parafraseado": "A estreia de Cameron Diaz é lembrada com carinho, elogiando sua presença carismática e beleza, que contribuem para o charme do filme.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Efeitos visuais e estilo cartunesco",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 16,
+          "exemplo_parafraseado": "As reviews destacam a identidade visual criativa, os efeitos que transformam o protagonista e a mistura de fantasia com comédia, criando uma atmosfera de desenho animado.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Nostalgia e infância",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 16,
+          "exemplo_parafraseado": "Reviews mencionam que o filme marcou a infância ou traz memórias afetivas, sendo reassistido e mantendo um lugar especial no coração dos fãs.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitas reviews mencionam que o filme marcou a infância ou traz memórias afetivas, sendo reassistido com frequência e mantendo um lugar especial no coração dos fãs."
+        },
+        {
+          "tema": "Trilha sonora e números musicais",
+          "mencoes_aproximadas": 3,
+          "n_reviews_analisadas": 16,
+          "exemplo_parafraseado": "A música e os números musicais são citados como pontos positivos, contribuindo para a energia contagiante e o clima divertido do filme.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews positivas destacam principalmente a atuação energética de Jim Carrey, o humor absurdo e a diversão proporcionada pelo filme, além de elogiarem a criatividade visual e a nostalgia associada à obra. Este grupo de espectadores valoriza a proposta irreverente e cartunesca, considerando o filme um clássico cult que resiste bem ao tempo.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 59
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 16,
+      "limiar_pp": 36.1
+    },
+    "margem_lift_pp": 36.1,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 3,
+            "de_n": 40,
+            "freq_pct": 7.5,
+            "lift_pp": -0.2,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 3,
+            "de_n": 39,
+            "freq_pct": 7.7,
+            "lift_pp": 0.2,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 1,
+            "de_n": 16,
+            "freq_pct": 6.2,
+            "lift_pp": -1.4,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 15,
+            "de_n": 40,
+            "freq_pct": 37.5,
+            "lift_pp": -50.0,
+            "acima_da_margem": false,
+            "tema": "Atuação de Jim Carrey exagerada",
+            "exemplo_parafraseado": "Críticas consideram a performance de Jim Carrey exagerada demais, com expressões e trejeitos que cansam ou irritam.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 24,
+            "de_n": 39,
+            "freq_pct": 61.5,
+            "lift_pp": -26.0,
+            "acima_da_margem": false,
+            "tema": "Atuação de Jim Carrey",
+            "exemplo_parafraseado": "Reviews medianas destacam que Jim Carrey sustenta o filme com uma performance energética e exagerada, sendo o principal motivo para assistir, ainda que seu estilo de humor divida opiniões.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 14,
+            "de_n": 16,
+            "freq_pct": 87.5,
+            "lift_pp": 26.0,
+            "acima_da_margem": false,
+            "tema": "Atuação de Jim Carrey",
+            "exemplo_parafraseado": "As reviews elogiam a performance física e facial de Jim Carrey, destacando sua energia, expressividade e talento para a comédia, considerando-o perfeito para o papel.",
+            "temas_no_mesmo_eixo": [
+              "Cameron Diaz em destaque"
+            ]
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 10,
+            "de_n": 40,
+            "freq_pct": 25.0,
+            "lift_pp": -18.8,
+            "acima_da_margem": false,
+            "tema": "Efeitos visuais e CGI datados",
+            "exemplo_parafraseado": "As reviews negativas criticam os efeitos digitais e a estética cartunesca, que envelheceram mal e limitam o impacto do filme.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 12,
+            "de_n": 39,
+            "freq_pct": 30.8,
+            "lift_pp": -13.0,
+            "acima_da_margem": false,
+            "tema": "Efeitos visuais e maquiagem",
+            "exemplo_parafraseado": "Os efeitos práticos e a caracterização são elogiados por ainda se sustentarem bem, embora críticas apontem que certos efeitos envelheceram mal.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 7,
+            "de_n": 16,
+            "freq_pct": 43.8,
+            "lift_pp": 13.0,
+            "acima_da_margem": false,
+            "tema": "Efeitos visuais e estilo cartunesco",
+            "exemplo_parafraseado": "As reviews destacam a identidade visual criativa, os efeitos que transformam o protagonista e a mistura de fantasia com comédia, criando uma atmosfera de desenho animado.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 17,
+            "de_n": 40,
+            "freq_pct": 42.5,
+            "lift_pp": -16.5,
+            "acima_da_margem": false,
+            "tema": "Tom e roteiro confusos ou clichês",
+            "exemplo_parafraseado": "O grupo destaca que a mistura de comédia pastelão com momentos familiares e subtramas policiais resulta em um roteiro fraco e previsível.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 23,
+            "de_n": 39,
+            "freq_pct": 59.0,
+            "lift_pp": 16.5,
+            "acima_da_margem": false,
+            "tema": "Roteiro e desenvolvimento da história",
+            "exemplo_parafraseado": "O roteiro é descrito como fraco, especialmente na reta final, com uma trama previsível e situações forçadas que comprometem o ritmo.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 6,
+            "de_n": 16,
+            "freq_pct": 37.5,
+            "lift_pp": -21.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 1,
+            "de_n": 40,
+            "freq_pct": 2.5,
+            "lift_pp": -16.2,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 2,
+            "de_n": 39,
+            "freq_pct": 5.1,
+            "lift_pp": -13.6,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 3,
+            "de_n": 16,
+            "freq_pct": 18.8,
+            "lift_pp": 13.6,
+            "acima_da_margem": false,
+            "tema": "Trilha sonora e números musicais",
+            "exemplo_parafraseado": "A música e os números musicais são citados como pontos positivos, contribuindo para a energia contagiante e o clima divertido do filme.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 9,
+            "de_n": 40,
+            "freq_pct": 22.5,
+            "lift_pp": -40.0,
+            "acima_da_margem": false,
+            "tema": "Humor sem graça e piadas que não funcionam",
+            "exemplo_parafraseado": "As reviews negativas apontam que o humor é infantil, exagerado e raramente engraçado, com piadas que soam forçadas ou datadas.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 20,
+            "de_n": 39,
+            "freq_pct": 51.3,
+            "lift_pp": -11.2,
+            "acima_da_margem": false,
+            "tema": "Humor pastelão e cartunesco",
+            "exemplo_parafraseado": "O humor exagerado e a estética de desenho animado são vistos como divertidos por espectadores, mas excessivos e repetitivos por outros, que consideram as piadas cansativas ou datadas.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 10,
+            "de_n": 16,
+            "freq_pct": 62.5,
+            "lift_pp": 11.2,
+            "acima_da_margem": false,
+            "tema": "Humor e diversão",
+            "exemplo_parafraseado": "O filme é descrito como extremamente engraçado, divertido e capaz de proporcionar uma experiência leve e alegre, com piadas e situações cômicas que garantem o entretenimento.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 11,
+            "de_n": 40,
+            "freq_pct": 27.5,
+            "lift_pp": -0.7,
+            "acima_da_margem": false,
+            "tema": "Experiência traumática ou assustadora na infância",
+            "exemplo_parafraseado": "Certos usuários relatam que o filme causou medo ou pesadelos quando eram crianças, e que a máscara continua assustadora.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 11,
+            "de_n": 39,
+            "freq_pct": 28.2,
+            "lift_pp": 0.7,
+            "acima_da_margem": false,
+            "tema": "Nostalgia e infância",
+            "exemplo_parafraseado": "Para espectadores, o filme funciona melhor como uma lembrança afetiva da infância do que como uma experiência satisfatória para adultos, que notam seu envelhecimento.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 4,
+            "de_n": 16,
+            "freq_pct": 25.0,
+            "lift_pp": -3.2,
+            "acima_da_margem": false,
+            "tema": "Nostalgia e infância",
+            "exemplo_parafraseado": "Reviews mencionam que o filme marcou a infância ou traz memórias afetivas, sendo reassistido e mantendo um lugar especial no coração dos fãs.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 14,
+            "de_n": 40,
+            "freq_pct": 35.0,
+            "lift_pp": -13.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 19,
+            "de_n": 39,
+            "freq_pct": 48.7,
+            "lift_pp": 5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 7,
+            "de_n": 16,
+            "freq_pct": 43.8,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 13,
+            "de_n": 40,
+            "freq_pct": 32.5,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 12,
+            "de_n": 39,
+            "freq_pct": 30.8,
+            "lift_pp": -6.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 6,
+            "de_n": 16,
+            "freq_pct": 37.5,
+            "lift_pp": 5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 5,
+            "de_n": 40,
+            "freq_pct": 12.5,
+            "lift_pp": -8.0,
+            "acima_da_margem": false,
+            "tema": "Olhar masculino e tratamento problemático das mulheres",
+            "exemplo_parafraseado": "Críticas condenam o olhar masculino sobre as personagens femininas e situações de assédio tratadas como humor.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 8,
+            "de_n": 39,
+            "freq_pct": 20.5,
+            "lift_pp": 8.0,
+            "acima_da_margem": false,
+            "tema": "Representação feminina e machismo",
+            "exemplo_parafraseado": "Reviews criticam a forma como as mulheres são retratadas, com personagens femininas reduzidas a interesses amorosos e um olhar masculino excessivo.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 1,
+            "de_n": 16,
+            "freq_pct": 6.2,
+            "lift_pp": -14.3,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      }
+    ],
+    "contraste": "valorativo",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "execucoes/lotes/14-19-2026-12-15/the-mask-1994/classificacao/consenso_verificado.jsonl",
+      "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "aprecia uma atuação física e facial repleta de energia e expressividade",
+        "tema_origem": "POS-A",
+        "bucket_origem": "positivas",
+        "tema_texto": "Atuação de Jim Carrey",
+        "rotulo_forca": "quase todos"
+      },
+      {
+        "texto": "se encanta com uma presença carismática e bela em cena",
+        "tema_origem": "POS-C",
+        "bucket_origem": "positivas",
+        "tema_texto": "Cameron Diaz em destaque",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "aprecia uma estética fantástica de desenho animado aplicada ao protagonista",
+        "tema_origem": "POS-D",
+        "bucket_origem": "positivas",
+        "tema_texto": "Efeitos visuais e estilo cartunesco",
+        "rotulo_forca": "muitos"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "se incomoda com humor infantil, exagerado e piadas forçadas ou datadas",
+        "tema_origem": "NEG-A",
+        "bucket_origem": "negativas",
+        "tema_texto": "Humor sem graça e piadas que não funcionam",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "cansa com trejeitos e expressões exageradas demais em cena",
+        "tema_origem": "NEG-B",
+        "bucket_origem": "negativas",
+        "tema_texto": "Atuação de Jim Carrey exagerada",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "evita roteiro fraco e previsível que mistura pastelão, família e subtramas policiais",
+        "tema_origem": "NEG-C",
+        "bucket_origem": "negativas",
+        "tema_texto": "Tom e roteiro confusos ou clichês",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "se incomoda com olhar masculino sobre mulheres e assédio tratado como humor",
+        "tema_origem": "NEG-E",
+        "bucket_origem": "negativas",
+        "tema_texto": "Olhar masculino e tratamento problemático das mulheres",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 59,
+        "peso_texto": "~59% das notas",
+        "nota_de_amostra": "amostra pequena"
+      },
+      "talvez_evite": {
+        "peso_pct": 9,
+        "peso_texto": "~9% das notas",
+        "nota_de_amostra": null
+      }
+    },
+    "peso_meio": {
+      "pct": 32,
+      "texto": "~32% das notas ficaram no meio-termo"
+    },
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C",
+        "POS-D"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C",
+        "NEG-E"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [
+        "POS-B"
+      ],
+      "talvez_evite": []
+    },
+    "descartadas": [
+      {
+        "texto": "busca humor leve com piadas e situações cômicas que garantem entretenimento",
+        "tema_origem": "POS-B",
+        "lado": "vale_a_pena",
+        "flags": [
+          "exemplo_verbatim"
+        ]
+      }
+    ],
+    "sem_condicao_publicavel": [],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": {
+      "n_reprovadas": 2,
+      "n_aplicadas": 1,
+      "n_saltadas_pelo_modelo": 0,
+      "n_descartadas": 1,
+      "n_recusadas_pelo_modelo": 0
+    },
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 4,
+    "indice_escolhido": 2,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 8,
+        "n_flags": 3,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 8,
+        "n_flags": 3,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 8,
+        "n_flags": 2,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 16884,
+      "completion_tokens": 1112,
+      "cache_hit_tokens": 15744,
+      "cache_miss_tokens": 1140
+    },
+    "latencia_s": 13.96,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

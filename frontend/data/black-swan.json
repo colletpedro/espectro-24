@@ -1,0 +1,1333 @@
+{
+  "slug": "black-swan",
+  "data_coleta": "2026-12-13T20:53:07-03:00",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 3568990,
+  "reviews_url": "https://letterboxd.com/film/black-swan/reviews/",
+  "ficha": {
+    "titulo": "Cisne Negro",
+    "sinopse_oficial": "Nina é uma bailarina cuja obsessão pela dança supera todas as facetas de sua vida. Quando o diretor artístico da companhia decide substituir sua prima ballerina para a produção de estreia de \"O Lago dos Cisnes\", Nina é sua primeira escolha. Sua concorrente é a novata Lily. Embora Nina seja perfeita para o papel do Cisne Branco, Lily personifica o Cisne Negro. A rivalidade entre as duas bailarinas se transforma em uma amizade distorcida e o lado obscuro de Nina começa a vir à tona.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Drama",
+      "Thriller",
+      "Terror"
+    ],
+    "duracao_min": 108,
+    "diretor": "Darren Aronofsky",
+    "diretor_transliterado": false,
+    "ano": 2010,
+    "data_estreia": "2010-12-03",
+    "fonte": "tmdb",
+    "tmdb_id": 44214,
+    "tmdb_fetched_at": "2026-12-15T03:16:05+00:00",
+    "poster_path": "/tqlmLBt2i5SHNpXEj2nqk10Crwa.jpg",
+    "poster_largura": 2000,
+    "poster_altura": 3000,
+    "backdrop_paths": [
+      "/eDLp4uFdqP1gpy9oMrutwH6Q64I.jpg",
+      "/qxTw8OKJLRX1Xb5nR5CcIDnLKoq.jpg",
+      "/2eHQ748WEPuHMbrzL80OyUl3NqE.jpg",
+      "/hqh5O4KssfJWI62HGAgrjHXbxhD.jpg",
+      "/dve5Q9HhS1bhLHlJSBjX6cLBBEk.jpg",
+      "/yyb6fbL6eTwbvOEIPsFJfBf3FNv.jpg",
+      "/uux2JYuNpnw5mIRAjQ7CKEq4ikS.jpg",
+      "/sJSYRJ6Gsh7fiqsGzaaSutWyTQb.jpg",
+      "/8QJ8jWKfNI1J9IRD8mb91hngMzw.jpg",
+      "/9E9poZ5YVTacIMdVAlQwnBEkyfO.jpg"
+    ],
+    "backdrop_path": "/eDLp4uFdqP1gpy9oMrutwH6Q64I.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160,
+    "poster_sem_texto_path": "/5yGEXoH9Wcq5TO4kacrRUsqWB2F.jpg",
+    "poster_sem_texto_largura": 2000,
+    "poster_sem_texto_altura": 3000,
+    "galeria_stills": [
+      {
+        "still_path": "/eDLp4uFdqP1gpy9oMrutwH6Q64I.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/qxTw8OKJLRX1Xb5nR5CcIDnLKoq.jpg",
+        "still_largura": 3508,
+        "still_altura": 1973
+      },
+      {
+        "still_path": "/nkddSGbXXre3YyCQJCDAaDm17UF.jpg",
+        "still_largura": 1422,
+        "still_altura": 800
+      },
+      {
+        "still_path": "/11g7PPHyGEsfAIu2GMhqKRqlY2v.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/4NqBqeNFEET5objoMYybxFoPPKk.jpg",
+        "still_largura": 1422,
+        "still_altura": 800
+      },
+      {
+        "still_path": "/Ae0VKNxGTnfcmEd8zqbKAJ41oEW.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/bms9DKYbIqutxja4tmdoVOn14jj.jpg",
+        "still_largura": 1422,
+        "still_altura": 800
+      },
+      {
+        "still_path": "/edVAPMPzW4h096OdgEKNK8ICMMg.jpg",
+        "still_largura": 1422,
+        "still_altura": 800
+      },
+      {
+        "still_path": "/iwiEHQ6ju7xP45AIhDLJhOa8L3h.jpg",
+        "still_largura": 1422,
+        "still_altura": 800
+      },
+      {
+        "still_path": "/lXPijE6D8toJPJS62CQiiJNc9ZM.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/nzUaXIE3dgK5ficzW55kG24Rjav.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/tdjIlXbIaTjZt29qVP6JlIfhuYz.jpg",
+        "still_largura": 1423,
+        "still_altura": 800
+      }
+    ],
+    "ano_fonte": null,
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "black-swan",
+      "titulo_letterboxd": "Black Swan",
+      "ano_letterboxd": 2010,
+      "tmdb_id_letterboxd": 44214,
+      "tmdb_id_escolhido": 44214,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "original_title",
+      "titulo_tmdb_correspondente": "Black Swan",
+      "ano_tmdb": 2010,
+      "ano_divergente": false
+    },
+    "paises": [
+      "US"
+    ],
+    "logo": null,
+    "titulo_difere_do_logo": false
+  },
+  "distribuicao": {
+    "n_notas_total": 3568990,
+    "por_nivel": {
+      "0.5": 4949,
+      "1.0": 13125,
+      "1.5": 8082,
+      "2.0": 56106,
+      "2.5": 51002,
+      "3.0": 317608,
+      "3.5": 337408,
+      "4.0": 1048593,
+      "4.5": 518338,
+      "5.0": 1213779
+    },
+    "por_bucket": {
+      "negativas": 2,
+      "medianas": 10,
+      "positivas": 87
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "black-swan",
+    "coletado_em": "2026-12-13T20:53:07-03:00",
+    "versao_coletor": "importacao_manual",
+    "ordenacao_usada": "importacao_manual",
+    "histograma_bruto": {
+      "0.5": 4949,
+      "1.0": 13125,
+      "1.5": 8082,
+      "2.0": 56106,
+      "2.5": 51002,
+      "3.0": 317608,
+      "3.5": 337408,
+      "4.0": 1048593,
+      "4.5": 518338,
+      "5.0": 1213779
+    },
+    "total_notas": 3568990,
+    "contagem_bruta_por_nivel": {
+      "0.5": 36,
+      "1.0": 36,
+      "1.5": 36,
+      "2.0": 36,
+      "2.5": 108,
+      "3.0": 108,
+      "3.5": 36,
+      "4.0": 36,
+      "4.5": 36,
+      "5.0": 36
+    },
+    "ano_lancamento": 2010,
+    "ano_fonte": "importacao_manual",
+    "identidade_letterboxd": {
+      "slug": "black-swan",
+      "titulo": "Black Swan",
+      "ano": 2010,
+      "tmdb_id_letterboxd": 44214,
+      "fonte": "importacao_manual"
+    },
+    "importacao_manual": {
+      "origem": "importacao_manual",
+      "importado_em": "2026-12-15T03:44:32+00:00",
+      "arquivos": {
+        "meta": {
+          "nome": "meta.json",
+          "sha256": "d3ae7b6843369262054172dcd4c5e29bdbbc3f1ec01c6b70e46af0f438c03e86"
+        },
+        "reviews": {
+          "nome": "reviews.jsonl",
+          "sha256": "80432a5f02a4e6e9ac165ca70be1e022c3c70eea3d9de7387eeef4789db416ac"
+        }
+      },
+      "n_linhas_arquivo": 504,
+      "n_linhas_descartadas": 0,
+      "linhas_descartadas": [],
+      "n_duplicadas_no_arquivo": 0,
+      "n_ja_existentes_por_id": 0,
+      "n_ja_existentes_por_url": 0,
+      "n_novas": 504,
+      "n_reviews_convertidas_de_html": 0,
+      "formato": "espectro-export-v1",
+      "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+      "reviews_sem_data": 17,
+      "janela_temporal": "nao_calculada (depende de data)",
+      "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+      "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+      "texto": "integral declarado pelo exportador (truncada=false)",
+      "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+      "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+    },
+    "paises_tmdb": [
+      "US"
+    ]
+  },
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 30,
+      "composicao_alvo": {
+        "0.5": 3,
+        "1.0": 6,
+        "1.5": 4,
+        "2.0": 27
+      },
+      "composicao_atingida": {
+        "0.5": 9,
+        "1.0": 7,
+        "1.5": 8,
+        "2.0": 6
+      },
+      "cascata_por_degrau": {
+        "150": 30
+      },
+      "deficit_redistribuido": 11,
+      "distribuicao_pagina_origem": {
+        "n": 30,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 27,
+        "min": "2026-07-24",
+        "max": "2026-12-13",
+        "p5": "2026-11-16",
+        "p50": "2026-12-04",
+        "p95": "2026-12-13"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 9,
+          "n_alvo": 3,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 27,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 27,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 7,
+          "n_alvo": 6,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 28,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 28,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 8,
+          "n_alvo": 4,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 28,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 28,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 6,
+          "n_alvo": 27,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 30,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 30,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "superexposição de conteúdo sexual e desconforto",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 30,
+          "exemplo_parafraseado": "Reviews criticam a quantidade excessiva de cenas íntimas ou de conotação sexual, consideradas desnecessárias ou fetichistas, gerando desconforto.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitas reviews criticam a quantidade excessiva de cenas íntimas ou de conotação sexual, consideradas desnecessárias ou fetichistas, gerando desconforto."
+        },
+        {
+          "tema": "ritmo arrastado e tédio",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 30,
+          "exemplo_parafraseado": "O filme é descrito como lento, arrastado e entediante, com espectadores relatando dificuldade em terminar de assistir.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "O filme é frequentemente descrito como lento, arrastado e entediante, com alguns espectadores relatando dificuldade em terminar de assistir."
+        },
+        {
+          "tema": "exagero e bizarrice",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 30,
+          "exemplo_parafraseado": "As reviews apontam que o longa exagera no tom perturbador e bizarro, tornando a experiência desconfortável e pouco crível.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "roteiro confuso e personagens sem profundidade",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 30,
+          "exemplo_parafraseado": "Críticas mencionam falta de clareza na narrativa, personagens rasos e desenvolvimento forçado, o que prejudica o envolvimento.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "superestimado",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 30,
+          "exemplo_parafraseado": "Espectadores consideram o filme superestimado, com nota alta que não condiz com a experiência decepcionante.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitos consideram o filme superestimado, com nota alta que não condiz com a experiência decepcionante."
+        },
+        {
+          "tema": "fotografia e montagem fracas",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 30,
+          "exemplo_parafraseado": "A direção e a edição são criticadas por movimentos de câmera excessivos, closes tremidas e falta de planos que permitam construir tensão.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews negativas destacam desconforto com cenas explícitas, ritmo lento, exageros perturbadores e roteiro confuso, além de considerarem o filme superestimado. Este grupo específico aponta falhas na execução e na abordagem, sem representar a recepção geral.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 2
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "2.5": 6,
+        "3.0": 34
+      },
+      "composicao_atingida": {
+        "2.5": 18,
+        "3.0": 22
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 12,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 39,
+        "min": "2024-08-20",
+        "max": "2026-12-14",
+        "p5": "2026-10-11",
+        "p50": "2026-12-10",
+        "p95": "2026-12-13"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 18,
+          "n_alvo": 6,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 3,
+          "n_descartadas_curtas": 79,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 3,
+            "abaixo_min_chars": 79,
+            "excedente_cota": 8,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 22,
+          "n_alvo": 34,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 85,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 85,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Comparação com Whiplash (e expectativas frustradas)",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews medianas comparam o filme a Whiplash, seja para dizer que este não atinge o mesmo impacto, seja para criticar a expectativa criada em torno dele; reviews acham que a obra não é a versão do balé daquele filme.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias reviews medianas comparam o filme a Whiplash, seja para dizer que este não atinge o mesmo impacto, seja para criticar a expectativa criada em torno dele; algumas acham que a obra não é a versão do balé daquele filme."
+        },
+        {
+          "tema": "Atuação de Natalie Portman",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A interpretação de Natalie Portman é elogiada como o ponto mais forte, com comentários sobre sua credibilidade e entrega, embora haja quem diga que ela não foi suficiente para salvar o filme.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A interpretação de Natalie Portman é frequentemente elogiada como o ponto mais forte, com comentários sobre sua credibilidade e entrega, embora haja quem diga que ela não foi suficiente para salvar o filme."
+        },
+        {
+          "tema": "Influência de Perfect Blue e acusações de plágio",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews apontam semelhanças com Perfect Blue, desde uma inspiração assumida até acusações de plágio, com a crítica de que o filme copia elementos visuais sem a mesma profundidade.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews apontam semelhanças com Perfect Blue, desde uma inspiração assumida até acusações de plágio, com a crítica de que o filme copia elementos visuais sem a mesma profundidade."
+        },
+        {
+          "tema": "Ritmo lento e cenas desnecessárias",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Há reclamações sobre a lentidão do filme e a presença de cenas que parecem se arrastar ou não acrescentar à narrativa, tornando a experiência cansativa para espectadores.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Há reclamações sobre a lentidão do filme e a presença de cenas que parecem se arrastar ou não acrescentar à narrativa, tornando a experiência cansativa para parte do público."
+        },
+        {
+          "tema": "Excesso de cenas explícitas e perturbadoras",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Este grupo menciona desconforto com a quantidade de cenas de sexo e de conteúdo visceral, que espectadores consideram excessivas ou desnecessárias para a proposta do filme.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Este grupo menciona desconforto com a quantidade de cenas de sexo e de conteúdo visceral, que alguns consideram excessivas ou desnecessárias para a proposta do filme."
+        },
+        {
+          "tema": "Abordagem psicológica e temas de obsessão e perfeccionismo",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Apesar das ressalvas, reviews medianas reconhecem que o filme aborda bem a obsessão pela perfeição e os custos psicológicos da busca artística, mesmo que a execução não agrade a todos.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Apesar das ressalvas, algumas reviews medianas reconhecem que o filme aborda bem a obsessão pela perfeição e os custos psicológicos da busca artística, mesmo que a execução não agrade a todos."
+        }
+      ],
+      "observacao_geral": "As reviews medianas tendem a reconhecer a atuação de Natalie Portman e a intensidade psicológica da proposta, mas frequentemente expressam frustração com expectativas não correspondidas, comparações desfavoráveis com Whiplash e Perfect Blue, ritmo arrastado e cenas consideradas excessivas ou desnecessárias. Este grupo vê o filme como competente em partes, porém longe de ser a obra-prima que esperava.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 10
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 38,
+      "composicao_alvo": {
+        "3.5": 4,
+        "4.0": 13,
+        "4.5": 7,
+        "5.0": 16
+      },
+      "composicao_atingida": {
+        "3.5": 11,
+        "4.0": 8,
+        "4.5": 10,
+        "5.0": 9
+      },
+      "cascata_por_degrau": {
+        "150": 38
+      },
+      "deficit_redistribuido": 10,
+      "distribuicao_pagina_origem": {
+        "n": 38,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 37,
+        "min": "2023-04-02",
+        "max": "2026-12-14",
+        "p5": "2026-12-09",
+        "p50": "2026-12-13",
+        "p95": "2026-12-14"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 11,
+          "n_alvo": 4,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 24,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 24,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 8,
+          "n_alvo": 13,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 27,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 27,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 10,
+          "n_alvo": 7,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 26,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 26,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 9,
+          "n_alvo": 16,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 25,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 25,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Perfeccionismo e obsessão",
+          "mencoes_aproximadas": 18,
+          "n_reviews_analisadas": 38,
+          "exemplo_parafraseado": "Reviews destacam como o filme retrata a busca pela perfeição de forma intensa, mostrando que essa obsessão pode consumir a pessoa.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitas reviews destacam como o filme retrata a busca pela perfeição de forma intensa, mostrando que essa obsessão pode consumir a pessoa."
+        },
+        {
+          "tema": "Atuação de Natalie Portman",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 38,
+          "exemplo_parafraseado": "A atuação de Natalie Portman é elogiada como um dos pontos altos, com sua entrega tornando a experiência ainda mais envolvente.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A atuação de Natalie Portman é frequentemente elogiada como um dos pontos altos, com sua entrega tornando a experiência ainda mais envolvente."
+        },
+        {
+          "tema": "Horror psicológico e alucinações",
+          "mencoes_aproximadas": 11,
+          "n_reviews_analisadas": 38,
+          "exemplo_parafraseado": "O clima de terror psicológico e a mistura de realidade com alucinações são citados como elementos que prendem a atenção e causam desconforto.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Trilha sonora e fotografia",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 38,
+          "exemplo_parafraseado": "A trilha sonora clássica e a fotografia escura e gótica são mencionadas como reforços da atmosfera dramática e da estética do filme.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Pressão e sacrifício na indústria do balé",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 38,
+          "exemplo_parafraseado": "Reviews apontam que o filme expõe a pressão excessiva e os sacrifícios exigidos no universo do balé, refletindo sobre as consequências psicológicas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews apontam que o filme expõe a pressão excessiva e os sacrifícios exigidos no universo do balé, refletindo sobre as consequências psicológicas."
+        },
+        {
+          "tema": "Ritmo e construção da tensão",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 38,
+          "exemplo_parafraseado": "O ritmo do filme é elogiado por construir a tensão de forma gradual e manter o espectador envolvido até o desfecho.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews positivas analisadas destacam principalmente o retrato intenso do perfeccionismo, a atuação de Natalie Portman e a atmosfera de horror psicológico. Este grupo também valoriza a construção da tensão por meio do som, da fotografia e da exposição da pressão no mundo do balé.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 87
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 30,
+      "limiar_pp": 26.36
+    },
+    "margem_lift_pp": 26.36,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 3,
+            "de_n": 30,
+            "freq_pct": 10.0,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": "ritmo arrastado e tédio",
+            "exemplo_parafraseado": "O filme é descrito como lento, arrastado e entediante, com espectadores relatando dificuldade em terminar de assistir.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 7,
+            "de_n": 40,
+            "freq_pct": 17.5,
+            "lift_pp": 7.0,
+            "acima_da_margem": false,
+            "tema": "Ritmo lento e cenas desnecessárias",
+            "exemplo_parafraseado": "Há reclamações sobre a lentidão do filme e a presença de cenas que parecem se arrastar ou não acrescentar à narrativa, tornando a experiência cansativa para espectadores.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 4,
+            "de_n": 38,
+            "freq_pct": 10.5,
+            "lift_pp": -7.0,
+            "acima_da_margem": false,
+            "tema": "Ritmo e construção da tensão",
+            "exemplo_parafraseado": "O ritmo do filme é elogiado por construir a tensão de forma gradual e manter o espectador envolvido até o desfecho.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 12,
+            "de_n": 30,
+            "freq_pct": 40.0,
+            "lift_pp": 5.8,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 12,
+            "de_n": 40,
+            "freq_pct": 30.0,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": "Atuação de Natalie Portman",
+            "exemplo_parafraseado": "A interpretação de Natalie Portman é elogiada como o ponto mais forte, com comentários sobre sua credibilidade e entrega, embora haja quem diga que ela não foi suficiente para salvar o filme.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 13,
+            "de_n": 38,
+            "freq_pct": 34.2,
+            "lift_pp": -5.8,
+            "acima_da_margem": false,
+            "tema": "Atuação de Natalie Portman",
+            "exemplo_parafraseado": "A atuação de Natalie Portman é elogiada como um dos pontos altos, com sua entrega tornando a experiência ainda mais envolvente.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 6,
+            "de_n": 30,
+            "freq_pct": 20.0,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": "fotografia e montagem fracas",
+            "exemplo_parafraseado": "A direção e a edição são criticadas por movimentos de câmera excessivos, closes tremidas e falta de planos que permitam construir tensão.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 9,
+            "de_n": 40,
+            "freq_pct": 22.5,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 6,
+            "de_n": 38,
+            "freq_pct": 15.8,
+            "lift_pp": -6.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 26,
+            "de_n": 30,
+            "freq_pct": 86.7,
+            "lift_pp": -8.1,
+            "acima_da_margem": false,
+            "tema": "roteiro confuso e personagens sem profundidade",
+            "exemplo_parafraseado": "Críticas mencionam falta de clareza na narrativa, personagens rasos e desenvolvimento forçado, o que prejudica o envolvimento.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 31,
+            "de_n": 40,
+            "freq_pct": 77.5,
+            "lift_pp": -17.2,
+            "acima_da_margem": false,
+            "tema": "Abordagem psicológica e temas de obsessão e perfeccionismo",
+            "exemplo_parafraseado": "Apesar das ressalvas, reviews medianas reconhecem que o filme aborda bem a obsessão pela perfeição e os custos psicológicos da busca artística, mesmo que a execução não agrade a todos.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 36,
+            "de_n": 38,
+            "freq_pct": 94.7,
+            "lift_pp": 8.1,
+            "acima_da_margem": false,
+            "tema": "Perfeccionismo e obsessão",
+            "exemplo_parafraseado": "Reviews destacam como o filme retrata a busca pela perfeição de forma intensa, mostrando que essa obsessão pode consumir a pessoa.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 1,
+            "de_n": 30,
+            "freq_pct": 3.3,
+            "lift_pp": -1.9,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 1,
+            "de_n": 40,
+            "freq_pct": 2.5,
+            "lift_pp": -2.8,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 2,
+            "de_n": 38,
+            "freq_pct": 5.3,
+            "lift_pp": 1.9,
+            "acima_da_margem": false,
+            "tema": "Trilha sonora e fotografia",
+            "exemplo_parafraseado": "A trilha sonora clássica e a fotografia escura e gótica são mencionadas como reforços da atmosfera dramática e da estética do filme.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 8,
+            "de_n": 30,
+            "freq_pct": 26.7,
+            "lift_pp": -12.8,
+            "acima_da_margem": false,
+            "tema": "exagero e bizarrice",
+            "exemplo_parafraseado": "As reviews apontam que o longa exagera no tom perturbador e bizarro, tornando a experiência desconfortável e pouco crível.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 14,
+            "de_n": 40,
+            "freq_pct": 35.0,
+            "lift_pp": -4.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 15,
+            "de_n": 38,
+            "freq_pct": 39.5,
+            "lift_pp": 4.5,
+            "acima_da_margem": false,
+            "tema": "Horror psicológico e alucinações",
+            "exemplo_parafraseado": "O clima de terror psicológico e a mistura de realidade com alucinações são citados como elementos que prendem a atenção e causam desconforto.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 16,
+            "de_n": 30,
+            "freq_pct": 53.3,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 13,
+            "de_n": 40,
+            "freq_pct": 32.5,
+            "lift_pp": -33.3,
+            "acima_da_margem": false,
+            "tema": "Excesso de cenas explícitas e perturbadoras",
+            "exemplo_parafraseado": "Este grupo menciona desconforto com a quantidade de cenas de sexo e de conteúdo visceral, que espectadores consideram excessivas ou desnecessárias para a proposta do filme.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 25,
+            "de_n": 38,
+            "freq_pct": 65.8,
+            "lift_pp": 12.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": null,
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 10,
+            "de_n": 30,
+            "freq_pct": 33.3,
+            "lift_pp": 3.3,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 12,
+            "de_n": 40,
+            "freq_pct": 30.0,
+            "lift_pp": -3.3,
+            "acima_da_margem": false,
+            "tema": "Comparação com Whiplash (e expectativas frustradas)",
+            "exemplo_parafraseado": "Reviews medianas comparam o filme a Whiplash, seja para dizer que este não atinge o mesmo impacto, seja para criticar a expectativa criada em torno dele; reviews acham que a obra não é a versão do balé daquele filme.",
+            "temas_no_mesmo_eixo": [
+              "Influência de Perfect Blue e acusações de plágio"
+            ]
+          },
+          "positivas": {
+            "mencoes": 11,
+            "de_n": 38,
+            "freq_pct": 28.9,
+            "lift_pp": -4.4,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 14,
+            "de_n": 30,
+            "freq_pct": 46.7,
+            "lift_pp": 6.7,
+            "acima_da_margem": false,
+            "tema": "superestimado",
+            "exemplo_parafraseado": "Espectadores consideram o filme superestimado, com nota alta que não condiz com a experiência decepcionante.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 16,
+            "de_n": 40,
+            "freq_pct": 40.0,
+            "lift_pp": -6.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 8,
+            "de_n": 38,
+            "freq_pct": 21.1,
+            "lift_pp": -25.6,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": "frequencia",
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 5,
+            "de_n": 30,
+            "freq_pct": 16.7,
+            "lift_pp": -3.3,
+            "acima_da_margem": false,
+            "tema": "superexposição de conteúdo sexual e desconforto",
+            "exemplo_parafraseado": "Reviews criticam a quantidade excessiva de cenas íntimas ou de conotação sexual, consideradas desnecessárias ou fetichistas, gerando desconforto.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 8,
+            "de_n": 40,
+            "freq_pct": 20.0,
+            "lift_pp": 1.6,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 7,
+            "de_n": 38,
+            "freq_pct": 18.4,
+            "lift_pp": -1.6,
+            "acima_da_margem": false,
+            "tema": "Pressão e sacrifício na indústria do balé",
+            "exemplo_parafraseado": "Reviews apontam que o filme expõe a pressão excessiva e os sacrifícios exigidos no universo do balé, refletindo sobre as consequências psicológicas.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      }
+    ],
+    "contraste": "valorativo",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "execucoes/lotes/14-19-2026-12-15/black-swan/classificacao/consenso_verificado.jsonl",
+      "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "se interessa por retratos intensos de busca pela perfeição e do quanto ela consome",
+        "tema_origem": "POS-A",
+        "bucket_origem": "positivas",
+        "tema_texto": "Perfeccionismo e obsessão",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "procura uma entrega envolvente de Natalie Portman como ponto alto",
+        "tema_origem": "POS-B",
+        "bucket_origem": "positivas",
+        "tema_texto": "Atuação de Natalie Portman",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "procura um clima de terror psicológico em que realidade e delírio se confundem",
+        "tema_origem": "POS-C",
+        "bucket_origem": "positivas",
+        "tema_texto": "Horror psicológico e alucinações",
+        "rotulo_forca": "muitos"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "se incomoda com cenas íntimas excessivas e de teor fetichista",
+        "tema_origem": "NEG-A",
+        "bucket_origem": "negativas",
+        "tema_texto": "superexposição de conteúdo sexual e desconforto",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "evita narrativas lentas e arrastadas que dão tédio",
+        "tema_origem": "NEG-B",
+        "bucket_origem": "negativas",
+        "tema_texto": "ritmo arrastado e tédio",
+        "rotulo_forca": "alguns"
+      },
+      {
+        "texto": "dispensa exageros no tom perturbador e bizarro, pouco críveis",
+        "tema_origem": "NEG-C",
+        "bucket_origem": "negativas",
+        "tema_texto": "exagero e bizarrice",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 87,
+        "peso_texto": "~87% das notas",
+        "nota_de_amostra": "amostra pequena"
+      },
+      "talvez_evite": {
+        "peso_pct": 2,
+        "peso_texto": "~2% das notas",
+        "nota_de_amostra": "amostra pequena"
+      }
+    },
+    "peso_meio": null,
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [],
+      "talvez_evite": []
+    },
+    "descartadas": [],
+    "sem_condicao_publicavel": [],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": {
+      "n_reprovadas": 1,
+      "n_aplicadas": 1,
+      "n_saltadas_pelo_modelo": 0,
+      "n_descartadas": 0,
+      "n_recusadas_pelo_modelo": 0
+    },
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 4,
+    "indice_escolhido": 0,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 6,
+        "n_flags": 1,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 6,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 6
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 6,
+        "n_flags": 2,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 6,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 6
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 6,
+        "n_flags": 2,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 6,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 6
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 16396,
+      "completion_tokens": 800,
+      "cache_hit_tokens": 15360,
+      "cache_miss_tokens": 1036
+    },
+    "latencia_s": 12.69,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

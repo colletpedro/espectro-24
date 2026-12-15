@@ -1,0 +1,1354 @@
+{
+  "slug": "minority-report",
+  "data_coleta": "2026-12-08T08:50:10-03:00",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 608540,
+  "reviews_url": "https://letterboxd.com/film/minority-report/reviews/",
+  "ficha": {
+    "titulo": "Minority Report: A Nova Lei",
+    "sinopse_oficial": "Não há crimes em Washington D.C. há seis anos, graças a impressionante tecnologia que identifica os assassinos antes que eles possam cometer seus crimes. Mas quando o próprio chefe da Divisão de Pré-Crime é acusado de um futuro assassinato, ele tem apenas 36 horas para descobrir quem está querendo destruí-lo ou tornar-se-á uma vítima do sistema \"perfeito\" que ele ajudou a criar.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Ficção científica",
+      "Ação",
+      "Thriller"
+    ],
+    "duracao_min": 148,
+    "diretor": "Steven Spielberg",
+    "diretor_transliterado": false,
+    "ano": 2002,
+    "data_estreia": "2002-06-20",
+    "fonte": "tmdb",
+    "tmdb_id": 180,
+    "tmdb_fetched_at": "2026-12-15T03:22:27+00:00",
+    "poster_path": "/bNOdmraLsJ5DItu1eNLJMyw7a6v.jpg",
+    "poster_largura": 2000,
+    "poster_altura": 3000,
+    "backdrop_paths": [
+      "/PrMb3oeEluauy0q9ZO5xL33A6C.jpg",
+      "/r1gLQFbpkWWLrOEPmpqzzMIUxxj.jpg",
+      "/LFC6sQlVqHRI9DlJDgV4MFmCni.jpg",
+      "/4O7urTPHCspCsUcQ0yOQYRtESHg.jpg",
+      "/1Tx5tHyPnhS1WgDzzsywbcFkcDA.jpg",
+      "/qq4H9JfBKQ5DarMLI6lhUQjn9D7.jpg",
+      "/5ZNzWllcMQw7ah0jIEkAhxHNQHl.jpg",
+      "/xDMSwEumJW2RjQ9gZPBKg0j6UbL.jpg",
+      "/wO2hTjqBkEcJfjgGs561fr4kVmS.jpg",
+      "/h1OjuNloqmNL93qv8DrGZH5kkV0.jpg"
+    ],
+    "backdrop_path": "/PrMb3oeEluauy0q9ZO5xL33A6C.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160,
+    "poster_sem_texto_path": "/cSTcwqD6ND0lFzGvyeyYYhSvJ8y.jpg",
+    "poster_sem_texto_largura": 1000,
+    "poster_sem_texto_altura": 1426,
+    "galeria_stills": [
+      {
+        "still_path": "/PrMb3oeEluauy0q9ZO5xL33A6C.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/2UIPA84jbkGymemiy1cXGJVE62p.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/qq4H9JfBKQ5DarMLI6lhUQjn9D7.jpg",
+        "still_largura": 2074,
+        "still_altura": 1165
+      },
+      {
+        "still_path": "/h1OjuNloqmNL93qv8DrGZH5kkV0.jpg",
+        "still_largura": 2048,
+        "still_altura": 1152
+      },
+      {
+        "still_path": "/3wdZeHmNGa5OjSOADdz1RUsRQkb.jpg",
+        "still_largura": 1422,
+        "still_altura": 800
+      },
+      {
+        "still_path": "/7DwuXh7wgDGggIOisjtn4JlLlTt.jpg",
+        "still_largura": 2177,
+        "still_altura": 1224
+      },
+      {
+        "still_path": "/jJZJPdQQdH6Xft2FNmNyV10F0YK.jpg",
+        "still_largura": 2216,
+        "still_altura": 1247
+      },
+      {
+        "still_path": "/sG9xLT9B3P8Ee6bzhddkqH9Rb58.jpg",
+        "still_largura": 2205,
+        "still_altura": 1240
+      },
+      {
+        "still_path": "/wtzPt4eAKjKfCv46mnXzTcYSAKk.jpg",
+        "still_largura": 2229,
+        "still_altura": 1254
+      },
+      {
+        "still_path": "/AfZMGY5BIlzWTLFEVnzBrfoqjxN.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/h5hnjvO1G2pptobi9KBuE3dluJM.jpg",
+        "still_largura": 1791,
+        "still_altura": 1007
+      },
+      {
+        "still_path": "/kyp6zgcIBt83RqcaytM2LCrZLkr.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      }
+    ],
+    "ano_fonte": null,
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "minority-report",
+      "titulo_letterboxd": "Minority Report",
+      "ano_letterboxd": 2002,
+      "tmdb_id_letterboxd": 180,
+      "tmdb_id_escolhido": 180,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "original_title",
+      "titulo_tmdb_correspondente": "Minority Report",
+      "ano_tmdb": 2002,
+      "ano_divergente": false
+    },
+    "paises": [
+      "US"
+    ]
+  },
+  "distribuicao": {
+    "n_notas_total": 608540,
+    "por_nivel": {
+      "0.5": 900,
+      "1.0": 2503,
+      "1.5": 2612,
+      "2.0": 14570,
+      "2.5": 22225,
+      "3.0": 98014,
+      "3.5": 146183,
+      "4.0": 214620,
+      "4.5": 64009,
+      "5.0": 42904
+    },
+    "por_bucket": {
+      "negativas": 3,
+      "medianas": 20,
+      "positivas": 77
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "minority-report",
+    "coletado_em": "2026-12-08T08:50:10-03:00",
+    "versao_coletor": "importacao_manual",
+    "ordenacao_usada": "importacao_manual",
+    "histograma_bruto": {
+      "0.5": 900,
+      "1.0": 2503,
+      "1.5": 2612,
+      "2.0": 14570,
+      "2.5": 22225,
+      "3.0": 98014,
+      "3.5": 146183,
+      "4.0": 214620,
+      "4.5": 64009,
+      "5.0": 42904
+    },
+    "total_notas": 608540,
+    "contagem_bruta_por_nivel": {
+      "0.5": 36,
+      "1.0": 36,
+      "1.5": 36,
+      "2.0": 36,
+      "2.5": 108,
+      "3.0": 108,
+      "3.5": 36,
+      "4.0": 36,
+      "4.5": 36,
+      "5.0": 36
+    },
+    "ano_lancamento": 2002,
+    "ano_fonte": "importacao_manual",
+    "identidade_letterboxd": {
+      "slug": "minority-report",
+      "titulo": "Minority Report",
+      "ano": 2002,
+      "tmdb_id_letterboxd": 180,
+      "fonte": "importacao_manual"
+    },
+    "importacao_manual": {
+      "origem": "importacao_manual",
+      "importado_em": "2026-12-15T03:44:30+00:00",
+      "arquivos": {
+        "meta": {
+          "nome": "meta.json",
+          "sha256": "282bd0165d08398e2ee2bae3835efc3c81667c91c7e9dc5e99d812bc1721dd54"
+        },
+        "reviews": {
+          "nome": "reviews.jsonl",
+          "sha256": "c91e97e0ebcc12c317282dd59f7849e5b5395394f5d2d35ca7f2e6d22b0d5c82"
+        }
+      },
+      "n_linhas_arquivo": 504,
+      "n_linhas_descartadas": 0,
+      "linhas_descartadas": [],
+      "n_duplicadas_no_arquivo": 0,
+      "n_ja_existentes_por_id": 0,
+      "n_ja_existentes_por_url": 0,
+      "n_novas": 504,
+      "n_reviews_convertidas_de_html": 0,
+      "formato": "espectro-export-v1",
+      "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+      "reviews_sem_data": 14,
+      "janela_temporal": "nao_calculada (depende de data)",
+      "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+      "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+      "texto": "integral declarado pelo exportador (truncada=false)",
+      "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+      "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+    },
+    "paises_tmdb": [
+      "US"
+    ]
+  },
+  "origem_paginas": {},
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "0.5": 2,
+        "1.0": 5,
+        "1.5": 5,
+        "2.0": 28
+      },
+      "composicao_atingida": {
+        "0.5": 11,
+        "1.0": 9,
+        "1.5": 11,
+        "2.0": 9
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 19,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 37,
+        "min": "2026-02-05",
+        "max": "2026-12-07",
+        "p5": "2026-06-11",
+        "p50": "2026-10-18",
+        "p95": "2026-11-29"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 11,
+          "n_alvo": 2,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 24,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 24,
+            "excedente_cota": 1,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 9,
+          "n_alvo": 5,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 25,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 25,
+            "excedente_cota": 1,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 11,
+          "n_alvo": 5,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 23,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 23,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 9,
+          "n_alvo": 28,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 26,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 26,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Críticas à atuação e presença de Tom Cruise",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Pessoas deste grupo consideram Tom Cruise ruim no papel, com entrega canastrona, e reviews dizem evitar filmes dele por isso.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias pessoas deste grupo consideram Tom Cruise ruim no papel, com entrega canastrona, e algumas dizem evitar filmes dele por isso."
+        },
+        {
+          "tema": "Execução e roteiro superficiais/incoerentes",
+          "mencoes_aproximadas": 11,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Este grupo critica a escrita buraco de roteiro, decisões sem sentido e uma premissa interessante desperdiçada.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Ritmo lento e longa duração",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As reviews negativas apontam tédio, ritmo arrastado e uma duração excessiva.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Estética e fotografia feias/genéricas",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Este grupo detesta o visual: iluminação estourada, direção de arte confusa, CGI datado e um futuro sem graça.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Spielberg e a adaptação de Philip K. Dick",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Pessoas deste grupo reclamam da direção de Spielberg, achando-a exagerada ou inadequada para o material de Dick.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias pessoas deste grupo reclamam da direção de Spielberg, achando-a exagerada ou inadequada para o material de Dick."
+        },
+        {
+          "tema": "Personagens e tensão homoerótica acidental",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews negativas mencionam a química entre Tom Cruise e Colin Farrell, vista como mais interessante que a trama.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews negativas mencionam a química entre Tom Cruise e Colin Farrell, vista como mais interessante que a trama."
+        }
+      ],
+      "observacao_geral": "As reviews negativas deste grupo destacam principalmente a atuação de Tom Cruise, o roteiro incoerente, o ritmo lento e a estética considerada feia, com várias delas criticando a direção de Spielberg e a adaptação da obra de Philip K. Dick.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 3
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "2.5": 7,
+        "3.0": 33
+      },
+      "composicao_atingida": {
+        "2.5": 7,
+        "3.0": 33
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 0,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2020-07-25",
+        "max": "2026-12-08",
+        "p5": "2026-11-27",
+        "p50": "2026-12-05",
+        "p95": "2026-12-06"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 7,
+          "n_alvo": 7,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 71,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 71,
+            "excedente_cota": 28,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 33,
+          "n_alvo": 33,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 67,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 67,
+            "excedente_cota": 8,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Ritmo e duração",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews medianas consideram o filme longo e arrastado, especialmente na parte final, com quedas de ritmo que tornam a experiência cansativa.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews medianas consideram o filme longo e arrastado, especialmente na parte final, com quedas de ritmo que tornam a experiência cansativa."
+        },
+        {
+          "tema": "Roteiro e conveniências",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Este grupo aponta furos e conveniências no roteiro, que enfraquecem a lógica interna da premissa e soam implausíveis em certos momentos.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Este grupo aponta furos e conveniências no roteiro, que enfraquecem a lógica interna da premissa e soam implausíveis em vários momentos."
+        },
+        {
+          "tema": "Tom e mistura de tons",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As reviews medianas destacam uma oscilação entre o sério e o pastelão, com momentos de humor que soam deslocados e prejudicam a coerência.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Fotografia e estética datada",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A fotografia e o visual são criticados por excesso de brilho, contraste exagerado e efeitos que envelheceram mal, tornando a estética pouco atraente.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Atuações",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Certas atuações são elogiadas, mas outras recebem críticas por rigidez ou exagero, deixando o elenco com avaliações mistas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas atuações são elogiadas, mas outras recebem críticas por rigidez ou exagero, deixando o elenco com avaliações mistas."
+        },
+        {
+          "tema": "Premissa e execução",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A premissa é vista como interessante, mas a execução é considerada irregular, com desenvolvimento que não explora todo o potencial da ideia.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews medianas apontam uma experiência morna: a premissa é interessante, mas a execução, o ritmo e o roteiro deixam a desejar. Este grupo destaca qualidades técnicas pontuais, porém as considera insuficientes para superar os problemas de tom e conveniências.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 20
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "3.5": 13,
+        "4.0": 18,
+        "4.5": 5,
+        "5.0": 4
+      },
+      "composicao_atingida": {
+        "3.5": 11,
+        "4.0": 10,
+        "4.5": 9,
+        "5.0": 10
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 10,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2026-10-22",
+        "max": "2026-12-08",
+        "p5": "2026-12-04",
+        "p50": "2026-12-06",
+        "p95": "2026-12-07"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 11,
+          "n_alvo": 13,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 24,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 24,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 10,
+          "n_alvo": 18,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 25,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 25,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 9,
+          "n_alvo": 5,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 23,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 23,
+            "excedente_cota": 2,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 10,
+          "n_alvo": 4,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 24,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 24,
+            "excedente_cota": 2,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "conceito e premissa instigantes",
+          "mencoes_aproximadas": 18,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Este grupo elogia a ideia central de prender crimes antes que aconteçam, considerando-a um ponto de partida fascinante e provocativo para um thriller de ficção científica.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "fotografia e estética visual",
+          "mencoes_aproximadas": 14,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As reviews positivas destacam a fotografia com tons lavados e o visual noir futurista, que, apesar de estranho, cria uma atmosfera coesa e imersiva.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "atuações do elenco",
+          "mencoes_aproximadas": 13,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Este grupo enaltece as performances, especialmente a de Tom Cruise em um papel que exige vulnerabilidade, e a de Samantha Morton, descrita como assustadoramente eficaz em cena.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "ritmo e tensão",
+          "mencoes_aproximadas": 11,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As reviews positivas apontam que o filme mantém um ritmo ágil e tenso, com sequências de ação bem coreografadas e uma duração que passa rapidamente.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "temas filosóficos (livre-arbítrio vs. determinismo)",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Este grupo valoriza a discussão sobre destino versus escolha, vigilância e o paradoxo de punir antes do crime, considerando-a um convite à reflexão.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "construção de mundo futurista",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As reviews positivas elogiam a atenção aos detalhes do futuro retratado, como estradas verticais e publicidade personalizada, que tornam o mundo verossímil e envolvente.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews positivas destacam o conceito instigante, a fotografia marcante e as atuações, além de valorizarem as questões filosóficas e a construção de mundo futurista. Este grupo reconhece algumas limitações técnicas, mas considera o conjunto envolvente e bem executado.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 77
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 40,
+      "limiar_pp": 22.83
+    },
+    "margem_lift_pp": 22.83,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 9,
+            "de_n": 40,
+            "freq_pct": 22.5,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": "Ritmo lento e longa duração",
+            "exemplo_parafraseado": "As reviews negativas apontam tédio, ritmo arrastado e uma duração excessiva.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 9,
+            "de_n": 40,
+            "freq_pct": 22.5,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": "Ritmo e duração",
+            "exemplo_parafraseado": "Reviews medianas consideram o filme longo e arrastado, especialmente na parte final, com quedas de ritmo que tornam a experiência cansativa.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 9,
+            "de_n": 40,
+            "freq_pct": 22.5,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": "ritmo e tensão",
+            "exemplo_parafraseado": "As reviews positivas apontam que o filme mantém um ritmo ágil e tenso, com sequências de ação bem coreografadas e uma duração que passa rapidamente.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 11,
+            "de_n": 40,
+            "freq_pct": 27.5,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": "Críticas à atuação e presença de Tom Cruise",
+            "exemplo_parafraseado": "Pessoas deste grupo consideram Tom Cruise ruim no papel, com entrega canastrona, e reviews dizem evitar filmes dele por isso.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 16,
+            "de_n": 40,
+            "freq_pct": 40.0,
+            "lift_pp": 5.0,
+            "acima_da_margem": false,
+            "tema": "Atuações",
+            "exemplo_parafraseado": "Certas atuações são elogiadas, mas outras recebem críticas por rigidez ou exagero, deixando o elenco com avaliações mistas.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 14,
+            "de_n": 40,
+            "freq_pct": 35.0,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": "atuações do elenco",
+            "exemplo_parafraseado": "Este grupo enaltece as performances, especialmente a de Tom Cruise em um papel que exige vulnerabilidade, e a de Samantha Morton, descrita como assustadoramente eficaz em cena.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 11,
+            "de_n": 40,
+            "freq_pct": 27.5,
+            "lift_pp": -25.0,
+            "acima_da_margem": false,
+            "tema": "Estética e fotografia feias/genéricas",
+            "exemplo_parafraseado": "Este grupo detesta o visual: iluminação estourada, direção de arte confusa, CGI datado e um futuro sem graça.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 19,
+            "de_n": 40,
+            "freq_pct": 47.5,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": "Fotografia e estética datada",
+            "exemplo_parafraseado": "A fotografia e o visual são criticados por excesso de brilho, contraste exagerado e efeitos que envelheceram mal, tornando a estética pouco atraente.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 21,
+            "de_n": 40,
+            "freq_pct": 52.5,
+            "lift_pp": 5.0,
+            "acima_da_margem": false,
+            "tema": "fotografia e estética visual",
+            "exemplo_parafraseado": "As reviews positivas destacam a fotografia com tons lavados e o visual noir futurista, que, apesar de estranho, cria uma atmosfera coesa e imersiva.",
+            "temas_no_mesmo_eixo": [
+              "construção de mundo futurista"
+            ]
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 30,
+            "de_n": 40,
+            "freq_pct": 75.0,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": "Execução e roteiro superficiais/incoerentes",
+            "exemplo_parafraseado": "Este grupo critica a escrita buraco de roteiro, decisões sem sentido e uma premissa interessante desperdiçada.",
+            "temas_no_mesmo_eixo": [
+              "Personagens e tensão homoerótica acidental"
+            ]
+          },
+          "medianas": {
+            "mencoes": 33,
+            "de_n": 40,
+            "freq_pct": 82.5,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": "Roteiro e conveniências",
+            "exemplo_parafraseado": "Este grupo aponta furos e conveniências no roteiro, que enfraquecem a lógica interna da premissa e soam implausíveis em certos momentos.",
+            "temas_no_mesmo_eixo": [
+              "Premissa e execução"
+            ]
+          },
+          "positivas": {
+            "mencoes": 32,
+            "de_n": 40,
+            "freq_pct": 80.0,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": "conceito e premissa instigantes",
+            "exemplo_parafraseado": "Este grupo elogia a ideia central de prender crimes antes que aconteçam, considerando-a um ponto de partida fascinante e provocativo para um thriller de ficção científica.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 3,
+            "de_n": 40,
+            "freq_pct": 7.5,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 3,
+            "de_n": 40,
+            "freq_pct": 7.5,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 5,
+            "de_n": 40,
+            "freq_pct": 12.5,
+            "lift_pp": 5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 7,
+            "de_n": 40,
+            "freq_pct": 17.5,
+            "lift_pp": -10.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 11,
+            "de_n": 40,
+            "freq_pct": 27.5,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": "Tom e mistura de tons",
+            "exemplo_parafraseado": "As reviews medianas destacam uma oscilação entre o sério e o pastelão, com momentos de humor que soam deslocados e prejudicam a coerência.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 10,
+            "de_n": 40,
+            "freq_pct": 25.0,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 12,
+            "de_n": 40,
+            "freq_pct": 30.0,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 7,
+            "de_n": 40,
+            "freq_pct": 17.5,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 11,
+            "de_n": 40,
+            "freq_pct": 27.5,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 15,
+            "de_n": 40,
+            "freq_pct": 37.5,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": "Spielberg e a adaptação de Philip K. Dick",
+            "exemplo_parafraseado": "Pessoas deste grupo reclamam da direção de Spielberg, achando-a exagerada ou inadequada para o material de Dick.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 18,
+            "de_n": 40,
+            "freq_pct": 45.0,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 17,
+            "de_n": 40,
+            "freq_pct": 42.5,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 15,
+            "de_n": 40,
+            "freq_pct": 37.5,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 15,
+            "de_n": 40,
+            "freq_pct": 37.5,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 14,
+            "de_n": 40,
+            "freq_pct": 35.0,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 10,
+            "de_n": 40,
+            "freq_pct": 25.0,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 9,
+            "de_n": 40,
+            "freq_pct": 22.5,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 10,
+            "de_n": 40,
+            "freq_pct": 25.0,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": "temas filosóficos (livre-arbítrio vs. determinismo)",
+            "exemplo_parafraseado": "Este grupo valoriza a discussão sobre destino versus escolha, vigilância e o paradoxo de punir antes do crime, considerando-a um convite à reflexão.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      }
+    ],
+    "contraste": "valorativo",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "execucoes/lotes/14-19-2026-12-15/minority-report/classificacao/consenso_verificado.jsonl",
+      "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  },
+  "proveniencia_llm": {
+    "sintese": {
+      "provider": "featherless",
+      "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "rotulagem": {
+      "provider": "featherless",
+      "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "classificacao": {
+      "fonte": "execucoes/lotes/14-19-2026-12-15/minority-report/classificacao/consenso_verificado.jsonl",
+      "sha256": "ed0620b847a5b4ae18c596be564dad769685488a3a10e4b85c9369a2b49e4164"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "se atrai por uma ideia central que propõe impedir delitos antes que ocorram",
+        "tema_origem": "POS-A",
+        "bucket_origem": "positivas",
+        "tema_texto": "conceito e premissa instigantes",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "aprecia fotografia lavada e visual noir futurista, mesmo achando-o estranho",
+        "tema_origem": "POS-B",
+        "bucket_origem": "positivas",
+        "tema_texto": "fotografia e estética visual",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "valoriza atuações que exigem vulnerabilidade e uma presença assustadoramente eficaz",
+        "tema_origem": "POS-C",
+        "bucket_origem": "positivas",
+        "tema_texto": "atuações do elenco",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "procura uma tensão constante embalada por cenas de ação bem executadas",
+        "tema_origem": "POS-D",
+        "bucket_origem": "positivas",
+        "tema_texto": "ritmo e tensão",
+        "rotulo_forca": "muitos"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "se incomoda com atuação canastrona e evita filmes de Tom Cruise",
+        "tema_origem": "NEG-A",
+        "bucket_origem": "negativas",
+        "tema_texto": "Críticas à atuação e presença de Tom Cruise",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "se irrita com furos de roteiro e decisões sem sentido que desperdiçam a premissa",
+        "tema_origem": "NEG-B",
+        "bucket_origem": "negativas",
+        "tema_texto": "Execução e roteiro superficiais/incoerentes",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "evita ritmo arrastado, tédio e duração excessiva",
+        "tema_origem": "NEG-C",
+        "bucket_origem": "negativas",
+        "tema_texto": "Ritmo lento e longa duração",
+        "rotulo_forca": "alguns"
+      },
+      {
+        "texto": "se incomoda com visual apagado, cenografia confusa e efeitos digitais envelhecidos",
+        "tema_origem": "NEG-D",
+        "bucket_origem": "negativas",
+        "tema_texto": "Estética e fotografia feias/genéricas",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 77,
+        "peso_texto": "~77% das notas",
+        "nota_de_amostra": null
+      },
+      "talvez_evite": {
+        "peso_pct": 3,
+        "peso_texto": "~3% das notas",
+        "nota_de_amostra": null
+      }
+    },
+    "peso_meio": null,
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C",
+        "POS-D"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C",
+        "NEG-D"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [],
+      "talvez_evite": []
+    },
+    "descartadas": [],
+    "sem_condicao_publicavel": [],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": {
+      "n_reprovadas": 3,
+      "n_aplicadas": 3,
+      "n_saltadas_pelo_modelo": 0,
+      "n_descartadas": 0,
+      "n_recusadas_pelo_modelo": 0
+    },
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 4,
+    "indice_escolhido": 0,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 8,
+        "n_flags": 3,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 8,
+        "n_flags": 4,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 8,
+        "n_flags": 4,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 16627,
+      "completion_tokens": 1093,
+      "cache_hit_tokens": 15360,
+      "cache_miss_tokens": 1267
+    },
+    "latencia_s": 15.42,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

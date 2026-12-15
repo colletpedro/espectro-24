@@ -1,0 +1,1325 @@
+{
+  "slug": "iron-man-2008",
+  "data_coleta": "2026-12-07T02:39:24-03:00",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 3044179,
+  "reviews_url": "https://letterboxd.com/film/iron-man-2008/reviews/",
+  "ficha": {
+    "titulo": "Homem de Ferro",
+    "sinopse_oficial": "Tony Stark é um industrial bilionário, que também é um brilhante inventor. Ao ser sequestrado ele é obrigado por terroristas a construir uma arma devastadora mas, ao invés disto, constrói uma armadura de alta tecnologia que permite que fuja de seu cativeiro. A partir de então ele passa a usá-la para combater o crime, sob o alter ego do Homem de Ferro.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Ação",
+      "Ficção científica",
+      "Aventura"
+    ],
+    "duracao_min": 126,
+    "diretor": "Jon Favreau",
+    "diretor_transliterado": false,
+    "ano": 2008,
+    "data_estreia": "2008-04-30",
+    "fonte": "tmdb",
+    "tmdb_id": 1726,
+    "tmdb_fetched_at": "2026-12-15T03:11:44+00:00",
+    "poster_path": "/mqN7RxojEiPoh3FTSTwOtwg7KAu.jpg",
+    "poster_largura": 2000,
+    "poster_altura": 3000,
+    "backdrop_paths": [
+      "/cKvDv2LpwVEqbdXWoQl4XgGN6le.jpg",
+      "/cyecB7godJ6kNHGONFjUyVN9OX5.jpg",
+      "/55RIH0MvyCRKLjx1RjEICF9SvAj.jpg",
+      "/8EgxSaVRZwcm3pWChyW4j7yPplq.jpg",
+      "/cdsjxSR55VS80IiJfrQ9i9pWqrp.jpg",
+      "/35zMyj13eAXn1X7B27mr9jQSQQb.jpg",
+      "/2isU6inMBB49Bq0uI6BYKI4THu0.jpg",
+      "/rRZottTJLnIpcDp6cbMidJbOdA6.jpg",
+      "/liIARMShKdla4dpo7zZOnBaZBrK.jpg",
+      "/raL07Akg9iTNejmT9X6atebdLBD.jpg"
+    ],
+    "backdrop_path": "/cKvDv2LpwVEqbdXWoQl4XgGN6le.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160,
+    "poster_sem_texto_path": "/jFIAI6kSPHLo4qbyjDW7igioI6I.jpg",
+    "poster_sem_texto_largura": 2000,
+    "poster_sem_texto_altura": 3000,
+    "galeria_stills": [
+      {
+        "still_path": "/cKvDv2LpwVEqbdXWoQl4XgGN6le.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/5pbuaQ0BHVMzoOK4yNU8T1DGWu4.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/cdsjxSR55VS80IiJfrQ9i9pWqrp.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/rRZottTJLnIpcDp6cbMidJbOdA6.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/raL07Akg9iTNejmT9X6atebdLBD.jpg",
+        "still_largura": 2364,
+        "still_altura": 1330
+      },
+      {
+        "still_path": "/1Za3g0CMUf5eSw9jjXNWEpCZ7cp.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/7vMqYIHu2E5CbvWr6tmNhYulDfS.jpg",
+        "still_largura": 2560,
+        "still_altura": 1440
+      },
+      {
+        "still_path": "/nwtvQJaNunEQROYyvjbXDGLcbsv.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/4AoGFCo5jqVxT6f7AXTLJAXWXvW.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/jb0FJCfaOsCHpvvmqs6Wr9XmIp8.jpg",
+        "still_largura": 1280,
+        "still_altura": 720
+      },
+      {
+        "still_path": "/muXSWuosq2zxUz46abQf9s3eSdo.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/xaMKxjUH0UEj3UukJotfKzXj0HH.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      }
+    ],
+    "ano_fonte": null,
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "iron-man-2008",
+      "titulo_letterboxd": "Iron Man",
+      "ano_letterboxd": 2008,
+      "tmdb_id_letterboxd": 1726,
+      "tmdb_id_escolhido": 1726,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "original_title",
+      "titulo_tmdb_correspondente": "Iron Man",
+      "ano_tmdb": 2008,
+      "ano_divergente": false
+    },
+    "paises": [
+      "US"
+    ],
+    "logo": null,
+    "titulo_difere_do_logo": false
+  },
+  "distribuicao": {
+    "n_notas_total": 3044179,
+    "por_nivel": {
+      "0.5": 4827,
+      "1.0": 15742,
+      "1.5": 10482,
+      "2.0": 71218,
+      "2.5": 80937,
+      "3.0": 465985,
+      "3.5": 532055,
+      "4.0": 1049352,
+      "4.5": 282455,
+      "5.0": 531126
+    },
+    "por_bucket": {
+      "negativas": 3,
+      "medianas": 18,
+      "positivas": 79
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "iron-man-2008",
+    "coletado_em": "2026-12-07T02:39:24-03:00",
+    "versao_coletor": "importacao_manual",
+    "ordenacao_usada": "importacao_manual",
+    "histograma_bruto": {
+      "0.5": 4827,
+      "1.0": 15742,
+      "1.5": 10482,
+      "2.0": 71218,
+      "2.5": 80937,
+      "3.0": 465985,
+      "3.5": 532055,
+      "4.0": 1049352,
+      "4.5": 282455,
+      "5.0": 531126
+    },
+    "total_notas": 3044179,
+    "contagem_bruta_por_nivel": {
+      "0.5": 36,
+      "1.0": 36,
+      "1.5": 36,
+      "2.0": 36,
+      "2.5": 108,
+      "3.0": 108,
+      "3.5": 36,
+      "4.0": 36,
+      "4.5": 36,
+      "5.0": 36
+    },
+    "ano_lancamento": 2008,
+    "ano_fonte": "importacao_manual",
+    "identidade_letterboxd": {
+      "slug": "iron-man-2008",
+      "titulo": "Iron Man",
+      "ano": 2008,
+      "tmdb_id_letterboxd": 1726,
+      "fonte": "importacao_manual"
+    },
+    "importacao_manual": {
+      "origem": "importacao_manual",
+      "importado_em": "2026-12-15T03:31:47+00:00",
+      "arquivos": {
+        "meta": {
+          "nome": "meta.json",
+          "sha256": "9b607a3baaacb0e75971001a17300482eabaca3de3bf377eff247564883b182b"
+        },
+        "reviews": {
+          "nome": "reviews.jsonl",
+          "sha256": "cd600d53853df8173d3d37ee91ff412017397cf1602296a4b51a99f335e4faff"
+        }
+      },
+      "n_linhas_arquivo": 504,
+      "n_linhas_descartadas": 0,
+      "linhas_descartadas": [],
+      "n_duplicadas_no_arquivo": 0,
+      "n_ja_existentes_por_id": 0,
+      "n_ja_existentes_por_url": 0,
+      "n_novas": 504,
+      "n_reviews_convertidas_de_html": 0,
+      "formato": "espectro-export-v1",
+      "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+      "reviews_sem_data": 18,
+      "janela_temporal": "nao_calculada (depende de data)",
+      "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+      "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+      "texto": "integral declarado pelo exportador (truncada=false)",
+      "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+      "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+    },
+    "paises_tmdb": [
+      "US"
+    ]
+  },
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 37,
+      "composicao_alvo": {
+        "0.5": 2,
+        "1.0": 6,
+        "1.5": 4,
+        "2.0": 28
+      },
+      "composicao_atingida": {
+        "0.5": 10,
+        "1.0": 8,
+        "1.5": 10,
+        "2.0": 9
+      },
+      "cascata_por_degrau": {
+        "150": 37
+      },
+      "deficit_redistribuido": 16,
+      "distribuicao_pagina_origem": {
+        "n": 37,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 35,
+        "min": "2023-03-08",
+        "max": "2026-12-06",
+        "p5": "2026-09-28",
+        "p50": "2026-11-23",
+        "p95": "2026-12-06"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 10,
+          "n_alvo": 2,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 26,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 26,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 8,
+          "n_alvo": 6,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 28,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 28,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 10,
+          "n_alvo": 4,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 24,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 24,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 9,
+          "n_alvo": 28,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 25,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 25,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Propaganda militar e imperialista",
+          "mencoes_aproximadas": 15,
+          "n_reviews_analisadas": 37,
+          "exemplo_parafraseado": "As reviews negativas acusam o filme de servir como peça de propaganda do complexo militar-industrial, glorificando as forças armadas dos EUA e retratando o protagonista como herói nacional.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Crítica ao protagonista e sua redenção",
+          "mencoes_aproximadas": 14,
+          "n_reviews_analisadas": 37,
+          "exemplo_parafraseado": "Este grupo considera Tony Stark um personagem arrogante, narcisista e difícil de torcer, e aponta que sua suposta transformação moral é vazia ou mal desenvolvida, já que ele só se importa com as consequências de suas armas quando é afetado diretamente.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Racismo e estereótipos",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 37,
+          "exemplo_parafraseado": "As reviews negativas criticam o modo como o filme retrata povos do Oriente Médio como vilões genéricos e perpetua estereótipos racistas, tratando culturas não ocidentais de forma rasa e ofensiva.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Roteiro fraco e previsível",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 37,
+          "exemplo_parafraseado": "Este grupo aponta falhas no roteiro, como ritmo arrastado, trama sem direção e desfecho previsível, além de momentos dramáticos forçados e pouca lógica interna.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Personagens femininas mal escritas",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 37,
+          "exemplo_parafraseado": "As reviews negativas destacam que as mulheres do filme existem apenas em função do protagonista, seja como interesse amoroso ou assistente, e que a perseguição a Pepper é retratada de forma desconfortável e machista.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Tédio e falta de envolvimento",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 37,
+          "exemplo_parafraseado": "Este grupo descreve o filme como entediante e pouco envolvente, com cenas de ação escassas e sequências arrastadas que tornam a experiência difícil de concluir.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews negativas apontam principalmente para a propaganda militar e o retrato estereotipado de outras culturas, somados a críticas ao protagonista e à sua redenção pouco convincente. Este grupo também destaca problemas de roteiro, ritmo e escrita de personagens femininas.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "quantidade_fallback": "aceito",
+      "share_real": 3
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "2.5": 6,
+        "3.0": 34
+      },
+      "composicao_atingida": {
+        "2.5": 18,
+        "3.0": 22
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 12,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 39,
+        "min": "2025-11-22",
+        "max": "2026-12-06",
+        "p5": "2026-11-16",
+        "p50": "2026-12-05",
+        "p95": "2026-12-06"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 18,
+          "n_alvo": 6,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 5,
+          "n_descartadas_curtas": 79,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 5,
+            "abaixo_min_chars": 79,
+            "excedente_cota": 6,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 22,
+          "n_alvo": 34,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 4,
+          "n_descartadas_curtas": 82,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 4,
+            "abaixo_min_chars": 82,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Política e propaganda militar",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As reviews criticam a visão simplista e patriótica sobre armas e guerra, mencionando que o filme reflete o contexto da época.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Atuação de Robert Downey Jr.",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Elogiam a atuação de Robert Downey Jr. como Tony Stark, destacando seu carisma e presença em cena.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Personagens femininas subdesenvolvidas",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Lamentam que a personagem Pepper Potts e outras mulheres sejam retratadas de forma plana, reduzidas a papéis secundários.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Ritmo irregular e cenas de ação",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Apontam que o ritmo oscila, com momentos de tédio e cenas de ação consideradas curtas ou pouco empolgantes.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Efeitos visuais e CGI",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Comentam que os efeitos visuais e o CGI envelheceram bem ou são eficazes para a época.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Filme datado e superestimado",
+          "mencoes_aproximadas": 3,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Consideram que o filme envelheceu e é superestimado, mas ainda divertido como origem do universo cinematográfico.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews medianas apontam uma recepção morna, elogiando o carisma de Robert Downey Jr. e a construção do herói, mas criticando a política simplista, o ritmo irregular e o subdesenvolvimento de personagens femininas. Este grupo destaca que o filme é um marco divertido, porém datado.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "quantidade_fallback": "aceito",
+      "share_real": 18
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 24,
+      "composicao_alvo": {
+        "3.5": 9,
+        "4.0": 17,
+        "4.5": 5,
+        "5.0": 9
+      },
+      "composicao_atingida": {
+        "3.5": 8,
+        "4.0": 6,
+        "4.5": 8,
+        "5.0": 2
+      },
+      "cascata_por_degrau": {
+        "150": 24
+      },
+      "deficit_redistribuido": 3,
+      "distribuicao_pagina_origem": {
+        "n": 24,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 22,
+        "min": "2026-10-07",
+        "max": "2026-12-07",
+        "p5": "2026-12-02",
+        "p50": "2026-12-06",
+        "p95": "2026-12-07"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 8,
+          "n_alvo": 9,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 27,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 27,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 6,
+          "n_alvo": 17,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 30,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 30,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 8,
+          "n_alvo": 5,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 28,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 28,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 2,
+          "n_alvo": 9,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 34,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 34,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Atuação de Robert Downey Jr.",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 24,
+          "exemplo_parafraseado": "Este grupo exalta a performance de Robert Downey Jr. como o elemento mais marcante, destacando seu carisma e personalidade que definem o personagem.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Início do MCU e filme influente",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 24,
+          "exemplo_parafraseado": "As reviews positivas apontam que o filme é um marco inicial do universo Marvel, revolucionário para a época e uma das produções mais influentes do gênero.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Personagem carismático e jornada de redenção",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 24,
+          "exemplo_parafraseado": "O grupo destaca o arco de transformação do protagonista, saindo de uma postura arrogante para alguém que busca ajudar os outros, tornando a jornada envolvente.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Ritmo e entretenimento",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 24,
+          "exemplo_parafraseado": "Este grupo considera o filme altamente divertido, com ritmo ágil e boa condução da narrativa, mantendo o interesse mesmo em revisitas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Efeitos visuais e design de som",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 24,
+          "exemplo_parafraseado": "As reviews positivas elogiam os efeitos visuais e o design de som, que contribuem para cenas de ação impactantes e uma experiência imersiva.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Trilha sonora marcante",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 24,
+          "exemplo_parafraseado": "Este grupo menciona a trilha sonora, incluindo clássicos do rock, como um fator que eleva a energia e o clima do filme.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews positivas destacam o carisma de Robert Downey Jr. e a força do filme como origem do MCU, com tom nostálgico e entusiasmo pela jornada do protagonista. Este grupo aponta que, apesar de críticas pontuais, a produção é envolvente e marcante.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 79
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 24,
+      "limiar_pp": 29.48
+    },
+    "margem_lift_pp": 29.48,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 5,
+            "de_n": 37,
+            "freq_pct": 13.5,
+            "lift_pp": -6.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 8,
+            "de_n": 40,
+            "freq_pct": 20.0,
+            "lift_pp": 6.5,
+            "acima_da_margem": false,
+            "tema": "Ritmo irregular e cenas de ação",
+            "exemplo_parafraseado": "Apontam que o ritmo oscila, com momentos de tédio e cenas de ação consideradas curtas ou pouco empolgantes.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 2,
+            "de_n": 24,
+            "freq_pct": 8.3,
+            "lift_pp": -11.7,
+            "acima_da_margem": false,
+            "tema": "Ritmo e entretenimento",
+            "exemplo_parafraseado": "Este grupo considera o filme altamente divertido, com ritmo ágil e boa condução da narrativa, mantendo o interesse mesmo em revisitas.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 8,
+            "de_n": 37,
+            "freq_pct": 21.6,
+            "lift_pp": -20.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 12,
+            "de_n": 40,
+            "freq_pct": 30.0,
+            "lift_pp": -11.7,
+            "acima_da_margem": false,
+            "tema": "Atuação de Robert Downey Jr.",
+            "exemplo_parafraseado": "Elogiam a atuação de Robert Downey Jr. como Tony Stark, destacando seu carisma e presença em cena.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 10,
+            "de_n": 24,
+            "freq_pct": 41.7,
+            "lift_pp": 11.7,
+            "acima_da_margem": false,
+            "tema": "Atuação de Robert Downey Jr.",
+            "exemplo_parafraseado": "Este grupo exalta a performance de Robert Downey Jr. como o elemento mais marcante, destacando seu carisma e personalidade que definem o personagem.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 4,
+            "de_n": 37,
+            "freq_pct": 10.8,
+            "lift_pp": -11.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 9,
+            "de_n": 40,
+            "freq_pct": 22.5,
+            "lift_pp": 5.8,
+            "acima_da_margem": false,
+            "tema": "Efeitos visuais e CGI",
+            "exemplo_parafraseado": "Comentam que os efeitos visuais e o CGI envelheceram bem ou são eficazes para a época.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 4,
+            "de_n": 24,
+            "freq_pct": 16.7,
+            "lift_pp": -5.8,
+            "acima_da_margem": false,
+            "tema": "Efeitos visuais e design de som",
+            "exemplo_parafraseado": "As reviews positivas elogiam os efeitos visuais e o design de som, que contribuem para cenas de ação impactantes e uma experiência imersiva.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 33,
+            "de_n": 37,
+            "freq_pct": 89.2,
+            "lift_pp": 1.7,
+            "acima_da_margem": false,
+            "tema": "Crítica ao protagonista e sua redenção",
+            "exemplo_parafraseado": "Este grupo considera Tony Stark um personagem arrogante, narcisista e difícil de torcer, e aponta que sua suposta transformação moral é vazia ou mal desenvolvida, já que ele só se importa com as consequências de suas armas quando é afetado diretamente.",
+            "temas_no_mesmo_eixo": [
+              "Roteiro fraco e previsível",
+              "Personagens femininas mal escritas"
+            ]
+          },
+          "medianas": {
+            "mencoes": 28,
+            "de_n": 40,
+            "freq_pct": 70.0,
+            "lift_pp": -19.2,
+            "acima_da_margem": false,
+            "tema": "Personagens femininas subdesenvolvidas",
+            "exemplo_parafraseado": "Lamentam que a personagem Pepper Potts e outras mulheres sejam retratadas de forma plana, reduzidas a papéis secundários.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 21,
+            "de_n": 24,
+            "freq_pct": 87.5,
+            "lift_pp": -1.7,
+            "acima_da_margem": false,
+            "tema": "Personagem carismático e jornada de redenção",
+            "exemplo_parafraseado": "O grupo destaca o arco de transformação do protagonista, saindo de uma postura arrogante para alguém que busca ajudar os outros, tornando a jornada envolvente.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 2,
+            "de_n": 37,
+            "freq_pct": 5.4,
+            "lift_pp": -11.3,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 4,
+            "de_n": 40,
+            "freq_pct": 10.0,
+            "lift_pp": -6.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 4,
+            "de_n": 24,
+            "freq_pct": 16.7,
+            "lift_pp": 6.7,
+            "acima_da_margem": false,
+            "tema": "Trilha sonora marcante",
+            "exemplo_parafraseado": "Este grupo menciona a trilha sonora, incluindo clássicos do rock, como um fator que eleva a energia e o clima do filme.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 4,
+            "de_n": 37,
+            "freq_pct": 10.8,
+            "lift_pp": -6.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 7,
+            "de_n": 40,
+            "freq_pct": 17.5,
+            "lift_pp": 5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 3,
+            "de_n": 24,
+            "freq_pct": 12.5,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 10,
+            "de_n": 37,
+            "freq_pct": 27.0,
+            "lift_pp": -6.3,
+            "acima_da_margem": false,
+            "tema": "Tédio e falta de envolvimento",
+            "exemplo_parafraseado": "Este grupo descreve o filme como entediante e pouco envolvente, com cenas de ação escassas e sequências arrastadas que tornam a experiência difícil de concluir.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 10,
+            "de_n": 40,
+            "freq_pct": 25.0,
+            "lift_pp": -8.3,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 8,
+            "de_n": 24,
+            "freq_pct": 33.3,
+            "lift_pp": 6.3,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 11,
+            "de_n": 37,
+            "freq_pct": 29.7,
+            "lift_pp": -24.4,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 21,
+            "de_n": 40,
+            "freq_pct": 52.5,
+            "lift_pp": -1.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 13,
+            "de_n": 24,
+            "freq_pct": 54.2,
+            "lift_pp": 1.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 15,
+            "de_n": 37,
+            "freq_pct": 40.5,
+            "lift_pp": -4.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 18,
+            "de_n": 40,
+            "freq_pct": 45.0,
+            "lift_pp": 4.5,
+            "acima_da_margem": false,
+            "tema": "Filme datado e superestimado",
+            "exemplo_parafraseado": "Consideram que o filme envelheceu e é superestimado, mas ainda divertido como origem do universo cinematográfico.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 8,
+            "de_n": 24,
+            "freq_pct": 33.3,
+            "lift_pp": -11.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 27,
+            "de_n": 37,
+            "freq_pct": 73.0,
+            "lift_pp": 43.0,
+            "acima_da_margem": true,
+            "tema": "Propaganda militar e imperialista",
+            "exemplo_parafraseado": "As reviews negativas acusam o filme de servir como peça de propaganda do complexo militar-industrial, glorificando as forças armadas dos EUA e retratando o protagonista como herói nacional.",
+            "temas_no_mesmo_eixo": [
+              "Racismo e estereótipos"
+            ]
+          },
+          "medianas": {
+            "mencoes": 12,
+            "de_n": 40,
+            "freq_pct": 30.0,
+            "lift_pp": -43.0,
+            "acima_da_margem": false,
+            "tema": "Política e propaganda militar",
+            "exemplo_parafraseado": "As reviews criticam a visão simplista e patriótica sobre armas e guerra, mencionando que o filme reflete o contexto da época.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 4,
+            "de_n": 24,
+            "freq_pct": 16.7,
+            "lift_pp": -56.3,
+            "acima_da_margem": false,
+            "tema": "Início do MCU e filme influente",
+            "exemplo_parafraseado": "As reviews positivas apontam que o filme é um marco inicial do universo Marvel, revolucionário para a época e uma das produções mais influentes do gênero.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia_e_contraste",
+          "medianas": null,
+          "positivas": null
+        }
+      }
+    ],
+    "contraste": "tematico",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "execucoes/lotes/14-19-2026-12-15/iron-man-2008/classificacao/consenso_verificado.jsonl",
+      "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "aprecia uma atuação em que carisma e personalidade moldam o personagem",
+        "tema_origem": "POS-A",
+        "bucket_origem": "positivas",
+        "tema_texto": "Atuação de Robert Downey Jr.",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "se interessa por um marco inicial de universo cinematográfico de super-heróis",
+        "tema_origem": "POS-B",
+        "bucket_origem": "positivas",
+        "tema_texto": "Início do MCU e filme influente",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "acompanha com interesse um protagonista que deixa a prepotência e passa a querer ajudar",
+        "tema_origem": "POS-C",
+        "bucket_origem": "positivas",
+        "tema_texto": "Personagem carismático e jornada de redenção",
+        "rotulo_forca": "muitos"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "se incomoda com glorificação das forças armadas e heroísmo nacionalista",
+        "tema_origem": "NEG-A",
+        "bucket_origem": "negativas",
+        "tema_texto": "Propaganda militar e imperialista",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "se irrita com protagonista arrogante e narcisista de transformação moral vazia",
+        "tema_origem": "NEG-B",
+        "bucket_origem": "negativas",
+        "tema_texto": "Crítica ao protagonista e sua redenção",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "se incomoda com vilões genéricos do Oriente Médio e estereótipos racistas",
+        "tema_origem": "NEG-C",
+        "bucket_origem": "negativas",
+        "tema_texto": "Racismo e estereótipos",
+        "rotulo_forca": "alguns"
+      },
+      {
+        "texto": "se incomoda com figuras femininas reduzidas a par romântico ou assistência do herói",
+        "tema_origem": "NEG-E",
+        "bucket_origem": "negativas",
+        "tema_texto": "Personagens femininas mal escritas",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 79,
+        "peso_texto": "~79% das notas",
+        "nota_de_amostra": "amostra pequena"
+      },
+      "talvez_evite": {
+        "peso_pct": 3,
+        "peso_texto": "~3% das notas",
+        "nota_de_amostra": "amostra pequena"
+      }
+    },
+    "peso_meio": null,
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C",
+        "NEG-E"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [],
+      "talvez_evite": []
+    },
+    "descartadas": [],
+    "sem_condicao_publicavel": [],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": {
+      "n_reprovadas": 3,
+      "n_aplicadas": 3,
+      "n_saltadas_pelo_modelo": 0,
+      "n_descartadas": 0,
+      "n_recusadas_pelo_modelo": 0
+    },
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 4,
+    "indice_escolhido": 1,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 7,
+        "n_flags": 5,
+        "flags": [
+          "cliche",
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 7,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 7
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 7,
+        "n_flags": 3,
+        "flags": [
+          "cliche",
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 7,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 7
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 7,
+        "n_flags": 3,
+        "flags": [
+          "cliche",
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 7,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 7
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 16790,
+      "completion_tokens": 1012,
+      "cache_hit_tokens": 15744,
+      "cache_miss_tokens": 1046
+    },
+    "latencia_s": 14.02,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

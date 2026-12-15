@@ -1,0 +1,1333 @@
+{
+  "slug": "about-time",
+  "data_coleta": "2026-12-13T20:10:44-03:00",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 1752608,
+  "reviews_url": "https://letterboxd.com/film/about-time/reviews/",
+  "ficha": {
+    "titulo": "Questão de Tempo",
+    "sinopse_oficial": "Ao completar 21 anos, Tim descobre que pode viajar no tempo e mudar o passado. Depois de usar o poder para conseguir uma namorada, ele precisa lidar com consequências inesperadas.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Drama",
+      "Romance",
+      "Fantasia"
+    ],
+    "duracao_min": 123,
+    "diretor": "Richard Curtis",
+    "diretor_transliterado": false,
+    "ano": 2013,
+    "data_estreia": "2013-06-27",
+    "fonte": "tmdb",
+    "tmdb_id": 122906,
+    "tmdb_fetched_at": "2026-12-15T03:13:39+00:00",
+    "poster_path": "/uqEzxvGDYNzoQE7rayv7gRXBomt.jpg",
+    "poster_largura": 1066,
+    "poster_altura": 1600,
+    "backdrop_paths": [
+      "/jLsRSNMoXc1IfFpwSPxwLFniMrt.jpg",
+      "/fUmbOLgASynNe4nSoLCciMyC17t.jpg",
+      "/einbto9qLXFx9QXxEHylaxDbKPx.jpg",
+      "/3azw5uVGlaQtELBKG6bcHJlxZOk.jpg",
+      "/e1ObK9DrpXxqlpTWGKhGdAUuljd.jpg",
+      "/fzZmcKQv7ZTGIiPvocPhNs3wUyK.jpg",
+      "/rc1IUET1dg6GUAwyhcjBIpZtzGW.jpg",
+      "/q5XSPlyWEd7k1JVcb6uij5e8f9G.jpg",
+      "/qo7QDVyJwwM9pMo7huxvV7oX84Y.jpg",
+      "/ppWSi3evUtz9YGNcmsnjmH3FARy.jpg"
+    ],
+    "backdrop_path": "/fUmbOLgASynNe4nSoLCciMyC17t.jpg",
+    "backdrop_largura": 1920,
+    "backdrop_altura": 1080,
+    "poster_sem_texto_path": "/y5wXoCJVmkW0iE8VDT9aIfkBue6.jpg",
+    "poster_sem_texto_largura": 2000,
+    "poster_sem_texto_altura": 3000,
+    "galeria_stills": [
+      {
+        "still_path": "/fUmbOLgASynNe4nSoLCciMyC17t.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/einbto9qLXFx9QXxEHylaxDbKPx.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/e1ObK9DrpXxqlpTWGKhGdAUuljd.jpg",
+        "still_largura": 1600,
+        "still_altura": 900
+      },
+      {
+        "still_path": "/rc1IUET1dg6GUAwyhcjBIpZtzGW.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/erXaqSKECENEr9yBYXEF4zJ43RU.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/gfwiI66pkNA6EGgKNZiAsDnnoYc.jpg",
+        "still_largura": 1400,
+        "still_altura": 788
+      },
+      {
+        "still_path": "/sjMZgKUHNlRtUrBLXd9K5KgsgxR.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/7HNenBQvqiy3u1zdSN8t5chxq6A.jpg",
+        "still_largura": 1500,
+        "still_altura": 844
+      },
+      {
+        "still_path": "/8iK4Ju9HB6BwRARY5B7bD4xHOau.jpg",
+        "still_largura": 1500,
+        "still_altura": 844
+      },
+      {
+        "still_path": "/fkJgVJXznOYp3bJHaU0YUpY1Gu6.jpg",
+        "still_largura": 3643,
+        "still_altura": 2048
+      },
+      {
+        "still_path": "/mU7NMz6gygY2TOPmpWwUMpzaZJY.jpg",
+        "still_largura": 1422,
+        "still_altura": 800
+      },
+      {
+        "still_path": "/tYwJTMKNCOs6FyxevT7EegdCJ3u.jpg",
+        "still_largura": 3200,
+        "still_altura": 1800
+      }
+    ],
+    "ano_fonte": null,
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "about-time",
+      "titulo_letterboxd": "About Time",
+      "ano_letterboxd": 2013,
+      "tmdb_id_letterboxd": 122906,
+      "tmdb_id_escolhido": 122906,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "original_title",
+      "titulo_tmdb_correspondente": "About Time",
+      "ano_tmdb": 2013,
+      "ano_divergente": false
+    },
+    "paises": [
+      "GB",
+      "US"
+    ],
+    "logo": null,
+    "titulo_difere_do_logo": false
+  },
+  "distribuicao": {
+    "n_notas_total": 1752608,
+    "por_nivel": {
+      "0.5": 3984,
+      "1.0": 9203,
+      "1.5": 7327,
+      "2.0": 33608,
+      "2.5": 39274,
+      "3.0": 168380,
+      "3.5": 208701,
+      "4.0": 482461,
+      "4.5": 231900,
+      "5.0": 567770
+    },
+    "por_bucket": {
+      "negativas": 3,
+      "medianas": 12,
+      "positivas": 85
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "about-time",
+    "coletado_em": "2026-12-13T20:10:44-03:00",
+    "versao_coletor": "importacao_manual",
+    "ordenacao_usada": "importacao_manual",
+    "histograma_bruto": {
+      "0.5": 3984,
+      "1.0": 9203,
+      "1.5": 7327,
+      "2.0": 33608,
+      "2.5": 39274,
+      "3.0": 168380,
+      "3.5": 208701,
+      "4.0": 482461,
+      "4.5": 231900,
+      "5.0": 567770
+    },
+    "total_notas": 1752608,
+    "contagem_bruta_por_nivel": {
+      "0.5": 36,
+      "1.0": 36,
+      "1.5": 36,
+      "2.0": 36,
+      "2.5": 108,
+      "3.0": 108,
+      "3.5": 36,
+      "4.0": 36,
+      "4.5": 36,
+      "5.0": 36
+    },
+    "ano_lancamento": 2013,
+    "ano_fonte": "importacao_manual",
+    "identidade_letterboxd": {
+      "slug": "about-time",
+      "titulo": "About Time",
+      "ano": 2013,
+      "tmdb_id_letterboxd": 122906,
+      "fonte": "importacao_manual"
+    },
+    "importacao_manual": {
+      "origem": "importacao_manual",
+      "importado_em": "2026-12-15T03:44:31+00:00",
+      "arquivos": {
+        "meta": {
+          "nome": "meta.json",
+          "sha256": "a9357ff09546958b6e40afb5675b73b8c64d8dd93553c66ccc0ded6d0d572fd8"
+        },
+        "reviews": {
+          "nome": "reviews.jsonl",
+          "sha256": "3151188901b7d9125570f2b150b07eda2f712ce09467489ac33dccce841ee858"
+        }
+      },
+      "n_linhas_arquivo": 504,
+      "n_linhas_descartadas": 0,
+      "linhas_descartadas": [],
+      "n_duplicadas_no_arquivo": 0,
+      "n_ja_existentes_por_id": 0,
+      "n_ja_existentes_por_url": 0,
+      "n_novas": 504,
+      "n_reviews_convertidas_de_html": 0,
+      "formato": "espectro-export-v1",
+      "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+      "reviews_sem_data": 7,
+      "janela_temporal": "nao_calculada (depende de data)",
+      "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+      "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+      "texto": "integral declarado pelo exportador (truncada=false)",
+      "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+      "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+    },
+    "paises_tmdb": [
+      "GB",
+      "US"
+    ]
+  },
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "0.5": 3,
+        "1.0": 7,
+        "1.5": 5,
+        "2.0": 25
+      },
+      "composicao_atingida": {
+        "0.5": 12,
+        "1.0": 7,
+        "1.5": 12,
+        "2.0": 9
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 16,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 39,
+        "min": "2026-08-18",
+        "max": "2026-12-13",
+        "p5": "2026-11-29",
+        "p50": "2026-12-08",
+        "p95": "2026-12-12"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 12,
+          "n_alvo": 3,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 14,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 14,
+            "excedente_cota": 8,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 7,
+          "n_alvo": 7,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 26,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 26,
+            "excedente_cota": 2,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 12,
+          "n_alvo": 5,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 14,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 14,
+            "excedente_cota": 8,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 9,
+          "n_alvo": 25,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 26,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 26,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "manipulação e falta de consentimento",
+          "mencoes_aproximadas": 18,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O protagonista usa o poder de voltar no tempo para fabricar encontros e atrair a moça, sem que ela saiba, o que soa como manipulação e não romance.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "misoginia e representação feminina",
+          "mencoes_aproximadas": 15,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As personagens femininas são tratadas como coadjuvantes sem profundidade, definidas por aparência e reações, enquanto os homens controlam a narrativa.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "roteiro raso e personagens sem carisma",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O enredo é previsível e os personagens, especialmente o protagonista, soam apáticos, tornando difícil se importar com a história.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "ritmo lento e longa duração",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O filme é arrastado e parece mais longo do que deveria, com repetições que cansam a atenção.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "final moralista e hipócrita",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A lição de viver o presente é vista como vazia, já que toda a felicidade do protagonista foi construída com idas e vindas no tempo, sem consequências reais.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "tom romântico forçado e sem química",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A relação central não convence, parece artificial e excessivamente açucarada, sem química genuína entre o casal.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews negativas apontam incômodo com a premissa de manipulação amorosa e com a representação feminina, além de considerarem o roteiro raso e o ritmo lento. Este grupo também critica a moral final como contraditória e o tom romântico como forçado.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 3
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "2.5": 8,
+        "3.0": 32
+      },
+      "composicao_atingida": {
+        "2.5": 8,
+        "3.0": 32
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 0,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2022-08-02",
+        "max": "2026-12-13",
+        "p5": "2026-03-30",
+        "p50": "2026-12-09",
+        "p95": "2026-12-13"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 8,
+          "n_alvo": 8,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 9,
+          "n_descartadas_curtas": 68,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 9,
+            "abaixo_min_chars": 68,
+            "excedente_cota": 23,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 32,
+          "n_alvo": 32,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 4,
+          "n_descartadas_curtas": 72,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 4,
+            "abaixo_min_chars": 72,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "química e verossimilhança do romance",
+          "mencoes_aproximadas": 15,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Este grupo critica a falta de química entre o casal e a sensação de que o relacionamento soa fabricado, com a personagem feminina pouco desenvolvida ou reduzida a um papel de apoio.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "viagem no tempo e furos de roteiro",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As reviews medianas apontam inconsistências na lógica da viagem no tempo, como idas ao futuro implícitas ou efeitos colaterais ignorados, e consideram que o roteiro exige muita boa vontade do espectador.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "mensagem sobre aproveitar a vida",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Este grupo reconhece valor na lição de viver cada dia como se fosse especial, mas espectadores acham a moral batida ou excessivamente açucarada.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Este grupo reconhece valor na lição de viver cada dia como se fosse especial, mas alguns acham a moral batida ou excessivamente açucarada."
+        },
+        {
+          "tema": "relação pai e filho",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As reviews medianas destacam o vínculo entre pai e filho como a parte mais tocante e convincente do filme, mais interessante que o romance central.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "As reviews medianas destacam o vínculo entre pai e filho como a parte mais tocante e convincente do filme, muitas vezes mais interessante que o romance central."
+        },
+        {
+          "tema": "tom agridoce e emoção contida",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Este grupo descreve a experiência como agridoce, com momentos que emocionam pela simplicidade e pela abordagem discreta, embora nem sempre o impacto seja imediato.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "desenvolvimento da personagem feminina",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "As reviews medianas consideram que a personagem de Rachel McAdams carece de profundidade e serve principalmente como interesse amoroso, sem arco próprio.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews medianas demonstram uma recepção morna: reconhecem a mensagem bonita e o vínculo familiar, mas criticam a falta de química do casal, os furos do roteiro e a pouca profundidade da personagem feminina. Este grupo parece dividido entre o encanto de momentos específicos e a dificuldade de engolir a premissa romântica.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 12
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 29,
+      "composicao_alvo": {
+        "3.5": 6,
+        "4.0": 13,
+        "4.5": 6,
+        "5.0": 15
+      },
+      "composicao_atingida": {
+        "3.5": 6,
+        "4.0": 4,
+        "4.5": 8,
+        "5.0": 11
+      },
+      "cascata_por_degrau": {
+        "150": 29
+      },
+      "deficit_redistribuido": 2,
+      "distribuicao_pagina_origem": {
+        "n": 29,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 29,
+        "min": "2026-11-09",
+        "max": "2026-12-14",
+        "p5": "2026-12-12",
+        "p50": "2026-12-13",
+        "p95": "2026-12-14"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 6,
+          "n_alvo": 6,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 3,
+          "n_descartadas_curtas": 27,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 3,
+            "abaixo_min_chars": 27,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 4,
+          "n_alvo": 13,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 31,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 31,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 8,
+          "n_alvo": 6,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 27,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 27,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 11,
+          "n_alvo": 15,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 25,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 25,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Reflexão sobre viver o presente e valorizar os pequenos momentos",
+          "mencoes_aproximadas": 18,
+          "n_reviews_analisadas": 29,
+          "exemplo_parafraseado": "As reviews positivas destacam que o filme provoca uma reflexão sobre aproveitar o agora, percebendo a beleza nas coisas simples e não desperdiçando a vida.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Tom emocional e reconfortante",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 29,
+          "exemplo_parafraseado": "Este grupo descreve a obra como aconchegante, capaz de deixar o coração leve e de emocionar profundamente, sendo comparada a um abraço quentinho.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Relação pai e filho",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 29,
+          "exemplo_parafraseado": "As reviews positivas apontam que o vínculo entre pai e filho é um dos pontos mais tocantes, sendo descrito como comovente e profundo.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Amadurecimento do protagonista",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 29,
+          "exemplo_parafraseado": "Este grupo observa que o personagem principal passa por um amadurecimento ao longo da história, aprendendo a usar seu dom de forma mais consciente.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Química entre o casal",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 29,
+          "exemplo_parafraseado": "As reviews positivas elogiam a química entre os atores, que torna os relacionamentos retratados mais reais e envolventes.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Ritmo e estrutura",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 29,
+          "exemplo_parafraseado": "Reviews deste grupo mencionam que a narrativa pode parecer repetitiva ou lenta em certos momentos, mas consideram o conjunto satisfatório.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews deste grupo mencionam que a narrativa pode parecer repetitiva ou lenta em certos momentos, mas consideram o conjunto satisfatório."
+        }
+      ],
+      "observacao_geral": "As reviews positivas apontam principalmente para uma experiência emocional e reflexiva, destacando a mensagem sobre viver o presente e valorizar os pequenos momentos. Este grupo também ressalta o tom reconfortante e a relação entre pai e filho como pontos altos do filme.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 85
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 29,
+      "limiar_pp": 26.81
+    },
+    "margem_lift_pp": 26.81,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 5,
+            "de_n": 40,
+            "freq_pct": 12.5,
+            "lift_pp": 5.6,
+            "acima_da_margem": false,
+            "tema": "ritmo lento e longa duração",
+            "exemplo_parafraseado": "O filme é arrastado e parece mais longo do que deveria, com repetições que cansam a atenção.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 2,
+            "de_n": 40,
+            "freq_pct": 5.0,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 2,
+            "de_n": 29,
+            "freq_pct": 6.9,
+            "lift_pp": -5.6,
+            "acima_da_margem": false,
+            "tema": "Ritmo e estrutura",
+            "exemplo_parafraseado": "Reviews deste grupo mencionam que a narrativa pode parecer repetitiva ou lenta em certos momentos, mas consideram o conjunto satisfatório.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 3,
+            "de_n": 40,
+            "freq_pct": 7.5,
+            "lift_pp": -20.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 11,
+            "de_n": 40,
+            "freq_pct": 27.5,
+            "lift_pp": 20.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 1,
+            "de_n": 29,
+            "freq_pct": 3.4,
+            "lift_pp": -24.1,
+            "acima_da_margem": false,
+            "tema": "Química entre o casal",
+            "exemplo_parafraseado": "As reviews positivas elogiam a química entre os atores, que torna os relacionamentos retratados mais reais e envolventes.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 3,
+            "de_n": 40,
+            "freq_pct": 7.5,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 5,
+            "de_n": 40,
+            "freq_pct": 12.5,
+            "lift_pp": 5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 1,
+            "de_n": 29,
+            "freq_pct": 3.4,
+            "lift_pp": -9.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 35,
+            "de_n": 40,
+            "freq_pct": 87.5,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": "roteiro raso e personagens sem carisma",
+            "exemplo_parafraseado": "O enredo é previsível e os personagens, especialmente o protagonista, soam apáticos, tornando difícil se importar com a história.",
+            "temas_no_mesmo_eixo": [
+              "final moralista e hipócrita"
+            ]
+          },
+          "medianas": {
+            "mencoes": 37,
+            "de_n": 40,
+            "freq_pct": 92.5,
+            "lift_pp": 5.0,
+            "acima_da_margem": false,
+            "tema": "química e verossimilhança do romance",
+            "exemplo_parafraseado": "Este grupo critica a falta de química entre o casal e a sensação de que o relacionamento soa fabricado, com a personagem feminina pouco desenvolvida ou reduzida a um papel de apoio.",
+            "temas_no_mesmo_eixo": [
+              "viagem no tempo e furos de roteiro",
+              "relação pai e filho",
+              "desenvolvimento da personagem feminina"
+            ]
+          },
+          "positivas": {
+            "mencoes": 20,
+            "de_n": 29,
+            "freq_pct": 69.0,
+            "lift_pp": -23.5,
+            "acima_da_margem": false,
+            "tema": "Reflexão sobre viver o presente e valorizar os pequenos momentos",
+            "exemplo_parafraseado": "As reviews positivas destacam que o filme provoca uma reflexão sobre aproveitar o agora, percebendo a beleza nas coisas simples e não desperdiçando a vida.",
+            "temas_no_mesmo_eixo": [
+              "Relação pai e filho",
+              "Amadurecimento do protagonista"
+            ]
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 2,
+            "de_n": 40,
+            "freq_pct": 5.0,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 5,
+            "de_n": 40,
+            "freq_pct": 12.5,
+            "lift_pp": 7.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 0,
+            "de_n": 29,
+            "freq_pct": 0.0,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 8,
+            "de_n": 40,
+            "freq_pct": 20.0,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": "tom romântico forçado e sem química",
+            "exemplo_parafraseado": "A relação central não convence, parece artificial e excessivamente açucarada, sem química genuína entre o casal.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 10,
+            "de_n": 40,
+            "freq_pct": 25.0,
+            "lift_pp": 5.0,
+            "acima_da_margem": false,
+            "tema": "tom agridoce e emoção contida",
+            "exemplo_parafraseado": "Este grupo descreve a experiência como agridoce, com momentos que emocionam pela simplicidade e pela abordagem discreta, embora nem sempre o impacto seja imediato.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 5,
+            "de_n": 29,
+            "freq_pct": 17.2,
+            "lift_pp": -7.8,
+            "acima_da_margem": false,
+            "tema": "Tom emocional e reconfortante",
+            "exemplo_parafraseado": "Este grupo descreve a obra como aconchegante, capaz de deixar o coração leve e de emocionar profundamente, sendo comparada a um abraço quentinho.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 16,
+            "de_n": 40,
+            "freq_pct": 40.0,
+            "lift_pp": -11.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 20,
+            "de_n": 40,
+            "freq_pct": 50.0,
+            "lift_pp": -1.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 15,
+            "de_n": 29,
+            "freq_pct": 51.7,
+            "lift_pp": 1.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 8,
+            "de_n": 40,
+            "freq_pct": 20.0,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 11,
+            "de_n": 40,
+            "freq_pct": 27.5,
+            "lift_pp": 7.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 5,
+            "de_n": 29,
+            "freq_pct": 17.2,
+            "lift_pp": -10.3,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 11,
+            "de_n": 40,
+            "freq_pct": 27.5,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 13,
+            "de_n": 40,
+            "freq_pct": 32.5,
+            "lift_pp": 5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 7,
+            "de_n": 29,
+            "freq_pct": 24.1,
+            "lift_pp": -8.4,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 14,
+            "de_n": 40,
+            "freq_pct": 35.0,
+            "lift_pp": 15.0,
+            "acima_da_margem": false,
+            "tema": "manipulação e falta de consentimento",
+            "exemplo_parafraseado": "O protagonista usa o poder de voltar no tempo para fabricar encontros e atrair a moça, sem que ela saiba, o que soa como manipulação e não romance.",
+            "temas_no_mesmo_eixo": [
+              "misoginia e representação feminina"
+            ]
+          },
+          "medianas": {
+            "mencoes": 8,
+            "de_n": 40,
+            "freq_pct": 20.0,
+            "lift_pp": -15.0,
+            "acima_da_margem": false,
+            "tema": "mensagem sobre aproveitar a vida",
+            "exemplo_parafraseado": "Este grupo reconhece valor na lição de viver cada dia como se fosse especial, mas espectadores acham a moral batida ou excessivamente açucarada.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 3,
+            "de_n": 29,
+            "freq_pct": 10.3,
+            "lift_pp": -24.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      }
+    ],
+    "contraste": "valorativo",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "execucoes/lotes/14-19-2026-12-15/about-time/classificacao/consenso_verificado.jsonl",
+      "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "busca uma história que convide a valorizar o presente e as pequenas belezas",
+        "tema_origem": "POS-A",
+        "bucket_origem": "positivas",
+        "tema_texto": "Reflexão sobre viver o presente e valorizar os pequenos momentos",
+        "rotulo_forca": "a maioria",
+        "par_recusado": "NEG-E"
+      },
+      {
+        "texto": "procura um tom aconchegante, capaz de emocionar e deixar o coração leve",
+        "tema_origem": "POS-B",
+        "bucket_origem": "positivas",
+        "tema_texto": "Tom emocional e reconfortante",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "se comove com um vínculo entre pai e filho profundo e tocante",
+        "tema_origem": "POS-C",
+        "bucket_origem": "positivas",
+        "tema_texto": "Relação pai e filho",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "aprecia o amadurecimento de um protagonista que aprende a usar seu dom com consciência",
+        "tema_origem": "POS-D",
+        "bucket_origem": "positivas",
+        "tema_texto": "Amadurecimento do protagonista",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "se incomoda com um protagonista que fabrica encontros às escondidas da moça",
+        "tema_origem": "NEG-A",
+        "bucket_origem": "negativas",
+        "tema_texto": "manipulação e falta de consentimento",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "rejeita obras em que personagens femininas são coadjuvantes rasas definidas pela aparência",
+        "tema_origem": "NEG-B",
+        "bucket_origem": "negativas",
+        "tema_texto": "misoginia e representação feminina",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "se entedia com enredos previsíveis e protagonistas apáticos",
+        "tema_origem": "NEG-C",
+        "bucket_origem": "negativas",
+        "tema_texto": "roteiro raso e personagens sem carisma",
+        "rotulo_forca": "muitos"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 85,
+        "peso_texto": "~85% das notas",
+        "nota_de_amostra": "amostra pequena"
+      },
+      "talvez_evite": {
+        "peso_pct": 3,
+        "peso_texto": "~3% das notas",
+        "nota_de_amostra": null
+      }
+    },
+    "peso_meio": null,
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C",
+        "POS-D"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C",
+        "NEG-E"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [],
+      "talvez_evite": []
+    },
+    "descartadas": [],
+    "sem_condicao_publicavel": [
+      {
+        "tema_origem": "NEG-E",
+        "lado": "talvez_evite",
+        "regra": "R6/R12",
+        "origem": "modelo"
+      }
+    ],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": null,
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 3,
+    "indice_escolhido": 0,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 7,
+        "n_flags": 0,
+        "flags": [],
+        "n_temas_cobertos": 7,
+        "n_temas_recusados": 1,
+        "n_temas_resolvidos": 8
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 7,
+        "n_flags": 1,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 7,
+        "n_temas_recusados": 1,
+        "n_temas_resolvidos": 8
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 7,
+        "n_flags": 0,
+        "flags": [],
+        "n_temas_cobertos": 7,
+        "n_temas_recusados": 1,
+        "n_temas_resolvidos": 8
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 12456,
+      "completion_tokens": 1022,
+      "cache_hit_tokens": 11648,
+      "cache_miss_tokens": 808
+    },
+    "latencia_s": 12.96,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

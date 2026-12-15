@@ -8,14 +8,12 @@
   "O elenco é criticado por atuações rígidas e pouco convincentes, com destaque negativo para a falta de carisma dos protagonistas.": "The cast is criticized for stiff, unconvincing performances, with the leads' lack of charisma standing out negatively.",
   "Efeitos datados": "Dated effects",
   "Os efeitos práticos e digitais são vistos como ultrapassados e risíveis, prejudicando a experiência para espectadores deste grupo.": "The practical and digital effects are seen as outdated and laughable, hurting the experience for viewers in this group.",
-  "Personagens sem profundidade": "Characters without depth",
   "As reviews apontam falta de desenvolvimento e carisma nos personagens, o que impede qualquer conexão emocional com a história.": "The reviews point to a lack of development and charisma in the characters, which prevents any emotional connection with the story.",
   "O argumento é descrito como cheio de conveniências e incoerências, com uma lógica temporal que não se sustenta.": "The premise is described as full of conveniences and inconsistencies, with a time logic that does not hold up.",
   "Falta de originalidade e envelhecimento mal": "Lack of originality and poor aging",
   "Este grupo considera o filme um produto datado, que só funciona por nostalgia e não se sustenta para espectadores atuais.": "This group considers the film a dated product that only works through nostalgia and does not hold up for today's viewers.",
   "Efeitos visuais e maquiagem datados": "Dated visual effects and makeup",
   "O CGI e os efeitos práticos são considerados ruins ou envelhecidos, com destaque para a animação do robô e a maquiagem artificial do rosto de Arnold.": "The CGI and practical effects are considered bad or aged, especially the robot's animation and the artificial makeup on Arnold's face.",
-  "Ritmo irregular e cenas de ação": "Uneven pacing and action scenes",
   "O filme alterna momentos empolgantes com outros entediantes, especialmente nas cenas de ação, e a história demora a engrenar.": "The film alternates exciting moments with boring ones, especially in the action scenes, and the story takes a while to get going.",
   "Atuação e presença de Arnold Schwarzenegger": "Arnold Schwarzenegger's performance and presence",
   "A atuação de Arnold é vista como limitada, mas eficaz para o papel de vilão inexpressivo e ameaçador.": "Arnold's performance is seen as limited, but effective for the role of an expressionless, menacing villain.",
@@ -43,5 +41,8 @@
   "não tolera atuações rígidas e protagonistas sem carisma": "cannot stand stiff performances and leads without charisma",
   "considera os efeitos ultrapassados e risíveis o bastante para prejudicar a sessão": "find the effects outdated and laughable enough to hurt the viewing"
  },
- "_orfaos": {}
+ "_orfaos": {
+  "Personagens sem profundidade": "Characters without depth",
+  "Ritmo irregular e cenas de ação": "Uneven pacing and action scenes"
+ }
 }

@@ -12,7 +12,6 @@
   "Trilha sonora irritante": "Irritating soundtrack",
   "A trilha sonora, incluindo a música tema, é considerada irritante e desagradável.": "The soundtrack, including the theme song, is considered irritating and unpleasant.",
   "O filme é entediante e difícil de assistir até o fim, exigindo esforço para não desistir.": "The film is boring and hard to sit through to the end, requiring effort not to give up.",
-  "Animação e estilo visual": "Animation and visual style",
   "A animação é elogiada como deslumbrante, criativa e visualmente inovadora, com destaque para o estilo de arte inspirado em quadrinhos e a originalidade da estética.": "The animation is praised as dazzling, creative and visually innovative, with the comic-book-inspired art style and the originality of the aesthetic standing out.",
   "O roteiro é visto como mediano ou genérico, com certos momentos arrastados e uma trama que segue uma fórmula previsível de origem do herói, carecendo de maior profundidade e originalidade.": "The script is seen as average or generic, with certain drawn-out moments and a plot that follows a predictable hero-origin formula, lacking greater depth and originality.",
   "O ritmo é criticado por alternar entre ação e drama de forma pouco fluida, com a primeira metade considerada entediante por espectadores, embora a segunda metade seja mais envolvente e divertida.": "The pacing is criticized for alternating between action and drama in a way that does not flow well, with the first half considered boring by viewers, although the second half is more engaging and fun.",
@@ -39,6 +38,7 @@
  },
  "_orfaos": {
   "Animação bonita, mas insuficiente": "Beautiful but insufficient animation",
-  "Tédio e dificuldade em assistir": "Boredom and difficulty watching"
+  "Tédio e dificuldade em assistir": "Boredom and difficulty watching",
+  "Animação e estilo visual": "Animation and visual style"
  }
 }

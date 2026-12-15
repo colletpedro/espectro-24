@@ -1,0 +1,1375 @@
+{
+  "slug": "the-hunger-games",
+  "data_coleta": "2026-12-08T08:27:38-03:00",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 4067689,
+  "reviews_url": "https://letterboxd.com/film/the-hunger-games/reviews/",
+  "ficha": {
+    "titulo": "Jogos Vorazes",
+    "sinopse_oficial": "Num futuro distante, boa parte da população é controlada por um regime totalitário, que relembra esse domínio realizando um evento anual – e mortal – entre os 12 distritos sob sua tutela. Para salvar sua irmã caçula, a jovem Katniss Everdeen se oferece como voluntária para representar seu distrito na competição e acaba contando com a companhia de Peeta Melark, desafiando não só o sistema dominante, mas também a força dos outros oponentes.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Ficção científica",
+      "Aventura",
+      "Ação",
+      "Thriller"
+    ],
+    "duracao_min": 142,
+    "diretor": "Gary Ross",
+    "diretor_transliterado": false,
+    "ano": 2012,
+    "data_estreia": "2012-03-12",
+    "fonte": "tmdb",
+    "tmdb_id": 70160,
+    "tmdb_fetched_at": "2026-12-15T03:26:13+00:00",
+    "poster_path": "/l6jn53LMu07uPt8A42JWIKi1Beb.jpg",
+    "poster_largura": 2000,
+    "poster_altura": 3000,
+    "backdrop_paths": [
+      "/eVYChqJavS1DCXFeJE2lzVUMLKp.jpg",
+      "/3sndNmvdF0R8AeyCmVoNv8LKtNy.jpg",
+      "/yVBQ65YBYZ9UhzJ4NGdRgeXtyTL.jpg",
+      "/u2IbvL15KogikqmMSLhEVGdExJC.jpg",
+      "/1pHQ841pjggy272IEG7rViNErP5.jpg",
+      "/3Fo43FYOxeazAVecZBQfzT31zAW.jpg",
+      "/aKum1lxNO6KJ11DIUbDHLs0J6u2.jpg",
+      "/4Rp8UpAeLppjJTZ4mJyL9Uo7oh.jpg",
+      "/rj3bp25cSbRL5EFvDMG5FcTo0B1.jpg",
+      "/zgzitgo21wAzZ7O0ZQnlJskPb1S.jpg"
+    ],
+    "backdrop_path": "/eVYChqJavS1DCXFeJE2lzVUMLKp.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160,
+    "poster_sem_texto_path": "/sfFRBRaoSyKgS6AB6LiBGa5ooOR.jpg",
+    "poster_sem_texto_largura": 2000,
+    "poster_sem_texto_altura": 3000,
+    "galeria_stills": [
+      {
+        "still_path": "/eVYChqJavS1DCXFeJE2lzVUMLKp.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/3sndNmvdF0R8AeyCmVoNv8LKtNy.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/4TnTvSvANCxkVRMJSYTC2Y0i4b1.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/dK1653nyZ32ojGqO59P6m6cwHEf.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/kISa8rR1DPaEH0y6kDCIU6L4WhA.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/oMTICKEez4ujaOrUMSa3ttQIUl4.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/8RYdQBLUqYC8WMoqxYlCTsjQmk6.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/2uutVGIeaWVrT2xRFDX5rbwonqm.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/9xIyyLMRbASStC0fxDacwD8iPQV.jpg",
+        "still_largura": 1422,
+        "still_altura": 800
+      },
+      {
+        "still_path": "/fP4GZ3duLkWnB9egL8g6ijczORU.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/lvMpUdm8E27txj1pc8eJwHerJd2.jpg",
+        "still_largura": 1422,
+        "still_altura": 800
+      },
+      {
+        "still_path": "/uThcoXnqzbZd3YIpJZrrj6kEBAc.jpg",
+        "still_largura": 1422,
+        "still_altura": 800
+      }
+    ],
+    "ano_fonte": null,
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "the-hunger-games",
+      "titulo_letterboxd": "The Hunger Games",
+      "ano_letterboxd": 2012,
+      "tmdb_id_letterboxd": 70160,
+      "tmdb_id_escolhido": 70160,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "original_title",
+      "titulo_tmdb_correspondente": "The Hunger Games",
+      "ano_tmdb": 2012,
+      "ano_divergente": false
+    },
+    "paises": [
+      "US"
+    ],
+    "logo": null,
+    "titulo_difere_do_logo": false
+  },
+  "distribuicao": {
+    "n_notas_total": 4067689,
+    "por_nivel": {
+      "0.5": 5900,
+      "1.0": 20021,
+      "1.5": 16155,
+      "2.0": 97061,
+      "2.5": 119164,
+      "3.0": 585793,
+      "3.5": 643835,
+      "4.0": 1251206,
+      "4.5": 365088,
+      "5.0": 963466
+    },
+    "por_bucket": {
+      "negativas": 3,
+      "medianas": 17,
+      "positivas": 79
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "the-hunger-games",
+    "coletado_em": "2026-12-08T08:27:38-03:00",
+    "versao_coletor": "importacao_manual",
+    "ordenacao_usada": "importacao_manual",
+    "histograma_bruto": {
+      "0.5": 5900,
+      "1.0": 20021,
+      "1.5": 16155,
+      "2.0": 97061,
+      "2.5": 119164,
+      "3.0": 585793,
+      "3.5": 643835,
+      "4.0": 1251206,
+      "4.5": 365088,
+      "5.0": 963466
+    },
+    "total_notas": 4067689,
+    "contagem_bruta_por_nivel": {
+      "0.5": 36,
+      "1.0": 36,
+      "1.5": 36,
+      "2.0": 36,
+      "2.5": 107,
+      "3.0": 108,
+      "3.5": 36,
+      "4.0": 32,
+      "4.5": 36,
+      "5.0": 36
+    },
+    "ano_lancamento": 2012,
+    "ano_fonte": "importacao_manual",
+    "identidade_letterboxd": {
+      "slug": "the-hunger-games",
+      "titulo": "The Hunger Games",
+      "ano": 2012,
+      "tmdb_id_letterboxd": 70160,
+      "fonte": "importacao_manual"
+    },
+    "importacao_manual": {
+      "origem": "importacao_manual",
+      "importado_em": "2026-12-15T03:44:30+00:00",
+      "arquivos": {
+        "meta": {
+          "nome": "meta.json",
+          "sha256": "4ff9fad01ddd1409b0ae17000285c721addfe6781942b92f6e14211d23d355b7"
+        },
+        "reviews": {
+          "nome": "reviews.jsonl",
+          "sha256": "981ed163932377d070ce743d96578e841020028391336685c39ec826c566dcaf"
+        }
+      },
+      "n_linhas_arquivo": 499,
+      "n_linhas_descartadas": 0,
+      "linhas_descartadas": [],
+      "n_duplicadas_no_arquivo": 0,
+      "n_ja_existentes_por_id": 0,
+      "n_ja_existentes_por_url": 0,
+      "n_novas": 499,
+      "n_reviews_convertidas_de_html": 0,
+      "formato": "espectro-export-v1",
+      "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+      "reviews_sem_data": 3,
+      "janela_temporal": "nao_calculada (depende de data)",
+      "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+      "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+      "texto": "integral declarado pelo exportador (truncada=false)",
+      "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+      "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+    },
+    "paises_tmdb": [
+      "US"
+    ]
+  },
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "0.5": 2,
+        "1.0": 6,
+        "1.5": 4,
+        "2.0": 28
+      },
+      "composicao_atingida": {
+        "0.5": 9,
+        "1.0": 10,
+        "1.5": 9,
+        "2.0": 12
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 16,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2026-11-23",
+        "max": "2026-12-08",
+        "p5": "2026-11-25",
+        "p50": "2026-12-06",
+        "p95": "2026-12-07"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 9,
+          "n_alvo": 2,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 25,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 25,
+            "excedente_cota": 2,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 10,
+          "n_alvo": 6,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 24,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 24,
+            "excedente_cota": 1,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 9,
+          "n_alvo": 4,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 26,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 26,
+            "excedente_cota": 1,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 12,
+          "n_alvo": 28,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 23,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 23,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "câmera tremida e edição caótica",
+          "mencoes_aproximadas": 18,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews reclamam que a câmera treme demais e os cortes são rápidos demais, tornando as cenas de ação confusas e difíceis de acompanhar, a ponto de causar desconforto físico em espectadores.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitas reviews reclamam que a câmera treme demais e os cortes são rápidos demais, tornando as cenas de ação confusas e difíceis de acompanhar, a ponto de causar desconforto físico em alguns espectadores."
+        },
+        {
+          "tema": "ritmo lento e falta de tensão",
+          "mencoes_aproximadas": 15,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O grupo critica a narrativa arrastada, especialmente na primeira parte, e a ausência de tensão ou suspense, mesmo nas cenas que deveriam ser mais intensas, resultando em uma experiência entediante para espectadores.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "O grupo critica a narrativa arrastada, especialmente na primeira parte, e a ausência de tensão ou suspense, mesmo nas cenas que deveriam ser mais intensas, resultando em uma experiência entediante para muitos."
+        },
+        {
+          "tema": "roteiro previsível e superficial",
+          "mencoes_aproximadas": 14,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews apontam que a história é previsível desde o início, sem surpresas ou riscos, e que o desenvolvimento dos personagens e do universo é raso, deixando a trama sem impacto emocional.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Diversas reviews apontam que a história é previsível desde o início, sem surpresas ou riscos, e que o desenvolvimento dos personagens e do universo é raso, deixando a trama sem impacto emocional."
+        },
+        {
+          "tema": "química romântica pouco convincente",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O romance entre os protagonistas é descrito como forçado e sem química, com pessoas achando difícil acreditar no relacionamento e considerando as cenas românticas desnecessárias ou mal construídas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "O romance entre os protagonistas é frequentemente descrito como forçado e sem química, com muitas pessoas achando difícil acreditar no relacionamento e considerando as cenas românticas desnecessárias ou mal construídas."
+        },
+        {
+          "tema": "atuações fracas ou desapontadoras",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews criticam as atuações, especialmente as dos protagonistas, como medianas ou pouco expressivas, enquanto outros personagens também são vistos como caricatos ou sem graça.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews criticam as atuações, especialmente as dos protagonistas, como medianas ou pouco expressivas, enquanto outros personagens também são vistos como caricatos ou sem graça."
+        },
+        {
+          "tema": "comparações desfavoráveis com o livro",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Leitores da obra original apontam que o filme omite detalhes importantes, muda características dos personagens e não captura a essência do livro, tornando a adaptação decepcionante para quem esperava fidelidade.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews negativas analisadas destacam principalmente problemas técnicos, como a câmera tremida e a edição acelerada, além de um ritmo lento e falta de tensão. Este grupo também aponta roteiro previsível, romance pouco convincente e atuações fracas, resultando em uma experiência decepcionante para muitos.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 3
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "2.5": 7,
+        "3.0": 33
+      },
+      "composicao_atingida": {
+        "2.5": 21,
+        "3.0": 19
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 14,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2026-11-07",
+        "max": "2026-12-08",
+        "p5": "2026-11-20",
+        "p50": "2026-12-07",
+        "p95": "2026-12-08"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 21,
+          "n_alvo": 7,
+          "n_brutas": 107,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 79,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 79,
+            "excedente_cota": 5,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 19,
+          "n_alvo": 33,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 4,
+          "n_descartadas_curtas": 85,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 4,
+            "abaixo_min_chars": 85,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Montagem e câmera",
+          "mencoes_aproximadas": 15,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews criticam a câmera trêmula e a montagem acelerada, que tornam as cenas de ação confusas e a experiência claustrofóbica.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitas reviews criticam a câmera trêmula e a montagem acelerada, que tornam as cenas de ação confusas e a experiência claustrofóbica."
+        },
+        {
+          "tema": "Ritmo e desenvolvimento da história",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Pessoas acham que o filme corre demais e deixa pontas soltas, com relações entre personagens superficiais e uma sensação de que tudo acontece rápido demais.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias pessoas acham que o filme corre demais e deixa pontas soltas, com relações entre personagens superficiais e uma sensação de que tudo acontece rápido demais."
+        },
+        {
+          "tema": "Comparação com o livro e adaptação",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews sentem que a adaptação deixa de fora informações importantes do livro, o que prejudica o entendimento do mundo e das motivações dos personagens.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews sentem que a adaptação deixa de fora informações importantes do livro, o que prejudica o entendimento do mundo e das motivações dos personagens."
+        },
+        {
+          "tema": "Atuações e elenco",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O elenco é elogiado por sua competência, especialmente a protagonista, mas certos coadjuvantes e antagonistas são vistos como caricatos ou pouco convincentes.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "O elenco é elogiado por sua competência, especialmente a protagonista, mas alguns coadjuvantes e antagonistas são vistos como caricatos ou pouco convincentes."
+        },
+        {
+          "tema": "Tom young adult e romance",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Este grupo considera o romance forçado e os clichês young adult datados, com uma dinâmica entre o casal principal que soa artificial ou desconfortável.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Efeitos visuais e estética",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews apontam que os efeitos especiais e a fotografia envelheceram mal, com CGI duvidoso e uma estética que não se sustenta hoje.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews apontam que os efeitos especiais e a fotografia envelheceram mal, com CGI duvidoso e uma estética que não se sustenta hoje."
+        }
+      ],
+      "observacao_geral": "As reviews medianas destacam problemas técnicos como a câmera trêmula e a montagem, além de um ritmo apressado que prejudica o desenvolvimento dos personagens. Apesar de elogios pontuais ao elenco e à premissa, este grupo considera a adaptação inferior ao livro e com elementos young adult datados.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 17
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 25,
+      "composicao_alvo": {
+        "3.5": 8,
+        "4.0": 15,
+        "4.5": 5,
+        "5.0": 12
+      },
+      "composicao_atingida": {
+        "3.5": 10,
+        "4.0": 5,
+        "4.5": 5,
+        "5.0": 5
+      },
+      "cascata_por_degrau": {
+        "150": 25
+      },
+      "deficit_redistribuido": 2,
+      "distribuicao_pagina_origem": {
+        "n": 25,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 24,
+        "min": "2021-06-17",
+        "max": "2026-12-08",
+        "p5": "2026-11-07",
+        "p50": "2026-12-08",
+        "p95": "2026-12-08"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 10,
+          "n_alvo": 8,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 24,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 24,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 5,
+          "n_alvo": 15,
+          "n_brutas": 32,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 27,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 27,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 5,
+          "n_alvo": 5,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 30,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 30,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 5,
+          "n_alvo": 12,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 30,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 30,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Adaptação fiel ao livro e worldbuilding",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 25,
+          "exemplo_parafraseado": "Reviews elogiam a adaptação por capturar bem o espírito do livro, destacando a construção do mundo e os detalhes dos distritos e da capital.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias reviews elogiam a adaptação por capturar bem o espírito do livro, destacando a construção do mundo e os detalhes dos distritos e da capital."
+        },
+        {
+          "tema": "Atuação de Jennifer Lawrence e elenco",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 25,
+          "exemplo_parafraseado": "A atuação de Jennifer Lawrence é bastante elogiada, assim como a química e o desempenho do restante do elenco, que torna os personagens críveis.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Temas sociais e críticos",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 25,
+          "exemplo_parafraseado": "Este grupo destaca a forma como o filme aborda desigualdade, poder e questões sociais, fazendo o expectador refletir sobre a sociedade atual.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Nostalgia e infância",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 25,
+          "exemplo_parafraseado": "Reviews mencionam a nostalgia de ter assistido ao filme na infância ou adolescência, e como a experiência permanece marcante.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitas reviews mencionam a nostalgia de ter assistido ao filme na infância ou adolescência, e como a experiência permanece marcante."
+        },
+        {
+          "tema": "Fotografia e direção",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 25,
+          "exemplo_parafraseado": "A fotografia com câmera na mão e a direção são elogiadas por criar uma atmosfera realista e imersiva, apesar de críticas ao estilo.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A fotografia com câmera na mão e a direção são elogiadas por criar uma atmosfera realista e imersiva, apesar de algumas críticas ao estilo."
+        },
+        {
+          "tema": "Ritmo e desenvolvimento do terceiro ato",
+          "mencoes_aproximadas": 3,
+          "n_reviews_analisadas": 25,
+          "exemplo_parafraseado": "Reviews apontam que o terceiro ato é apressado e poderia ter mais desenvolvimento emocional, mas ainda assim consideram o filme sólido.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews apontam que o terceiro ato é apressado e poderia ter mais desenvolvimento emocional, mas ainda assim consideram o filme sólido."
+        }
+      ],
+      "observacao_geral": "As reviews positivas destacam a adaptação fiel, as atuações e os temas sociais, além de ressaltarem a nostalgia e a fotografia imersiva. Este grupo reconhece algumas falhas no ritmo, mas enaltece a força geral do filme.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 79
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 25,
+      "limiar_pp": 28.88
+    },
+    "margem_lift_pp": 28.88,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 10,
+            "de_n": 40,
+            "freq_pct": 25.0,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": "ritmo lento e falta de tensão",
+            "exemplo_parafraseado": "O grupo critica a narrativa arrastada, especialmente na primeira parte, e a ausência de tensão ou suspense, mesmo nas cenas que deveriam ser mais intensas, resultando em uma experiência entediante para espectadores.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 13,
+            "de_n": 40,
+            "freq_pct": 32.5,
+            "lift_pp": 7.5,
+            "acima_da_margem": false,
+            "tema": "Ritmo e desenvolvimento da história",
+            "exemplo_parafraseado": "Pessoas acham que o filme corre demais e deixa pontas soltas, com relações entre personagens superficiais e uma sensação de que tudo acontece rápido demais.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 1,
+            "de_n": 25,
+            "freq_pct": 4.0,
+            "lift_pp": -28.5,
+            "acima_da_margem": false,
+            "tema": "Ritmo e desenvolvimento do terceiro ato",
+            "exemplo_parafraseado": "Reviews apontam que o terceiro ato é apressado e poderia ter mais desenvolvimento emocional, mas ainda assim consideram o filme sólido.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 8,
+            "de_n": 40,
+            "freq_pct": 20.0,
+            "lift_pp": -20.0,
+            "acima_da_margem": false,
+            "tema": "química romântica pouco convincente",
+            "exemplo_parafraseado": "O romance entre os protagonistas é descrito como forçado e sem química, com pessoas achando difícil acreditar no relacionamento e considerando as cenas românticas desnecessárias ou mal construídas.",
+            "temas_no_mesmo_eixo": [
+              "atuações fracas ou desapontadoras"
+            ]
+          },
+          "medianas": {
+            "mencoes": 14,
+            "de_n": 40,
+            "freq_pct": 35.0,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": "Atuações e elenco",
+            "exemplo_parafraseado": "O elenco é elogiado por sua competência, especialmente a protagonista, mas certos coadjuvantes e antagonistas são vistos como caricatos ou pouco convincentes.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 10,
+            "de_n": 25,
+            "freq_pct": 40.0,
+            "lift_pp": 5.0,
+            "acima_da_margem": false,
+            "tema": "Atuação de Jennifer Lawrence e elenco",
+            "exemplo_parafraseado": "A atuação de Jennifer Lawrence é bastante elogiada, assim como a química e o desempenho do restante do elenco, que torna os personagens críveis.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 15,
+            "de_n": 40,
+            "freq_pct": 37.5,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": "câmera tremida e edição caótica",
+            "exemplo_parafraseado": "Reviews reclamam que a câmera treme demais e os cortes são rápidos demais, tornando as cenas de ação confusas e difíceis de acompanhar, a ponto de causar desconforto físico em espectadores.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 16,
+            "de_n": 40,
+            "freq_pct": 40.0,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": "Montagem e câmera",
+            "exemplo_parafraseado": "Reviews criticam a câmera trêmula e a montagem acelerada, que tornam as cenas de ação confusas e a experiência claustrofóbica.",
+            "temas_no_mesmo_eixo": [
+              "Efeitos visuais e estética"
+            ]
+          },
+          "positivas": {
+            "mencoes": 7,
+            "de_n": 25,
+            "freq_pct": 28.0,
+            "lift_pp": -12.0,
+            "acima_da_margem": false,
+            "tema": "Fotografia e direção",
+            "exemplo_parafraseado": "A fotografia com câmera na mão e a direção são elogiadas por criar uma atmosfera realista e imersiva, apesar de críticas ao estilo.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 34,
+            "de_n": 40,
+            "freq_pct": 85.0,
+            "lift_pp": 5.0,
+            "acima_da_margem": false,
+            "tema": "roteiro previsível e superficial",
+            "exemplo_parafraseado": "Reviews apontam que a história é previsível desde o início, sem surpresas ou riscos, e que o desenvolvimento dos personagens e do universo é raso, deixando a trama sem impacto emocional.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 32,
+            "de_n": 40,
+            "freq_pct": 80.0,
+            "lift_pp": -5.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 15,
+            "de_n": 25,
+            "freq_pct": 60.0,
+            "lift_pp": -25.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 2,
+            "de_n": 40,
+            "freq_pct": 5.0,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 2,
+            "de_n": 40,
+            "freq_pct": 5.0,
+            "lift_pp": 0.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 1,
+            "de_n": 25,
+            "freq_pct": 4.0,
+            "lift_pp": -1.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 3,
+            "de_n": 40,
+            "freq_pct": 7.5,
+            "lift_pp": -8.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 5,
+            "de_n": 40,
+            "freq_pct": 12.5,
+            "lift_pp": -3.5,
+            "acima_da_margem": false,
+            "tema": "Tom young adult e romance",
+            "exemplo_parafraseado": "Este grupo considera o romance forçado e os clichês young adult datados, com uma dinâmica entre o casal principal que soa artificial ou desconfortável.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 4,
+            "de_n": 25,
+            "freq_pct": 16.0,
+            "lift_pp": 3.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 11,
+            "de_n": 40,
+            "freq_pct": 27.5,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 10,
+            "de_n": 40,
+            "freq_pct": 25.0,
+            "lift_pp": -15.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 10,
+            "de_n": 25,
+            "freq_pct": 40.0,
+            "lift_pp": 12.5,
+            "acima_da_margem": false,
+            "tema": "Nostalgia e infância",
+            "exemplo_parafraseado": "Reviews mencionam a nostalgia de ter assistido ao filme na infância ou adolescência, e como a experiência permanece marcante.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 19,
+            "de_n": 40,
+            "freq_pct": 47.5,
+            "lift_pp": -16.5,
+            "acima_da_margem": false,
+            "tema": "comparações desfavoráveis com o livro",
+            "exemplo_parafraseado": "Leitores da obra original apontam que o filme omite detalhes importantes, muda características dos personagens e não captura a essência do livro, tornando a adaptação decepcionante para quem esperava fidelidade.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 22,
+            "de_n": 40,
+            "freq_pct": 55.0,
+            "lift_pp": -9.0,
+            "acima_da_margem": false,
+            "tema": "Comparação com o livro e adaptação",
+            "exemplo_parafraseado": "Reviews sentem que a adaptação deixa de fora informações importantes do livro, o que prejudica o entendimento do mundo e das motivações dos personagens.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 16,
+            "de_n": 25,
+            "freq_pct": 64.0,
+            "lift_pp": 9.0,
+            "acima_da_margem": false,
+            "tema": "Adaptação fiel ao livro e worldbuilding",
+            "exemplo_parafraseado": "Reviews elogiam a adaptação por capturar bem o espírito do livro, destacando a construção do mundo e os detalhes dos distritos e da capital.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 20,
+            "de_n": 40,
+            "freq_pct": 50.0,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 21,
+            "de_n": 40,
+            "freq_pct": 52.5,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 11,
+            "de_n": 25,
+            "freq_pct": 44.0,
+            "lift_pp": -8.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 7,
+            "de_n": 40,
+            "freq_pct": 17.5,
+            "lift_pp": -14.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 6,
+            "de_n": 40,
+            "freq_pct": 15.0,
+            "lift_pp": -17.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 8,
+            "de_n": 25,
+            "freq_pct": 32.0,
+            "lift_pp": 14.5,
+            "acima_da_margem": false,
+            "tema": "Temas sociais e críticos",
+            "exemplo_parafraseado": "Este grupo destaca a forma como o filme aborda desigualdade, poder e questões sociais, fazendo o expectador refletir sobre a sociedade atual.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      }
+    ],
+    "contraste": "valorativo",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "execucoes/lotes/14-19-2026-12-15/the-hunger-games/classificacao/consenso_verificado.jsonl",
+      "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "busca uma adaptação que preserve o espírito do livro e os detalhes do mundo",
+        "tema_origem": "POS-A",
+        "bucket_origem": "positivas",
+        "tema_texto": "Adaptação fiel ao livro e worldbuilding",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "procura uma história que reflita sobre assimetrias de poder e desigualdade na sociedade",
+        "tema_origem": "POS-C",
+        "bucket_origem": "positivas",
+        "tema_texto": "Temas sociais e críticos",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "evite se você se entedia com narrativa arrastada e cenas sem tensão ou suspense",
+        "tema_origem": "NEG-B",
+        "bucket_origem": "negativas",
+        "tema_texto": "ritmo lento e falta de tensão",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "dispensa tramas previsíveis, com personagens e universo de desenvolvimento raso",
+        "tema_origem": "NEG-C",
+        "bucket_origem": "negativas",
+        "tema_texto": "roteiro previsível e superficial",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "se incomoda com atuações medianas, pouco expressivas ou personagens caricatos",
+        "tema_origem": "NEG-E",
+        "bucket_origem": "negativas",
+        "tema_texto": "atuações fracas ou desapontadoras",
+        "rotulo_forca": "alguns"
+      },
+      {
+        "texto": "espera fidelidade ao livro e se decepciona com omissões e mudanças nos personagens",
+        "tema_origem": "NEG-F",
+        "bucket_origem": "negativas",
+        "tema_texto": "comparações desfavoráveis com o livro",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 79,
+        "peso_texto": "~79% das notas",
+        "nota_de_amostra": "amostra pequena"
+      },
+      "talvez_evite": {
+        "peso_pct": 3,
+        "peso_texto": "~3% das notas",
+        "nota_de_amostra": null
+      }
+    },
+    "peso_meio": null,
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C",
+        "POS-F"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C",
+        "NEG-E",
+        "NEG-F"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [
+        "POS-B",
+        "POS-F"
+      ],
+      "talvez_evite": [
+        "NEG-A"
+      ]
+    },
+    "descartadas": [
+      {
+        "texto": "aprecia uma protagonista carismática e um elenco que torna os personagens críveis",
+        "tema_origem": "POS-B",
+        "lado": "vale_a_pena",
+        "flags": [
+          "exemplo_verbatim"
+        ]
+      },
+      {
+        "texto": "tolera um terceiro ato apressado e pouco desenvolvido emocionalmente, desde que o conjunto seja sólido",
+        "tema_origem": "POS-F",
+        "lado": "vale_a_pena",
+        "flags": [
+          "comprimento"
+        ]
+      },
+      {
+        "texto": "se incomoda com câmera tremida e cortes rápidos que tornam a ação confusa e desconfortável",
+        "tema_origem": "NEG-A",
+        "lado": "talvez_evite",
+        "flags": [
+          "comprimento"
+        ]
+      }
+    ],
+    "sem_condicao_publicavel": [],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": {
+      "n_reprovadas": 4,
+      "n_aplicadas": 1,
+      "n_saltadas_pelo_modelo": 0,
+      "n_descartadas": 3,
+      "n_recusadas_pelo_modelo": 0
+    },
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 4,
+    "indice_escolhido": 0,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 9,
+        "n_flags": 4,
+        "flags": [
+          "comprimento",
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 9,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 9
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 9,
+        "n_flags": 5,
+        "flags": [
+          "comprimento",
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 9,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 9
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 9,
+        "n_flags": 4,
+        "flags": [
+          "comprimento"
+        ],
+        "n_temas_cobertos": 9,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 9
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 17481,
+      "completion_tokens": 1347,
+      "cache_hit_tokens": 16128,
+      "cache_miss_tokens": 1353
+    },
+    "latencia_s": 16.03,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

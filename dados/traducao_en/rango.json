@@ -6,7 +6,6 @@
  "textos": {
   "Design de personagens e animação feios": "Ugly character design and animation",
   "Reviews descrevem os personagens como visualmente repulsivos, com formas exageradas e detalhes que causam desconforto ou até náusea.": "Reviews describe the characters as visually repulsive, with exaggerated shapes and details that cause discomfort or even nausea.",
-  "Roteiro genérico e previsível": "Generic, predictable script",
   "O texto é criticado por seguir uma fórmula batida de faroeste, sem surpresas, com uma trama que parece copiada de outros filmes e personagens sem profundidade.": "The writing is criticized for following a worn-out western formula, without surprises, with a plot that seems copied from other films and characters without depth.",
   "Humor fraco e forçado": "Weak, forced humor",
   "O humor é apontado como sem graça, excessivo e às vezes constrangedor, com piadas que não funcionam ou soam inadequadas para o tom do filme.": "The humor is described as unfunny, excessive and at times embarrassing, with jokes that do not work or feel out of place for the film's tone.",
@@ -41,5 +40,7 @@
   "se incomoda com personagens de formas exageradas e detalhes visuais que causam desconforto": "are bothered by characters with exaggerated shapes and visual details that cause discomfort",
   "dispensa trama de faroeste sem surpresas, copiada de outros filmes e com personagens rasos": "pass on a western plot without surprises, copied from other films and with shallow characters"
  },
- "_orfaos": {}
+ "_orfaos": {
+  "Roteiro genérico e previsível": "Generic, predictable script"
+ }
 }

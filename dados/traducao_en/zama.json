@@ -7,7 +7,6 @@
   "Muitas reviews descrevem o filme como arrastado e entediante, com cenas que se prolongam excessivamente e uma narrativa que não prende a atenção.": "Many reviews describe the film as drawn out and boring, with scenes that go on excessively and a narrative that does not hold the attention.",
   "Confusão e falta de compreensão": "Confusion and lack of understanding",
   "Diversos espectadores relatam dificuldade em acompanhar a história, sentindo-se perdidos ou sem entender o que está acontecendo na tela.": "Several viewers report difficulty following the story, feeling lost or not understanding what is happening on screen.",
-  "Roteiro e narrativa fracos": "Weak script and narrative",
   "O roteiro é criticado por parecer sem direção, mal adaptado ou por não desenvolver uma trama envolvente, deixando a sensação de que nada acontece.": "The script is criticized for seeming directionless, poorly adapted or for not developing an engaging plot, leaving the sense that nothing happens.",
   "Personagens desinteressantes": "Uninteresting characters",
   "O protagonista e os demais personagens são vistos como apáticos, sem carisma ou insuportáveis, dificultando qualquer conexão emocional.": "The protagonist and the other characters are seen as apathetic, charmless or unbearable, making any emotional connection difficult.",
@@ -52,5 +51,7 @@
   "Nessa perspectiva, presente numa parcela das notas (~25%), a maior parte relata que o andamento arrastado provoca uma sensação de duração excessiva. Ao mesmo tempo, boa parte reconhece o valor técnico da fotografia, da arte e do som, e uma fatia menor sublinha a atuação de Daniel Giménez Cacho no papel principal.": "From this perspective, found in a share of the ratings (~25%), most report that the drawn-out pace causes a sense of excessive length. At the same time, a good portion acknowledge the technical value of the cinematography, art direction and sound, and a smaller slice underline Daniel Giménez Cacho's performance in the lead role.",
   "Para a visão expressa numa fração mínima das notas (~9%), grande parte aponta o ritmo lento e o tédio como pontos centrais do descontentamento. Ademais, um número considerável menciona confusão e falta de compreensão dos acontecimentos, e uma parcela expressiva critica o roteiro e o desenvolvimento da narrativa por considerá-los fracos.": "For the view expressed in a minimal fraction of the ratings (~9%), a large portion point to the slow pace and boredom as central points of discontent. In addition, a considerable number mention confusion and lack of understanding of the events, and a significant share criticize the script and the development of the narrative as weak."
  },
- "_orfaos": {}
+ "_orfaos": {
+  "Roteiro e narrativa fracos": "Weak script and narrative"
+ }
 }

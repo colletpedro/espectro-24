@@ -483,12 +483,15 @@ def test_o_primeiro_quadro_da_faixa_e_o_backdrop_publicado_ou_gemeo_dele():
     # harry-potter-and-the-deathly-hallows-part-1 abre no próprio backdrop. Só a lista nomeada cresceu.
     # [2026-12-13, lotes 10-13, aval do dono] coco-2017 e inside-out-2015 são o 37º e o 38º caso, do mesmo padrão
     # (pHash backdrop x primeiro quadro: 4 e 0, <= LIMIAR_PHASH; entre os dois filmes, 30: imagens distintas).
+    # [2026-12-15, lotes 14-19, aval do dono] john-wick e spider-man-2 são o 39º e o 40º caso, do mesmo padrão
+    # (pHash backdrop x primeiro quadro: 4 e 0, <= LIMIAR_PHASH). home-alone (14, no limiar) foi o 41º candidato e
+    # o dono o segurou: fica fora do catálogo. Só a lista nomeada cresceu.
     assert divergentes == [
         "12-angry-men", "2001-a-space-odyssey", "a-fistful-of-dollars", "aladdin-2019", "alien", "anatomy-of-a-fall",
         "cats-2019", "chinatown", "cinema-paradiso", "coco-2017", "django-unchained", "dune-2021",
         "dune-part-two", "everything-everywhere-all-at-once", "for-a-few-dollars-more",
         "friday-the-13th-2009", "goodfellas", "green-book", "guillermo-del-toros-pinocchio", "inside-out-2015",
-        "life-is-beautiful", "men-in-black", "modern-times", "project-x-2012", "punch-drunk-love", "rango",
-        "seven-samurai", "snatch", "spirited-away", "the-dark-knight", "the-godfather-part-ii", "the-lord-of-the-rings-the-fellowship-of-the-ring", "the-prestige",
+        "john-wick", "life-is-beautiful", "men-in-black", "modern-times", "project-x-2012", "punch-drunk-love", "rango",
+        "seven-samurai", "snatch", "spider-man-2", "spirited-away", "the-dark-knight", "the-godfather-part-ii", "the-lord-of-the-rings-the-fellowship-of-the-ring", "the-prestige",
         "the-seventh-seal", "the-shining", "the-substance", "titanic-1997", "wall-e",
     ], f"mudou o conjunto de filmes cujo hero colapsou num gêmeo: {divergentes}"

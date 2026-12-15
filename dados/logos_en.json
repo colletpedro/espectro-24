@@ -296,6 +296,47 @@
    "titulo_difere_do_logo": false,
    "tmdb_id": 391
   },
+  "about-time": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 202,
+    "file_path": "/mHozi3OlnznzgY6KZhJAT6L2ekq.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 1278,
+    "medida_w500": {
+     "altura_medida": 79,
+     "contraste_wcag": 18.883,
+     "croma_medio": 0.0,
+     "fracao_escura": 0.0,
+     "fracao_opaca": 0.2864,
+     "largura_medida": 500,
+     "luminancia_media": 1.0,
+     "luminancia_relativa_media": 1.0,
+     "pixels_opacos": 11314,
+     "saturacao_media": 0.0,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "About Time",
+    "vote_average": 0.0,
+    "vote_count": 0
+   },
+   "logos_disponiveis": {
+    "en": 2,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 2,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 122906
+  },
   "aftersun": {
    "classe": "claro",
    "classe_medida": "claro",
@@ -419,6 +460,47 @@
    "titulo_difere_do_logo": false,
    "tmdb_id": 348
   },
+  "aliens": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 1254,
+    "file_path": "/8CPsg5ook1RPVVReJjhiBF9mGzt.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 4788,
+    "medida_w500": {
+     "altura_medida": 131,
+     "contraste_wcag": 13.661,
+     "croma_medio": 0.3133,
+     "fracao_escura": 0.0,
+     "fracao_opaca": 0.1484,
+     "largura_medida": 500,
+     "luminancia_media": 0.8118,
+     "luminancia_relativa_media": 0.7096,
+     "pixels_opacos": 9722,
+     "saturacao_media": 0.3177,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Aliens",
+    "vote_average": 10.0,
+    "vote_count": 4
+   },
+   "logos_disponiveis": {
+    "en": 7,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 7,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 679
+  },
   "all-quiet-on-the-western-front-2022": {
    "classe": "claro",
    "classe_medida": "claro",
@@ -459,6 +541,47 @@
    "reutiliza_logo_pt": false,
    "titulo_difere_do_logo": false,
    "tmdb_id": 49046
+  },
+  "amelie": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 1257,
+    "file_path": "/pIjwwbSgqq6sMbL0Umr7zKmEEUF.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 4174,
+    "medida_w500": {
+     "altura_medida": 151,
+     "contraste_wcag": 9.986,
+     "croma_medio": 0.816,
+     "fracao_escura": 0.0152,
+     "fracao_opaca": 0.3365,
+     "largura_medida": 500,
+     "luminancia_media": 0.7,
+     "luminancia_relativa_media": 0.5053,
+     "pixels_opacos": 25409,
+     "saturacao_media": 0.8422,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Amélie",
+    "vote_average": 3.334,
+    "vote_count": 1
+   },
+   "logos_disponiveis": {
+    "en": 5,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 5,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 194
   },
   "american-history-x": {
    "classe": "escuro_mono",
@@ -829,6 +952,88 @@
    "titulo_difere_do_logo": false,
    "tmdb_id": 346698
   },
+  "black-panther": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 290,
+    "file_path": "/2T3WO0ZgiICLRfirgA0L1fVEhwx.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 759,
+    "medida_w500": {
+     "altura_medida": 191,
+     "contraste_wcag": 4.539,
+     "croma_medio": 0.2499,
+     "fracao_escura": 0.3561,
+     "fracao_opaca": 0.6272,
+     "largura_medida": 500,
+     "luminancia_media": 0.3959,
+     "luminancia_relativa_media": 0.2024,
+     "pixels_opacos": 59894,
+     "saturacao_media": 0.4519,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Black Panther",
+    "vote_average": 3.334,
+    "vote_count": 2
+   },
+   "logos_disponiveis": {
+    "en": 18,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 18,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 284054
+  },
+  "black-swan": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 68,
+    "file_path": "/oAhjhkTZy9UV9gGDPFEHcogYKlH.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 409,
+    "medida_w500": {
+     "altura_medida": 83,
+     "contraste_wcag": 3.147,
+     "croma_medio": 0.0146,
+     "fracao_escura": 0.5921,
+     "fracao_opaca": 0.248,
+     "largura_medida": 499,
+     "luminancia_media": 0.3113,
+     "luminancia_relativa_media": 0.125,
+     "pixels_opacos": 10270,
+     "saturacao_media": 0.055,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Black Swan",
+    "vote_average": 3.334,
+    "vote_count": 1
+   },
+   "logos_disponiveis": {
+    "en": 9,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 9,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 44214
+  },
   "blackkklansman": {
    "classe": "claro",
    "classe_medida": "claro",
@@ -951,6 +1156,47 @@
    "reutiliza_logo_pt": false,
    "titulo_difere_do_logo": false,
    "tmdb_id": 4995
+  },
+  "bruce-almighty": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 1096,
+    "file_path": "/gbtCQ04eG3tcRNSlMNTrkHEKfR7.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 4329,
+    "medida_w500": {
+     "altura_medida": 127,
+     "contraste_wcag": 8.154,
+     "croma_medio": 0.4751,
+     "fracao_escura": 0.0972,
+     "fracao_opaca": 0.5469,
+     "largura_medida": 500,
+     "luminancia_media": 0.4806,
+     "luminancia_relativa_media": 0.4034,
+     "pixels_opacos": 34725,
+     "saturacao_media": 0.5678,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Bruce Almighty",
+    "vote_average": 0.0,
+    "vote_count": 0
+   },
+   "logos_disponiveis": {
+    "en": 7,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 7,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 310
   },
   "burning-2018": {
    "classe": "claro",
@@ -1525,6 +1771,47 @@
    "reutiliza_logo_pt": false,
    "titulo_difere_do_logo": false,
    "tmdb_id": 207
+  },
+  "despicable-me": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 218,
+    "file_path": "/hrAeReyKsy89ue9bMWKuTJ57GGz.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 1589,
+    "medida_w500": {
+     "altura_medida": 69,
+     "contraste_wcag": 6.303,
+     "croma_medio": 0.784,
+     "fracao_escura": 0.1065,
+     "fracao_opaca": 0.7011,
+     "largura_medida": 500,
+     "luminancia_media": 0.5107,
+     "luminancia_relativa_media": 0.3005,
+     "pixels_opacos": 24188,
+     "saturacao_media": 0.9072,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Despicable Me",
+    "vote_average": 3.334,
+    "vote_count": 1
+   },
+   "logos_disponiveis": {
+    "en": 8,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 8,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 20352
   },
   "detachment": {
    "classe": "claro",
@@ -2387,6 +2674,47 @@
    "titulo_difere_do_logo": false,
    "tmdb_id": 13207
   },
+  "frozen-2013": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 358,
+    "file_path": "/r05nI8WQvBbdvuwVXtXuvOi0cJ9.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 1531,
+    "medida_w500": {
+     "altura_medida": 117,
+     "contraste_wcag": 17.452,
+     "croma_medio": 0.0366,
+     "fracao_escura": 0.0402,
+     "fracao_opaca": 0.4593,
+     "largura_medida": 500,
+     "luminancia_media": 0.9416,
+     "luminancia_relativa_media": 0.9204,
+     "pixels_opacos": 26871,
+     "saturacao_media": 0.0609,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Frozen",
+    "vote_average": 2.278,
+    "vote_count": 3
+   },
+   "logos_disponiveis": {
+    "en": 10,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 10,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 109445
+  },
   "full-metal-jacket": {
    "classe": "claro",
    "classe_medida": "claro",
@@ -2632,6 +2960,47 @@
    "reutiliza_logo_pt": false,
    "titulo_difere_do_logo": false,
    "tmdb_id": 769
+  },
+  "gravity-2013": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 317,
+    "file_path": "/xUJEJHI8kJsYfFVAEzxxfCzRuC2.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 3000,
+    "medida_w500": {
+     "altura_medida": 53,
+     "contraste_wcag": 18.813,
+     "croma_medio": 0.0,
+     "fracao_escura": 0.0,
+     "fracao_opaca": 0.1441,
+     "largura_medida": 500,
+     "luminancia_media": 0.9983,
+     "luminancia_relativa_media": 0.9961,
+     "pixels_opacos": 3819,
+     "saturacao_media": 0.0,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Gravity",
+    "vote_average": 0.166,
+    "vote_count": 1
+   },
+   "logos_disponiveis": {
+    "en": 2,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 2,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 49047
   },
   "green-book": {
    "classe": "claro",
@@ -3125,6 +3494,47 @@
    "titulo_difere_do_logo": false,
    "tmdb_id": 16869
   },
+  "inside-out-2-2024": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 1293,
+    "file_path": "/h40hblm8J1if7T2CBMjCD85HwuD.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 2186,
+    "medida_w500": {
+     "altura_medida": 296,
+     "contraste_wcag": 17.396,
+     "croma_medio": 0.0,
+     "fracao_escura": 0.0512,
+     "fracao_opaca": 0.3224,
+     "largura_medida": 500,
+     "luminancia_media": 0.9313,
+     "luminancia_relativa_media": 0.9173,
+     "pixels_opacos": 47713,
+     "saturacao_media": 0.0,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Inside Out 2",
+    "vote_average": 3.334,
+    "vote_count": 3
+   },
+   "logos_disponiveis": {
+    "en": 16,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 16,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 1022789
+  },
   "inside-out-2015": {
    "classe": "claro",
    "classe_medida": "claro",
@@ -3207,6 +3617,88 @@
    "titulo_difere_do_logo": false,
    "tmdb_id": 157336
   },
+  "iron-man-2008": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 342,
+    "file_path": "/f1EpI3C6wd1iv7dCxNi3vU5DAX7.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 1366,
+    "medida_w500": {
+     "altura_medida": 125,
+     "contraste_wcag": 6.474,
+     "croma_medio": 0.411,
+     "fracao_escura": 0.1795,
+     "fracao_opaca": 0.4587,
+     "largura_medida": 500,
+     "luminancia_media": 0.4957,
+     "luminancia_relativa_media": 0.31,
+     "pixels_opacos": 28668,
+     "saturacao_media": 0.637,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Iron Man",
+    "vote_average": 5.25,
+    "vote_count": 8
+   },
+   "logos_disponiveis": {
+    "en": 26,
+    "outros_ignorados": 0,
+    "sem_idioma": 2
+   },
+   "logos_total": 28,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 1726
+  },
+  "it-2017": {
+   "classe": "escuro_cor",
+   "classe_medida": "escuro_cor",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 2754,
+    "file_path": "/cPiNTussFYDw6O3IUjpZdvPSuZa.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 4725,
+    "medida_w500": {
+     "altura_medida": 291,
+     "contraste_wcag": 2.649,
+     "croma_medio": 0.5029,
+     "fracao_escura": 0.4961,
+     "fracao_opaca": 0.0798,
+     "largura_medida": 499,
+     "luminancia_media": 0.2392,
+     "luminancia_relativa_media": 0.0973,
+     "pixels_opacos": 11591,
+     "saturacao_media": 0.8165,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "IT",
+    "vote_average": 3.334,
+    "vote_count": 1
+   },
+   "logos_disponiveis": {
+    "en": 10,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 10,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 346364
+  },
   "its-a-wonderful-life": {
    "classe": "claro",
    "classe_medida": "claro",
@@ -3247,6 +3739,88 @@
    "reutiliza_logo_pt": false,
    "titulo_difere_do_logo": false,
    "tmdb_id": 1585
+  },
+  "jaws": {
+   "classe": "escuro_cor",
+   "classe_medida": "escuro_cor",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 1289,
+    "file_path": "/ldEdyu47fbiVl4vwdYMuPYYp4po.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 4196,
+    "medida_w500": {
+     "altura_medida": 154,
+     "contraste_wcag": 2.953,
+     "croma_medio": 0.549,
+     "fracao_escura": 0.0,
+     "fracao_opaca": 0.7163,
+     "largura_medida": 500,
+     "luminancia_media": 0.2755,
+     "luminancia_relativa_media": 0.1142,
+     "pixels_opacos": 55157,
+     "saturacao_media": 0.7779,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Jaws",
+    "vote_average": 6.312,
+    "vote_count": 8
+   },
+   "logos_disponiveis": {
+    "en": 22,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 22,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 578
+  },
+  "john-wick": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 1202,
+    "file_path": "/eVXvH6j4qM8ZEqZfw5bZ6JGQxqZ.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 3603,
+    "medida_w500": {
+     "altura_medida": 167,
+     "contraste_wcag": 11.697,
+     "croma_medio": 0.7731,
+     "fracao_escura": 0.0,
+     "fracao_opaca": 0.1541,
+     "largura_medida": 500,
+     "luminancia_media": 0.724,
+     "luminancia_relativa_media": 0.6004,
+     "pixels_opacos": 12870,
+     "saturacao_media": 0.8437,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "John Wick",
+    "vote_average": 3.334,
+    "vote_count": 2
+   },
+   "logos_disponiveis": {
+    "en": 22,
+    "outros_ignorados": 0,
+    "sem_idioma": 2
+   },
+   "logos_total": 24,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 245891
   },
   "joker-2019": {
    "classe": "claro",
@@ -3411,6 +3985,47 @@
    "reutiliza_logo_pt": false,
    "titulo_difere_do_logo": false,
    "tmdb_id": 393
+  },
+  "kung-fu-panda": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 729,
+    "file_path": "/gkpcd4k3IrkqIAqRBNLLjBHGYyr.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 2385,
+    "medida_w500": {
+     "altura_medida": 153,
+     "contraste_wcag": 9.844,
+     "croma_medio": 0.7374,
+     "fracao_escura": 0.343,
+     "fracao_opaca": 0.6673,
+     "largura_medida": 500,
+     "luminancia_media": 0.5927,
+     "luminancia_relativa_media": 0.4974,
+     "pixels_opacos": 51046,
+     "saturacao_media": 0.9066,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Kung Fu Panda",
+    "vote_average": 3.334,
+    "vote_count": 1
+   },
+   "logos_disponiveis": {
+    "en": 15,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 15,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 9502
   },
   "la-haine": {
    "classe": "claro",
@@ -3699,6 +4314,47 @@
    "titulo_difere_do_logo": false,
    "tmdb_id": 1317288
   },
+  "mean-girls": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 204,
+    "file_path": "/9DzkFuYgntKt53OnJB3dk0HKo7H.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 1276,
+    "medida_w500": {
+     "altura_medida": 80,
+     "contraste_wcag": 3.39,
+     "croma_medio": 0.4828,
+     "fracao_escura": 0.2273,
+     "fracao_opaca": 0.5676,
+     "largura_medida": 500,
+     "luminancia_media": 0.3196,
+     "luminancia_relativa_media": 0.1385,
+     "pixels_opacos": 22706,
+     "saturacao_media": 0.7379,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Mean Girls",
+    "vote_average": 1.75,
+    "vote_count": 2
+   },
+   "logos_disponiveis": {
+    "en": 6,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 6,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 10625
+  },
   "memento": {
    "classe": "claro",
    "classe_medida": "claro",
@@ -3822,6 +4478,47 @@
    "titulo_difere_do_logo": false,
    "tmdb_id": 607
   },
+  "minority-report": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 255,
+    "file_path": "/1nCg8xpWmsPipB93a4ht8ZUYemh.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 949,
+    "medida_w500": {
+     "altura_medida": 134,
+     "contraste_wcag": 8.774,
+     "croma_medio": 0.1444,
+     "fracao_escura": 0.0855,
+     "fracao_opaca": 0.3245,
+     "largura_medida": 499,
+     "luminancia_media": 0.648,
+     "luminancia_relativa_media": 0.4379,
+     "pixels_opacos": 21701,
+     "saturacao_media": 0.2314,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Minority Report",
+    "vote_average": 3.334,
+    "vote_count": 2
+   },
+   "logos_disponiveis": {
+    "en": 7,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 7,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 180
+  },
   "modern-times": {
    "classe": "claro",
    "classe_medida": "claro",
@@ -3904,6 +4601,47 @@
    "titulo_difere_do_logo": false,
    "tmdb_id": 60308
   },
+  "monsters-inc": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 171,
+    "file_path": "/grDBSGzGzDDvKezYNQWB65MkJXu.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 1326,
+    "medida_w500": {
+     "altura_medida": 64,
+     "contraste_wcag": 18.883,
+     "croma_medio": 0.0,
+     "fracao_escura": 0.0,
+     "fracao_opaca": 0.5187,
+     "largura_medida": 500,
+     "luminancia_media": 1.0,
+     "luminancia_relativa_media": 1.0,
+     "pixels_opacos": 16599,
+     "saturacao_media": 0.0,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Monsters, Inc.",
+    "vote_average": 3.334,
+    "vote_count": 1
+   },
+   "logos_disponiveis": {
+    "en": 9,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 9,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 585
+  },
   "mother-2017": {
    "classe": "claro",
    "classe_medida": "claro",
@@ -3944,6 +4682,47 @@
    "reutiliza_logo_pt": true,
    "titulo_difere_do_logo": false,
    "tmdb_id": 381283
+  },
+  "my-neighbor-totoro": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 794,
+    "file_path": "/qUu3sURYeRZlXC1Ly4Ta6E7MytR.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 2855,
+    "medida_w500": {
+     "altura_medida": 139,
+     "contraste_wcag": 18.872,
+     "croma_medio": 0.0,
+     "fracao_escura": 0.0,
+     "fracao_opaca": 0.3279,
+     "largura_medida": 500,
+     "luminancia_media": 0.9997,
+     "luminancia_relativa_media": 0.9994,
+     "pixels_opacos": 22790,
+     "saturacao_media": 0.0,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "My Neighbor Totoro",
+    "vote_average": 0.0,
+    "vote_count": 0
+   },
+   "logos_disponiveis": {
+    "en": 2,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 2,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 8392
   },
   "napoleon-2023": {
    "classe": "claro",
@@ -4600,6 +5379,47 @@
    "reutiliza_logo_pt": false,
    "titulo_difere_do_logo": false,
    "tmdb_id": 531428
+  },
+  "pride-prejudice": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 405,
+    "file_path": "/o22Lps47NOBwxru74225Sirkesh.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 4254,
+    "medida_w500": {
+     "altura_medida": 48,
+     "contraste_wcag": 18.863,
+     "croma_medio": 0.0,
+     "fracao_escura": 0.0,
+     "fracao_opaca": 0.2188,
+     "largura_medida": 500,
+     "luminancia_media": 0.9995,
+     "luminancia_relativa_media": 0.9989,
+     "pixels_opacos": 5250,
+     "saturacao_media": 0.0,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Pride & Prejudice",
+    "vote_average": 3.334,
+    "vote_count": 1
+   },
+   "logos_disponiveis": {
+    "en": 8,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 8,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 4348
   },
   "princess-mononoke": {
    "classe": "claro",
@@ -5421,6 +6241,47 @@
    "titulo_difere_do_logo": false,
    "tmdb_id": 833339
   },
+  "spider-man-2": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 70,
+    "file_path": "/mSYIoj4eNWMDdxaTIf7xzDqvYDm.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 1502,
+    "medida_w500": {
+     "altura_medida": 23,
+     "contraste_wcag": 13.754,
+     "croma_medio": 0.0,
+     "fracao_escura": 0.1989,
+     "fracao_opaca": 0.4402,
+     "largura_medida": 500,
+     "luminancia_media": 0.7529,
+     "luminancia_relativa_media": 0.7148,
+     "pixels_opacos": 5062,
+     "saturacao_media": 0.0,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Spider-Man 2",
+    "vote_average": 3.334,
+    "vote_count": 3
+   },
+   "logos_disponiveis": {
+    "en": 14,
+    "outros_ignorados": 0,
+    "sem_idioma": 1
+   },
+   "logos_total": 15,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 558
+  },
   "spider-man-across-the-spider-verse": {
    "classe": "claro",
    "classe_medida": "claro",
@@ -5708,6 +6569,47 @@
    "titulo_difere_do_logo": false,
    "tmdb_id": 103
   },
+  "tenet": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 413,
+    "file_path": "/erjDQQ3CyIF4Tk9Erpgu7v3wl7h.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 4319,
+    "medida_w500": {
+     "altura_medida": 48,
+     "contraste_wcag": 18.872,
+     "croma_medio": 0.0,
+     "fracao_escura": 0.0,
+     "fracao_opaca": 0.1645,
+     "largura_medida": 500,
+     "luminancia_media": 0.9998,
+     "luminancia_relativa_media": 0.9994,
+     "pixels_opacos": 3948,
+     "saturacao_media": 0.0,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Tenet",
+    "vote_average": 3.334,
+    "vote_count": 1
+   },
+   "logos_disponiveis": {
+    "en": 7,
+    "outros_ignorados": 0,
+    "sem_idioma": 2
+   },
+   "logos_total": 9,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 577922
+  },
   "terminator-2-judgment-day": {
    "classe": "claro",
    "classe_medida": "claro",
@@ -5748,6 +6650,47 @@
    "reutiliza_logo_pt": false,
    "titulo_difere_do_logo": false,
    "tmdb_id": 280
+  },
+  "the-avengers-2012": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 486,
+    "file_path": "/2VLCNzMOGayRGdiSGyaOD0MzA3Y.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 1579,
+    "medida_w500": {
+     "altura_medida": 154,
+     "contraste_wcag": 14.186,
+     "croma_medio": 0.0647,
+     "fracao_escura": 0.0517,
+     "fracao_opaca": 0.4158,
+     "largura_medida": 500,
+     "luminancia_media": 0.8409,
+     "luminancia_relativa_media": 0.7388,
+     "pixels_opacos": 32013,
+     "saturacao_media": 0.0871,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "The Avengers",
+    "vote_average": 2.278,
+    "vote_count": 3
+   },
+   "logos_disponiveis": {
+    "en": 8,
+    "outros_ignorados": 0,
+    "sem_idioma": 4
+   },
+   "logos_total": 12,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 24428
   },
   "the-batman": {
    "classe": "escuro_cor",
@@ -6405,6 +7348,47 @@
    "titulo_difere_do_logo": false,
    "tmdb_id": 273248
   },
+  "the-hunger-games": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 1770,
+    "file_path": "/hJA3edSToEmAXHKSiDjTb4ZtM7H.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 4983,
+    "medida_w500": {
+     "altura_medida": 178,
+     "contraste_wcag": 11.323,
+     "croma_medio": 0.4843,
+     "fracao_escura": 0.0014,
+     "fracao_opaca": 0.3644,
+     "largura_medida": 500,
+     "luminancia_media": 0.7421,
+     "luminancia_relativa_media": 0.5796,
+     "pixels_opacos": 32431,
+     "saturacao_media": 0.5538,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "The Hunger Games",
+    "vote_average": 3.334,
+    "vote_count": 1
+   },
+   "logos_disponiveis": {
+    "en": 5,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 5,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 70160
+  },
   "the-incredibles": {
    "classe": "claro",
    "classe_medida": "claro",
@@ -6691,6 +7675,47 @@
    "reutiliza_logo_pt": false,
    "titulo_difere_do_logo": false,
    "tmdb_id": 121
+  },
+  "the-mask-1994": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 973,
+    "file_path": "/bGz2KRRj4NMJ0M8SdydzMEb0u5M.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 1500,
+    "medida_w500": {
+     "altura_medida": 324,
+     "contraste_wcag": 6.201,
+     "croma_medio": 0.4382,
+     "fracao_escura": 0.2181,
+     "fracao_opaca": 0.6861,
+     "largura_medida": 500,
+     "luminancia_media": 0.4906,
+     "luminancia_relativa_media": 0.2948,
+     "pixels_opacos": 111143,
+     "saturacao_media": 0.6782,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "The Mask",
+    "vote_average": 3.334,
+    "vote_count": 1
+   },
+   "logos_disponiveis": {
+    "en": 5,
+    "outros_ignorados": 0,
+    "sem_idioma": 0
+   },
+   "logos_total": 5,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 854
   },
   "the-matrix": {
    "classe": "claro",
@@ -8143,6 +9168,47 @@
    "reutiliza_logo_pt": true,
    "titulo_difere_do_logo": false,
    "tmdb_id": 326382
+  },
+  "zootopia": {
+   "classe": "claro",
+   "classe_medida": "claro",
+   "idioma_logo": "en",
+   "logo_escolhido": {
+    "altura": 773,
+    "file_path": "/bHIwMS8fSIM6kYfXdS7bD0mNYsq.png",
+    "file_type": "png",
+    "idioma": "en",
+    "iso_3166_1": "US",
+    "iso_639_1_original": "en",
+    "largura": 2560,
+    "medida_w500": {
+     "altura_medida": 151,
+     "contraste_wcag": 8.391,
+     "croma_medio": 0.6948,
+     "fracao_escura": 0.0,
+     "fracao_opaca": 0.3155,
+     "largura_medida": 500,
+     "luminancia_media": 0.5957,
+     "luminancia_relativa_media": 0.4166,
+     "pixels_opacos": 23820,
+     "saturacao_media": 0.8921,
+     "tinha_alfa": true
+    },
+    "titulo_do_logo": "Zootopia",
+    "vote_average": 3.334,
+    "vote_count": 1
+   },
+   "logos_disponiveis": {
+    "en": 7,
+    "outros_ignorados": 0,
+    "sem_idioma": 1
+   },
+   "logos_total": 8,
+   "origem": "tmdb_en",
+   "override": null,
+   "reutiliza_logo_pt": false,
+   "titulo_difere_do_logo": false,
+   "tmdb_id": 269149
   }
  }
 }

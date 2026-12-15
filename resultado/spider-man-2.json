@@ -1,0 +1,1375 @@
+{
+  "slug": "spider-man-2",
+  "data_coleta": "2026-12-07T02:39:24-03:00",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 2750789,
+  "reviews_url": "https://letterboxd.com/film/spider-man-2/reviews/",
+  "ficha": {
+    "titulo": "Homem-Aranha 2",
+    "sinopse_oficial": "Dois anos se passaram desde que o tranquilo Peter Parker separou-se do grande amor de sua vida, Mary Jane Watson, e decidiu assumir o compromisso e a responsabilidade de seguir sendo o Homem-Aranha. Peter enfrenta novos desafios enquanto aprende a lidar com \"seu dom e sua maldição\", tentando desesperadamente harmonizar suas duas identidades: A do super-herói aracnídeo, o Homem-Aranha, e a do estudante universitário.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Ação",
+      "Aventura",
+      "Ficção científica"
+    ],
+    "duracao_min": 137,
+    "diretor": "Sam Raimi",
+    "diretor_transliterado": false,
+    "ano": 2004,
+    "data_estreia": "2004-06-25",
+    "fonte": "tmdb",
+    "tmdb_id": 558,
+    "tmdb_fetched_at": "2026-12-15T03:12:36+00:00",
+    "poster_path": "/xB05Gyeo2w4RBwt7nZlPkjZzt9X.jpg",
+    "poster_largura": 1066,
+    "poster_altura": 1600,
+    "backdrop_paths": [
+      "/6al048Lat3eLVQOuKtc9h6Tu94d.jpg",
+      "/8G6HCS82vNxgg5wp7oBDSk32XpF.jpg",
+      "/vqZnytUpDDAZI6JU7WtCqdq84L.jpg",
+      "/eU3IYWXCZoNjZxMCIX2XmIFGpHt.jpg",
+      "/pXzAbaFV8iNtflap5MqSyXcV8Qx.jpg",
+      "/m6tyBIjONl4dbJDroFPjw04y6YN.jpg",
+      "/o15Y3ZmhePf0ZNmILsSaRP1gkDL.jpg",
+      "/wxU6XwDE0WUHlIO4m0WYXzfOHIo.jpg",
+      "/l7YISsScUdvsyHoLlM7x4PIqbiA.jpg",
+      "/gkINAPOuwUFo2Qphs3OUUbjUKUZ.jpg"
+    ],
+    "backdrop_path": "/6al048Lat3eLVQOuKtc9h6Tu94d.jpg",
+    "backdrop_largura": 1920,
+    "backdrop_altura": 1080,
+    "poster_sem_texto_path": "/f5SU1y2pHZgfwAUpDH0vSvPCHhb.jpg",
+    "poster_sem_texto_largura": 2000,
+    "poster_sem_texto_altura": 3000,
+    "galeria_stills": [
+      {
+        "still_path": "/8G6HCS82vNxgg5wp7oBDSk32XpF.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/vqZnytUpDDAZI6JU7WtCqdq84L.jpg",
+        "still_largura": 1280,
+        "still_altura": 720
+      },
+      {
+        "still_path": "/cnfqojGmJBmCcrKk52NdGOYnAfU.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/s4JfUHumwKgi557mWpZlRPb3yQB.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/x05jaeTW2AaVIrEwOphz1XtKxzZ.jpg",
+        "still_largura": 1280,
+        "still_altura": 720
+      },
+      {
+        "still_path": "/lvDg9yS2y7MffNc4Ynt003ZxaDJ.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/470wUTyUyd08zzuR7JlHehuxDV1.jpg",
+        "still_largura": 2857,
+        "still_altura": 1607
+      },
+      {
+        "still_path": "/RAOBnpNuUKmtvw7vMCQQIUjuCj.jpg",
+        "still_largura": 2857,
+        "still_altura": 1607
+      },
+      {
+        "still_path": "/fhSzSMAHHDo8U2tmikp8x4cFsPO.jpg",
+        "still_largura": 2857,
+        "still_altura": 1607
+      },
+      {
+        "still_path": "/jfbch5Kr3fBktTc7GfMhYcPTIhm.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/o9F2lr6Lj8FpLUV3BYk8SZw1mIl.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/uXeHGNdLDdOyMKBHxYZuna8Fjg9.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      }
+    ],
+    "ano_fonte": null,
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "spider-man-2",
+      "titulo_letterboxd": "Spider-Man 2",
+      "ano_letterboxd": 2004,
+      "tmdb_id_letterboxd": 558,
+      "tmdb_id_escolhido": 558,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "original_title",
+      "titulo_tmdb_correspondente": "Spider-Man 2",
+      "ano_tmdb": 2004,
+      "ano_divergente": false
+    },
+    "paises": [
+      "US"
+    ]
+  },
+  "distribuicao": {
+    "n_notas_total": 2750789,
+    "por_nivel": {
+      "0.5": 3012,
+      "1.0": 12169,
+      "1.5": 9619,
+      "2.0": 72558,
+      "2.5": 74106,
+      "3.0": 402766,
+      "3.5": 391708,
+      "4.0": 835104,
+      "4.5": 340938,
+      "5.0": 608809
+    },
+    "por_bucket": {
+      "negativas": 4,
+      "medianas": 17,
+      "positivas": 79
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "spider-man-2",
+    "coletado_em": "2026-12-07T02:39:24-03:00",
+    "versao_coletor": "importacao_manual",
+    "ordenacao_usada": "importacao_manual",
+    "histograma_bruto": {
+      "0.5": 3012,
+      "1.0": 12169,
+      "1.5": 9619,
+      "2.0": 72558,
+      "2.5": 74106,
+      "3.0": 402766,
+      "3.5": 391708,
+      "4.0": 835104,
+      "4.5": 340938,
+      "5.0": 608809
+    },
+    "total_notas": 2750789,
+    "contagem_bruta_por_nivel": {
+      "0.5": 36,
+      "1.0": 36,
+      "1.5": 36,
+      "2.0": 36,
+      "2.5": 108,
+      "3.0": 108,
+      "3.5": 36,
+      "4.0": 36,
+      "4.5": 36,
+      "5.0": 36
+    },
+    "ano_lancamento": 2004,
+    "ano_fonte": "importacao_manual",
+    "identidade_letterboxd": {
+      "slug": "spider-man-2",
+      "titulo": "Spider-Man 2",
+      "ano": 2004,
+      "tmdb_id_letterboxd": 558,
+      "fonte": "importacao_manual"
+    },
+    "importacao_manual": {
+      "origem": "importacao_manual",
+      "importado_em": "2026-12-15T03:31:47+00:00",
+      "arquivos": {
+        "meta": {
+          "nome": "meta.json",
+          "sha256": "0601fdbc3900255dd580a588f416560ccb0c5356a67e3b89040464ab07f98c21"
+        },
+        "reviews": {
+          "nome": "reviews.jsonl",
+          "sha256": "d07928cfe269b811afc98ff02cb60a16427b8f41ad49772edc805258a282f859"
+        }
+      },
+      "n_linhas_arquivo": 504,
+      "n_linhas_descartadas": 0,
+      "linhas_descartadas": [],
+      "n_duplicadas_no_arquivo": 0,
+      "n_ja_existentes_por_id": 0,
+      "n_ja_existentes_por_url": 0,
+      "n_novas": 504,
+      "n_reviews_convertidas_de_html": 0,
+      "formato": "espectro-export-v1",
+      "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+      "reviews_sem_data": 26,
+      "janela_temporal": "nao_calculada (depende de data)",
+      "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+      "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+      "texto": "integral declarado pelo exportador (truncada=false)",
+      "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+      "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+    },
+    "paises_tmdb": [
+      "US"
+    ]
+  },
+  "origem_paginas": {},
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 30,
+      "composicao_alvo": {
+        "0.5": 2,
+        "1.0": 5,
+        "1.5": 4,
+        "2.0": 29
+      },
+      "composicao_atingida": {
+        "0.5": 5,
+        "1.0": 5,
+        "1.5": 11,
+        "2.0": 9
+      },
+      "cascata_por_degrau": {
+        "150": 30
+      },
+      "deficit_redistribuido": 10,
+      "distribuicao_pagina_origem": {
+        "n": 30,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 30,
+        "min": "2026-02-22",
+        "max": "2026-12-06",
+        "p5": "2026-08-18",
+        "p50": "2026-11-20",
+        "p95": "2026-12-06"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 5,
+          "n_alvo": 2,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 30,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 30,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 5,
+          "n_alvo": 5,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 29,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 29,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 11,
+          "n_alvo": 4,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 23,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 23,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 9,
+          "n_alvo": 29,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 3,
+          "n_descartadas_curtas": 24,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 3,
+            "abaixo_min_chars": 24,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Personagem Peter Parker irritante",
+          "mencoes_aproximadas": 15,
+          "n_reviews_analisadas": 30,
+          "exemplo_parafraseado": "Reviews criticam Peter Parker por ser passivo, indeciso e pouco carismático, com uma atuação de Tobey Maguire considerada apática e sem química com Mary Jane.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias reviews criticam Peter Parker por ser passivo, indeciso e pouco carismático, com uma atuação de Tobey Maguire considerada apática e sem química com Mary Jane."
+        },
+        {
+          "tema": "Mary Jane e subtrama romântica",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 30,
+          "exemplo_parafraseado": "O romance entre Peter e Mary Jane é visto como arrastado e irritante, com MJ sendo descrita como uma personagem que enrola o noivo e toma decisões questionáveis, além de ser vítima de sequestros.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "O romance entre Peter e Mary Jane é visto como arrastado e irritante, com MJ sendo descrita como uma personagem que enrola o noivo e toma decisões questionáveis, além de ser frequentemente vítima de sequestros."
+        },
+        {
+          "tema": "Atuações fracas",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 30,
+          "exemplo_parafraseado": "As atuações são criticadas como canastronas, com destaque para Tobey Maguire, que é comparado a um manequim por manter a mesma expressão em todas as situações, e para James Franco, considerado terrível.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Roteiro cheio de conveniências",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 30,
+          "exemplo_parafraseado": "O roteiro é acusado de recorrer a necessidades forçadas, como Spider-Man sobrevivendo a situações impossíveis por exigência da trama, e diálogos toscos que beiram o constrangedor.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Tom excessivamente cafona ou melodramático",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 30,
+          "exemplo_parafraseado": "Este grupo considera o filme cafona e piegas, com momentos de humor e romance que soam datados e desconfortáveis, além de um excesso de lamentos e indecisão por parte dos personagens.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Vilão e cenas de ação como pontos positivos",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 30,
+          "exemplo_parafraseado": "Apesar das críticas, reviews elogiam o Doutor Octopus como um vilão interessante e carismático, e destacam cenas de ação como a do trem, embora considerem que isso não salva o filme como um todo.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Apesar das críticas, algumas reviews elogiam o Doutor Octopus como um vilão interessante e carismático, e destacam cenas de ação como a do trem, embora considerem que isso não salva o filme como um todo."
+        }
+      ],
+      "observacao_geral": "As reviews negativas apontam grande insatisfação com o protagonista Peter Parker/mary jane e com o roteiro, considerando o filme arrastado, cafona e cheio de conveniências. Este grupo destaca atuações fracas e uma subtrama romântica irritante, salvando apenas o vilão e algumas cenas de ação.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 4
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "2.5": 6,
+        "3.0": 34
+      },
+      "composicao_atingida": {
+        "2.5": 17,
+        "3.0": 23
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 11,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 37,
+        "min": "2026-02-28",
+        "max": "2026-12-05",
+        "p5": "2026-11-12",
+        "p50": "2026-11-30",
+        "p95": "2026-12-04"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 17,
+          "n_alvo": 6,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 4,
+          "n_descartadas_curtas": 85,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 4,
+            "abaixo_min_chars": 85,
+            "excedente_cota": 2,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 23,
+          "n_alvo": 34,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 83,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 83,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Personagem Mary Jane e o romance",
+          "mencoes_aproximadas": 18,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews criticam a personagem Mary Jane por ser irritante e mal desenvolvida, e consideram o romance entre ela e Peter pouco convincente ou arrastado.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitas reviews criticam a personagem Mary Jane por ser irritante e mal desenvolvida, e consideram o romance entre ela e Peter pouco convincente ou arrastado."
+        },
+        {
+          "tema": "Atuação de Tobey Maguire",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Pessoas acham a atuação de Tobey Maguire fraca ou sem carisma, o que prejudica o envolvimento com o protagonista.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas pessoas acham a atuação de Tobey Maguire fraca ou sem carisma, o que prejudica o envolvimento com o protagonista."
+        },
+        {
+          "tema": "Cenas de ação e sequência do trem",
+          "mencoes_aproximadas": 11,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A sequência do trem é elogiada como um dos pontos altos do filme, assim como outras cenas de ação bem coreografadas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A sequência do trem é frequentemente elogiada como um dos pontos altos do filme, assim como outras cenas de ação bem coreografadas."
+        },
+        {
+          "tema": "Efeitos visuais e CGI",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews apontam que os efeitos digitais envelheceram mal, com CGI evidente e transições artificiais, embora certos momentos ainda funcionem.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Certas reviews apontam que os efeitos digitais envelheceram mal, com CGI evidente e transições artificiais, embora alguns momentos ainda funcionem."
+        },
+        {
+          "tema": "Doutor Octopus e o vilão",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Alfred Molina é elogiado como Doutor Octopus, trazendo humanidade ao vilão, mas sua motivação e tempo de tela dividem opiniões.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Ritmo e edição",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O ritmo é criticado por ser irregular, com uma primeira metade arrastada e transições abruptas, embora espectadores considerem a segunda metade mais envolvente.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "O ritmo é criticado por ser irregular, com uma primeira metade arrastada e transições abruptas, embora alguns considerem a segunda metade mais envolvente."
+        }
+      ],
+      "observacao_geral": "As reviews medianas destacam pontos positivos como as cenas de ação e o vilão, mas criticam principalmente o romance, a atuação de Tobey Maguire e aspectos técnicos como efeitos visuais e ritmo. Este grupo demonstra uma recepção morna, com elogios pontuais e ressalvas frequentes.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 17
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 32,
+      "composicao_alvo": {
+        "3.5": 7,
+        "4.0": 16,
+        "4.5": 6,
+        "5.0": 11
+      },
+      "composicao_atingida": {
+        "3.5": 5,
+        "4.0": 2,
+        "4.5": 14,
+        "5.0": 11
+      },
+      "cascata_por_degrau": {
+        "150": 32
+      },
+      "deficit_redistribuido": 8,
+      "distribuicao_pagina_origem": {
+        "n": 32,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 32,
+        "min": "2025-10-04",
+        "max": "2026-12-07",
+        "p5": "2026-08-01",
+        "p50": "2026-12-06",
+        "p95": "2026-12-06"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 5,
+          "n_alvo": 7,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 31,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 31,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 2,
+          "n_alvo": 16,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 3,
+          "n_descartadas_curtas": 31,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 3,
+            "abaixo_min_chars": 31,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 14,
+          "n_alvo": 6,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 21,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 21,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 11,
+          "n_alvo": 11,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 24,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 24,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Conflito entre Peter Parker e Homem-Aranha",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 32,
+          "exemplo_parafraseado": "Este grupo valoriza como o filme retrata a dificuldade de conciliar a vida pessoal de Peter com as responsabilidades de herói, considerando essa dualidade o coração da história.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Doc Ock como vilão",
+          "mencoes_aproximadas": 11,
+          "n_reviews_analisadas": 32,
+          "exemplo_parafraseado": "Este grupo enxerga o vilão como um dos grandes acertos do filme, elogiando a atuação do intérprete e a construção de um antagonista com motivações próprias e um ar de tragédia; reviews ainda o consideram abaixo do vilão anterior e chegam a apontar que ele segura o filme.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "As reviews positivas elogiam a atuação de Alfred Molina e a construção do vilão, com alguns destacando seu arco trágico e outros achando que ele não supera o Duende Verde."
+        },
+        {
+          "tema": "Cena do trem",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 32,
+          "exemplo_parafraseado": "A sequência do trem é citada como um dos pontos altos, seja pela emoção ou pela participação dos nova-iorquinos em apoiar o herói.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A sequência do trem é frequentemente citada como um dos pontos altos, seja pela emoção ou pela participação dos nova-iorquinos em apoiar o herói."
+        },
+        {
+          "tema": "Nostalgia e apego emocional",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 32,
+          "exemplo_parafraseado": "Reviews expressam carinho especial pelo filme, ligado a memórias de infância e à sensação de que ele marcou uma época.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitas reviews expressam carinho especial pelo filme, ligado a memórias de infância e à sensação de que ele marcou uma época."
+        },
+        {
+          "tema": "Roteiro e direção de Sam Raimi",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 32,
+          "exemplo_parafraseado": "Este grupo enaltece a escrita mais madura em relação ao primeiro filme e a habilidade de Raimi em equilibrar momentos emocionantes e cômicos.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Mary Jane e subtramas românticas",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 32,
+          "exemplo_parafraseado": "Reviews positivas criticam o arco de Mary Jane, considerando suas atitudes questionáveis, embora outras vejam uma leve melhora em sua agência.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews positivas criticam o arco de Mary Jane, considerando suas atitudes questionáveis, embora outras vejam uma leve melhora em sua agência."
+        }
+      ],
+      "observacao_geral": "As reviews positivas destacam a evolução em relação ao primeiro filme, o forte conflito interno do protagonista e a emoção de cenas como a do trem. Este grupo demonstra grande apego nostálgico à obra, apesar de ressalvas pontuais sobre o romance e a atuação de Tobey Maguire.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 79
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 30,
+      "limiar_pp": 26.36
+    },
+    "margem_lift_pp": 26.36,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 3,
+            "de_n": 30,
+            "freq_pct": 10.0,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 7,
+            "de_n": 40,
+            "freq_pct": 17.5,
+            "lift_pp": 7.5,
+            "acima_da_margem": false,
+            "tema": "Ritmo e edição",
+            "exemplo_parafraseado": "O ritmo é criticado por ser irregular, com uma primeira metade arrastada e transições abruptas, embora espectadores considerem a segunda metade mais envolvente.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 0,
+            "de_n": 32,
+            "freq_pct": 0.0,
+            "lift_pp": -17.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 15,
+            "de_n": 30,
+            "freq_pct": 50.0,
+            "lift_pp": 7.5,
+            "acima_da_margem": false,
+            "tema": "Atuações fracas",
+            "exemplo_parafraseado": "As atuações são criticadas como canastronas, com destaque para Tobey Maguire, que é comparado a um manequim por manter a mesma expressão em todas as situações, e para James Franco, considerado terrível.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 17,
+            "de_n": 40,
+            "freq_pct": 42.5,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": "Atuação de Tobey Maguire",
+            "exemplo_parafraseado": "Pessoas acham a atuação de Tobey Maguire fraca ou sem carisma, o que prejudica o envolvimento com o protagonista.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 7,
+            "de_n": 32,
+            "freq_pct": 21.9,
+            "lift_pp": -28.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 6,
+            "de_n": 30,
+            "freq_pct": 20.0,
+            "lift_pp": -15.0,
+            "acima_da_margem": false,
+            "tema": "Vilão e cenas de ação como pontos positivos",
+            "exemplo_parafraseado": "Apesar das críticas, reviews elogiam o Doutor Octopus como um vilão interessante e carismático, e destacam cenas de ação como a do trem, embora considerem que isso não salva o filme como um todo.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 14,
+            "de_n": 40,
+            "freq_pct": 35.0,
+            "lift_pp": 15.0,
+            "acima_da_margem": false,
+            "tema": "Cenas de ação e sequência do trem",
+            "exemplo_parafraseado": "A sequência do trem é elogiada como um dos pontos altos do filme, assim como outras cenas de ação bem coreografadas.",
+            "temas_no_mesmo_eixo": [
+              "Efeitos visuais e CGI"
+            ]
+          },
+          "positivas": {
+            "mencoes": 5,
+            "de_n": 32,
+            "freq_pct": 15.6,
+            "lift_pp": -19.4,
+            "acima_da_margem": false,
+            "tema": "Cena do trem",
+            "exemplo_parafraseado": "A sequência do trem é citada como um dos pontos altos, seja pela emoção ou pela participação dos nova-iorquinos em apoiar o herói.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 26,
+            "de_n": 30,
+            "freq_pct": 86.7,
+            "lift_pp": -3.3,
+            "acima_da_margem": false,
+            "tema": "Personagem Peter Parker irritante",
+            "exemplo_parafraseado": "Reviews criticam Peter Parker por ser passivo, indeciso e pouco carismático, com uma atuação de Tobey Maguire considerada apática e sem química com Mary Jane.",
+            "temas_no_mesmo_eixo": [
+              "Mary Jane e subtrama romântica",
+              "Roteiro cheio de conveniências"
+            ]
+          },
+          "medianas": {
+            "mencoes": 36,
+            "de_n": 40,
+            "freq_pct": 90.0,
+            "lift_pp": 3.3,
+            "acima_da_margem": false,
+            "tema": "Personagem Mary Jane e o romance",
+            "exemplo_parafraseado": "Reviews criticam a personagem Mary Jane por ser irritante e mal desenvolvida, e consideram o romance entre ela e Peter pouco convincente ou arrastado.",
+            "temas_no_mesmo_eixo": [
+              "Doutor Octopus e o vilão"
+            ]
+          },
+          "positivas": {
+            "mencoes": 25,
+            "de_n": 32,
+            "freq_pct": 78.1,
+            "lift_pp": -11.9,
+            "acima_da_margem": false,
+            "tema": "Conflito entre Peter Parker e Homem-Aranha",
+            "exemplo_parafraseado": "Este grupo valoriza como o filme retrata a dificuldade de conciliar a vida pessoal de Peter com as responsabilidades de herói, considerando essa dualidade o coração da história.",
+            "temas_no_mesmo_eixo": [
+              "Doc Ock como vilão",
+              "Roteiro e direção de Sam Raimi",
+              "Mary Jane e subtramas românticas"
+            ]
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 1,
+            "de_n": 30,
+            "freq_pct": 3.3,
+            "lift_pp": 0.2,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 1,
+            "de_n": 40,
+            "freq_pct": 2.5,
+            "lift_pp": -0.8,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 1,
+            "de_n": 32,
+            "freq_pct": 3.1,
+            "lift_pp": -0.2,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 4,
+            "de_n": 30,
+            "freq_pct": 13.3,
+            "lift_pp": -2.3,
+            "acima_da_margem": false,
+            "tema": "Tom excessivamente cafona ou melodramático",
+            "exemplo_parafraseado": "Este grupo considera o filme cafona e piegas, com momentos de humor e romance que soam datados e desconfortáveis, além de um excesso de lamentos e indecisão por parte dos personagens.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 3,
+            "de_n": 40,
+            "freq_pct": 7.5,
+            "lift_pp": -8.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 5,
+            "de_n": 32,
+            "freq_pct": 15.6,
+            "lift_pp": 2.3,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 9,
+            "de_n": 30,
+            "freq_pct": 30.0,
+            "lift_pp": -7.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 15,
+            "de_n": 40,
+            "freq_pct": 37.5,
+            "lift_pp": 7.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 7,
+            "de_n": 32,
+            "freq_pct": 21.9,
+            "lift_pp": -15.6,
+            "acima_da_margem": false,
+            "tema": "Nostalgia e apego emocional",
+            "exemplo_parafraseado": "Reviews expressam carinho especial pelo filme, ligado a memórias de infância e à sensação de que ele marcou uma época.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 17,
+            "de_n": 30,
+            "freq_pct": 56.7,
+            "lift_pp": -12.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 24,
+            "de_n": 40,
+            "freq_pct": 60.0,
+            "lift_pp": -8.8,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 22,
+            "de_n": 32,
+            "freq_pct": 68.8,
+            "lift_pp": 8.8,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 11,
+            "de_n": 30,
+            "freq_pct": 36.7,
+            "lift_pp": 16.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 8,
+            "de_n": 40,
+            "freq_pct": 20.0,
+            "lift_pp": -16.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 6,
+            "de_n": 32,
+            "freq_pct": 18.8,
+            "lift_pp": -17.9,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 5,
+            "de_n": 30,
+            "freq_pct": 16.7,
+            "lift_pp": 6.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 4,
+            "de_n": 40,
+            "freq_pct": 10.0,
+            "lift_pp": -6.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 1,
+            "de_n": 32,
+            "freq_pct": 3.1,
+            "lift_pp": -13.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      }
+    ],
+    "contraste": "valorativo",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "execucoes/lotes/14-19-2026-12-15/spider-man-2/classificacao/consenso_verificado.jsonl",
+      "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  },
+  "proveniencia_llm": {
+    "sintese": {
+      "provider": "featherless",
+      "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "rotulagem": {
+      "provider": "featherless",
+      "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "classificacao": {
+      "fonte": "execucoes/lotes/14-19-2026-12-15/spider-man-2/classificacao/consenso_verificado.jsonl",
+      "sha256": "7b16d28064bd6325a16e47c3aec514f62a38973527a244e24e12e96fff35bab4"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "se interessa pela dualidade entre vida pessoal de Peter e deveres de herói",
+        "tema_origem": "POS-A",
+        "bucket_origem": "positivas",
+        "tema_texto": "Conflito entre Peter Parker e Homem-Aranha",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "aprecia um vilão trágico com motivações próprias e atuação marcante",
+        "tema_origem": "POS-B",
+        "bucket_origem": "positivas",
+        "tema_texto": "Doc Ock como vilão",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "busca sequências emocionantes com apoio dos nova-iorquinos ao herói",
+        "tema_origem": "POS-C",
+        "bucket_origem": "positivas",
+        "tema_texto": "Cena do trem",
+        "rotulo_forca": "alguns"
+      },
+      {
+        "texto": "tolera atitudes questionáveis de Mary Jane embora veja leve melhora em sua agência",
+        "tema_origem": "POS-F",
+        "bucket_origem": "positivas",
+        "tema_texto": "Mary Jane e subtramas românticas",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "se incomoda com protagonista passivo, indeciso e sem química com o par romântico",
+        "tema_origem": "NEG-A",
+        "bucket_origem": "negativas",
+        "tema_texto": "Personagem Peter Parker irritante",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "evita romance arrastado com personagem que enrola o noivo e vive sendo sequestrada",
+        "tema_origem": "NEG-B",
+        "bucket_origem": "negativas",
+        "tema_texto": "Mary Jane e subtrama romântica",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "se irrita com atuações canastronas e expressão facial repetitiva",
+        "tema_origem": "NEG-C",
+        "bucket_origem": "negativas",
+        "tema_texto": "Atuações fracas",
+        "rotulo_forca": "muitos"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 79,
+        "peso_texto": "~79% das notas",
+        "nota_de_amostra": "amostra pequena"
+      },
+      "talvez_evite": {
+        "peso_pct": 4,
+        "peso_texto": "~4% das notas",
+        "nota_de_amostra": "amostra pequena"
+      }
+    },
+    "peso_meio": null,
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C",
+        "POS-F"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C",
+        "NEG-F"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [],
+      "talvez_evite": [
+        "NEG-F"
+      ]
+    },
+    "descartadas": [
+      {
+        "texto": "não se anima com vilão carismático e boas cenas de ação que não salvam o todo",
+        "tema_origem": "NEG-F",
+        "lado": "talvez_evite",
+        "flags": [
+          "comprimento"
+        ]
+      }
+    ],
+    "sem_condicao_publicavel": [],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": {
+      "n_reprovadas": 1,
+      "n_aplicadas": 0,
+      "n_saltadas_pelo_modelo": 0,
+      "n_descartadas": 1,
+      "n_recusadas_pelo_modelo": 0
+    },
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 4,
+    "indice_escolhido": 1,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 8,
+        "n_flags": 4,
+        "flags": [
+          "comprimento"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 8,
+        "n_flags": 1,
+        "flags": [
+          "comprimento"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 8,
+        "n_flags": 2,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 17878,
+      "completion_tokens": 1111,
+      "cache_hit_tokens": 16512,
+      "cache_miss_tokens": 1366
+    },
+    "latencia_s": 15.83,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

@@ -1,0 +1,1375 @@
+{
+  "slug": "gravity-2013",
+  "data_coleta": "2026-12-08T08:47:04-03:00",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 949847,
+  "reviews_url": "https://letterboxd.com/film/gravity-2013/reviews/",
+  "ficha": {
+    "titulo": "Gravidade",
+    "sinopse_oficial": "Matt Kowalski é um astronauta experiente que está em missão de conserto ao telescópio Hubble juntamente com a doutora Ryan Stone. Ambos são surpreendidos por uma chuva de destroços decorrente da destruição de um satélite por um míssil russo, que faz com que sejam jogados no espaço sideral. Sem qualquer apoio da base terrestre da NASA, eles precisam encontrar um meio de sobreviver em meio a um ambiente completamente inóspito para a vida humana.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Ficção científica",
+      "Thriller",
+      "Drama"
+    ],
+    "duracao_min": 91,
+    "diretor": "Alfonso Cuarón",
+    "diretor_transliterado": false,
+    "ano": 2013,
+    "data_estreia": "2013-10-03",
+    "fonte": "tmdb",
+    "tmdb_id": 49047,
+    "tmdb_fetched_at": "2026-12-15T03:17:38+00:00",
+    "poster_path": "/eHLufJ1bHy4PtEBJdPSTu4jIhZ0.jpg",
+    "poster_largura": 1000,
+    "poster_altura": 1500,
+    "backdrop_paths": [
+      "/a2n6bKD7qhCPCAEALgsAhWOAQcc.jpg",
+      "/npFPqZeHlEPOlLEpykP6kuSsi6v.jpg",
+      "/131lKbxFcAvNALpWX9uodjqckLU.jpg",
+      "/ssXgDTycPTuxJKFEnUqogmtDgTP.jpg",
+      "/yO23kDBqHi1cViNcJU0aBjTNZpM.jpg",
+      "/u6pAPfcFAcXFhURfRRjDfNvICvq.jpg",
+      "/wPoAoC7aEQiK8QNpQK2Z9G87qrm.jpg",
+      "/NPQyzyVb0ezZJlrp5sN4YKkOvq.jpg",
+      "/AdWf6ZqKduTHEpPPydbxPqbErjH.jpg",
+      "/xTjxzaSfl00FSjZahuv8hmSEvaz.jpg"
+    ],
+    "backdrop_path": "/a2n6bKD7qhCPCAEALgsAhWOAQcc.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160,
+    "poster_sem_texto_path": "/3SHQl4fMGlLtKzfT342Ul51ztnm.jpg",
+    "poster_sem_texto_largura": 1992,
+    "poster_sem_texto_altura": 2988,
+    "galeria_stills": [
+      {
+        "still_path": "/a2n6bKD7qhCPCAEALgsAhWOAQcc.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/npFPqZeHlEPOlLEpykP6kuSsi6v.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/b1yXVhXXfK7qQTeAIvtSHovFImg.jpg",
+        "still_largura": 2366,
+        "still_altura": 1326
+      },
+      {
+        "still_path": "/AdWf6ZqKduTHEpPPydbxPqbErjH.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/jP4Z9Jy1NhfpDRjoFNmvlvSlzMd.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/bW8Qv0umLVwLsbjpgQqge3mJPWu.jpg",
+        "still_largura": 2135,
+        "still_altura": 1197
+      },
+      {
+        "still_path": "/1r852RqT6qRNsANITufI4EladuU.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/3kIElmfKLDjDuPcpSdjBg0eqFWu.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/97198mrsigjmTAEqdvAI0xwbu6p.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/bDm257qhqu4KVQBEzmxSTtsPgd.jpg",
+        "still_largura": 1440,
+        "still_altura": 811
+      },
+      {
+        "still_path": "/ibG2711GsUcT4kg4vHoXiCLkOzs.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/n8eHgmppQ98ODlJjpKWJVgfy1tY.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      }
+    ],
+    "ano_fonte": null,
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "gravity-2013",
+      "titulo_letterboxd": "Gravity",
+      "ano_letterboxd": 2013,
+      "tmdb_id_letterboxd": 49047,
+      "tmdb_id_escolhido": 49047,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "original_title",
+      "titulo_tmdb_correspondente": "Gravity",
+      "ano_tmdb": 2013,
+      "ano_divergente": false
+    },
+    "paises": [
+      "GB",
+      "US"
+    ]
+  },
+  "distribuicao": {
+    "n_notas_total": 949847,
+    "por_nivel": {
+      "0.5": 6455,
+      "1.0": 17083,
+      "1.5": 12235,
+      "2.0": 58858,
+      "2.5": 61891,
+      "3.0": 213664,
+      "3.5": 195147,
+      "4.0": 246908,
+      "4.5": 65285,
+      "5.0": 72321
+    },
+    "por_bucket": {
+      "negativas": 10,
+      "medianas": 29,
+      "positivas": 61
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "gravity-2013",
+    "coletado_em": "2026-12-08T08:47:04-03:00",
+    "versao_coletor": "importacao_manual",
+    "ordenacao_usada": "importacao_manual",
+    "histograma_bruto": {
+      "0.5": 6455,
+      "1.0": 17083,
+      "1.5": 12235,
+      "2.0": 58858,
+      "2.5": 61891,
+      "3.0": 213664,
+      "3.5": 195147,
+      "4.0": 246908,
+      "4.5": 65285,
+      "5.0": 72321
+    },
+    "total_notas": 949847,
+    "contagem_bruta_por_nivel": {
+      "0.5": 36,
+      "1.0": 36,
+      "1.5": 36,
+      "2.0": 36,
+      "2.5": 108,
+      "3.0": 108,
+      "3.5": 36,
+      "4.0": 36,
+      "4.5": 36,
+      "5.0": 36
+    },
+    "ano_lancamento": 2013,
+    "ano_fonte": "importacao_manual",
+    "identidade_letterboxd": {
+      "slug": "gravity-2013",
+      "titulo": "Gravity",
+      "ano": 2013,
+      "tmdb_id_letterboxd": 49047,
+      "fonte": "importacao_manual"
+    },
+    "importacao_manual": {
+      "origem": "importacao_manual",
+      "importado_em": "2026-12-15T03:44:30+00:00",
+      "arquivos": {
+        "meta": {
+          "nome": "meta.json",
+          "sha256": "e7448f24558185864e3a09363c061c75b1739e1a81afecfeb007402f1e580978"
+        },
+        "reviews": {
+          "nome": "reviews.jsonl",
+          "sha256": "79f1341975eddff46a88d4527a6162c78873933f30a044086f842ead80033a13"
+        }
+      },
+      "n_linhas_arquivo": 504,
+      "n_linhas_descartadas": 0,
+      "linhas_descartadas": [],
+      "n_duplicadas_no_arquivo": 0,
+      "n_ja_existentes_por_id": 0,
+      "n_ja_existentes_por_url": 0,
+      "n_novas": 504,
+      "n_reviews_convertidas_de_html": 0,
+      "formato": "espectro-export-v1",
+      "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+      "reviews_sem_data": 14,
+      "janela_temporal": "nao_calculada (depende de data)",
+      "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+      "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+      "texto": "integral declarado pelo exportador (truncada=false)",
+      "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+      "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+    },
+    "paises_tmdb": [
+      "GB",
+      "US"
+    ]
+  },
+  "origem_paginas": {},
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 37,
+      "composicao_alvo": {
+        "0.5": 3,
+        "1.0": 7,
+        "1.5": 5,
+        "2.0": 25
+      },
+      "composicao_atingida": {
+        "0.5": 8,
+        "1.0": 7,
+        "1.5": 12,
+        "2.0": 10
+      },
+      "cascata_por_degrau": {
+        "150": 37
+      },
+      "deficit_redistribuido": 12,
+      "distribuicao_pagina_origem": {
+        "n": 37,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 37,
+        "min": "2026-06-01",
+        "max": "2026-12-07",
+        "p5": "2026-09-26",
+        "p50": "2026-11-27",
+        "p95": "2026-12-07"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 8,
+          "n_alvo": 3,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 26,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 26,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 7,
+          "n_alvo": 7,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 3,
+          "n_descartadas_curtas": 26,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 3,
+            "abaixo_min_chars": 26,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 12,
+          "n_alvo": 5,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 4,
+          "n_descartadas_curtas": 20,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 4,
+            "abaixo_min_chars": 20,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 10,
+          "n_alvo": 25,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 24,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 24,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "roteiro fraco e falta de história",
+          "mencoes_aproximadas": 22,
+          "n_reviews_analisadas": 37,
+          "exemplo_parafraseado": "Reviews negativas afirmam que o filme tem pouco ou nenhum enredo, com uma premissa simples que não se desenvolve, e que a narrativa é arrastada e sem substância.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitas reviews negativas afirmam que o filme tem pouco ou nenhum enredo, com uma premissa simples que não se desenvolve, e que a narrativa é arrastada e sem substância."
+        },
+        {
+          "tema": "atuações ruins e diálogos ruins",
+          "mencoes_aproximadas": 14,
+          "n_reviews_analisadas": 37,
+          "exemplo_parafraseado": "Este grupo critica duramente a atuação de Sandra Bullock como pouco convincente e os diálogos como canhestros ou fora de tom, com falas que soam artificiais.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "ritmo lento e tédio",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 37,
+          "exemplo_parafraseado": "As reviews negativas descrevem o filme como entediante, com ritmo arrastado e cenas que se alongam sem necessidade, levando ao desinteresse.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "visual e som como únicos pontos positivos",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 37,
+          "exemplo_parafraseado": "Mesmo entre as reviews negativas, espectadores elogiam a fotografia, os efeitos visuais e o design de som como impressionantes, mas consideram que esses aspectos técnicos não compensam as falhas de roteiro e atuação.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Mesmo entre as reviews negativas, muitos elogiam a fotografia, os efeitos visuais e o design de som como impressionantes, mas consideram que esses aspectos técnicos não compensam as falhas de roteiro e atuação."
+        },
+        {
+          "tema": "personagem principal incompetente",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 37,
+          "exemplo_parafraseado": "Críticas apontam que a protagonista é retratada como excessivamente dependente e pouco inteligente, precisando de ajuda constante, o que soa implausível para uma astronauta treinada.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias críticas apontam que a protagonista é retratada como excessivamente dependente e pouco inteligente, precisando de ajuda constante, o que soa implausível para uma astronauta treinada."
+        },
+        {
+          "tema": "incoerências científicas e falta de realismo",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 37,
+          "exemplo_parafraseado": "Críticas mencionam que o filme apresenta situações fisicamente implausíveis e excesso de coincidências, o que quebra a imersão e soa artificial.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas críticas mencionam que o filme apresenta situações fisicamente implausíveis e excesso de coincidências, o que quebra a imersão e soa artificial."
+        }
+      ],
+      "observacao_geral": "As reviews negativas analisadas destacam principalmente o roteiro fraco, as atuações e diálogos ruins, e o ritmo lento, considerando o filme entediante e pouco envolvente. Apesar de elogiarem os aspectos visuais e sonoros, este grupo os vê como insuficientes para sustentar a experiência cinematográfica.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 10
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "completo",
+      "estado_piso": "completa",
+      "n_validas": 40,
+      "composicao_alvo": {
+        "2.5": 9,
+        "3.0": 31
+      },
+      "composicao_atingida": {
+        "2.5": 10,
+        "3.0": 30
+      },
+      "cascata_por_degrau": {
+        "150": 40
+      },
+      "deficit_redistribuido": 1,
+      "distribuicao_pagina_origem": {
+        "n": 40,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 40,
+        "min": "2026-09-08",
+        "max": "2026-12-08",
+        "p5": "2026-11-28",
+        "p50": "2026-12-03",
+        "p95": "2026-12-07"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 10,
+          "n_alvo": 9,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 7,
+          "n_descartadas_curtas": 70,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 7,
+            "abaixo_min_chars": 70,
+            "excedente_cota": 21,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 30,
+          "n_alvo": 31,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 4,
+          "n_descartadas_curtas": 74,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 4,
+            "abaixo_min_chars": 74,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "roteiro fraco e falta de desenvolvimento",
+          "mencoes_aproximadas": 18,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "O roteiro é apontado como decepcionante, pouco interessante e com momentos frustrantes, além de não desenvolver a protagonista o suficiente para que o público se importe com ela.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "visuais e fotografia impressionantes",
+          "mencoes_aproximadas": 16,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Os efeitos visuais, a fotografia e os longos planos sem cortes são elogiados como impressionantes e visualmente deslumbrantes, com destaque para as imagens da Terra e do espaço.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "ritmo arrastado ou monótono",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Reviews medianas consideram o filme entediante em certos momentos, com uma trama que parece básica e um ritmo que não prende a atenção.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews medianas consideram o filme entediante em vários momentos, com uma trama que parece básica e um ritmo que não prende a atenção."
+        },
+        {
+          "tema": "atuação de Sandra Bullock",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A atuação de Sandra Bullock divide opiniões: espectadores a consideram boa ou elogiável, enquanto outros acham que ela deixa a desejar e que a personagem não é cativante.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A atuação de Sandra Bullock divide opiniões: alguns a consideram boa ou elogiável, enquanto outros acham que ela deixa a desejar e que a personagem não é cativante."
+        },
+        {
+          "tema": "falta de realismo e furos de roteiro",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "Este grupo destaca que o filme tem momentos implausíveis e furos de roteiro que prejudicam a seriedade da história, com soluções convenientes demais para os problemas enfrentados.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "trilha sonora marcante",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 40,
+          "exemplo_parafraseado": "A trilha sonora é mencionada como um ponto positivo, elogiada por sua intensidade e por contribuir para a tensão do filme.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews medianas analisadas apontam um contraste entre a qualidade visual e a força do roteiro: os aspectos técnicos e a fotografia são amplamente elogiados, enquanto a escrita, o desenvolvimento de personagem e o ritmo recebem críticas. Este grupo destaca que, apesar do espetáculo visual, a história não consegue envolver ou convencer completamente.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 29
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 39,
+      "composicao_alvo": {
+        "3.5": 13,
+        "4.0": 17,
+        "4.5": 5,
+        "5.0": 5
+      },
+      "composicao_atingida": {
+        "3.5": 10,
+        "4.0": 7,
+        "4.5": 13,
+        "5.0": 9
+      },
+      "cascata_por_degrau": {
+        "150": 39
+      },
+      "deficit_redistribuido": 12,
+      "distribuicao_pagina_origem": {
+        "n": 39,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 37,
+        "min": "2019-01-04",
+        "max": "2026-12-07",
+        "p5": "2024-08-16",
+        "p50": "2026-12-05",
+        "p95": "2026-12-07"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 10,
+          "n_alvo": 13,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 25,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 25,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 7,
+          "n_alvo": 17,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 27,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 27,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 13,
+          "n_alvo": 5,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 22,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 22,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 9,
+          "n_alvo": 5,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 25,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 25,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Fotografia e efeitos visuais",
+          "mencoes_aproximadas": 31,
+          "n_reviews_analisadas": 39,
+          "exemplo_parafraseado": "As reviews positivas destacam a fotografia deslumbrante e os efeitos visuais impressionantes, com planos longos e contínuos que criam uma sensação de imersão realista no espaço.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Direção de Alfonso Cuarón",
+          "mencoes_aproximadas": 20,
+          "n_reviews_analisadas": 39,
+          "exemplo_parafraseado": "A direção de Cuarón é amplamente elogiada por sua ousadia e maestria, transformando uma premissa simples em uma experiência cinematográfica extraordinária.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Atuação de Sandra Bullock",
+          "mencoes_aproximadas": 18,
+          "n_reviews_analisadas": 39,
+          "exemplo_parafraseado": "Sandra Bullock é citada por sua atuação convincente e emocionalmente carregada, conduzindo o filme com grande intensidade.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Sandra Bullock é frequentemente citada por sua atuação convincente e emocionalmente carregada, conduzindo o filme com grande intensidade."
+        },
+        {
+          "tema": "Tensão e imersão",
+          "mencoes_aproximadas": 16,
+          "n_reviews_analisadas": 39,
+          "exemplo_parafraseado": "As reviews destacam a tensão constante e a sensação de perigo iminente, que mantêm o espectador na beira do assento durante toda a projeção.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Desenho de som e trilha sonora",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 39,
+          "exemplo_parafraseado": "O design de som e a trilha sonora são elogiados por sua eficácia em criar atmosfera e reforçar a imersão, especialmente nos momentos de silêncio e nas sequências de ação.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Simplicidade da história",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 39,
+          "exemplo_parafraseado": "Reviews positivas mencionam que a trama é simples e direta, mas que isso não compromete a experiência, sendo bem executada e envolvente.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews positivas mencionam que a trama é simples e direta, mas que isso não compromete a experiência, sendo bem executada e envolvente."
+        }
+      ],
+      "observacao_geral": "As reviews positivas apontam que este grupo valoriza principalmente os aspectos técnicos e visuais do filme, como a fotografia, os efeitos especiais e a direção de Cuarón, além da atuação de Sandra Bullock e da tensão construída. A história mais simples é vista como suficiente para sustentar a experiência, embora alguns indiquem que o roteiro poderia ser mais elaborado.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 61
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 37,
+      "limiar_pp": 23.74
+    },
+    "margem_lift_pp": 23.74,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 9,
+            "de_n": 37,
+            "freq_pct": 24.3,
+            "lift_pp": -3.9,
+            "acima_da_margem": false,
+            "tema": "ritmo lento e tédio",
+            "exemplo_parafraseado": "As reviews negativas descrevem o filme como entediante, com ritmo arrastado e cenas que se alongam sem necessidade, levando ao desinteresse.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 10,
+            "de_n": 40,
+            "freq_pct": 25.0,
+            "lift_pp": -3.2,
+            "acima_da_margem": false,
+            "tema": "ritmo arrastado ou monótono",
+            "exemplo_parafraseado": "Reviews medianas consideram o filme entediante em certos momentos, com uma trama que parece básica e um ritmo que não prende a atenção.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 11,
+            "de_n": 39,
+            "freq_pct": 28.2,
+            "lift_pp": 3.2,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 14,
+            "de_n": 37,
+            "freq_pct": 37.8,
+            "lift_pp": -3.2,
+            "acima_da_margem": false,
+            "tema": "atuações ruins e diálogos ruins",
+            "exemplo_parafraseado": "Este grupo critica duramente a atuação de Sandra Bullock como pouco convincente e os diálogos como canhestros ou fora de tom, com falas que soam artificiais.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 11,
+            "de_n": 40,
+            "freq_pct": 27.5,
+            "lift_pp": -13.5,
+            "acima_da_margem": false,
+            "tema": "atuação de Sandra Bullock",
+            "exemplo_parafraseado": "A atuação de Sandra Bullock divide opiniões: espectadores a consideram boa ou elogiável, enquanto outros acham que ela deixa a desejar e que a personagem não é cativante.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 16,
+            "de_n": 39,
+            "freq_pct": 41.0,
+            "lift_pp": 3.2,
+            "acima_da_margem": false,
+            "tema": "Atuação de Sandra Bullock",
+            "exemplo_parafraseado": "Sandra Bullock é citada por sua atuação convincente e emocionalmente carregada, conduzindo o filme com grande intensidade.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 18,
+            "de_n": 37,
+            "freq_pct": 48.6,
+            "lift_pp": -25.7,
+            "acima_da_margem": false,
+            "tema": "visual e som como únicos pontos positivos",
+            "exemplo_parafraseado": "Mesmo entre as reviews negativas, espectadores elogiam a fotografia, os efeitos visuais e o design de som como impressionantes, mas consideram que esses aspectos técnicos não compensam as falhas de roteiro e atuação.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 26,
+            "de_n": 40,
+            "freq_pct": 65.0,
+            "lift_pp": -9.4,
+            "acima_da_margem": false,
+            "tema": "visuais e fotografia impressionantes",
+            "exemplo_parafraseado": "Os efeitos visuais, a fotografia e os longos planos sem cortes são elogiados como impressionantes e visualmente deslumbrantes, com destaque para as imagens da Terra e do espaço.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 29,
+            "de_n": 39,
+            "freq_pct": 74.4,
+            "lift_pp": 9.4,
+            "acima_da_margem": false,
+            "tema": "Fotografia e efeitos visuais",
+            "exemplo_parafraseado": "As reviews positivas destacam a fotografia deslumbrante e os efeitos visuais impressionantes, com planos longos e contínuos que criam uma sensação de imersão realista no espaço.",
+            "temas_no_mesmo_eixo": [
+              "Direção de Alfonso Cuarón"
+            ]
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 29,
+            "de_n": 37,
+            "freq_pct": 78.4,
+            "lift_pp": -4.1,
+            "acima_da_margem": false,
+            "tema": "roteiro fraco e falta de história",
+            "exemplo_parafraseado": "Reviews negativas afirmam que o filme tem pouco ou nenhum enredo, com uma premissa simples que não se desenvolve, e que a narrativa é arrastada e sem substância.",
+            "temas_no_mesmo_eixo": [
+              "personagem principal incompetente",
+              "incoerências científicas e falta de realismo"
+            ]
+          },
+          "medianas": {
+            "mencoes": 33,
+            "de_n": 40,
+            "freq_pct": 82.5,
+            "lift_pp": 4.1,
+            "acima_da_margem": false,
+            "tema": "roteiro fraco e falta de desenvolvimento",
+            "exemplo_parafraseado": "O roteiro é apontado como decepcionante, pouco interessante e com momentos frustrantes, além de não desenvolver a protagonista o suficiente para que o público se importe com ela.",
+            "temas_no_mesmo_eixo": [
+              "falta de realismo e furos de roteiro"
+            ]
+          },
+          "positivas": {
+            "mencoes": 27,
+            "de_n": 39,
+            "freq_pct": 69.2,
+            "lift_pp": -13.3,
+            "acima_da_margem": false,
+            "tema": "Simplicidade da história",
+            "exemplo_parafraseado": "Reviews positivas mencionam que a trama é simples e direta, mas que isso não compromete a experiência, sendo bem executada e envolvente.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 9,
+            "de_n": 37,
+            "freq_pct": 24.3,
+            "lift_pp": -9.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 6,
+            "de_n": 40,
+            "freq_pct": 15.0,
+            "lift_pp": -18.3,
+            "acima_da_margem": false,
+            "tema": "trilha sonora marcante",
+            "exemplo_parafraseado": "A trilha sonora é mencionada como um ponto positivo, elogiada por sua intensidade e por contribuir para a tensão do filme.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 13,
+            "de_n": 39,
+            "freq_pct": 33.3,
+            "lift_pp": 9.0,
+            "acima_da_margem": false,
+            "tema": "Desenho de som e trilha sonora",
+            "exemplo_parafraseado": "O design de som e a trilha sonora são elogiados por sua eficácia em criar atmosfera e reforçar a imersão, especialmente nos momentos de silêncio e nas sequências de ação.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 5,
+            "de_n": 37,
+            "freq_pct": 13.5,
+            "lift_pp": -12.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 8,
+            "de_n": 40,
+            "freq_pct": 20.0,
+            "lift_pp": -5.6,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 10,
+            "de_n": 39,
+            "freq_pct": 25.6,
+            "lift_pp": 5.6,
+            "acima_da_margem": false,
+            "tema": "Tensão e imersão",
+            "exemplo_parafraseado": "As reviews destacam a tensão constante e a sensação de perigo iminente, que mantêm o espectador na beira do assento durante toda a projeção.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 20,
+            "de_n": 37,
+            "freq_pct": 54.1,
+            "lift_pp": -2.4,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 18,
+            "de_n": 40,
+            "freq_pct": 45.0,
+            "lift_pp": -11.4,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 22,
+            "de_n": 39,
+            "freq_pct": 56.4,
+            "lift_pp": 2.4,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 8,
+            "de_n": 37,
+            "freq_pct": 21.6,
+            "lift_pp": -13.4,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 14,
+            "de_n": 40,
+            "freq_pct": 35.0,
+            "lift_pp": 6.8,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 11,
+            "de_n": 39,
+            "freq_pct": 28.2,
+            "lift_pp": -6.8,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 11,
+            "de_n": 37,
+            "freq_pct": 29.7,
+            "lift_pp": -3.6,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 13,
+            "de_n": 40,
+            "freq_pct": 32.5,
+            "lift_pp": -0.8,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 13,
+            "de_n": 39,
+            "freq_pct": 33.3,
+            "lift_pp": 0.8,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 5,
+            "de_n": 37,
+            "freq_pct": 13.5,
+            "lift_pp": 5.8,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 1,
+            "de_n": 40,
+            "freq_pct": 2.5,
+            "lift_pp": -11.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 3,
+            "de_n": 39,
+            "freq_pct": 7.7,
+            "lift_pp": -5.8,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      }
+    ],
+    "contraste": "valorativo",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "execucoes/lotes/14-19-2026-12-15/gravity-2013/classificacao/consenso_verificado.jsonl",
+      "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  },
+  "proveniencia_llm": {
+    "sintese": {
+      "provider": "featherless",
+      "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "rotulagem": {
+      "provider": "featherless",
+      "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "classificacao": {
+      "fonte": "execucoes/lotes/14-19-2026-12-15/gravity-2013/classificacao/consenso_verificado.jsonl",
+      "sha256": "19408f78b2fb9bd3fd52c75441ff08da4755558aa715e1a76e2fb2e5508c362b"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "busca uma direção ousada que transforma uma premissa simples em experiência extraordinária",
+        "tema_origem": "POS-B",
+        "bucket_origem": "positivas",
+        "tema_texto": "Direção de Alfonso Cuarón",
+        "rotulo_forca": "cerca de metade"
+      },
+      {
+        "texto": "aceita uma trama simples e direta, desde que bem executada e envolvente",
+        "tema_origem": "POS-F",
+        "bucket_origem": "positivas",
+        "tema_texto": "Simplicidade da história",
+        "rotulo_forca": "muitos"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "evita atuação pouco convincente e diálogos canhestros que soam artificiais",
+        "tema_origem": "NEG-B",
+        "bucket_origem": "negativas",
+        "tema_texto": "atuações ruins e diálogos ruins",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "se irrita com uma cadência vagarosa e cenas que se esticam além do necessário",
+        "tema_origem": "NEG-C",
+        "bucket_origem": "negativas",
+        "tema_texto": "ritmo lento e tédio",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "não se contenta com fotografia e som impressionantes, embora falhem roteiro e atuação",
+        "tema_origem": "NEG-D",
+        "bucket_origem": "negativas",
+        "tema_texto": "visual e som como únicos pontos positivos",
+        "rotulo_forca": "muitos"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 61,
+        "peso_texto": "~61% das notas",
+        "nota_de_amostra": "amostra pequena"
+      },
+      "talvez_evite": {
+        "peso_pct": 10,
+        "peso_texto": "~10% das notas",
+        "nota_de_amostra": "amostra pequena"
+      }
+    },
+    "peso_meio": {
+      "pct": 29,
+      "texto": "~29% das notas ficaram no meio-termo"
+    },
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C",
+        "POS-F"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C",
+        "NEG-D"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-C"
+      ],
+      "talvez_evite": [
+        "NEG-A"
+      ]
+    },
+    "descartadas": [
+      {
+        "texto": "aprecia fotografia deslumbrante e efeitos visuais com planos longos que criam imersão",
+        "tema_origem": "POS-A",
+        "lado": "vale_a_pena",
+        "flags": [
+          "exemplo_verbatim"
+        ]
+      },
+      {
+        "texto": "valoriza uma atuação convincente e emocionalmente carregada conduzindo o filme com intensidade",
+        "tema_origem": "POS-C",
+        "lado": "vale_a_pena",
+        "flags": [
+          "exemplo_verbatim"
+        ]
+      },
+      {
+        "texto": "se incomoda com premissa simples que não se desenvolve e narrativa arrastada sem substância",
+        "tema_origem": "NEG-A",
+        "lado": "talvez_evite",
+        "flags": [
+          "exemplo_verbatim"
+        ]
+      }
+    ],
+    "sem_condicao_publicavel": [],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": {
+      "n_reprovadas": 4,
+      "n_aplicadas": 1,
+      "n_saltadas_pelo_modelo": 0,
+      "n_descartadas": 3,
+      "n_recusadas_pelo_modelo": 0
+    },
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 4,
+    "indice_escolhido": 1,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 8,
+        "n_flags": 7,
+        "flags": [
+          "comprimento",
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 8,
+        "n_flags": 4,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 8,
+        "n_flags": 8,
+        "flags": [
+          "comprimento",
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 17923,
+      "completion_tokens": 1222,
+      "cache_hit_tokens": 16512,
+      "cache_miss_tokens": 1411
+    },
+    "latencia_s": 13.07,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

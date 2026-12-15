@@ -1,0 +1,1326 @@
+{
+  "slug": "bruce-almighty",
+  "data_coleta": "2026-12-13T19:33:25-03:00",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 609199,
+  "reviews_url": "https://letterboxd.com/film/bruce-almighty/reviews/",
+  "ficha": {
+    "titulo": "Todo Poderoso",
+    "sinopse_oficial": "Apesar de sua popularidade e do amor de sua namorada, o repórter Bruce Nolan continua achando o mundo injusto. Depois de viver o pior dia de sua existência, Bruce evoca Deus com toda a raiva do mundo. Aos gritos, diz que Deus além de arruinar sua vida, ainda por cima, não cuida direito da humanidade. Então Deus, responde e concede ao jornalista todo o Seu poder.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Fantasia",
+      "Comédia"
+    ],
+    "duracao_min": 101,
+    "diretor": "Tom Shadyac",
+    "diretor_transliterado": false,
+    "ano": 2003,
+    "data_estreia": "2003-05-23",
+    "fonte": "tmdb",
+    "tmdb_id": 310,
+    "tmdb_fetched_at": "2026-12-15T03:16:24+00:00",
+    "poster_path": "/wcA8udbEqqU5tPzsyqyZCDX6OwI.jpg",
+    "poster_largura": 2000,
+    "poster_altura": 3000,
+    "backdrop_paths": [
+      "/m0eJc9CwCy5nowYQdNEaxkHHmj4.jpg",
+      "/cgjLr9VVQzp0mYQ6IUc3JlZ8Frp.jpg",
+      "/r5YJIeyLI7wjQRWG2dk7qmQciB6.jpg",
+      "/llyfug8S5O3ha3pfZpdKKmOqg4t.jpg",
+      "/vZh2ZoBMyAiH8vYGqadyMBX50Gc.jpg",
+      "/eEovYXn2zK07G4sKvGpXEMuQI04.jpg",
+      "/uN1MfnTKriptf9X05R3AWzfPyTp.jpg",
+      "/k65ElchI7U5bCysT5nGPGtID5sJ.jpg",
+      "/mgWXVfSelNlKipUg3D5B4V7rbqr.jpg",
+      "/m8U6hf49rciCZ7FXpn3oLeRekMC.jpg"
+    ],
+    "backdrop_path": "/m0eJc9CwCy5nowYQdNEaxkHHmj4.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160,
+    "poster_sem_texto_path": "/3UGG2RzUFjhefN6Z5ePxEkyABq0.jpg",
+    "poster_sem_texto_largura": 1000,
+    "poster_sem_texto_altura": 1500,
+    "galeria_stills": [
+      {
+        "still_path": "/m0eJc9CwCy5nowYQdNEaxkHHmj4.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/c5tdADP7emP6EvKdQi3Ir4V6E4t.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/vZh2ZoBMyAiH8vYGqadyMBX50Gc.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/5rCTT8bHWRWRjGYwFKOuPOFfuYg.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/k65ElchI7U5bCysT5nGPGtID5sJ.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/mgWXVfSelNlKipUg3D5B4V7rbqr.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/mTmELtUOWKi6Kv5DDKIMPbIDerg.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/3I41dyZih2ntqxC3LY77ZtgBdFm.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/eBCRE9jy0jynUVVHw4YNSmyAwT9.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/rM67wZAB2fcVfquSGwVBcnfYJ0U.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/y7IYya6Jeh52AMAybaOyPcEXcSW.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/1u7d9eob9D7FYLq8aclaCew0DwO.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      }
+    ],
+    "ano_fonte": null,
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "bruce-almighty",
+      "titulo_letterboxd": "Bruce Almighty",
+      "ano_letterboxd": 2003,
+      "tmdb_id_letterboxd": 310,
+      "tmdb_id_escolhido": 310,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "original_title",
+      "titulo_tmdb_correspondente": "Bruce Almighty",
+      "ano_tmdb": 2003,
+      "ano_divergente": false
+    },
+    "paises": [
+      "US"
+    ]
+  },
+  "distribuicao": {
+    "n_notas_total": 609199,
+    "por_nivel": {
+      "0.5": 2332,
+      "1.0": 7628,
+      "1.5": 8892,
+      "2.0": 41986,
+      "2.5": 61923,
+      "3.0": 188230,
+      "3.5": 133843,
+      "4.0": 108779,
+      "4.5": 19193,
+      "5.0": 36393
+    },
+    "por_bucket": {
+      "negativas": 10,
+      "medianas": 41,
+      "positivas": 49
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "bruce-almighty",
+    "coletado_em": "2026-12-13T19:33:25-03:00",
+    "versao_coletor": "importacao_manual",
+    "ordenacao_usada": "importacao_manual",
+    "histograma_bruto": {
+      "0.5": 2332,
+      "1.0": 7628,
+      "1.5": 8892,
+      "2.0": 41986,
+      "2.5": 61923,
+      "3.0": 188230,
+      "3.5": 133843,
+      "4.0": 108779,
+      "4.5": 19193,
+      "5.0": 36393
+    },
+    "total_notas": 609199,
+    "contagem_bruta_por_nivel": {
+      "0.5": 36,
+      "1.0": 36,
+      "1.5": 36,
+      "2.0": 36,
+      "2.5": 108,
+      "3.0": 108,
+      "3.5": 36,
+      "4.0": 36,
+      "4.5": 36,
+      "5.0": 36
+    },
+    "ano_lancamento": 2003,
+    "ano_fonte": "importacao_manual",
+    "identidade_letterboxd": {
+      "slug": "bruce-almighty",
+      "titulo": "Bruce Almighty",
+      "ano": 2003,
+      "tmdb_id_letterboxd": 310,
+      "fonte": "importacao_manual"
+    },
+    "importacao_manual": {
+      "origem": "importacao_manual",
+      "importado_em": "2026-12-15T03:44:32+00:00",
+      "arquivos": {
+        "meta": {
+          "nome": "meta.json",
+          "sha256": "c8caab17e02ea45672af4c5c60085322a891bbea63a4594c1257156fe62b5083"
+        },
+        "reviews": {
+          "nome": "reviews.jsonl",
+          "sha256": "ed24ce1ce7cd0510c81b1ed24b164ae7fd0b9fc58dc6a093a06f1e8c3695ea1d"
+        }
+      },
+      "n_linhas_arquivo": 504,
+      "n_linhas_descartadas": 0,
+      "linhas_descartadas": [],
+      "n_duplicadas_no_arquivo": 0,
+      "n_ja_existentes_por_id": 0,
+      "n_ja_existentes_por_url": 0,
+      "n_novas": 504,
+      "n_reviews_convertidas_de_html": 0,
+      "formato": "espectro-export-v1",
+      "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+      "reviews_sem_data": 22,
+      "janela_temporal": "nao_calculada (depende de data)",
+      "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+      "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+      "texto": "integral declarado pelo exportador (truncada=false)",
+      "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+      "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+    },
+    "paises_tmdb": [
+      "US"
+    ]
+  },
+  "origem_paginas": {},
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 28,
+      "composicao_alvo": {
+        "0.5": 2,
+        "1.0": 5,
+        "1.5": 6,
+        "2.0": 27
+      },
+      "composicao_atingida": {
+        "0.5": 6,
+        "1.0": 10,
+        "1.5": 6,
+        "2.0": 6
+      },
+      "cascata_por_degrau": {
+        "150": 28
+      },
+      "deficit_redistribuido": 9,
+      "distribuicao_pagina_origem": {
+        "n": 28,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 27,
+        "min": "2004-09-28",
+        "max": "2026-12-13",
+        "p5": "2013-10-12",
+        "p50": "2026-11-01",
+        "p95": "2026-12-11"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 6,
+          "n_alvo": 2,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 29,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 29,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 10,
+          "n_alvo": 5,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 26,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 26,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 6,
+          "n_alvo": 6,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 30,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 30,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 6,
+          "n_alvo": 27,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 29,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 29,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Personagem principal detestável",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 28,
+          "exemplo_parafraseado": "O protagonista é descrito como insuportável, egocêntrico e manipulador, com um humor que soa como provocação disfarçada, tornando difícil torcer por ele.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Mensagem religiosa e moral forçada",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 28,
+          "exemplo_parafraseado": "O filme é visto como uma peça cristã disfarçada de comédia, com uma moral sobre querer divino que soa condescendente e desagradável para quem não compartilha da fé.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Roteiro fraco e premissa desperdiçada",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 28,
+          "exemplo_parafraseado": "A história é considerada rasa e sem criatividade, com piadas sem graça e uma premissa interessante que não se sustenta, resultando em um filme entediante.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Atuação exagerada de Jim Carrey",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 28,
+          "exemplo_parafraseado": "A performance de Jim Carrey é vista como excessiva, com expressões faciais e trejeitos que geram desconforto em vez de riso.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Tratamento problemático das mulheres",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 28,
+          "exemplo_parafraseado": "O longa é criticado por usar a personagem feminina de forma utilitária e por retratar comportamentos de controle e ciúme como algo aceitável.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Tom datado e constrangedor",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 28,
+          "exemplo_parafraseado": "A comédia é percebida como pertencente a uma era de humor que envelheceu mal, com situações sexuais desconfortáveis e piadas que hoje soam forçadas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews negativas apontam para um forte desagrado com o protagonista e com a mensagem religiosa do filme, além de considerarem o roteiro fraco e o humor datado. Este grupo destaca que a premissa poderia render algo melhor, mas a execução e a atuação exagerada tornam a experiência desagradável.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 10
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 39,
+      "composicao_alvo": {
+        "2.5": 10,
+        "3.0": 30
+      },
+      "composicao_atingida": {
+        "2.5": 17,
+        "3.0": 22
+      },
+      "cascata_por_degrau": {
+        "150": 39
+      },
+      "deficit_redistribuido": 7,
+      "distribuicao_pagina_origem": {
+        "n": 39,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 35,
+        "min": "2026-11-07",
+        "max": "2026-12-13",
+        "p5": "2026-11-16",
+        "p50": "2026-12-06",
+        "p95": "2026-12-13"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 17,
+          "n_alvo": 10,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 89,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 89,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 22,
+          "n_alvo": 30,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 84,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 84,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Atuação de Jim Carrey",
+          "mencoes_aproximadas": 22,
+          "n_reviews_analisadas": 39,
+          "exemplo_parafraseado": "Reviews medianas elogiam o talento cômico de Jim Carrey, mas reviews acham seu estilo exagerado e repetitivo, enquanto outras consideram que ele segura o filme.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitas reviews medianas elogiam o talento cômico de Jim Carrey, mas algumas acham seu estilo exagerado e repetitivo, enquanto outras consideram que ele segura o filme."
+        },
+        {
+          "tema": "Personagem Bruce desagradável",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 39,
+          "exemplo_parafraseado": "Reviews medianas criticam o protagonista por ser egocêntrico e maldoso, tornando difícil torcer por ele, mesmo com o arco de redenção.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias reviews medianas criticam o protagonista por ser egocêntrico e maldoso, tornando difícil torcer por ele, mesmo com o arco de redenção."
+        },
+        {
+          "tema": "Humor e comédia",
+          "mencoes_aproximadas": 11,
+          "n_reviews_analisadas": 39,
+          "exemplo_parafraseado": "Reviews medianas consideram o humor eficaz em certos momentos, outras acham as piadas fracas ou excessivamente exageradas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews medianas consideram o humor eficaz em vários momentos, outras acham as piadas fracas ou excessivamente exageradas."
+        },
+        {
+          "tema": "Mensagem e tom religioso",
+          "mencoes_aproximadas": 10,
+          "n_reviews_analisadas": 39,
+          "exemplo_parafraseado": "Este grupo de reviews medianas aponta que o filme se torna preachy ou religioso, com uma mensagem sobre responsabilidade que pode soar superficial.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Este grupo de reviews medianas frequentemente aponta que o filme se torna preachy ou religioso, com uma mensagem sobre responsabilidade que pode soar superficial."
+        },
+        {
+          "tema": "Roteiro e desenvolvimento da história",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 39,
+          "exemplo_parafraseado": "Reviews medianas mencionam que a premissa criativa não é totalmente aproveitada, com uma trama que decai na segunda metade e lições pouco desenvolvidas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Morgan Freeman como Deus",
+          "mencoes_aproximadas": 9,
+          "n_reviews_analisadas": 39,
+          "exemplo_parafraseado": "A escalação de Morgan Freeman para o papel de Deus é amplamente elogiada como acertada e carismática, sendo um dos pontos altos para este grupo.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews medianas destacam a atuação de Jim Carrey e a presença de Morgan Freeman, mas criticam o protagonista desagradável, o humor irregular e a mensagem religiosa superficial. Este grupo considera o filme divertido em partes, porém com um roteiro que não desenvolve todo o seu potencial.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 41
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 23,
+      "composicao_alvo": {
+        "3.5": 18,
+        "4.0": 15,
+        "4.5": 2,
+        "5.0": 5
+      },
+      "composicao_atingida": {
+        "3.5": 4,
+        "4.0": 5,
+        "4.5": 8,
+        "5.0": 6
+      },
+      "cascata_por_degrau": {
+        "150": 23
+      },
+      "deficit_redistribuido": 7,
+      "distribuicao_pagina_origem": {
+        "n": 23,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 21,
+        "min": "2026-03-08",
+        "max": "2026-12-13",
+        "p5": "2026-11-26",
+        "p50": "2026-12-09",
+        "p95": "2026-12-13"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 4,
+          "n_alvo": 18,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 31,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 31,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 5,
+          "n_alvo": 15,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 29,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 29,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 8,
+          "n_alvo": 2,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 28,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 28,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 6,
+          "n_alvo": 5,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 30,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 30,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Atuação de Jim Carrey",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 23,
+          "exemplo_parafraseado": "Este grupo elogia a energia cômica e a timing de Jim Carrey, destacando como ele transforma situações simples em momentos hilários.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Mensagem e reflexão",
+          "mencoes_aproximadas": 11,
+          "n_reviews_analisadas": 23,
+          "exemplo_parafraseado": "As reviews positivas apontam que, apesar do tom cômico, o filme traz uma mensagem sobre gratidão, responsabilidade e valorização do que se tem.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Atuação de Morgan Freeman",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 23,
+          "exemplo_parafraseado": "Este grupo destaca a presença calma e carismática de Morgan Freeman como Deus, elogiando sua atuação e aura única.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Química do elenco",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 23,
+          "exemplo_parafraseado": "As reviews positivas mencionam a química entre os atores, especialmente a interação entre Jim Carrey e Morgan Freeman, e o calor trazido por Jennifer Aniston.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Humor e diversão",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 23,
+          "exemplo_parafraseado": "Este grupo considera o filme muito engraçado e divertido, com situações absurdas que garantem boas risadas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Roteiro e evolução do personagem",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 23,
+          "exemplo_parafraseado": "As reviews positivas elogiam a jornada de amadurecimento do protagonista e a forma como a história equilibra comédia e momentos mais sérios.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews positivas destacam principalmente a atuação cômica de Jim Carrey, a presença marcante de Morgan Freeman e a mensagem reflexiva sobre gratidão e responsabilidade. Este grupo considera o filme divertido e com um toque emocional que agrada.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 49
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 23,
+      "limiar_pp": 30.11
+    },
+    "margem_lift_pp": 30.11,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 2,
+            "de_n": 28,
+            "freq_pct": 7.1,
+            "lift_pp": -1.6,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 1,
+            "de_n": 39,
+            "freq_pct": 2.6,
+            "lift_pp": -6.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 2,
+            "de_n": 23,
+            "freq_pct": 8.7,
+            "lift_pp": 1.6,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 9,
+            "de_n": 28,
+            "freq_pct": 32.1,
+            "lift_pp": -42.2,
+            "acima_da_margem": false,
+            "tema": "Atuação exagerada de Jim Carrey",
+            "exemplo_parafraseado": "A performance de Jim Carrey é vista como excessiva, com expressões faciais e trejeitos que geram desconforto em vez de riso.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 29,
+            "de_n": 39,
+            "freq_pct": 74.4,
+            "lift_pp": 13.5,
+            "acima_da_margem": false,
+            "tema": "Atuação de Jim Carrey",
+            "exemplo_parafraseado": "Reviews medianas elogiam o talento cômico de Jim Carrey, mas reviews acham seu estilo exagerado e repetitivo, enquanto outras consideram que ele segura o filme.",
+            "temas_no_mesmo_eixo": [
+              "Morgan Freeman como Deus"
+            ]
+          },
+          "positivas": {
+            "mencoes": 14,
+            "de_n": 23,
+            "freq_pct": 60.9,
+            "lift_pp": -13.5,
+            "acima_da_margem": false,
+            "tema": "Atuação de Jim Carrey",
+            "exemplo_parafraseado": "Este grupo elogia a energia cômica e a timing de Jim Carrey, destacando como ele transforma situações simples em momentos hilários.",
+            "temas_no_mesmo_eixo": [
+              "Atuação de Morgan Freeman",
+              "Química do elenco"
+            ]
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 1,
+            "de_n": 28,
+            "freq_pct": 3.6,
+            "lift_pp": -1.6,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 2,
+            "de_n": 39,
+            "freq_pct": 5.1,
+            "lift_pp": 1.6,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 0,
+            "de_n": 23,
+            "freq_pct": 0.0,
+            "lift_pp": -5.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 19,
+            "de_n": 28,
+            "freq_pct": 67.9,
+            "lift_pp": -1.7,
+            "acima_da_margem": false,
+            "tema": "Personagem principal detestável",
+            "exemplo_parafraseado": "O protagonista é descrito como insuportável, egocêntrico e manipulador, com um humor que soa como provocação disfarçada, tornando difícil torcer por ele.",
+            "temas_no_mesmo_eixo": [
+              "Roteiro fraco e premissa desperdiçada"
+            ]
+          },
+          "medianas": {
+            "mencoes": 27,
+            "de_n": 39,
+            "freq_pct": 69.2,
+            "lift_pp": -0.3,
+            "acima_da_margem": false,
+            "tema": "Personagem Bruce desagradável",
+            "exemplo_parafraseado": "Reviews medianas criticam o protagonista por ser egocêntrico e maldoso, tornando difícil torcer por ele, mesmo com o arco de redenção.",
+            "temas_no_mesmo_eixo": [
+              "Roteiro e desenvolvimento da história"
+            ]
+          },
+          "positivas": {
+            "mencoes": 16,
+            "de_n": 23,
+            "freq_pct": 69.6,
+            "lift_pp": 0.3,
+            "acima_da_margem": false,
+            "tema": "Roteiro e evolução do personagem",
+            "exemplo_parafraseado": "As reviews positivas elogiam a jornada de amadurecimento do protagonista e a forma como a história equilibra comédia e momentos mais sérios.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 8,
+            "de_n": 28,
+            "freq_pct": 28.6,
+            "lift_pp": -23.6,
+            "acima_da_margem": false,
+            "tema": "Tom datado e constrangedor",
+            "exemplo_parafraseado": "A comédia é percebida como pertencente a uma era de humor que envelheceu mal, com situações sexuais desconfortáveis e piadas que hoje soam forçadas.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 19,
+            "de_n": 39,
+            "freq_pct": 48.7,
+            "lift_pp": -3.5,
+            "acima_da_margem": false,
+            "tema": "Humor e comédia",
+            "exemplo_parafraseado": "Reviews medianas consideram o humor eficaz em certos momentos, outras acham as piadas fracas ou excessivamente exageradas.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 12,
+            "de_n": 23,
+            "freq_pct": 52.2,
+            "lift_pp": 3.5,
+            "acima_da_margem": false,
+            "tema": "Humor e diversão",
+            "exemplo_parafraseado": "Este grupo considera o filme muito engraçado e divertido, com situações absurdas que garantem boas risadas.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 10,
+            "de_n": 28,
+            "freq_pct": 35.7,
+            "lift_pp": 15.2,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 8,
+            "de_n": 39,
+            "freq_pct": 20.5,
+            "lift_pp": -15.2,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 3,
+            "de_n": 23,
+            "freq_pct": 13.0,
+            "lift_pp": -22.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 4,
+            "de_n": 28,
+            "freq_pct": 14.3,
+            "lift_pp": -19.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 13,
+            "de_n": 39,
+            "freq_pct": 33.3,
+            "lift_pp": 15.9,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 4,
+            "de_n": 23,
+            "freq_pct": 17.4,
+            "lift_pp": -15.9,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 7,
+            "de_n": 28,
+            "freq_pct": 25.0,
+            "lift_pp": -16.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 16,
+            "de_n": 39,
+            "freq_pct": 41.0,
+            "lift_pp": 16.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 5,
+            "de_n": 23,
+            "freq_pct": 21.7,
+            "lift_pp": -19.3,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 15,
+            "de_n": 28,
+            "freq_pct": 53.6,
+            "lift_pp": 14.4,
+            "acima_da_margem": false,
+            "tema": "Mensagem religiosa e moral forçada",
+            "exemplo_parafraseado": "O filme é visto como uma peça cristã disfarçada de comédia, com uma moral sobre querer divino que soa condescendente e desagradável para quem não compartilha da fé.",
+            "temas_no_mesmo_eixo": [
+              "Tratamento problemático das mulheres"
+            ]
+          },
+          "medianas": {
+            "mencoes": 12,
+            "de_n": 39,
+            "freq_pct": 30.8,
+            "lift_pp": -22.8,
+            "acima_da_margem": false,
+            "tema": "Mensagem e tom religioso",
+            "exemplo_parafraseado": "Este grupo de reviews medianas aponta que o filme se torna preachy ou religioso, com uma mensagem sobre responsabilidade que pode soar superficial.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 9,
+            "de_n": 23,
+            "freq_pct": 39.1,
+            "lift_pp": -14.4,
+            "acima_da_margem": false,
+            "tema": "Mensagem e reflexão",
+            "exemplo_parafraseado": "As reviews positivas apontam que, apesar do tom cômico, o filme traz uma mensagem sobre gratidão, responsabilidade e valorização do que se tem.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": null,
+          "positivas": null
+        }
+      }
+    ],
+    "contraste": "valorativo",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "execucoes/lotes/14-19-2026-12-15/bruce-almighty/classificacao/consenso_verificado.jsonl",
+      "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  },
+  "proveniencia_llm": {
+    "sintese": {
+      "provider": "featherless",
+      "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "rotulagem": {
+      "provider": "featherless",
+      "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "classificacao": {
+      "fonte": "execucoes/lotes/14-19-2026-12-15/bruce-almighty/classificacao/consenso_verificado.jsonl",
+      "sha256": "98d4f2b02d51ef485e7290fd7c385ab9db0444f6d3b357db4ebc3af905cc75ea"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "aprecia uma energia cômica que torna o trivial engraçado",
+        "tema_origem": "POS-A",
+        "bucket_origem": "positivas",
+        "tema_texto": "Atuação de Jim Carrey",
+        "rotulo_forca": "cerca de metade"
+      },
+      {
+        "texto": "busca, apesar do tom cômico, uma reflexão sobre gratidão e responsabilidade",
+        "tema_origem": "POS-B",
+        "bucket_origem": "positivas",
+        "tema_texto": "Mensagem e reflexão",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "valoriza uma presença calma e carismática com aura única em cena",
+        "tema_origem": "POS-C",
+        "bucket_origem": "positivas",
+        "tema_texto": "Atuação de Morgan Freeman",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "se interessa pela jornada de amadurecimento do protagonista entre comédia e momentos sérios",
+        "tema_origem": "POS-F",
+        "bucket_origem": "positivas",
+        "tema_texto": "Roteiro e evolução do personagem",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "se incomoda com um protagonista egocêntrico e manipulador por quem é difícil torcer",
+        "tema_origem": "NEG-A",
+        "bucket_origem": "negativas",
+        "tema_texto": "Personagem principal detestável",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "evita uma premissa interessante que não se sustenta, com piadas sem graça",
+        "tema_origem": "NEG-C",
+        "bucket_origem": "negativas",
+        "tema_texto": "Roteiro fraco e premissa desperdiçada",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "se incomoda com trejeitos e expressões faciais excessivas, mais desconfortáveis que engraçadas",
+        "tema_origem": "NEG-D",
+        "bucket_origem": "negativas",
+        "tema_texto": "Atuação exagerada de Jim Carrey",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 49,
+        "peso_texto": "~49% das notas",
+        "nota_de_amostra": "amostra pequena"
+      },
+      "talvez_evite": {
+        "peso_pct": 10,
+        "peso_texto": "~10% das notas",
+        "nota_de_amostra": "amostra pequena"
+      }
+    },
+    "peso_meio": {
+      "pct": 41,
+      "texto": "~41% das notas ficaram no meio-termo"
+    },
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C",
+        "POS-F"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C",
+        "NEG-D"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [],
+      "talvez_evite": [
+        "NEG-B"
+      ]
+    },
+    "descartadas": [
+      {
+        "texto": "dispensa uma moral sobre querer divino que soa condescendente",
+        "tema_origem": "NEG-B",
+        "lado": "talvez_evite",
+        "flags": [
+          "exemplo_verbatim"
+        ]
+      }
+    ],
+    "sem_condicao_publicavel": [],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": {
+      "n_reprovadas": 3,
+      "n_aplicadas": 3,
+      "n_saltadas_pelo_modelo": 0,
+      "n_descartadas": 0,
+      "n_recusadas_pelo_modelo": 0
+    },
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 4,
+    "indice_escolhido": 1,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 8,
+        "n_flags": 5,
+        "flags": [
+          "cliche",
+          "comprimento",
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 8,
+        "n_flags": 4,
+        "flags": [
+          "comprimento",
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 8,
+        "n_flags": 6,
+        "flags": [
+          "cliche",
+          "comprimento",
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 17373,
+      "completion_tokens": 1129,
+      "cache_hit_tokens": 16128,
+      "cache_miss_tokens": 1245
+    },
+    "latencia_s": 14.8,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

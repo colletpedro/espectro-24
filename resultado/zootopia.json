@@ -1,0 +1,1310 @@
+{
+  "slug": "zootopia",
+  "data_coleta": "2026-12-13T16:35:38-03:00",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 2338006,
+  "reviews_url": "https://letterboxd.com/film/zootopia/reviews/",
+  "ficha": {
+    "titulo": "Zootopia: Essa Cidade é o Bicho",
+    "sinopse_oficial": "Em uma cidade de animais antropomórficos, uma raposa fugitiva vigarista e um coelho policial recruta precisam trabalhar juntos para desvendar uma conspiração.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Animação",
+      "Aventura",
+      "Família",
+      "Comédia"
+    ],
+    "duracao_min": 108,
+    "diretor": "Byron Howard",
+    "diretor_transliterado": false,
+    "ano": 2016,
+    "data_estreia": "2016-02-11",
+    "fonte": "tmdb",
+    "tmdb_id": 269149,
+    "tmdb_fetched_at": "2026-12-15T03:27:15+00:00",
+    "poster_path": "/27Ko4be7CeFmq2hVN7lp7TWG1sd.jpg",
+    "poster_largura": 2000,
+    "poster_altura": 3000,
+    "backdrop_paths": [
+      "/9tOkjBEiiGcaClgJFtwocStZvIT.jpg",
+      "/p2fRZzxla6NoRbIH2KOZq0gHb5S.jpg",
+      "/lgfoNa0kYgqDQC0k4xpGtY8Bw3r.jpg",
+      "/7A8xPRmiJV0Jp23gBqNkTOuYy4V.jpg",
+      "/lEQDD5ntxEVH85DLKSIOQ6M5Dlc.jpg",
+      "/uy4s1b0taM14zpyjpwVjUA7xYZH.jpg",
+      "/msjKv9yh7piKhIPg6UwjqmRqbWM.jpg",
+      "/3aAV0sWY3NowjZP0OwWTIV4Z7vB.jpg",
+      "/4tjnRmTrFQd0zkJ8MMWwzL6s0Le.jpg",
+      "/mlZQP8jCjAZ8zY27vRFleQ5WKwx.jpg"
+    ],
+    "backdrop_path": "/9tOkjBEiiGcaClgJFtwocStZvIT.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160,
+    "poster_sem_texto_path": "/69VMA7Ioc5Bdc0WBT1a8HSq7adZ.jpg",
+    "poster_sem_texto_largura": 2000,
+    "poster_sem_texto_altura": 3000,
+    "galeria_stills": [
+      {
+        "still_path": "/9tOkjBEiiGcaClgJFtwocStZvIT.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/p2fRZzxla6NoRbIH2KOZq0gHb5S.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/6MiNruSzZI3EUlqTW9VdESmNgTK.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/zUtjxddTcU3FjTlxPMwHyr27h7V.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/ApJNL95MywEPMIg05Cd5Uo1meIP.jpg",
+        "still_largura": 1280,
+        "still_altura": 720
+      },
+      {
+        "still_path": "/5aXKpLlgtyW14i9dl1Chj75RXeo.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/9alksxPvecZKSHbH38qvZTnx1BG.jpg",
+        "still_largura": 1423,
+        "still_altura": 800
+      },
+      {
+        "still_path": "/cNIaDYuo6GxK5uDA26C4GQdE3lL.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/eMDN5wqiF9Hrm7qTsssKEPGSo3S.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/jQnl3LNjQqrhYEY7TvaaPN3PzbZ.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/pfj9o3viwl5lGgREBiZEWlRIhEI.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/rgcgV2Qyd0cVu8SasknQfLUyEgd.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      }
+    ],
+    "ano_fonte": null,
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "zootopia",
+      "titulo_letterboxd": "Zootopia",
+      "ano_letterboxd": 2016,
+      "tmdb_id_letterboxd": 269149,
+      "tmdb_id_escolhido": 269149,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "original_title",
+      "titulo_tmdb_correspondente": "Zootopia",
+      "ano_tmdb": 2016,
+      "ano_divergente": false
+    },
+    "paises": [
+      "US"
+    ]
+  },
+  "distribuicao": {
+    "n_notas_total": 2338006,
+    "por_nivel": {
+      "0.5": 4189,
+      "1.0": 12332,
+      "1.5": 10790,
+      "2.0": 65351,
+      "2.5": 82821,
+      "3.0": 402141,
+      "3.5": 427519,
+      "4.0": 744146,
+      "4.5": 196969,
+      "5.0": 391748
+    },
+    "por_bucket": {
+      "negativas": 4,
+      "medianas": 21,
+      "positivas": 75
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "zootopia",
+    "coletado_em": "2026-12-13T16:35:38-03:00",
+    "versao_coletor": "importacao_manual",
+    "ordenacao_usada": "importacao_manual",
+    "histograma_bruto": {
+      "0.5": 4189,
+      "1.0": 12332,
+      "1.5": 10790,
+      "2.0": 65351,
+      "2.5": 82821,
+      "3.0": 402141,
+      "3.5": 427519,
+      "4.0": 744146,
+      "4.5": 196969,
+      "5.0": 391748
+    },
+    "total_notas": 2338006,
+    "contagem_bruta_por_nivel": {
+      "0.5": 36,
+      "1.0": 36,
+      "1.5": 36,
+      "2.0": 36,
+      "2.5": 108,
+      "3.0": 108,
+      "3.5": 36,
+      "4.0": 36,
+      "4.5": 36,
+      "5.0": 36
+    },
+    "ano_lancamento": 2016,
+    "ano_fonte": "importacao_manual",
+    "identidade_letterboxd": {
+      "slug": "zootopia",
+      "titulo": "Zootopia",
+      "ano": 2016,
+      "tmdb_id_letterboxd": 269149,
+      "fonte": "importacao_manual"
+    },
+    "importacao_manual": {
+      "origem": "importacao_manual",
+      "importado_em": "2026-12-15T03:44:31+00:00",
+      "arquivos": {
+        "meta": {
+          "nome": "meta.json",
+          "sha256": "209ff0f15374d6c4ccd1aeb1e4da1d293d9eca3efe7e6db826bc89e75507db4e"
+        },
+        "reviews": {
+          "nome": "reviews.jsonl",
+          "sha256": "93b062f9529eab497cab2c1eceae38f1bd2a4d4414295701612e471292c632e5"
+        }
+      },
+      "n_linhas_arquivo": 504,
+      "n_linhas_descartadas": 0,
+      "linhas_descartadas": [],
+      "n_duplicadas_no_arquivo": 0,
+      "n_ja_existentes_por_id": 0,
+      "n_ja_existentes_por_url": 0,
+      "n_novas": 504,
+      "n_reviews_convertidas_de_html": 0,
+      "formato": "espectro-export-v1",
+      "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+      "reviews_sem_data": 42,
+      "janela_temporal": "nao_calculada (depende de data)",
+      "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+      "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+      "texto": "integral declarado pelo exportador (truncada=false)",
+      "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+      "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+    },
+    "paises_tmdb": [
+      "US"
+    ]
+  },
+  "origem_paginas": {},
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 21,
+      "composicao_alvo": {
+        "0.5": 2,
+        "1.0": 5,
+        "1.5": 5,
+        "2.0": 28
+      },
+      "composicao_atingida": {
+        "0.5": 4,
+        "1.0": 6,
+        "1.5": 2,
+        "2.0": 9
+      },
+      "cascata_por_degrau": {
+        "150": 21
+      },
+      "deficit_redistribuido": 3,
+      "distribuicao_pagina_origem": {
+        "n": 21,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 21,
+        "min": "2016-02-17",
+        "max": "2026-12-07",
+        "p5": "2016-03-25",
+        "p50": "2026-10-02",
+        "p95": "2026-11-22"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 4,
+          "n_alvo": 2,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 32,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 32,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 6,
+          "n_alvo": 5,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 30,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 30,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 2,
+          "n_alvo": 5,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 34,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 34,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 9,
+          "n_alvo": 28,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 26,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 26,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Alegoria racial problemática",
+          "mencoes_aproximadas": 11,
+          "n_reviews_analisadas": 21,
+          "exemplo_parafraseado": "Este grupo considera que a metáfora sobre preconceito é confusa e prejudicial, pois equipara diferenças biológicas entre espécies a diferenças raciais humanas, reforçando estereótipos ao retratar certos grupos como naturalmente violentos ou selvagens.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Mensagem simplista e sem nuance",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 21,
+          "exemplo_parafraseado": "As reviews negativas apontam que o filme trata um tema complexo de forma superficial e didática, com simbolismo óbvio e uma moral fraca que não se sustenta.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Apologia à polícia",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 21,
+          "exemplo_parafraseado": "Críticas destacam que a obra exalta a figura do policial como heroína e solução para problemas sociais, ignorando questões de abuso de poder e violência policial.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias críticas destacam que a obra exalta a figura do policial como heroína e solução para problemas sociais, ignorando questões de abuso de poder e violência policial."
+        },
+        {
+          "tema": "Roteiro e narrativa fracos",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 21,
+          "exemplo_parafraseado": "Este grupo critica a trama detectivesca por ser previsível, cheia de conveniências e com um terceiro ato decepcionante, além de reviravoltas mal construídas.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Personagens e desenvolvimento insuficientes",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 21,
+          "exemplo_parafraseado": "Reviews negativas mencionam que os personagens carecem de profundidade e que a protagonista é antipática, com motivações pouco críveis e arco emocional fraco.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews negativas mencionam que os personagens carecem de profundidade e que a protagonista é antipática, com motivações pouco críveis e arco emocional fraco."
+        },
+        {
+          "tema": "Humor e referências inadequados",
+          "mencoes_aproximadas": 3,
+          "n_reviews_analisadas": 21,
+          "exemplo_parafraseado": "Há críticas ao excesso de piadas de referência e piadas adultas que não funcionam para o público infantil, tornando o filme datado e sem graça.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews negativas deste grupo destacam principalmente a alegoria racial considerada problemática e simplista, a exaltação da polícia e falhas no roteiro e no desenvolvimento dos personagens. A maioria das críticas aponta que o filme não consegue equilibrar entretenimento infantil com temas sociais complexos.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 4
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 22,
+      "composicao_alvo": {
+        "2.5": 7,
+        "3.0": 33
+      },
+      "composicao_atingida": {
+        "2.5": 13,
+        "3.0": 9
+      },
+      "cascata_por_degrau": {
+        "150": 22
+      },
+      "deficit_redistribuido": 6,
+      "distribuicao_pagina_origem": {
+        "n": 22,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 22,
+        "min": "2016-02-14",
+        "max": "2026-12-13",
+        "p5": "2017-03-23",
+        "p50": "2026-11-28",
+        "p95": "2026-12-10"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 13,
+          "n_alvo": 7,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 93,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 93,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 9,
+          "n_alvo": 33,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 2,
+          "n_descartadas_curtas": 97,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 2,
+            "abaixo_min_chars": 97,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "alegoria racial problemática",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 22,
+          "exemplo_parafraseado": "A metáfora entre presas e predadores para tratar racismo é falha porque naturaliza diferenças biológicas que no mundo real não existem, além de ser simplista e mal executada.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "mensagem panfletária",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 22,
+          "exemplo_parafraseado": "O filme enfia suas lições morais e políticas goela abaixo de forma pouco sutil, soando mais como propaganda multiculturalista do que como narrativa orgânica.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "vilão e reviravolta forçados",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 22,
+          "exemplo_parafraseado": "A inclusão de um vilão e a reviravolta associada soam deslocadas e enfraquecem tanto a mensagem central quanto o mistério policial.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "copaganda",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 22,
+          "exemplo_parafraseado": "A abordagem glorifica a polícia ao mesmo tempo em que a protagonista, uma policial, pratica perfilamento racial, o que torna a mensagem contraditória e desconfortável.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "animação e elenco de voz",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 22,
+          "exemplo_parafraseado": "A qualidade técnica da animação, os detalhes visuais e as atuações do elenco de voz são pontos altos, com destaque para a dupla principal.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "diversão passageira",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 22,
+          "exemplo_parafraseado": "É um filme divertido e fácil de assistir, mas que não deixa grande impressão emocional ou permanece na memória.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews medianas demonstram uma recepção morna: reconhecem qualidades técnicas e momentos divertidos, mas criticam a alegoria racial simplista, a mensagem panfletária e a construção forçada do vilão. Este grupo mantém uma posição dividida, sem grande entusiasmo.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 21
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 19,
+      "composicao_alvo": {
+        "3.5": 10,
+        "4.0": 17,
+        "4.5": 4,
+        "5.0": 9
+      },
+      "composicao_atingida": {
+        "3.5": 2,
+        "4.0": 10,
+        "4.5": 1,
+        "5.0": 6
+      },
+      "cascata_por_degrau": {
+        "150": 19
+      },
+      "deficit_redistribuido": 0,
+      "distribuicao_pagina_origem": {
+        "n": 19,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 17,
+        "min": "2026-06-08",
+        "max": "2026-12-13",
+        "p5": "2026-11-29",
+        "p50": "2026-12-12",
+        "p95": "2026-12-13"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 2,
+          "n_alvo": 10,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 34,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 34,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 10,
+          "n_alvo": 17,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 26,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 26,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 1,
+          "n_alvo": 4,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 35,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 35,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 6,
+          "n_alvo": 9,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 30,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 30,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Crítica social e alegoria sobre preconceito",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 19,
+          "exemplo_parafraseado": "Este grupo de reviews elogia a forma como o filme aborda racismo e preconceito de maneira acessível, usando o reino animal como metáfora para questões sociais.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Construção de mundo e riqueza de detalhes",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 19,
+          "exemplo_parafraseado": "As reviews positivas destacam a imaginação e o cuidado na criação do universo do filme, com uma atenção aos detalhes que torna o mundo vivo e crível.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Personagens carismáticos e química entre protagonistas",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 19,
+          "exemplo_parafraseado": "A dupla central é elogiada pela química e pelo carisma, com menções específicas ao charme e à personalidade marcante de cada um.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A dupla central é frequentemente elogiada pela química e pelo carisma, com menções específicas ao charme e à personalidade marcante de cada um."
+        },
+        {
+          "tema": "Roteiro inteligente e reviravoltas",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 19,
+          "exemplo_parafraseado": "A trama é descrita como envolvente e cheia de surpresas, com reviravoltas que mantêm o interesse e tornam a história divertida do início ao fim.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Animação visualmente impressionante",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 19,
+          "exemplo_parafraseado": "A qualidade da animação é bastante elogiada, com destaque para a riqueza visual e o design dos personagens.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Mensagem inspiradora e nostalgic",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 19,
+          "exemplo_parafraseado": "Reviews mencionam o caráter motivacional do filme, que incentiva a persistência e a superação de desafios, além de despertar nostalgia em quem o assistiu na infância.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Muitas reviews mencionam o caráter motivacional do filme, que incentiva a persistência e a superação de desafios, além de despertar nostalgia em quem o assistiu na infância."
+        }
+      ],
+      "observacao_geral": "As reviews positivas deste grupo destacam a inteligência da crítica social, a riqueza da construção de mundo e o carisma dos personagens como principais qualidades. A maioria das avaliações ressalta o entretenimento e a profundidade temática, com algumas ressalvas pontuais em relação ao desfecho ou à animação.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 75
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 19,
+      "limiar_pp": 33.13
+    },
+    "margem_lift_pp": 33.13,
+    "linhas": [
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 1,
+            "de_n": 21,
+            "freq_pct": 4.8,
+            "lift_pp": -26.8,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 5,
+            "de_n": 22,
+            "freq_pct": 22.7,
+            "lift_pp": -8.9,
+            "acima_da_margem": false,
+            "tema": "animação e elenco de voz",
+            "exemplo_parafraseado": "A qualidade técnica da animação, os detalhes visuais e as atuações do elenco de voz são pontos altos, com destaque para a dupla principal.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 6,
+            "de_n": 19,
+            "freq_pct": 31.6,
+            "lift_pp": 8.9,
+            "acima_da_margem": false,
+            "tema": "Personagens carismáticos e química entre protagonistas",
+            "exemplo_parafraseado": "A dupla central é elogiada pela química e pelo carisma, com menções específicas ao charme e à personalidade marcante de cada um.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 4,
+            "de_n": 21,
+            "freq_pct": 19.0,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 5,
+            "de_n": 22,
+            "freq_pct": 22.7,
+            "lift_pp": -8.9,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 6,
+            "de_n": 19,
+            "freq_pct": 31.6,
+            "lift_pp": 8.9,
+            "acima_da_margem": false,
+            "tema": "Animação visualmente impressionante",
+            "exemplo_parafraseado": "A qualidade da animação é bastante elogiada, com destaque para a riqueza visual e o design dos personagens.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 18,
+            "de_n": 21,
+            "freq_pct": 85.7,
+            "lift_pp": 6.8,
+            "acima_da_margem": false,
+            "tema": "Roteiro e narrativa fracos",
+            "exemplo_parafraseado": "Este grupo critica a trama detectivesca por ser previsível, cheia de conveniências e com um terceiro ato decepcionante, além de reviravoltas mal construídas.",
+            "temas_no_mesmo_eixo": [
+              "Personagens e desenvolvimento insuficientes"
+            ]
+          },
+          "medianas": {
+            "mencoes": 17,
+            "de_n": 22,
+            "freq_pct": 77.3,
+            "lift_pp": -8.4,
+            "acima_da_margem": false,
+            "tema": "vilão e reviravolta forçados",
+            "exemplo_parafraseado": "A inclusão de um vilão e a reviravolta associada soam deslocadas e enfraquecem tanto a mensagem central quanto o mistério policial.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 15,
+            "de_n": 19,
+            "freq_pct": 78.9,
+            "lift_pp": -6.8,
+            "acima_da_margem": false,
+            "tema": "Construção de mundo e riqueza de detalhes",
+            "exemplo_parafraseado": "As reviews positivas destacam a imaginação e o cuidado na criação do universo do filme, com uma atenção aos detalhes que torna o mundo vivo e crível.",
+            "temas_no_mesmo_eixo": [
+              "Roteiro inteligente e reviravoltas"
+            ]
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 1,
+            "de_n": 21,
+            "freq_pct": 4.8,
+            "lift_pp": -11.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 1,
+            "de_n": 22,
+            "freq_pct": 4.5,
+            "lift_pp": -11.2,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 3,
+            "de_n": 19,
+            "freq_pct": 15.8,
+            "lift_pp": 11.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 7,
+            "de_n": 21,
+            "freq_pct": 33.3,
+            "lift_pp": 7.0,
+            "acima_da_margem": false,
+            "tema": "Humor e referências inadequados",
+            "exemplo_parafraseado": "Há críticas ao excesso de piadas de referência e piadas adultas que não funcionam para o público infantil, tornando o filme datado e sem graça.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 3,
+            "de_n": 22,
+            "freq_pct": 13.6,
+            "lift_pp": -19.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 5,
+            "de_n": 19,
+            "freq_pct": 26.3,
+            "lift_pp": -7.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 5,
+            "de_n": 21,
+            "freq_pct": 23.8,
+            "lift_pp": -2.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 3,
+            "de_n": 22,
+            "freq_pct": 13.6,
+            "lift_pp": -12.7,
+            "acima_da_margem": false,
+            "tema": "diversão passageira",
+            "exemplo_parafraseado": "É um filme divertido e fácil de assistir, mas que não deixa grande impressão emocional ou permanece na memória.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 5,
+            "de_n": 19,
+            "freq_pct": 26.3,
+            "lift_pp": 2.5,
+            "acima_da_margem": false,
+            "tema": "Mensagem inspiradora e nostalgic",
+            "exemplo_parafraseado": "Reviews mencionam o caráter motivacional do filme, que incentiva a persistência e a superação de desafios, além de despertar nostalgia em quem o assistiu na infância.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 9,
+            "de_n": 21,
+            "freq_pct": 42.9,
+            "lift_pp": 1.9,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 9,
+            "de_n": 22,
+            "freq_pct": 40.9,
+            "lift_pp": -1.9,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 6,
+            "de_n": 19,
+            "freq_pct": 31.6,
+            "lift_pp": -11.3,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 8,
+            "de_n": 21,
+            "freq_pct": 38.1,
+            "lift_pp": 1.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 8,
+            "de_n": 22,
+            "freq_pct": 36.4,
+            "lift_pp": -1.7,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 6,
+            "de_n": 19,
+            "freq_pct": 31.6,
+            "lift_pp": -6.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 14,
+            "de_n": 21,
+            "freq_pct": 66.7,
+            "lift_pp": -1.5,
+            "acima_da_margem": false,
+            "tema": "Alegoria racial problemática",
+            "exemplo_parafraseado": "Este grupo considera que a metáfora sobre preconceito é confusa e prejudicial, pois equipara diferenças biológicas entre espécies a diferenças raciais humanas, reforçando estereótipos ao retratar certos grupos como naturalmente violentos ou selvagens.",
+            "temas_no_mesmo_eixo": [
+              "Mensagem simplista e sem nuance",
+              "Apologia à polícia"
+            ]
+          },
+          "medianas": {
+            "mencoes": 15,
+            "de_n": 22,
+            "freq_pct": 68.2,
+            "lift_pp": 1.5,
+            "acima_da_margem": false,
+            "tema": "alegoria racial problemática",
+            "exemplo_parafraseado": "A metáfora entre presas e predadores para tratar racismo é falha porque naturaliza diferenças biológicas que no mundo real não existem, além de ser simplista e mal executada.",
+            "temas_no_mesmo_eixo": [
+              "mensagem panfletária",
+              "copaganda"
+            ]
+          },
+          "positivas": {
+            "mencoes": 9,
+            "de_n": 19,
+            "freq_pct": 47.4,
+            "lift_pp": -20.8,
+            "acima_da_margem": false,
+            "tema": "Crítica social e alegoria sobre preconceito",
+            "exemplo_parafraseado": "Este grupo de reviews elogia a forma como o filme aborda racismo e preconceito de maneira acessível, usando o reino animal como metáfora para questões sociais.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      }
+    ],
+    "contraste": "valorativo",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "execucoes/lotes/14-19-2026-12-15/zootopia/classificacao/consenso_verificado.jsonl",
+      "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  },
+  "proveniencia_llm": {
+    "sintese": {
+      "provider": "featherless",
+      "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "rotulagem": {
+      "provider": "featherless",
+      "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "classificacao": {
+      "fonte": "execucoes/lotes/14-19-2026-12-15/zootopia/classificacao/consenso_verificado.jsonl",
+      "sha256": "e75dff70f6ff6062d76994f501760ea9a867a63ce979cb10df7edbeca5770374"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "aprecia uma metáfora animal que torna o preconceito e o racismo acessíveis",
+        "tema_origem": "POS-A",
+        "bucket_origem": "positivas",
+        "tema_texto": "Crítica social e alegoria sobre preconceito",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "valoriza um universo imaginativo, crível e cheio de atenção aos detalhes",
+        "tema_origem": "POS-B",
+        "bucket_origem": "positivas",
+        "tema_texto": "Construção de mundo e riqueza de detalhes",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "se encanta com uma dupla central de química forte e personalidade marcante",
+        "tema_origem": "POS-C",
+        "bucket_origem": "positivas",
+        "tema_texto": "Personagens carismáticos e química entre protagonistas",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "procura uma mensagem de persistência e superação que também desperta nostalgia",
+        "tema_origem": "POS-F",
+        "bucket_origem": "positivas",
+        "tema_texto": "Mensagem inspiradora e nostalgic",
+        "rotulo_forca": "muitos"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "se incomoda com uma metáfora racial que equipara espécies a raças e reforça estereótipos",
+        "tema_origem": "NEG-A",
+        "bucket_origem": "negativas",
+        "tema_texto": "Alegoria racial problemática",
+        "rotulo_forca": "cerca de metade"
+      },
+      {
+        "texto": "evita simbolismo óbvio e moral superficial ao tratar um tema complexo",
+        "tema_origem": "NEG-B",
+        "bucket_origem": "negativas",
+        "tema_texto": "Mensagem simplista e sem nuance",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "se incomoda com obras que exaltam o policial como herói e solução social",
+        "tema_origem": "NEG-C",
+        "bucket_origem": "negativas",
+        "tema_texto": "Apologia à polícia",
+        "rotulo_forca": "alguns"
+      },
+      {
+        "texto": "espera personagens com profundidade e motivações críveis na protagonista",
+        "tema_origem": "NEG-E",
+        "bucket_origem": "negativas",
+        "tema_texto": "Personagens e desenvolvimento insuficientes",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 75,
+        "peso_texto": "~75% das notas",
+        "nota_de_amostra": "amostra pequena"
+      },
+      "talvez_evite": {
+        "peso_pct": 4,
+        "peso_texto": "~4% das notas",
+        "nota_de_amostra": "amostra pequena"
+      }
+    },
+    "peso_meio": {
+      "pct": 21,
+      "texto": "~21% das notas ficaram no meio-termo"
+    },
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C",
+        "POS-F"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C",
+        "NEG-E"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [],
+      "talvez_evite": []
+    },
+    "descartadas": [],
+    "sem_condicao_publicavel": [],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": null,
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 3,
+    "indice_escolhido": 1,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 8,
+        "n_flags": 1,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 8,
+        "n_flags": 0,
+        "flags": [],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 8,
+        "n_flags": 1,
+        "flags": [
+          "exemplo_verbatim"
+        ],
+        "n_temas_cobertos": 8,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 8
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 12489,
+      "completion_tokens": 950,
+      "cache_hit_tokens": 11648,
+      "cache_miss_tokens": 841
+    },
+    "latencia_s": 13.16,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}

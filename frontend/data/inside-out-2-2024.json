@@ -1,0 +1,1365 @@
+{
+  "slug": "inside-out-2-2024",
+  "data_coleta": "2026-12-13T16:58:26-03:00",
+  "spec_version": "1.9.51",
+  "total_reviews_observadas": 3022141,
+  "reviews_url": "https://letterboxd.com/film/inside-out-2-2024/reviews/",
+  "ficha": {
+    "titulo": "Divertida Mente 2",
+    "sinopse_oficial": "\"Divertida Mente 2\", da Disney e da Pixar, retorna à mente da adolescente Riley, e o faz no momento em que a sala de comando está passando por uma demolição repentina para dar lugar a algo totalmente inesperado: novas emoções! Alegria, Tristeza, Raiva, Medo e Nojinho não sabem bem como reagir quando Ansiedade aparece, e tudo indica que ela não está sozinha.",
+    "sinopse_fallback_en": false,
+    "generos": [
+      "Animação",
+      "Aventura",
+      "Comédia",
+      "Família"
+    ],
+    "duracao_min": 100,
+    "diretor": "Kelsey Mann",
+    "diretor_transliterado": false,
+    "ano": 2024,
+    "data_estreia": "2024-06-11",
+    "fonte": "tmdb",
+    "tmdb_id": 1022789,
+    "tmdb_fetched_at": "2026-12-15T03:18:37+00:00",
+    "poster_path": "/lHKNS35r4RTa9GO72vdadMLxoiV.jpg",
+    "poster_largura": 2000,
+    "poster_altura": 3000,
+    "backdrop_paths": [
+      "/p5ozvmdgsmbWe0H8Xk7Rc8SCwAB.jpg",
+      "/xg27NrXi7VXCGUr7MG75UqLl6Vg.jpg",
+      "/uVu2fBc114un7F1GD76RBouWyBP.jpg",
+      "/coATv42PoiLqAFKStJiMZs2r6Zb.jpg",
+      "/stKGOm8UyhuLPR9sZLjs5AkmncA.jpg",
+      "/pI5jxew0I9kub4IXrtsOB8F40dw.jpg",
+      "/yVgW3PW5Xxk4PHCDzd9f31Aejg5.jpg",
+      "/pzb1IYWblMbUws29Xd0FgfXfDQI.jpg",
+      "/28BlTwd1znjHKaC9TBSaAqvMdvu.jpg",
+      "/jIjnl4qaKUqkYChv6wm4fPbzNs8.jpg"
+    ],
+    "backdrop_path": "/p5ozvmdgsmbWe0H8Xk7Rc8SCwAB.jpg",
+    "backdrop_largura": 3840,
+    "backdrop_altura": 2160,
+    "poster_sem_texto_path": "/orsGQt5rn7Uznc5Sn5uH5IzXqZN.jpg",
+    "poster_sem_texto_largura": 2000,
+    "poster_sem_texto_altura": 3000,
+    "galeria_stills": [
+      {
+        "still_path": "/p5ozvmdgsmbWe0H8Xk7Rc8SCwAB.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/xg27NrXi7VXCGUr7MG75UqLl6Vg.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/28BlTwd1znjHKaC9TBSaAqvMdvu.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/92fIUrdP2tFNkiPEgqthGqH678e.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/8yv5VtWX1gBMWZLiekEBaygJj3S.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/liJYqTiZrvsyRviNrYR3GMQiaOr.jpg",
+        "still_largura": 2858,
+        "still_altura": 1608
+      },
+      {
+        "still_path": "/AujAUbaU1pawmo4oCTRgUoLU6s0.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/ynzBbgpHPZ1mFJoG24vJs2eutMA.jpg",
+        "still_largura": 1429,
+        "still_altura": 804
+      },
+      {
+        "still_path": "/6TbedtB6dHGqX7IE1m3QaRRisST.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/cG5sqKUR7sCBazmKQKkB5dozqrB.jpg",
+        "still_largura": 1920,
+        "still_altura": 1080
+      },
+      {
+        "still_path": "/kysvv3KUHvUOkbYsC1ghKhb95SC.jpg",
+        "still_largura": 3840,
+        "still_altura": 2160
+      },
+      {
+        "still_path": "/puZnXDlvTiX8ZhWiNlKfx7jhdv9.jpg",
+        "still_largura": 2040,
+        "still_altura": 1146
+      }
+    ],
+    "ano_fonte": null,
+    "identidade": {
+      "versao": 1,
+      "status": "validada",
+      "slug": "inside-out-2-2024",
+      "titulo_letterboxd": "Inside Out 2",
+      "ano_letterboxd": 2024,
+      "tmdb_id_letterboxd": 1022789,
+      "tmdb_id_escolhido": 1022789,
+      "fonte_id": "letterboxd",
+      "titulo_tmdb_campo": "original_title",
+      "titulo_tmdb_correspondente": "Inside Out 2",
+      "ano_tmdb": 2024,
+      "ano_divergente": false
+    },
+    "paises": [
+      "US"
+    ],
+    "logo": null,
+    "titulo_difere_do_logo": false
+  },
+  "distribuicao": {
+    "n_notas_total": 3022141,
+    "por_nivel": {
+      "0.5": 9929,
+      "1.0": 30158,
+      "1.5": 27881,
+      "2.0": 151903,
+      "2.5": 174448,
+      "3.0": 648683,
+      "3.5": 573062,
+      "4.0": 828585,
+      "4.5": 208887,
+      "5.0": 368605
+    },
+    "por_bucket": {
+      "negativas": 7,
+      "medianas": 27,
+      "positivas": 65
+    },
+    "fonte": "letterboxd_histograma"
+  },
+  "coleta": {
+    "slug": "inside-out-2-2024",
+    "coletado_em": "2026-12-13T16:58:26-03:00",
+    "versao_coletor": "importacao_manual",
+    "ordenacao_usada": "importacao_manual",
+    "histograma_bruto": {
+      "0.5": 9929,
+      "1.0": 30158,
+      "1.5": 27881,
+      "2.0": 151903,
+      "2.5": 174448,
+      "3.0": 648683,
+      "3.5": 573062,
+      "4.0": 828585,
+      "4.5": 208887,
+      "5.0": 368605
+    },
+    "total_notas": 3022141,
+    "contagem_bruta_por_nivel": {
+      "0.5": 36,
+      "1.0": 36,
+      "1.5": 36,
+      "2.0": 36,
+      "2.5": 108,
+      "3.0": 108,
+      "3.5": 36,
+      "4.0": 36,
+      "4.5": 36,
+      "5.0": 36
+    },
+    "ano_lancamento": 2024,
+    "ano_fonte": "importacao_manual",
+    "identidade_letterboxd": {
+      "slug": "inside-out-2-2024",
+      "titulo": "Inside Out 2",
+      "ano": 2024,
+      "tmdb_id_letterboxd": 1022789,
+      "fonte": "importacao_manual"
+    },
+    "importacao_manual": {
+      "origem": "importacao_manual",
+      "importado_em": "2026-12-15T03:44:31+00:00",
+      "arquivos": {
+        "meta": {
+          "nome": "meta.json",
+          "sha256": "17e3a33bd80bffc3ea1c821fa970bac23b02598d176dd73e289e4517333dbc54"
+        },
+        "reviews": {
+          "nome": "reviews.jsonl",
+          "sha256": "a6cc4789af830ca23a45c2280c633184c068ec7ec5dac99166793f9c2f77a994"
+        }
+      },
+      "n_linhas_arquivo": 504,
+      "n_linhas_descartadas": 0,
+      "linhas_descartadas": [],
+      "n_duplicadas_no_arquivo": 0,
+      "n_ja_existentes_por_id": 0,
+      "n_ja_existentes_por_url": 0,
+      "n_novas": 504,
+      "n_reviews_convertidas_de_html": 0,
+      "formato": "espectro-export-v1",
+      "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+      "reviews_sem_data": 31,
+      "janela_temporal": "nao_calculada (depende de data)",
+      "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+      "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+      "texto": "integral declarado pelo exportador (truncada=false)",
+      "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+      "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+    },
+    "paises_tmdb": [
+      "US"
+    ]
+  },
+  "buckets": [
+    {
+      "bucket": "negativas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 16,
+      "composicao_alvo": {
+        "0.5": 2,
+        "1.0": 5,
+        "1.5": 5,
+        "2.0": 28
+      },
+      "composicao_atingida": {
+        "0.5": 4,
+        "1.0": 2,
+        "1.5": 5,
+        "2.0": 5
+      },
+      "cascata_por_degrau": {
+        "150": 16
+      },
+      "deficit_redistribuido": 2,
+      "distribuicao_pagina_origem": {
+        "n": 16,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 15,
+        "min": "2024-06-25",
+        "max": "2026-12-13",
+        "p5": "2024-07-01",
+        "p50": "2026-12-03",
+        "p95": "2026-12-12"
+      },
+      "niveis": [
+        {
+          "nivel": 0.5,
+          "n_validas": 4,
+          "n_alvo": 2,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 31,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 31,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.0,
+          "n_validas": 2,
+          "n_alvo": 5,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 34,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 34,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 1.5,
+          "n_validas": 5,
+          "n_alvo": 5,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 31,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 31,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 2.0,
+          "n_validas": 5,
+          "n_alvo": 28,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 31,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 31,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Personagens irritantes",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 16,
+          "exemplo_parafraseado": "As reviews negativas consideram os personagens, especialmente as emoções novas, insuportáveis e sem carisma, o que prejudica a experiência.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Repetitivo em relação ao primeiro filme",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 16,
+          "exemplo_parafraseado": "Este grupo aponta que a sequência repete a estrutura do original sem trazer novidades, soando como uma cópia sem alma.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Enredo vazio e mal construído",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 16,
+          "exemplo_parafraseado": "As críticas destacam que a história é fraca, com desenvolvimento inconsistente e poucas críticas sociais eficazes.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_pendente": true
+        },
+        {
+          "tema": "Excesso de estímulo e tom arrastado",
+          "mencoes_aproximadas": 3,
+          "n_reviews_analisadas": 16,
+          "exemplo_parafraseado": "Reviews mencionam que o filme cansa pela quantidade de estímulos e por momentos prolongados que não funcionam.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas reviews mencionam que o filme cansa pela quantidade de estímulos e por momentos prolongados que não funcionam."
+        },
+        {
+          "tema": "Tentativa forçada de acompanhar modinhas",
+          "mencoes_aproximadas": 2,
+          "n_reviews_analisadas": 16,
+          "exemplo_parafraseado": "Para este grupo, a produção tenta se encaixar em tendências atuais de forma artificial, soando deslocada.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Representação equivocada da adolescência",
+          "mencoes_aproximadas": 2,
+          "n_reviews_analisadas": 16,
+          "exemplo_parafraseado": "As reviews negativas criticam a forma como a adolescência é retratada, tratando-a como transtorno mental ou de maneira estereotipada.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews negativas apontam principalmente personagens irritantes e uma sensação de repetição em relação ao primeiro filme, além de um enredo considerado vazio. Este grupo também destaca problemas de ritmo e representação, demonstrando forte insatisfação com a execução da sequência.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "quantidade_fallback": "recusado_sem_ganho",
+      "share_real": 7
+    },
+    {
+      "bucket": "medianas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 24,
+      "composicao_alvo": {
+        "2.5": 8,
+        "3.0": 32
+      },
+      "composicao_atingida": {
+        "2.5": 11,
+        "3.0": 13
+      },
+      "cascata_por_degrau": {
+        "150": 24
+      },
+      "deficit_redistribuido": 3,
+      "distribuicao_pagina_origem": {
+        "n": 24,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 24,
+        "min": "2024-03-06",
+        "max": "2026-12-13",
+        "p5": "2024-06-21",
+        "p50": "2026-12-01",
+        "p95": "2026-12-12"
+      },
+      "niveis": [
+        {
+          "nivel": 2.5,
+          "n_validas": 11,
+          "n_alvo": 8,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 1,
+          "n_descartadas_curtas": 96,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 1,
+            "abaixo_min_chars": 96,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 3.0,
+          "n_validas": 13,
+          "n_alvo": 32,
+          "n_brutas": 108,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 95,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 95,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Comparação com o primeiro filme",
+          "mencoes_aproximadas": 12,
+          "n_reviews_analisadas": 24,
+          "exemplo_parafraseado": "Este grupo considera a sequência inferior ao original, apontando que ela reaproveita a fórmula do primeiro filme sem acrescentar o mesmo nível de originalidade ou profundidade emocional.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Representação da ansiedade",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 24,
+          "exemplo_parafraseado": "As reviews medianas elogiam a forma como a ansiedade é retratada, especialmente em uma cena de crise, mas também criticam que essa emoção ganha destaque excessivo ou é tratada de maneira superficial.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Introdução de novas emoções",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 24,
+          "exemplo_parafraseado": "A chegada de novas emoções ligadas à adolescência é vista como uma boa ideia, porém o desenvolvimento dessas emoções e o conflito entre elas soam subaproveitados para este grupo.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Ritmo e duração",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 24,
+          "exemplo_parafraseado": "Este grupo relata que o filme se arrasta em certos momentos, com a sensação de que a história poderia ser mais curta ou mais envolvente, levando ao tédio após a primeira metade.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Humor e público-alvo",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 24,
+          "exemplo_parafraseado": "As reviews medianas questionam para quem o filme se dirige, notando que o humor infantil e as situações caricatas podem não funcionar para o público adolescente que a obra tenta representar.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Roteiro previsível e superficial",
+          "mencoes_aproximadas": 5,
+          "n_reviews_analisadas": 24,
+          "exemplo_parafraseado": "Para este grupo, o roteiro carece de risco e originalidade, soando previsível e tratando temas complexos de forma rasa, sem explorar todo o potencial da premissa.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        }
+      ],
+      "observacao_geral": "As reviews medianas apontam uma recepção morna: reconhecem boas ideias e momentos tocantes, mas destacam a falta de originalidade em relação ao primeiro filme e um desenvolvimento aquém do potencial. Este grupo destaca ainda que a representação da ansiedade, embora elogiada, divide opiniões quanto ao seu protagonismo.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "quantidade_fallback": "aceito",
+      "share_real": 27
+    },
+    {
+      "bucket": "positivas",
+      "alvo": 40,
+      "modo": "reduzido",
+      "estado_piso": "completa",
+      "n_validas": 22,
+      "composicao_alvo": {
+        "3.5": 12,
+        "4.0": 17,
+        "4.5": 4,
+        "5.0": 7
+      },
+      "composicao_atingida": {
+        "3.5": 8,
+        "4.0": 4,
+        "4.5": 4,
+        "5.0": 6
+      },
+      "cascata_por_degrau": {
+        "150": 22
+      },
+      "deficit_redistribuido": 0,
+      "distribuicao_pagina_origem": {
+        "n": 22,
+        "min": 1,
+        "max": 1,
+        "p5": 1,
+        "p50": 1,
+        "p95": 1,
+        "fracao_profunda": null
+      },
+      "janela_amostra": {
+        "n": 22,
+        "min": "2024-06-15",
+        "max": "2026-12-13",
+        "p5": "2024-07-05",
+        "p50": "2026-12-12",
+        "p95": "2026-12-13"
+      },
+      "niveis": [
+        {
+          "nivel": 3.5,
+          "n_validas": 8,
+          "n_alvo": 12,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 28,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 28,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.0,
+          "n_validas": 4,
+          "n_alvo": 17,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 32,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 32,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 4.5,
+          "n_validas": 4,
+          "n_alvo": 4,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 32,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 32,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        },
+        {
+          "nivel": 5.0,
+          "n_validas": 6,
+          "n_alvo": 7,
+          "n_brutas": 36,
+          "filtro_aplicado": 150,
+          "n_sem_nota": 0,
+          "n_descartadas_spoiler": 0,
+          "n_descartadas_curtas": 30,
+          "n_descartadas_truncamento": 0,
+          "n_indisponivel_truncamento": 0,
+          "motivos_descarte": {
+            "truncada_sem_texto": 0,
+            "spoiler": 0,
+            "abaixo_min_chars": 30,
+            "excedente_cota": 0,
+            "duplicata": 0,
+            "outros": 0
+          },
+          "paginas_buscadas": 0
+        }
+      ],
+      "temas": [
+        {
+          "tema": "Ansiedade como tema central",
+          "mencoes_aproximadas": 13,
+          "n_reviews_analisadas": 22,
+          "exemplo_parafraseado": "A ansiedade é retratada de forma tão real que espectadores se identificam e até se sentem desconfortáveis, mas reconhecem a importância de abordar o assunto.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "A ansiedade é retratada de forma tão real que muitos espectadores se identificam e até se sentem desconfortáveis, mas reconhecem a importância de abordar o assunto."
+        },
+        {
+          "tema": "Comparação com o primeiro filme",
+          "mencoes_aproximadas": 8,
+          "n_reviews_analisadas": 22,
+          "exemplo_parafraseado": "Reviews apontam que a sequência é inferior ao original, mas ainda assim consegue ser envolvente e emocionante.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Diversas reviews apontam que a sequência é inferior ao original, mas ainda assim consegue ser envolvente e emocionante."
+        },
+        {
+          "tema": "Conexão emocional e choro",
+          "mencoes_aproximadas": 7,
+          "n_reviews_analisadas": 22,
+          "exemplo_parafraseado": "Pessoas relatam ter se emocionado até as lágrimas com a forma como o filme aborda temas sensíveis e universais.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Várias pessoas relatam ter se emocionado até as lágrimas com a forma como o filme aborda temas sensíveis e universais."
+        },
+        {
+          "tema": "Representação da adolescência",
+          "mencoes_aproximadas": 6,
+          "n_reviews_analisadas": 22,
+          "exemplo_parafraseado": "O filme é elogiado por mostrar de maneira sensível e precisa os desafios e as emoções típicas da adolescência.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Atuação de Maya Hawke",
+          "mencoes_aproximadas": 4,
+          "n_reviews_analisadas": 22,
+          "exemplo_parafraseado": "A dublagem de Maya Hawke como Ansiedade é destacada como um dos pontos altos, trazendo carisma e autenticidade à personagem.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false
+        },
+        {
+          "tema": "Ritmo e estilo de animação",
+          "mencoes_aproximadas": 3,
+          "n_reviews_analisadas": 22,
+          "exemplo_parafraseado": "Críticas mencionam que o ritmo é acelerado e a animação segue um padrão atual, sem grandes inovações, mas ainda eficaz.",
+          "mencoes_clampadas": false,
+          "mencoes_valor_original": null,
+          "aspas_removidas": false,
+          "quantidade_reescrita": true,
+          "exemplo_antes_da_guarda": "Algumas críticas mencionam que o ritmo é acelerado e a animação segue um padrão atual, sem grandes inovações, mas ainda eficaz."
+        }
+      ],
+      "observacao_geral": "As reviews positivas destacam a forma como o filme retrata a ansiedade e a adolescência, gerando forte identificação e emoção, apesar de comparações com o original. Este grupo valoriza especialmente a atuação de Maya Hawke e a abordagem sensível de temas complexos.",
+      "idioma_invalido": false,
+      "escopo_suspeito": false,
+      "share_real": 65
+    }
+  ],
+  "eixos": {
+    "taxonomia_id": "ebab2667de74",
+    "margem": {
+      "lei": "lift^2 * n >= 2085136/1000000",
+      "constante_quadrada": [
+        2085136,
+        1000000
+      ],
+      "n": 16,
+      "limiar_pp": 36.1
+    },
+    "margem_lift_pp": 36.1,
+    "linhas": [
+      {
+        "eixo": "ritmo",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 1,
+            "de_n": 16,
+            "freq_pct": 6.2,
+            "lift_pp": -6.2,
+            "acima_da_margem": false,
+            "tema": "Excesso de estímulo e tom arrastado",
+            "exemplo_parafraseado": "Reviews mencionam que o filme cansa pela quantidade de estímulos e por momentos prolongados que não funcionam.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 3,
+            "de_n": 24,
+            "freq_pct": 12.5,
+            "lift_pp": 3.4,
+            "acima_da_margem": false,
+            "tema": "Ritmo e duração",
+            "exemplo_parafraseado": "Este grupo relata que o filme se arrasta em certos momentos, com a sensação de que a história poderia ser mais curta ou mais envolvente, levando ao tédio após a primeira metade.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 2,
+            "de_n": 22,
+            "freq_pct": 9.1,
+            "lift_pp": -3.4,
+            "acima_da_margem": false,
+            "tema": "Ritmo e estilo de animação",
+            "exemplo_parafraseado": "Críticas mencionam que o ritmo é acelerado e a animação segue um padrão atual, sem grandes inovações, mas ainda eficaz.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "atuacao",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 1,
+            "de_n": 16,
+            "freq_pct": 6.2,
+            "lift_pp": -2.8,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 0,
+            "de_n": 24,
+            "freq_pct": 0.0,
+            "lift_pp": -9.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 2,
+            "de_n": 22,
+            "freq_pct": 9.1,
+            "lift_pp": 2.8,
+            "acima_da_margem": false,
+            "tema": "Atuação de Maya Hawke",
+            "exemplo_parafraseado": "A dublagem de Maya Hawke como Ansiedade é destacada como um dos pontos altos, trazendo carisma e autenticidade à personagem.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "direcao_imagem",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 1,
+            "de_n": 16,
+            "freq_pct": 6.2,
+            "lift_pp": -6.2,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 3,
+            "de_n": 24,
+            "freq_pct": 12.5,
+            "lift_pp": 3.4,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 2,
+            "de_n": 22,
+            "freq_pct": 9.1,
+            "lift_pp": -3.4,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "roteiro_estrutura",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 10,
+            "de_n": 16,
+            "freq_pct": 62.5,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": "Personagens irritantes",
+            "exemplo_parafraseado": "As reviews negativas consideram os personagens, especialmente as emoções novas, insuportáveis e sem carisma, o que prejudica a experiência.",
+            "temas_no_mesmo_eixo": [
+              "Enredo vazio e mal construído"
+            ]
+          },
+          "medianas": {
+            "mencoes": 18,
+            "de_n": 24,
+            "freq_pct": 75.0,
+            "lift_pp": 6.8,
+            "acima_da_margem": false,
+            "tema": "Introdução de novas emoções",
+            "exemplo_parafraseado": "A chegada de novas emoções ligadas à adolescência é vista como uma boa ideia, porém o desenvolvimento dessas emoções e o conflito entre elas soam subaproveitados para este grupo.",
+            "temas_no_mesmo_eixo": [
+              "Roteiro previsível e superficial"
+            ]
+          },
+          "positivas": {
+            "mencoes": 15,
+            "de_n": 22,
+            "freq_pct": 68.2,
+            "lift_pp": -6.8,
+            "acima_da_margem": false,
+            "tema": "Ansiedade como tema central",
+            "exemplo_parafraseado": "A ansiedade é retratada de forma tão real que espectadores se identificam e até se sentem desconfortáveis, mas reconhecem a importância de abordar o assunto.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "som_trilha",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 0,
+            "de_n": 16,
+            "freq_pct": 0.0,
+            "lift_pp": -4.2,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 1,
+            "de_n": 24,
+            "freq_pct": 4.2,
+            "lift_pp": 4.2,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 0,
+            "de_n": 22,
+            "freq_pct": 0.0,
+            "lift_pp": -4.2,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "tom_atmosfera",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 0,
+            "de_n": 16,
+            "freq_pct": 0.0,
+            "lift_pp": -25.0,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 6,
+            "de_n": 24,
+            "freq_pct": 25.0,
+            "lift_pp": 2.3,
+            "acima_da_margem": false,
+            "tema": "Humor e público-alvo",
+            "exemplo_parafraseado": "As reviews medianas questionam para quem o filme se dirige, notando que o humor infantil e as situações caricatas podem não funcionar para o público adolescente que a obra tenta representar.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 5,
+            "de_n": 22,
+            "freq_pct": 22.7,
+            "lift_pp": -2.3,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "impacto_emocional",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 6,
+            "de_n": 16,
+            "freq_pct": 37.5,
+            "lift_pp": -26.1,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 7,
+            "de_n": 24,
+            "freq_pct": 29.2,
+            "lift_pp": -34.5,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 14,
+            "de_n": 22,
+            "freq_pct": 63.6,
+            "lift_pp": 26.1,
+            "acima_da_margem": false,
+            "tema": "Conexão emocional e choro",
+            "exemplo_parafraseado": "Pessoas relatam ter se emocionado até as lágrimas com a forma como o filme aborda temas sensíveis e universais.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": "frequencia"
+        }
+      },
+      {
+        "eixo": "comparacoes",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 8,
+            "de_n": 16,
+            "freq_pct": 50.0,
+            "lift_pp": 4.2,
+            "acima_da_margem": false,
+            "tema": "Repetitivo em relação ao primeiro filme",
+            "exemplo_parafraseado": "Este grupo aponta que a sequência repete a estrutura do original sem trazer novidades, soando como uma cópia sem alma.",
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 11,
+            "de_n": 24,
+            "freq_pct": 45.8,
+            "lift_pp": -4.2,
+            "acima_da_margem": false,
+            "tema": "Comparação com o primeiro filme",
+            "exemplo_parafraseado": "Este grupo considera a sequência inferior ao original, apontando que ela reaproveita a fórmula do primeiro filme sem acrescentar o mesmo nível de originalidade ou profundidade emocional.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 9,
+            "de_n": 22,
+            "freq_pct": 40.9,
+            "lift_pp": -9.1,
+            "acima_da_margem": false,
+            "tema": "Comparação com o primeiro filme",
+            "exemplo_parafraseado": "Reviews apontam que a sequência é inferior ao original, mas ainda assim consegue ser envolvente e emocionante.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": "frequencia",
+          "medianas": "frequencia",
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "expectativa",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 4,
+            "de_n": 16,
+            "freq_pct": 25.0,
+            "lift_pp": -6.8,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "medianas": {
+            "mencoes": 6,
+            "de_n": 24,
+            "freq_pct": 25.0,
+            "lift_pp": -6.8,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 7,
+            "de_n": 22,
+            "freq_pct": 31.8,
+            "lift_pp": 6.8,
+            "acima_da_margem": false,
+            "tema": null,
+            "exemplo_parafraseado": null,
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      },
+      {
+        "eixo": "critica_social",
+        "por_bucket": {
+          "negativas": {
+            "mencoes": 4,
+            "de_n": 16,
+            "freq_pct": 25.0,
+            "lift_pp": -12.5,
+            "acima_da_margem": false,
+            "tema": "Tentativa forçada de acompanhar modinhas",
+            "exemplo_parafraseado": "Para este grupo, a produção tenta se encaixar em tendências atuais de forma artificial, soando deslocada.",
+            "temas_no_mesmo_eixo": [
+              "Representação equivocada da adolescência"
+            ]
+          },
+          "medianas": {
+            "mencoes": 9,
+            "de_n": 24,
+            "freq_pct": 37.5,
+            "lift_pp": 12.5,
+            "acima_da_margem": false,
+            "tema": "Representação da ansiedade",
+            "exemplo_parafraseado": "As reviews medianas elogiam a forma como a ansiedade é retratada, especialmente em uma cena de crise, mas também criticam que essa emoção ganha destaque excessivo ou é tratada de maneira superficial.",
+            "temas_no_mesmo_eixo": []
+          },
+          "positivas": {
+            "mencoes": 4,
+            "de_n": 22,
+            "freq_pct": 18.2,
+            "lift_pp": -19.3,
+            "acima_da_margem": false,
+            "tema": "Representação da adolescência",
+            "exemplo_parafraseado": "O filme é elogiado por mostrar de maneira sensível e precisa os desafios e as emoções típicas da adolescência.",
+            "temas_no_mesmo_eixo": []
+          }
+        },
+        "bullet_de": {
+          "negativas": null,
+          "medianas": null,
+          "positivas": null
+        }
+      }
+    ],
+    "contraste": "valorativo",
+    "rotulagem": {
+      "n_chamadas": 3,
+      "falharam": [],
+      "fora_da_taxonomia": {},
+      "houve_retentativa": []
+    },
+    "spec_version": "1.9.51",
+    "verificador": {
+      "aplicado": true,
+      "fonte": "execucoes/lotes/14-19-2026-12-15/inside-out-2-2024/classificacao/consenso_verificado.jsonl",
+      "classificacao": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  },
+  "condicoes": {
+    "vale_a_pena": [
+      {
+        "texto": "se identifica com um retrato real da ansiedade, embora ele cause desconforto",
+        "tema_origem": "POS-A",
+        "bucket_origem": "positivas",
+        "tema_texto": "Ansiedade como tema central",
+        "rotulo_forca": "cerca de metade"
+      },
+      {
+        "texto": "procura uma história que emociona às lágrimas ao tratar temas sensíveis e universais",
+        "tema_origem": "POS-C",
+        "bucket_origem": "positivas",
+        "tema_texto": "Conexão emocional e choro",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "valoriza uma dublagem carismática e autêntica que dá vida à Ansiedade",
+        "tema_origem": "POS-E",
+        "bucket_origem": "positivas",
+        "tema_texto": "Atuação de Maya Hawke",
+        "rotulo_forca": "alguns"
+      },
+      {
+        "texto": "tolera uma animação de padrão atual e ritmo acelerado, mas eficaz",
+        "tema_origem": "POS-F",
+        "bucket_origem": "positivas",
+        "tema_texto": "Ritmo e estilo de animação",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "talvez_evite": [
+      {
+        "texto": "se incomoda com personagens sem carisma e emoções novas insuportáveis",
+        "tema_origem": "NEG-A",
+        "bucket_origem": "negativas",
+        "tema_texto": "Personagens irritantes",
+        "rotulo_forca": "muitos"
+      },
+      {
+        "texto": "espera uma história bem construída e com críticas sociais eficazes",
+        "tema_origem": "NEG-C",
+        "bucket_origem": "negativas",
+        "tema_texto": "Enredo vazio e mal construído",
+        "rotulo_forca": "alguns"
+      },
+      {
+        "texto": "se incomoda com a adolescência retratada como transtorno mental ou de forma estereotipada",
+        "tema_origem": "NEG-F",
+        "bucket_origem": "negativas",
+        "tema_texto": "Representação equivocada da adolescência",
+        "rotulo_forca": "alguns"
+      }
+    ],
+    "ordem_colunas": [
+      "vale_a_pena",
+      "talvez_evite"
+    ],
+    "peso": {
+      "vale_a_pena": {
+        "peso_pct": 65,
+        "peso_texto": "~65% das notas",
+        "nota_de_amostra": "amostra pequena"
+      },
+      "talvez_evite": {
+        "peso_pct": 7,
+        "peso_texto": "~7% das notas",
+        "nota_de_amostra": "amostra pequena"
+      }
+    },
+    "peso_meio": {
+      "pct": 27,
+      "texto": "~27% das notas ficaram no meio-termo"
+    },
+    "origem": "llm",
+    "temas_pedidos": {
+      "vale_a_pena": [
+        "POS-A",
+        "POS-B",
+        "POS-C",
+        "POS-E",
+        "POS-F"
+      ],
+      "talvez_evite": [
+        "NEG-A",
+        "NEG-B",
+        "NEG-C",
+        "NEG-F"
+      ]
+    },
+    "temas_saltados": {
+      "vale_a_pena": [
+        "POS-B"
+      ],
+      "talvez_evite": [
+        "NEG-B"
+      ]
+    },
+    "descartadas": [
+      {
+        "texto": "aceita uma sequência envolvente e emocionante mesmo inferior ao original",
+        "tema_origem": "POS-B",
+        "lado": "vale_a_pena",
+        "flags": [
+          "sem_discriminacao"
+        ]
+      },
+      {
+        "texto": "evita uma sequência que repete a estrutura do original sem novidades",
+        "tema_origem": "NEG-B",
+        "lado": "talvez_evite",
+        "flags": [
+          "exemplo_verbatim"
+        ]
+      }
+    ],
+    "sem_condicao_publicavel": [],
+    "par_desfeito": [],
+    "recusas_invalidas": [],
+    "retry": {
+      "n_reprovadas": 2,
+      "n_aplicadas": 0,
+      "n_saltadas_pelo_modelo": 0,
+      "n_descartadas": 2,
+      "n_recusadas_pelo_modelo": 0
+    },
+    "provider": "featherless",
+    "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "n_candidatos": 3,
+    "n_chamadas": 4,
+    "indice_escolhido": 1,
+    "candidatos": [
+      {
+        "indice": 0,
+        "n_condicoes": 9,
+        "n_flags": 10,
+        "flags": [
+          "comprimento",
+          "exemplo_verbatim",
+          "sem_discriminacao"
+        ],
+        "n_temas_cobertos": 9,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 9
+      },
+      {
+        "indice": 1,
+        "n_condicoes": 9,
+        "n_flags": 2,
+        "flags": [
+          "exemplo_verbatim",
+          "sem_discriminacao"
+        ],
+        "n_temas_cobertos": 9,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 9
+      },
+      {
+        "indice": 2,
+        "n_condicoes": 9,
+        "n_flags": 3,
+        "flags": [
+          "exemplo_verbatim",
+          "sem_discriminacao"
+        ],
+        "n_temas_cobertos": 9,
+        "n_temas_recusados": 0,
+        "n_temas_resolvidos": 9
+      }
+    ],
+    "uso": {
+      "prompt_tokens": 18146,
+      "completion_tokens": 1224,
+      "cache_hit_tokens": 16512,
+      "cache_miss_tokens": 1634
+    },
+    "latencia_s": 15.83,
+    "spec_version": "1.9.51",
+    "variante": "experimento-briefing"
+  }
+}
