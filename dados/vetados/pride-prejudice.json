@@ -1,0 +1,177 @@
+{
+ "slug": "pride-prejudice",
+ "_leia": "Textos vetados deste filme (trava da master, 2026-12-14; src/espectro24/vetados.py). Só cresce.",
+ "vetados": [
+  {
+   "texto": "química e tensão romântica entre os protagonistas",
+   "texto_en": null,
+   "campo": "buckets[positivas].tema",
+   "motivo": "substituído por regeneração de bucket (positivas)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/pride-prejudice/anteriores/bucket_positivas_051745"
+  },
+  {
+   "texto": "fotografia, figurinos e direção de arte",
+   "texto_en": null,
+   "campo": "buckets[positivas].tema",
+   "motivo": "substituído por regeneração de bucket (positivas)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/pride-prejudice/anteriores/bucket_positivas_051745"
+  },
+  {
+   "texto": "atuações e desenvolvimento dos personagens",
+   "texto_en": null,
+   "campo": "buckets[positivas].tema",
+   "motivo": "substituído por regeneração de bucket (positivas)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/pride-prejudice/anteriores/bucket_positivas_051745"
+  },
+  {
+   "texto": "ritmo e adaptação do livro",
+   "texto_en": null,
+   "campo": "buckets[positivas].tema",
+   "motivo": "substituído por regeneração de bucket (positivas)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/pride-prejudice/anteriores/bucket_positivas_051745"
+  },
+  {
+   "texto": "trilha sonora e atmosfera de época",
+   "texto_en": null,
+   "campo": "buckets[positivas].tema",
+   "motivo": "substituído por regeneração de bucket (positivas)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/pride-prejudice/anteriores/bucket_positivas_051745"
+  },
+  {
+   "texto": "final emocionante e satisfatório",
+   "texto_en": null,
+   "campo": "buckets[positivas].tema",
+   "motivo": "substituído por regeneração de bucket (positivas)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/pride-prejudice/anteriores/bucket_positivas_051745"
+  },
+  {
+   "texto": "Este grupo destaca a forte tensão entre Elizabeth e Darcy, com olhares, silêncios e uma tensão romântica que prende a atenção.",
+   "texto_en": null,
+   "campo": "buckets[positivas].temas[química e tensão romântica entre os protagonistas].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (positivas)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/pride-prejudice/anteriores/bucket_positivas_051745"
+  },
+  {
+   "texto": "As reviews positivas elogiam a beleza visual do filme, com cenários naturais deslumbrantes, cores suaves, figurinos de época e uma estética que transmite calma e elegância.",
+   "texto_en": null,
+   "campo": "buckets[positivas].temas[fotografia, figurinos e direção de arte].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (positivas)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/pride-prejudice/anteriores/bucket_positivas_051745"
+  },
+  {
+   "texto": "As opiniões dividem-se sobre o desenvolvimento dos personagens, mas reviews elogiam a atuação de Keira Knightley e a forma como Matthew Macfadyen interpreta a sinceridade e o desejo de Darcy.",
+   "texto_en": null,
+   "campo": "buckets[positivas].temas[atuações e desenvolvimento dos personagens].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (positivas)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/pride-prejudice/anteriores/bucket_positivas_051745"
+  },
+  {
+   "texto": "Reviews positivas apontam que o filme é um pouco lento no início e que a adaptação de duas horas não consegue abarcar toda a complexidade do romance, mas ainda assim consideram a obra muito boa.",
+   "texto_en": null,
+   "campo": "buckets[positivas].temas[ritmo e adaptação do livro].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (positivas)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/pride-prejudice/anteriores/bucket_positivas_051745"
+  },
+  {
+   "texto": "Este grupo menciona a música e o ambiente de época como elementos que transmitem paz e envolvem o espectador, com destaque para os bailes e a recriação de época.",
+   "texto_en": null,
+   "campo": "buckets[positivas].temas[trilha sonora e atmosfera de época].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (positivas)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/pride-prejudice/anteriores/bucket_positivas_051745"
+  },
+  {
+   "texto": "As reviews positivas elogiam o desfecho emocionante e satisfatório, com pessoas desejando que o final feliz tivesse sido mais longo.",
+   "texto_en": null,
+   "campo": "buckets[positivas].temas[final emocionante e satisfatório].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (positivas)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/pride-prejudice/anteriores/bucket_positivas_051745"
+  },
+  {
+   "texto": "se interessa pela tensão romântica entre protagonistas, feita de olhares e silêncios",
+   "texto_en": null,
+   "campo": "condicoes.vale_a_pena[POS-A]",
+   "motivo": "substituído por regeneração de bucket (positivas)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/pride-prejudice/anteriores/bucket_positivas_051745"
+  },
+  {
+   "texto": "tolera personagens pouco desenvolvidos, mas busca atuações sinceras de desejo e vulnerabilidade",
+   "texto_en": null,
+   "campo": "condicoes.vale_a_pena[POS-C]",
+   "motivo": "substituído por regeneração de bucket (positivas)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/pride-prejudice/anteriores/bucket_positivas_051745"
+  },
+  {
+   "texto": "aceita lentidão inicial e adaptação condensada, desde que a obra ainda agrade",
+   "texto_en": null,
+   "campo": "condicoes.vale_a_pena[POS-D]",
+   "motivo": "substituído por regeneração de bucket (positivas)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/pride-prejudice/anteriores/bucket_positivas_051745"
+  },
+  {
+   "texto": "desconfia de histórias de amor com transições bruscas e química pouco convincente",
+   "texto_en": null,
+   "campo": "condicoes.talvez_evite[NEG-A]",
+   "motivo": "substituído por regeneração de bucket (positivas)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/pride-prejudice/anteriores/bucket_positivas_051745"
+  },
+  {
+   "texto": "se incomoda com ritmo alternado entre lento e corrido, sem tempo para se conectar",
+   "texto_en": null,
+   "campo": "condicoes.talvez_evite[NEG-B]",
+   "motivo": "substituído por regeneração de bucket (positivas)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/pride-prejudice/anteriores/bucket_positivas_051745"
+  },
+  {
+   "texto": "evita personagens superficiais ou desagradáveis, como a mãe obcecada por casamentos",
+   "texto_en": null,
+   "campo": "condicoes.talvez_evite[NEG-C]",
+   "motivo": "substituído por regeneração de bucket (positivas)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/pride-prejudice/anteriores/bucket_positivas_051745"
+  },
+  {
+   "texto": "questiona a romantização de comportamentos orgulhosos, indiferentes e grosseiros",
+   "texto_en": null,
+   "campo": "condicoes.talvez_evite[NEG-F]",
+   "motivo": "substituído por regeneração de bucket (positivas)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/pride-prejudice/anteriores/bucket_positivas_051745"
+  }
+ ]
+}

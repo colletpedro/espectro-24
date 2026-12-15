@@ -1,0 +1,24 @@
+{
+ "slug": "spider-man-2",
+ "_leia": "Textos vetados deste filme (trava da master, 2026-12-14; src/espectro24/vetados.py). Só cresce.",
+ "vetados": [
+  {
+   "texto": "As reviews positivas elogiam a atuação de Alfred Molina e a construção do vilão, com espectadores destacando seu arco trágico e outros achando que ele não supera o Duende Verde.",
+   "texto_en": null,
+   "campo": "buckets[positivas].temas[Doc Ock como vilão].exemplo_parafraseado",
+   "motivo": "substituído por regenerar_item (exemplo)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/spider-man-2"
+  },
+  {
+   "texto": "aprecia a construção de um vilão com arco trágico e atuação marcante",
+   "texto_en": null,
+   "campo": "condicoes.vale_a_pena[POS-B]",
+   "motivo": "substituído por regenerar_item (condição)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/spider-man-2"
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "slug": "jaws",
+ "_leia": "Textos vetados deste filme (trava da master, 2026-12-14; src/espectro24/vetados.py). Só cresce.",
+ "vetados": [
+  {
+   "texto": "Crítica à abordagem conservadora de Spielberg",
+   "texto_en": null,
+   "campo": "buckets[negativas].tema",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/jaws/anteriores/bucket_negativas_051649"
+  },
+  {
+   "texto": "Efeitos e maquete do tubarão datados",
+   "texto_en": null,
+   "campo": "buckets[negativas].tema",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/jaws/anteriores/bucket_negativas_051649"
+  },
+  {
+   "texto": "Roteiro sem envolvimento e história fraca",
+   "texto_en": null,
+   "campo": "buckets[negativas].tema",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/jaws/anteriores/bucket_negativas_051649"
+  },
+  {
+   "texto": "O espectador relata que o filme é arrastado e entediante, com momentos que parecem intermináveis e fizeram contar os minutos para o fim.",
+   "texto_en": null,
+   "campo": "buckets[negativas].temas[Ritmo lento e tédio].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/jaws/anteriores/bucket_negativas_051649"
+  },
+  {
+   "texto": "A crítica aponta que o filme retrata os tubarões como monstros e assassinos, alimentando histeria e caça predatória, com impacto negativo real sobre a espécie.",
+   "texto_en": null,
+   "campo": "buckets[negativas].temas[Representação prejudicial dos tubarões].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/jaws/anteriores/bucket_negativas_051649"
+  },
+  {
+   "texto": "As pessoas mencionam que os personagens soam como clichês de papelão, sem profundidade, e que as atuações deixam a desejar.",
+   "texto_en": null,
+   "campo": "buckets[negativas].temas[Personagens rasos e atuações fracas].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/jaws/anteriores/bucket_negativas_051649"
+  },
+  {
+   "texto": "Espectadores consideram o diretor uma figura que prefere o seguro e o digerível, fazendo um cinema conservador e sem substância.",
+   "texto_en": null,
+   "campo": "buckets[negativas].temas[Crítica à abordagem conservadora de Spielberg].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/jaws/anteriores/bucket_negativas_051649"
+  },
+  {
+   "texto": "O público comenta que o tubarão de borracha ou a maquete não convencem, tirando a tensão ou soando involuntariamente engraçados.",
+   "texto_en": null,
+   "campo": "buckets[negativas].temas[Efeitos e maquete do tubarão datados].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/jaws/anteriores/bucket_negativas_051649"
+  },
+  {
+   "texto": "A narrativa é descrita como desinteressante e pouco envolvente, com uma história que não prende a atenção.",
+   "texto_en": null,
+   "campo": "buckets[negativas].temas[Roteiro sem envolvimento e história fraca].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/jaws/anteriores/bucket_negativas_051649"
+  },
+  {
+   "texto": "gosta de suspense construído na sugestão da ameaça, sem exibi-la por completo",
+   "texto_en": null,
+   "campo": "condicoes.vale_a_pena[POS-A]",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/jaws/anteriores/bucket_negativas_051649"
+  },
+  {
+   "texto": "aprecia a química entre protagonistas que tornam os personagens distintos e interessantes",
+   "texto_en": null,
+   "campo": "condicoes.vale_a_pena[POS-C]",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/jaws/anteriores/bucket_negativas_051649"
+  },
+  {
+   "texto": "se incomoda com um filme arrastado, de momentos que parecem intermináveis",
+   "texto_en": null,
+   "campo": "condicoes.talvez_evite[NEG-A]",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/jaws/anteriores/bucket_negativas_051649"
+  },
+  {
+   "texto": "se incomoda com tubarões retratados como monstros e assassinos",
+   "texto_en": null,
+   "campo": "condicoes.talvez_evite[NEG-B]",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/jaws/anteriores/bucket_negativas_051649"
+  },
+  {
+   "texto": "se frustra com personagens clichês, sem profundidade, e atuações fracas",
+   "texto_en": null,
+   "campo": "condicoes.talvez_evite[NEG-C]",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/jaws/anteriores/bucket_negativas_051649"
+  }
+ ]
+}

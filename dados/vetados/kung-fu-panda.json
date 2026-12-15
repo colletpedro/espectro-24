@@ -1,0 +1,186 @@
+{
+ "slug": "kung-fu-panda",
+ "_leia": "Textos vetados deste filme (trava da master, 2026-12-14; src/espectro24/vetados.py). Só cresce.",
+ "vetados": [
+  {
+   "texto": "Protagonista vence sem esforço e de forma inverossímil",
+   "texto_en": null,
+   "campo": "buckets[negativas].tema",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/kung-fu-panda/anteriores/bucket_negativas_051714"
+  },
+  {
+   "texto": "Crítica à moral e à mensagem do filme",
+   "texto_en": null,
+   "campo": "buckets[negativas].tema",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/kung-fu-panda/anteriores/bucket_negativas_051714"
+  },
+  {
+   "texto": "História previsível e roteiro fraco",
+   "texto_en": null,
+   "campo": "buckets[negativas].tema",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/kung-fu-panda/anteriores/bucket_negativas_051714"
+  },
+  {
+   "texto": "Personagens rasos e vilão desperdiçado",
+   "texto_en": null,
+   "campo": "buckets[negativas].tema",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/kung-fu-panda/anteriores/bucket_negativas_051714"
+  },
+  {
+   "texto": "Humor infantil e repetitivo",
+   "texto_en": null,
+   "campo": "buckets[negativas].tema",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/kung-fu-panda/anteriores/bucket_negativas_051714"
+  },
+  {
+   "texto": "Falta de representatividade e escolhas de dublagem",
+   "texto_en": null,
+   "campo": "buckets[negativas].tema",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/kung-fu-panda/anteriores/bucket_negativas_051714"
+  },
+  {
+   "texto": "O panda protagonista, descrito como preguiçoso e sem preparo, supera lutadores experientes sem treino suficiente, tornando a vitória injusta e sem sentido.",
+   "texto_en": null,
+   "campo": "buckets[negativas].temas[Protagonista vence sem esforço e de forma inverossímil].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/kung-fu-panda/anteriores/bucket_negativas_051714"
+  },
+  {
+   "texto": "O filme falha ao transmitir uma lição coerente, pois a ideia de esforço e merecimento é substituída por destino e escolhas arbitrárias, soando niilista ou contraditória.",
+   "texto_en": null,
+   "campo": "buckets[negativas].temas[Crítica à moral e à mensagem do filme].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/kung-fu-panda/anteriores/bucket_negativas_051714"
+  },
+  {
+   "texto": "A trama é genérica e sem surpresas, com desenvolvimento simplista que não sustenta os personagens nem o conflito.",
+   "texto_en": null,
+   "campo": "buckets[negativas].temas[História previsível e roteiro fraco].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/kung-fu-panda/anteriores/bucket_negativas_051714"
+  },
+  {
+   "texto": "Os personagens carecem de profundidade e o antagonista, que poderia ser trágico, é relegado a um papel secundário e derrotado de forma decepcionante.",
+   "texto_en": null,
+   "campo": "buckets[negativas].temas[Personagens rasos e vilão desperdiçado].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/kung-fu-panda/anteriores/bucket_negativas_051714"
+  },
+  {
+   "texto": "As piadas focadas em comida e gordura se esgotam rapidamente, tornando o filme cansativo e pouco engraçado para adultos.",
+   "texto_en": null,
+   "campo": "buckets[negativas].temas[Humor infantil e repetitivo].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/kung-fu-panda/anteriores/bucket_negativas_051714"
+  },
+  {
+   "texto": "O filme é criticado por escalar atores não asiáticos para papéis principais enquanto atores asiáticos ficam em segundo plano, e por possivelmente falhar no teste de Bechdel.",
+   "texto_en": null,
+   "campo": "buckets[negativas].temas[Falta de representatividade e escolhas de dublagem].exemplo_parafraseado",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/kung-fu-panda/anteriores/bucket_negativas_051714"
+  },
+  {
+   "texto": "busca um filme engraçado, com momentos cômicos que rendem boas risadas",
+   "texto_en": null,
+   "campo": "condicoes.vale_a_pena[POS-A]",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/kung-fu-panda/anteriores/bucket_negativas_051714"
+  },
+  {
+   "texto": "gosta de reencontrar uma obra que marcou a infância, com nostalgia calorosa",
+   "texto_en": null,
+   "campo": "condicoes.vale_a_pena[POS-B]",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/kung-fu-panda/anteriores/bucket_negativas_051714"
+  },
+  {
+   "texto": "aprecia uma mensagem positiva sobre acreditar em si e construir o próprio valor",
+   "texto_en": null,
+   "campo": "condicoes.vale_a_pena[POS-C]",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/kung-fu-panda/anteriores/bucket_negativas_051714"
+  },
+  {
+   "texto": "se interessa por personagens carismáticos e coadjuvantes com profundidade",
+   "texto_en": null,
+   "campo": "condicoes.vale_a_pena[POS-E]",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/kung-fu-panda/anteriores/bucket_negativas_051714"
+  },
+  {
+   "texto": "incomoda-se com um protagonista sem preparo que vence lutadores experientes",
+   "texto_en": null,
+   "campo": "condicoes.talvez_evite[NEG-A]",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/kung-fu-panda/anteriores/bucket_negativas_051714"
+  },
+  {
+   "texto": "espera uma lição coerente e evita mensagens sobre destino e escolhas arbitrárias",
+   "texto_en": null,
+   "campo": "condicoes.talvez_evite[NEG-B]",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/kung-fu-panda/anteriores/bucket_negativas_051714"
+  },
+  {
+   "texto": "evita tramas genéricas e sem surpresas, de desenvolvimento simplista",
+   "texto_en": null,
+   "campo": "condicoes.talvez_evite[NEG-C]",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/kung-fu-panda/anteriores/bucket_negativas_051714"
+  },
+  {
+   "texto": "cansa-se com piadas sobre comida e gordura que se esgotam rápido",
+   "texto_en": null,
+   "campo": "condicoes.talvez_evite[NEG-E]",
+   "motivo": "substituído por regeneração de bucket (negativas)",
+   "data": "2026-12-15",
+   "commit": null,
+   "fonte": "execucoes/lotes/14-19-2026-12-15/kung-fu-panda/anteriores/bucket_negativas_051714"
+  }
+ ]
+}
