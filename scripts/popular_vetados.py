@@ -100,17 +100,31 @@ def de_execucao(pasta: Path) -> list[dict]:
     return out
 
 
-def de_leitura_trama() -> list[dict]:
+def veredito_vigente(celula: str) -> str:
+    """O veredito em vigor de uma célula da coluna Régua: o último depois de "→" (revisão do dono, que
+    mantém o original riscado: "~~NÃO PODE~~ (2026-12-01) → **PODE** — revisto pelo Pedro em 15/12/2026")."""
+    ultimo = celula.split("→")[-1].replace("*", "").replace("~", "").strip()
+    for v in ("NÃO PODE", "PODE"):
+        if ultimo.startswith(v):
+            return v
+    raise ValueError(f"veredito ilegível na régua: {celula!r}")
+
+
+def de_leitura_trama(arq: Path | None = None) -> list[dict]:
+    """As linhas cujo veredito EM VIGOR é NÃO PODE, com o texto inteiro. Linha revista para PODE não entra."""
     out = []
-    for l in (RAIZ / "docs" / "LEITURA_TRAMA.md").read_text(encoding="utf-8").split("\n"):
+    for l in (arq or RAIZ / "docs" / "LEITURA_TRAMA.md").read_text(encoding="utf-8").split("\n"):
         cols = [c.strip() for c in l.strip().strip("|").split("|")]
-        if len(cols) == 6 and cols[4] == "NÃO PODE" and cols[0].isdigit():
-            trecho = cols[3].strip('"')
-            if "…" in trecho or "..." in trecho:
-                continue
-            out.append(dict(slug=cols[1], texto=trecho, campo=cols[2], motivo=f"régua de spoiler, NÃO PODE do dono "
-                            f"(docs/LEITURA_TRAMA.md #{cols[0]}): {cols[5]}", data="2026-12-01",
-                            fonte="docs/LEITURA_TRAMA.md"))
+        if len(cols) != 6 or not cols[0].isdigit():
+            continue
+        if veredito_vigente(cols[4]) != "NÃO PODE":
+            continue
+        trecho = cols[3].strip('"')
+        if "…" in trecho or "..." in trecho:
+            continue
+        out.append(dict(slug=cols[1], texto=trecho, campo=cols[2], motivo=f"régua de spoiler, NÃO PODE do dono "
+                        f"(docs/LEITURA_TRAMA.md #{cols[0]}): {cols[5]}", data="2026-12-01",
+                        fonte="docs/LEITURA_TRAMA.md"))
     return out
 
 

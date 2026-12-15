@@ -147,3 +147,40 @@ def test_nenhum_filme_publicado_traz_texto_vetado(slug):
         en.update({k: v for k, v in json.loads((tr / f"{slug}.json").read_text(encoding="utf-8"))
                    ["textos"].items() if v})
     assert V.violacoes(slug, _resultado(slug), en=en) == []
+
+
+# --- revisão da régua (Pedro, 15/12/2026): linha revista para PODE não vira veto -------------------
+
+def _popular():
+    import popular_vetados as PV
+    return PV
+
+
+def test_veredito_vigente_le_a_revisao():
+    PV = _popular()
+    assert PV.veredito_vigente("NÃO PODE") == "NÃO PODE"
+    assert PV.veredito_vigente("PODE") == "PODE"
+    assert PV.veredito_vigente("~~NÃO PODE~~ (2026-12-01) → **PODE** — revisto pelo Pedro em 15/12/2026") == "PODE"
+    assert PV.veredito_vigente("~~PODE~~ (2026-12-01) → **NÃO PODE** — revisto em 20/12/2026") == "NÃO PODE"
+    with pytest.raises(ValueError):
+        PV.veredito_vigente("TALVEZ")
+
+
+def test_linha_revista_para_pode_nao_entra(tmp_path):
+    PV = _popular()
+    arq = tmp_path / "LEITURA.md"
+    arq.write_text(
+        "| # | Filme | Onde | Trecho | Régua | Motivo |\n|---|---|---|---|---|---|\n"
+        '| 1 | f | exemplo | "Texto vetado." | NÃO PODE | m |\n'
+        '| 2 | f | condição | "texto revisto" | ~~NÃO PODE~~ (2026-12-01) → **PODE** — revisto pelo Pedro em 15/12/2026 | m |\n'
+        '| 3 | f | exemplo | "…trecho…" | NÃO PODE | m |\n'
+        '| 4 | f | exemplo | "Sempre pôde." | PODE | m |\n', encoding="utf-8")
+    assert [v["texto"] for v in PV.de_leitura_trama(arq)] == ["Texto vetado."]
+
+
+def test_vertigo_revisto_fica_fora_e_os_nao_pode_vigentes_ficam():
+    PV = _popular()
+    linhas = PV.de_leitura_trama()
+    assert not [v for v in linhas if v["slug"] == "vertigo"]
+    assert {v["slug"] for v in linhas} == {"harry-potter-and-the-deathly-hallows-part-1"}  # #1 e #2
+    assert not (V.PASTA / "vertigo.json").exists()
