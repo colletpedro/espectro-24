@@ -1,0 +1,74 @@
+{
+  "slug": "kung-fu-panda",
+  "coletado_em": "2026-12-13T17:04:09-03:00",
+  "versao_coletor": "importacao_manual",
+  "ordenacao_usada": "importacao_manual",
+  "histograma_bruto": {
+    "0.5": 2185,
+    "1.0": 8067,
+    "1.5": 5784,
+    "2.0": 41940,
+    "2.5": 47066,
+    "3.0": 279578,
+    "3.5": 312380,
+    "4.0": 646701,
+    "4.5": 200035,
+    "5.0": 365092
+  },
+  "total_notas": 1908828,
+  "contagem_bruta_por_nivel": {
+    "0.5": 36,
+    "1.0": 36,
+    "1.5": 36,
+    "2.0": 36,
+    "2.5": 108,
+    "3.0": 108,
+    "3.5": 36,
+    "4.0": 36,
+    "4.5": 36,
+    "5.0": 36
+  },
+  "ano_lancamento": 2008,
+  "ano_fonte": "importacao_manual",
+  "identidade_letterboxd": {
+    "slug": "kung-fu-panda",
+    "titulo": "Kung Fu Panda",
+    "ano": 2008,
+    "tmdb_id_letterboxd": 9502,
+    "fonte": "importacao_manual"
+  },
+  "importacao_manual": {
+    "origem": "importacao_manual",
+    "importado_em": "2026-12-15T03:44:31+00:00",
+    "arquivos": {
+      "meta": {
+        "nome": "meta.json",
+        "sha256": "c6bc38455877e8be48e21ed532068511a994fb74c1f9c93c94b61f89ae01bd27"
+      },
+      "reviews": {
+        "nome": "reviews.jsonl",
+        "sha256": "a1a402f7f9921b4ef4ad72c421187d94293b33989d7beb5cc137b6e5cc4cbc30"
+      }
+    },
+    "n_linhas_arquivo": 504,
+    "n_linhas_descartadas": 0,
+    "linhas_descartadas": [],
+    "n_duplicadas_no_arquivo": 0,
+    "n_ja_existentes_por_id": 0,
+    "n_ja_existentes_por_url": 0,
+    "n_novas": 504,
+    "n_reviews_convertidas_de_html": 0,
+    "formato": "espectro-export-v1",
+    "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+    "reviews_sem_data": 18,
+    "janela_temporal": "nao_calculada (depende de data)",
+    "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+    "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+    "texto": "integral declarado pelo exportador (truncada=false)",
+    "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+    "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+  },
+  "paises_tmdb": [
+    "US"
+  ]
+}

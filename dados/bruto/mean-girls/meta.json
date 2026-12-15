@@ -1,0 +1,74 @@
+{
+  "slug": "mean-girls",
+  "coletado_em": "2026-12-13T17:30:37-03:00",
+  "versao_coletor": "importacao_manual",
+  "ordenacao_usada": "importacao_manual",
+  "histograma_bruto": {
+    "0.5": 5809,
+    "1.0": 17318,
+    "1.5": 15071,
+    "2.0": 96602,
+    "2.5": 112412,
+    "3.0": 610361,
+    "3.5": 529042,
+    "4.0": 1115501,
+    "4.5": 268137,
+    "5.0": 913161
+  },
+  "total_notas": 3683414,
+  "contagem_bruta_por_nivel": {
+    "0.5": 36,
+    "1.0": 36,
+    "1.5": 36,
+    "2.0": 36,
+    "2.5": 108,
+    "3.0": 108,
+    "3.5": 36,
+    "4.0": 36,
+    "4.5": 36,
+    "5.0": 36
+  },
+  "ano_lancamento": 2004,
+  "ano_fonte": "importacao_manual",
+  "identidade_letterboxd": {
+    "slug": "mean-girls",
+    "titulo": "Mean Girls",
+    "ano": 2004,
+    "tmdb_id_letterboxd": 10625,
+    "fonte": "importacao_manual"
+  },
+  "importacao_manual": {
+    "origem": "importacao_manual",
+    "importado_em": "2026-12-15T03:44:31+00:00",
+    "arquivos": {
+      "meta": {
+        "nome": "meta.json",
+        "sha256": "e2d8d1bac3470a90437c11842f334e1c2ddde6e47c360ce9bd25df26a9054a49"
+      },
+      "reviews": {
+        "nome": "reviews.jsonl",
+        "sha256": "f2fa63a8f1a1ad401fc7c516699e83084c5e71de2d23ab300bcdceed43e1cbc0"
+      }
+    },
+    "n_linhas_arquivo": 504,
+    "n_linhas_descartadas": 0,
+    "linhas_descartadas": [],
+    "n_duplicadas_no_arquivo": 0,
+    "n_ja_existentes_por_id": 0,
+    "n_ja_existentes_por_url": 0,
+    "n_novas": 504,
+    "n_reviews_convertidas_de_html": 0,
+    "formato": "espectro-export-v1",
+    "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+    "reviews_sem_data": 27,
+    "janela_temporal": "nao_calculada (depende de data)",
+    "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+    "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+    "texto": "integral declarado pelo exportador (truncada=false)",
+    "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+    "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+  },
+  "paises_tmdb": [
+    "US"
+  ]
+}

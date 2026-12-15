@@ -1,0 +1,74 @@
+{
+  "slug": "john-wick",
+  "coletado_em": "2026-12-08T08:39:26-03:00",
+  "versao_coletor": "importacao_manual",
+  "ordenacao_usada": "importacao_manual",
+  "histograma_bruto": {
+    "0.5": 3899,
+    "1.0": 11856,
+    "1.5": 8782,
+    "2.0": 44824,
+    "2.5": 58313,
+    "3.0": 287245,
+    "3.5": 384936,
+    "4.0": 737534,
+    "4.5": 207984,
+    "5.0": 332556
+  },
+  "total_notas": 2077929,
+  "contagem_bruta_por_nivel": {
+    "0.5": 36,
+    "1.0": 36,
+    "1.5": 36,
+    "2.0": 36,
+    "2.5": 108,
+    "3.0": 108,
+    "3.5": 36,
+    "4.0": 36,
+    "4.5": 36,
+    "5.0": 36
+  },
+  "ano_lancamento": 2014,
+  "ano_fonte": "importacao_manual",
+  "identidade_letterboxd": {
+    "slug": "john-wick",
+    "titulo": "John Wick",
+    "ano": 2014,
+    "tmdb_id_letterboxd": 245891,
+    "fonte": "importacao_manual"
+  },
+  "importacao_manual": {
+    "origem": "importacao_manual",
+    "importado_em": "2026-12-15T03:44:30+00:00",
+    "arquivos": {
+      "meta": {
+        "nome": "meta.json",
+        "sha256": "f90c6b88225e625592f5eb5115eb32285bd07720a410b35dd66a30d56023ca5f"
+      },
+      "reviews": {
+        "nome": "reviews.jsonl",
+        "sha256": "2dbbd8c3ea99c76a9de6da460c482ade78778d133578c83782e7655da439a9d0"
+      }
+    },
+    "n_linhas_arquivo": 504,
+    "n_linhas_descartadas": 0,
+    "linhas_descartadas": [],
+    "n_duplicadas_no_arquivo": 0,
+    "n_ja_existentes_por_id": 0,
+    "n_ja_existentes_por_url": 0,
+    "n_novas": 504,
+    "n_reviews_convertidas_de_html": 0,
+    "formato": "espectro-export-v1",
+    "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+    "reviews_sem_data": 13,
+    "janela_temporal": "nao_calculada (depende de data)",
+    "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+    "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+    "texto": "integral declarado pelo exportador (truncada=false)",
+    "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+    "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+  },
+  "paises_tmdb": [
+    "US"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "slug": "black-panther",
+  "coletado_em": "2026-12-07T02:39:24-03:00",
+  "versao_coletor": "importacao_manual",
+  "ordenacao_usada": "importacao_manual",
+  "histograma_bruto": {
+    "0.5": 9082,
+    "1.0": 25889,
+    "1.5": 19887,
+    "2.0": 115182,
+    "2.5": 130379,
+    "3.0": 576057,
+    "3.5": 532384,
+    "4.0": 997664,
+    "4.5": 263788,
+    "5.0": 582726
+  },
+  "total_notas": 3253038,
+  "contagem_bruta_por_nivel": {
+    "0.5": 36,
+    "1.0": 36,
+    "1.5": 36,
+    "2.0": 36,
+    "2.5": 108,
+    "3.0": 108,
+    "3.5": 36,
+    "4.0": 36,
+    "4.5": 36,
+    "5.0": 36
+  },
+  "ano_lancamento": 2018,
+  "ano_fonte": "importacao_manual",
+  "identidade_letterboxd": {
+    "slug": "black-panther",
+    "titulo": "Black Panther",
+    "ano": 2018,
+    "tmdb_id_letterboxd": 284054,
+    "fonte": "importacao_manual"
+  },
+  "importacao_manual": {
+    "origem": "importacao_manual",
+    "importado_em": "2026-12-15T03:31:47+00:00",
+    "arquivos": {
+      "meta": {
+        "nome": "meta.json",
+        "sha256": "e14be030e8a7c852f54cb44b35f1db858dd097b423264ddad943f678ab90a1a7"
+      },
+      "reviews": {
+        "nome": "reviews.jsonl",
+        "sha256": "a17fce9874e3005aeab3c0085e3cacc7998709c623ad712e679c84053c555ce2"
+      }
+    },
+    "n_linhas_arquivo": 504,
+    "n_linhas_descartadas": 0,
+    "linhas_descartadas": [],
+    "n_duplicadas_no_arquivo": 0,
+    "n_ja_existentes_por_id": 0,
+    "n_ja_existentes_por_url": 0,
+    "n_novas": 504,
+    "n_reviews_convertidas_de_html": 0,
+    "formato": "espectro-export-v1",
+    "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+    "reviews_sem_data": 15,
+    "janela_temporal": "nao_calculada (depende de data)",
+    "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+    "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+    "texto": "integral declarado pelo exportador (truncada=false)",
+    "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+    "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+  },
+  "paises_tmdb": [
+    "US"
+  ]
+}

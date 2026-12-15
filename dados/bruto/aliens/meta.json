@@ -1,0 +1,74 @@
+{
+  "slug": "aliens",
+  "coletado_em": "2026-12-08T08:43:44-03:00",
+  "versao_coletor": "importacao_manual",
+  "ordenacao_usada": "importacao_manual",
+  "histograma_bruto": {
+    "0.5": 1131,
+    "1.0": 3043,
+    "1.5": 3438,
+    "2.0": 16231,
+    "2.5": 21921,
+    "3.0": 94920,
+    "3.5": 130992,
+    "4.0": 313787,
+    "4.5": 173463,
+    "5.0": 239075
+  },
+  "total_notas": 998001,
+  "contagem_bruta_por_nivel": {
+    "0.5": 36,
+    "1.0": 36,
+    "1.5": 36,
+    "2.0": 36,
+    "2.5": 108,
+    "3.0": 108,
+    "3.5": 36,
+    "4.0": 36,
+    "4.5": 36,
+    "5.0": 36
+  },
+  "ano_lancamento": 1986,
+  "ano_fonte": "importacao_manual",
+  "identidade_letterboxd": {
+    "slug": "aliens",
+    "titulo": "Aliens",
+    "ano": 1986,
+    "tmdb_id_letterboxd": 679,
+    "fonte": "importacao_manual"
+  },
+  "importacao_manual": {
+    "origem": "importacao_manual",
+    "importado_em": "2026-12-15T03:44:30+00:00",
+    "arquivos": {
+      "meta": {
+        "nome": "meta.json",
+        "sha256": "7e7777381db23eea771d1823d15da902b4563cf03d0a9bf4a64caf703b6f3d55"
+      },
+      "reviews": {
+        "nome": "reviews.jsonl",
+        "sha256": "cad1c8936f8001b3627c2cee54500eeaf2a6311395116d4c10afd9dbc24734db"
+      }
+    },
+    "n_linhas_arquivo": 504,
+    "n_linhas_descartadas": 0,
+    "linhas_descartadas": [],
+    "n_duplicadas_no_arquivo": 0,
+    "n_ja_existentes_por_id": 0,
+    "n_ja_existentes_por_url": 0,
+    "n_novas": 504,
+    "n_reviews_convertidas_de_html": 0,
+    "formato": "espectro-export-v1",
+    "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+    "reviews_sem_data": 16,
+    "janela_temporal": "nao_calculada (depende de data)",
+    "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+    "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+    "texto": "integral declarado pelo exportador (truncada=false)",
+    "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+    "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+  },
+  "paises_tmdb": [
+    "US"
+  ]
+}

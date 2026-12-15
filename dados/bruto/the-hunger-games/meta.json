@@ -1,0 +1,74 @@
+{
+  "slug": "the-hunger-games",
+  "coletado_em": "2026-12-08T08:27:38-03:00",
+  "versao_coletor": "importacao_manual",
+  "ordenacao_usada": "importacao_manual",
+  "histograma_bruto": {
+    "0.5": 5900,
+    "1.0": 20021,
+    "1.5": 16155,
+    "2.0": 97061,
+    "2.5": 119164,
+    "3.0": 585793,
+    "3.5": 643835,
+    "4.0": 1251206,
+    "4.5": 365088,
+    "5.0": 963466
+  },
+  "total_notas": 4067689,
+  "contagem_bruta_por_nivel": {
+    "0.5": 36,
+    "1.0": 36,
+    "1.5": 36,
+    "2.0": 36,
+    "2.5": 107,
+    "3.0": 108,
+    "3.5": 36,
+    "4.0": 32,
+    "4.5": 36,
+    "5.0": 36
+  },
+  "ano_lancamento": 2012,
+  "ano_fonte": "importacao_manual",
+  "identidade_letterboxd": {
+    "slug": "the-hunger-games",
+    "titulo": "The Hunger Games",
+    "ano": 2012,
+    "tmdb_id_letterboxd": 70160,
+    "fonte": "importacao_manual"
+  },
+  "importacao_manual": {
+    "origem": "importacao_manual",
+    "importado_em": "2026-12-15T03:44:30+00:00",
+    "arquivos": {
+      "meta": {
+        "nome": "meta.json",
+        "sha256": "4ff9fad01ddd1409b0ae17000285c721addfe6781942b92f6e14211d23d355b7"
+      },
+      "reviews": {
+        "nome": "reviews.jsonl",
+        "sha256": "981ed163932377d070ce743d96578e841020028391336685c39ec826c566dcaf"
+      }
+    },
+    "n_linhas_arquivo": 499,
+    "n_linhas_descartadas": 0,
+    "linhas_descartadas": [],
+    "n_duplicadas_no_arquivo": 0,
+    "n_ja_existentes_por_id": 0,
+    "n_ja_existentes_por_url": 0,
+    "n_novas": 499,
+    "n_reviews_convertidas_de_html": 0,
+    "formato": "espectro-export-v1",
+    "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+    "reviews_sem_data": 3,
+    "janela_temporal": "nao_calculada (depende de data)",
+    "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+    "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+    "texto": "integral declarado pelo exportador (truncada=false)",
+    "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+    "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+  },
+  "paises_tmdb": [
+    "US"
+  ]
+}

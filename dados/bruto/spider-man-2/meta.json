@@ -1,0 +1,74 @@
+{
+  "slug": "spider-man-2",
+  "coletado_em": "2026-12-07T02:39:24-03:00",
+  "versao_coletor": "importacao_manual",
+  "ordenacao_usada": "importacao_manual",
+  "histograma_bruto": {
+    "0.5": 3012,
+    "1.0": 12169,
+    "1.5": 9619,
+    "2.0": 72558,
+    "2.5": 74106,
+    "3.0": 402766,
+    "3.5": 391708,
+    "4.0": 835104,
+    "4.5": 340938,
+    "5.0": 608809
+  },
+  "total_notas": 2750789,
+  "contagem_bruta_por_nivel": {
+    "0.5": 36,
+    "1.0": 36,
+    "1.5": 36,
+    "2.0": 36,
+    "2.5": 108,
+    "3.0": 108,
+    "3.5": 36,
+    "4.0": 36,
+    "4.5": 36,
+    "5.0": 36
+  },
+  "ano_lancamento": 2004,
+  "ano_fonte": "importacao_manual",
+  "identidade_letterboxd": {
+    "slug": "spider-man-2",
+    "titulo": "Spider-Man 2",
+    "ano": 2004,
+    "tmdb_id_letterboxd": 558,
+    "fonte": "importacao_manual"
+  },
+  "importacao_manual": {
+    "origem": "importacao_manual",
+    "importado_em": "2026-12-15T03:31:47+00:00",
+    "arquivos": {
+      "meta": {
+        "nome": "meta.json",
+        "sha256": "0601fdbc3900255dd580a588f416560ccb0c5356a67e3b89040464ab07f98c21"
+      },
+      "reviews": {
+        "nome": "reviews.jsonl",
+        "sha256": "d07928cfe269b811afc98ff02cb60a16427b8f41ad49772edc805258a282f859"
+      }
+    },
+    "n_linhas_arquivo": 504,
+    "n_linhas_descartadas": 0,
+    "linhas_descartadas": [],
+    "n_duplicadas_no_arquivo": 0,
+    "n_ja_existentes_por_id": 0,
+    "n_ja_existentes_por_url": 0,
+    "n_novas": 504,
+    "n_reviews_convertidas_de_html": 0,
+    "formato": "espectro-export-v1",
+    "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+    "reviews_sem_data": 26,
+    "janela_temporal": "nao_calculada (depende de data)",
+    "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+    "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+    "texto": "integral declarado pelo exportador (truncada=false)",
+    "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+    "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+  },
+  "paises_tmdb": [
+    "US"
+  ]
+}

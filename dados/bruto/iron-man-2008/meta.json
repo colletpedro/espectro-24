@@ -1,0 +1,74 @@
+{
+  "slug": "iron-man-2008",
+  "coletado_em": "2026-12-07T02:39:24-03:00",
+  "versao_coletor": "importacao_manual",
+  "ordenacao_usada": "importacao_manual",
+  "histograma_bruto": {
+    "0.5": 4827,
+    "1.0": 15742,
+    "1.5": 10482,
+    "2.0": 71218,
+    "2.5": 80937,
+    "3.0": 465985,
+    "3.5": 532055,
+    "4.0": 1049352,
+    "4.5": 282455,
+    "5.0": 531126
+  },
+  "total_notas": 3044179,
+  "contagem_bruta_por_nivel": {
+    "0.5": 36,
+    "1.0": 36,
+    "1.5": 36,
+    "2.0": 36,
+    "2.5": 108,
+    "3.0": 108,
+    "3.5": 36,
+    "4.0": 36,
+    "4.5": 36,
+    "5.0": 36
+  },
+  "ano_lancamento": 2008,
+  "ano_fonte": "importacao_manual",
+  "identidade_letterboxd": {
+    "slug": "iron-man-2008",
+    "titulo": "Iron Man",
+    "ano": 2008,
+    "tmdb_id_letterboxd": 1726,
+    "fonte": "importacao_manual"
+  },
+  "importacao_manual": {
+    "origem": "importacao_manual",
+    "importado_em": "2026-12-15T03:31:47+00:00",
+    "arquivos": {
+      "meta": {
+        "nome": "meta.json",
+        "sha256": "9b607a3baaacb0e75971001a17300482eabaca3de3bf377eff247564883b182b"
+      },
+      "reviews": {
+        "nome": "reviews.jsonl",
+        "sha256": "cd600d53853df8173d3d37ee91ff412017397cf1602296a4b51a99f335e4faff"
+      }
+    },
+    "n_linhas_arquivo": 504,
+    "n_linhas_descartadas": 0,
+    "linhas_descartadas": [],
+    "n_duplicadas_no_arquivo": 0,
+    "n_ja_existentes_por_id": 0,
+    "n_ja_existentes_por_url": 0,
+    "n_novas": 504,
+    "n_reviews_convertidas_de_html": 0,
+    "formato": "espectro-export-v1",
+    "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+    "reviews_sem_data": 18,
+    "janela_temporal": "nao_calculada (depende de data)",
+    "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+    "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+    "texto": "integral declarado pelo exportador (truncada=false)",
+    "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+    "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+  },
+  "paises_tmdb": [
+    "US"
+  ]
+}

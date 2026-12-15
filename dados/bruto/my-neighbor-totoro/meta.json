@@ -1,0 +1,74 @@
+{
+  "slug": "my-neighbor-totoro",
+  "coletado_em": "2026-12-13T17:14:16-03:00",
+  "versao_coletor": "importacao_manual",
+  "ordenacao_usada": "importacao_manual",
+  "histograma_bruto": {
+    "0.5": 1584,
+    "1.0": 4716,
+    "1.5": 3946,
+    "2.0": 24432,
+    "2.5": 32519,
+    "3.0": 195778,
+    "3.5": 250687,
+    "4.0": 688115,
+    "4.5": 296518,
+    "5.0": 753077
+  },
+  "total_notas": 2251372,
+  "contagem_bruta_por_nivel": {
+    "0.5": 36,
+    "1.0": 36,
+    "1.5": 36,
+    "2.0": 36,
+    "2.5": 108,
+    "3.0": 108,
+    "3.5": 36,
+    "4.0": 36,
+    "4.5": 36,
+    "5.0": 36
+  },
+  "ano_lancamento": 1988,
+  "ano_fonte": "importacao_manual",
+  "identidade_letterboxd": {
+    "slug": "my-neighbor-totoro",
+    "titulo": "My Neighbor Totoro",
+    "ano": 1988,
+    "tmdb_id_letterboxd": 8392,
+    "fonte": "importacao_manual"
+  },
+  "importacao_manual": {
+    "origem": "importacao_manual",
+    "importado_em": "2026-12-15T03:44:31+00:00",
+    "arquivos": {
+      "meta": {
+        "nome": "meta.json",
+        "sha256": "58e42aea15c6d38cb299c2ac5b0417f1552dff11a92ae37a95bc0b79652d7c90"
+      },
+      "reviews": {
+        "nome": "reviews.jsonl",
+        "sha256": "bca26e80de2f766e3b9205d2c2ccabbf72fed80f6536f960ca745bb232d4de25"
+      }
+    },
+    "n_linhas_arquivo": 504,
+    "n_linhas_descartadas": 0,
+    "linhas_descartadas": [],
+    "n_duplicadas_no_arquivo": 0,
+    "n_ja_existentes_por_id": 0,
+    "n_ja_existentes_por_url": 0,
+    "n_novas": 504,
+    "n_reviews_convertidas_de_html": 0,
+    "formato": "espectro-export-v1",
+    "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+    "reviews_sem_data": 30,
+    "janela_temporal": "nao_calculada (depende de data)",
+    "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+    "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+    "texto": "integral declarado pelo exportador (truncada=false)",
+    "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+    "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+  },
+  "paises_tmdb": [
+    "JP"
+  ]
+}

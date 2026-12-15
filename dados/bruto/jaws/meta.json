@@ -1,0 +1,74 @@
+{
+  "slug": "jaws",
+  "coletado_em": "2026-12-13T20:24:37-03:00",
+  "versao_coletor": "importacao_manual",
+  "ordenacao_usada": "importacao_manual",
+  "histograma_bruto": {
+    "0.5": 5717,
+    "1.0": 16809,
+    "1.5": 10758,
+    "2.0": 65178,
+    "2.5": 59291,
+    "3.0": 284986,
+    "3.5": 270966,
+    "4.0": 568170,
+    "4.5": 220299,
+    "5.0": 413218
+  },
+  "total_notas": 1915392,
+  "contagem_bruta_por_nivel": {
+    "0.5": 36,
+    "1.0": 36,
+    "1.5": 36,
+    "2.0": 36,
+    "2.5": 108,
+    "3.0": 108,
+    "3.5": 36,
+    "4.0": 36,
+    "4.5": 36,
+    "5.0": 36
+  },
+  "ano_lancamento": 1975,
+  "ano_fonte": "importacao_manual",
+  "identidade_letterboxd": {
+    "slug": "jaws",
+    "titulo": "Jaws",
+    "ano": 1975,
+    "tmdb_id_letterboxd": 578,
+    "fonte": "importacao_manual"
+  },
+  "importacao_manual": {
+    "origem": "importacao_manual",
+    "importado_em": "2026-12-15T03:44:32+00:00",
+    "arquivos": {
+      "meta": {
+        "nome": "meta.json",
+        "sha256": "7304d71f8b1b572864d040df4e18ab6357bcb1c99cd643c5d8578f1fb152df3e"
+      },
+      "reviews": {
+        "nome": "reviews.jsonl",
+        "sha256": "3820d62446a5976bcd981655c8b1a2296a1b4cd4509cbd689125abaf1bf9ce15"
+      }
+    },
+    "n_linhas_arquivo": 504,
+    "n_linhas_descartadas": 0,
+    "linhas_descartadas": [],
+    "n_duplicadas_no_arquivo": 0,
+    "n_ja_existentes_por_id": 0,
+    "n_ja_existentes_por_url": 0,
+    "n_novas": 504,
+    "n_reviews_convertidas_de_html": 0,
+    "formato": "espectro-export-v1",
+    "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+    "reviews_sem_data": 18,
+    "janela_temporal": "nao_calculada (depende de data)",
+    "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+    "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+    "texto": "integral declarado pelo exportador (truncada=false)",
+    "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+    "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+  },
+  "paises_tmdb": [
+    "US"
+  ]
+}

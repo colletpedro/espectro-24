@@ -1,0 +1,74 @@
+{
+  "slug": "despicable-me",
+  "coletado_em": "2026-12-13T17:13:02-03:00",
+  "versao_coletor": "importacao_manual",
+  "ordenacao_usada": "importacao_manual",
+  "histograma_bruto": {
+    "0.5": 2956,
+    "1.0": 8990,
+    "1.5": 8222,
+    "2.0": 48228,
+    "2.5": 63757,
+    "3.0": 306377,
+    "3.5": 301704,
+    "4.0": 415874,
+    "4.5": 80584,
+    "5.0": 209494
+  },
+  "total_notas": 1446186,
+  "contagem_bruta_por_nivel": {
+    "0.5": 36,
+    "1.0": 36,
+    "1.5": 36,
+    "2.0": 36,
+    "2.5": 108,
+    "3.0": 108,
+    "3.5": 36,
+    "4.0": 36,
+    "4.5": 36,
+    "5.0": 36
+  },
+  "ano_lancamento": 2010,
+  "ano_fonte": "importacao_manual",
+  "identidade_letterboxd": {
+    "slug": "despicable-me",
+    "titulo": "Despicable Me",
+    "ano": 2010,
+    "tmdb_id_letterboxd": 20352,
+    "fonte": "importacao_manual"
+  },
+  "importacao_manual": {
+    "origem": "importacao_manual",
+    "importado_em": "2026-12-15T03:44:30+00:00",
+    "arquivos": {
+      "meta": {
+        "nome": "meta.json",
+        "sha256": "c29f311863288a608c18de9c54dc6f58c1baa371c72cb0358d3aeb96dc95c8a4"
+      },
+      "reviews": {
+        "nome": "reviews.jsonl",
+        "sha256": "4c963e7bfff963baf7b8e038366646f6833420416eca8a4c1b338e1942470d3f"
+      }
+    },
+    "n_linhas_arquivo": 504,
+    "n_linhas_descartadas": 0,
+    "linhas_descartadas": [],
+    "n_duplicadas_no_arquivo": 0,
+    "n_ja_existentes_por_id": 0,
+    "n_ja_existentes_por_url": 0,
+    "n_novas": 504,
+    "n_reviews_convertidas_de_html": 0,
+    "formato": "espectro-export-v1",
+    "data_semantica": "diario: pode NAO ser a data de publicacao da review",
+    "reviews_sem_data": 30,
+    "janela_temporal": "nao_calculada (depende de data)",
+    "pagina_origem": "nao_aplicavel: constante 1, sem estratificacao por profundidade",
+    "ordenacao_do_export": "desconhecida (o arquivo nao a declara)",
+    "texto": "integral declarado pelo exportador (truncada=false)",
+    "spoiler": "flag gravado; a exclusao e da selecao (excluir_spoiler=True)",
+    "identidade": "tmdb_id do meta conferido no TMDB por buscar_ficha"
+  },
+  "paises_tmdb": [
+    "US"
+  ]
+}
