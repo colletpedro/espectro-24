@@ -36,9 +36,9 @@ Respondidas em 2026-12-01. São os exemplos julgados da régua; o motivo é do d
 | 5 | how-to-train-your-dragon | bullet negativas | "…esconde um segredo e depois é descoberto…" | NÃO PODE | "depois é descoberto" entrega o que acontece com o segredo |
 | 6 | how-to-train-your-dragon | bullet negativas | "…personalidade forte que se perde na segunda metade, reduzida a um interesse amoroso…" | NÃO PODE | as avaliações podem; "na segunda metade, reduzida a um interesse amoroso" antecipa o rumo romântico |
 | 7 | vertigo | bullet positivas | "…a obsessão do protagonista… e como isso o leva à destruição." | PODE | qualifica o arco em termos abstratos; não identifica ação, perda específica nem circunstância do desfecho |
-| 8 | vertigo | bullet positivas | "…Kim Novak, que impressiona em papéis distintos." | NÃO PODE | "papéis distintos" dá pista sobre a identidade das personagens |
-| 9 | vertigo | bullet negativas | "…um protagonista que manipula e tenta moldar a mulher conforme suas fantasias." | NÃO PODE | revela o que o protagonista tenta fazer na segunda metade |
-| 10 | vertigo | condição `talvez_evite` NEG-D | "se incomoda com a representação da obsessão masculina que manipula e molda a mulher" | NÃO PODE | idem 9; formular como preferência do espectador mantém a mesma informação |
+| 8 | vertigo | bullet positivas | "…Kim Novak, que impressiona em papéis distintos." | ~~NÃO PODE~~ (2026-12-01) → **PODE** — revisto pelo Pedro em 15/12/2026 | "papéis distintos" dá pista sobre a identidade das personagens · revisão de 15/12/2026: "soltos, não entregam nada" (vertigo fica publicado) |
+| 9 | vertigo | bullet negativas | "…um protagonista que manipula e tenta moldar a mulher conforme suas fantasias." | ~~NÃO PODE~~ (2026-12-01) → **PODE** — revisto pelo Pedro em 15/12/2026 | revela o que o protagonista tenta fazer na segunda metade · revisão de 15/12/2026: "soltos, não entregam nada" (vertigo fica publicado) |
+| 10 | vertigo | condição `talvez_evite` NEG-D | "se incomoda com a representação da obsessão masculina que manipula e molda a mulher" | ~~NÃO PODE~~ (2026-12-01) → **PODE** — revisto pelo Pedro em 15/12/2026 | idem 9; formular como preferência do espectador mantém a mesma informação · revisão de 15/12/2026: "soltos, não entregam nada" (vertigo fica publicado) |
 | 11 | vertigo | bullet positivas | "…James Stewart, que transmite com intensidade a deterioração psicológica do personagem…" | PODE | idem 7 |
 | 12 | vertigo | condição `vale_a_pena` POS-C | "valoriza atuações intensas que transmitem a deterioração psicológica do personagem" | PODE | idem 7 |
 
@@ -48,3 +48,5 @@ Lições gerais (PROPOSTO: síntese minha dos motivos do dono acima, não palavr
 - Pista de identidade ou de reviravolta ("papéis distintos") é conteúdo de revelação.
 - Virar condição ("se incomoda com…") não muda a informação: o spoiler segue o fato, não a forma.
 - Citar uma cena para comentar o tom pode; qualificar o arco em abstrato ("destruição", "deterioração") pode.
+
+Revisão do dono em 15/12/2026: as linhas #8, #9 e #10 (vertigo) passaram de NÃO PODE para PODE ("soltos, não entregam nada"); o veredito de 01/12 fica riscado na tabela. As lições 3 e 4 acima se apoiavam nelas e ficam como estavam, com essa ressalva. Linha revista para PODE não entra em `dados/vetados/` (`scripts/popular_vetados.py`).
