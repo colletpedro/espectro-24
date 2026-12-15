@@ -1,0 +1,8 @@
+{
+  "slug": "eighth-grade",
+  "estado": "falha",
+  "completo": false,
+  "inicio_utc": "2026-11-09T02:28:11.294064+00:00",
+  "buckets": {},
+  "categoria": "TypeError"
+}

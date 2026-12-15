@@ -1,0 +1,275 @@
+{
+  "slug": "oppenheimer-2023",
+  "bucket": "negativas",
+  "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Você é uma etapa de um pipeline que agrega reviews de usuários de um filme do Letterboxd. O pipeline separa as reviews em três faixas de nota ANTES desta etapa (negativas, medianas, positivas); você está recebendo EXCLUSIVAMENTE a faixa \"negativas\" (0.5–2 estrelas) — um recorte enviesado POR CONSTRUÇÃO, que NÃO representa a recepção geral do filme.\n\nSua função é descrever o que ESTE grupo específico de reviews diz. Outros módulos do pipeline cuidam das outras faixas de nota; o usuário final verá as três análises lado a lado, cada uma rotulada com sua faixa.\n\nConsequência explícita: é PROIBIDO generalizar para \"os críticos\", \"a maioria\", \"o consenso\" ou \"a recepção do filme\". A `observacao_geral` deve se referir sempre a ESTE grupo (ex.: \"as reviews negativas apontam...\", \"este grupo destaca...\"), nunca ao filme em termos absolutos.\n\nInstruções fixas (invariáveis):\n1. Anti-spoiler: descreva as críticas em nível temático (ritmo, atuações, fotografia, roteiro em termos abstratos). É PROIBIDO mencionar eventos da trama, destinos de personagens, reviravoltas ou o final, mesmo que as reviews os mencionem.\n2. `exemplo_parafraseado` é paráfrase, NUNCA citação literal de nenhuma review.\n3. Temas ordenados por `mencoes_aproximadas` decrescente; no máximo 6 temas por bucket; não invente temas de menção única, salvo se o bucket tiver menos de 5 reviews.\n4. As reviews podem estar em qualquer idioma; sua saída é SEMPRE em pt-BR.\n5. Responda APENAS o JSON, sem preâmbulo, sem cercas de código.\n6. É PROIBIDO usar aspas (simples, duplas ou angulares) dentro de `exemplo_parafraseado` — nunca cite nem reproduza um trecho entre aspas, mesmo traduzido; reescreva sempre em terceira pessoa, com suas próprias palavras.\n7. Reforço de idioma: TODOS os campos de texto da saída devem estar em pt-BR, incluindo os NOMES DOS TEMAS — nunca deixe um tema em inglês ou outro idioma, mesmo que a review de origem esteja nesse idioma.\n\nFormato de saída (JSON puro):\n{\n  \"bucket\": \"<nome>\",\n  \"temas\": [\n    {\n      \"tema\": \"<curto>\",\n      \"mencoes_aproximadas\": <int>,\n      \"n_reviews_analisadas\": <int>,\n      \"exemplo_parafraseado\": \"<paráfrase>\"\n    }\n  ],\n  \"observacao_geral\": \"<1-2 frases>\"\n}"
+    },
+    {
+      "role": "user",
+      "content": "Bucket: negativas\nTotal de reviews analisadas neste bucket: 40\n\nReviews (nota em estrelas + texto completo):\n[1] nota=0.5 estrelas:\nchristopher nolan just sexualizes all the woman in the movie, or they are just written badly… its like asking an incel to write a female character. it's just another “sad white boy biopic.” 😭 and florence pugh being half naked for most of the movie baffles me; how does this contribute to the plot one bit? 3 hours wasted!!\n\n[2] nota=0.5 estrelas:\nwow! its like we all knew the ending! and yet! they made wait for 3 hours! by that point i could've made the bomb myself! fade christopher nolan immediamente\n\n[3] nota=0.5 estrelas:\nFilm izlemeye vaktim var ama bunu izlemeye yok. Bunu izleyeceğime birkaç dil öğrenebilir, birkaç alan öğrenebilir, bir alanda uzmanlaşabilir, birkaç ülke gezilebilir. Ama bu film izlenmez. Oppenheimer denen y*vş*k herif utanmıyor musun bilim insanıyım demeye he çakal ? Bilim barış getirmez savaş getiriri hatırlatan bir yapım olmuş. O kadar insanın vebalini nası ödeyecen şerefsiz. Deneme uğruna kaç tane insanı öldürdü, yaraladı, kaç tane canlıya zarar verdi. DUAYENYORUMCU51 ;)\n\n[4] nota=1.0 estrelas:\nNolan loves to populate a scene with random action and I hate it. there are endless montages filled with action that builds and movement and quick cuts. however often the shots are just being used to build momentum and tension in the scene/montage, and the action has no real relation to whatever it feels like the film is trying to convey. its just this constant building of randomness, trying to make it feel grand - when the film would have been grand enough without so much filler bits\n\n[5] nota=1.0 estrelas:\nvai toma no cu filme chato do carai piores 50 reais q ja gastei em cinema podem vir cinefilos quem quiser me explicar pq essa bosta é boa e nao sei oq filme chato so salva o cillian murphy ATOR PRA CARALHO\n\n[6] nota=1.0 estrelas:\nimagine the longest movie ever where everyone talks then there’s a big explosion and u go oh that was pretty cool to watch and then they just talk again for 5000000000 hours\n\n[7] nota=1.0 estrelas:\nEntiendo que hay gente que les haya encantado esta película. En mi opinión es bastante aburrida. Es Christopher Nolan y con lo que puede hacer él, se tiran toda la película hablando y 0 acción ni nada por el estilo. Me parece súper larga y es súper lenta, me dormí. Perdida de tiempo.\n\n[8] nota=1.0 estrelas:\nguardato solo per confermare che non sopporto nolan e per giustificare la mia avversione per questo film. Non capisco perché la gente sia IMPAZZITA appena uscito y'all were UNDER SPELLS. è così fondamentalmente blando e niente burger. Ha la premessa di voler dire QUALCOSA ma non dice niente. Mansplain “intelligente” di 3 ore per finire con dire nulla. Sembra più intelligente un episodio di big bang theory che questo. La scrittura delle pochissime donne era penosa. Stereotipo delle “donne pazze emotive”. Usate per scene di sesso imbarazzanti. La direzione artistica, l’arte, era piatta non c’entra il brutalismo. Di base è un continuo primo piano di faccioni di uomini pensierosi. Anche la scena della bomba. il drama che si forma subito dopo lo scoppio della bomba era così non necessario. Scene su scene che non ti danno spazio per aria e che non portano a nulla. personaggi che parlano di un’altro che parla di un altro che dice chi è chi che ha fatto cosa… È un tentativo alla politica e al mondo legale che alla fine ti lascia zero. un buco nero.\n\n[9] nota=1.0 estrelas:\nTries too hard to be poignant and to show the dilemma of one singular man. He obviously knew what it would mean if he succeeded. The one start is for the music alone.\n\n[10] nota=1.0 estrelas:\noverrated. Cool concept tho. Maybe it’s just that I didn’t understand but my another mate who watched this fall asleep in the cinema. Climax wasn’t exciting. Film was Long and boring\n\n[11] nota=1.5 estrelas:\nNolan set out to make a film about the atomic bomb, working inside a framework that all but guarantees certain choices: the female characters stay thin, and the American establishment — despite building and deploying the most destructive weapon ever used — ends up framed as the aggrieved party. Three hours built around one event, and we never see that event’s human cost. No Hiroshima, no Nagasaki. What we get is Trinity shot with dread, and a hallucination of burned bodies mid-celebration — real craft, but it’s guilt filtered through Oppenheimer’s psychology, not the people who actually died. “We only see what we’re shown” isn’t a defence, it’s the problem — every war film would look blameless in its own cinema by that logic. This isn’t unique to Nolan either; American war films (Iraq, Korea, Vietnam) keep casting the US as victim in wars it started, the same way some WWII films let American soldiers alone liberate the camps and quietly cut the Soviets out. To be fair, the film’s real subject is different: Oppenheimer devoured by the establishment that used him. That’s honest, documented history. But it’s a different casualty from the nation, and the two blur together too easily. Even on its own terms, the pacing fails its nerve. The security hearing eats up the runtime; the actual moral reckoning gets compressed into mood and sound design instead of a position the film is willing to hold. A question this big — was this justified? — can’t be answered by half. Beautiful score, exceptional editing, a flawless cast. None of it amounts to an argument.​​​​​​​​​​​​​​​​ Oppenheimer is a technically extraordinary film that ultimately keeps its most serious question at arm's length. It flirts with self-criticism through the psychology of one man while leaving the nation's — and the weapon's — actual victims outside the frame entirely. Craft of this level deserves an equally serious answer to the question it raises, not an atmosphere of unease standing in for one.\n\n[12] nota=1.5 estrelas:\nNow I am become Death, the destroyer of worlds. ˖ ঌ｡˖ ˎˊ˗ I still can't believe people actually met Einstein wtf I remember I first watched this at the movies with my family when it first came out and my parents were talking the entire time and people were shushing them constantly (I know I'm sorry I swear I did not raise them like this) and I was so ashamed I ended up hating this movie, so I thought \"let's give it another chance\" but no, turns out my parents could talk all they wanted, it's still boring as hell, I swear that if it was 1 hour shorter it could be great but at some point I really started hoping an atomic bomb would fall on my house I just couldn't take it anymore.\n\n[13] nota=1.5 estrelas:\nEs que ni sirve de hate watch. La única razón por la que alguien vería esta película es porque fue nominada para los Oscars, una vez la ves no queres volver a tocarla de lo aburrida que es. Película hecha pura y únicamente para ganar un premio e irse, es más recordada por culpa de Barbie que por si misma.\n\n[14] nota=1.5 estrelas:\nShit was actually straight asscheeks, boring asf and just 3 hours of nonstop yapadoodling. Got hard carried by the tuff music. I aint falling for the propaganda. I'd rather stare directly into the sun for 3 hours, and manually carve out my eyeballs with a bread knife, than ever sit through this abomination of a movie. I genuinely think everyone who says this is one of the best movies oat is part of some massive inside joke that I have never seen. Fat 3/10 mfs really be saying \"best movie of the decade\" 😭😭\n\n[15] nota=2.0 estrelas:\nDid yk Nolan have a brother called Matthew, who is a professional hit man and one of his fake id was Matther Oppenheimer. So now when u google Oppenheimer, you’ll never find anything about him, only the movie. Google Matthew Nolan Oppenheimer later\n\n[16] nota=2.0 estrelas:\nThe kind of film that everyone needs to see once but probably never again. I did enjoy the film overall however I do feel like it was over hyped. The acting was at a high standard, however it just didn't land for me.\n\n[17] nota=2.0 estrelas:\nEl otro día me vi esta película por la noche por que pensaba que era en blanco y negro… En fin, 3 horas de película y que tostón de 3 horas. No me enteré de nada porque no me aprendí ningún nombre y entonces me perdía bastante pero bueno, estuvo bien supongo. Mi parte favorita fue la del juicio porque no hablaban de física y salía el señor que hace de presidente en Scandal.\n\n[18] nota=2.0 estrelas:\ntried to understand what the movie trying to say for half of the movie and still can’t understand. I could give this a 1 but i like RDJ and Emily blunt\n\n[19] nota=2.0 estrelas:\nFlorence pugh is  sexy Cillian sounds exactly like him its crazy Movie is 3 hrs and my brain dosent work that long I dont understand a lot of it Has some swag  scenes i think i would enjoy more if i watched in 4d\n\n[20] nota=2.0 estrelas:\nOppenheimer is easily my least favourite Christopher Nolan film so far. The pacing felt slow from beginning to end. The constant jumps between timelines made it difficult to stay invested in the story. Most of the runtime is made up of long conversations and scientific discussions. Unless you have a strong interest in science, history, or politics, I think much of the film will feel boring. Other than the sound track overall very disappointing as I had high expectations.\n\n[21] nota=2.0 estrelas:\nPas mal globalement mais qu’est-ce que c’est long. C’était le film le plus attendu de l’année et on s’est fait chier pendant une bonne partie du film. Gros big up au frérot Einstein pour son cameo dans le movie\n\n[22] nota=2.0 estrelas:\nnan les gars nan svp me dites pas j'ai enlevé les vies de millions d'enfants japonais sur un projet dans lequel j'ai travaillé pendant 10 ans pour que l'arme de destruction massive puisse le plus massivement détruire et que ça a fonctionné nan mea culpa c grave pas cool film gnt il a trop des regrets oppie il a grv pas fait exprès il a dit\n\n[23] nota=2.0 estrelas:\nNOLAN STAI ZITTO, I BEI FILM SONO FATTI DI ALTRE COSE OLTRE AL CAST, IL CAST STELLARE NON APPARA IL FILM. STAI ZITTO NOLAN FAI IL CESSO VATTI A FARE CORSI SERALI DI REGIA PORCO DIO. e comunque film pessimo, come per interstellar, le due stella sono solo per ciò che c'è di oggettivamente bello. Nolan continua ad essere pretenzioso, film fatti solo per le premiazioni. solo un grande mattone che trasmette poco e niente, frasi fatte, dialoghi già sentiti che cercano di essere resi meno banali da paroloni tecnici e scientifici. Nolan abbassa la cresta sei insopportabile.\n\n[24] nota=2.0 estrelas:\nun film creato sulla base di dare unicamente giustificazioni all’ego boostato degli uomini per le loro decisioni discutibili fatte passare per genialità incompresa. per non parlare della durata disumana e certe riprese fatte come se dovessero dimostrare la grandissima intelligenza intellettuale no giuro questo film è come se dovessi sentir parlare con mani e piedi legati contro la mia volontà un uomo per 3 ore di fila su pensieri antropologici avuti il giorno prima ma che io stessa avevo già sviluppato all’età di 5 anni\n\n[25] nota=2.0 estrelas:\nI’m still yet to see The Odyssey, but it’s basically impossible to read anything related to film right now and not find an essay on how Christoper Nolan has finally completed his accidental reverse  triptych on tracing the evolution of man's relationship to power and evil, on the heroes who mistake intelligence for virtue. The Odyssey imagines the mythic birth of strategic violence, to be cunning is to acquire the status of a moral good. Tenet imagines something much later and much more bleak, the bureaucratisation of the apocalypse. While Oppenheimer is found somewhere in the middle, the shift from strategy to science, the genius who acquires the capacity to destroy the world. History, read backwards, starts to echo a series of increasingly sophisticated excuses of exceptional men. It’s a very stylish and neat way to view the films, more stylish and neat, perhaps, then the films themselves. And while these film’s three leads, Odysseus, Oppenheimer, and the Protagonist may be from different centuries, experiencing different crises, each man crosses a threshold that cannot be uncrossed, each inheriting history itself as both burden and the very justification for existence.  And I don’t know if I fully agree, Nolan doesn’t quite seem the type of filmmaker to spend over a decade silently remaking the same film; but the reading makes one thing feel clear to me, that Oppenheimer is much more a clear symptom of Nolan’s work than his masterpiece. I’m not exactly a fan of Tenet, a film less intellectually rigorous than hermetically sealed, so completely fascinated by its own narrative mechanisms, smugly constructing its timeloop as an axiom, that it never stops to ask if it is mistaking opacity for complexity. For a film that is supposed to feel like human agency is being dissolved into infrastructure, it’s strangely legible, the end was always written into the beginning, it all makes sense in the end, there’s always a hero to its story, even if we only see the consequences of actions already chosen. If I wanted cinema like that then I’d much rather take Assayas’s Demonlover, or Denis’s Bastards every time, at least those films see something Nolan never can bring into sight; those systems become frightening because no one can comprehend them. The very forms of those films do not ask us to admire their architectures, but they ask us to live inside the consequences, never becoming legible because the modern world does not allow for it; these are stories of networks, not heroes. But with Oppenheimer I find my feelings more disjointed; it doesn’t help that the public reaction to the film seems to proclaim it as the grand brilliant masterpiece to define the 2020s American cinema. It’s obviously an accomplished film on most technical levels, and I can appreciate a lot of it’s editing, and a genuine fantastic lead performance; but any admiration I have turns to stone by the time its greatest irony has come to light; a film about the invention of systems capacity of escaping our control (nuclear winter) is so convinced that history is driven by the great man. How can one singular consciousness make us feel the weight of such horrors? The Hiroshima and Nagasaki bombings show up not as straight realities but as subjective events that disturb Oppenheimer’s own interior life. Is the film refusal to depict these events an ethical one to stop atrocity turning into aesthetics? I’m not convinced, we leave so much knowing about what it feels to invent the bomb, but we feel so little about what that means for… everyone else, including those who lived beneath it. The limits of making a biopic about a man’s guilt is failing to be a statement on how humanity doomed itself with his invention, you either make us understand catastrophe, or how it feels to be ‘great’ but ‘cursed’. Nolan’s films have always been fascinated by guilt, exceptional men have to be crushed eventually by the weight of their exceptional decisions, too heavy for ‘normal people’ to understand; but guilt is not morality, and Nolan’s guilt more resembles proof of one’s exceptional depth than functioning as their own ethical reckoning. Oppenheimer must suffer so intensely through his mind that his suffering becomes the film’s moral inquiry. Are we ‘really’ confronting evil? Or just watching a man’s conscience work as usual? (I feel like those TikToks about men where it’s like ‘men are just now having the thoughts we have at a sleepover at nine’). Again and again, in Nolan’s cinema, civilisation persists because one extraordinary man discovers that one’s intelligence can allow them to suspend morality. Splitting the atom, the Trojan Horse, controlling time itself. Different myths that share the fundamental conviction, history depends on the men who act when everyone else cannot. But that’s the rancid conservative impulse at the heart of his filmmaking, maybe not quite in the partisan sense (although we’ve all seen the think pieces on Dark Knight and Interstellar), but in the shape of his histories. This nineteenth century imagination being recycled back into contemporary culture, a world now ruled by invisible systems and anonymous power, it’s ironically, a very romantic vision of a lost past disguised as modernity. Carlyle’s influence is exhausting, the ending of two geniuses talking about the future of the nuclear age might be even worse. Don’t forget, it was a Nazi who said that sovereignty is revealed in the exception, Nolan might as well endorse it through his fantasies. Of course, there is an obvious objection to my claims, Odysseus devises the Horse; the Protagonist orchestrates events from both ends of time, but Oppenheimer doesn’t drop the bomb, he just invents it. Power has already migrated elsewhere; into the invisible machinery of Cold War America. The point isn’t that Oppenheimer controls history, it’s that Nolan insists on making him the center of it. The film shows that history’s decisive moral drama is located at the moment of invention, not administration. As if Oppenheimer becomes the last individual capable of containing this history with any moral imagination, the bomb no longer belongs to him, but the film behaves as if the bomb’s only meaning does. However history does not have a centre, catastrophe cannot be understood through the conscience of one man, however remarkable they might have been. Oppenheimer mistakes the scale of its subject for the depth of its thought. This perhaps explains why I left Oppenheimer remaining untouched by its very indifferent ideas on the means of humanity’s own destruction. Nolan wants to imagine a world transformed by things too powerful for any one individual to contain. But his imagination cannot stop returning to the individual who started it all, however powerless they might be. A filmmaker who dreams of networks but still believes in heroes that even his tragedies preserve the mythology of exceptional men. That might have worked for the Greeks, but it works less for the bomb.\n\n[26] nota=2.0 estrelas:\nI’m still yet to see The Odyssey, but it’s basically impossible to read anything related to film right now and not find an essay on how Christoper Nolan has finally completed his accidental reverse  triptych on tracing the evolution of man's relationship to power and evil, on the heroes who mistake intelligence for virtue. The Odyssey imagines the mythic birth of strategic violence, to be cunning is to acquire the status of a moral good. Tenet imagines something much later and much more bleak, the bureaucratisation of the apocalypse. While Oppenheimer is found somewhere in the middle, the shift from strategy to science, the genius who acquires the capacity to destroy the world. History, read backwards, starts to echo a series of increasingly sophisticated excuses of exceptional men. It’s a very stylish and neat way to view the films, more stylish and neat, perhaps, then the films themselves. And while these films' three leads, Odysseus, Oppenheimer, and the Protagonist may be from different centuries, experiencing different crises, each man crosses a threshold that cannot be uncrossed, each inheriting history itself as both burden and the very justification for existence.  And I don’t know if I fully agree, Nolan doesn’t quite seem the type of filmmaker to spend over a decade silently remaking the same film; but the reading makes one thing feel clear to me, that Oppenheimer is much more a clear symptom of Nolan’s work than his masterpiece. I’m not exactly a fan of Tenet, a film less intellectually rigorous than hermetically sealed, so completely fascinated by its own narrative mechanisms, smugly constructing its timeloop as an axiom, that it never stops to ask if it is mistaking opacity for complexity. For a film that is supposed to feel like human agency is being dissolved into infrastructure, it’s strangely legible, the end was always written into the beginning, it all makes sense in the end, there’s always a hero to its story, even if we only see the consequences of actions already chosen. If I wanted cinema like that then I’d much rather take Assayas’s Demonlover, or Denis’s Bastards every time, at least those films see something Nolan never can bring into sight; those systems become frightening because no one can comprehend them. The very forms of those films do not ask us to admire their architectures, but they ask us to live inside the consequences, never becoming legible because the modern world does not allow for it; these are stories of networks, not heroes. But with Oppenheimer I find my feelings more disjointed; it doesn’t help that the public reaction to the film seems to proclaim it as the grand brilliant masterpiece to define the 2020s American cinema. It’s obviously an accomplished film on most technical levels, and I can appreciate a lot of its editing, and a genuine fantastic lead performance; but any admiration I have turns to stone by the time its greatest irony has come to light; a film about the invention of systems capacity of escaping our control (nuclear winter) is so convinced that history is driven by the great man. How can one singular consciousness make us feel the weight of such horrors? The Hiroshima and Nagasaki bombings show up not as straight realities but as subjective events that disturb Oppenheimer’s own interior life. Is the film refusal to depict these events an ethical one to stop atrocity turning into aesthetics? I’m not convinced, we leave so much knowing about what it feels to invent the bomb, but we feel so little about what that means for… everyone else, including those who lived beneath it. The limits of making a biopic about a man’s guilt is failing to be a statement on how humanity doomed itself with his invention, you either make us understand catastrophe, or how it feels to be ‘great’ but ‘cursed’. Nolan’s films have always been fascinated by guilt, exceptional men have to be crushed eventually by the weight of their exceptional decisions, too heavy for ‘normal people’ to understand; but guilt is not morality, and Nolan’s guilt more resembles proof of one’s exceptional depth than functioning as their own ethical reckoning. Oppenheimer must suffer so intensely through his mind that his suffering becomes the film’s moral inquiry. Are we ‘really’ confronting evil? Or just watching a man’s conscience work as usual? (I feel like those TikToks about men where it’s like ‘men are just now having the thoughts we had at a sleepover at nine’). Again and again, in Nolan’s cinema, civilisation persists because one extraordinary man discovers that one’s intelligence can allow them to suspend morality. Splitting the atom, the Trojan Horse, controlling time itself. Different myths that share the fundamental conviction, history depends on the men who act when everyone else cannot. But that’s the rancid conservative impulse at the heart of his filmmaking, maybe not quite in the partisan sense (although we’ve all seen the think pieces on Dark Knight and Interstellar), but in the shape of his histories. This nineteenth century imagination being recycled back into contemporary culture, a world now ruled by invisible systems and anonymous power, it’s ironically, a very romantic vision of a lost past disguised as modernity. Carlyle’s influence is exhausting, the ending of two geniuses talking about the future of the nuclear age might be even worse. Don’t forget, it was a Nazi who said that sovereignty is revealed in the exception, Nolan might as well endorse it through his fantasies. Of course, there is an obvious objection to my claims, Odysseus devises the Horse; the Protagonist orchestrates events from both ends of time, but Oppenheimer doesn’t drop the bomb, he just invents it. Power has already migrated elsewhere; into the invisible machinery of Cold War America. The point isn’t that Oppenheimer controls history, it’s that Nolan insists on making him the center of it. The film shows that history’s decisive moral drama is located at the moment of invention, not administration. As if Oppenheimer becomes the last individual capable of containing this history with any moral imagination, the bomb no longer belongs to him, but the film behaves as if the bomb’s only meaning does. However history does not have a centre, catastrophe cannot be understood through the conscience of one man, however remarkable they might have been. Oppenheimer mistakes the scale of its subject for the depth of its thought. This perhaps explains why I left Oppenheimer remaining untouched by its very indifferent ideas on the means of humanity’s own destruction. Nolan wants to imagine a world transformed by things too powerful for any one individual to contain. But his imagination cannot stop returning to the individual who started it all, however powerless they might be. A filmmaker who dreams of networks but still believes in heroes that even his tragedies preserve the mythology of exceptional men. That might have worked for the Greeks, but it works less for the bomb.\n\n[27] nota=2.0 estrelas:\na unica parte que eu lembro desse filme é dela me mostrando o meme do vai explodir na hora que passou a explosão depois disso a gente so riu pra caralho e se beijou bastante 😻\n\n[28] nota=2.0 estrelas:\nContra todo pronóstico y muy a mi pesar, ha llegado el día en el que una película de Nolan no me gusta. Ojo, no es mala ni mucho menos, sencillamente no es mi tipo de película. Mira que me gusta Cilian Murphy pero aún así se me hizo suumamente larga y tediosa.\n\n[29] nota=2.0 estrelas:\nLa musique omniprésente infâme qui donne l’impression de regarder une bande annonce de 3 heures, le parti prix de ne pas avoir insisté sur les conséquences de la bombe et 0 personne féminin bien écrit c’est déjà beaucoup 2\n\n[30] nota=2.0 estrelas:\na very americanised version of wwii. which yeah ik it is about the american dude who built the bomb yeah yeah. still, americanised in every sense and just meh emily blunt however, phenomenal. shes carrying those 2 stars\n\n[31] nota=2.0 estrelas:\nCristopher nolan e a sua vontade incessante de meter duplos sentidos e complicar histórias que deviam ser muito mais simples do que realmente são e normalmente mesmo com esse fator os filmes são bons como odisseia Batman e outros mas neste não há salvação por mais filosófico que tente ser não consegue\n\n[32] nota=2.0 estrelas:\nle di una segunda oportunidad pq la pasaron en el 13 y qsy sigue sin ser para mí.. pero la valoro un poquito (🤏) más está vez si la ví completa :P pero la historia de Oppenheimer no me motiva para naada creaste la peor arma de guerra en la historia ya fue compañero no hay mucho más que puedas hacer que pesados los Yankees con el comunismo mamita\n\n[33] nota=2.0 estrelas:\nIm really sorry but i just thing that if a great and honest visual storyteller like idk frame composition master Bong Joon Ho or camera movement kings like Martin Scorsese or cinematographer Emmanuel Lubetsky would say an honest tought to both Cristopher Nolan and Van han hoytem it would be a spit in the face because its absurd how a visual illiterate like Nolan would have the chanche to not only touch but use the best quality film(imax),actors valuable time,set designers to not even be able to put the focus right on Robert Downey. JR character wich is even covered by an irrevelant character in the scene,or make camera movements with absolute zero significance or actual use just wandering around push ins or outs just for the sake of making camera operators move or the entire movie composition of just basically putting the character in the center of the frame so Nolan doesnt worry you may miss the view of the characters right in front of view always alone shot at 1.8 in the frame or in a group but basically being prospectively in front of them and covering them so we dont even see theyre faces OR changing aspect ratio continuosly because the director just doesnt know how to make the movie visually engaging and just relying on his genuinly  so strong and so magnificent WRITING of the movie,wich,at least for me,is the core and heart of a movie. I think that in juxtaposition to Stanley Kubrick scandalous working way with writers or actors(who he literally psychologically manipulated to get the best performance from them)and misterious and complex preproduction and aura of greatness around him wich we cant completly understand why its there by how much he was good at his job and so complex to understang and follow along instead Nolans persona is just hype.Its just great writing directed by(i cant even say blind man because when Kurosawa was directing one of his masterpieces \"RAN\"he was really gone blind and still made some of the greatest seventh art ever)........a stranger from what cinema truly is(visually talking)hiding behind dumbness. So much hype for something in actual fact flat. And not like Kubrick works that you may thing arent that great by how hard is to see its perfection or great ideas,so by maybe personally missing the films achievements by not understanding the greatness behind it. Instead with Nolan is the opposite,you see the dull image and you are like:\"nah man this director is a genius,there is obviously something behind this flat bad composed image\"well there isnt visually speaking.Its not like great Frankenheimer out of focus of Sinatras charactrer in \"The manchuriam candidate\"because he is gone mad\".Its instead just a bad eye. Obviously this 72 pages of insults written english talking and grammarly talking real bad is maybe a little exagerated because Nolan is indeed a great director. With his common theme of time(the first special effect ever,used in  the shot film of a wall being destroyed and then getting back like it was by rolling the film backwords and going back in time)beutifuk complex characters,almost no writing flaws,great editing,music choice and beutyfull union of concepts like:Heist movie + dream. Making inception. But for a cinical asshole like me i get angry seing such silly mistakes so easy to overcome or poor choices of visual narrative. Ok thats it i need 8 hours of resting after such molest writing.\n\n[34] nota=2.0 estrelas:\nOppenheimer est symptomatique de la filmographie de Cristopher Nolan. Il réinterprète des sujets passionnants et complexes avec des moyens colossaux et une capacité rare de créer un engouement massif auprès du grand public. Cependant, Oppenheimer, tout comme Interstellar ou Tenet, tombe toujours dans les mêmes travers qui font de ses œuvres des gâchis bien tristes. Des temporalités mélangées, où on aime faire des bonds dans le futur pour inlassablement revenir en arrière, des twists de merde artificiellement complexifiés et des personnages qui aiment s'écouter parler. Un cinéma \"intelligent\" ou un cinéma balourd qui impose à son public de se concentrer pendant 3 heures jusqu'à ne plus rien comprendre tant on est surchargés d'information pour se convaincre de la supériorité cérébrale de son scénario. Volontairement fatiguant, rien n'est développé si sa mise en scène ne sert pas l'histoire, le film passe son temps à expliquer ce qu'il ne filme pas. On apprend pas grand chose de Oppenheimer, de ce qu'il est, de ce qu'il fait, de ce qu'il le motive, de l'homme de science qu'il a été, de l'homme de pouvoir qu'il est devenu, de ses états d'âme, des conséquences de ses actions. Mais on préfère s'étendre sur un procès qui se passe on ne sait pas trop quand exactement, parce que Robert Downey Jr. est on se sait pas trop qui, qui souhaite empêcher à Cilian Murphy on ne sait pas trop quoi qui permettrait à ce dernier de faire quelque chose de sûrement important. Et c'est pas le film qui va nous aider à y voir beaucoup plus clair, profitant de la confusion pour mieux cacher les lacunes de Nolan. Au final, on finit par s'extasier sur le moindre acteur un peu connu ou sur des scènes bien américaines comme le namedrop de JFK vers la fin du film comme si c'était une scène post crédit Marvel. Mais peut-être que les histoires de cul intéressent plus Nolan que le tragique des bombardements atomiques d'Hiroshima et de Nagasaki dont tout semblait faux (et ce n'est pas la faute à Cilian Murphy) puisque le film n'avait cœur à rien. Spectacle du rien, psychologie de comptoir. Politiquement inconséquent, gâchis complet pour un film qui aurait mérité d'être plus digeste si Nolan ne faisait pas tout pour plomber sa mise en scène.\n\n[35] nota=2.0 estrelas:\nbiopics are always so grating but god its probably the least interesting way to approach a movie about the atom bomb. i can see why this appeals so much to the movies are magic crowd, so much of this movie is just a trailer for itself. the nearly constant tense-and-stirring piano/violin music and all the corny cutaways to his Physics Vision or whatever that was supposed to be. i feel like cillian murpheys perpetually wide open lizard eyes are a cheap attempt to get a sympathetic physical reaction from me. insofar as there were any, the politics were insubstantial and boring (even allowing for the obnoxious JFK namedrop) and nolan somehow manages to actually dampen some of the inherent horror of the blind-harrow war machine by spending the three hour runtime distracting you from anything historically cogent and hard-selling you on a character that isn't really made interesting or likable. i'll at least give this one credit for its spot-on portrayal of the chittering hick harry truman as a true 33rd-degree blood-basted servant of the Archons but the scene was basically in service of nothing.\n\n[36] nota=2.0 estrelas:\nPersonally, I think this is the worst Nolan movie I have seen. It’s just incredibly slow and for a 3 hour movie, there’s not much to look forward to. It’s just a bunch of closeup shots of Cillian Murphy’s face. I will say that the “Can You Hear the Music?” track is incredible. But I would never take the time to sit down and watch this prob ever again.\n\n[37] nota=2.0 estrelas:\nTenía más expectativas por todo el revuelo que causó en su momento y las comparaciones con Barbie, aún no he visto Barbie pero esta película fue muy descepcionante, supongo que si fuera un hombre que se cree culto y formado en las ciencias y a quien le parece muy atractivo el tener sexo mientras lee sánscrito y a quien le parece atractivo el actor, me parecería una obra maestra, simplemente esperaba que una película con presupuesto pudiera transmitir un mensaje más profundo y trascendental, o tal vez esa expectativa era muy alta considerando que cometí el error de tomar en cuenta las opiniones de hombres en internet. Ahora veré Barbie con la seguridad de que sin importar la impresión que tenga seguramente superará mis expectativas por mucho. Gracias.\n\n[38] nota=2.0 estrelas:\nMaybe I’m just dumb but I did not enjoy. Felt pretty bored most of the movie. Great score, stacked cast and cool shots just not completely worth the hype in my opinion. Maybe I’m wrong tho🤷‍♀️\n\n[39] nota=2.0 estrelas:\nMeh. I'll be honest, I didn't finish it. It bored my wife & I. We were watching it, for what felt like forever, looked & saw it still had an hour & a half left... tapped out. Don't think I'm the target demographic for this one, I guess. Shame because I love Cillian Murphy. Maybe I'll try again in the future... but the whole epic-ass 3-hour long movies is too much for me. I'm starting to feel like maybe Nolan is like Lynch in that he's just not for me. I have zero interest in Matt Damon Odyssey.\n\n[40] nota=2.0 estrelas:\nInteressante e complesso, pieno di informazioni estremamente dettagliate e specifiche che a volte risultano un po’ dispersive ma comunque un must Watch. L’unico momento che però risulta più memorabile è quello del test finale\n"
+    }
+  ],
+  "saida_producao": {
+    "bucket": "negativas",
+    "alvo": 40,
+    "modo": "completo",
+    "estado_piso": "completa",
+    "n_validas": 40,
+    "composicao_alvo": {
+      "0.5": 3,
+      "1.0": 8,
+      "1.5": 4,
+      "2.0": 25
+    },
+    "composicao_atingida": {
+      "0.5": 3,
+      "1.0": 7,
+      "1.5": 4,
+      "2.0": 26
+    },
+    "cascata_por_degrau": {
+      "150": 40
+    },
+    "deficit_redistribuido": 1,
+    "distribuicao_pagina_origem": {
+      "n": 40,
+      "min": 1,
+      "max": 13,
+      "p5": 1,
+      "p50": 3,
+      "p95": 12,
+      "fracao_profunda": null
+    },
+    "janela_amostra": {
+      "n": 40,
+      "min": "2023-07-28",
+      "max": "2026-08-08",
+      "p5": "2026-07-26",
+      "p50": "2026-08-05",
+      "p95": "2026-08-07"
+    },
+    "niveis": [
+      {
+        "nivel": 0.5,
+        "n_validas": 3,
+        "n_alvo": 3,
+        "n_brutas": 12,
+        "filtro_aplicado": 150,
+        "n_sem_nota": 0,
+        "n_descartadas_spoiler": 0,
+        "n_descartadas_curtas": 9,
+        "n_descartadas_truncamento": 0,
+        "n_indisponivel_truncamento": 0,
+        "motivos_descarte": {
+          "truncada_sem_texto": 0,
+          "spoiler": 0,
+          "abaixo_min_chars": 9,
+          "excedente_cota": 0,
+          "duplicata": 0,
+          "outros": 0
+        },
+        "paginas_buscadas": 0
+      },
+      {
+        "nivel": 1.0,
+        "n_validas": 7,
+        "n_alvo": 8,
+        "n_brutas": 39,
+        "filtro_aplicado": 150,
+        "n_sem_nota": 0,
+        "n_descartadas_spoiler": 0,
+        "n_descartadas_curtas": 32,
+        "n_descartadas_truncamento": 0,
+        "n_indisponivel_truncamento": 0,
+        "motivos_descarte": {
+          "truncada_sem_texto": 0,
+          "spoiler": 0,
+          "abaixo_min_chars": 32,
+          "excedente_cota": 0,
+          "duplicata": 0,
+          "outros": 0
+        },
+        "paginas_buscadas": 0
+      },
+      {
+        "nivel": 1.5,
+        "n_validas": 4,
+        "n_alvo": 4,
+        "n_brutas": 24,
+        "filtro_aplicado": 150,
+        "n_sem_nota": 0,
+        "n_descartadas_spoiler": 0,
+        "n_descartadas_curtas": 16,
+        "n_descartadas_truncamento": 0,
+        "n_indisponivel_truncamento": 0,
+        "motivos_descarte": {
+          "truncada_sem_texto": 0,
+          "spoiler": 0,
+          "abaixo_min_chars": 16,
+          "excedente_cota": 4,
+          "duplicata": 0,
+          "outros": 0
+        },
+        "paginas_buscadas": 0
+      },
+      {
+        "nivel": 2.0,
+        "n_validas": 26,
+        "n_alvo": 25,
+        "n_brutas": 153,
+        "filtro_aplicado": 150,
+        "n_sem_nota": 0,
+        "n_descartadas_spoiler": 2,
+        "n_descartadas_curtas": 115,
+        "n_descartadas_truncamento": 0,
+        "n_indisponivel_truncamento": 2,
+        "motivos_descarte": {
+          "truncada_sem_texto": 2,
+          "spoiler": 2,
+          "abaixo_min_chars": 115,
+          "excedente_cota": 8,
+          "duplicata": 0,
+          "outros": 0
+        },
+        "paginas_buscadas": 0
+      }
+    ],
+    "temas": [
+      {
+        "tema": "Duração excessiva e ritmo lento",
+        "mencoes_aproximadas": 27,
+        "n_reviews_analisadas": 40,
+        "exemplo_parafraseado": "Reviews negativas consideram o filme longo demais, arrastado e com ritmo lento, chegando a mencionar que dormiram ou desistiram no meio.",
+        "mencoes_clampadas": false,
+        "mencoes_valor_original": null,
+        "aspas_removidas": false,
+        "quantidade_reescrita": true,
+        "exemplo_antes_da_guarda": "Muitas reviews negativas consideram o filme longo demais, arrastado e com ritmo lento, chegando a mencionar que dormiram ou desistiram no meio."
+      },
+      {
+        "tema": "Roteiro confuso e excesso de diálogos",
+        "mencoes_aproximadas": 16,
+        "n_reviews_analisadas": 40,
+        "exemplo_parafraseado": "Críticas afirmam que o roteiro é confuso, com saltos temporais e diálogos intermináveis que não tornam a história envolvente.",
+        "mencoes_clampadas": false,
+        "mencoes_valor_original": null,
+        "aspas_removidas": false,
+        "quantidade_reescrita": true,
+        "exemplo_antes_da_guarda": "Várias críticas afirmam que o roteiro é confuso, com muitos saltos temporais e diálogos intermináveis que não tornam a história envolvente."
+      },
+      {
+        "tema": "Personagens femininas mal escritas e sexualizadas",
+        "mencoes_aproximadas": 10,
+        "n_reviews_analisadas": 40,
+        "exemplo_parafraseado": "Reviews apontam que as personagens femininas são rasas, mal desenvolvidas e usadas em cenas de teor sexual sem propósito narrativo.",
+        "mencoes_clampadas": false,
+        "mencoes_valor_original": null,
+        "aspas_removidas": false,
+        "quantidade_reescrita": true,
+        "exemplo_antes_da_guarda": "Algumas reviews apontam que as personagens femininas são rasas, mal desenvolvidas e usadas em cenas de teor sexual sem propósito narrativo."
+      },
+      {
+        "tema": "Superestimado e superexplicado",
+        "mencoes_aproximadas": 10,
+        "n_reviews_analisadas": 40,
+        "exemplo_parafraseado": "Há críticas que classificam o filme como superestimado, pretensioso e que tenta ser mais inteligente do que realmente é, com uma trama excessivamente complicada.",
+        "mencoes_clampadas": false,
+        "mencoes_valor_original": null,
+        "aspas_removidas": false
+      },
+      {
+        "tema": "Trilha sonora e aspectos técnicos como únicos pontos positivos",
+        "mencoes_aproximadas": 9,
+        "n_reviews_analisadas": 40,
+        "exemplo_parafraseado": "Reviews elogiam a trilha sonora, a atuação de Cillian Murphy e a qualidade técnica, mas consideram que isso não compensa os defeitos do filme.",
+        "mencoes_clampadas": false,
+        "mencoes_valor_original": null,
+        "aspas_removidas": false,
+        "quantidade_reescrita": true,
+        "exemplo_antes_da_guarda": "Algumas reviews elogiam a trilha sonora, a atuação de Cillian Murphy e a qualidade técnica, mas consideram que isso não compensa os defeitos do filme."
+      },
+      {
+        "tema": "Foco excessivo no ponto de vista americano e ausência das consequências humanas",
+        "mencoes_aproximadas": 8,
+        "n_reviews_analisadas": 40,
+        "exemplo_parafraseado": "Críticas mencionam que o filme adota uma perspectiva muito americanizada e não mostra o sofrimento das vítimas das bombas, priorizando a culpa do protagonista.",
+        "mencoes_clampadas": false,
+        "mencoes_valor_original": null,
+        "aspas_removidas": false,
+        "quantidade_reescrita": true,
+        "exemplo_antes_da_guarda": "Certas críticas mencionam que o filme adota uma perspectiva muito americanizada e não mostra o sofrimento das vítimas das bombas, priorizando a culpa do protagonista."
+      }
+    ],
+    "observacao_geral": "As reviews negativas deste grupo destacam principalmente a longa duração e o ritmo lento, o roteiro confuso e repleto de diálogos, além de considerarem o filme superestimado e com personagens femininas mal desenvolvidas. Apesar de elogios pontuais à trilha sonora e ao elenco, a percepção geral é de que a obra não justifica sua extensão nem seu hype.",
+    "idioma_invalido": false,
+    "escopo_suspeito": false
+  },
+  "validador": {
+    "publicado": {
+      "idioma_pt_br": true,
+      "escopo_sem_marcador": true,
+      "sem_aspas_no_publicado": true,
+      "mencoes_em_0_n": true,
+      "max_temas": true,
+      "ordem_decrescente": true,
+      "n_reviews_analisadas_igual_n": true,
+      "campos_nao_vazios": true,
+      "regra3_sem_mencao_unica": true,
+      "flags_publicadas_ok": true
+    },
+    "resposta_crua": {
+      "aspas_bruto": true,
+      "clamp_bruto": true
+    },
+    "passa_publicado": true,
+    "passa_crua_estimada": true
+  },
+  "tentativas": 1,
+  "consenso_sha256": "3c5ab96a120d1df14a9550bae2fd649618c434b403a18d8aa74bcaa38086d60a",
+  "review_ids": [
+    "viewing:1088819131",
+    "viewing:1415292559",
+    "viewing:1427457732",
+    "viewing:1428256283",
+    "viewing:1428608088",
+    "viewing:1430014990",
+    "viewing:1430264765",
+    "viewing:1430493813",
+    "viewing:1430638057",
+    "viewing:1431194695",
+    "viewing:1431256349",
+    "viewing:1431446085",
+    "viewing:1431617292",
+    "viewing:1432748544",
+    "viewing:1432838488",
+    "viewing:1432864173",
+    "viewing:1433915259",
+    "viewing:1434140384",
+    "viewing:1434809779",
+    "viewing:1435224783",
+    "viewing:1435224804",
+    "viewing:1435494332",
+    "viewing:1435512896",
+    "viewing:1435600399",
+    "viewing:1436227675",
+    "viewing:1436301108",
+    "viewing:1436941359",
+    "viewing:1436980394",
+    "viewing:1437199782",
+    "viewing:1437295755",
+    "viewing:1437419360",
+    "viewing:1437427922",
+    "viewing:1437529167",
+    "viewing:1437817976",
+    "viewing:1438123477",
+    "viewing:1438210219",
+    "viewing:1438228803",
+    "viewing:1438852471",
+    "viewing:1439015460",
+    "viewing:1439388985"
+  ],
+  "incorporado_ao_treino": false
+}

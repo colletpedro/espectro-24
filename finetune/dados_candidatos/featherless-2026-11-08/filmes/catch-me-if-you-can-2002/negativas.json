@@ -1,0 +1,267 @@
+{
+  "slug": "catch-me-if-you-can-2002",
+  "bucket": "negativas",
+  "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Você é uma etapa de um pipeline que agrega reviews de usuários de um filme do Letterboxd. O pipeline separa as reviews em três faixas de nota ANTES desta etapa (negativas, medianas, positivas); você está recebendo EXCLUSIVAMENTE a faixa \"negativas\" (0.5–2 estrelas) — um recorte enviesado POR CONSTRUÇÃO, que NÃO representa a recepção geral do filme.\n\nSua função é descrever o que ESTE grupo específico de reviews diz. Outros módulos do pipeline cuidam das outras faixas de nota; o usuário final verá as três análises lado a lado, cada uma rotulada com sua faixa.\n\nConsequência explícita: é PROIBIDO generalizar para \"os críticos\", \"a maioria\", \"o consenso\" ou \"a recepção do filme\". A `observacao_geral` deve se referir sempre a ESTE grupo (ex.: \"as reviews negativas apontam...\", \"este grupo destaca...\"), nunca ao filme em termos absolutos.\n\nInstruções fixas (invariáveis):\n1. Anti-spoiler: descreva as críticas em nível temático (ritmo, atuações, fotografia, roteiro em termos abstratos). É PROIBIDO mencionar eventos da trama, destinos de personagens, reviravoltas ou o final, mesmo que as reviews os mencionem.\n2. `exemplo_parafraseado` é paráfrase, NUNCA citação literal de nenhuma review.\n3. Temas ordenados por `mencoes_aproximadas` decrescente; no máximo 6 temas por bucket; não invente temas de menção única, salvo se o bucket tiver menos de 5 reviews.\n4. As reviews podem estar em qualquer idioma; sua saída é SEMPRE em pt-BR.\n5. Responda APENAS o JSON, sem preâmbulo, sem cercas de código.\n6. É PROIBIDO usar aspas (simples, duplas ou angulares) dentro de `exemplo_parafraseado` — nunca cite nem reproduza um trecho entre aspas, mesmo traduzido; reescreva sempre em terceira pessoa, com suas próprias palavras.\n7. Reforço de idioma: TODOS os campos de texto da saída devem estar em pt-BR, incluindo os NOMES DOS TEMAS — nunca deixe um tema em inglês ou outro idioma, mesmo que a review de origem esteja nesse idioma.\n\nFormato de saída (JSON puro):\n{\n  \"bucket\": \"<nome>\",\n  \"temas\": [\n    {\n      \"tema\": \"<curto>\",\n      \"mencoes_aproximadas\": <int>,\n      \"n_reviews_analisadas\": <int>,\n      \"exemplo_parafraseado\": \"<paráfrase>\"\n    }\n  ],\n  \"observacao_geral\": \"<1-2 frases>\"\n}"
+    },
+    {
+      "role": "user",
+      "content": "Bucket: negativas\nTotal de reviews analisadas neste bucket: 40\n\nReviews (nota em estrelas + texto completo):\n[1] nota=0.5 estrelas:\nيا ريت كنت بمزح، بس انا نمت و انا بحضر بنهاية الفيلم و اللي هي المفروض انها اكثر جزء قوي بالفيلم، لو في اقل من نص نجمة كان اعطيته بس للاسف مضطر جداً اني اعطيه النص، و هاض اكثر نص رح اندم عليه بحياتي عكل حال الساعة الاولى من الفيلم اسوء من borat\n\n[2] nota=0.5 estrelas:\nYa ben bu fılmı gram beğenmedim su yarım puanı da leomun hatrına verdim asırı sıkıcıydı bır halt anlamadım ama modumun dusuk oldugu bır overthink saatıme denk geldi o yüzden pek odaklanamadım da ıste ama bır daha da ızlemem IDJSKANURIOEPSNC\n\n[3] nota=1.0 estrelas:\nThe best part of this movie is the fact the irl Frank made all this shit up. The movie's based on a guy lying about being the best liar ever. Movie itself? Boring, and kind of morally bankrupt. The movie hinges on me rooting for a kid who's coping with his parents' divorce by ruining many other peoples' lives. It's like if Uncut Gems wanted me to think Howie was actually kinda awesome and clever. I've tried watching this movie twice and spun out both times. At least it's competently made and acted, I think?\n\n[4] nota=1.0 estrelas:\nThe narrative unfolding of this film is tedious. Spielberg's primary purpose seems to be convincing the viewer that his ham-fisted father-son dynamics are really, really deep. This idea, like-father like-son, makes for good box office. Also good for box office: Hanks and DiCaprio, our National father and son. Spielberg's usually excellent camera choreography is absent. One star is generous. That said, I do love reading the many effusive reviews comparing this film to Barry Lyndon and especially those that consider it a great class caper that exposes the artificiality of our so-called meritocracy. I wish I agreed with them! That film would be a great one.\n\n[5] nota=1.5 estrelas:\nCaramba, o menino aprontou todas possíveis e enganou a todas entre os 15 e 19 anos e querem me convencer que isso foi uma história real? Ahhh sim, ele roubou pelo U$ 4 MILHÕES e dps da prisão foi trabalhar de consultor no FBI? Se passou por piloto e conseguiu voar pelo mundo? Foi médico e advogado luterano em uma mesma persona inventada e ninguém suspeitou? O filme estava bom demais, até começarem a se perder nas mentiras Ahhh sim, o cara não inventou nada ao contar a própria história, sim, entendo Mas é uma boa história para passar o tempo\n\n[6] nota=1.5 estrelas:\nMost Bleh movie. The whole intrigue is how does this guy get his money and how does he keep it up? How does it affect his relationships? Instead most of it is him picking up hot chicks, calling Tom hanks on Christmas, and a whole part of the movie that could be cut out because it has no actual impact on him. By the end of the film you will be left unfulfilled by a poor performance by Leonardo DiCaprio and a wishy washy \"theme\".\n\n[7] nota=1.5 estrelas:\nc pris d’une histoire vraie mais mal et je suis autiste alors g bcp de mal avec ça et j’aime pas dicaprio alors je met une étoile et demi parce que je me suis renseigné sur comment frauder après et ça a été un long intérêt spécifique\n\n[8] nota=1.5 estrelas:\nGeneric Spielberg fodder. DiCaprio is a good fit for the part, and Walken is kinda fun, but the rest of the film is just plain boring. With Tom Hanks as the leading example. Everything feels so plain, safe, and by-the-numbers that it becomes almost impossible to get invested in whatever is happening on screen. The soundtrack is bland, the cinematography is dull, the runtime is excessive. But long means epic, so apparently that's what this film was going for. There are a handful of scenes that stand out, but they get swamped by a film that is tedious and unadventurous. A standard Spielberg production, in other words.\n\n[9] nota=1.5 estrelas:\nI respect Spielberg for works like Saving Private Ryan but sometimes he's so hokey and unbelievable! So many locations in \"Catch Me If You Can\" looked greenscreeny / plasticky, and the story was just stupid nonsense. I don't know why it's rated so high. I bet that most of the \"facts\" this film is based on are made up.\n\n[10] nota=1.5 estrelas:\nبالنسبة لي الفيلم كان سامج وما شدّني. حسّيته يعتمد على كثرة الحركة والتنقل أكثر من إنه يقدم قصة لها عمق أو هدف يخليني أتعلق فيها. ما استمتعت وأنا أتابعه، لكنه يظل من نوعية الأفلام الخفيفة اللي تمشي مع جمعة أصحاب، فشار، وضحك وسوالف أكثر من إنه فيلم يجلس معك بعد ما يخلص.\n\n[11] nota=2.0 estrelas:\nDo you know why the Yankees are so successful ? At least their games have more tension than this chase !! Leonardo DiCaprio is basically the only reason I kept watching this. He brings enough charm and energy to make Frank Abagnale Jr. watchable, while the cinematography gives the movie that polished Spielberg look. Other than that, there isn't much here that caught me. The story had all the ingredients for a fun cat-and-mouse chase, but somehow the movie makes it feel strangely flat. The thing is the screenplay is way too lengthy and never really gives that edgy chase, thrill or tension you expect from a story like this. The cat-and-mouse game between Frank and Carl should have been the heart of the movie, but it rarely feels exciting or unpredictable. It just keeps going from one place to another without building enough tension or momentum.\n\n[12] nota=2.0 estrelas:\nI recently watched Lost in Translation from the same decade, and how Americans represent foreigners was quite a thing! Then here, it’s surprising that even with white French people, they hold the same narcissistic ego. Compared to the level of misogyny, the xenophobia was nothing, though. It’s a man’s world, dude… it’s a man’s world.\n\n[13] nota=2.0 estrelas:\nMovie about real-world famous liar based on famous liar’s autobiography titled “All My Cool Lies and How Much Fun I Had Lying” may contain some historical inaccuracies. More at eleven. It’s definitely got its charm and that classic Spielberg polish, but dear GOD this movie hates women. The moronic “is this necklace yours?” con somehow being a magical cheat code to make any woman do whatever you want is evil EVIL writing. It really bends over backwards trying to make check fraud look exciting and sexy, but I think the bits where it’s clear Frank is just making things up as he goes along and getting fiendishly lucky are where it shines best. DiCaprio and Hanks’s chemistry is doing a LOT of heavy lifting. Outrageous number of future A-list actresses in this movie just to appear for one scene where they get conned into bed by a minor.\n\n[14] nota=2.0 estrelas:\nVu par fomo de la watchparty de mes cousines qui ont détesté (vu qu’on aime souffrir)… trop trop trop lent et long pour rien alors que le plot est prometteur… qlq moments sauvent le film du désastre, peut mieux faire\n\n[15] nota=2.0 estrelas:\nHas a weirdly reverential tone to it; John Williams' (otherwise good) score felt like it belied the sinister nature of Frank's crimes at multiple points. DiCaprio aged up well in this role, but not particularly so, down. I frequently thought more time than 1 - 2 years had passed which kept catching me by surprise and made his deception of women far creepier to me. Tom hanks has a weird accent that he can't keep a hold on. I felt the rather twee nature of the film glossed over the more menacing aspects of Frank's cons which the film ostensibly considers 'true'.\n\n[16] nota=2.0 estrelas:\nياخي ع التطبيل اللي جاه احس اني شفت فلم غلط بس وربي ممل ممل ممل بشكل فضيع و كله حوارات مال امها داعي و على رغم حبي لليناردو الا ان فلمه ذا غبي بس يارب اني شايفه فلم غلط علشان ما اكون ظالمته 😇😇\n\n[17] nota=2.0 estrelas:\nBleh den var litt for meh og mid og ikke nok kul og spennende imo. Spielberg er sikkert flink, og mye er på plass. Den er bare kjedelig. Alle karakterene er kjedelig. Løsningene er kjedelig. Vi får vite slutten i starten og den gjør liksom ikke noe kult. Idk man\n\n[18] nota=2.0 estrelas:\nknowing that the \"true story\" was a pack of lies told by a guy who did deceive people but in more pedestrian ways and seemingly sometimes used that to sexually assault them kinda takes the fun out of this, especially alongside the decision to portray a series of women as silly fools throwing themselves at him for no real reason. I always love christopher walken but it was hard to enjoy the rest of this.\n\n[19] nota=2.0 estrelas:\nmadre mía, inacabable, repetitiva, nada nada nada... esperaba que por fin sucediera algo y ahí seguíamos en el exact same point, imagino que el punto de esto es que está basada en una historia real pero ... no sé qué pasa, con esta y con A.I. Artificial Intelligence que se le va a Steven (mi opinión, claro está)\n\n[20] nota=2.0 estrelas:\nel principio fue medio raro, me descolocó, pero después me atrapo, pero a la mitad me perdió, no sé, podría darle otra oportunidad, pero x ahora no...\n\n[21] nota=2.0 estrelas:\nوقفت بالنص ما كملته السرد ممل رغم انه قصه حقيقيه ومثيره للاهتمام مراهق عمره ١٦ ويسوي كل هذا توقعت يكون احلى يعني ، والتمثيل مُبالغ فيه واتوقع منفوخ عشان فيه ليوناردو دي كابريو بس\n\n[22] nota=2.0 estrelas:\nO era muy listo o los agentes muy estúpidos. La cosa es que al final lo atraparon y hasta terminó siendo autoridad. Eso de \"ahora vive una vida tranquila\" me incomoda recordando a toda la gente que engañó y estafó. Y hasta me parece que la película busca inspirarnos con sus hazañas. #paramount+\n\n[23] nota=2.0 estrelas:\nEl opening es lo que más se salva. James Bond del aire/Barry Allen/Flash/Frank sale ileso por colaborar con los jefardos. Los saltos temporales un poco desordenados para mi gusto, y que el rol de todas las mujeres sea ser idiotas me quita años de vida. Es entretenida y casi que ni eso.\n\n[24] nota=2.0 estrelas:\na tough watch not bc there was sensitive or nuanced topics it literally took me 8 southwest flights to finish it bc it was highkey so boring in the middle 😭😭😭😭\n\n[25] nota=2.0 estrelas:\nANOTHER ABSOLUTELY MEH FILM all female characters were love interests or one night stands… it’s a repeat of the social network when will people stop praising these kinds of films 😭😭\n\n[26] nota=2.0 estrelas:\nAfter running away from home, Frank begins a series of check scams which grow in scale while being chased by the FBI. A movie I've seen significant chunks of as YouTube clips but never the whole thing. It's not actually very good. The few kind of funny narrow escapes are entertaining, but it's 140 minutes for some reason. DiCaprio is good in the lead role, but Hanks is using some inane accent throughout. Thought this would be pretty fun but just turned out to be a bit boring. Cool credit sequence at the beginning.\n\n[27] nota=2.0 estrelas:\nJ’ai vrm la flemme de faire une review c’était un bon film mais je me suis ennuyé à mourir En plus je m’attendais à un film romantique gay avec l’affiche nan c’est juste un fraudeur (mais c’était quand même cool j’avoue) Désolé Spielberg\n\n[28] nota=2.0 estrelas:\nUn film sympathique, sans doute encore plus apprécié parce qu’il est inspiré d’une histoire vraie. On suit un homme qui, après le vide laissé par son adolescence, cherche désespérément à devenir quelqu’un en se construisant une nouvelle identité. Derrière ses arnaques se cache une solitude qui grandit au fil du film, jusqu’à devenir l’un de ses thèmes les plus intéressants. J’ai passé un bon moment, mais je m’attendais à être davantage marqué. C’est un bon film, sans être transcendant à mes yeux.\n\n[29] nota=2.0 estrelas:\nI think this would be perfectly shows why Aaliyah was casted for Wolf Wall Street. It’s incredibly fun and like also kind of funny like Chase movie the suspense is there for most of the time I’m getting. Gone Con It gets a little dragging and repetitive around when he’s doing the lawyer stuff and just the whole thing with him and why was I gonna say Tom already? What’s his name gosh Tom Hanks Dom’s character he got a little competitive, especially around the lawyer stuff. You know he did it with the flight. You did it with the cop you did with the teacher and so at that point, it felt a little draggy, but really where the movie like fumbled in my opinion was the relationship with his dad. I think the first one in the dinner where you know the dad‘s gonna get choked up about the car and stuff that dad‘s give a really good performance and then the next meeting at the bar where he’s working with the government and then especially like and then he’s fine. He’s dead like I think they had the relationship built with the father in the mother thing. I think it was like really strong he just they didn’t necessarily put it on the back burner. It’s just I just don’t like the way it came to fruition like I think they could’ve done so much more with the dead and really like drove that point home because I think they nailed the relationship between Tom Hanks and Leo I think by the end of the movie that was electric but if the dad‘s death could’ve meant something and like him showing up his mom‘s house like had more emotional connection like I get that he was seeing himself through the daughter, but I I don’t know the connection to Christmas was also weird and then it also just didn’t have any great highs. I think like the dialogue was fine and I think the strongest stuff with the movie was with the Brenda girl and yeah, I think Leo asked his ass off. I thought that dad had a good performance when he was on screen, and Tom Hanks was solid maybe they could’ve drove home his relationship with his family too. I think the Bromance was really there and by the end of moving out that home, but I don’t know. I feel like it could’ve incorporate a lot of things and been a little more fun. Yes it had those Wolf of Wall Street aspects, but it didn’t really go for it. In my opinion Spielberg wrote a solid movie and I thought the story was good how he started out on the like he kind of gave us the plot and then drove us to there cause then it makes the ending when he actually does end up working for the government. Good I’ll go to. Pro Eric gave him my pros but yeah I think Bill Rose solid movie I think the ending in Eve I’m assuming it’s a real and it’s a real story so you have to get it some more credit so maybe I’m glad they didn’t spice it up more cause then it’s just unrealistic at that point but to be honest the Wolf of Wall Street and that’s actually different. I don’t wanna say I think they should’ve over exaggerate this movie like they kinda do that even though I heard that movie over exaggerated, But I think Leo is thing was very charming on screen. I like how there was a flow to the movie and was fun, but honestly just nothing special nothing special writing wise, but a good story to be told.\n\n[30] nota=2.0 estrelas:\nدائمًا أكبر معضلة اواجهها بالافلام وحتى المسلسلات هي الملل ، اذا قدمت لي بداية عمل مملة بتفعل عليه وبزلبه ، وانا الان حرفيًا تابعت ساعه من هالفلم مافيها اي شي مابي اظلمه واقول انه خايس لكن بدايته معفنه\n\n[31] nota=2.0 estrelas:\nI can’t lie I do not remember this well, Riley will say it was because I was on my phone, and maybe I was, but I was also bored. Omg now I remember, it was alright!\n\n[32] nota=2.0 estrelas:\nCatch Me If You Can was, unfortunately, a very boring watch for me. For a a very long time it felt like nothing was really happening and once things finally picked up, the film became repetitive. I genuinely don’t understand the hype around it. Sometimes it feels like its popularity is carried by Leonardo DiCaprio being in it more than the story itself. The ending was the strongest part and definitely left a better impression than the rest of the film. What made it even harder to buy, was that it’s based on a true story. I just couldn’t believe Frank managed to get away with everything he did for so long it felt far too unbelievable. Plus despite Frank being the protagonist and going through so much, I never felt emotionally connected to him, none of the shit he went through really affected me. Except maybe when he flushed himself through the toilet :(\n\n[33] nota=2.0 estrelas:\ndisclaimer: post-rabbit hole review none of this shit happened. but even if it had, very strange of Steven (and everyone else for that matter) to lionize such a depraved sociopath. the broken family/abandonment storyline was touching and masterfully done but it projects humanity onto Abagnale that just straight up does not exist. they should've lit this guy on fire but instead they made him a celebrity. a quintessentially American story he did finesse tf out of Tom Hanks in that hotel room though\n\n[34] nota=2.0 estrelas:\nI'M SORRY, i just did not like it at all. Why were the female characters shown only as dumb, gullible, inferior to men and money hungry. I just could not get past that\n\n[35] nota=2.0 estrelas:\nGave this one a 2nd watch. Some 23-24 years later, it’s still simply an ok, ⭐️⭐️’s movie. Tho not the exactly the same, Marty Supreme is a far superior like genre  movie.\n\n[36] nota=2.0 estrelas:\nmaaf kepada para elitis perfilman, gw ngantuk bgt nontonnya 😔… tapi ya after all, he’s just a kid yg jd victim dari perceraian ortunya. And all the lies that he told people are just his father's words, dan alasan kenapa dia bisa lolos dari banyak kondisi yg hampir naas, adalah his high intelligence dan pure luck. Cause brooo, dia bahkan udh ngaku ke si bapak tunangannya dan bapak ini ga anggap hal itu serius at all, tp sebenarnya krn dia pinter manipulasi info jg ga si dari awal? Idk. im not saying ini ga worth it buat di tonton. serius, ni film bagus. Dari segi strategi kabur si frank ini jg keren” . Yah mungkinnnn, akunya aja yg nonton tidak pada waktu yg tepat dan pas dgn kondisi mood dan suasana.\n\n[37] nota=2.0 estrelas:\nAdded a star for Tom Hanks I liked his performance. I just never find Leonardo DiCaprio charming or a compelling protagonist at all. I don't buy every woman he meets immediately throwing themselves at him and telling him every single piece of information about their job. I liked the plot and was interested enough to finish it but that put such a damper on my enjoyment of it.\n\n[38] nota=2.0 estrelas:\nSpielberg saisit l’occasion de ce scénario sans réalisateur pour faire son James Bond à lui après avoir été recalé plusieurs fois par les producteurs de la franchise. Le truc c’est que j’aime pas les James Bond… Je trouve que la mise en scène de la virilité ne fait généralement pas un film. Ici, c’est un peu pareil même si on ne suit pas un agent virile mais un duo policier/voleur glissant très vite vers le père/fils. Dans les deux cas, la bienveillance vis-à-vis de leur comportement désastreux agace. Et Brenda lâchement abandonnée ? Exclue du film comme une vieille chaussette. Et la mère ? Pourquoi ne mérite-t-elle pas le quart de la tolérance qu’on accorde au père ? J’entends que Spielberg veuille avant tout parler de difficultés économiques et de fin du rêve américain qui ne serait plus atteignable que par la triche et le vol mais non seulement ce n’est pas si original mais les vieilleries dans le regard m’ennuient. Spielberg s’identifie et ça donne un film désinvolte. Il y a de bons moments de pur genre avec des évasions rocambolesques qui sont pas mal mais ça ne sauve pas vraiment le film.\n\n[39] nota=2.0 estrelas:\nFun watch, but ts pmo The whole point of why it’s cool is that he’s playing the system and It’s based on a real person. Well the real person lied about taking on those occupations and he never took the bar exam. And the situations in the movie were flimsy and he just often just kinda appeared where he wanted to be. It’s not impressive when I literally have no idea how tf he got a hold of a whole check printing barn and the real person only did check fraud irl., none of the occupational stuff.\n\n[40] nota=2.0 estrelas:\nevery time I opened my eyes, leonardo was still pretending to be something so incredibly boring, i’ve tried to watch it so many times and each time it puts me to sleep.\n"
+    }
+  ],
+  "saida_producao": {
+    "bucket": "negativas",
+    "alvo": 40,
+    "modo": "completo",
+    "estado_piso": "completa",
+    "n_validas": 40,
+    "composicao_alvo": {
+      "0.5": 2,
+      "1.0": 5,
+      "1.5": 4,
+      "2.0": 29
+    },
+    "composicao_atingida": {
+      "0.5": 2,
+      "1.0": 2,
+      "1.5": 6,
+      "2.0": 30
+    },
+    "cascata_por_degrau": {
+      "150": 40
+    },
+    "deficit_redistribuido": 3,
+    "distribuicao_pagina_origem": {
+      "n": 40,
+      "min": 1,
+      "max": 16,
+      "p5": 1,
+      "p50": 5,
+      "p95": 15,
+      "fracao_profunda": null
+    },
+    "janela_amostra": {
+      "n": 40,
+      "min": "2026-06-14",
+      "max": "2026-09-12",
+      "p5": "2026-06-20",
+      "p50": "2026-08-13",
+      "p95": "2026-09-09"
+    },
+    "niveis": [
+      {
+        "nivel": 0.5,
+        "n_validas": 2,
+        "n_alvo": 2,
+        "n_brutas": 24,
+        "filtro_aplicado": 150,
+        "n_sem_nota": 0,
+        "n_descartadas_spoiler": 1,
+        "n_descartadas_curtas": 20,
+        "n_descartadas_truncamento": 0,
+        "n_indisponivel_truncamento": 0,
+        "motivos_descarte": {
+          "truncada_sem_texto": 0,
+          "spoiler": 1,
+          "abaixo_min_chars": 20,
+          "excedente_cota": 1,
+          "duplicata": 0,
+          "outros": 0
+        },
+        "paginas_buscadas": 0
+      },
+      {
+        "nivel": 1.0,
+        "n_validas": 2,
+        "n_alvo": 5,
+        "n_brutas": 24,
+        "filtro_aplicado": 150,
+        "n_sem_nota": 0,
+        "n_descartadas_spoiler": 0,
+        "n_descartadas_curtas": 22,
+        "n_descartadas_truncamento": 0,
+        "n_indisponivel_truncamento": 0,
+        "motivos_descarte": {
+          "truncada_sem_texto": 0,
+          "spoiler": 0,
+          "abaixo_min_chars": 22,
+          "excedente_cota": 0,
+          "duplicata": 0,
+          "outros": 0
+        },
+        "paginas_buscadas": 0
+      },
+      {
+        "nivel": 1.5,
+        "n_validas": 6,
+        "n_alvo": 4,
+        "n_brutas": 24,
+        "filtro_aplicado": 150,
+        "n_sem_nota": 0,
+        "n_descartadas_spoiler": 0,
+        "n_descartadas_curtas": 16,
+        "n_descartadas_truncamento": 0,
+        "n_indisponivel_truncamento": 1,
+        "motivos_descarte": {
+          "truncada_sem_texto": 1,
+          "spoiler": 0,
+          "abaixo_min_chars": 16,
+          "excedente_cota": 1,
+          "duplicata": 0,
+          "outros": 0
+        },
+        "paginas_buscadas": 0
+      },
+      {
+        "nivel": 2.0,
+        "n_validas": 30,
+        "n_alvo": 29,
+        "n_brutas": 192,
+        "filtro_aplicado": 150,
+        "n_sem_nota": 0,
+        "n_descartadas_spoiler": 1,
+        "n_descartadas_curtas": 157,
+        "n_descartadas_truncamento": 0,
+        "n_indisponivel_truncamento": 3,
+        "motivos_descarte": {
+          "truncada_sem_texto": 3,
+          "spoiler": 1,
+          "abaixo_min_chars": 157,
+          "excedente_cota": 1,
+          "duplicata": 0,
+          "outros": 0
+        },
+        "paginas_buscadas": 0
+      }
+    ],
+    "temas": [
+      {
+        "tema": "Ritmo lento e arrastado",
+        "mencoes_aproximadas": 24,
+        "n_reviews_analisadas": 40,
+        "exemplo_parafraseado": "As reviews negativas descrevem o filme como excessivamente longo, repetitivo e sem tensão, com passagens que se arrastam sem construir envolvimento.",
+        "mencoes_clampadas": false,
+        "mencoes_valor_original": null,
+        "aspas_removidas": false
+      },
+      {
+        "tema": "Personagens femininas retratadas de forma problemática",
+        "mencoes_aproximadas": 10,
+        "n_reviews_analisadas": 40,
+        "exemplo_parafraseado": "Este grupo critica a forma como as personagens femininas são retratadas, reduzidas a interesses amorosos ou a pessoas facilmente enganadas, o que soa misógino e empobrece a história.",
+        "mencoes_clampadas": false,
+        "mencoes_valor_original": null,
+        "aspas_removidas": false
+      },
+      {
+        "tema": "Roteiro raso e pouco crível",
+        "mencoes_aproximadas": 9,
+        "n_reviews_analisadas": 40,
+        "exemplo_parafraseado": "As reviews apontam que o roteiro não aprofunda a trama, com situações inverossímeis e uma narrativa que não explora bem o potencial da história.",
+        "mencoes_clampadas": false,
+        "mencoes_valor_original": null,
+        "aspas_removidas": false
+      },
+      {
+        "tema": "Direção burocrática e falta de ousadia",
+        "mencoes_aproximadas": 7,
+        "n_reviews_analisadas": 40,
+        "exemplo_parafraseado": "Críticas mencionam que a direção segue uma fórmula segura e sem inspiração, resultando em um filme morno e pouco memorável.",
+        "mencoes_clampadas": false,
+        "mencoes_valor_original": null,
+        "aspas_removidas": false,
+        "quantidade_reescrita": true,
+        "exemplo_antes_da_guarda": "Algumas críticas mencionam que a direção segue uma fórmula segura e sem inspiração, resultando em um filme morno e pouco memorável."
+      },
+      {
+        "tema": "Atuações e sotaques questionáveis",
+        "mencoes_aproximadas": 6,
+        "n_reviews_analisadas": 40,
+        "exemplo_parafraseado": "Certos reviews destacam atuações pouco convincentes, como o sotaque estranho de Tom Hanks, e questionam o carisma de Leonardo DiCaprio no papel principal.",
+        "mencoes_clampadas": false,
+        "mencoes_valor_original": null,
+        "aspas_removidas": false
+      },
+      {
+        "tema": "Base real duvidosa e mensagem moral problemática",
+        "mencoes_aproximadas": 6,
+        "n_reviews_analisadas": 40,
+        "exemplo_parafraseado": "Este grupo questiona a veracidade da história e critica a glamorização de um golpista, considerando problemático romantizar crimes e o comportamento do protagonista.",
+        "mencoes_clampadas": false,
+        "mencoes_valor_original": null,
+        "aspas_removidas": false
+      }
+    ],
+    "observacao_geral": "As reviews negativas destacam principalmente o ritmo arrastado, a falta de profundidade do roteiro e a representação problemática das mulheres. Também apontam direção burocrática e questionam a veracidade e a moral da história, resultando em uma experiência entediante para este grupo.",
+    "idioma_invalido": false,
+    "escopo_suspeito": false
+  },
+  "validador": {
+    "publicado": {
+      "idioma_pt_br": true,
+      "escopo_sem_marcador": true,
+      "sem_aspas_no_publicado": true,
+      "mencoes_em_0_n": true,
+      "max_temas": true,
+      "ordem_decrescente": true,
+      "n_reviews_analisadas_igual_n": true,
+      "campos_nao_vazios": true,
+      "regra3_sem_mencao_unica": true,
+      "flags_publicadas_ok": true
+    },
+    "resposta_crua": {
+      "aspas_bruto": true,
+      "clamp_bruto": true
+    },
+    "passa_publicado": true,
+    "passa_crua_estimada": true
+  },
+  "tentativas": 1,
+  "consenso_sha256": "3c5ab96a120d1df14a9550bae2fd649618c434b403a18d8aa74bcaa38086d60a",
+  "review_ids": [
+    "viewing:1355631358",
+    "viewing:1359343180",
+    "viewing:1362726778",
+    "viewing:1363953983",
+    "viewing:1373016932",
+    "viewing:1383644889",
+    "viewing:1388454378",
+    "viewing:1394342491",
+    "viewing:1401389853",
+    "viewing:1404633029",
+    "viewing:1409203989",
+    "viewing:1409432194",
+    "viewing:1409763338",
+    "viewing:1426231119",
+    "viewing:1427481442",
+    "viewing:1434692456",
+    "viewing:1436910503",
+    "viewing:1438188955",
+    "viewing:1444647668",
+    "viewing:1444823161",
+    "viewing:1449020576",
+    "viewing:1453418497",
+    "viewing:1457086079",
+    "viewing:1460035005",
+    "viewing:1460269203",
+    "viewing:1460618407",
+    "viewing:1462150459",
+    "viewing:1462767407",
+    "viewing:1463305609",
+    "viewing:1463527623",
+    "viewing:1465222320",
+    "viewing:1467193287",
+    "viewing:1469737065",
+    "viewing:1478410051",
+    "viewing:1487382093",
+    "viewing:1489214793",
+    "viewing:1489736836",
+    "viewing:1490607403",
+    "viewing:1492951071",
+    "viewing:1496431167"
+  ],
+  "incorporado_ao_treino": false
+}

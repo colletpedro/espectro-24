@@ -1,0 +1,269 @@
+{
+  "slug": "drive-my-car",
+  "bucket": "negativas",
+  "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Você é uma etapa de um pipeline que agrega reviews de usuários de um filme do Letterboxd. O pipeline separa as reviews em três faixas de nota ANTES desta etapa (negativas, medianas, positivas); você está recebendo EXCLUSIVAMENTE a faixa \"negativas\" (0.5–2 estrelas) — um recorte enviesado POR CONSTRUÇÃO, que NÃO representa a recepção geral do filme.\n\nSua função é descrever o que ESTE grupo específico de reviews diz. Outros módulos do pipeline cuidam das outras faixas de nota; o usuário final verá as três análises lado a lado, cada uma rotulada com sua faixa.\n\nConsequência explícita: é PROIBIDO generalizar para \"os críticos\", \"a maioria\", \"o consenso\" ou \"a recepção do filme\". A `observacao_geral` deve se referir sempre a ESTE grupo (ex.: \"as reviews negativas apontam...\", \"este grupo destaca...\"), nunca ao filme em termos absolutos.\n\nInstruções fixas (invariáveis):\n1. Anti-spoiler: descreva as críticas em nível temático (ritmo, atuações, fotografia, roteiro em termos abstratos). É PROIBIDO mencionar eventos da trama, destinos de personagens, reviravoltas ou o final, mesmo que as reviews os mencionem.\n2. `exemplo_parafraseado` é paráfrase, NUNCA citação literal de nenhuma review.\n3. Temas ordenados por `mencoes_aproximadas` decrescente; no máximo 6 temas por bucket; não invente temas de menção única, salvo se o bucket tiver menos de 5 reviews.\n4. As reviews podem estar em qualquer idioma; sua saída é SEMPRE em pt-BR.\n5. Responda APENAS o JSON, sem preâmbulo, sem cercas de código.\n6. É PROIBIDO usar aspas (simples, duplas ou angulares) dentro de `exemplo_parafraseado` — nunca cite nem reproduza um trecho entre aspas, mesmo traduzido; reescreva sempre em terceira pessoa, com suas próprias palavras.\n7. Reforço de idioma: TODOS os campos de texto da saída devem estar em pt-BR, incluindo os NOMES DOS TEMAS — nunca deixe um tema em inglês ou outro idioma, mesmo que a review de origem esteja nesse idioma.\n\nFormato de saída (JSON puro):\n{\n  \"bucket\": \"<nome>\",\n  \"temas\": [\n    {\n      \"tema\": \"<curto>\",\n      \"mencoes_aproximadas\": <int>,\n      \"n_reviews_analisadas\": <int>,\n      \"exemplo_parafraseado\": \"<paráfrase>\"\n    }\n  ],\n  \"observacao_geral\": \"<1-2 frases>\"\n}"
+    },
+    {
+      "role": "user",
+      "content": "Bucket: negativas\nTotal de reviews analisadas neste bucket: 40\n\nReviews (nota em estrelas + texto completo):\n[1] nota=0.5 estrelas:\ni really love this trend of recording an actor giving a monologue in such poor lighting so that you can't see their lips moving, because i take it for granted that the actor definitely memorized all those lines. definitely the actor isn't just reading off of a script into a mic in an adr room weeks later. i'm a very trusting guy,\n\n[2] nota=0.5 estrelas:\nVocê pode dizer algo em uma página ou em cem. Parece que tentaram fazer o filme da forma mais longa possível. Não foi uma produção que me agradou e que me prendeu.\n\n[3] nota=0.5 estrelas:\nI have work tomorrow. It's midnight. I am still not home. I am offended at how much time this movie wastes and it believes itself justified to do so. No business being this long. I cant believe why anyone would choose to tell a story about complex grief completely devoid of emotion. sleeping would have been more enterzaining than this.\n\n[4] nota=1.0 estrelas:\nle sommeil m’a chopé par le colbac au bout d’une heure et demie je sens que ça pouvait décoller mais la première heure m’a tellement agacé + mention au studio galande qui est sûrement la pire salle de Paname\n\n[5] nota=1.0 estrelas:\n村上春樹の文章は流石に無理だった。日本語のすべてが大好きな私にとっては、翻訳調といい独特といいあいつの言葉を日本語の本質への違反にしか感じられない。自分の言葉にもそんな特徴が混じる可能性は恐ろしい。決してこんな風に書きたくない。そんな誓いを口にするほどおかしい書き方だ。 テーマはなんども繰り返されているのに、濱口監督にとってはそれでも足りなかったのか、さらにセリフにも何度も出てきて、一人で考える時間が全くなかった。演出にはいいことばかりだが、脚本はまた別の話だ。残念ながらこの映画は脚本に頼りすぎた。\n\n[6] nota=1.0 estrelas:\nDull, boring. I do love the cinematogrophy, but the plot without reading the book isnt moving foward. This is like a slide show with beautiful pictures.\n\n[7] nota=1.0 estrelas:\nRyusuke Tamagotchi Rysasuke Hamaguchi Benyamin Hamasgucci Les gens semblent accorder un crédit excessif à cet œuvre dont la portée artistique demeure, à l’examen, singulièrement ténue. un étron de très grande classe!! Pas mon goût de puff. logan...\n\n[8] nota=1.0 estrelas:\nAn objectively beautiful film, adapting my absolute least favourite author of all time. I want to be as far away from Murakami as humanly possible, at all times.\n\n[9] nota=1.0 estrelas:\nNão sei se perdi alguma coisa no filme mas achei ele por inteiro desinteressante, ele se baseia por diálogos para dar continuidade a trama mas acaba só sendo chato, não entendi o hype, e o final gratifica as três horas de filme porque também é desinteressante.\n\n[10] nota=1.0 estrelas:\nQuando penso a un regista, con uno stile arrogante e privo di sostanza, mi viene sempre in mente Ryūsuke Hamaguchi. Drive My Car più che un film pare una presa per il culo di 3 ore, con scene al limite del cringe, lunguaggini inutili e soluzioni narrative scontate e involontariamente divertenti. È un film banalmente noioso, ripetitivo, e con una messa in scena piatta e televisiva. Sostenuto da attori che recitano come dei manichini e da una scrittura degna di un surreale libro di Federico Moccia. Chiunque consideri Hamaguchi un maestro del cinema moderno si è fatto abbindolare da un grande paraculo.\n\n[11] nota=1.5 estrelas:\nI should have known I was in trouble by the fact that the opening credits took 40 mins to start. I couldn’t take this movie seriously after i realised that Oto is just another woman written by Murakami - tragic but saved by having sex? Let’s not get into the inappropriate story she wrote involving a teen. I guess i hoped the director made up for the one dimensional and misogynistic elements of Murakami’s writing, well at least the female lead didn’t disappoint. The movie definitely had it’s moments but the 3 hour runtime didn’t justify it.\n\n[12] nota=1.5 estrelas:\nя хз почему на этом фильме такие высокие оценки, буквально 3 часа потраченного времени впустую. одноименная история была прочитана мной до фильма и пищи для размышления было гораздо больше, хотя материала было меньше, а тут растянули на 3 часа и толком ничего интересного не показали. если уж экранизировать эту историю, то явно с меньшим хронометражем и без ненужных сюжетных линий. единственное что понравилось это визуал, фильм сделан оч приятно, но все остальное ну ваще ни о чем. никаких эмоций, чувств и впечатлений фильм не вызвал. скучно, блекло, уныло. возможно когда нибудь пересмотрю и поменяю мнение, но пока так\n\n[13] nota=1.5 estrelas:\nBuang buang waktu aku aja, nyicil nonton sejak 2021 baru kelar 2026 saking bosennya. Jalannya duka antara lelaki pecundang, selingkuhan lupa diri memperebutkan wanita tidak setia yang maybe there's nothing special about her. Yang waras di sini cuma sopirnya doang. Jagoan neon nyetir tanpa tidur, ngingetin aku pernah nyetir 24 jam gak digantiin.\n\n[14] nota=1.5 estrelas:\nhad high hopes, bt ended up so disappointed. couldn’t connect with the characters at all. the expressions r bland n the entire movie is boring. the worst movie i’ve watched in 2026 so far\n\n[15] nota=1.5 estrelas:\nFor first 30 mins, i thought it's an erotic film. Only thing i loved is the car. Dialogues are too lengthy, i couldn't even feel the emotion because of subtitles. Honestly i felt like I'm watching a play, actors just reading their dialogues with monotonous expressions.\n\n[16] nota=1.5 estrelas:\nTHIS is the film people are calling one of the best films of the 2020s?! Someone I knew wouldn't stop yapping about this movie, so I went in with very high expectations that were absolutely not met. Even as a deeply introspective and sensitive actor with deep grief who uses the art as an outlet, this film just didn't connect. Drive My Car feels like a Japanese film: repressed emotions and a whole lot of talking. I liked Kafuku's confession in the snow and the final sign language monologue, but it was not worth 3 hours to get there. It took me like 5 sessions to get through: I couldn't wait for it to end. It's been a while since I've been this confused as to what I was missing after not connecting with an acclaimed film. Seems like slow pacing, thematic symbolism, and emotional restraint are what brings in the craze among cinephiles.\n\n[17] nota=2.0 estrelas:\nDrive me crazy. non une voiture stylée ne suffit pas à faire un bon film si tu veux faire du théâtre va faire du théâtre pourquoi les personnages paraissent si inhumains et dénués de toute émotion quand ce qu’ils ont vécu et si dur ?? (il y a pas de trauma) L’évolution de la morale des personnages est hyper banale et irréaliste. Le message??? la vie continue… bah merci j’avais pas besoin de Chekhov en 4 langues pour le savoir\n\n[18] nota=2.0 estrelas:\nFilmde hiçbir şey olmuyor bütün film boyunca (3 saat) herkes bomboş bakıyor. bir şey olduğu zamanlarda da sadece laf kalabalığı oluyor. sinematografisi güzel sadece ama o kadar yani fazlası değil.\n\n[19] nota=2.0 estrelas:\nهمم، روایتش از غم و جوری که درنهایت می‌پذیرتش و اینا.. تنها هم نه، در کنار غمِ یک نفر دیگه، همم، کایندا بورینگ به هر حال من از بعد از دیدنش تصمیم گرفتم یه ساب توربو نهصد دو درب باید بخرم، قرمز\n\n[20] nota=2.0 estrelas:\nJ'ai trouvé ça trop long, je ne suis pas rentrée dans l'histoire, je n'ai pas trouvé les persos attachants. Je suis déçue, vu la super note qu'il se paye\n\n[21] nota=2.0 estrelas:\nBah, i primi 40 minuti confusione totale, Il resto del film confusione normale. Io non so cosa si fumano i giapponesi e non so neanche che cazzo vogliono dirmi con questo film. Sarò io che non ho il lobo frontale sviluppato, ma che cazzo è? (Dopo un po’ di tempo dalla visione del film, ho realizzato che il messaggio viene spiegato alla fine. Per me lo stesso il film non sapeva dove andava a parare e poi per sbaglio ce l’ha fatta, buon per lui! però non mi ha dato l’idea di una storia costruita con cura… POI MAGARI SONO IO IL PROBLEMA EH, cosa molto probabile) Comunque i giapponesi riescono sempre a farmi sentire fuori luogo quando guardo i loro film. Crazy Lo sto guardando doppiato(NON C’ERA ALTRA SCELTA) quindi non so se è il doppiaggio o sono proprio gli attori che non trasmettono alcun tipo di emozione La fine molto bella, si merita mezza stellina solo per quello\n\n[22] nota=2.0 estrelas:\nThis is a film I would’ve probably eaten up during a heartbreak of sorts, but watching it with a clear head, it’s too long without much feeling. To me, it felt anticlimactic. I just didn’t buy the cathartic scene with Kafuku about his wife, nor any justifications from his scarred (pun intended) chauffeur about her. I'm supposed to feel sorry for him or his wife? In what world? Lol. The message of “moving on” has been done plenty of times and far better by others. Go watch Shawshank Redemption instead.\n\n[23] nota=2.0 estrelas:\nNão sei explicar o que senti vendo esse filme, foi algo muito estranho. Não é um filme bom, mas te prende de uma maneira esquisita e o final é ruim demais.\n\n[24] nota=2.0 estrelas:\nSuch a pathetic old man bro 😭 This movie really did not need to be almost 3 hours long because this really wasn’t it for me. “Ohhh but he’s supposed to be like that because the movie is about how he deals with his grief.” Yeah, I fucking know that, bro. And because he’s supposed to be like that, I’m also allowed to fucking hate his sorry ass. His character development still made me mad as hell, and the way he handles his grief is giving LOSER ENERGY throughout the entire movie. And holy shit, the scene where he literally sees his wife cheating on him and then just fucking walks away? That was the real embodiment of a loser and a stupid ass man. Bro really stood there, processed the information, and decided, “Yeah, I’m just gonna leave.” I know the whole point is that he’s emotionally repressed and doesn’t know how to confront his feelings, but watching that shit still made me want to punch the screen. But despite how much I fucking hate this type of main character, I have to admit there are so many scenes here that are genuinely beautiful. Especially all those moments when they’re driving around in the car and the camera slowly zooms out, revealing the entire area around them. There’s something so peaceful and almost hypnotic about those shots. The movie can be painfully slow, but visually, I can’t deny that it knows exactly how to create an atmosphere. And the dinner scene with his coworker and his wife who can’t speak? That shit was genuinely moving. It’s one of those scenes where barely anything needs to happen, but the emotion just fucking lands. The way they communicate without being able to communicate normally was probably one of the few moments where I completely understood why people love this movie. My friend actually told me a few years ago that this movie was probably not for me, but I thought, “Nah, I’ve watched enough movies now. I’m ready to step outside my comfort zone.” And to be fair, I’ve actually managed to do that before. I used to hate Linda Linda Linda, and now I fucking love that movie. But this one? Nah man. I can appreciate the aesthetics, the quiet atmosphere, the beautiful cinematography, and some genuinely touching scenes, but spending almost three hours with this fucking loser was still not an experience I enjoyed 😭 I genuinely wanted to laugh in this old man’s face and punch him just because I fucking could. Bro is a loser anyway.\n\n[25] nota=2.0 estrelas:\nსორი ბათ ზის ის თრუ! გამლანძღეთ, რაც გინდათ ის გიქნიათ, მაგრამ რა ვქნა, სიმართლეა: 1. ბეენვე 2. რუსული სიმღერები 3. ხროტინა ქართული რეპი ვითომ ცხოვრებაზე 4. ჩაფურთხებული ჯდომა 5. ჩაბურულ მანქანაში ჯდომა პატარა კაცის სინდრომი უკვე ოფიციალურად დიაგნოზია 😅 მარტო ბენვეს რომ არ შევეხო, სხვებიც არ აკლებენ უკვე. მიდით ახლა აბა კონტრარგუმენტი გამოუშვით. \"იი, სიმგერის გემოვნება რია შუაშია ძმიაუ\" \"ბეენვე ცხოვრებაა ძმიაუ\" \"რატო უნდა ვჩანდე რომ ვინმე ატარებს მანქანას შუბლი არაა საკმარისია ძმიაუ\" \"აკვარიუმში ვზივარ თუ რატომ უნდა მხედავდე იქნებ ცხვირში არქეოლოგიურ გათხრებს ვიტარებ\" \"შენ რა ბუსლაინზე არასოდეს გივლია და არ გიდრიფტავნია?!\" \"Nomeri dawere vinaa chafurtxebuli\" \"შენ ბენვესი რა წინააღმდეგი ხარ?\" კომპლექსები ღუპავს ამ ქვეყანას მეგობრებო. დღეს სამსახურში მიმავალი საცობში ვიდექი, წინ ბლენი შკოდა იდგა, მოკლედ ჩაეძინა ტიპს ორჯერ და მივუსიგნალე (არა ქართულად ოღონდ, წავარტყი სიგნალს) მეორეჯერ რომ ვანიშნე წადითქო, ტიპმა ჩაწია შუშა და სარკიდან ფოტო გადამიღო, მერე გადმოყო თავი და ამომხედა კარგად შემათვალიერა და წავიდა 😅 (ისე ჩემზე უკეთსს ვის შეათვალიერებდა არ ვიცი, მაგრამ ასე მოხდა)\n\n[26] nota=2.0 estrelas:\nCall me dumb, but I just simply didn't get it. I can appreciate moments of greatness (the two cigars coming out the sunroof looked incredible, the sound design during the snow sequence was truly astounding); but as a whole I just couldn't connect with it. People on here say it moves smoothly and with grace and it certainly does, but the runtime is excruciating to sit through. The performances are a bit wooden (I know that's the intention but still; they could've used a little more flare), I didn't really pick up on the theme of the universality of grief (blame that on me I don't care), and as it slowly became apparent to me, it just wasn't on my wavelength. It's very well-directed with a great tonal control and interesting shot compositions, but as much as it hurts me to say it, at no point could I connect with it on an emotional level. Bummer\n\n[27] nota=2.0 estrelas:\nألم الأخطاء المخفية أشد على النفس من التعرض للإنكشاف كالوعاء الحار، اذا انكشف احرق وجهك باللهيب أعجبتني رحلة التشافي من الصدمات اثناء القيادة، جلسات نفسية متحركة، في النهاية انت وندوبك كيان لابد من تقبلها وهذا ما حدث بعد ساعتين ٥٨ دقيقة ههه\n\n[28] nota=2.0 estrelas:\nDrive My Car shares its name with a short and fun song by The Beatles , but it’s quite the opposite. Not short, nor fun. A long, quiet, slow-burn trauma bond that never fully clicked for me. Like a melodramatic play, ‘twas grade-A crapola. Critically acclaimed, subtitled snoozefest 😴 I’ll admit, I was already burnt out on slow burns, so seeing the 3-hour runtime didn’t help, but I didn’t realize how much that would be felt. I was confused by the opening; relationship dynamics felt unclear, emotional beats didn’t land cleanly, and by the time the “2 years later” card and intro credits hit (40 minutes in!), I was still trying to piece together that overlong prologue I just saw. After that, it settles into a slow moving, very talky, theatre folk drama with lots of subtlety, themes of infidelity, shared grief, and not ever truly knowing someone. It never felt impactful enough to justify the length. I struggled to stay engaged, and 3hrs of subtitles felt like work rather than immersion. Some foreign films completely absorb me to the point I forget I’m reading; this wasn’t one of them. This one made me feel very outside of everything. Not bad, just not for me. Maybe I’m missing some nuance, but from my POV it feels very overrated. Of course a movie about driving a car will have some nice sweeping shots and cinematography, but it wasn’t incredible, nothing I haven’t seen before, and that plot just wasn’t very captivating. It only finally begins to open up a bit in the last stretch, but by then it’s like… that’s it? A long road to a simple idea. This could’ve been a short film.\n\n[29] nota=2.0 estrelas:\nUma filmagem muita bonita com belas paisagens. Diálogos profundos, mas o roteiro não me prendeu. Não é um filme ruim, mas ficou abaixo do que esperava.\n\n[30] nota=2.0 estrelas:\nIn today's episode we're aestheticizing infidelity ✨️ and of course it's a murakami adaptation 😭 I get it that it's well shot and well made. But why is it 3 hours long? And why do the characters show literally zero emotions while speaking/listening? Even my chatgpt reacts in a more animated way what the helly did I just watch\n\n[31] nota=2.0 estrelas:\nIt leans heavily into its own introspection, but never really pulled me in. The slow pace feels like it’s searching for something deeper, though it ends up making everything feel more drawn out than it needs to be. I understood what it was going for, but it came across more tedious than affecting for me.\n\n[32] nota=2.0 estrelas:\nBu filme harcadığım zamana acıyorum. Hayır beklentim az olsaydı ve izleseydim bu kadar kötü olmazdı. Beklentim çok yüksekti. Ve karşımda sadece uzuuuuuun bir film, gereksiz bir yavaşlık, zaten açılışta Murakami'nin Kadınsız Erkekler kitabından alınma olduğunu okuyunca anlamalıydım. Hayatımda yarım bıraktığım kitaplar bir elin parmağını geçmez, bu kitap da o kitaplardan biriydi. Murakami ile asla anlaşamadık. Çok kötüydü. Parmaklarıma da yazık oldu. **Bu puanı, Japonya'da solda direksiyonu olup soldan akan trafiğe adapte olan arabaya ve işaret diliyle tiyatroda oynayan Koreli kıza veriyorum. *Kadının anlattığı hikaye, (bir kız aşık olduğu adamın evine gidip eşyalarını değiştiriyor) Chunking Express değil mi?\n\n[33] nota=2.0 estrelas:\nFor those like me who watched it and wasted three hours, there's nothing to be done now, but if you're considering watching it and reading this title, you could spend your three hours on much more useful things (including lying down and staring at the ceiling). I guess the goal was to make the film three hours long, and to reach that goal, the boring, awful dialogues were stretched out as much as possible. Especially the driver and the man's trip. With its plot that tells us nothing and goes nowhere, it's a complete waste of time. Although there are some quality dialogues here and there, it's generally a very boring and exaggerated film.\n\n[34] nota=2.0 estrelas:\n\"No sabe que ella está enamorada de él. Ella no quiere que él sepa, así que eso no es un problema. Pero, ella quiere saber más sobre él, en realidad quiere saber todo sobre él, sin que él sepa nada sobre ella.\"\n\n[35] nota=2.0 estrelas:\nevet biz; annemizi, karımızı, veya bir hırsızı öldürmemişizdir belki ama açık yüreklilikle yüzleşemediğimiz gömülü pişmanlıklar vardır arka bahçemizde “ecel saati gelip çattığında sessizce gideceğiz ve öbür dünyada ona diyeceğiz ki çok ızdırap çektik çok gözyaşı döktük hayat çok zordu ve tanrı bize merhamet edecek”\n\n[36] nota=2.0 estrelas:\nHani ben şimdi mubi aldım ya hani şimdi entel feridun oldum ya heh işte tam onluk bir film yapmışlar. 3 saati 3 cümleyle özetlerim izleyecek olursa. Boşa zamanını harcamasın.\n\n[37] nota=2.0 estrelas:\ni did not like this movie. i do not think it is a very good movie. yes, it's well-crafted, yes, i suppose it is conceptually quite rich (i can see many potential essays about the role of voice in the movie, language, acting and known/unknown selves, etc), but when i watch a movie i'm looking to *feel* something, and drive my car left me feeling nothing. there is a real mismatch between the emotional weight of the experiences the characters have and how we see the character act. obv this is not a problem in and of itself. the problem is that the film sustains this mismatch for far too long, and the characters began, at some point, to feel not hurt/traumatized/in shock but simply flat. the ending scene in the snow, which is meant as a moment of catharsis, produced no real impact on me because i was so alienated from these characters. it was like watching robots have breakdowns. the film also failed, imo, to satisfactorily develop kafuku and misaki's relationship. i really think misaki's actress was robbed of screen time. did we really need all those rehearsal scenes? it was also extremely annoying to find the manic pixie dream girl trope rearing its head in BOTH of the main female characters, who seemed to only exist to accessorize kafuku's character. (i am so damn tired of these 'dead wife' movies. solaris. paris, texas. it's misogyny dressed up in a nice color grade.) i absolutely adore evil does not exist, hamaguchi's most recent film, so i came into this expecting to love it. i still think he's a really talented filmmaker, and there are some scenes in here i loved (the hands out the skylight w/ the cigarettes immediately comes to mind), but it just completely missed the emotional chords it was trying to hit.\n\n[38] nota=2.0 estrelas:\nHere is tip whoever’s going watch it. Watch it on 2X. I am not saying you will survive but you will have some hope in 2X. A boring torture is how you describe this shit. It many interesting scenes but come on just because it an intersection scene don’t make movie out of it. Not every book deserves a film. A play in movie is always a bad idea. And multilingual play is shitty one. I don’t know why someone would want watch this shitty play anyone.\n\n[39] nota=2.0 estrelas:\nSomething has long left this movie, and it’s called “emotion.” Can’t you guys smile once in a while, or maybe stop being this monotonous? I honestly started to wonder whether AI could do a better job than this. And what’s the point of speaking several languages in a theater? Should people be watching you, or reading the subtitles? And I wonder what people think about the “can you love someone but also desire other men?” part.\n\n[40] nota=2.0 estrelas:\nاُوِر-رِیتد، متظاهر. علی‌رغم شروع به‌واقع خوب و انتظاربرانگیز، فیلم هرچه به پیش می‌رود افت می‌کند تا بدان پایه که نیم‌ساعت-سه‌ربع‌ساعت آخِر فیلم ملغمه‌ای‌ست از راه‌کارهایی متنوع برای آبکی‌بودن و سرهم‌بندی‌. مشهورترین فیلم هاماگوچی، در نظر من و مابین سه فیلمی که تا امروز از او تماشا کرده‌ام‌ (\"گردونه‌ی بخت و فانتزی\" و \"شیطان وجود ندارد\") کم‌ارزش‌ترین فیلم اوست.\n"
+    }
+  ],
+  "saida_producao": {
+    "bucket": "negativas",
+    "alvo": 40,
+    "modo": "completo",
+    "estado_piso": "completa",
+    "n_validas": 40,
+    "composicao_alvo": {
+      "0.5": 3,
+      "1.0": 7,
+      "1.5": 6,
+      "2.0": 24
+    },
+    "composicao_atingida": {
+      "0.5": 3,
+      "1.0": 7,
+      "1.5": 6,
+      "2.0": 24
+    },
+    "cascata_por_degrau": {
+      "150": 40
+    },
+    "deficit_redistribuido": 0,
+    "distribuicao_pagina_origem": {
+      "n": 40,
+      "min": 1,
+      "max": 11,
+      "p5": 1,
+      "p50": 2,
+      "p95": 11,
+      "fracao_profunda": null
+    },
+    "janela_amostra": {
+      "n": 40,
+      "min": "2026-01-27",
+      "max": "2026-09-07",
+      "p5": "2026-01-30",
+      "p50": "2026-05-11",
+      "p95": "2026-08-31"
+    },
+    "niveis": [
+      {
+        "nivel": 0.5,
+        "n_validas": 3,
+        "n_alvo": 3,
+        "n_brutas": 12,
+        "filtro_aplicado": 150,
+        "n_sem_nota": 0,
+        "n_descartadas_spoiler": 0,
+        "n_descartadas_curtas": 9,
+        "n_descartadas_truncamento": 0,
+        "n_indisponivel_truncamento": 0,
+        "motivos_descarte": {
+          "truncada_sem_texto": 0,
+          "spoiler": 0,
+          "abaixo_min_chars": 9,
+          "excedente_cota": 0,
+          "duplicata": 0,
+          "outros": 0
+        },
+        "paginas_buscadas": 0
+      },
+      {
+        "nivel": 1.0,
+        "n_validas": 7,
+        "n_alvo": 7,
+        "n_brutas": 36,
+        "filtro_aplicado": 150,
+        "n_sem_nota": 0,
+        "n_descartadas_spoiler": 0,
+        "n_descartadas_curtas": 26,
+        "n_descartadas_truncamento": 0,
+        "n_indisponivel_truncamento": 0,
+        "motivos_descarte": {
+          "truncada_sem_texto": 0,
+          "spoiler": 0,
+          "abaixo_min_chars": 26,
+          "excedente_cota": 3,
+          "duplicata": 0,
+          "outros": 0
+        },
+        "paginas_buscadas": 0
+      },
+      {
+        "nivel": 1.5,
+        "n_validas": 6,
+        "n_alvo": 6,
+        "n_brutas": 24,
+        "filtro_aplicado": 150,
+        "n_sem_nota": 0,
+        "n_descartadas_spoiler": 3,
+        "n_descartadas_curtas": 9,
+        "n_descartadas_truncamento": 0,
+        "n_indisponivel_truncamento": 0,
+        "motivos_descarte": {
+          "truncada_sem_texto": 0,
+          "spoiler": 3,
+          "abaixo_min_chars": 9,
+          "excedente_cota": 6,
+          "duplicata": 0,
+          "outros": 0
+        },
+        "paginas_buscadas": 0
+      },
+      {
+        "nivel": 2.0,
+        "n_validas": 24,
+        "n_alvo": 24,
+        "n_brutas": 120,
+        "filtro_aplicado": 150,
+        "n_sem_nota": 0,
+        "n_descartadas_spoiler": 1,
+        "n_descartadas_curtas": 78,
+        "n_descartadas_truncamento": 0,
+        "n_indisponivel_truncamento": 1,
+        "motivos_descarte": {
+          "truncada_sem_texto": 1,
+          "spoiler": 1,
+          "abaixo_min_chars": 78,
+          "excedente_cota": 16,
+          "duplicata": 0,
+          "outros": 0
+        },
+        "paginas_buscadas": 0
+      }
+    ],
+    "temas": [
+      {
+        "tema": "Duração excessiva e ritmo lento",
+        "mencoes_aproximadas": 28,
+        "n_reviews_analisadas": 40,
+        "exemplo_parafraseado": "Reviews reclamam que o filme se arrasta por quase três horas, com um ritmo vagaroso que torna a experiência cansativa e não justifica o tempo investido.",
+        "mencoes_clampadas": false,
+        "mencoes_valor_original": null,
+        "aspas_removidas": false,
+        "quantidade_reescrita": true,
+        "exemplo_antes_da_guarda": "Várias reviews reclamam que o filme se arrasta por quase três horas, com um ritmo vagaroso que torna a experiência cansativa e não justifica o tempo investido."
+      },
+      {
+        "tema": "Falta de emoção e atuações apáticas",
+        "mencoes_aproximadas": 16,
+        "n_reviews_analisadas": 40,
+        "exemplo_parafraseado": "O grupo critica a ausência de expressividade dos personagens, que parecem robôs ou manequins, impossibilitando qualquer conexão emocional com a história.",
+        "mencoes_clampadas": false,
+        "mencoes_valor_original": null,
+        "aspas_removidas": false
+      },
+      {
+        "tema": "Roteiro monótono e diálogos arrastados",
+        "mencoes_aproximadas": 15,
+        "n_reviews_analisadas": 40,
+        "exemplo_parafraseado": "As reviews apontam que o roteiro se perde em conversas longas e repetitivas, sem avançar a trama de forma envolvente, resultando em tédio.",
+        "mencoes_clampadas": false,
+        "mencoes_valor_original": null,
+        "aspas_removidas": false
+      },
+      {
+        "tema": "Relação com a obra de Murakami e adaptação literária",
+        "mencoes_aproximadas": 9,
+        "n_reviews_analisadas": 40,
+        "exemplo_parafraseado": "Espectadores mencionam que a adaptação do conto de Haruki Murakami não funciona bem, seja pela fidelidade excessiva ou pela incompatibilidade com o estilo do autor.",
+        "mencoes_clampadas": false,
+        "mencoes_valor_original": null,
+        "aspas_removidas": false,
+        "quantidade_reescrita": true,
+        "exemplo_antes_da_guarda": "Alguns espectadores mencionam que a adaptação do conto de Haruki Murakami não funciona bem, seja pela fidelidade excessiva ou pela incompatibilidade com o estilo do autor."
+      },
+      {
+        "tema": "Expectativas frustradas e supervalorização",
+        "mencoes_aproximadas": 9,
+        "n_reviews_analisadas": 40,
+        "exemplo_parafraseado": "Há queixas de que o filme é superestimado e não corresponde ao hype, deixando uma sensação de decepção diante das altas expectativas.",
+        "mencoes_clampadas": false,
+        "mencoes_valor_original": null,
+        "aspas_removidas": false
+      },
+      {
+        "tema": "Fotografia bonita, mas insuficiente",
+        "mencoes_aproximadas": 8,
+        "n_reviews_analisadas": 40,
+        "exemplo_parafraseado": "Apesar de reconhecerem a beleza visual e a boa fotografia, os críticos consideram que isso não compensa os problemas de ritmo e narrativa.",
+        "mencoes_clampadas": false,
+        "mencoes_valor_original": null,
+        "aspas_removidas": false
+      }
+    ],
+    "observacao_geral": "As reviews negativas deste grupo destacam principalmente a longa duração, o ritmo lento e a falta de emoção, considerando o filme arrastado e entediante. A fotografia é elogiada por alguns, mas vista como insuficiente para salvar a experiência.",
+    "idioma_invalido": false,
+    "escopo_suspeito": false
+  },
+  "validador": {
+    "publicado": {
+      "idioma_pt_br": true,
+      "escopo_sem_marcador": true,
+      "sem_aspas_no_publicado": true,
+      "mencoes_em_0_n": true,
+      "max_temas": true,
+      "ordem_decrescente": true,
+      "n_reviews_analisadas_igual_n": true,
+      "campos_nao_vazios": true,
+      "regra3_sem_mencao_unica": true,
+      "flags_publicadas_ok": true
+    },
+    "resposta_crua": {
+      "aspas_bruto": true,
+      "clamp_bruto": true
+    },
+    "passa_publicado": true,
+    "passa_crua_estimada": true
+  },
+  "tentativas": 1,
+  "consenso_sha256": "3c5ab96a120d1df14a9550bae2fd649618c434b403a18d8aa74bcaa38086d60a",
+  "review_ids": [
+    "viewing:1177841046",
+    "viewing:1178129894",
+    "viewing:1182325500",
+    "viewing:1185400976",
+    "viewing:1185807026",
+    "viewing:1215730153",
+    "viewing:1223659995",
+    "viewing:1230105470",
+    "viewing:1272940355",
+    "viewing:1273684497",
+    "viewing:1282895522",
+    "viewing:1292219599",
+    "viewing:1292547681",
+    "viewing:1297750298",
+    "viewing:1301132178",
+    "viewing:1304323544",
+    "viewing:1306567034",
+    "viewing:1307410435",
+    "viewing:1309644236",
+    "viewing:1311567647",
+    "viewing:1312675329",
+    "viewing:1329106062",
+    "viewing:1332655701",
+    "viewing:1344091269",
+    "viewing:1377216352",
+    "viewing:1393490415",
+    "viewing:1438956566",
+    "viewing:1446839586",
+    "viewing:1448551013",
+    "viewing:1451511350",
+    "viewing:1452153743",
+    "viewing:1457953749",
+    "viewing:1462725922",
+    "viewing:1467469186",
+    "viewing:1473407066",
+    "viewing:1474814789",
+    "viewing:1476716953",
+    "viewing:1477087357",
+    "viewing:1482090363",
+    "viewing:1486568058"
+  ],
+  "incorporado_ao_treino": false
+}

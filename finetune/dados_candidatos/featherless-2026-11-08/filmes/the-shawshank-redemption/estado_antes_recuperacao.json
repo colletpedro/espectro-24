@@ -1,0 +1,8 @@
+{
+  "slug": "the-shawshank-redemption",
+  "estado": "falha",
+  "completo": false,
+  "inicio_utc": "2026-11-09T02:30:01.136912+00:00",
+  "buckets": {},
+  "categoria": "TypeError"
+}

@@ -1,0 +1,272 @@
+{
+  "slug": "parasite-2019",
+  "bucket": "negativas",
+  "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Você é uma etapa de um pipeline que agrega reviews de usuários de um filme do Letterboxd. O pipeline separa as reviews em três faixas de nota ANTES desta etapa (negativas, medianas, positivas); você está recebendo EXCLUSIVAMENTE a faixa \"negativas\" (0.5–2 estrelas) — um recorte enviesado POR CONSTRUÇÃO, que NÃO representa a recepção geral do filme.\n\nSua função é descrever o que ESTE grupo específico de reviews diz. Outros módulos do pipeline cuidam das outras faixas de nota; o usuário final verá as três análises lado a lado, cada uma rotulada com sua faixa.\n\nConsequência explícita: é PROIBIDO generalizar para \"os críticos\", \"a maioria\", \"o consenso\" ou \"a recepção do filme\". A `observacao_geral` deve se referir sempre a ESTE grupo (ex.: \"as reviews negativas apontam...\", \"este grupo destaca...\"), nunca ao filme em termos absolutos.\n\nInstruções fixas (invariáveis):\n1. Anti-spoiler: descreva as críticas em nível temático (ritmo, atuações, fotografia, roteiro em termos abstratos). É PROIBIDO mencionar eventos da trama, destinos de personagens, reviravoltas ou o final, mesmo que as reviews os mencionem.\n2. `exemplo_parafraseado` é paráfrase, NUNCA citação literal de nenhuma review.\n3. Temas ordenados por `mencoes_aproximadas` decrescente; no máximo 6 temas por bucket; não invente temas de menção única, salvo se o bucket tiver menos de 5 reviews.\n4. As reviews podem estar em qualquer idioma; sua saída é SEMPRE em pt-BR.\n5. Responda APENAS o JSON, sem preâmbulo, sem cercas de código.\n6. É PROIBIDO usar aspas (simples, duplas ou angulares) dentro de `exemplo_parafraseado` — nunca cite nem reproduza um trecho entre aspas, mesmo traduzido; reescreva sempre em terceira pessoa, com suas próprias palavras.\n7. Reforço de idioma: TODOS os campos de texto da saída devem estar em pt-BR, incluindo os NOMES DOS TEMAS — nunca deixe um tema em inglês ou outro idioma, mesmo que a review de origem esteja nesse idioma.\n\nFormato de saída (JSON puro):\n{\n  \"bucket\": \"<nome>\",\n  \"temas\": [\n    {\n      \"tema\": \"<curto>\",\n      \"mencoes_aproximadas\": <int>,\n      \"n_reviews_analisadas\": <int>,\n      \"exemplo_parafraseado\": \"<paráfrase>\"\n    }\n  ],\n  \"observacao_geral\": \"<1-2 frases>\"\n}"
+    },
+    {
+      "role": "user",
+      "content": "Bucket: negativas\nTotal de reviews analisadas neste bucket: 40\n\nReviews (nota em estrelas + texto completo):\n[1] nota=0.5 estrelas:\ninteresante pero desagradables para mi algunas escenas\n\n[2] nota=0.5 estrelas:\nla peor película que he visto en mi vida, ns como tiene un oscar. Cada día me sorprende menos la existencia de los therians y los kpopers (lo mismo)\n\n[3] nota=0.5 estrelas:\nLiterally the worst movie I’ve ever seen so overrated!!\n\n[4] nota=0.5 estrelas:\nvalla aycayla son gecemizdi mahvetti bunu yapanların ellerini ayaklarını sükeyiö\n\n[5] nota=0.5 estrelas:\n10 saniyelik odak suremle sonuna kadar izlemek için belirli bir huzura ulasmam gerekli\n\n[6] nota=1.0 estrelas:\nFoi ver pq tinha oscar e eu sempre fui curiosa sobre ele,mas sinceramente que cagada. O filme não faz sentido ALGUM e é uma atuação mto falsa e ruim. Completamente bizarro esse filme ter ganhado oscar de melhor filme.\n\n[7] nota=1.0 estrelas:\nMerci beaucoup, j'ai pu être en forme le lendemain. Je ne vois pas en quoi ce film est un parasite, je le vois plutôt comme une berceuse. Sinon l'histoire du film est très intéressante, ah oui oui. Bah en faite ouais ouais mince plus de caractère disponibles\n\n[8] nota=1.0 estrelas:\nCara esse é o pior filme que eu ja vi na vida levando em consideração que a expectativa é altíssima tlgd, pqp q filme chato, 2 horas de vida simulator porra kkkkkkkkkkkk nada a ver com nada\n\n[9] nota=1.0 estrelas:\nYarram bi film olsaydi daha guzel olurdu aq oscarlik o kadar guzel film varken bu ne alaka ilk baslangicini cok sevdim sinifsal farkliliklari anlatiyo falan falan ama sonundaki getirdikleri konu ne alaka amk bosa gecmis bi 2 saatti gerci kac saatti onu bile hatirlamiyom\n\n[10] nota=1.0 estrelas:\nMeh. O cinema coreano é cheio dos absurdos. São sempre coisas inacreditáveis, que jamais poderiam acontecer. Muito parecido com clickbait de rede social e tiktok. \"Ah, crítica social foda\". Pena que a crítica é tão mastigada que até pra um recém nascido é intragável\n\n[11] nota=1.0 estrelas:\nEs tut mir leid aber ich habe diesen Film nicht gecheckt. Es war komplett langweilig ich habe den Plot nicht gefunden und es ging viel zu lange. Es fühlte sich an wie ein süßer Kaugummi der ganz schnell anfängt Geschmack zu verlieren und eklig zu werden nur das man den nicht ausspucken darf und 2 stunden lang kauen muss. Ich habe um ehrlich zu sein nah am Anfang 20 min geschlafen oderso und als ich aufwachte hab ich den Film aufmerksam weitergeguckt und es fühlte sich so an als hätte ich nichts verpasst. Das sagt für mich schon alles.\n\n[12] nota=1.0 estrelas:\nwhat the heck is this movie? why is the girl who got stabbed dead, and her brother who got hit by a ROCK is still alive???? the dad left them while his daughter was DYING so he could save himself???? like don’t pmo\n\n[13] nota=1.5 estrelas:\nThe plot twist is acc insane but it js got more and more disturbing at the end and im definitely not gonna rewatch it bc Im getting nightmares from it…😅 It’s a masterpiece tho\n\n[14] nota=1.5 estrelas:\nUn scénario tiré par les cheveux presque agaçant, ce qui témoigne cependant du talent des acteurs, en espérant une fin logique le film n’a pas changé. Décevant.\n\n[15] nota=1.5 estrelas:\nИдея классная, но при просмотре половины фильма, я его скипнул. Не мое это кино, юмор странный и не смешной, герои не интересные(по моему скромному мнению). В итоге я понял, что корейское кино - это не мое.\n\n[16] nota=2.0 estrelas:\nMe recomendaram e simplesmente não consegui finalizar o filme, acho que cheguei com uma expectativa muito grande sobre ele e não me atendeu. Entendi o conceito e sobre o que é o filme mas não me pegou, acabei ficando entediado por não ser muito meu estilo.\n\n[17] nota=2.0 estrelas:\nkure kinolarina olan onyargimi bu filmnen yeneceyimi dusunmusdum ama mlsf testden gecemedi😓😓 pox gunundeydi hec beyenmedime gaga nece bu geder beyenilir basa dusmurem 1 saata geder bombos kinoydu\n\n[18] nota=2.0 estrelas:\nMy expectations were way too high and literally there are so many other movies that are way more deserving than this. It's not a bad movie but definitely over hyped for me\n\n[19] nota=2.0 estrelas:\numh, it’s overhyped. არ მომწონს ასეთი ამორალური ფილმები. რაც არ გერგება, არ შეგერგებაო ნათქვამია. იყავით პატიოსნები, ჰუმანურები და უარი თქვით პარაზიტობასა და ტყუილზე. ზოგადად ყველაფერი რაც ტყუილზეა აგებული ყველაფერი ერთხელაც ჩამოიშლება, ცუდი საყრდენია. როგორც გოეთე იტყოდა : „მან, ვინაც პირველი ღილი არასწორად შეიკრა, ბოლოს მაინც ვერ შეიკრავს სწორად“. ჰოდა, ამათაც ასე მოუვიდათ, მარტო იმ ბიჭს რომ ემუდავა კიდევ მესმის, იცოდა მაინც ინგლისური და ასწავლიდა იმ გოგოს და აი ესენი ზედმეტნი იყვნენ. ისე კარგი იყო, but not my type.\n\n[20] nota=2.0 estrelas:\nsorry mais j’ai pas kiffé j’ai lâché au bout de la moitié d’accord l’aspect cinétique est incroyable et ça traite d’un sujet réellement sociologique mais histoire boring et lente\n\n[21] nota=2.0 estrelas:\nConfesso que, pelo hype que esse filme tem, achei que iria gostar bem mais. Tem umas cenas interessantes e uma crítica social boa, mas não conseguiu me prender tanto.\n\n[22] nota=2.0 estrelas:\nYou might think I have weird taste. To me, an open soul is a cheap soul. The director tried so hard to make it deep but it just felt shallow. This movie's direction, message, and plot are so obvious that it feels underwhelming. It is just cause and effect, there is no right or wrong. The class division is nothing unique or imaginative. The reality is so deeply rooted that as a creative art piece, there is no actual creativity in it. I prefer films where it is hard to pinpoint the exact purpose. I want to interpret the meaning based on how the movie made me feel and think after it ended.\n\n[23] nota=2.0 estrelas:\nرأي شخصي. أولاً انا مستغرب من الي معطينه اربع نجوم وفوق. صراحه أحداث غير منطقية أبداً، وتسلسل احداث بالبداية بطيء، والاحداث الي صارت ما قبل النهاية غير منطقية أبداً، والقصة مو مشوقة للأمانة، وفي مشاهد ما كان لها داعي أبداً والله. وتبقى الأفلام الكورية ما تنبلع، تقييم 4/10 مناسب.\n\n[24] nota=2.0 estrelas:\nLa verdad la vi solo para ver ese \"gran plot twist\" y jamás lo note,lo bueno o el \"terror\" arranca recién a mitad de pelicula,me aburrió verla,en mi puta vida la vuelvo a ver\n\n[25] nota=2.0 estrelas:\nNão há absolutamente nada demais, no máximo tem bons esquemas de câmera. Uma história de uma suposta \"luta de classes\" de uma forma completamente burguesa, onde não da para sentir nenhum tipo de conexão com os personagens.\n\n[26] nota=2.0 estrelas:\ndouce ode à la haine des riches et à la lutte pour survivre dans ce monde éclaté au sol je capte le message et la hype mais trop glauque et violent pour moi ça m’a écœuré encore + sur la vieille vie immaculée de ma mère et mon beau père\n\n[27] nota=2.0 estrelas:\nC'est peut être moi mais ce film est extrêmement surcoté, j'ai simplement regardé un film avec une ambiance extrêmement dérangeante. Le film nous montre les inégalités sociales OK, mais c'est sincèrement raconté d'une façon que je trouve exagérée. J'ai eu l'impression que le film cherchait à impressionner par la tuerie dans tous les sens, plutôt qu'à raconter quelque chose de réellement crédible, cela rend le film très peu réaliste. 2/5\n\n[28] nota=2.0 estrelas:\ndepois da primeira hora desse filme, ele perdeu todo o potencial que tinha. fiquei meio triste que um filme que eu tanto queria assistir e que eu tinha me interessado tanto fosse um tanto quanto sem pé nem cabeça. me decepcionou...\n\n[29] nota=2.0 estrelas:\nÇa va me sauter dessus pour cette note mais j'ai mes raisons. Au delà des messages passés au travers de ce film, d'une mise en scène apparemment révolutionnaire. Je ne l'ai pas apprécié. Les couleurs et les plans ne m'ont pas plus. Et le film est long , il se passe trop de chose, trop rapidement. Trop. On me l'a beaucoup survendu aussi je pense . Bofibof\n\n[30] nota=2.0 estrelas:\nQue bosta de filme é esse No começo parecia que ia ter um plot bom , só que quando chegou quase no final foi piorando muito muito muito, parece que o roteirista se drogou e escreveu esse final\n\n[31] nota=2.0 estrelas:\nOui je regarde après tout le monde…. mais décevant, je m’attendais à beaucoup plus original vu la hype du film. Jeu d’acteur moyen, scénario  classique on devine la fin, bref à deux doigts de taper une sieste devant #onavumieux\n\n[32] nota=2.0 estrelas:\nMaybe I didn’t get this movie entirely but describing this film as a psychological thriller/comedy is a bit of a stretch. It wasn’t particularly funny and the thriller elements weren’t exactly edge of your seat. I think there’s a metaphor behind this film that I didn’t quite receive so this’ll be a watch a YouTube video about it then rewatch it one day type job. Regardless of all that how on earth can someone not know they have a whole second basement? Fair enough you’re so filthy rich you don’t go down there but to not know it exists?? Nuh uh Especially with the light feature that they think is broken??? Why’d they not get an electrician who’d be like oh where’s the electricity box thing to fix this mf\n\n[33] nota=2.0 estrelas:\nDeve existir uma mensagem gigantesca e um conceito super profundo por trás desse filme, mas, sinceramente, comecei sem entender nada e terminei entendendo menos ainda. 🤡 A experiência só valeu a pena porque assisti com o meu amor (vulgo best Iorana). Pelo menos a gente riu horrores das atrocidades que acontecem ao longo do filme.\n\n[34] nota=2.0 estrelas:\ngente me desculpem, eu não gostei disso aí não 🚫🚫 tinham uma BAITA critica a ser tratada, mas desperdiçaram tudo isso num filme com 2 horas - tudo isso porque foram adicionando mais e mais coisas na história sem realmente agregar nada significativo pro final (mas as edits do filme são legais, faz ele até parecer bom🤠👍)\n\n[35] nota=2.0 estrelas:\nHot take, even tho every shot is a Genius composition . I cant like this movie. It feels like It was made for rich people that sometimes feel Sorry for the poor. The rich couple is so naive and harmless like any of this is their fault. Social inequality is built on exploration. They never Saw their employes as human. They didnt deserved what happened to them, but that point of view in which they are not only guilty less but also the victim, that's just propaganda disguised as critic\n\n[36] nota=2.0 estrelas:\nMe dio roña toda la familia. Me incomodó muchísimo ver su casa tan sucia y lo ratas que son. La vi porque había escuchado muy buenas opiniones, pero, aun así, no me gustó. Como que se me hizo too much. Esa escena de la masacre en el jardín fue de: “¿Qué estoy viendo?”. Y luego que el señor se quedó viviendo en el sótano y el hijo, de la nada, tuvo muchísimo dinero y compró la casa para liberar a su papá… bro nmms. Pero la casa ufff preciosa, gran arquitecto por eso las 2 estrellas.\n\n[37] nota=2.0 estrelas:\nThis movie bored the hell out of me. Has some moments where I thought shit was gonna get cool but it never did #edged. PYS should’ve made a cameo to spice things up.\n\n[38] nota=2.0 estrelas:\nفلم عادي واقل من عادي بس حزنتني نهايته شوي انا كنت احسب قصته شي ثاني واقوا من التطبيل الي شفته له اخر شي طلعت قصته يعني عاديه بس والله ضحكت ههههههههه كنت محتاره بينه وبين فلم ثاني لو شفت الثاني ابرك لي\n\n[39] nota=2.0 estrelas:\nJe comprends le succès mais je ne suis clairement pas le public pour ce film. L'acting est exceptionnel et c'est à relever mais le film traine beaucoup trop en longueur selon moi. Pas conquise mais pas déçue de l'avoir vu.\n\n[40] nota=2.0 estrelas:\nQue filme perturbado!!, não entendi muito bem sobre a crítica, mas como faz um tempo que assisti não lembro muito. Realmente um filme que não me marcou muito. ⭐⭐\n"
+    }
+  ],
+  "saida_producao": {
+    "bucket": "negativas",
+    "alvo": 40,
+    "modo": "completo",
+    "estado_piso": "completa",
+    "n_validas": 40,
+    "composicao_alvo": {
+      "0.5": 3,
+      "1.0": 8,
+      "1.5": 4,
+      "2.0": 25
+    },
+    "composicao_atingida": {
+      "0.5": 5,
+      "1.0": 7,
+      "1.5": 3,
+      "2.0": 25
+    },
+    "cascata_por_degrau": {
+      "50": 5,
+      "150": 35
+    },
+    "deficit_redistribuido": 2,
+    "distribuicao_pagina_origem": {
+      "n": 40,
+      "min": 1,
+      "max": 17,
+      "p5": 1,
+      "p50": 6,
+      "p95": 16,
+      "fracao_profunda": null
+    },
+    "janela_amostra": {
+      "n": 40,
+      "min": "2020-07-13",
+      "max": "2026-08-07",
+      "p5": "2026-06-07",
+      "p50": "2026-07-29",
+      "p95": "2026-08-06"
+    },
+    "niveis": [
+      {
+        "nivel": 0.5,
+        "n_validas": 5,
+        "n_alvo": 3,
+        "n_brutas": 12,
+        "filtro_aplicado": 50,
+        "n_sem_nota": 0,
+        "n_descartadas_spoiler": 0,
+        "n_descartadas_curtas": 5,
+        "n_descartadas_truncamento": 0,
+        "n_indisponivel_truncamento": 0,
+        "motivos_descarte": {
+          "truncada_sem_texto": 0,
+          "spoiler": 0,
+          "abaixo_min_chars": 5,
+          "excedente_cota": 2,
+          "duplicata": 0,
+          "outros": 0
+        },
+        "paginas_buscadas": 0
+      },
+      {
+        "nivel": 1.0,
+        "n_validas": 7,
+        "n_alvo": 8,
+        "n_brutas": 59,
+        "filtro_aplicado": 150,
+        "n_sem_nota": 0,
+        "n_descartadas_spoiler": 0,
+        "n_descartadas_curtas": 52,
+        "n_descartadas_truncamento": 0,
+        "n_indisponivel_truncamento": 0,
+        "motivos_descarte": {
+          "truncada_sem_texto": 0,
+          "spoiler": 0,
+          "abaixo_min_chars": 52,
+          "excedente_cota": 0,
+          "duplicata": 0,
+          "outros": 0
+        },
+        "paginas_buscadas": 0
+      },
+      {
+        "nivel": 1.5,
+        "n_validas": 3,
+        "n_alvo": 4,
+        "n_brutas": 24,
+        "filtro_aplicado": 150,
+        "n_sem_nota": 0,
+        "n_descartadas_spoiler": 0,
+        "n_descartadas_curtas": 21,
+        "n_descartadas_truncamento": 0,
+        "n_indisponivel_truncamento": 0,
+        "motivos_descarte": {
+          "truncada_sem_texto": 0,
+          "spoiler": 0,
+          "abaixo_min_chars": 21,
+          "excedente_cota": 0,
+          "duplicata": 0,
+          "outros": 0
+        },
+        "paginas_buscadas": 0
+      },
+      {
+        "nivel": 2.0,
+        "n_validas": 25,
+        "n_alvo": 25,
+        "n_brutas": 174,
+        "filtro_aplicado": 150,
+        "n_sem_nota": 0,
+        "n_descartadas_spoiler": 5,
+        "n_descartadas_curtas": 140,
+        "n_descartadas_truncamento": 0,
+        "n_indisponivel_truncamento": 2,
+        "motivos_descarte": {
+          "truncada_sem_texto": 2,
+          "spoiler": 5,
+          "abaixo_min_chars": 140,
+          "excedente_cota": 2,
+          "duplicata": 0,
+          "outros": 0
+        },
+        "paginas_buscadas": 0
+      }
+    ],
+    "temas": [
+      {
+        "tema": "Superestimado e decepcionante",
+        "mencoes_aproximadas": 18,
+        "n_reviews_analisadas": 40,
+        "exemplo_parafraseado": "Reviews negativas consideram o filme superestimado e abaixo das expectativas, destacando que a forte divulgação criou uma expectativa que não foi correspondida.",
+        "mencoes_clampadas": false,
+        "mencoes_valor_original": null,
+        "aspas_removidas": false,
+        "quantidade_reescrita": true,
+        "exemplo_antes_da_guarda": "Muitas reviews negativas consideram o filme superestimado e abaixo das expectativas, destacando que a forte divulgação criou uma expectativa que não foi correspondida."
+      },
+      {
+        "tema": "Ritmo lento e longa duração",
+        "mencoes_aproximadas": 12,
+        "n_reviews_analisadas": 40,
+        "exemplo_parafraseado": "Este grupo reclama que o filme se arrasta, com duas horas de duração que parecem intermináveis e momentos de tédio.",
+        "mencoes_clampadas": false,
+        "mencoes_valor_original": null,
+        "aspas_removidas": false
+      },
+      {
+        "tema": "Roteiro incoerente e reviravolta insatisfatória",
+        "mencoes_aproximadas": 10,
+        "n_reviews_analisadas": 40,
+        "exemplo_parafraseado": "As críticas apontam que a história não faz sentido, com uma reviravolta que soa forçada e um final que decepciona.",
+        "mencoes_clampadas": false,
+        "mencoes_valor_original": null,
+        "aspas_removidas": false
+      },
+      {
+        "tema": "Crítica social superficial e óbvia",
+        "mencoes_aproximadas": 8,
+        "n_reviews_analisadas": 40,
+        "exemplo_parafraseado": "Reviews dizem que a crítica social é mastigada e sem profundidade, soando panfletária ou burguesa.",
+        "mencoes_clampadas": false,
+        "mencoes_valor_original": null,
+        "aspas_removidas": false,
+        "quantidade_reescrita": true,
+        "exemplo_antes_da_guarda": "Algumas reviews dizem que a crítica social é mastigada e sem profundidade, soando panfletária ou burguesa."
+      },
+      {
+        "tema": "Personagens e atuações fracos",
+        "mencoes_aproximadas": 6,
+        "n_reviews_analisadas": 40,
+        "exemplo_parafraseado": "Espectadores consideram as atuações falsas e os personagens desinteressantes, sem conexão com o espectador.",
+        "mencoes_clampadas": false,
+        "mencoes_valor_original": null,
+        "aspas_removidas": false,
+        "quantidade_reescrita": true,
+        "exemplo_antes_da_guarda": "Há quem considere as atuações falsas e os personagens desinteressantes, sem conexão com o espectador."
+      },
+      {
+        "tema": "Tom perturbador e desagradável",
+        "mencoes_aproximadas": 5,
+        "n_reviews_analisadas": 40,
+        "exemplo_parafraseado": "Este grupo menciona que o filme é escuro, violento e desconfortável, causando repulsa em vez de engajamento.",
+        "mencoes_clampadas": false,
+        "mencoes_valor_original": null,
+        "aspas_removidas": false
+      }
+    ],
+    "observacao_geral": "As reviews negativas destacam que o filme é superestimado, longo e com roteiro incoerente, além de uma crítica social vista como superficial. Este grupo também aponta atuações fracas e um tom perturbador que não agradou.",
+    "idioma_invalido": false,
+    "escopo_suspeito": false
+  },
+  "validador": {
+    "publicado": {
+      "idioma_pt_br": true,
+      "escopo_sem_marcador": true,
+      "sem_aspas_no_publicado": true,
+      "mencoes_em_0_n": true,
+      "max_temas": true,
+      "ordem_decrescente": true,
+      "n_reviews_analisadas_igual_n": true,
+      "campos_nao_vazios": true,
+      "regra3_sem_mencao_unica": true,
+      "flags_publicadas_ok": true
+    },
+    "resposta_crua": {
+      "aspas_bruto": true,
+      "clamp_bruto": true
+    },
+    "passa_publicado": true,
+    "passa_crua_estimada": true
+  },
+  "tentativas": 1,
+  "consenso_sha256": "3c5ab96a120d1df14a9550bae2fd649618c434b403a18d8aa74bcaa38086d60a",
+  "review_ids": [
+    "viewing:1345417276",
+    "viewing:1410395211",
+    "viewing:1410568243",
+    "viewing:1411420419",
+    "viewing:1411758316",
+    "viewing:1412076244",
+    "viewing:1412243510",
+    "viewing:1412316942",
+    "viewing:1412424288",
+    "viewing:1413465998",
+    "viewing:1413844107",
+    "viewing:1413946190",
+    "viewing:1415828168",
+    "viewing:1416184452",
+    "viewing:1416623042",
+    "viewing:1418362808",
+    "viewing:1420014927",
+    "viewing:1420298773",
+    "viewing:1422238656",
+    "viewing:1423611535",
+    "viewing:1425473058",
+    "viewing:1426244430",
+    "viewing:1426709610",
+    "viewing:1428459139",
+    "viewing:1430087562",
+    "viewing:1431047563",
+    "viewing:1431556914",
+    "viewing:1432197560",
+    "viewing:1433412820",
+    "viewing:1433736018",
+    "viewing:1434619786",
+    "viewing:1434692701",
+    "viewing:1434968650",
+    "viewing:1436901191",
+    "viewing:1436992057",
+    "viewing:1437007249",
+    "viewing:1437037546",
+    "viewing:1437883787",
+    "viewing:1438148894",
+    "viewing:1438567739"
+  ],
+  "incorporado_ao_treino": false
+}

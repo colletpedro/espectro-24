@@ -1,0 +1,8 @@
+{
+  "slug": "cinema-paradiso",
+  "estado": "falha",
+  "completo": false,
+  "inicio_utc": "2026-11-09T02:28:03.698175+00:00",
+  "buckets": {},
+  "categoria": "TypeError"
+}

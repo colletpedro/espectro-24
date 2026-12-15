@@ -1,10 +1,11 @@
-"""Registros de treino versionados em `finetune/dados_candidatos/lotes-*` (decisão da master, 2026-12-14).
+"""Registros de treino versionados em `finetune/dados_candidatos/` (decisões da master, 2026-12-14).
 
 O lugar canônico desses registros é o git. Eles NÃO entram no treino sem decisão do Pedro, e a trava
 contra slugs da C22 e dos conjuntos de avaliação continua valendo aqui:
 
-  1. cada registro está inteiro: `n_pares` do manifesto = linhas de `pares_candidatos.jsonl`, 3 buckets
-     por filme, os slugs dos pares = `slugs` do manifesto, e o sha256 dos pares confere;
+  1. cada registro está inteiro: `n_pares` do manifesto = linhas do arquivo de pares, os buckets por
+     filme (3 nos `lotes-*`; 1 no `featherless-2026-11-08`, que guardou só o bucket recuperado), os slugs
+     dos pares = `slugs` do manifesto, e o sha256 dos pares confere;
   2. nada está incorporado ao treino (`incorporado_ao_treino` falso no manifesto e em cada par);
   3. todo slug está publicado (`dados/publicados.json`): filme retido não tem registro;
   4. nenhum slug está nas exclusões de `gerar_candidatos_sintese_featherless.exclusoes()` (C22, split de
@@ -12,6 +13,10 @@ contra slugs da C22 e dos conjuntos de avaliação continua valendo aqui:
      e é pulada sem ela, como em `test_candidatos_sintese_featherless.py`;
   5. nenhum slug está na lista C22 de `espectro24.excecao_c22.SLUGS` (55 filmes). Essa lista NÃO está
      contida nas exclusões do item 4 (só 35 dos 55 estão), e roda sempre, sem a árvore irmã.
+
+A trava (itens 4 e 5) vale para TODA pasta de `dados_candidatos/`, não só as conhecidas: registro novo
+já nasce travado. O `featherless-2026-11-08` versionado é a cópia FILTRADA (item 4 da master, 14/12):
+os 20 slugs da lista C22 saíram; o original ficou fora do projeto.
 """
 import hashlib
 import json
@@ -22,17 +27,24 @@ import pytest
 
 RAIZ = Path(__file__).resolve().parents[1]
 PASTA = RAIZ / "finetune" / "dados_candidatos"
-REGISTROS = sorted(PASTA.glob("lotes-*"))
+REGISTROS = sorted(d for d in PASTA.glob("*") if d.is_dir())
+BUCKETS_POR_FILME = {"featherless-2026-11-08": 1}
+
+
+def _arquivo_pares(d):
+    (arq,) = [f for f in ("pares_candidatos.jsonl", "pares_candidatos_recuperados.jsonl") if (d / f).exists()]
+    return d / arq
 
 
 def _ler(d):
     m = json.loads((d / "manifesto.json").read_text(encoding="utf-8"))
-    pares = [json.loads(l) for l in (d / "pares_candidatos.jsonl").read_text(encoding="utf-8").split("\n") if l.strip()]
+    pares = [json.loads(l) for l in _arquivo_pares(d).read_text(encoding="utf-8").split("\n") if l.strip()]
     return m, pares
 
 
 def test_ha_registros_versionados():
-    assert {"lotes-5-6-7-2026-12-01", "lotes-8-9-2026-12-06", "lotes-10-13-2026-12-07"} <= {d.name for d in REGISTROS}
+    assert {"lotes-5-6-7-2026-12-01", "lotes-8-9-2026-12-06", "lotes-10-13-2026-12-07",
+            "featherless-2026-11-08"} <= {d.name for d in REGISTROS}
 
 
 @pytest.mark.parametrize("d", REGISTROS, ids=lambda d: d.name)
@@ -41,8 +53,9 @@ def test_registro_inteiro_e_fora_do_treino(d):
     assert m["n_pares"] == len(pares)
     slugs = {p["slug"] for p in pares}
     assert slugs == set(m["slugs"])
-    assert all(sum(1 for p in pares if p["slug"] == s) == 3 for s in slugs)
-    assert hashlib.sha256((d / "pares_candidatos.jsonl").read_bytes()).hexdigest() == m["pares_sha256"]
+    n = BUCKETS_POR_FILME.get(d.name, 3)
+    assert all(sum(1 for p in pares if p["slug"] == s) == n for s in slugs)
+    assert hashlib.sha256(_arquivo_pares(d).read_bytes()).hexdigest() == m["pares_sha256"]
     assert m["incorporado_ao_treino"] is False
     assert all(p["incorporado_ao_treino"] is False for p in pares)
     pub = json.loads((RAIZ / "dados" / "publicados.json").read_text(encoding="utf-8"))

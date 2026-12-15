@@ -1,0 +1,8 @@
+{
+  "slug": "everything-everywhere-all-at-once",
+  "estado": "falha",
+  "completo": false,
+  "inicio_utc": "2026-11-09T02:28:11.583259+00:00",
+  "buckets": {},
+  "categoria": "TypeError"
+}

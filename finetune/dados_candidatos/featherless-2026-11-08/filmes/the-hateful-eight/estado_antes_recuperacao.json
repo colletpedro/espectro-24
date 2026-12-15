@@ -1,0 +1,8 @@
+{
+  "slug": "the-hateful-eight",
+  "estado": "falha",
+  "completo": false,
+  "inicio_utc": "2026-11-09T02:29:40.678637+00:00",
+  "buckets": {},
+  "categoria": "TypeError"
+}

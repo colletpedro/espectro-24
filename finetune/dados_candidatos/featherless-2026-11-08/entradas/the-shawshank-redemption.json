@@ -1,0 +1,468 @@
+{
+  "slug": "the-shawshank-redemption",
+  "origem": "publicado",
+  "documento": "/Users/pedrocollet/Downloads/espectro-24/resultado/the-shawshank-redemption.json",
+  "bruto": "/Users/pedrocollet/Downloads/espectro-24/execucoes/featherless-etapa2-2026-11-08/bruto",
+  "consenso": "/Users/pedrocollet/Downloads/espectro-24/execucoes/featherless-etapa2-2026-11-08/aberto/the-shawshank-redemption/classificacao/consenso_verificado.jsonl",
+  "coleta": {
+    "slug": "the-shawshank-redemption",
+    "coletado_em": "2026-11-08T04:14:28.801494+00:00",
+    "versao_coletor": "1.9.6",
+    "ordenacao_usada": "by/added",
+    "histograma_bruto": {
+      "0.5": 2029,
+      "1.0": 3809,
+      "1.5": 2418,
+      "2.0": 13566,
+      "2.5": 15018,
+      "3.0": 103983,
+      "3.5": 148121,
+      "4.0": 645186,
+      "4.5": 597555,
+      "5.0": 1702037
+    },
+    "orcamento_paginas_por_nivel": {
+      "0.5": 1,
+      "1.0": 3,
+      "1.5": 2,
+      "2.0": 10,
+      "2.5": 6,
+      "3.0": 10,
+      "3.5": 1,
+      "4.0": 3,
+      "4.5": 3,
+      "5.0": 9
+    },
+    "paginas_gastas_por_nivel": {
+      "0.5": 2,
+      "1.0": 6,
+      "1.5": 2,
+      "2.0": 11,
+      "2.5": 4,
+      "3.0": 14,
+      "3.5": 1,
+      "4.0": 4,
+      "4.5": 3,
+      "5.0": 10
+    },
+    "paradas_por_limite": [
+      "0.5",
+      "1.0",
+      "1.5",
+      "2.0",
+      "2.5",
+      "3.0",
+      "3.5",
+      "4.0",
+      "4.5",
+      "5.0"
+    ],
+    "contagem_bruta_por_nivel": {
+      "0.5": 24,
+      "1.0": 72,
+      "1.5": 24,
+      "2.0": 132,
+      "2.5": 48,
+      "3.0": 168,
+      "3.5": 12,
+      "4.0": 48,
+      "4.5": 36,
+      "5.0": 119
+    },
+    "contagem_estimada_valida_por_nivel": {
+      "0.5": 1,
+      "1.0": 9,
+      "1.5": 4,
+      "2.0": 29,
+      "2.5": 13,
+      "3.0": 37,
+      "3.5": 3,
+      "4.0": 10,
+      "4.5": 11,
+      "5.0": 30
+    },
+    "motivo_parada_por_nivel": {
+      "0.5": "orcamento_esgotado",
+      "1.0": "orcamento_esgotado",
+      "1.5": "orcamento_esgotado",
+      "2.0": "orcamento_esgotado",
+      "2.5": "orcamento_esgotado",
+      "3.0": "orcamento_esgotado",
+      "3.5": "orcamento_esgotado",
+      "4.0": "orcamento_esgotado",
+      "4.5": "orcamento_esgotado",
+      "5.0": "orcamento_esgotado"
+    },
+    "paginas_base_por_nivel": {
+      "0.5": 1,
+      "1.0": 2,
+      "1.5": 2,
+      "2.0": 8,
+      "2.5": 4,
+      "3.0": 10,
+      "3.5": 1,
+      "4.0": 3,
+      "4.5": 3,
+      "5.0": 9
+    },
+    "paginas_extensao_por_nivel": {
+      "0.5": 1,
+      "1.0": 4,
+      "1.5": 0,
+      "2.0": 3,
+      "2.5": 0,
+      "3.0": 4,
+      "3.5": 0,
+      "4.0": 1,
+      "4.5": 0,
+      "5.0": 1
+    },
+    "extensao_por_bucket": {
+      "negativas": {
+        "paginas_base": 13,
+        "paginas_extensao": 8,
+        "extras_por_nivel": {
+          "0.5": 1,
+          "1.0": 4,
+          "2.0": 3
+        },
+        "motivo_parada": "teto_extensao",
+        "n_validas_pos_base": 26,
+        "n_validas_pos_extensao": 43,
+        "meta": 50
+      },
+      "medianas": {
+        "paginas_base": 14,
+        "paginas_extensao": 4,
+        "extras_por_nivel": {
+          "3.0": 4
+        },
+        "motivo_parada": "meta_atingida",
+        "n_validas_pos_base": 40,
+        "n_validas_pos_extensao": 50,
+        "meta": 50
+      },
+      "positivas": {
+        "paginas_base": 16,
+        "paginas_extensao": 2,
+        "extras_por_nivel": {
+          "4.0": 1,
+          "5.0": 1
+        },
+        "motivo_parada": "meta_atingida",
+        "n_validas_pos_base": 45,
+        "n_validas_pos_extensao": 54,
+        "meta": 50
+      }
+    },
+    "profundidade_sondagem": {
+      "nivel_sondado": 5.0,
+      "profundidade": 256,
+      "exata": false,
+      "requisicoes": 4,
+      "motivo": "teto_plataforma"
+    },
+    "profundidade_estimada_por_nivel": {
+      "0.5": 1,
+      "1.0": 1,
+      "1.5": 1,
+      "2.0": 2,
+      "2.5": 2,
+      "3.0": 16,
+      "3.5": 22,
+      "4.0": 97,
+      "4.5": 90,
+      "5.0": 256
+    },
+    "janela_temporal": {
+      "total": {
+        "n": 683,
+        "min": "1990-11-07",
+        "max": "2026-11-08",
+        "p5": "2026-07-15",
+        "p50": "2026-10-25",
+        "p95": "2026-11-07"
+      },
+      "por_bucket": {
+        "negativas": {
+          "n": 252,
+          "min": "1990-11-07",
+          "max": "2026-11-07",
+          "p5": "2026-07-14",
+          "p50": "2026-09-11",
+          "p95": "2026-11-02"
+        },
+        "medianas": {
+          "n": 216,
+          "min": "2023-12-29",
+          "max": "2026-11-08",
+          "p5": "2026-07-11",
+          "p50": "2026-10-25",
+          "p95": "2026-11-07"
+        },
+        "positivas": {
+          "n": 215,
+          "min": "2018-08-07",
+          "max": "2026-11-08",
+          "p5": "2026-11-02",
+          "p50": "2026-11-07",
+          "p95": "2026-11-08"
+        }
+      }
+    },
+    "dias_por_100_paginas": {
+      "n_paginas": 18,
+      "pagina_min": 1,
+      "pagina_max": 128,
+      "dias": 4,
+      "dias_por_100_paginas": 3.1496062992125986,
+      "paginas_para_1_ano": 11589
+    },
+    "dias_por_100_paginas_por_nivel": {
+      "0.5": {
+        "n_paginas": 2,
+        "pagina_min": 1,
+        "pagina_max": 2,
+        "dias": 44,
+        "dias_por_100_paginas": 4400.0,
+        "paginas_para_1_ano": 8
+      },
+      "1.0": {
+        "n_paginas": 6,
+        "pagina_min": 1,
+        "pagina_max": 6,
+        "dias": 97,
+        "dias_por_100_paginas": 1940.0,
+        "paginas_para_1_ano": 19
+      },
+      "1.5": {
+        "n_paginas": 2,
+        "pagina_min": 1,
+        "pagina_max": 2,
+        "dias": 50,
+        "dias_por_100_paginas": 5000.0,
+        "paginas_para_1_ano": 7
+      },
+      "2.0": {
+        "n_paginas": 11,
+        "pagina_min": 1,
+        "pagina_max": 11,
+        "dias": 80,
+        "dias_por_100_paginas": 800.0,
+        "paginas_para_1_ano": 46
+      },
+      "2.5": {
+        "n_paginas": 4,
+        "pagina_min": 1,
+        "pagina_max": 4,
+        "dias": 22,
+        "dias_por_100_paginas": 733.3333333333334,
+        "paginas_para_1_ano": 50
+      },
+      "3.0": {
+        "n_paginas": 14,
+        "pagina_min": 1,
+        "pagina_max": 14,
+        "dias": 26,
+        "dias_por_100_paginas": 200.0,
+        "paginas_para_1_ano": 182
+      },
+      "4.0": {
+        "n_paginas": 4,
+        "pagina_min": 1,
+        "pagina_max": 24,
+        "dias": 5,
+        "dias_por_100_paginas": 21.73913043478261,
+        "paginas_para_1_ano": 1679
+      },
+      "4.5": {
+        "n_paginas": 3,
+        "pagina_min": 1,
+        "pagina_max": 22,
+        "dias": 3,
+        "dias_por_100_paginas": 14.285714285714286,
+        "paginas_para_1_ano": 2555
+      },
+      "5.0": {
+        "n_paginas": 10,
+        "pagina_min": 1,
+        "pagina_max": 128,
+        "dias": 5,
+        "dias_por_100_paginas": 3.937007874015748,
+        "paginas_para_1_ano": 9271
+      }
+    },
+    "ano_lancamento": 1994,
+    "ano_fonte": "letterboxd",
+    "identidade_letterboxd": {
+      "slug": "the-shawshank-redemption",
+      "titulo": "The Shawshank Redemption",
+      "ano": 1994,
+      "tmdb_id_letterboxd": 278,
+      "fonte": "pagina_letterboxd"
+    }
+  },
+  "fontes_sha256": {
+    "/Users/pedrocollet/Downloads/espectro-24/resultado/the-shawshank-redemption.json": "a16288c7cc8d2ce4f40b0233d04b1870d348923c122b9a6101f1b75d6fdfb080",
+    "/Users/pedrocollet/Downloads/espectro-24/execucoes/featherless-etapa2-2026-11-08/aberto/the-shawshank-redemption/classificacao/consenso_verificado.jsonl": "d49ebe10245396dc946d8794fa6146772ef57bcf05229e9e2bb69386a391e784",
+    "/Users/pedrocollet/Downloads/espectro-24/execucoes/featherless-etapa2-2026-11-08/bruto/the-shawshank-redemption/meta.json": "842f7f0d134a4eafe0189b51a32b5cef67f01affa6f4ac1c204ae7e81fc6ace1"
+  },
+  "pares": [
+    {
+      "bucket": "negativas",
+      "system": "Você é uma etapa de um pipeline que agrega reviews de usuários de um filme do Letterboxd. O pipeline separa as reviews em três faixas de nota ANTES desta etapa (negativas, medianas, positivas); você está recebendo EXCLUSIVAMENTE a faixa \"negativas\" (0.5–2 estrelas) — um recorte enviesado POR CONSTRUÇÃO, que NÃO representa a recepção geral do filme.\n\nSua função é descrever o que ESTE grupo específico de reviews diz. Outros módulos do pipeline cuidam das outras faixas de nota; o usuário final verá as três análises lado a lado, cada uma rotulada com sua faixa.\n\nConsequência explícita: é PROIBIDO generalizar para \"os críticos\", \"a maioria\", \"o consenso\" ou \"a recepção do filme\". A `observacao_geral` deve se referir sempre a ESTE grupo (ex.: \"as reviews negativas apontam...\", \"este grupo destaca...\"), nunca ao filme em termos absolutos.\n\nInstruções fixas (invariáveis):\n1. Anti-spoiler: descreva as críticas em nível temático (ritmo, atuações, fotografia, roteiro em termos abstratos). É PROIBIDO mencionar eventos da trama, destinos de personagens, reviravoltas ou o final, mesmo que as reviews os mencionem.\n2. `exemplo_parafraseado` é paráfrase, NUNCA citação literal de nenhuma review.\n3. Temas ordenados por `mencoes_aproximadas` decrescente; no máximo 6 temas por bucket; não invente temas de menção única, salvo se o bucket tiver menos de 5 reviews.\n4. As reviews podem estar em qualquer idioma; sua saída é SEMPRE em pt-BR.\n5. Responda APENAS o JSON, sem preâmbulo, sem cercas de código.\n6. É PROIBIDO usar aspas (simples, duplas ou angulares) dentro de `exemplo_parafraseado` — nunca cite nem reproduza um trecho entre aspas, mesmo traduzido; reescreva sempre em terceira pessoa, com suas próprias palavras.\n7. Reforço de idioma: TODOS os campos de texto da saída devem estar em pt-BR, incluindo os NOMES DOS TEMAS — nunca deixe um tema em inglês ou outro idioma, mesmo que a review de origem esteja nesse idioma.\n\nFormato de saída (JSON puro):\n{\n  \"bucket\": \"<nome>\",\n  \"temas\": [\n    {\n      \"tema\": \"<curto>\",\n      \"mencoes_aproximadas\": <int>,\n      \"n_reviews_analisadas\": <int>,\n      \"exemplo_parafraseado\": \"<paráfrase>\"\n    }\n  ],\n  \"observacao_geral\": \"<1-2 frases>\"\n}",
+      "user": "Bucket: negativas\nTotal de reviews analisadas neste bucket: 40\n\nReviews (nota em estrelas + texto completo):\n[1] nota=0.5 estrelas:\nrewatched a little over half of this i rewatch stuff i hate all the time, more so recently. occasionally I may come back liking it more but it's usually a negative adrenaline thing. i love thinking about and engaging with movies, especially good ones. but it's a bit easier to do with things i hate. i like acknowledging what does and doesn't work for me because then i always appreciate the 5 star films more. and it's totally acceptable to hate a film for that reason. i fucking hate the idea that it's not. putting a cap on negative emotions is so silly.\n\n[2] nota=1.0 estrelas:\nTwo and a half hours of beatings, corruption and misery, and it's labelled a \"feel-good classic\" about hope? I had hope the whole time. Hope it would end.\n\n[3] nota=1.0 estrelas:\nThe characters aren't authentic to the book (Morgan Freeman), the story itself is full and unsatisfying, slow with ultimately nothing partaking throughout the movie except off screen sexual abuse and mischievous antics from the main character.\n\n[4] nota=1.0 estrelas:\nNow I know this is the best rated movie in history, however I found that it lacked an interesting story, had various boring segments and had obvious plot twists and revelations. I’m not saying the acting was not up to par (it was brilliant actually) but I just wasn’t a big fan.\n\n[5] nota=1.0 estrelas:\nResmen hayal kirikligi yasadim,bu kadar overrated bir film gormedim ya Neredeyse herkes sevdigi icin guzeldir diye dusunup izledim ama NO. 1 puanda Morgan Freeman icin🫶🏻\n\n[6] nota=1.0 estrelas:\nاكبر كذبه في التاريخ انه دا احسن فيلم من حيث التقييم مفهوش حرفيا اي حاجه حتى البلوت معروفه من اول الفلم النجمه علشان طريقه مورجان فريمان في الروايه كويسه غير كدا زعلان عالنت الي راح في الفيلم المبعر دا\n\n[7] nota=1.0 estrelas:\nفلممممم منفوخخخخخخ شنو واحد يغتصبون بيه فوك 15سنه و يحفر بلمعلقه بكد خشمه وضام حفره ماجوج و جوج وره غلاف بنيه وتتتتتتتتتتتتتتتت و مجري شلون هوه افضل فلم اكثر من ناس\n\n[8] nota=1.0 estrelas:\nفلم عادي عادي عادي عادي عادي لابعد درجه كميه التطبيل بيه مو طبيعيه الف او مليون فلم احسن منه والمصيبه ماخذ الاول بتقيم IMBb على شنو ما تدري مجرد سجين يهرب من السجن وين الفكره القويه الي بيه\n\n[9] nota=1.5 estrelas:\nNo me gustó para nada. No me gustaron los personajes, no me gustaron sus diálogos con frases forzadas. Aunque tenga puntos interesantes para esperar el desenlace, esto solo te quiere hacer llorar\n\n[10] nota=1.5 estrelas:\nAls IMDb-begeistertes Kind hatte ich dieses Cover unzählige Male in allen möglichen Listen und Rankings gesehen und war davon überzeugt, dass es sich um den besten Film aller Zeiten handeln müsse, ohne ihn je gesehen zu haben. Und ich verstehe sofort, warum viele das denken. Ich glaube nicht, dass es viele andere Filme gibt, die mich über fast drei Stunden hinweg in einem hinsichtlich Setting und Handlung vergleichsweise langsamen Film so in den Bann ziehen können wie dieser. Narrativ wurde hier sehr vieles richtig gemacht. Die Behandlung von Themen wie Resozialisierung, „gerechter“ Strafe, Freundschaft, Humanismus und Sinn wird wirklich schön, wenn auch teilweise etwas zu direkt dargestellt. Allerdings macht es sich der Film gegen Ende zu leicht. Andy als jemand, der zu Unrecht jahrzehntelang eingesperrt wurde, untergräbt die gesamte Prämisse, die der Film in den ersten 90 Minuten aufgebaut hat. Wäre es nicht gerade die interessantere Frage, wie die Gesellschaft auf einen Schuldigen reagieren würde? Auf einen Hauptdarsteller, der nicht  hochintelligent, charismatisch und gut aussehend ist? Vielleicht sogar keinerlei Reue zeigt? Selbst die restlichen Charaktere werden als vollständig rehabillitierte Insassen gezeigt. EIn Bild das angesichts der Umstände in diesem Gefängnis (und in Gefängnissen allgemein) natürlich utopisch ist. Der Film stellt all diese Fragen jedoch gar nicht erst.  Noch deutlicher wird dies an der Ermordung Bogs durch die Guards. er, der einzige namentlich erwähnte Insasse der in sich \"Böse\" ist, wird nachdem er unseren \"Engel\" Andy verprügelt hat von den Guards zu Tode geschlagen.  Doch wie portraitiert der Film nun diese OFFENSICHTLICH schreckliche, dazu noch kollektive Tat? GAR NICHT. Der Tod Bogs wird nie weiter erwähnt, der Zuschauer kann sich endlich entspannt zurücklehnen, weil unserem Andy jetzt ja nichts mehr zustoßen kann. Auch die institutionelle Gewalt wird kaum berücksichtigt. Das Unrecht und die Gewalt des gesamten System wird auf einen einzigen Charakter projeziert: Byron Hadley. Er wird vor allem im letzten Akt zur Quelle allen Übels auserkoren, der Film mutiert fast schon zu einem heroischen Kampf Andy gegen Byron. Der Selbstmord Byron´s zum Ende ist ein erlösender Moment, doch es wird verdrängt, dass die Gewalt einfach weitergehen wird, sie ist nunmal systemisch.\n\n[11] nota=1.5 estrelas:\nShi overrated as fuckk Only thing good about it was the gay sex, I mean after watching those scenes I was planning a bank robbery js to get locked up ✌️🙏 fuck outta here Also the escape through that fuckahh wall was unrealistic asf\n\n[12] nota=1.5 estrelas:\nI only watched this because Tiktok said it would be the saddest film ever and I needed a good cry. But I'm kind of dissapointed that it did not fulfill my needs. The only thing I found worthy of crying was Brook's death. But I'm not saying that the other events were not sad, no, but simply I expected it to be sadder. To me, it was more sentimental. However, I can say that this movie gave a lot of lessons, which makes this movie really sentimental. Before anyone attacks me, I am still considered immature and I may not see the beauty in films like The Shawshank Redemption. I will give this another rewatch when I am wiser and older, but in the meantime, this is kid me giving this film this much of a rating.\n\n[13] nota=2.0 estrelas:\nJe pense que je vais fâcher @hugocgr sur celle là mais j’ai pas accroché pour ton premier 5 étoile mon grand. Je trouve que l’on sait où on va dès le départ même si le scénario est rempli de bouleversements qui donne envie et font espérer. Les acteurs sont très bons ou on ressent à la fois leur amitié et cette distance qu’il y a entre eux de fait qu’ils n’accordent pas facilement leur confiance. Chaque relation est importante et prend sens au fur et à mesure de l’histoire. Mais franchement 2h20 de ça… il n’y a que les 30 dernières minutes qui deviennent intéressantes. Chacun ses goûts chacun son chemin disait tonton David\n\n[14] nota=2.0 estrelas:\nSchön erzählt, gut gespielt, moralisch sauber. Und genau deshalb belanglos. Hier wird Hoffnung so ordentlich verpackt, dass man sie fast einrahmen könnte. Null Risiko, null Reibung.\n\n[15] nota=2.0 estrelas:\nIt rehashes a notion of the \"American national spirit\" in a trite and boring way. To ensure the audience felt secure, it dared not even have the protagonist—who was genuinely guilty—escape from prison, nor did it dare to mount any real opposition to the prison institution.\n\n[16] nota=2.0 estrelas:\nstylé les prisons aux states ils y passent 20 ans et ils prennent pas une ride, c’est vraiment le club med !!! (dingo de faire un film aussi dépolitisé et fade sur le milieu carcéral quand même)\n\n[17] nota=2.0 estrelas:\n5/10 Well Might be Great movie for People of Older Generation but I felt a little slow for me.. Family friendly movie i guess.. Good Twist at the end I would say .. But Gives you Good feeling of prison . Re Watchiblilty Low-mid\n\n[18] nota=2.0 estrelas:\napayah bingung awalnya ini film ttg ap krna di rekomendasiin sm temen, alurnha menurutku terlalu bertele2, pas menuju ending seru si how to escape si andy tp kurang eksekusinya mgkin krna ga teralu ngebahas cara andy kabur si lebih ke ttg shawshank prison kan yah gatau deh bingung\n\n[19] nota=2.0 estrelas:\nSinceramente me gusto pero no es algo super wow. Me abrió mas que nada un nuevo pov de las personas en situaciones….Complicadas. El hecho de que todos sufren algún tipo de abuso ahí dentro es algo que verdaderamente me hace sentir triste. El personaje de Andy es mi favorito.\n\n[20] nota=2.0 estrelas:\nI think we’ve all been conditioned to like this movie overtime because of cable repetition but the real lesson is that excellent writing and striking settings make for memorable movies\n\n[21] nota=2.0 estrelas:\nAn overhyped fable. I should've seen who wrote the novella first that way I could've avoided this like the plague. If you liked Shawshank Redemption though, you might like the Dead Poets Society.\n\n[22] nota=2.0 estrelas:\nهذا الريواتش الثاني للفلم لان حسيت اني ممكن اكون ظلمته أول مرة بس طلع فعلًا مو جوي الفيلم فيه تمطيط مو طبيعي وكان يمديه ينتهي بساعة ونص الرتم بطيء والأحداث ماش يمكن يعجبكم لو تحبون البناء الهادئ للشخصيات بس مابيعجب المتعفنين دماغيا امثالي فلم اقل من عادي بالنسبه لي وترا لولا اختلاف الأذواق لبارت السلع ياقايز 💜 يعني لحد يكنسلني\n\n[23] nota=2.0 estrelas:\n*big cough* Re-watched it after I gained critical thinking in my adulthood and a broader view out of the white male-centric perspective. This film is mid. The profoundness I thought it had worked on a 15 year old me, but I can't even point out the pros of a strong narrative and interesting camerawork. The film doesn't do anything interesting at all, period. Boring overlay of narration snatched from a book without trying to make it unique to the film format, boring (and completely inaccurate) portrayal of the court hearing, boring dialogue. White cishet's guy favorite film\\10.\n\n[24] nota=2.0 estrelas:\nThis movie is anything BUT motivational. It is literally 2 hours of watching the characters suffer. Actually it did motivate me to jump off a cliff...\n\n[25] nota=2.0 estrelas:\nOk watched this a while ago but I dont get the hype or praise. Like ok wow everything just works out sick cool. I would honestly rate this higher if people didn’t say it’s one of the best movies ever made. Pardon my French but that is such bull shit. This is like the standard for a good movie. It’s nothing ground breaking or special.\n\n[26] nota=2.0 estrelas:\nthis prison drama is a simple but profoundly moving tale of hope, friendship & redemption that will manage to connect deeply with most of us in one way or another.Cinematography exquisitely captures the monotonous daily life inside prison and provides considerable depth & realism to the era this film is set in. Every moment of despair has a shadowy appearance while moments of hope gleam with light. Editing is spectacular too as the gradual progression of Andy’s life, his friendship with Red, and his determination to not give in to the four walls containing him is effectively unfol.Tim Robbins delivers an outstanding performance as Andy Dufresne, the banker wrongfully convicted for the crime he didn’t commit. And if Robbins is at his best, then Morgan Freeman is even better as Red, Andy’s friend who is also serving a life sentence and is notorious amongst the inmates, for he can smuggle goods into the prison. Freeman also narrates the story to us at which he does an even better job. His work is grounded & can easily go unnoticed, but the character of Red is the soul of this story.red is the kind of friend we all want and since its focues more on  the dynamic relationship between red and andy,it turns into more personal experience than any average cinema.Its a story of ambitions,hardship and freedom.Andy dispite not doing any bad things he was stuck in a prison for 20 years.And when he finally found the way to free himself from prison, his alibi was forcefully killed and he was again trapped in a jail cell for 2 monthes with no interaction with any people.It shouldve broke his spirit.But instead it never backed him down from his goal.He continued to work Through his goals and at the end he did mange to get out of the shawsank prison and reveal all the dirty work as redemption Which i basically explains what the title is about.He made friends, beat the bully sisters who continuously molested him,made the library functional again,gained the trust of all the police officers to do their taxes and secretly planned an escape plan while continuing to work for the police in disguise.Because deep down he know those police who are the real bad guys who cant seem to bring justice instead they spread corruption everywhere they go in the name of justice.They even didnt think twice killing an innocent inmate whom andy taught how to read (that inmate eventually passed and was gonna get bailed and meet his pregnant wife)just to hide their shitty crimes.At the end when andy bashed the sewer line with a rock and crawled thorough it and made it out the shawsank redemption it was the first sense of true joy and last but not least, when red finally met andy it was the  epic finale this movie can achieve.\n\n[27] nota=2.0 estrelas:\nThe cartoonishly evil prison staff make the film feel fake and unrealistic. Without those implausible plot points, it could have been great. It's also very boring.\n\n[28] nota=2.0 estrelas:\nI just do not get this movie, its cute i like the beer roof, i like the patience, i like alot about this movie but theres just so many things out there that do it better. Hope slop?\n\n[29] nota=2.0 estrelas:\nPerfectly adequate movie, well acted, cleanly and clearly shot, and the script is overly sentimental but serviceable. Im happy this film exists and helped others find hope in hopeless times, that being said it simply does not deserve anywhere close to 5 stars for that. they did not aim for the moon. “B & E thats breaking and entering to you.” - Red\n\n[30] nota=2.0 estrelas:\nHollywood convertint un llibre curt i bo en una pel.lícula massa llarga amb el circo del héroe y el villano que a Disparos Unidos li encanta!!!!!! Tots els canvis respecte al llibre fets per a portarla als Oscars i el blanquejament de PRESIDIARIS pa ke el públic añañaña empatitze amb assessins \"acabo de salir de la cárcel, he conocido a muchas mujeres, una mató a su marido...¡más buena!\".\n\n[31] nota=2.0 estrelas:\nO filme até tem uma mensagem interessante e profunda,mas cara... Porque isso é top 1 do imdb? Acho que deu pra perceber que a lista do imdb tem zero coerência.\n\n[32] nota=2.0 estrelas:\n. \"Hope is a good thing, maybe the best of things And no good things ever dies.\" . \"Get busy living or Get busy dying\" . Morgan Freeman ดูตั้งแต่เด็กโตมาไม่เคยแก่เลย 😂\n\n[33] nota=2.0 estrelas:\nReally liked it, but I think it’s overrated. Great story, great performances, and definitely a good movie. But with the way everyone talks about it like it’s one of the greatest films ever made, I expected something that would completely blow me away. Maybe the insane reputation hurt the experience more than the movie itself.\n\n[34] nota=2.0 estrelas:\njos jedan iz rubrike bolesne fantazije stivena kinga ne vidim poentu u pravljenju filmova o zatvorima i opsesiju holivuda time bolje je da te roknu nego da zivis zatvoren pod necijom kontrolom ovaj film se kolje sa zelenom miljom oko toga koji vise depressionmaxxuje moral of the story zivot bez slobode nije zivot\n\n[35] nota=2.0 estrelas:\nThe Shawshank Redemption رجلٌ يُحكم عليه بالسجن مدى الحياة بتهمة جريمة لم يرتكبها، ليجد نفسه خلف أسوار سجن قاسٍ حيث يحاول الصمود وسط الظلم والعنف وفقدان الأمل. ومع مرور السنوات، تنشأ بينه وبين أحد السجناء صداقة عميقة، وتتحول قصة بقائه إلى رحلة مؤثرة عن الأمل والحرية والإرادة الإنسانية التي لا يمكن للسجن أن يهزمها.\n\n[36] nota=2.0 estrelas:\nFinally got to see this after a long while contemplating. If I can sat through 'Odyssey', I can sit through this. Although not as long, the pace is alright. Get to see Morgan Freeman in his early days. The iconic rain shot is a classic. I like how the narrations comes on when we see the character on screen. Simple yet intimate.\n\n[37] nota=2.0 estrelas:\nI didn’t like it as much as other people do… Maybe because we watched this in school😡. I want to be proffesional rewiever altough sorry to break it to you but that is all i want to say (write)\n\n[38] nota=2.0 estrelas:\nThe more I think about this movie the lower rating I want to give it. Might actually be balls. Honestly genuinely if he had actually done it it’d be like a 3 maybe even a 3.5. But it’s just so stupid. If I went to jail I’d simply outsmart the system and Morgan Freeman would think I am sooo cool\n\n[39] nota=2.0 estrelas:\nTHAT'S it? i promise i'm not trying to be a pick me and all different. i love when you watch a highly praised movie and end up loving it just like everyone else. but this did absolutely nothing for me. plot was predictable, emotional message wasn't that emotional. i don't know if i'll ever think about this one again or want to revisit it\n\n[40] nota=2.0 estrelas:\nHocam cok abartilmis bir film... kotu degil ama cok uzatilmis bi sure sonra bitsin diye dua ettim guzelde daha iyileri var nasil en fazla puani almis anlamis degilim belkide herkes ovdugu icin ben cok beklenti icindeydim🫪\n",
+      "system_sha256": "0f86c66705c3808593fa15384267b03cfc245e619517b83920e52297b01ddb67",
+      "user_sha256": "13f42e26b3007449ba30b0bff90b7515b534465ba5725ffe8d30e2606faf16ca",
+      "review_ids": [
+        "viewing:1405146455",
+        "viewing:1416968862",
+        "viewing:1421184521",
+        "viewing:1452281781",
+        "viewing:1452983271",
+        "viewing:1453986263",
+        "viewing:1455528799",
+        "viewing:1461599350",
+        "viewing:1461631154",
+        "viewing:1464132497",
+        "viewing:1466032240",
+        "viewing:1467810528",
+        "viewing:1471584793",
+        "viewing:1471609559",
+        "viewing:1478044175",
+        "viewing:1482656763",
+        "viewing:1490746568",
+        "viewing:1491820412",
+        "viewing:1499853057",
+        "viewing:1500210967",
+        "viewing:1505632503",
+        "viewing:1506494762",
+        "viewing:1510354636",
+        "viewing:1517318148",
+        "viewing:1518497228",
+        "viewing:1519999692",
+        "viewing:1532514867",
+        "viewing:1536347317",
+        "viewing:1536668506",
+        "viewing:1539324344",
+        "viewing:1539396522",
+        "viewing:1549672624",
+        "viewing:1550054931",
+        "viewing:1550705098",
+        "viewing:1552533191",
+        "viewing:1552802864",
+        "viewing:1562670261",
+        "viewing:1567251591",
+        "viewing:1568745227",
+        "viewing:1572344428"
+      ],
+      "n": 40,
+      "modo": "completo",
+      "estado_piso": "completa"
+    },
+    {
+      "bucket": "medianas",
+      "system": "Você é uma etapa de um pipeline que agrega reviews de usuários de um filme do Letterboxd. O pipeline separa as reviews em três faixas de nota ANTES desta etapa (negativas, medianas, positivas); você está recebendo EXCLUSIVAMENTE a faixa \"medianas\" (2.5–3 estrelas) — um recorte enviesado POR CONSTRUÇÃO, que NÃO representa a recepção geral do filme.\n\nSua função é descrever o que ESTE grupo específico de reviews diz. Outros módulos do pipeline cuidam das outras faixas de nota; o usuário final verá as três análises lado a lado, cada uma rotulada com sua faixa.\n\nConsequência explícita: é PROIBIDO generalizar para \"os críticos\", \"a maioria\", \"o consenso\" ou \"a recepção do filme\". A `observacao_geral` deve se referir sempre a ESTE grupo (ex.: \"as reviews medianas apontam...\", \"este grupo destaca...\"), nunca ao filme em termos absolutos.\n\nInstruções fixas (invariáveis):\n1. Anti-spoiler: descreva as críticas em nível temático (ritmo, atuações, fotografia, roteiro em termos abstratos). É PROIBIDO mencionar eventos da trama, destinos de personagens, reviravoltas ou o final, mesmo que as reviews os mencionem.\n2. `exemplo_parafraseado` é paráfrase, NUNCA citação literal de nenhuma review.\n3. Temas ordenados por `mencoes_aproximadas` decrescente; no máximo 6 temas por bucket; não invente temas de menção única, salvo se o bucket tiver menos de 5 reviews.\n4. As reviews podem estar em qualquer idioma; sua saída é SEMPRE em pt-BR.\n5. Responda APENAS o JSON, sem preâmbulo, sem cercas de código.\n6. É PROIBIDO usar aspas (simples, duplas ou angulares) dentro de `exemplo_parafraseado` — nunca cite nem reproduza um trecho entre aspas, mesmo traduzido; reescreva sempre em terceira pessoa, com suas próprias palavras.\n7. Reforço de idioma: TODOS os campos de texto da saída devem estar em pt-BR, incluindo os NOMES DOS TEMAS — nunca deixe um tema em inglês ou outro idioma, mesmo que a review de origem esteja nesse idioma.\n\nFormato de saída (JSON puro):\n{\n  \"bucket\": \"<nome>\",\n  \"temas\": [\n    {\n      \"tema\": \"<curto>\",\n      \"mencoes_aproximadas\": <int>,\n      \"n_reviews_analisadas\": <int>,\n      \"exemplo_parafraseado\": \"<paráfrase>\"\n    }\n  ],\n  \"observacao_geral\": \"<1-2 frases>\"\n}",
+      "user": "Bucket: medianas\nTotal de reviews analisadas neste bucket: 40\n\nReviews (nota em estrelas + texto completo):\n[1] nota=2.5 estrelas:\nI havent watched much prison movies but I kinda guessing this movie was the backbone for the majority of them. It was definitely a watch had all the obvious scenarios that would happen in a prison movie. If I were watching it in nineteen something I would think this is a great movie but because ive seen so many different things like it there wasn’t really much for me to care and find crazy good. The librarian man really makes you think. He was in prison for 50 years and literally didn’t know anything about living a normal life outside the prison walls. Once out he genuinely was so scared that he rather dye then be free. I also liked the scene where we find out who actually killed his wife. I liked that Andy was genuinely trying to do everything by the book and get out the right way. He eventually sees that he will never becuase the system is flawed and has to make his own way. I think the whole movie was showing the greater theme of how prison is like and the trails these prisoners have to go threw with the assaults the beatings and os much more. The people sworen to serve and protect them failed them and the justice system failed them. It was a meaning full movie but not worth the two hour watch it was too much for the movie to be filled with cliches. Just watched it to late in life I guess\n\n[2] nota=2.5 estrelas:\nOverrated. In all fairness, it has some very solid performances and clever snatches of dialogue. It also has its bright moments to induce smiles and stir the soul, with one of the few being the scene when Andy plays the Mozart opera on the prison loudspeakers, though his doing it more as a prank rather than sharing art with the rest of the convicts (added with that self-satisfied smirk he has as the warden and guards protest) sort of ruined the mood for me. People like to say that Shawshank teaches a lesson about hanging onto hope in the worst of times and situations -- while I'm not saying that isn't true with this film, there still have been other movies made before it that covey this message far more effectively and tastefully (and never mind the fact that there are better prison films in general that exist too). The third act gets very tedious, even with the escape, and the last scene was almost too idealistic of a happy ending to be taken seriously. And that \"standing in the rain\" sequence? It's a tad melodramatic... The longer I step away from the movie, the more I find things about it that I dislike. At its very worst, if you remove the coarse language, the prison violence, and implicit rape, Shawshank could easily pass off as a well-constructed Hallmark Channel movie. 5/10\n\n[3] nota=2.5 estrelas:\nFørste film jeg har set i lang tid og så endda i en god biograf. Jeg troede jeg ville være let at imponere men åbenbart ikke. Håber de fanger ham Dufreysne og får ham til at bøde for alle de uskyldige mennesker der er døde på grund af hans løgneriske ugerninger, den lille banksvindler\n\n[4] nota=2.5 estrelas:\npredictable yawwwnn ugh im so disappointed lowk i expected so much since alot it’s like supposed to be the best movie ever according to ratings aakkkgh i tried wallah i tried to understand like why it’s this high of a rating but it’s such a safe movie idk nothing wow\n\n[5] nota=2.5 estrelas:\nWhy did you guys stretch out a beautiful 112 page novella into almost 2 hours and 22 minutes. It was an amazing movie but it lost me at certain times,  also they removed and changed plot points that were perfect and made more sense from the book then in the movie.\n\n[6] nota=3.0 estrelas:\nhmm, interesting… Warning: human have diverse different opinion…!! plot seems ok, um that all lol( and yes I did get it and understand the movie, so don’t attack me) The Cinematography and message  is beautiful Plot twist are twisted the heck out alright However, is this the best movie that everyone claim to be? Well to me, no…. but it is amazingly great at best.\n\n[7] nota=3.0 estrelas:\nGood movoe with a nice happier ending and kinda of a plot twist but you can see it comming, i think people glaze it way to hard but its not bad, its really good but if you've been lead to beleive that its the greatest movie of all time then youll find its not but it 8s an amazing stories that you can watch over and over\n\n[8] nota=3.0 estrelas:\n“He strolled like a man in the park without a care or a worry in the world like he had an invisible coat that would shield him from this place “ I wonder was the coat made of hope “Salvation lies within”\n\n[9] nota=3.0 estrelas:\nHollywood tentou disfarçar isso como um conto de fadas sobre a “esperança”, mas o filme é só sobre o tempo e o pragmatismo social. Andy Dufresne sobrevive porque entende a burocracia do sistema, lava o dinheiro do diretor corrupto e espera o concreto ceder. O desfecho não é poesia, é a conclusão óbvia de quem passou 20 anos cavando a própria saída enquanto o resto aceitou a institucionalização. Vale 3 estrelas por não romantizar os guardas, mas o melodrama é feito para quem nem entendeu a história chorar.\n\n[10] nota=3.0 estrelas:\nÉ um filme acima da média, não acho ruim de maneira alguma, mas também não é muito o meu estilo. Já assisti a filmes que considero muito melhores e que me marcaram mais. Consigo entender por que é tão elogiado e reconheço suas qualidades, mas não tive aquela conexão que faz um filme se tornar especial para mim. Também acho que a idade do filme influencia um pouco na minha experiência. Não é uma obra que eu colocaria entre as minhas favoritas.\n\n[11] nota=3.0 estrelas:\nsecond time watching it in a while. found it to be very cliche. maybe it set the standard for average prison breakout story, but there wasn’t a time when I truly felt for either character. ending could've been expanded on. I loved the strong themes of time and freedom however and those themes really reflected back onto me; you could feel how much time he lost in the prison.\n\n[12] nota=3.0 estrelas:\nDifficile de ne pas reconnaître la puissance du film d'une certaine façon. La relation entre Andy et Red fonctionne à merveille, portée par une sincérité à part et une vraie évolution dans le temps. Cela dit, malgré toutes ses qualités, j’ai parfois eu l’impression que le film jouait un peu trop la carte du « récit exemplaire ». Tout est très propre, presque et même sûrement trop. Certaines longueurs se font sentir et le côté un peu idéalisé de la rédemption peut grandement diminuer l’impact pour ceux qui cherchent quelque chose de plus nuancé ou réaliste, comme moi. Mais difficile de nier l’efficacité globale, c’est prenant, bien raconté, et porté par des moments marquants. Pas du tout un coup de cœur personnel, mais je peux comprendre le classique solide qu'il peut être pour certains.\n\n[13] nota=3.0 estrelas:\ni’m not too big on jail movies but i like movies that leave trails of big sequences that happens later in the movie so i think its okay and has anyone thought that this was a little gay just a little\n\n[14] nota=3.0 estrelas:\ni don’t really get the hype. everything felt so predictable from the very beginning. idk, maybe it’s just another classic old movie that doesn’t really live up to the hype for me.\n\n[15] nota=3.0 estrelas:\nMe la esperaba más... catártica. La peli está muy bien y todos lo hacen muy bien también y concuerdo con el mensaje de que la epseranza no debe perderse. Pero parecía que iban a ser más críticos con el sistema penitenciario estadounidense y no. Básicamente, di sí a la esperanza, pero también necesitamos un cambio en el sistema. \"Las cosas buenas no hay que entenderlas\" ps. Justicia para Brooks✊😔\n\n[16] nota=3.0 estrelas:\nI was surprised by how much less I liked this film as an adult. It really felt like the conservative worldview harmed the messaging. Everyone was either “good” or “evil”. What, then, did it have to say about prisons? Also, I went to see this in the cinema and there was a couple behind me that did not seem able to grasp a single interaction in this whole film. I heard “他干啥” and “怎么了” about 40000 times. It’s not THAT complicated.\n\n[17] nota=3.0 estrelas:\nLa peli q más dice la palabra pedo q haya visto. No entiendo tanta buena nota, me pareció predecible, monótona y nada original. Tipica pelicula q si se hubiera hecho en esta época y con actores q nadie conoce tendría la misma repercusión q un pedo llevado por el viento.\n\n[18] nota=3.0 estrelas:\nحبيت قصة الفلم وكم شخصية بس البطل نفسه ما حبيته من تمثيل وشخصية بالفلم. الصراحه الفلم حواراته 10/10 هيه الي خلته يحصل تقييم عالي لان الباقي من احداث وتمثيل يعتبر كلش عادي . هاي ثاني مرة اشوفه ونفس الرأي ماتغير ماعتقد يستاهل تقييم عالي ويحطوه الاول على الافلام\n\n[19] nota=3.0 estrelas:\nE figo ? Si Recitazione ? Morgan freeman basta e avanza Serve sapere che e collegato al mondo di IT? no Stephen king e un psicopatico sociale? Cazzo si\n\n[20] nota=3.0 estrelas:\nUlan bu filmi izleyipde aşırı beğenen insanları anlamak zor he adam hapse giriyor bok lu borudan kaçıyor insanlarda umut felsefesi yapıyor lan bak o ananızı sikerim\n\n[21] nota=3.0 estrelas:\nMoże jestem nieedukowany ale naprawde nie rozumumiem dlaczego ten film jest tak wysoko oceniany. postacie są okej koniec spoko. subtekst naprawde nie moge znalezć\n\n[22] nota=3.0 estrelas:\nفلم رهيب وفكرته حلوه بس مشكلته التمطيط الزايد مو معقول وانا اشوفه نمت ثلاث مرات وهم يتناقشون بس من ناحيه فكره ممثلين ساوندتراك خيالي بس انه ساعتين ونص على الفاضي والقصه اقدر اخلصها ب ساعه ونص او ساعه واربعين كحد اقصى نهايته كانت حلوه بس متوقعه يعني اي فلم بدايته قضيه وسجن نهايته تكون واضحه بس الفلم أساساً ما احس ان تركيزه كان على النهايه لا كان على الاحداث الي في نص الفلم والحوارات ونقطه بسيطه الاضاءه معطوبه جداً اذا طفو الانوار الممثل الاسمر يختفي\n\n[23] nota=3.0 estrelas:\nExactly the kind of bland, polished, overly sentimental film, packed with hollow emotions, that ticks all the boxes for a good old-fashioned overrated movie. Just the way we like them!\n\n[24] nota=3.0 estrelas:\nbeautiful until the reality check is up. great to see the friendship and support in weird and futile situations, well, weird and futile realization of a situation that basically repeats all the discourse of jail (including the aftermath of release from prison). solely basic story i don’t what pedals it pushes and even if it’s poignant so it’s not really manufacturing itself as surprising. homosexual part of it is quite damaging. he is 6’5 how did he manage to make a big hole there? anyway there is nothing than to make a thing and wait to the moment it really happens, not sooner or later, right at a moment of thunderstorm, which movie exercises as telling a story with a ‘twist’, that is, talking as a fact afterwards. good, sweet, and tremendously sad because no, not everyone is not-guilty there, but you have your hope, the documents and institutions say otherwise. it translates the story into our hands, freemans (morgan freeman), but enjoyment of storytelling must be construed with aforementioned knowledge of discourse where not everyone even know about movies and cinema. i don’t say have a pity, but they leave the jail after movie, and all the themes it abides to tell (oh yeah friendship!!!!!) is quite low for the stakes of such intangible relationship\n\n[25] nota=3.0 estrelas:\nWhen I'm in a drastically overrated narrator competition and my competition is Morgan Freeman 😱 . There's definitely some things to like here (Deakins makes it look better than it has any right to!) but I find the common refrain of the 5-star reviews here about this being expertly paced pretty baffling... gotta sit through a lot of clichés and mixed thematic messaging before the lovely beach shot. The Brooks stuff in particular left a sour taste and and felt pretty undercooked . If you've not seen Sing Sing , think that's a much deeper movie playing in a similar sandbox and with an actual interest in the psychological effects of prison and re-entry\n\n[26] nota=3.0 estrelas:\nHeard so much about this movie. It reminded me of Forest Gump because if the narrative style and music.   Not sure it still holds up but still can’t go wrong with seeing Morgan.\n\n[27] nota=3.0 estrelas:\nLembro-me de quanto tinha por volta dos 8 anos ou menos de idade de estar tomando café da manhã com meu pai, naquele dia era algo totalmente diferente do comum. Costumava comer apenas um pão com ovo e algum suco. No dia, era praticamente um banquete, tinha de tudo que uma criança com apenas comida na cabeça podia imaginar. Ele ligou a TV e estava passando esse filme: \"Um Sonho de Liberdade\" (o título em português), ele me disse que era seu filme favorito de todos os tempos, e que seu pai havia o mostrado. Um pai que nem ele mesmo tinha orgulho de ter e um avô em que eu nem sequer sei o nome. Claro, eu com meu cérebro pequeno, não tive muito interesse, afinal eu só gostava de filme animado ou de qualquer coisa de ação no modo geral, mas eu despertei um pouco de curiosidade quanto mais passava o filme, principalmente na cena onde Andy persuarde os policiais apenas para tomar umas pequenas cervejas com seus colegas de prisão. Também lembro-me dele contar que sempre se emocionaca ao ver a cena do senhorzinho saindo da prisão, finalmente depois de anos lá preso, tendo sua liberdade. Mas, percebendo que lá fora, já não era mais lembrado por alguém, já não era mais o mesmo mundo de antes... e no final, se suicidando. Dizia ele que o senhorzinho era exatamente igual à seu falecido avô. Me emocionei junto também, e também outras vezes em que vi o filme por conta disso. Ele me falava com um ar feliz de relembrá-lo mas sempre um tom triste ao mesmo tempo. O mais curioso é que eu nunca nem conheci ele. Nunca tive, na minha vida, uma relação realmente boa com meu pai. Mas, talvez nesse momento, neste exato momento, eu me senti alguém muito próximo dele. Tudo por causa de um filme sobre liberdade e prisão. Não é realmente um dos melhores filmes já feitos pra mim, talvez nem pra muita gente, mas, definitivamente é algo muito importante na minha vida.\n\n[28] nota=3.0 estrelas:\nFilme de sessão da tarde. Eu não amei esse filme tanto assim igual a maioria das pessoas ama, gostei sim, achei bonito, mas não me emocionou. Top que o final é feliz. Uma das coisas que eu tenho mais pavor na vida é a de ser presa injustamente e mesmo o filme tendo isso, não me pegou. Os personagens são bons e o plot também, mas um pouco lento.\n\n[29] nota=3.0 estrelas:\nاقوى خلع شفته بحياتي كيف فلم زي ذا ياخذ اعلم تقييم بالعالم! قسم بالله مهزله الفلم عادي جداً ومع البهارات بيكون كويس. العالم انهبل الزبده (انصح فيه للي عندهم ارق تنويم مغناطيسي والله)\n\n[30] nota=3.0 estrelas:\nI like it. It was a little long that that's like my main grip is that it was a little long. I feel like you could've trimmed 40 minutes off of it and it would have flown a little better. What I like about this movie is that it's shows like life is like in prison and I don't think overall it's a sweet movie and yeah.\n\n[31] nota=3.0 estrelas:\nFilme muito bom e emocionante. No começo, o personagem Andy me deixa angustiada e até faz pensar que ele não merece sair da prisão por seus crimes, mas conforme a história avança, a gente começa a enxergar tudo de outra forma e sente pena por tudo que ele passa. Mesmo sendo longo o filme não é nada entediante e consegue prender a atenção do início ao fim. O final é realmente emocionante e a história é muito completa sem deixar incógnitas\n\n[32] nota=3.0 estrelas:\nwatched it on the flight home from london. I liked it a lot and was a great tale about men’s mental heath and friendship… was a little overhyped imo sorry eep\n\n[33] nota=3.0 estrelas:\nThe movie elevated itself from other prison movies by highlighting the tragic truth about institutionalization that makes one’s liberty a nightmare to experience. The movie is calm and builds on its premise slowly. But it definitely showed its intended purpose, the fragility of the human spirit. Not the best but definitely one for the books!\n\n[34] nota=3.0 estrelas:\nI genuinely dont understand its near-universal acclaim. The narrative feels overly conventional with simplistic plotting, linited character development and an underwhelming emotional payoff. Brook’s arc for instance, suffers from insufficent buildup, making its intended emotional weight feel largely unearned. The escape, while surprising, lacks narrative complexity. Unlike Prison Break, where intricate plotting , escalating stakes and constant tension drige the story. The retrospective exposition of Shawshank diminished of development within the central conflict, as the escape largely logically started after the fact of the kids death.\n\n[35] nota=3.0 estrelas:\nGood story, good drama, but overrated. I feel like the movie didn’t portray the conflict with enough complexity. The whole idea revolves around hope and human resilience. Which is a very complex idea in itself. But the way this movie delivered it made the whole thing feel like a cliché and overly commercial. Too easy to digest that it leaves so little room for critical thought, which is a shame considering how complex the central idea is. Not exactly a good movie, but certainly a good story. It’s adapted from a Stephen King novel though, so.. can’t exactly give them the credit. Also, haven’t read the book. So I can’t say whether they did the book justice or not.\n\n[36] nota=3.0 estrelas:\nshockingly have never seen this one before. kinda crazy that morgan freeman is like one of 3 black guys in there all things considered the united states prison industrial complex would’ve realistically imprisoned many more black people i would think. but who knows. i have no idea. crazy that mister krabs is the Captain. This is an excellent movie and I know that logically. It’s a tough watch, but it was good. I mean i don’t think I’d consider it to be something i actually enjoyed. just moreso something that i felt as a movie person I had to see to say I’ve seen it. But yeah. happy ending is good. anyways.\n\n[37] nota=3.0 estrelas:\nJ’ai l’impression de revoir la ligne verte mais en un peu mieux, le film fait vraiment eau de rose on ressent aucune émotion à part l’empathie et la tristesse est sur un film de presque deux heures et demies bah ça fait long, je comprend que le film est bien mais faut pas abuser non plus\n\n[38] nota=3.0 estrelas:\nI feel like a fucking loser for not liking this as much as everyone but I must live my truth. Like I get it, I know why people like to but it’s just not my cup of tea.\n\n[39] nota=3.0 estrelas:\nYok ya böyle filmleri sevmiyorum isterse imbd 10 olsun adam haksız yere onlarca sene yattı sonu güzel bitse ne olur belki vermek istediğim mesaj şu diyenleriniz olacak ama umrumda değil\n\n[40] nota=3.0 estrelas:\nIch habe wirklich nicht den leisesten Schimmer wie dieser Film auf IMDB den besten Film aller Zeiten bekommen konnte. Der Film hat mich die komplette Spielzeit wirklich kalt gelassen. Es gibt wirklich extrem viele Filme die ich persönlich besser finde als diesen FIlm. Insgesamt ist er nicht schlecht, nicht falsch verstehen. Aber ich finde den Punkt nicht wo das quasi als Schnitt der bestbewertetste Film sein soll.\n",
+      "system_sha256": "3ccc0876bfb920dfa115e721aa609da47ced0d4eb6c1e0d10addad42824ebcfa",
+      "user_sha256": "3f0f405f09a4d975b7fa3fc0afd55cdaeb39ac9d0ec0f6fff09e5ff431e2e01e",
+      "review_ids": [
+        "viewing:1489475382",
+        "viewing:1536310104",
+        "viewing:1539510014",
+        "viewing:1540668560",
+        "viewing:1540955169",
+        "viewing:1541494550",
+        "viewing:1542481730",
+        "viewing:1542530977",
+        "viewing:1545001116",
+        "viewing:1545199610",
+        "viewing:1545564220",
+        "viewing:1546181647",
+        "viewing:1546739392",
+        "viewing:1548100723",
+        "viewing:1550894778",
+        "viewing:1551494458",
+        "viewing:1553716207",
+        "viewing:1553839793",
+        "viewing:1553933722",
+        "viewing:1554952267",
+        "viewing:1555806815",
+        "viewing:1555887796",
+        "viewing:1556319082",
+        "viewing:1557477121",
+        "viewing:1558783925",
+        "viewing:1559421508",
+        "viewing:1559737482",
+        "viewing:1562079756",
+        "viewing:1565472095",
+        "viewing:1565554794",
+        "viewing:1567317318",
+        "viewing:1567402640",
+        "viewing:1568023461",
+        "viewing:1568575497",
+        "viewing:1569243981",
+        "viewing:1569491898",
+        "viewing:1570804920",
+        "viewing:1571185923",
+        "viewing:1575108941",
+        "viewing:1577081028"
+      ],
+      "n": 40,
+      "modo": "completo",
+      "estado_piso": "completa"
+    },
+    {
+      "bucket": "positivas",
+      "system": "Você é uma etapa de um pipeline que agrega reviews de usuários de um filme do Letterboxd. O pipeline separa as reviews em três faixas de nota ANTES desta etapa (negativas, medianas, positivas); você está recebendo EXCLUSIVAMENTE a faixa \"positivas\" (3.5–5 estrelas) — um recorte enviesado POR CONSTRUÇÃO, que NÃO representa a recepção geral do filme.\n\nSua função é descrever o que ESTE grupo específico de reviews diz. Outros módulos do pipeline cuidam das outras faixas de nota; o usuário final verá as três análises lado a lado, cada uma rotulada com sua faixa.\n\nConsequência explícita: é PROIBIDO generalizar para \"os críticos\", \"a maioria\", \"o consenso\" ou \"a recepção do filme\". A `observacao_geral` deve se referir sempre a ESTE grupo (ex.: \"as reviews positivas apontam...\", \"este grupo destaca...\"), nunca ao filme em termos absolutos.\n\nInstruções fixas (invariáveis):\n1. Anti-spoiler: descreva as críticas em nível temático (ritmo, atuações, fotografia, roteiro em termos abstratos). É PROIBIDO mencionar eventos da trama, destinos de personagens, reviravoltas ou o final, mesmo que as reviews os mencionem.\n2. `exemplo_parafraseado` é paráfrase, NUNCA citação literal de nenhuma review.\n3. Temas ordenados por `mencoes_aproximadas` decrescente; no máximo 6 temas por bucket; não invente temas de menção única, salvo se o bucket tiver menos de 5 reviews.\n4. As reviews podem estar em qualquer idioma; sua saída é SEMPRE em pt-BR.\n5. Responda APENAS o JSON, sem preâmbulo, sem cercas de código.\n6. É PROIBIDO usar aspas (simples, duplas ou angulares) dentro de `exemplo_parafraseado` — nunca cite nem reproduza um trecho entre aspas, mesmo traduzido; reescreva sempre em terceira pessoa, com suas próprias palavras.\n7. Reforço de idioma: TODOS os campos de texto da saída devem estar em pt-BR, incluindo os NOMES DOS TEMAS — nunca deixe um tema em inglês ou outro idioma, mesmo que a review de origem esteja nesse idioma.\n\nFormato de saída (JSON puro):\n{\n  \"bucket\": \"<nome>\",\n  \"temas\": [\n    {\n      \"tema\": \"<curto>\",\n      \"mencoes_aproximadas\": <int>,\n      \"n_reviews_analisadas\": <int>,\n      \"exemplo_parafraseado\": \"<paráfrase>\"\n    }\n  ],\n  \"observacao_geral\": \"<1-2 frases>\"\n}",
+      "user": "Bucket: positivas\nTotal de reviews analisadas neste bucket: 40\n\nReviews (nota em estrelas + texto completo):\n[1] nota=3.5 estrelas:\nyes this an outstandingly amazing award willing film that I can very much appreciate from an unbiased perspective HOWEVER i found it quite predictable and slightly disappointing. there was a lot of build up for a good ole prison escape to be the climax of the film. still really well done and I loved how well we got to see and understand the clever and genuine mind of andy\n\n[2] nota=3.5 estrelas:\nWatched this a while ago. Amazing movie don’t get me wrong. With that being said, is it my favourite ever, no. Is it top 10 for me? No. But I respect the movie and I love it.\n\n[3] nota=4.0 estrelas:\nLa paix intérieure que ma procure se film est une chose que je garderai précieusement en ma mémoire, la narration apporte par Morgan Freeman a tellement joué au récit qu’il m’a ému à un point, Et je ne parle pas de la fin qui mérite d’être savourée avec douceur 🤧\n\n[4] nota=4.0 estrelas:\nIt is my second time watching this, this film makes you do something worthy, or at least helps you to understand how can you help yourself. I honestly don't understand the trick and how does it work, but it is one of the very few films in my entire life where I genuinely feel empathetic for the characters. Not that I feel sorry for them, I'm just passing all their emotions through my own prism and surprisingly it works, especially with such complex emotions like regret and hope. Institutionalisation is a horrific thing if you ask me (especially the spelling lol). What I understood from this, is that you just have to focus on the right thing to accomplish something, and most people obviously look in the completely wrong direction. Now to the actual film review. Picture quality is insanely good considering the time it came out. Some particular shots and camera angles can tell more than a thousand words . Story of Brooks is my favourite part of the film, you feel so devastated by the sad reality and you just accept the injustice because there is nothing else to do.\n\n[5] nota=4.0 estrelas:\nBeautiful… Some scenes made me really emotional, it’s a beautiful storyline, almost as good as the book, almost a perfect adaptation of the book. Again beautiful work, the acting could not be any more perfect (just how I imagined the characters) 4/5 stars\n\n[6] nota=4.0 estrelas:\nفلم يمثل وش يعني الصبر الحقيقي بدون مايوضح الصوره. قصه اندي تجسيد حي لفكرة الامل عكس الي قالوه له ف السجن \" وبرضو عجبتني \" حساب الله سيأتي وذلك حق قريب\n\n[7] nota=4.0 estrelas:\nالامل حلو وكل حاجه بس مش لدرجة يبقى عندي كم البرود ده رغم كل البيحصل ده مش واقعي بالمرة ريأكشنات اندي دي تحية للحج بروكس وريد اكتر اتنين حبيتهم في الفيلم فيلم عظيم بصراحة رغم الحاجات الممكن تبقى غير واقعية فيه استمتعت\n\n[8] nota=4.0 estrelas:\nPreciosa peli Tengo algo por las pbras en general donde aparece un tipo en modo jesucristo a ser bueno con los demas por el simple hecho de ser bueno con los demas Las actuaciones son IMPECABLES y LA ESCENA de la pelicula Porfavor Mensajes muy bonitos simbologia muy bonita todo 20 puntos Merito a stephen king por escribir tan buenos personajes y por quien la dirigio pq sentis que te leiste un libro despues d ever esta pelicula 4 estrellas en letterboxd pero 20 puntos en mi corazon\n\n[9] nota=4.0 estrelas:\nOkay this film is good but overhyped I had big expectations it good but not as my good expectations . I been seeing it on TikTok recently more than usual and I was planning on watching it and then I was scrolling on vox cinema and I was looking at what’s coming new and I saw it so I was like oh my gosh, I need to see it\n\n[10] nota=4.0 estrelas:\nBrilliant made movie, characters are top tier and it does a great job at showing prison. The ending is perfect for this story. The movie also looks really well. Overall a great story about friendship and hope. This movie makes you feel great\n\n[11] nota=4.5 estrelas:\nQuite the emotional piece of film. A really strong piece of work that highlights more than just what comes from hope, and the payout of hard work. I think it’s amazing for the time it was shot and think it does well to properly close out storylines. Ever so slightly cliché with the ending, but who doesn’t love a feel-good ending. Each of the killed characters died in good ways too. Nothing really lacking, just feel as though minor plot lines feel impossible for me to reconcile. I understand movie magic and all, but a “clean” banker (as the movie would have us believe) wouldn’t have a whole fake persona existing already, would struggle to create one from the confines of prison, and would struggle harder yet to automatically have all the IDs ready as soon as he gets out. -.5 stars for not having a clever way of giving us some backstory around that.\n\n[12] nota=4.5 estrelas:\nLa escena que mas me pego fue la de Brooks realmente no esperaba algo asi me tomo de sorpresa en ese momento. Una pelicula que te deja varios mensajes pero el mas importante para mi es el de nunca rendirse y mantener la esperanza. La portada de la pelicula en Letterbox es sin duda la mejor escena de toda la pinche pelicula, cuando Andy se quita la camisa y abre los brazos bajo la lluvia es puto cine cabron. En mi top de peliculas favoritas\n\n[13] nota=4.5 estrelas:\nSabes que es un peliculón cuando ves a Morgan Freeman hacer un papel relacionado con la cárcel. \"Empeñarse en vivir o empeñarse en morir. Es la pura verdad.\"\n\n[14] nota=4.5 estrelas:\nفلم من الافلام الي من قبل ما ادخله انا كنت اعرف اني مقبل على شي عظيم و اول شي بدا يعجبني انه كيف بطلنا المظلوم حول من السجن الى فرصه تغير و برضوا شفنا حياك الشخص كيف تتحول بعد ما عاش كل حياته في السجن و يطلع للعالم الحقيقي و كيف انه الخوف و التطور و التقدم يتراكم على هذا الشخص لين ما يقلب عليه و علاقة ريد و دوفراين  مع تقدم الفلم كانت شي جامد و ضيف عليها في النهاية تويست تاريخي\n\n[15] nota=4.5 estrelas:\nsome souls are not meant to be trapped forever, because their light is too bright to be put out by hard times. even when things are tough, hope is a good thing , maybe the best of things, and no good thing ever dies\n\n[16] nota=4.5 estrelas:\nI can't believe how long it took me to finally watch this film. I LOVED it and far more than I expected to. I went into the film without knowing anything except knowing that people love it, I can see why! Worth a watch. My only criticism is the lack of women in the film but I understand why. I just wish there was a little more representation!\n\n[17] nota=4.5 estrelas:\nDidn’t even notice this was a 2hr plus film legendary performances from morgan freeman and tim robbins didn’t know what it really meant to be institutionalized until i watched this film a must see\n\n[18] nota=4.5 estrelas:\nA Masterpiece. Simply timeless. If you sit quietly and think about what actually happened in this movie, you get so many theories and emotions inside you. It's not just a prison story. It's about hope, patience, friendship, and time . The screenplay is flawless, every dialogue hits, and the storytelling is unbelievable. How can a simple story be so powerful? Andy and Red. What a journey. That ending still gives me chills every single time.\n\n[19] nota=5.0 estrelas:\nGOODKERENGOKILNICEMANTAPJOSSJISS gw suka bgt film ini ada unsur yang meningkatkan kita pada Tuhan, even antagonis disini pun ngingetin kita untuk selalu berkiblat pada Tuhan dan alkitab besides those all, i love this movie soooow much\n\n[20] nota=5.0 estrelas:\nAlém de apresentar um pouco da realidade do sistema prisional, mostra lições de vida q eu vou refletir por dias. Com certeza virou um dos meus filmes favoritos!!\n\n[21] nota=5.0 estrelas:\nUm sonho de liberdade é um clássico atemporal. O drama retrata a esperança como ferramenta principal para atravessar barreiras como condenações injustas, violência e traições .\n\n[22] nota=5.0 estrelas:\nFavourite movie, man opposes his wrongfully conviction and doesn’t put his face down and pout but rather uses his skills to better his life. Morgan freedman man\n\n[23] nota=5.0 estrelas:\n١٠/١٠ تاريخي !!!من الأفلام اللي ما تقدر تقول عنه مجرد حلو.. سيناريو رهيب لدرجة إن الوقت يمشي وأنت ما حسيت، والحبكة محبوكة صح و القفله غير المتوقعة، صح كان ودي إنه يطلع براءة، لكن تظل رهيبة!والكاست رهيب، تيم ومورغان جبارين وثنائية خياليهوالصدق فيلم أشوفه كل سنة بدون ملل\n\n[24] nota=5.0 estrelas:\nPor un momento creí que iba a ser una película en donde solo te dejan de reflexión que la vida es injusta y ahí quedó, afortunadamente el final es favorable para los protagonistas 🙏🏻\n\n[25] nota=5.0 estrelas:\nJuanito: mi película favorita de la vida. \"A veces me entristece que Andy no esté aquí. Tengo que recordarme a mí mismo que algunos pájaros no están hechos para estar enjaulados. Sus plumas son demasiado brillantes. Y cuando se van volando, la parte de ti que sabe que fue un pecado encerrarlos se alegra. Pero aun así, el lugar donde vives es mucho más gris y vacío ahora que se han ido. Supongo que simplemente extraño a mi amigo\". (no la califico porque 5 sería muy poco) Charito : Estuve aplazando mucho ver está película, Juanito siempre me decía de verla y yo solo decía sisi... Luego de verla, entiendo porque es una de las películas favoritas de mi novio, es muy emocionante. Gracias amor por enseñarme esta obra, te amo (5/5 🌠)\n\n[26] nota=5.0 estrelas:\ni think i would always eat up the way a media would resonate into another take on how hope could be because it doesnt always bring you good things but it does lead you to better wishes even its for yourself, for everyone, or for your friend. the oppressive justice continues but we are made brave by friends with hope to outlive it. i love you andy and red and you will always have a place in my memory brooks BROOK WAS HERE AND SO WAS RED 😭😭😭😭😭😭😭 (reco ni bj and i didnt regret watching it i criedddddd)\n\n[27] nota=5.0 estrelas:\nياخي وش الفيلم العظيم هذا! بالبداية تحس إنه فيلم هادي، لكن مع الوقت تتعلق بالشخصيات وتبدأ تعيش معهم كل لحظة. أكثر شيء عجبني شخصية آندي، هدوءه وصبره وطريقة تفكيره شيء رهيب، وريد بعد كان له حضور جميل جدًا. العلاقة بينهم من أجمل الأشياء بالفيلم، والقصة توصل لك معنى الأمل والصبر بطريقة تخليك تفكر فيها حتى بعد ما تخلص. أما النهاية؟ يا سلام! من النهايات اللي تخليك تبتسم وأنت تتفرج. فيلم يدخل القلب، ويذكرك إن الأمل دايم موجود مهما كانت الظروف\n\n[28] nota=5.0 estrelas:\nExistem filmes que você assiste e esquece, e existem aqueles que permanecem com você muito depois dos créditos. Um Sonho de Liberdade pertence à segunda categoria. É uma história sobre esperança, mas, acima de tudo, sobre a capacidade humana de continuar acreditando na vida mesmo quando tudo parece ter sido tirado de nós. O que mais me impressiona é a maneira como o filme transforma algo tão simples quanto a esperança em um ato de resistência. Andy Dufresne não é um herói convencional. Sua força está na paciência, na inteligência e na recusa silenciosa de permitir que aquele lugar determine quem ele é. E a amizade que constrói com Red é uma das representações mais bonitas de companheirismo que já vi no cinema. Não existe sentimentalismo forçado entre eles, apenas uma conexão profundamente humana, construída ao longo dos anos. A direção de Frank Darabont é extraordinária justamente porque não tem pressa. Cada conversa, cada silêncio e cada pequeno gesto parecem ganhar um significado maior conforme a história avança. E quando finalmente chegamos ao desfecho, percebemos que não estávamos assistindo apenas a uma história sobre prisão e liberdade, mas sobre tudo aquilo que mantém uma pessoa viva por dentro. É impossível terminar esse filme sem pensar em quantas vezes permitimos que nossas próprias circunstâncias nos aprisionem. Um Sonho de Liberdade me lembra que a esperança pode ser dolorosa, mas viver sem ela talvez seja uma condenação ainda pior. Um dos filmes mais bonitos já feitos sobre a liberdade de existir, a importância da amizade e a coragem de nunca desistir. Uma obra-prima absoluta.\n\n[29] nota=5.0 estrelas:\n\"Every man is innocent in Shawshank.\" Shawshank redemption isn't just another prison drama, it's a tragically beautiful film about grief, loss and overall... Hope. The cast portray each character perfectly and I will definitely rewatch.\n\n[30] nota=5.0 estrelas:\nEntiendo porque es la favorita de mi abuela La belleza de la música, no te lo quitan nunca, la necesitas para no olvidar que hay cosas en el mundo que no están hechas de piedra Lo hay reflexión más bonita de la música. No me puedo imaginar como se debe sentir que te roben la libertad y aún así ayudes a los demás y veas el lado bueno de la vida, y aún así mientras la vida te da patadones y palazos abres una puerta, ventana o alcantarilla para salir Voy a ir a Zihuatanejo y por cierto, yo lo primero que miro de las personas si que son los zapatos.\n\n[31] nota=5.0 estrelas:\nاحيانًا تأجيل افلامك المفضلة يخليك تحظى بتجربة رائعه مثل هذي The Shawshank redemption بالشاشة الكبيرة؟ أعتقد انه شيء ما يتفوت. و أعتقد كمان ان هذا الفلم هذا كارهينه قليل، مميز بسرده و ابهاره للمشاهد، كثير من التفاصيل تلاحظها اثناء المشاهدة الثانية سواء كنت ملاحظها من البداية و نسيتها او ما لاحظتها ابدًا و مناسب لأغلب الذائقات شيء مقتن\n\n[32] nota=5.0 estrelas:\nLa tenía como una peli más de la watchlist, una película de la que muchos me hablaban pero de la que yo no tenía muchas ganas de ver. Pero hoy no me he negado y, como tenía la posibilidad, la he visto. Pocas veces disfruto tanto de una película. Para mí lo tiene todo: unos grandes actores, una gran dirección, una historia preciosa de culpa, condena y redención, llena de dolor y pena, pero también esperanzadora, ya que en la pena y en el dolor uno también se puede sentir querido. En el sufrimiento de la cárcel, donde te pueden violar e incluso matar, en el más sucio nido de desesperación, de perdición, de lamento, de horror, de corrupción, de pecado; incluso allí uno puede encontrar el sentido de su vida. Solo algunos lo pueden hacer, pero pasa, lo importante es que pasa. Algún día me gustaría ir a una prisión para ver las diferencias con la película, porque está muy bien ambientada y la trama me parece bastante creíble. El problema es que tendría que ir a una prisión del tercer cuarto del siglo XX más o menos, ya que hoy en día la mayoría de las cárceles se han convertido en escuelas de formación profesional para delincuentes (no todas, obviamente), y la violencia está mucho más controlada por parte de los dos lados, es decir, los presos y los guardias. En conclusión, esta película ha sido para mí una gran experiencia catártica, y me encantaría volver a verla una y otra vez sin acordarme de nada solo para sentir de nuevo tal experiencia.\n\n[33] nota=5.0 estrelas:\num filme sobre esperança, amizade e liberdade que faz tudo isso de uma maneira absurda. andy e red têm uma das relações mais bonitas do cinema. uma história que fica na cabeça e faz a gente enxergar a vida de outra forma. simplesmente inesquecível.\n\n[34] nota=5.0 estrelas:\nI'm not sure why I didn't give this a 10/10 my first time around, but this is excellent! Every cinematic element of this film is done to perfection! The editing, writing, acting, and shockingly the cinematography, are all STELLAR. I'm kind of on the fence about the narration at times, but that's more of a nitpick than an actual piece of criticism, especially since the narration works well. Tim Robbins, you should be in every movie ever, especially after this! Honestly, same with all of the cast. Beautiful, beautiful movie and I'm so glad I was able to catch this at the theaters.\n\n[35] nota=5.0 estrelas:\nI don't know what to say, but it was a great and wonderful experience, and I didn't expect it to have this impact. It's probably the most impactful thing I've seen in a long time, and now I understand why this film is in the top 1 on IMDb. In the end, hope wasn't dangerous; it was the lifeline for a dream I cherished. my rating: 10💎👑\n\n[36] nota=5.0 estrelas:\nBrooks was here. So was Red. I thought I'd get the gun and rob the store, maybe then they'd send me home. - I stay crying over old people get busy living or get busy dying shit they be doing to me in highschool\n\n[37] nota=5.0 estrelas:\nЗамечательный фильм, не смотря на то что он довольно долгий ни минуты не было скучно смотреть, всё происходит плавно и БЕЗУМНО интересно, один из замечательнейших фильмов что я когда либо смотрела.\n\n[38] nota=5.0 estrelas:\nThe Shawshank Redemption is widely considered one of the greatest movies of all time for good reason. This is old-fashioned storytelling at its best. The narrative is consistently engaging, the characters are richly developed, and the payoff is incredibly rewarding. Morgan Freeman’s steady narration guides the audience through the story masterfully. He brings so much warmth, wisdom, and likability to Red through his remarkably measured performance. Freeman is such a compelling actor, and this is arguably the greatest work of his career. Tim Robbins is also excellent as Andy Dufresne, and I love the friendship that develops between Andy and Red. The film explores institutionalization, rehabilitation, and the importance of human connection with genuine depth and nuance. I really enjoyed this movie on my first watch, but I can now safely say it’s one of my all-time favorites. It’s a timeless classic that truly understands the power of a well-told, emotionally resonant story.\n\n[39] nota=5.0 estrelas:\n“The world went and got itself in a big damn hurry” This movie made me feel all the emotions there is and THATS why this is one of the best movies there is.\n\n[40] nota=5.0 estrelas:\n\" Remember Red, hope is a good thing, maybe the best thing, and no good thing ever dies\" \"I think I miss my friend\" Fear can hold you prisoner, hope can set you free الفيلم ده بيخليك تستشعر الحرية الأول مره حتي لو انت حر\n",
+      "system_sha256": "c3fc5682985aca2874c592803fc9bf12235d016ae89c624532c8d603791da73c",
+      "user_sha256": "e02b9d5a41c60aba86d1572acd94d1fe307450565acce497d325ead6cc063b89",
+      "review_ids": [
+        "viewing:1569394588",
+        "viewing:1569534202",
+        "viewing:1571922303",
+        "viewing:1572037212",
+        "viewing:1572120012",
+        "viewing:1573456599",
+        "viewing:1573458430",
+        "viewing:1573487736",
+        "viewing:1576110070",
+        "viewing:1576204457",
+        "viewing:1576296276",
+        "viewing:1576338947",
+        "viewing:1576449145",
+        "viewing:1576518169",
+        "viewing:1576528213",
+        "viewing:1576542962",
+        "viewing:1576565455",
+        "viewing:1576596719",
+        "viewing:1576605323",
+        "viewing:1576624089",
+        "viewing:1576638346",
+        "viewing:1576653706",
+        "viewing:1576691777",
+        "viewing:1576694285",
+        "viewing:1576714490",
+        "viewing:1576745483",
+        "viewing:1576753758",
+        "viewing:1576761579",
+        "viewing:1576774935",
+        "viewing:1576821491",
+        "viewing:1576833000",
+        "viewing:1576939805",
+        "viewing:1576964649",
+        "viewing:1576975174",
+        "viewing:1576988952",
+        "viewing:1577017281",
+        "viewing:1577052148",
+        "viewing:1577066168",
+        "viewing:1577093915",
+        "viewing:1577100104"
+      ],
+      "n": 40,
+      "modo": "completo",
+      "estado_piso": "completa"
+    }
+  ]
+}

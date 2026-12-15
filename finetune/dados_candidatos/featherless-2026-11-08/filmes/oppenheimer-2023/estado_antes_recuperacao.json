@@ -1,0 +1,8 @@
+{
+  "slug": "oppenheimer-2023",
+  "estado": "falha",
+  "completo": false,
+  "inicio_utc": "2026-11-09T02:28:51.533124+00:00",
+  "buckets": {},
+  "categoria": "TypeError"
+}

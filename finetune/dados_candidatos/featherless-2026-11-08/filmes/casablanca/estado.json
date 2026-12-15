@@ -1,0 +1,34 @@
+{
+  "slug": "casablanca",
+  "estado": "parcial_somente_cache",
+  "completo": false,
+  "inicio_utc": "2026-11-11T14:34:35.499234+00:00",
+  "buckets": {
+    "negativas": {
+      "publicado": {
+        "idioma_pt_br": true,
+        "escopo_sem_marcador": true,
+        "sem_aspas_no_publicado": true,
+        "mencoes_em_0_n": true,
+        "max_temas": true,
+        "ordem_decrescente": true,
+        "n_reviews_analisadas_igual_n": true,
+        "campos_nao_vazios": true,
+        "regra3_sem_mencao_unica": true,
+        "flags_publicadas_ok": true
+      },
+      "resposta_crua": {
+        "aspas_bruto": true,
+        "clamp_bruto": true
+      },
+      "passa_publicado": true,
+      "passa_crua_estimada": true
+    }
+  },
+  "buckets_pendentes": {
+    "medianas": "sem_resposta_no_cache",
+    "positivas": "sem_resposta_no_cache"
+  },
+  "somente_cache": true,
+  "fim_utc": "2026-11-11T14:34:35.508112+00:00"
+}

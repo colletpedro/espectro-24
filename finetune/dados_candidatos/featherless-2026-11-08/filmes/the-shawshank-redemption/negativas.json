@@ -1,0 +1,269 @@
+{
+  "slug": "the-shawshank-redemption",
+  "bucket": "negativas",
+  "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Você é uma etapa de um pipeline que agrega reviews de usuários de um filme do Letterboxd. O pipeline separa as reviews em três faixas de nota ANTES desta etapa (negativas, medianas, positivas); você está recebendo EXCLUSIVAMENTE a faixa \"negativas\" (0.5–2 estrelas) — um recorte enviesado POR CONSTRUÇÃO, que NÃO representa a recepção geral do filme.\n\nSua função é descrever o que ESTE grupo específico de reviews diz. Outros módulos do pipeline cuidam das outras faixas de nota; o usuário final verá as três análises lado a lado, cada uma rotulada com sua faixa.\n\nConsequência explícita: é PROIBIDO generalizar para \"os críticos\", \"a maioria\", \"o consenso\" ou \"a recepção do filme\". A `observacao_geral` deve se referir sempre a ESTE grupo (ex.: \"as reviews negativas apontam...\", \"este grupo destaca...\"), nunca ao filme em termos absolutos.\n\nInstruções fixas (invariáveis):\n1. Anti-spoiler: descreva as críticas em nível temático (ritmo, atuações, fotografia, roteiro em termos abstratos). É PROIBIDO mencionar eventos da trama, destinos de personagens, reviravoltas ou o final, mesmo que as reviews os mencionem.\n2. `exemplo_parafraseado` é paráfrase, NUNCA citação literal de nenhuma review.\n3. Temas ordenados por `mencoes_aproximadas` decrescente; no máximo 6 temas por bucket; não invente temas de menção única, salvo se o bucket tiver menos de 5 reviews.\n4. As reviews podem estar em qualquer idioma; sua saída é SEMPRE em pt-BR.\n5. Responda APENAS o JSON, sem preâmbulo, sem cercas de código.\n6. É PROIBIDO usar aspas (simples, duplas ou angulares) dentro de `exemplo_parafraseado` — nunca cite nem reproduza um trecho entre aspas, mesmo traduzido; reescreva sempre em terceira pessoa, com suas próprias palavras.\n7. Reforço de idioma: TODOS os campos de texto da saída devem estar em pt-BR, incluindo os NOMES DOS TEMAS — nunca deixe um tema em inglês ou outro idioma, mesmo que a review de origem esteja nesse idioma.\n\nFormato de saída (JSON puro):\n{\n  \"bucket\": \"<nome>\",\n  \"temas\": [\n    {\n      \"tema\": \"<curto>\",\n      \"mencoes_aproximadas\": <int>,\n      \"n_reviews_analisadas\": <int>,\n      \"exemplo_parafraseado\": \"<paráfrase>\"\n    }\n  ],\n  \"observacao_geral\": \"<1-2 frases>\"\n}"
+    },
+    {
+      "role": "user",
+      "content": "Bucket: negativas\nTotal de reviews analisadas neste bucket: 40\n\nReviews (nota em estrelas + texto completo):\n[1] nota=0.5 estrelas:\nrewatched a little over half of this i rewatch stuff i hate all the time, more so recently. occasionally I may come back liking it more but it's usually a negative adrenaline thing. i love thinking about and engaging with movies, especially good ones. but it's a bit easier to do with things i hate. i like acknowledging what does and doesn't work for me because then i always appreciate the 5 star films more. and it's totally acceptable to hate a film for that reason. i fucking hate the idea that it's not. putting a cap on negative emotions is so silly.\n\n[2] nota=1.0 estrelas:\nTwo and a half hours of beatings, corruption and misery, and it's labelled a \"feel-good classic\" about hope? I had hope the whole time. Hope it would end.\n\n[3] nota=1.0 estrelas:\nThe characters aren't authentic to the book (Morgan Freeman), the story itself is full and unsatisfying, slow with ultimately nothing partaking throughout the movie except off screen sexual abuse and mischievous antics from the main character.\n\n[4] nota=1.0 estrelas:\nNow I know this is the best rated movie in history, however I found that it lacked an interesting story, had various boring segments and had obvious plot twists and revelations. I’m not saying the acting was not up to par (it was brilliant actually) but I just wasn’t a big fan.\n\n[5] nota=1.0 estrelas:\nResmen hayal kirikligi yasadim,bu kadar overrated bir film gormedim ya Neredeyse herkes sevdigi icin guzeldir diye dusunup izledim ama NO. 1 puanda Morgan Freeman icin🫶🏻\n\n[6] nota=1.0 estrelas:\nاكبر كذبه في التاريخ انه دا احسن فيلم من حيث التقييم مفهوش حرفيا اي حاجه حتى البلوت معروفه من اول الفلم النجمه علشان طريقه مورجان فريمان في الروايه كويسه غير كدا زعلان عالنت الي راح في الفيلم المبعر دا\n\n[7] nota=1.0 estrelas:\nفلممممم منفوخخخخخخ شنو واحد يغتصبون بيه فوك 15سنه و يحفر بلمعلقه بكد خشمه وضام حفره ماجوج و جوج وره غلاف بنيه وتتتتتتتتتتتتتتتت و مجري شلون هوه افضل فلم اكثر من ناس\n\n[8] nota=1.0 estrelas:\nفلم عادي عادي عادي عادي عادي لابعد درجه كميه التطبيل بيه مو طبيعيه الف او مليون فلم احسن منه والمصيبه ماخذ الاول بتقيم IMBb على شنو ما تدري مجرد سجين يهرب من السجن وين الفكره القويه الي بيه\n\n[9] nota=1.5 estrelas:\nNo me gustó para nada. No me gustaron los personajes, no me gustaron sus diálogos con frases forzadas. Aunque tenga puntos interesantes para esperar el desenlace, esto solo te quiere hacer llorar\n\n[10] nota=1.5 estrelas:\nAls IMDb-begeistertes Kind hatte ich dieses Cover unzählige Male in allen möglichen Listen und Rankings gesehen und war davon überzeugt, dass es sich um den besten Film aller Zeiten handeln müsse, ohne ihn je gesehen zu haben. Und ich verstehe sofort, warum viele das denken. Ich glaube nicht, dass es viele andere Filme gibt, die mich über fast drei Stunden hinweg in einem hinsichtlich Setting und Handlung vergleichsweise langsamen Film so in den Bann ziehen können wie dieser. Narrativ wurde hier sehr vieles richtig gemacht. Die Behandlung von Themen wie Resozialisierung, „gerechter“ Strafe, Freundschaft, Humanismus und Sinn wird wirklich schön, wenn auch teilweise etwas zu direkt dargestellt. Allerdings macht es sich der Film gegen Ende zu leicht. Andy als jemand, der zu Unrecht jahrzehntelang eingesperrt wurde, untergräbt die gesamte Prämisse, die der Film in den ersten 90 Minuten aufgebaut hat. Wäre es nicht gerade die interessantere Frage, wie die Gesellschaft auf einen Schuldigen reagieren würde? Auf einen Hauptdarsteller, der nicht  hochintelligent, charismatisch und gut aussehend ist? Vielleicht sogar keinerlei Reue zeigt? Selbst die restlichen Charaktere werden als vollständig rehabillitierte Insassen gezeigt. EIn Bild das angesichts der Umstände in diesem Gefängnis (und in Gefängnissen allgemein) natürlich utopisch ist. Der Film stellt all diese Fragen jedoch gar nicht erst.  Noch deutlicher wird dies an der Ermordung Bogs durch die Guards. er, der einzige namentlich erwähnte Insasse der in sich \"Böse\" ist, wird nachdem er unseren \"Engel\" Andy verprügelt hat von den Guards zu Tode geschlagen.  Doch wie portraitiert der Film nun diese OFFENSICHTLICH schreckliche, dazu noch kollektive Tat? GAR NICHT. Der Tod Bogs wird nie weiter erwähnt, der Zuschauer kann sich endlich entspannt zurücklehnen, weil unserem Andy jetzt ja nichts mehr zustoßen kann. Auch die institutionelle Gewalt wird kaum berücksichtigt. Das Unrecht und die Gewalt des gesamten System wird auf einen einzigen Charakter projeziert: Byron Hadley. Er wird vor allem im letzten Akt zur Quelle allen Übels auserkoren, der Film mutiert fast schon zu einem heroischen Kampf Andy gegen Byron. Der Selbstmord Byron´s zum Ende ist ein erlösender Moment, doch es wird verdrängt, dass die Gewalt einfach weitergehen wird, sie ist nunmal systemisch.\n\n[11] nota=1.5 estrelas:\nShi overrated as fuckk Only thing good about it was the gay sex, I mean after watching those scenes I was planning a bank robbery js to get locked up ✌️🙏 fuck outta here Also the escape through that fuckahh wall was unrealistic asf\n\n[12] nota=1.5 estrelas:\nI only watched this because Tiktok said it would be the saddest film ever and I needed a good cry. But I'm kind of dissapointed that it did not fulfill my needs. The only thing I found worthy of crying was Brook's death. But I'm not saying that the other events were not sad, no, but simply I expected it to be sadder. To me, it was more sentimental. However, I can say that this movie gave a lot of lessons, which makes this movie really sentimental. Before anyone attacks me, I am still considered immature and I may not see the beauty in films like The Shawshank Redemption. I will give this another rewatch when I am wiser and older, but in the meantime, this is kid me giving this film this much of a rating.\n\n[13] nota=2.0 estrelas:\nJe pense que je vais fâcher @hugocgr sur celle là mais j’ai pas accroché pour ton premier 5 étoile mon grand. Je trouve que l’on sait où on va dès le départ même si le scénario est rempli de bouleversements qui donne envie et font espérer. Les acteurs sont très bons ou on ressent à la fois leur amitié et cette distance qu’il y a entre eux de fait qu’ils n’accordent pas facilement leur confiance. Chaque relation est importante et prend sens au fur et à mesure de l’histoire. Mais franchement 2h20 de ça… il n’y a que les 30 dernières minutes qui deviennent intéressantes. Chacun ses goûts chacun son chemin disait tonton David\n\n[14] nota=2.0 estrelas:\nSchön erzählt, gut gespielt, moralisch sauber. Und genau deshalb belanglos. Hier wird Hoffnung so ordentlich verpackt, dass man sie fast einrahmen könnte. Null Risiko, null Reibung.\n\n[15] nota=2.0 estrelas:\nIt rehashes a notion of the \"American national spirit\" in a trite and boring way. To ensure the audience felt secure, it dared not even have the protagonist—who was genuinely guilty—escape from prison, nor did it dare to mount any real opposition to the prison institution.\n\n[16] nota=2.0 estrelas:\nstylé les prisons aux states ils y passent 20 ans et ils prennent pas une ride, c’est vraiment le club med !!! (dingo de faire un film aussi dépolitisé et fade sur le milieu carcéral quand même)\n\n[17] nota=2.0 estrelas:\n5/10 Well Might be Great movie for People of Older Generation but I felt a little slow for me.. Family friendly movie i guess.. Good Twist at the end I would say .. But Gives you Good feeling of prison . Re Watchiblilty Low-mid\n\n[18] nota=2.0 estrelas:\napayah bingung awalnya ini film ttg ap krna di rekomendasiin sm temen, alurnha menurutku terlalu bertele2, pas menuju ending seru si how to escape si andy tp kurang eksekusinya mgkin krna ga teralu ngebahas cara andy kabur si lebih ke ttg shawshank prison kan yah gatau deh bingung\n\n[19] nota=2.0 estrelas:\nSinceramente me gusto pero no es algo super wow. Me abrió mas que nada un nuevo pov de las personas en situaciones….Complicadas. El hecho de que todos sufren algún tipo de abuso ahí dentro es algo que verdaderamente me hace sentir triste. El personaje de Andy es mi favorito.\n\n[20] nota=2.0 estrelas:\nI think we’ve all been conditioned to like this movie overtime because of cable repetition but the real lesson is that excellent writing and striking settings make for memorable movies\n\n[21] nota=2.0 estrelas:\nAn overhyped fable. I should've seen who wrote the novella first that way I could've avoided this like the plague. If you liked Shawshank Redemption though, you might like the Dead Poets Society.\n\n[22] nota=2.0 estrelas:\nهذا الريواتش الثاني للفلم لان حسيت اني ممكن اكون ظلمته أول مرة بس طلع فعلًا مو جوي الفيلم فيه تمطيط مو طبيعي وكان يمديه ينتهي بساعة ونص الرتم بطيء والأحداث ماش يمكن يعجبكم لو تحبون البناء الهادئ للشخصيات بس مابيعجب المتعفنين دماغيا امثالي فلم اقل من عادي بالنسبه لي وترا لولا اختلاف الأذواق لبارت السلع ياقايز 💜 يعني لحد يكنسلني\n\n[23] nota=2.0 estrelas:\n*big cough* Re-watched it after I gained critical thinking in my adulthood and a broader view out of the white male-centric perspective. This film is mid. The profoundness I thought it had worked on a 15 year old me, but I can't even point out the pros of a strong narrative and interesting camerawork. The film doesn't do anything interesting at all, period. Boring overlay of narration snatched from a book without trying to make it unique to the film format, boring (and completely inaccurate) portrayal of the court hearing, boring dialogue. White cishet's guy favorite film\\10.\n\n[24] nota=2.0 estrelas:\nThis movie is anything BUT motivational. It is literally 2 hours of watching the characters suffer. Actually it did motivate me to jump off a cliff...\n\n[25] nota=2.0 estrelas:\nOk watched this a while ago but I dont get the hype or praise. Like ok wow everything just works out sick cool. I would honestly rate this higher if people didn’t say it’s one of the best movies ever made. Pardon my French but that is such bull shit. This is like the standard for a good movie. It’s nothing ground breaking or special.\n\n[26] nota=2.0 estrelas:\nthis prison drama is a simple but profoundly moving tale of hope, friendship & redemption that will manage to connect deeply with most of us in one way or another.Cinematography exquisitely captures the monotonous daily life inside prison and provides considerable depth & realism to the era this film is set in. Every moment of despair has a shadowy appearance while moments of hope gleam with light. Editing is spectacular too as the gradual progression of Andy’s life, his friendship with Red, and his determination to not give in to the four walls containing him is effectively unfol.Tim Robbins delivers an outstanding performance as Andy Dufresne, the banker wrongfully convicted for the crime he didn’t commit. And if Robbins is at his best, then Morgan Freeman is even better as Red, Andy’s friend who is also serving a life sentence and is notorious amongst the inmates, for he can smuggle goods into the prison. Freeman also narrates the story to us at which he does an even better job. His work is grounded & can easily go unnoticed, but the character of Red is the soul of this story.red is the kind of friend we all want and since its focues more on  the dynamic relationship between red and andy,it turns into more personal experience than any average cinema.Its a story of ambitions,hardship and freedom.Andy dispite not doing any bad things he was stuck in a prison for 20 years.And when he finally found the way to free himself from prison, his alibi was forcefully killed and he was again trapped in a jail cell for 2 monthes with no interaction with any people.It shouldve broke his spirit.But instead it never backed him down from his goal.He continued to work Through his goals and at the end he did mange to get out of the shawsank prison and reveal all the dirty work as redemption Which i basically explains what the title is about.He made friends, beat the bully sisters who continuously molested him,made the library functional again,gained the trust of all the police officers to do their taxes and secretly planned an escape plan while continuing to work for the police in disguise.Because deep down he know those police who are the real bad guys who cant seem to bring justice instead they spread corruption everywhere they go in the name of justice.They even didnt think twice killing an innocent inmate whom andy taught how to read (that inmate eventually passed and was gonna get bailed and meet his pregnant wife)just to hide their shitty crimes.At the end when andy bashed the sewer line with a rock and crawled thorough it and made it out the shawsank redemption it was the first sense of true joy and last but not least, when red finally met andy it was the  epic finale this movie can achieve.\n\n[27] nota=2.0 estrelas:\nThe cartoonishly evil prison staff make the film feel fake and unrealistic. Without those implausible plot points, it could have been great. It's also very boring.\n\n[28] nota=2.0 estrelas:\nI just do not get this movie, its cute i like the beer roof, i like the patience, i like alot about this movie but theres just so many things out there that do it better. Hope slop?\n\n[29] nota=2.0 estrelas:\nPerfectly adequate movie, well acted, cleanly and clearly shot, and the script is overly sentimental but serviceable. Im happy this film exists and helped others find hope in hopeless times, that being said it simply does not deserve anywhere close to 5 stars for that. they did not aim for the moon. “B & E thats breaking and entering to you.” - Red\n\n[30] nota=2.0 estrelas:\nHollywood convertint un llibre curt i bo en una pel.lícula massa llarga amb el circo del héroe y el villano que a Disparos Unidos li encanta!!!!!! Tots els canvis respecte al llibre fets per a portarla als Oscars i el blanquejament de PRESIDIARIS pa ke el públic añañaña empatitze amb assessins \"acabo de salir de la cárcel, he conocido a muchas mujeres, una mató a su marido...¡más buena!\".\n\n[31] nota=2.0 estrelas:\nO filme até tem uma mensagem interessante e profunda,mas cara... Porque isso é top 1 do imdb? Acho que deu pra perceber que a lista do imdb tem zero coerência.\n\n[32] nota=2.0 estrelas:\n. \"Hope is a good thing, maybe the best of things And no good things ever dies.\" . \"Get busy living or Get busy dying\" . Morgan Freeman ดูตั้งแต่เด็กโตมาไม่เคยแก่เลย 😂\n\n[33] nota=2.0 estrelas:\nReally liked it, but I think it’s overrated. Great story, great performances, and definitely a good movie. But with the way everyone talks about it like it’s one of the greatest films ever made, I expected something that would completely blow me away. Maybe the insane reputation hurt the experience more than the movie itself.\n\n[34] nota=2.0 estrelas:\njos jedan iz rubrike bolesne fantazije stivena kinga ne vidim poentu u pravljenju filmova o zatvorima i opsesiju holivuda time bolje je da te roknu nego da zivis zatvoren pod necijom kontrolom ovaj film se kolje sa zelenom miljom oko toga koji vise depressionmaxxuje moral of the story zivot bez slobode nije zivot\n\n[35] nota=2.0 estrelas:\nThe Shawshank Redemption رجلٌ يُحكم عليه بالسجن مدى الحياة بتهمة جريمة لم يرتكبها، ليجد نفسه خلف أسوار سجن قاسٍ حيث يحاول الصمود وسط الظلم والعنف وفقدان الأمل. ومع مرور السنوات، تنشأ بينه وبين أحد السجناء صداقة عميقة، وتتحول قصة بقائه إلى رحلة مؤثرة عن الأمل والحرية والإرادة الإنسانية التي لا يمكن للسجن أن يهزمها.\n\n[36] nota=2.0 estrelas:\nFinally got to see this after a long while contemplating. If I can sat through 'Odyssey', I can sit through this. Although not as long, the pace is alright. Get to see Morgan Freeman in his early days. The iconic rain shot is a classic. I like how the narrations comes on when we see the character on screen. Simple yet intimate.\n\n[37] nota=2.0 estrelas:\nI didn’t like it as much as other people do… Maybe because we watched this in school😡. I want to be proffesional rewiever altough sorry to break it to you but that is all i want to say (write)\n\n[38] nota=2.0 estrelas:\nThe more I think about this movie the lower rating I want to give it. Might actually be balls. Honestly genuinely if he had actually done it it’d be like a 3 maybe even a 3.5. But it’s just so stupid. If I went to jail I’d simply outsmart the system and Morgan Freeman would think I am sooo cool\n\n[39] nota=2.0 estrelas:\nTHAT'S it? i promise i'm not trying to be a pick me and all different. i love when you watch a highly praised movie and end up loving it just like everyone else. but this did absolutely nothing for me. plot was predictable, emotional message wasn't that emotional. i don't know if i'll ever think about this one again or want to revisit it\n\n[40] nota=2.0 estrelas:\nHocam cok abartilmis bir film... kotu degil ama cok uzatilmis bi sure sonra bitsin diye dua ettim guzelde daha iyileri var nasil en fazla puani almis anlamis degilim belkide herkes ovdugu icin ben cok beklenti icindeydim🫪\n"
+    }
+  ],
+  "saida_producao": {
+    "bucket": "negativas",
+    "alvo": 40,
+    "modo": "completo",
+    "estado_piso": "completa",
+    "n_validas": 40,
+    "composicao_alvo": {
+      "0.5": 4,
+      "1.0": 7,
+      "1.5": 4,
+      "2.0": 25
+    },
+    "composicao_atingida": {
+      "0.5": 1,
+      "1.0": 7,
+      "1.5": 4,
+      "2.0": 28
+    },
+    "cascata_por_degrau": {
+      "150": 40
+    },
+    "deficit_redistribuido": 3,
+    "distribuicao_pagina_origem": {
+      "n": 40,
+      "min": 1,
+      "max": 10,
+      "p5": 1,
+      "p50": 4,
+      "p95": 10,
+      "fracao_profunda": null
+    },
+    "janela_amostra": {
+      "n": 40,
+      "min": "2026-07-20",
+      "max": "2026-11-04",
+      "p5": "2026-07-29",
+      "p50": "2026-09-17",
+      "p95": "2026-10-30"
+    },
+    "niveis": [
+      {
+        "nivel": 0.5,
+        "n_validas": 1,
+        "n_alvo": 4,
+        "n_brutas": 24,
+        "filtro_aplicado": 150,
+        "n_sem_nota": 0,
+        "n_descartadas_spoiler": 0,
+        "n_descartadas_curtas": 23,
+        "n_descartadas_truncamento": 0,
+        "n_indisponivel_truncamento": 0,
+        "motivos_descarte": {
+          "truncada_sem_texto": 0,
+          "spoiler": 0,
+          "abaixo_min_chars": 23,
+          "excedente_cota": 0,
+          "duplicata": 0,
+          "outros": 0
+        },
+        "paginas_buscadas": 0
+      },
+      {
+        "nivel": 1.0,
+        "n_validas": 7,
+        "n_alvo": 7,
+        "n_brutas": 72,
+        "filtro_aplicado": 150,
+        "n_sem_nota": 0,
+        "n_descartadas_spoiler": 4,
+        "n_descartadas_curtas": 57,
+        "n_descartadas_truncamento": 0,
+        "n_indisponivel_truncamento": 2,
+        "motivos_descarte": {
+          "truncada_sem_texto": 2,
+          "spoiler": 4,
+          "abaixo_min_chars": 57,
+          "excedente_cota": 2,
+          "duplicata": 0,
+          "outros": 0
+        },
+        "paginas_buscadas": 0
+      },
+      {
+        "nivel": 1.5,
+        "n_validas": 4,
+        "n_alvo": 4,
+        "n_brutas": 24,
+        "filtro_aplicado": 150,
+        "n_sem_nota": 0,
+        "n_descartadas_spoiler": 2,
+        "n_descartadas_curtas": 17,
+        "n_descartadas_truncamento": 0,
+        "n_indisponivel_truncamento": 1,
+        "motivos_descarte": {
+          "truncada_sem_texto": 1,
+          "spoiler": 2,
+          "abaixo_min_chars": 17,
+          "excedente_cota": 0,
+          "duplicata": 0,
+          "outros": 0
+        },
+        "paginas_buscadas": 0
+      },
+      {
+        "nivel": 2.0,
+        "n_validas": 28,
+        "n_alvo": 25,
+        "n_brutas": 132,
+        "filtro_aplicado": 150,
+        "n_sem_nota": 0,
+        "n_descartadas_spoiler": 2,
+        "n_descartadas_curtas": 101,
+        "n_descartadas_truncamento": 0,
+        "n_indisponivel_truncamento": 0,
+        "motivos_descarte": {
+          "truncada_sem_texto": 0,
+          "spoiler": 2,
+          "abaixo_min_chars": 101,
+          "excedente_cota": 1,
+          "duplicata": 0,
+          "outros": 0
+        },
+        "paginas_buscadas": 0
+      }
+    ],
+    "temas": [
+      {
+        "tema": "Superestimado / expectativa frustrada",
+        "mencoes_aproximadas": 15,
+        "n_reviews_analisadas": 40,
+        "exemplo_parafraseado": "Reviews negativas dizem que o filme é superestimado e não corresponde à fama de melhor filme de todos os tempos, gerando decepção em quem esperava algo excepcional.",
+        "mencoes_clampadas": false,
+        "mencoes_valor_original": null,
+        "aspas_removidas": false,
+        "quantidade_reescrita": true,
+        "exemplo_antes_da_guarda": "Várias reviews negativas dizem que o filme é superestimado e não corresponde à fama de melhor filme de todos os tempos, gerando decepção em quem esperava algo excepcional."
+      },
+      {
+        "tema": "Ritmo lento e longa duração",
+        "mencoes_aproximadas": 9,
+        "n_reviews_analisadas": 40,
+        "exemplo_parafraseado": "Este grupo considera o ritmo arrastado e a duração excessiva, com momentos tediosos que poderiam ser encurtados.",
+        "mencoes_clampadas": false,
+        "mencoes_valor_original": null,
+        "aspas_removidas": false
+      },
+      {
+        "tema": "Roteiro previsível e pouco original",
+        "mencoes_aproximadas": 8,
+        "n_reviews_analisadas": 40,
+        "exemplo_parafraseado": "As reviews negativas apontam que a história é previsível, com reviravoltas óbvias e desenvolvimento pouco surpreendente.",
+        "mencoes_clampadas": false,
+        "mencoes_valor_original": null,
+        "aspas_removidas": false
+      },
+      {
+        "tema": "Personagens e relações pouco autênticas",
+        "mencoes_aproximadas": 6,
+        "n_reviews_analisadas": 40,
+        "exemplo_parafraseado": "Críticas afirmam que os personagens não soam autênticos em relação ao livro e que os diálogos parecem forçados ou artificiais.",
+        "mencoes_clampadas": false,
+        "mencoes_valor_original": null,
+        "aspas_removidas": false,
+        "quantidade_reescrita": true,
+        "exemplo_antes_da_guarda": "Algumas críticas afirmam que os personagens não soam autênticos em relação ao livro e que os diálogos parecem forçados ou artificiais."
+      },
+      {
+        "tema": "Mensagem de esperança piegas e moralista",
+        "mencoes_aproximadas": 6,
+        "n_reviews_analisadas": 40,
+        "exemplo_parafraseado": "Este grupo destaca que a abordagem da esperança é excessivamente sentimental e destituída de riscos, tornando o filme sem relevância.",
+        "mencoes_clampadas": false,
+        "mencoes_valor_original": null,
+        "aspas_removidas": false
+      },
+      {
+        "tema": "Retrato irrealista e despolitizado do sistema prisional",
+        "mencoes_aproximadas": 5,
+        "n_reviews_analisadas": 40,
+        "exemplo_parafraseado": "As reviews negativas mencionam que o filme simplifica ou romantiza a prisão, com vilões caricatos e sem discutir a violência institucional de forma crítica.",
+        "mencoes_clampadas": false,
+        "mencoes_valor_original": null,
+        "aspas_removidas": false
+      }
+    ],
+    "observacao_geral": "As reviews negativas apontam decepção com a fama do filme, criticando o ritmo lento, o roteiro previsível e a abordagem sentimental da esperança. Este grupo também questiona a autenticidade dos personagens e o retrato irrealista do sistema prisional.",
+    "idioma_invalido": false,
+    "escopo_suspeito": false
+  },
+  "validador": {
+    "publicado": {
+      "idioma_pt_br": true,
+      "escopo_sem_marcador": true,
+      "sem_aspas_no_publicado": true,
+      "mencoes_em_0_n": true,
+      "max_temas": true,
+      "ordem_decrescente": true,
+      "n_reviews_analisadas_igual_n": true,
+      "campos_nao_vazios": true,
+      "regra3_sem_mencao_unica": true,
+      "flags_publicadas_ok": true
+    },
+    "resposta_crua": {
+      "aspas_bruto": true,
+      "clamp_bruto": true
+    },
+    "passa_publicado": true,
+    "passa_crua_estimada": true
+  },
+  "tentativas": 1,
+  "consenso_sha256": "d49ebe10245396dc946d8794fa6146772ef57bcf05229e9e2bb69386a391e784",
+  "review_ids": [
+    "viewing:1405146455",
+    "viewing:1416968862",
+    "viewing:1421184521",
+    "viewing:1452281781",
+    "viewing:1452983271",
+    "viewing:1453986263",
+    "viewing:1455528799",
+    "viewing:1461599350",
+    "viewing:1461631154",
+    "viewing:1464132497",
+    "viewing:1466032240",
+    "viewing:1467810528",
+    "viewing:1471584793",
+    "viewing:1471609559",
+    "viewing:1478044175",
+    "viewing:1482656763",
+    "viewing:1490746568",
+    "viewing:1491820412",
+    "viewing:1499853057",
+    "viewing:1500210967",
+    "viewing:1505632503",
+    "viewing:1506494762",
+    "viewing:1510354636",
+    "viewing:1517318148",
+    "viewing:1518497228",
+    "viewing:1519999692",
+    "viewing:1532514867",
+    "viewing:1536347317",
+    "viewing:1536668506",
+    "viewing:1539324344",
+    "viewing:1539396522",
+    "viewing:1549672624",
+    "viewing:1550054931",
+    "viewing:1550705098",
+    "viewing:1552533191",
+    "viewing:1552802864",
+    "viewing:1562670261",
+    "viewing:1567251591",
+    "viewing:1568745227",
+    "viewing:1572344428"
+  ],
+  "incorporado_ao_treino": false
+}

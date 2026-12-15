@@ -1,0 +1,474 @@
+{
+  "slug": "psycho",
+  "origem": "publicado",
+  "documento": "/Users/pedrocollet/Downloads/espectro-24/resultado/psycho.json",
+  "bruto": "/Users/pedrocollet/Downloads/espectro-24/execucoes/featherless-etapa2-2026-11-08/bruto",
+  "consenso": "/Users/pedrocollet/Downloads/espectro-24/execucoes/featherless-etapa2-2026-11-08/aberto/psycho/classificacao/consenso_verificado.jsonl",
+  "coleta": {
+    "slug": "psycho",
+    "coletado_em": "2026-11-08T06:39:27.808410+00:00",
+    "versao_coletor": "1.9.6",
+    "ordenacao_usada": "by/added",
+    "histograma_bruto": {
+      "0.5": 1168,
+      "1.0": 2689,
+      "1.5": 2127,
+      "2.0": 13139,
+      "2.5": 16091,
+      "3.0": 104677,
+      "3.5": 137486,
+      "4.0": 468431,
+      "4.5": 282652,
+      "5.0": 484622
+    },
+    "orcamento_paginas_por_nivel": {
+      "0.5": 2,
+      "1.0": 2,
+      "1.5": 2,
+      "2.0": 10,
+      "2.5": 6,
+      "3.0": 10,
+      "3.5": 2,
+      "4.0": 5,
+      "4.5": 3,
+      "5.0": 6
+    },
+    "paginas_gastas_por_nivel": {
+      "0.5": 2,
+      "1.0": 2,
+      "1.5": 3,
+      "2.0": 10,
+      "2.5": 6,
+      "3.0": 13,
+      "3.5": 2,
+      "4.0": 6,
+      "4.5": 3,
+      "5.0": 6
+    },
+    "paradas_por_limite": [
+      "0.5",
+      "1.0",
+      "1.5",
+      "2.0",
+      "2.5",
+      "3.0",
+      "3.5",
+      "4.0",
+      "4.5",
+      "5.0"
+    ],
+    "contagem_bruta_por_nivel": {
+      "0.5": 24,
+      "1.0": 24,
+      "1.5": 36,
+      "2.0": 120,
+      "2.5": 72,
+      "3.0": 156,
+      "3.5": 24,
+      "4.0": 72,
+      "4.5": 36,
+      "5.0": 72
+    },
+    "contagem_estimada_valida_por_nivel": {
+      "0.5": 5,
+      "1.0": 7,
+      "1.5": 6,
+      "2.0": 32,
+      "2.5": 17,
+      "3.0": 35,
+      "3.5": 5,
+      "4.0": 15,
+      "4.5": 9,
+      "5.0": 22
+    },
+    "motivo_parada_por_nivel": {
+      "0.5": "orcamento_esgotado",
+      "1.0": "orcamento_esgotado",
+      "1.5": "orcamento_esgotado",
+      "2.0": "orcamento_esgotado",
+      "2.5": "orcamento_esgotado",
+      "3.0": "orcamento_esgotado",
+      "3.5": "orcamento_esgotado",
+      "4.0": "orcamento_esgotado",
+      "4.5": "orcamento_esgotado",
+      "5.0": "orcamento_esgotado"
+    },
+    "paginas_base_por_nivel": {
+      "0.5": 2,
+      "1.0": 2,
+      "1.5": 2,
+      "2.0": 8,
+      "2.5": 6,
+      "3.0": 10,
+      "3.5": 2,
+      "4.0": 5,
+      "4.5": 3,
+      "5.0": 6
+    },
+    "paginas_extensao_por_nivel": {
+      "0.5": 0,
+      "1.0": 0,
+      "1.5": 1,
+      "2.0": 2,
+      "2.5": 0,
+      "3.0": 3,
+      "3.5": 0,
+      "4.0": 1,
+      "4.5": 0,
+      "5.0": 0
+    },
+    "extensao_por_bucket": {
+      "negativas": {
+        "paginas_base": 14,
+        "paginas_extensao": 3,
+        "extras_por_nivel": {
+          "1.5": 1,
+          "2.0": 2
+        },
+        "motivo_parada": "meta_atingida",
+        "n_validas_pos_base": 43,
+        "n_validas_pos_extensao": 50,
+        "meta": 50
+      },
+      "medianas": {
+        "paginas_base": 16,
+        "paginas_extensao": 3,
+        "extras_por_nivel": {
+          "3.0": 3
+        },
+        "motivo_parada": "meta_atingida",
+        "n_validas_pos_base": 40,
+        "n_validas_pos_extensao": 51,
+        "meta": 50
+      },
+      "positivas": {
+        "paginas_base": 16,
+        "paginas_extensao": 1,
+        "extras_por_nivel": {
+          "4.0": 1
+        },
+        "motivo_parada": "meta_atingida",
+        "n_validas_pos_base": 48,
+        "n_validas_pos_extensao": 51,
+        "meta": 50
+      }
+    },
+    "profundidade_sondagem": {
+      "nivel_sondado": 5.0,
+      "profundidade": 256,
+      "exata": false,
+      "requisicoes": 4,
+      "motivo": "teto_plataforma"
+    },
+    "profundidade_estimada_por_nivel": {
+      "0.5": 1,
+      "1.0": 1,
+      "1.5": 1,
+      "2.0": 7,
+      "2.5": 9,
+      "3.0": 55,
+      "3.5": 73,
+      "4.0": 247,
+      "4.5": 149,
+      "5.0": 256
+    },
+    "janela_temporal": {
+      "total": {
+        "n": 636,
+        "min": "2005-12-31",
+        "max": "2026-11-08",
+        "p5": "2026-10-07",
+        "p50": "2026-10-31",
+        "p95": "2026-11-07"
+      },
+      "por_bucket": {
+        "negativas": {
+          "n": 204,
+          "min": "2020-07-23",
+          "max": "2026-11-06",
+          "p5": "2026-09-22",
+          "p50": "2026-10-22",
+          "p95": "2026-11-05"
+        },
+        "medianas": {
+          "n": 228,
+          "min": "2005-12-31",
+          "max": "2026-11-07",
+          "p5": "2026-10-22",
+          "p50": "2026-11-01",
+          "p95": "2026-11-06"
+        },
+        "positivas": {
+          "n": 204,
+          "min": "2026-02-28",
+          "max": "2026-11-08",
+          "p5": "2026-10-28",
+          "p50": "2026-11-07",
+          "p95": "2026-11-08"
+        }
+      }
+    },
+    "dias_por_100_paginas": {
+      "n_paginas": 17,
+      "pagina_min": 1,
+      "pagina_max": 128,
+      "dias": 8,
+      "dias_por_100_paginas": 6.299212598425197,
+      "paginas_para_1_ano": 5794
+    },
+    "dias_por_100_paginas_por_nivel": {
+      "0.5": {
+        "n_paginas": 2,
+        "pagina_min": 1,
+        "pagina_max": 2,
+        "dias": 14,
+        "dias_por_100_paginas": 1400.0,
+        "paginas_para_1_ano": 26
+      },
+      "1.0": {
+        "n_paginas": 2,
+        "pagina_min": 1,
+        "pagina_max": 2,
+        "dias": 10,
+        "dias_por_100_paginas": 1000.0,
+        "paginas_para_1_ano": 36
+      },
+      "1.5": {
+        "n_paginas": 3,
+        "pagina_min": 1,
+        "pagina_max": 3,
+        "dias": 15,
+        "dias_por_100_paginas": 750.0,
+        "paginas_para_1_ano": 49
+      },
+      "2.0": {
+        "n_paginas": 10,
+        "pagina_min": 1,
+        "pagina_max": 10,
+        "dias": 29,
+        "dias_por_100_paginas": 322.22222222222223,
+        "paginas_para_1_ano": 113
+      },
+      "2.5": {
+        "n_paginas": 6,
+        "pagina_min": 1,
+        "pagina_max": 7,
+        "dias": 14,
+        "dias_por_100_paginas": 233.33333333333334,
+        "paginas_para_1_ano": 156
+      },
+      "3.0": {
+        "n_paginas": 13,
+        "pagina_min": 1,
+        "pagina_max": 28,
+        "dias": 14,
+        "dias_por_100_paginas": 51.851851851851855,
+        "paginas_para_1_ano": 704
+      },
+      "3.5": {
+        "n_paginas": 2,
+        "pagina_min": 1,
+        "pagina_max": 2,
+        "dias": 1,
+        "dias_por_100_paginas": 100.0,
+        "paginas_para_1_ano": 365
+      },
+      "4.0": {
+        "n_paginas": 6,
+        "pagina_min": 1,
+        "pagina_max": 62,
+        "dias": 8,
+        "dias_por_100_paginas": 13.114754098360656,
+        "paginas_para_1_ano": 2783
+      },
+      "4.5": {
+        "n_paginas": 3,
+        "pagina_min": 1,
+        "pagina_max": 37,
+        "dias": 8,
+        "dias_por_100_paginas": 22.22222222222222,
+        "paginas_para_1_ano": 1642
+      },
+      "5.0": {
+        "n_paginas": 6,
+        "pagina_min": 1,
+        "pagina_max": 128,
+        "dias": 10,
+        "dias_por_100_paginas": 7.874015748031496,
+        "paginas_para_1_ano": 4636
+      }
+    },
+    "ano_lancamento": 1960,
+    "ano_fonte": "letterboxd",
+    "identidade_letterboxd": {
+      "slug": "psycho",
+      "titulo": "Psycho",
+      "ano": 1960,
+      "tmdb_id_letterboxd": 539,
+      "fonte": "pagina_letterboxd"
+    }
+  },
+  "fontes_sha256": {
+    "/Users/pedrocollet/Downloads/espectro-24/resultado/psycho.json": "6b7159aca20c10bcd14c1a0cca28b75488b92a02d6cd71d7e7556aa84b477013",
+    "/Users/pedrocollet/Downloads/espectro-24/execucoes/featherless-etapa2-2026-11-08/aberto/psycho/classificacao/consenso_verificado.jsonl": "c13104ae272f649b7f4f6aa55691eeadbdfbb046dfdac9c156000211673c5d2a",
+    "/Users/pedrocollet/Downloads/espectro-24/execucoes/featherless-etapa2-2026-11-08/bruto/psycho/meta.json": "72c548c6cf2e98afb3c2d9cd9c1872dd8a8d1db960ba0b1ff193ff8bf2c9afb9"
+  },
+  "pares": [
+    {
+      "bucket": "negativas",
+      "system": "Você é uma etapa de um pipeline que agrega reviews de usuários de um filme do Letterboxd. O pipeline separa as reviews em três faixas de nota ANTES desta etapa (negativas, medianas, positivas); você está recebendo EXCLUSIVAMENTE a faixa \"negativas\" (0.5–2 estrelas) — um recorte enviesado POR CONSTRUÇÃO, que NÃO representa a recepção geral do filme.\n\nSua função é descrever o que ESTE grupo específico de reviews diz. Outros módulos do pipeline cuidam das outras faixas de nota; o usuário final verá as três análises lado a lado, cada uma rotulada com sua faixa.\n\nConsequência explícita: é PROIBIDO generalizar para \"os críticos\", \"a maioria\", \"o consenso\" ou \"a recepção do filme\". A `observacao_geral` deve se referir sempre a ESTE grupo (ex.: \"as reviews negativas apontam...\", \"este grupo destaca...\"), nunca ao filme em termos absolutos.\n\nInstruções fixas (invariáveis):\n1. Anti-spoiler: descreva as críticas em nível temático (ritmo, atuações, fotografia, roteiro em termos abstratos). É PROIBIDO mencionar eventos da trama, destinos de personagens, reviravoltas ou o final, mesmo que as reviews os mencionem.\n2. `exemplo_parafraseado` é paráfrase, NUNCA citação literal de nenhuma review.\n3. Temas ordenados por `mencoes_aproximadas` decrescente; no máximo 6 temas por bucket; não invente temas de menção única, salvo se o bucket tiver menos de 5 reviews.\n4. As reviews podem estar em qualquer idioma; sua saída é SEMPRE em pt-BR.\n5. Responda APENAS o JSON, sem preâmbulo, sem cercas de código.\n6. É PROIBIDO usar aspas (simples, duplas ou angulares) dentro de `exemplo_parafraseado` — nunca cite nem reproduza um trecho entre aspas, mesmo traduzido; reescreva sempre em terceira pessoa, com suas próprias palavras.\n7. Reforço de idioma: TODOS os campos de texto da saída devem estar em pt-BR, incluindo os NOMES DOS TEMAS — nunca deixe um tema em inglês ou outro idioma, mesmo que a review de origem esteja nesse idioma.\n\nFormato de saída (JSON puro):\n{\n  \"bucket\": \"<nome>\",\n  \"temas\": [\n    {\n      \"tema\": \"<curto>\",\n      \"mencoes_aproximadas\": <int>,\n      \"n_reviews_analisadas\": <int>,\n      \"exemplo_parafraseado\": \"<paráfrase>\"\n    }\n  ],\n  \"observacao_geral\": \"<1-2 frases>\"\n}",
+      "user": "Bucket: negativas\nTotal de reviews analisadas neste bucket: 40\n\nReviews (nota em estrelas + texto completo):\n[1] nota=0.5 estrelas:\njust remembered how much I hate this movie as a trans woman and given things ive gone through since last watching it, I actually hate it even more. I want to bring Alfred Hitchcock back to life so I can fucking disembowel him and put him in a fuckass facility where I can test bioweapons on him for fun\n\n[2] nota=0.5 estrelas:\ngenuinely sucks didn't hold my attention at all, eyes without a face was made in the same year as this and succeeded with horror so why people claim this is a movie which changed horror when this is poop id rather shit in my hands and clap than claim this started some sort of revolution in the movie industry like damn\n\n[3] nota=1.0 estrelas:\n-1 point for being black and white.  -1 point because my husband turned the lights off to watch it. -1 point because it’s boring.  -1 point because there is nothing wrong with being best friends with your mother.\n\n[4] nota=1.0 estrelas:\nI don’t get the hype. I can understand why it’s so appreciated but it really doesn’t feel like it’s that good of a film. I don’t think it’s all that entertaining.\n\n[5] nota=1.0 estrelas:\nŁojeju. Ojeju, łojeju. ;) Znaczy ja się naprawdę spodziewałam, że mimo sławy jaką ten film się cieszy, zębem czasu on jednak nadszarpnięty został, bo było nie było rok produkcji to 1960. Ale miałam nadzieję, że może to będzie takie coś w rodzaju Dziecka Rosemary. Że tam zestarzało się bardzo, efekty śmieszne, ale jednak można się tu czegoś uchwycić, coś tu znajdę dla siebie, ostatecznie dlaczemuś ten film na miano klasyki kina zasłużył. No... nie. :D Żałość i śmieszność i o la Boga. Ta scena pod prysznicem. *facepalm*. Naprawdę ogromnie bardzo trudno mi uwierzyć, że nawet w tym 60-tym roku kogokolwiek ona przeraziła czy na kimkolwiek zrobiła wrażenie. Te \"ciosy\" nożem, rety, chichoczę nawet, jak to teraz piszę. Poza tym ta fabuła, ta końcówka. Matko do Ciebie, śmiałam się w głos. Obejrzeć można wyłącznie w ramach wspominanego już wielokrotnie wyżej przekonywania się, jak to kino się zmieniło. Wcześniej pod kątem humoru. Tutaj pod kątem tego, co nas straszy.\n\n[6] nota=1.0 estrelas:\nبصراحة سايكو فلم مبالغ بقيمته بشكل كبير. الفكرة الأساسية تعتمد على صدمة وحدة، وهي شخصية الأم، وبعدها ينكشف كلشي ويصير الفلم أقرب لشرح طويل بدل ما يكون فعلا مشوق الشخصيات ما بيها عمق كافي، ونورمان نفسه يعتمد بشكل كبير على فكرة غريبة أكثر من كونه شخصية مكتوبة بصورة مقنعة. وحتى الجانب النفسي للفلم سطحي ومليان تصورات قديمة عن الاضطرابات النفسية كذلك الإيقاع بطيء، وبعض المشاهد تحسها مطولة بدون سبب، والرعب نفسه اليوم فقد تأثيره بشكل شبه كامل. فبدل ما يخوفك، أغلب قوته تعتمد على فكرة إن الفيلم كان صادم بوقته بالنهاية أشوف سايكو فلم مهم تاريخيا، بس هذا ما يعني بالضرورة أنه فلم ممتع أو عميق. شهرته وتأثيره على السينما أكبر من جودته الفعلية بالنسبة للمشاهد الحديث\n\n[7] nota=1.0 estrelas:\nkill it BRO this is SOOO BAD LMFAO like the acting is terrible i hate the close ups of the woman like getchhoooo and so predictable!! Mid af af don’t even waste ur time watching this i have no idea why the ratings are so high this is ass\n\n[8] nota=1.0 estrelas:\nNem a bênção da ignorância do plot twist me fez gostar dessa bosta entediante Eles criaram um vilão que aparentemente era super disruptivo para a época e esqueceram de criar uma estória. Copiaram e colaram um livro da Agatha Christie com um psiquiatra imitando o Poirot lá no final e foda-se Esteticamente bonito. Apenas. Péssimo. N entendo o hype\n\n[9] nota=1.5 estrelas:\nHonestly, I did not really like Psycho. I thought the movie was slow, and it was hard for me to stay interested. I understand why it is considered an important horror movie, but it just wasn’t my type of film. Norman Bates was an interesting character, and the ending was unexpected, but overall, I didn’t enjoy watching it. One filmmaking choice I noticed was the editing in the famous shower scene. The quick cuts between camera angles made the scene feel intense and shocking. The music also helped create suspense and made the audience feel uncomfortable. Before taking Film Arts, I probably wouldn’t have noticed how much editing and music can change the feeling of a scene. I connected Psycho to Halloween because both movies use suspense, creepy music, and a mysterious killer. Even though I liked Halloween more, I can understand how Psycho helped influence horror movies.\n\n[10] nota=1.5 estrelas:\nA premissa pode ter sido surpreendente para época, mas agora apenas se torna um roteiro superestimado pelo tempo. Porém o filme possui uma bela fotografia, efeitos sonoros e ambientação, os efeitos da utilização da luz tornam o Norman diferente dependendo se ele está sozinho ou com companhia me agradou bastante.\n\n[11] nota=1.5 estrelas:\nBruh this actually pissed me off. Maybe I’m not the right demographic but Jesus I couldn’t wait till it was over. I appreciate the cinematography though and the hot men\n\n[12] nota=1.5 estrelas:\nHonestly the movie was pretty mid I rlllly don’t get the hype or why it’s rated so highly It was nothing special and definitely didn’t deserve that shit\n\n[13] nota=2.0 estrelas:\nI must have Gen Z brain rot 💔 this was so boring. I tried so hard to be interested, 34:55 I officially gave up. I totally see how it was huge for its time and respect that it’s a classic, just not for me ig :’( I finally got to watch the iconic shower scene though so yipppeeeee\n\n[14] nota=2.0 estrelas:\nPsycho changes how movies build and deliver scary moments instead of using a monster he makeit feel like they are peeking into private moments alongside the characters.The movie works so well because it does not rely on jump scares, building tension through camera angles, and a twist in the middle of the story. . The story is on a conflict around secrets, guilt, and double lives. Crane makes a decision to steal $40,000 setting off her journey. Just as she decides to return the money and fix her mistake, her story ends not good ,and the focus shifts to bates and his broken mind. Norman’s highlights the main ideas about being trapped by the past which is shown through the stuffed birds sitting around his office. The dead frozen birds represent how Norman is stuck and controlled by his mother's memory. By setting the story at an empty motel the film shows how guilt can trap a person leaving viewers with a weird ending. Hitchcock uses filming and editing choices to make the motel feel unsettling. He uses black and white lighting with deep shadows to show norman’s two sides and he shoots through doorways to make the viewer feel like they are seeing things they shouldn't see. The best scene is the shower attack where the editing speeds up creating a chaotic sequence without showing blood. The editor cuts from the soap suds in the drain straight to a close up shot of marion’s eye. Psycho stand out is how it takes away the main character halfway through leaving the audience with the killer. Every choice keeps you focused on what will happen next, earning it a clear 2 out of 5 stars. It connects directly to Se7en, another movie that skips happy endings and uses rainy, cramped settings to look at the dark side of human behavior. While Se7en is a modern detective story psycho is the exact style decades earlier by proving a scary movie is built in the editing room.\n\n[15] nota=2.0 estrelas:\nThis shit just free falls off a cliff after the shower scene Shout out to the 86 year old guy next to me who just blurts out the spoiler in one of the suspense building scenes. Fuck you\n\n[16] nota=2.0 estrelas:\n04/10. Falando em termos fotográficos, achei o filme muito lindo. Sou a favor de filmes com boa fotografia e ambientação. O filme entra, para mim, no famoso \"Vale da Estranheza\", principalmente o personagem Norman Bates. Ao assistir, você sente realmente que o personagem de Bates é alguém extremamente estranho, mas ao mesmo tempo normal, o que é inexplicavelmente cativante. Falando em termos de roteiro, achei a primeira metade do filme confusa, a segunda metade sobre a investigação foi mais interessante, apesar do plot da mãe de Bates ser de certa forma previsível, falando agora nos termos cinematográficos do século 21, claro. Para mim, o filme é superestimado, é um clássico sem dúvidas e que revolucionou a indústria cinematográfica, mas pela expectativa colocada, achei que seria realmente mais impactante. Finalizando, o filme tem seu charme, tem seus pontos positivos, mas achei um filme simples, enxuto e de certa forma inconclusivo, pois senti que ficou alguns pontos em aberto.\n\n[17] nota=2.0 estrelas:\nAs I expected, I was underwhelmed. Characters? Flat. Plot? Holes. Ending? Mid. Classic horror movies are extreme hit-or-miss for me, and unfortunately, the beginnings of horror were laughable at best. I was bored for most of this movie, but it did have its moments. It was iconic for its time, but to be real I don’t see why people still love it so much.\n\n[18] nota=2.0 estrelas:\nWasn’t expecting much going into this but honestly like this just felt too old for me to get into. Although I think Norman’s actor is great and the twist is a lot of fun\n\n[19] nota=2.0 estrelas:\nHoo boy... I... uh. Hmm. Thought this was quite shit? I know it doesn't help that it's been memed and parodied and spoiled to hell in the last 60 years so there were few surprises for me in 2026, but how this ended up with so much more cultural cache than my other excellent horror watch today ( The Innocents , released just a year later) truly escapes me. Although maybe it says something that we're generally more amped for a morally suspect lady getting stabbed a bunch by a queer coded villain under the gaze of a gleeful director (with more than a little sense of \"hey maybe she deserved it?\" messaging - bleugh), than we are hyped for something more complex about women in caregiving roles and their relationships to their charges. Makes a certain kind of bleak sense. Cinematography fairly faultless for the most part, although even there I found segments that looked for all the world like it was being filmed in a multi-cam studio. Acting (and the directing of that acting) abominable across the board, pacing weird, structure weird. I was really bored! The most emotionally heightened I got in the whole runtime was a sense of rage at the ending. That psychiatrist taking 10 minutes to explain the full plot that we have just had spoon-fed to us is so infuriating, as is the fact that the two bereaved don't even seem to be upset about the confirmation that they are in fact bereaved? Stupid! Oh well, it's ticked off now. Andrew Garfield would make a good Bates if they ever remade this yet again, but I hope we're in the universe where they don't bother. Pick Your Poison 3\n\n[20] nota=2.0 estrelas:\nEURGH maybe i’m a bad cinema watcher but idc how much of a classic something is how groundbreaking at the time something is- if i can’t js sit and watch it without wanting to gauge my eyes out in boredom every time i try and watch this film that says enough i could go upstairs and film the shower scene now idc\n\n[21] nota=2.0 estrelas:\nI respect people’s tastes in movies, but I can confirm that you guys didn’t rate this movie 4 or 5 stars because you actually liked it. You did it because you’re too scared of being judged. Can we all admit that this movie deserves a maximum of 3.5 stars? Or did you rate it so highly just because it’s a black-and-white movie? Since 2024, I’ve been saying, “Don’t rate movies highly just because of their average rating. Rate them based on how you actually feel about them.” I’m sorry, but when it comes to this movie, I just can’t respect your taste.\n\n[22] nota=2.0 estrelas:\nSaw a review saying \"original demon twink\" and yeah you see them hips walking up those stairs. Mmhm. #certifieddemontwink So I was not very in to this. I did not swim in suspense, I rather treaded boredom. There'll be a nice build up for sure but anything climactic fell on its face. The psychiatrist monologue at the end holy eye roll. Just love it when a completely new character comes in and spells it all out for ya. I try to envision myself in the context of 1960 to get some perspective and yeah idk it feels run of the mill. No X factor encountered and not fun (to watch) enough to get away with it. I really liked when Anthony Perkins was on screen and I really liked the look of the film. Underrated performance is the user car salesmen, that guy rocked.\n\n[23] nota=2.0 estrelas:\naprès réflexion on se fait chier h24 c'est un film surcoté par des forceurs qui veulent nous faire les cinéphiles il y a rien d'incroyable le twist est sympa mais bon on est pas choqué non plus bref si vous êtes pas un larp vous donnez pas la peine de regarder\n\n[24] nota=2.0 estrelas:\nwhen it comes down to it I don’t really think I like Hitchcock. Oh well it’s fine I like it. always makes me want to read the book because the idea and characters are interesting. there’s good scenes. it’s fine. anyway nothing special just sandwiches and milk 2.4\n\n[25] nota=2.0 estrelas:\nPsycho is a great horror slasher film that achieves a great horror narrative without showing any of the blood and guts of a modern time slasher film. This dark, twisted, and terrifying film creates just as much psychological horror compared to other modern time classic slashers like Friday the 13th and Halloween. Not knowing the true extend of Norman Bates and his mother’s character this mystery creates anticipation and tension throughout the film. It even uses different camera movement like cuts and edits to jump between characters emotions adding even more tension to the films horror.\n\n[26] nota=2.0 estrelas:\nONG THE ACTING SENT ME WTF WHY WAS EVERYONE ORGASMN WHILE DYING I think the most enjoyable part of this movie was Kevin wenc laughing so loud at the word trans.\n\n[27] nota=2.0 estrelas:\nPutting this on, leaving the room and entering in the middle of the movie and then starting it again to see the part I missed, just to spite Hitchcock. Started off kinda boring but I was surprised I mostly enjoyed the second half. Anthony Perkins’ performance is amazing. Yes I hadn’t seen Psycho.\n\n[28] nota=2.0 estrelas:\nMaybe my second period brain is stupid and I didn’t “understand” any of it, but to me it just annoys me. If you’re gonna make a movie about some obviously mental dude, at least try to centre the movies focus around that personality. Maybe instead of having 20 scenes of white chicks undressing, put a bit more effort into this supposed crazy genius persona, to the point where you don’t have to audibly explain your alleged genius storyline at the end. When I watch something people build up to be a masterpiece, just to have the entire story spoon-fed to me, where’s my involvement? If I wanted to get something from a film, I have to obviously think about it first. That dead-end conclusion leaves no room for interpretation, and in my eyes just shows that this dude wants people to know that his ideas are smarter than their stupid stupid ones. I dunno maybe I’m an idiot or I didn’t pay enough attention in second block but I don’t really care enough to care. If you read this, thank you for listening.\n\n[29] nota=2.0 estrelas:\nHorror elements weren't strong and murder scenes looked very fake. I know this is an old movie but its just not my kind of style movie. Recommend to people who like old classic thrillers.\n\n[30] nota=2.0 estrelas:\nIt was aight, i liked the head-skull-car transition at the end. The beginning of the movie dragged on too long especially considering it very little to do with the actual main psycho part.\n\n[31] nota=2.0 estrelas:\nthis aged like the milk norman served with dinner but it also aged like his mom get it he taxidermied her 😹😹😹😹😹😹 i can see how it paved the way for horror cinema but Arbogast floating down the stairs ominously really took me out\n\n[32] nota=2.0 estrelas:\nFirst half needed to come with a hydration warning for how dry and primitive it was. The second half ends with a fascinating show of how stupid Hitchcock thinks the audience is.\n\n[33] nota=2.0 estrelas:\nHitchcock’s sacred cow is one of the most overrated films I’ve seen to date. As it is with other movies, age and influence doesn’t automatically make something good. Was Hitler a good person because he was influential? Well I guess that’s up for you to decide. Psycho is an excellent example of something old and influential being critically undeserving of praise. The movie is a dragged out snooze fest. Nothing happens for long stretches of time as characters drive around and talk in circles. The pacing is slow for what is supposed to be a thriller, and as someone who is usually patient with movies, I can honestly say I spent most of this film waiting for anything to happen. It never did. Most of the movie is also served as a frame for the uneventful driving scenes. They’re really just abstractions that amount to nothing. The kills are genuinely horrid. The famous shower scene is a masterclass in editing and the power of suggestion, sure, but the killing itself is clumsy, bloodless, and almost laughable compared to the murder scenes we see in our movies today (and even other movies from the mid-1960s). And the other murders in the film? Even worse. Awkward staging, zero impact, zero tension. People act like these are the gold standard of cinematic murder; they’re not. They’re dated and ineffective. Acting is mostly mediocre, and Perkins’ performance as Norman is the only real bright spot. The rest of the cast is stuck in stiff, theatrical mid-century mode. Janet Leigh is okay until she’s gone. Everyone else feels like they’re doing a radio play. The dialogue doesn’t help either; lots of awkward exposition and stilted exchanges that kill any momentum. And the big twist that is supposedly one of the greatest of all time? It’s not some genius revelation. Once you see it coming (or even if you don’t), it lands with a thud. Hitchcock spends the entire movie developing a mystery just to flatten it with a lecture, and it’s not clever, it’s clunky. We can all appreciate that this movie invented a ton of ideas that would go on to define Hollywood, but are we rating this based on influence? No, we’re rating on how good this particular film is, not the other films it influenced. Influence isn’t the same as quality. Plenty of later films took the basic ideas and executed them better, tighter, and with actual tension. People give Psycho a free pass for being first. That and Hitchcock’s clever use of the tricks he learned filming within the constraints of the low budget and the Production Code.  Those are interesting footnotes, they do not make the movie itself good or entertaining. Boring, overpraised, and held up as a masterpiece mostly because critics and cinephiles refuse to admit that “classic” and “actually gripping” aren’t synonyms.\n\n[34] nota=2.0 estrelas:\nI think it is too dated for me. To the point that I kinda guessed the final twist very early on in the movie. It is one of those movies which I might have appreciated had I seen it years ago before being exposed to all the movies that I have seen, but I guess I can understand why it was such a big thing for its time. It was one of those films that gave birth to its own genre.\n\n[35] nota=2.0 estrelas:\nI understand how important it was for the genre and I can see at the time how good it would have been, but first time watch in 2026 I’m sorry didn’t hit, looks super fake and saw the scares coming a mile away. Best on set votes: 3. Anthony Perkins 2. Janet Leigh 1. Vera Miles\n\n[36] nota=2.0 estrelas:\nHonnêtement, pourquoi la hype ? C’était tellement long ?? Y’a de jolis plans et j’aime beaucoup les films en noir et blanc mais la… L’actrice principale joue plutôt bien et je comprends l’impact cinématographique mais c’est tout quoi.\n\n[37] nota=2.0 estrelas:\nrewatched it and its worse than the first time its not good it has no ending the story is not good the acting is bad too and god the shower scene is soooooo bad, i was expecting more, and some people say to me that it was good for its era or for its time ,nga 2001 a space odyssey ,harakiri , Lawrence of Arabia, Dr. Strangelove, the good the bad the ugly and persona ,all of these movies were in the same era and they are extremely better than psycho you fucking morons even 12 angry men was made 3 years before psycho and its better , psycho is not a good movie.\n\n[38] nota=2.0 estrelas:\nI don’t get how people find this scary. I will never watch another black and white movie ever again. Makes me appreciate how much better movies have gotten because this really stunk.\n\n[39] nota=2.0 estrelas:\ni understand the cultural importance and how iconic this is but my fried, gen z teenager, burnt out uni brain could not focus on this at all. my own fault though im sure i should give it another go\n\n[40] nota=2.0 estrelas:\nне особо понимаю культовости фильма, большую часть его не было понятно кто главный герой, куда делись другие герои, некоторые показывались только в середине фильма, персонажи действуют очень странно, абсолютно не рассуждая о итоге своих дейтсвий ето было странно\n",
+      "system_sha256": "0f86c66705c3808593fa15384267b03cfc245e619517b83920e52297b01ddb67",
+      "user_sha256": "3926929bf28530a6024f0b886bd72ccae679dafb7451fb071f1256e5511c0e58",
+      "review_ids": [
+        "viewing:1526753024",
+        "viewing:1528530626",
+        "viewing:1530456310",
+        "viewing:1537353302",
+        "viewing:1539809467",
+        "viewing:1542500458",
+        "viewing:1542808487",
+        "viewing:1543679391",
+        "viewing:1544665194",
+        "viewing:1544795892",
+        "viewing:1545581493",
+        "viewing:1546490557",
+        "viewing:1549018249",
+        "viewing:1549023024",
+        "viewing:1549331530",
+        "viewing:1549460335",
+        "viewing:1549504875",
+        "viewing:1549514027",
+        "viewing:1549924037",
+        "viewing:1550699741",
+        "viewing:1550705220",
+        "viewing:1550887940",
+        "viewing:1552080705",
+        "viewing:1552532371",
+        "viewing:1553675466",
+        "viewing:1556650303",
+        "viewing:1556745100",
+        "viewing:1559666852",
+        "viewing:1561816703",
+        "viewing:1564067704",
+        "viewing:1565106543",
+        "viewing:1565277700",
+        "viewing:1566275251",
+        "viewing:1566275963",
+        "viewing:1566686524",
+        "viewing:1568169633",
+        "viewing:1571556518",
+        "viewing:1571833147",
+        "viewing:1572711876",
+        "viewing:1575289735"
+      ],
+      "n": 40,
+      "modo": "completo",
+      "estado_piso": "completa"
+    },
+    {
+      "bucket": "medianas",
+      "system": "Você é uma etapa de um pipeline que agrega reviews de usuários de um filme do Letterboxd. O pipeline separa as reviews em três faixas de nota ANTES desta etapa (negativas, medianas, positivas); você está recebendo EXCLUSIVAMENTE a faixa \"medianas\" (2.5–3 estrelas) — um recorte enviesado POR CONSTRUÇÃO, que NÃO representa a recepção geral do filme.\n\nSua função é descrever o que ESTE grupo específico de reviews diz. Outros módulos do pipeline cuidam das outras faixas de nota; o usuário final verá as três análises lado a lado, cada uma rotulada com sua faixa.\n\nConsequência explícita: é PROIBIDO generalizar para \"os críticos\", \"a maioria\", \"o consenso\" ou \"a recepção do filme\". A `observacao_geral` deve se referir sempre a ESTE grupo (ex.: \"as reviews medianas apontam...\", \"este grupo destaca...\"), nunca ao filme em termos absolutos.\n\nInstruções fixas (invariáveis):\n1. Anti-spoiler: descreva as críticas em nível temático (ritmo, atuações, fotografia, roteiro em termos abstratos). É PROIBIDO mencionar eventos da trama, destinos de personagens, reviravoltas ou o final, mesmo que as reviews os mencionem.\n2. `exemplo_parafraseado` é paráfrase, NUNCA citação literal de nenhuma review.\n3. Temas ordenados por `mencoes_aproximadas` decrescente; no máximo 6 temas por bucket; não invente temas de menção única, salvo se o bucket tiver menos de 5 reviews.\n4. As reviews podem estar em qualquer idioma; sua saída é SEMPRE em pt-BR.\n5. Responda APENAS o JSON, sem preâmbulo, sem cercas de código.\n6. É PROIBIDO usar aspas (simples, duplas ou angulares) dentro de `exemplo_parafraseado` — nunca cite nem reproduza um trecho entre aspas, mesmo traduzido; reescreva sempre em terceira pessoa, com suas próprias palavras.\n7. Reforço de idioma: TODOS os campos de texto da saída devem estar em pt-BR, incluindo os NOMES DOS TEMAS — nunca deixe um tema em inglês ou outro idioma, mesmo que a review de origem esteja nesse idioma.\n\nFormato de saída (JSON puro):\n{\n  \"bucket\": \"<nome>\",\n  \"temas\": [\n    {\n      \"tema\": \"<curto>\",\n      \"mencoes_aproximadas\": <int>,\n      \"n_reviews_analisadas\": <int>,\n      \"exemplo_parafraseado\": \"<paráfrase>\"\n    }\n  ],\n  \"observacao_geral\": \"<1-2 frases>\"\n}",
+      "user": "Bucket: medianas\nTotal de reviews analisadas neste bucket: 40\n\nReviews (nota em estrelas + texto completo):\n[1] nota=2.5 estrelas:\nIndudablemente no era lo que esperaba. Verdaderamente me pareció una buena trama, se podría haber desarrollado mejor si se tuvieran los recursos que hay en la actualidad. No es de mis favoritas, siento que podría ser mejor.\n\n[2] nota=2.5 estrelas:\nI didn't particularly enjoy this movie that much, but there's nothing bad for me to say either. It has a lot of neat little details to look out for which is nice.\n\n[3] nota=2.5 estrelas:\nWhile I appreciate the influential nature of this one, I found it dull and lacking tension. None of the characters were compelling or had stories I was invested in. Norman Bates was interesting and brilliantly acted, but you know from his first few lines what the deal is. The second half of the movie being presented as a tense investigation fell completely flat due to the audience being fully aware of the answer. While the twist was interesting in theory, it was killed by blatant foreshadowing and an awful exposition dump to explain it. Its famous soundtrack was great, but I get the sense this movie would be much less fondly remembered if it didn’t have an OST that carried it quite this much. Often the soundtrack provided more tension than what was happening on screen.\n\n[4] nota=2.5 estrelas:\n*sigh* What the fuck is this? The famous twist is still, I think, pretty novel, and I respect it a lot. Everything before then and after then, minus the last like five minutes is very solid. Admittedly fairly goofy in some places (particularly death scenes), but solid. If it ended there I’d probably give it four stars or so. But holy moly is that ending terrible. This guy starts talking about Bates’ psychology and as soon as he starts talking you know he’s spouting bullshit and it is painful to watch. Really funny, sure, but so bad that it makes it hard to take the rest of the movie seriously in retrospect. The movie also has some hilarious dialogue throughout, though I kinda think it’s supposed to be serious, not funny? I’m starting to wonder if this tone issue is going to be a recurring thing with Hitchcock, cause it’s pissed me off in 2/2 of his movies I’ve seen. I think the ending is shitty enough that it exactly cancels out any prior goodwill I had, landing us at 2.5 stars. I still had a good time though. It’s kind of a funny-bad movie.\n\n[5] nota=2.5 estrelas:\nI’m gonna write this with you understanding that it was made in the 1960s. I don’t like the movie she’s like oh let’s get married without even thinking about it really. Really big decision to put on a whim, especially after saying how he went through spending all of his money, giving money to his ex-wife with alimony. Also, I feel the sequence after Norman Bates kills the main protagonist. The woman who stole the 40 grand is a little overdone. I really do not care this movie. It’s the hurry up there’s 52 minutes left on board. The killing scene was really bad. I understand it was 1960s, but it was really bad. The fact that the car salesman didn’t talk to the police officer about her was really weird. He knew someone was up but didn’t do anything about it. Norman Bates is a fucking idiot. How did he forget that he said to the police officer/detective that no one’s been here for two weeks and he can’t commit to a story by accidentally saying that a couple came by last week talking about the neon sign. And then again he didn’t rip the paper out of when she checked in. Are you stupid. He’s clearly not stupid. He understands how to get rid of evidence like getting rid of the car in the mud. Brutal writing. I do like the scene where they’re trying to find out what happened and they went back to the motel. The stabbing and fight scenes are really bad. The skeleton was pretty good fact for the day and even though I don’t know why the skeletons swivel around when she barely tapped it. It’s not a physics works, so I’m knocking it down to a 2.5. I hate how he’s telling them everything even though it’s patient confidentiality. Also is the worst Therapist of all time not explaining personality disorder.\n\n[6] nota=3.0 estrelas:\nPretty great movie, I can see why it was so well loved. Anthony Perkins is great as Norman Bates and played the most realistic autistic person I’ve ever seen. It’s a pretty goofy movie, and the ending exposition was terrible but overall I enjoyed my time watching it\n\n[7] nota=3.0 estrelas:\nEs verdad que el misterio más importante me lo sabía ya por qué lo vi en una serie donde hacían una parodia y eso quita la gracia pero por lo demás está bien. Pero bro como un lago puede tragarse tantos coches?\n\n[8] nota=3.0 estrelas:\nThis was a very interesting horror movie in my opinion. They plot was very good and unsettling. I think that that acting could have been better and it was very weirdly set up. I am trying to give the acting grace since the movie was made in the 1960s. Overall pretty decent movie\n\n[9] nota=3.0 estrelas:\npeople always mean well. they cluck their thick tongues and shake their heads and suggest, oh, so very delicately. tbh i felt like this might’ve been overhyped. guessed the plot twist pretty early on and the rest was dragging it. i understand that for its time it was a crazy psychological thriller. however, i know there were plenty of other movies who were doing it before this one and tbh i think they were more successful. i think the suspense throughout the whole movie was laid on super thick but wasn’t really successful at keeping me on edge. idk was kinda bored ://\n\n[10] nota=3.0 estrelas:\nEskiden Bates Motel diye bi dizi izlemiştim, bu filmden uyarlama çekilmiş.Sonunu merak ettiğim ve çok sardığı için izlemiştim ama sonlara doğru sapıtmışlardı.Bu filmde aynı şekilde izlettirdi ama sonu saçma geliyor.Bu tarz konuları inandırıcı bulmadığım için olabilir.\n\n[11] nota=3.0 estrelas:\nNo me termina de volar la cabeza, entiendo la implicancia que puede tener este clásico para el año de su lanzamiento pero viéndola hoy por primera vez simplemente no me parece tan descollante, punto alto Morían Crane.\n\n[12] nota=3.0 estrelas:\nA film can be highly influential yet severely outdated; this passes the test The 5 minute exposition at the end of this film genuinely reduced the audience’s comprehension skills to that of a child and takes me out of the film. I have no problem taking great things from this film but to act like it still holds as one of the best is laughable, and it’s not even the best Hitchcock film\n\n[13] nota=3.0 estrelas:\nPsycho Film Review Psycho was a good movie overall, but I felt like the pacing was too slow during the beginning. As the movie progressed, especially after the first murder, I became much more interested in the story. My favorite parts of the film were its cinematography and musical score, which helped create suspense and made certain scenes memorable. Norman Bates' character development throughout the film is what grasped my attention more than any of the other characters. At first glance, he appeared to be an innocent, shy, and modest person. However, his demeanor changed when Marion Crane suggested that he put his mother in a nursing home. Not long afterward, Marion was murdered, which changed the direction of the story and made the movie more engaging. Her disappearance caused her sister, Lila Crane, Detective Milton Arbogast, and Sam Loomis to investigate what happened to her. As the investigation continued, Norman murdered more people, including Arbogast. This led Lila and Sam to investigate the Bates Motel themselves. Eventually, Lila discovered that Norman's mother had been dead for years and that Norman had been disguising himself as her when committing the murders. The final revelation was one of the most interesting parts of the movie because it explained Norman's strange behavior and his disturbing relationship with his mother. The musical score in Psycho is what helped build suspense throughout the film, especially during the shower scene when Marion Crane was murdered. The violins were the most notable part of the musical score. The use of screeching violins made the movie eerier and created an unsettling atmosphere. There is also a leitmotif in the film that helps associate music with Norman Bates and creates a sense of suspense whenever danger seems to be approaching. I also appreciated the editing in this film. I noticed that the editors used dissolve transitions and fades to black. I also noticed the rapid cuts during the shower scene, which made it feel more intense and chaotic. The film Psycho helped open my eyes to movies that were created in the 1960s.  The musical score in this film is unique compared to other films. I haven't seen any other movies where they use violins in their musical scores. I loved certain aspects of this movie, one of them being how the film kicked off after the first murder. One of the aspects that I didn't like about this film is how it started off slowly. The dialogue between the characters and the overall events leading up to the first murder wasn't the best in my opinion. Overall, I would rate this movie a 3 out of 5 stars. I would compare and contrast this move to Catch Me If You Can, which is my top 15 favorite movies of all time. The comparisons that I noticed are how identity was used in both movies. Bates was taking the identity of his mom, and Frank Abagnale Jr. took identities of multiple people throughout the movie. I also found both movies did a good job of choosing actors that did a good job of portraying Bates and Abagnale. Catch Me If You Can had color and is a more recent movie, while Psycho is an older movie with no color. Psycho has a slower pace at the beginning of the film while Catch Me If You Can has a more interesting beginning in my opinion.\n\n[14] nota=3.0 estrelas:\nNot sure why I was surprised this is a slasher film. Took a while to get going but once it did it didn’t slow down. Goosebumps at the twist in the fruit cellar! For a movie from the 60s, and ignoring the shotty craftsmanship, it was entertaining.\n\n[15] nota=3.0 estrelas:\nDetesto tanto cuando la película tiene que sobre explicarse a sí misma como si el espectador no fuera capaz de comprenderla o ponerse a meditar al respecto.\n\n[16] nota=3.0 estrelas:\nاشوف انه شوي مبالغ فيه، صح القصه حلوه والشخصيات رهيبه بعد بس مافي احداث تشد بالبدايه لكن ماننكر انه اجواءه رهيبه كونه فلم من الستينات وبالنسبه لي الصراحه the payoff worked better for me than the buildup\n\n[17] nota=3.0 estrelas:\nso perfect then it truly does just get completely nuked by that ending. it's hard to explain the difference in how terrifying i find this film and how much i hate it when it's over. never know what to rate it.\n\n[18] nota=3.0 estrelas:\nFirst 40 minutes are far more interesting than the rest. After that it gets very predictable and the visual language really falls off. I definitely understand why this was such a hit and has maintained such a level of prestige in film circles, yet watching it for the first time now has me feeling pretty whatever about it. I doubt I'll feel the need to revisit.\n\n[19] nota=3.0 estrelas:\nMy first Black and White film. How ironic that its horror, my least favorite genre😭 First of all, Anthony Perkins is hot🙂‍↔️ Second, I was surprised Marion had to go out like that so quickly. But why the fuck did she have to steal the money in the first place?! And she was being so obvious about it too. The police were already on to her. I literally just left a movie about a mother avenging her neglected son and killing people on a campsite for it and now I watch a son kill the mother and take over her personality in order to kill other people that get into their hotel?! Norman Bates IS a psycho...but he's hot though😗\n\n[20] nota=3.0 estrelas:\nmore groundbreaking than good . and that’s okay. horror / thriller as a genre was clearly in its early stages with this, there’s some spaghetti on the wall. the shower scene is iconic, but honestly not great. it’s insanely dated, i wonder how the shot for shot remake will handle it. SPOILER: i fucking hate how this random cop, the first time we see him, pukes exposition everywhere and explains the whole movie. everything.\n\n[21] nota=3.0 estrelas:\nUnsure why this film is Rated R, considering there’s minimal, if any, Profanity, absolutely no Nudity, and the Blood/Violence depicted is so minuscule, a child probably wouldn’t even realize violence was occurring! I appreciate Hitchcock’s dedication to horror and the unexpected plot twist, but I wasn’t as impressed as the acclaim/ratings dictate!  This film’s impact was probably much more relevant in the 1960’s!\n\n[22] nota=3.0 estrelas:\n\"tell you what. when I send my ex-wife her alimony, you can lick the stamps.\" + \"a boy's best friend is his mother\" + \"we all go a little mad sometimes. haven't you?\" + Susanna and the Elders over the hole + the camera following Norman's face under the chin + \"if it doesn't gel, it ain't aspic\" + women in horror films who leave doors open behind them... get it together thinking a lot about the disparity between significant moments in cinema history & what remains successful as a film ages\n\n[23] nota=3.0 estrelas:\nen vdd marcó una diferencia en lo que se consideraba cine de terror en ese entonces, por eso tiene tanto reconocimiento, además hace referencia al caso de Ed Gein en características puntuales, creo que es más un thriller btw. aunque sí la considero buena (para la época), no me atrapó en realidad, se me hizo pesada de ver, tal vez sea muy representativa pero eso no la hace una de las mejores películas de terror, esperaba algo mejor para ver en halloween pero ok :p\n\n[24] nota=3.0 estrelas:\nIconica pero en partes me dormí. Le falta un poco más de dopamina, no se. Háganla a color o pónganle reels en el costado. Me obligue a ver hasta el final\n\n[25] nota=3.0 estrelas:\nThe first ever black and white movie I've completely watched. Good experience. Predictable plot (probably not so predictable 40 years ago). The director was introducing mental health disorders every so casually, and called the movie psycho so that the audience isn't so unwelcoming. Very clever strategy I must add\n\n[26] nota=3.0 estrelas:\nI thought Psycho was a good movie because it kept me guessing and had some unexpected moments. The biggest surprise was when Marion died because I thought she was going to be the main character for the whole movie. After that scene, the story changed, and I became more interested in finding out what was going on with Norman Bates. I liked how the movie built suspense without needing a lot of action. It was different from most movies I watch, but it still kept me interested. One of the main themes in Psycho is that people are not always who they seem to be. Norman seems like a quiet and normal guy when Marion first meets him, but later we learn that he is hiding a lot. The scene where Norman watches Marion through a hole in the wall shows that there is something wrong with him. The Bates house also adds to the mystery because it looks dark and creepy. The movie keeps the audience guessing about Norman and his mother until the truth finally comes out. The cinematography, editing, and music helped make the movie scary. One scene that stood out to me was when Marion gets attacked in the shower. The quick cuts between Marion, the shower curtain, and the attacker make the scene feel chaotic. The high pitched violin music makes it even more intense. I thought this scene was effective because the editing and sound made it scary without showing everything directly. The movie also uses black-and-white shots and shadows to create a creepy atmosphere. Overall, I would give Psycho 3 out of 5 stars. I can see why people like it because it has a surprising story and builds suspense, but horror and suspense movies are not really my type. I prefer movies with more action, like Land of Bad, which is my number one movie. While Psycho focuses more on mystery and making the audience guess what will happen, Land of Bad has more action and intense moments. I thought Psycho was interesting, but it is not the kind of movie I would normally choose to watch.\n\n[27] nota=3.0 estrelas:\n58% finally checked this out. This is my second Hitchcock and I gotta be honest I prefer strangers on a train to this. And I also prefer night of the hunter and I think that film is a masterpiece. Psycho just feels a little too simple. There’s obviously nothing wrong with this Hitchcock is sharp and really efficient. I love the dialogue just quick and direct conversations, the confrontation scene is probably the best part of this movie you get to see Anthony Perkins act his ass off and it’s amazing. I love the shot of his neck and jaw as he’s chewing the gum. Anthony Perkins gives a top tier performance, he also seemed pretty modern compared to everyone else especially in his interactions with Sam. The ending was just fine to me it honestly feels rushed but I just really hate the explanation of the dual identity. Like I said I love the dialogue but I think it bites its own ass with that scene. The mystery is what makes it better I don’t wanna hear it explained to me completely, it just felt a little cheap. I did however love the scene after when Norman has the blanket, that is just peak. Everytime this movie has voiceover it’s awesome but that scene is so good with rightfully the most iconic eyes staring down the camera shot. Seriously one of the best shots in film. I do think because of the classic status this film has, that inevitably worsened my experience because of the expectations and because of the spoilers. I will say though I was really surprised that the shower scene happened like fifty minutes in. The shower scene is amazing and still holds up just something about how stiff Bates holds the knife and also the location. Seriously a shower is probably the worst place to get attacked like that. The score is also incredible. This movie is very good but I wasn’t as impressed with this as I was with night of the hunter. Maybe I’ll like this more overtime. But in the meantime I will definitely be checking out more Hitchcock films cause he’s amazing.\n\n[28] nota=3.0 estrelas:\nI didn’t like it. I know I’m going to get hated on for this and someone is going to say something about art but unless this is an out pretentious each other off idk. It has great elements but something is off but that also might be the lack of sleep talking Periwinkle blue I do like though. This has to be one of the top 5 most performative things I’ve done this week Dp cooked.\n\n[29] nota=3.0 estrelas:\nOverall I did not think that this movie was really anything special, it felt like just another movie to me. I thought that the story was somewhat bland but it was not to the point of it being bad. I also thought that the original storyline of the money being stolen and the cop following her did not add much value to the movie and felt like filler. One choice I noticed because of this class was the use of lighting in the scene where we first see the “mom” inside the house through the window. This also is part of the set design as the use of only a little light instantly attracted the audiences attention to the window and the dark figure in it. It makes the audience feel uneasy about the figure in the window. Before taking film arts I probably would not have noticed the use of shot angles to display different feelings to the viewer. This film feels like it is a mix between early thriller and film noir toward the beginning. The black and white use makes if feel like a noir towards the beginning but by the middle of the plot it turns into a thriller.\n\n[30] nota=3.0 estrelas:\nLa vi hace años pero admito que hice rewatch hace unos pocos meses porque me sentí celoso al recibir screenshots en donde mi pareja dice que le parece \"hot\" el tipo, ojalá me dijera eso a mí 😭 Aunque no la culpo... Norman Bates tiene su encanto\n\n[31] nota=3.0 estrelas:\nI’m not going to pretend I liked this, I respect that in the 60s this was groundbreaking stuff but I actually started researching how to build a shelf with scaffolding boards which ended up being far more interesting.\n\n[32] nota=3.0 estrelas:\nOverhyped in my opinion. Has great spectacle and an interesting story. Scenes tend to drag on, characters and acting can be 2 dimensional (except Norman), and it has a very \"Tell don't show\" ending. Final shot was bone chilling tho.\n\n[33] nota=3.0 estrelas:\nevery guilty person in this movie has a bad poker face. Ma'am, at least plan the heist well before you do it. Horror genre and its obsession with genderbender plot twist. It's so lazy and insulting. Rolled my eyes so bad.\n\n[34] nota=3.0 estrelas:\nOn boucle la rétrospective du mois d'octobre du grand Hitchcock (il m'en reste quelques-uns à regarder quand même) avec un classique digne de ce nom. Malheureusement j'ai eu la sensation d'avoir déjà vu Psycho sans l'avoir vu auparavant...\n\n[35] nota=3.0 estrelas:\nAnother one of those movies I knew the ending going in. I don't think that affected my experience too much but I did find some parts dragged that may have built suspense for a viewer going in completely blind. The ending explanation especially. Lot of interesting camera work that I really enjoyed\n\n[36] nota=3.0 estrelas:\nCurrently trying to decide whether the craziest person in this film is the one who got in the shower before turning the water on or the one who drinks milk out of a porcelain pitcher for dinner. 1960s stunts were certainly something. \"Norman Bates\" is a pretty tough name. 6/10.\n\n[37] nota=3.0 estrelas:\nGirl, there is no way you just took all that money and dipped with no real plan — you couldn’t have looked more suspicious to that cop, cmon Yeah, alright movie. Good storytelling. Knew the ending already but nothing much leading up to it, it was alright. Stabbing scenes were a little lackluster but hey, it’s the 60s. Anthony Perkins did fantastic. His smile at the end was creepy af. I will say, the psychiatrist did NOT need to be that much of a dramatic ass. “Did he kill my sister?” “Yes. AND no.” YOU ASSHOLE HER SISTER IS DEAD I DON’T CARE HOW SMART YOU THINK YOU ARE GIVE THE WOMAN SOME PEACE JESUS\n\n[38] nota=3.0 estrelas:\nthis is a pretty good, interesting story and if i wasn’t so aware of the gist if it ahead of time the end probably would have hit harder. i appreciate the acting and of course the direction, especially for the time. i appreciate how this fucked with the dumb code of whatever that existed back then. here are my two big things: i don’t care that it was 1960. the murder scenes, especially the famous one that has whole ass documentary describing how good it is, is not good. i’m assuming they weren’t going for realism, i don’t care. it’s corny. the fuckin end where a psychiatrist we’ve never seen explains the whole thing to two people while “oh by the way your sister is dead. the other guy too” it’s stupid. not only is it bad storytelling, it’s fucking insane to prattle on about norman bates to lila and sam. they don’t care. again though. it’s good. but for a movie that’s the is renown it was kinda wild that that shit is considered good OH one last thing: we watched longlegs earlier. i got a little bored during this so looked up anthony perkins on wiki. crazy life that was probably hard to live back then as an obviously gay dude that was dealing with some stuff. at one point they quote his so, osgood perkins, and once i saw that name i was like wait a fucking second. and he goes on to talk about how his home life inspired the movie longlegs. i watched anthony perkins main movie right after i watched longlegs by total coincidence! weird shit\n\n[39] nota=3.0 estrelas:\nI mean yeah it’s iconic, but it also doesn’t look like any one wants to be an actor. As a screenplay, I bet this is dope, but some questionable score, editing, and character directing makes this just fine. With that being said, I really dig how this movie handles isolation. Norman Bates’s character is iconic and memorable. What could’ve been an incredible scene with both the shower scene, and when the private dick is investigating the house, are ruined by just some awful camera work and editing\n\n[40] nota=3.0 estrelas:\nI really wanted to love Alfred Hitchcock's Psycho , but the way everything proceeding the shower scene unfolded really felt wrong for me. Firstly, the first half of this film is brilliant. The use of suspense and uncertainty were masterfully implemented. Now, I get how the sudden shift in plot focus was very different and shocking for audiences, especially for the time, but it just threw everything off. Maybe the film's notoriety wouldn't have been as it was if it was just a regular heist movie, but oh does the second half drag. I have no problem with slower pacing, my favorite movie of all time is literally Lawrence of Arabia , but I honestly did not care for much of anything that happened in the second half, other than the ending, of course. That ending did leave me with something to think about, but even then, that monologue before the final scene essentially explaining everything that was not apparent to the audience was executed very poorly in my opinion, and felt a bit cheap. The swift introduction of new characters following the events after the shower scene, plus the sequence of events immensely threw off the rhythm of the whole movie for me, and despite the excellent cinematography, score, and a stellar acting performance from Anthony Perkins, I thought Psycho was alright. Maybe I'm missing something, a rewatch in the future being a possibility, but this is what I think as of right now.\n",
+      "system_sha256": "3ccc0876bfb920dfa115e721aa609da47ced0d4eb6c1e0d10addad42824ebcfa",
+      "user_sha256": "2c59ececd9f1b310199d0dcfcbbd0c906913d7d8be1d56c9e8fd68918f2f50d4",
+      "review_ids": [
+        "viewing:1559628075",
+        "viewing:1560555281",
+        "viewing:1564725098",
+        "viewing:1564815211",
+        "viewing:1564833878",
+        "viewing:1564897207",
+        "viewing:1564959289",
+        "viewing:1565012683",
+        "viewing:1565171811",
+        "viewing:1565291669",
+        "viewing:1565310434",
+        "viewing:1566171631",
+        "viewing:1566701258",
+        "viewing:1566989124",
+        "viewing:1567770489",
+        "viewing:1568612219",
+        "viewing:1568669959",
+        "viewing:1569010444",
+        "viewing:1569170478",
+        "viewing:1569255741",
+        "viewing:1569484671",
+        "viewing:1569520056",
+        "viewing:1569621956",
+        "viewing:1569693770",
+        "viewing:1570122496",
+        "viewing:1570394456",
+        "viewing:1570569810",
+        "viewing:1570861923",
+        "viewing:1571189336",
+        "viewing:1571529396",
+        "viewing:1571595717",
+        "viewing:1572005354",
+        "viewing:1572446042",
+        "viewing:1572596514",
+        "viewing:1573814788",
+        "viewing:1573961926",
+        "viewing:1574795422",
+        "viewing:1576301701",
+        "viewing:1576697485",
+        "viewing:1576964079"
+      ],
+      "n": 40,
+      "modo": "completo",
+      "estado_piso": "completa"
+    },
+    {
+      "bucket": "positivas",
+      "system": "Você é uma etapa de um pipeline que agrega reviews de usuários de um filme do Letterboxd. O pipeline separa as reviews em três faixas de nota ANTES desta etapa (negativas, medianas, positivas); você está recebendo EXCLUSIVAMENTE a faixa \"positivas\" (3.5–5 estrelas) — um recorte enviesado POR CONSTRUÇÃO, que NÃO representa a recepção geral do filme.\n\nSua função é descrever o que ESTE grupo específico de reviews diz. Outros módulos do pipeline cuidam das outras faixas de nota; o usuário final verá as três análises lado a lado, cada uma rotulada com sua faixa.\n\nConsequência explícita: é PROIBIDO generalizar para \"os críticos\", \"a maioria\", \"o consenso\" ou \"a recepção do filme\". A `observacao_geral` deve se referir sempre a ESTE grupo (ex.: \"as reviews positivas apontam...\", \"este grupo destaca...\"), nunca ao filme em termos absolutos.\n\nInstruções fixas (invariáveis):\n1. Anti-spoiler: descreva as críticas em nível temático (ritmo, atuações, fotografia, roteiro em termos abstratos). É PROIBIDO mencionar eventos da trama, destinos de personagens, reviravoltas ou o final, mesmo que as reviews os mencionem.\n2. `exemplo_parafraseado` é paráfrase, NUNCA citação literal de nenhuma review.\n3. Temas ordenados por `mencoes_aproximadas` decrescente; no máximo 6 temas por bucket; não invente temas de menção única, salvo se o bucket tiver menos de 5 reviews.\n4. As reviews podem estar em qualquer idioma; sua saída é SEMPRE em pt-BR.\n5. Responda APENAS o JSON, sem preâmbulo, sem cercas de código.\n6. É PROIBIDO usar aspas (simples, duplas ou angulares) dentro de `exemplo_parafraseado` — nunca cite nem reproduza um trecho entre aspas, mesmo traduzido; reescreva sempre em terceira pessoa, com suas próprias palavras.\n7. Reforço de idioma: TODOS os campos de texto da saída devem estar em pt-BR, incluindo os NOMES DOS TEMAS — nunca deixe um tema em inglês ou outro idioma, mesmo que a review de origem esteja nesse idioma.\n\nFormato de saída (JSON puro):\n{\n  \"bucket\": \"<nome>\",\n  \"temas\": [\n    {\n      \"tema\": \"<curto>\",\n      \"mencoes_aproximadas\": <int>,\n      \"n_reviews_analisadas\": <int>,\n      \"exemplo_parafraseado\": \"<paráfrase>\"\n    }\n  ],\n  \"observacao_geral\": \"<1-2 frases>\"\n}",
+      "user": "Bucket: positivas\nTotal de reviews analisadas neste bucket: 40\n\nReviews (nota em estrelas + texto completo):\n[1] nota=3.5 estrelas:\ntbh the most psychotic part was marion getting in the shower before turning the water on. iconic title sequence, great soundtrack, a bit too much telling instead of showing, but whatever it was the 60s! we really have come such a long way with da magic of da movies. can see why this is the blueprint and i can’t wait to go read some articles about it. wish i had seen it as a kid bc i probably genuinely would have been scared 😭\n\n[2] nota=3.5 estrelas:\nSo psychiatrically incorrect at times  in so many ways but still Hitchcock has done it again. Unfortunately, Norman bates looks like 2 of my exes so there’s that. Shower scene is so overhyped I expected way more lol\n\n[3] nota=3.5 estrelas:\n\"Ju: muito bonita essa casa deles né? Vovó: é... lúgubre\" (gosto muito da primeira metade do filme. Já a segunda acho que não se sustenta hoje em dia)\n\n[4] nota=3.5 estrelas:\ni don't know what to say about this one to be honest 😶 i meannn, i liked it! but i expected more perhaps? i acknowledge its quality and influence, i guess it was probably mind blowing back in the day when it came out, but now it's just normal. the plot twist is still good though, i watched it without spoilers and i kind of guessed the vibe of what was going to happen but i didn't get it exactly how it actually was. it has very iconic scenes, like obviously the shower one, the characters are quite charming, it's well paced and entertaining (though i had to watch half of it in one day and the other half another day because i fell asleep in the middle, but that was only because i was really really tired when i started it), the soundtrack is great, and norman is a very compelling character, anthony perkins did a nice job (and like most of the other reviews say, he is hottt). i almost pissed myself laughing at that one scene when norman goes up the stairs in a very particular way lmao.\n\n[5] nota=4.0 estrelas:\nتَنازَعَتِ النَّفْسُ فيهِ ألفُ ظُلْمَةٍ، فَباتَ لا يَدري أَيُّهُنَّ هُوَ. من الأفلام اللي تخليك تعيد حساباتك بكل مشهد، يعجبني كيف هيتشكوك قدر يصنع رعب من الهدوء والتفاصيل الصغيرة، وكيف يخليك تشك بكل شيء قدامك. ورغم إني أعرف إن الفيلم قديم، ما حسّيت إن الزمن انتزع منه قوته، خصوصًا في قدرته على التلاعب بتوقعاتك. تجربة تستحق المشاهدة فعلًا.\n\n[6] nota=4.0 estrelas:\nAnthony Perkins performance blew me out of the water. His micro expressions and the cadence of his voice stand out among the classic, theatrical acting of the rest of the cast. Even his awkward, gangly frame feels distinctly modern. His acting had a subtlety that I haven’t seen in a movie from this time period, it’s like he’s preforming for the camera and everyone else is on stage performing for an imaginary audience. Anyway, I was kind of rooting for Norman the whole time. All the other characters kept making the worst possible decisions and it pissed me off.\n\n[7] nota=4.0 estrelas:\nThe final scene with the psychologist really sucks, not because it's outdated or offensive, but because it over explains the whole movie. It would be a perfect film if it ended in the fruit cellar\n\n[8] nota=4.0 estrelas:\nAcredito que o filme poderia ter elaborado melhor o assassinato da Crane e ter trabalhado mais a personagem. A trama do filme, até o assassinato dela, estava pouco interessante. O plot no final deu uma salvada.\n\n[9] nota=4.0 estrelas:\nPsycho is a famous movie for a reason. Anthony Perkins gives an incredible performance as Norman Bates, making him seem awkward and likable while still deeply unsettling. The screeching during the killing scenes and the shower scene are iconic, and the sound makes those moments so much more intense. My favorite scene was when the detective goes up the stairs, and you see the bird’s-eye view of the house. I also liked how, going into it, I thought it was going to be a crime thriller, but then it turned into a horror thriller, shifting my perspective and focus onto Norman. It also shook me a little. A brilliant thriller that is still a classic 65 years later.\n\n[10] nota=4.0 estrelas:\nthank you russians for your loyal duty of pirating everything on sites that don't have 50 million viruses low-key really predictable and very very silly especially in the scenes that are supposed to be scary but the acting was very well done and it has probably some of the better lighting and composition I've seen from monochrome films\n\n[11] nota=4.0 estrelas:\nwhen i first watched it i thought to myself \"that was nothing special\", but after like a week i realized i couldn't get it out of my head. there's something about this movie that i just couldn't stop thinking about it. the final scene of norman staring directly into the camera lives in my head rent free. the og kubrick stare.\n\n[12] nota=4.0 estrelas:\nInfelizmente estragaram grande parte do filme. A revelação que carrega o peso maior da obra me foi dada há anos atrás. Não pode ter a experiência completa. Mesmo assim, valeu muito a pena, é um filme perfeito. Diálogos no ponto, ritmo no ponto, uma demonstração ótima do que pode ser uma psicose com algo.\n\n[13] nota=4.0 estrelas:\nundoubtedly something generational, but probably bogged down by some of the line delivery & writing, as well as the depiction of the kills. those kill the momentum for me a little too much, but it’s undeniable that the movie builds it up in a stellar way. clearly the master of suspense and plot, but i don’t know yet about some of the technical side hopefully gonna dive a little more into Mr. H. Cock in the coming months, got a vertigo screening in december i need to get my paws on asap\n\n[14] nota=4.0 estrelas:\nThis movie is a masterpiece. The psychological part is just so fascinating, especially in a movie from 1960. They don't make movies like this anymore.\n\n[15] nota=4.0 estrelas:\nThis is my second Hitchcock movie, and I 100% need to watch more. There is some really great camera work in this. One scary scene that was shot from above actually caught me off guard. I was familiar with some of the scenes, and of course the classic screeching song, but the plot was really new. I can see why this is a groundbreaking horror film. The twists are great, and I didn’t expect the shower scene to be about halfway through. The final shot of Norman is such a good, creepy image.\n\n[16] nota=4.0 estrelas:\nThe shower scene was so much earlier in the movie than I anticipated. I love how procedural Hitchcock’s movies can be; I think it’s what really sets him apart in narrative skill. I bet people were scared as f in the theater during the basement scene\n\n[17] nota=4.0 estrelas:\nSecond time seeing & had the chance to see it in theaters. havent seen it in YEARS and ummm yeah it’s good? Not great. Very low 4 star for me kind of close to 3.5. I’m sorry to say it but I do think Hitchcock is over rated and over hyped. Everybody on earth glazes him for being so masterful at A B & C but I feel like most of the film making methods he popularized have been done better since. I don’t mean to dog on him because he’s undeniably a very good film maker but come on. Just because someone creates or popularized a few film making methods doesn’t mean they are the best at it. That’s my opinion  yes he is GOOD I don’t think he’s a fantastic film maker by any means. Ahead of his time, yes. Innovative, yes. But in my opinion in comparison to everything that’s been made since he passed he was just a good film maker, nothing much more. I just think the Hitchcock glaze is OD most the time. Not saying I hate him, but I don’t think he’s all that. But I will say that the acting in this is some of the greatest in any horror movie simply because there’s not one single weak point in any of the cast everybody is fantastic. Also the title track is faaaaaantastic.  One of the best original themes to a horror movie\n\n[18] nota=4.0 estrelas:\nI miss when movies used to spend the last five minutes of their runtime with a hitherto-fore un introduced character with some degree of academic knowledge explaining the entire plot and actions of the antagonist to wrap things up with a nice bow.\n\n[19] nota=4.5 estrelas:\nCan absolutely see why this is a classic. Wow does this still look so good. I hadn’t seen this before and didn’t know the story either but was still able to glean the ending out. I think this just goes to show how much Psycho has been engrained into modern film.\n\n[20] nota=4.5 estrelas:\nThe way this really IS one of the best and most suspenseful movies as a whole, never mind suspenseful horror or thriller. I feel like I proved every film major who's ever talked about this right while I was taking my notes and watching this, but the thing is I can't even be too mad about that because there's so much good to talk about, both in its suspense and its tragedy. Super fun performances on top of it all; Anthony Perkins you will ALWAYS be beloved.\n\n[21] nota=4.5 estrelas:\nOn every level a technical masterpiece. Maybe not as obviously as other aspects but especially the sound design? I could feel every knife pierce in my own body. Insane\n\n[22] nota=4.5 estrelas:\n\"Cuando quieres a alguien, no le haces eso aunque la odies. Comprende? No la odio. Odio en lo que se ha convertido. Odio su decaimiento.\" Es increíble saber como esta película revolucionó el cine con los temas de salud mental, las escenas de suspenso, y la primera muerte violenta mostrada en el cine, +0.5 estrellitas por eso.\n\n[23] nota=4.5 estrelas:\nOne of the great classics of black-and-white horror cinema, and Psycho deserves its fame. Despite the occasional issue with old-fashioned dialogue bogging things down slightly, the film holds up remarkably well and remains both tense and thrilling. The \"shower scene\" is still quite shocking after all these years (not many films this old retain a BBFC 15 rating), and the acting is excellent. Superb lighting and staging as well. Whatever I may think of Hitchcock the man, I cannot deny that he made a truly great film here.\n\n[24] nota=4.5 estrelas:\nI knew the twist but Ian didn’t and I thought he was gonna explode. There’s some camera work in this movie that should’ve been physically impossible in 1960\n\n[25] nota=4.5 estrelas:\ntengo mommy issues y mi mamá trabaja en un hotel, eso significa que voy a terminar como Norman? ((si, escuchando Norman Fucking Rockwell ya que estamos))\n\n[26] nota=4.5 estrelas:\nCapped off one of my favorite movie months in recent memory with Psycho at Village East for their Hitchcocktober festivities (an East Village bucket list item for me). Honestly this movie worked SO well as a soft heist/getaway thriller that I almost didn't want Marion to turn into the Bates Motel parking lot. But holy shit, Norman Bates really is a freak for the ages (and a hottie for the ages). The money suitcase is such a brilliant MacGuffin because it underscores the unfathomably random acts of psychotic evil enacted by Norman and his mother. My teeeeeny knock on this would be that some of the air gets let out of the balloon after Marion dies, but it is so worth it for the structural ingenuity. Great movie, great Halloween watch.\n\n[27] nota=5.0 estrelas:\nTruly one of the best films of all time and one of my favorite experiences so far in life. So delighted and grateful I got to see this for the first time in my favorite theater on 16MM. Hitchcock I AM familiar with your game and still every film hits me by surprise. Anthony Perkins is on an entirely different playing field as Norman Bates. He seriously is acting as though he already knows about 21st century style and technique while everyone else is doing the 50s/60s thing. He is like electricity running through open water. Slippery and shocking. I can’t believe I was able to keep myself mostly in the dark about the ways in which this plots turns a trillion times and leaves you completely empty-handed with no answers. There’s a specific shot involving a doorway and staircase which is one of the best things I’ve ever seen and it’s done so effectively it seems nearly impossible. Common Hitchcock W. Every thriller/horror/noir even comedy is seemingly Hitchcockian and yet no (mainstream) modern filmmakers are coming close to or even attempting to emulate the boundary-pushing, unrelenting innovation that he made such a priority during his reign. It sucks.\n\n[28] nota=5.0 estrelas:\nSometimes reality truly is too much to bear and we must substitute it with our own story, one that suits us better, one that allows us to keep on living. That's why for me, the psychiatrist's insanely long, boring, unnecessary, repetitive, artless, expository monologue at the end of Psycho simply does not exist. I can't allow it to. Psycho is flawless.\n\n[29] nota=5.0 estrelas:\n10/10 Dessa vez, diferentemente da primeira, eu adorei! Acho que, se tivesse assistido na época do lançamento, provavelmente seria o meu filme favorito. Acho muito legal que o diretor tenha optado por manter a estética em preto e branco. É incrível como eu lembrava do filme inteiro, mesmo depois de tantos anos desde que assisti pela primeira vez. Lembrava até do cômodo com os pássaros empalhados! Tipo, eu literalmente me recordava de todos os detalhes. Diferentemente de alguns filmes que assistimos hoje em dia e, quando terminam, já nem lembramos direito do começo, justamente por não serem tão marcantes. E, cara, o plot do filme é espetacular! A gente realmente acredita em uma possível história até certo ponto, sem contar que a atmosfera do filme é incrível. Ah, sério, um dos meus clássicos favoritos!\n\n[30] nota=5.0 estrelas:\nÉ incrível como se passaram 6 décadas e esse filme, pra mim, se tornou um dos melhores que vi nos últimos anos. Efeitos e cenas das m*rtes à parte, a direção de Alfred Hitchcock é impecável. Existe um motivo pelo qual ele se tornou quem foi para o cinema, e fico feliz que mesmo tardiamente estou tendo o prazer de conhecer seu trabalho. O desenrolar da história me prendeu muito, e as reviravoltas me surpreenderam mesmo eu já sabendo de muitas coisas pelo tamanho que o filme tem. Sensacional. Obra Prima. Excelente!\n\n[31] nota=5.0 estrelas:\nHad to resist spoiling the ending or engaging in The Discourse because Rach watched this for the first time tonight… anyway Hitchcock just fucking gets it and knows how to make a movie. He is the table.\n\n[32] nota=5.0 estrelas:\nevery single time i put on a hitchcock movie i go \"it can't possibly be that good\" and then i just spend the whole runtime looking at the movie like 😮😮😮😮😮😮😮😮😮😮😮\n\n[33] nota=5.0 estrelas:\nHonestly one of the most defining films for my taste in art. I don’t think I can say anything that hasn’t been, but I just love this film. It feels cozy in a way, and that homeyness gives the viewer the feeling that this is an overhyped, old film not worth taking into serious consideration as a masterpiece. This atmosphere makes the whiplash at its disproval incredibly powerful. I keep noticing new details on every rewatch. 10/10 film made my ears paper and my brain soup.\n\n[34] nota=5.0 estrelas:\ni mean if you take away the creepy smiles and the milk with his meals and you know the whole mom/murder stuff he's very adorable. don't put me in a horror movie i'd be such an easy target.\n\n[35] nota=5.0 estrelas:\nAbsolutely genius. So sinister and abrupt. The final 10 minutes are so are up there with the very best, the faces pulled by bates are perfection. Can’t wait to watch this again.\n\n[36] nota=5.0 estrelas:\n“it’s really interesting when you’re really tipsy and an inch away from the screen so everything is bright white.” - my friend kit “AND JOJO KEPT FARTING.” - my friend reese when he said falsity me and kit fully sat up and started screaming #verity. happy halloween oomfs!!!\n\n[37] nota=5.0 estrelas:\nSaw it with a live orchestra courtesy of the Oregon Symphony. All timer Bernard Herrmann score (no small honor, considering he also did the scores for Vertigo and Taxi Driver ). I teared up twice — once during Saul Bass’s visually inventive opening credit sequence, and another time after the infamous shower scene when the blood circling the drain match cuts to a slow zoom-out on Janet Leigh’s eye. Is cinema!!! Hitchcock’s signature themes of voyeurism, perverse obsession, and psychosexual violence reach their all-time fever pitch in Psycho . Even with one of the most unnecessary denouements of all time (the psychiatrist dumbly explaining away the intricacies of Norman’s condition), this is still one of the greatest films of all time. Alfred Hitchcock: “In the opening of Psycho , I wanted to say that we were in Phoenix, and we even spelled out the day and the time, but I only did that to lead up to a very important fact: that it was 2:43 in the afternoon and this is the only time the poor girl has to go to bed with her lover. It suggests that she’s spent her whole lunch hour with him.”\n\n[38] nota=5.0 estrelas:\nHalloween 21/31 Fico imaginando o que a galera que viu isso no lançamento sentiu quando a protagonista morre com sei lá, 40 minutos de filme, deve ter sido do caralho viver essa experiência sem saber de absolutamente nada pqp. Todas as nuances desse filme me fizeram ficar impressionado pra caralho, a cada 20 minutos de filme eu pensava: “caralho como esse porra pensou e realizou essas coisas em 1960?” Sei lá mano, o que se tinha disponível sobre transtorno de dupla personalidade na época? Tudo muito muito bom, bem redondinho, 10/10.\n\n[39] nota=5.0 estrelas:\nBiggest trick of this movie that surprises me every time I revisit is it works with such a very simple premise and major shift yet the strong direction, performances and atmosphere still manages to keep me invested. Also the score creeps me out.\n\n[40] nota=5.0 estrelas:\nYou know you've got an audience eating out of your hands when a sold out viewing with 1,500 people are all rooting for your murderer when he tries to submerge a car.\n",
+      "system_sha256": "c3fc5682985aca2874c592803fc9bf12235d016ae89c624532c8d603791da73c",
+      "user_sha256": "cdddfef51a607bf3b7073fda907df5dfd6034bcd1b078dd9824e76974a3609fe",
+      "review_ids": [
+        "viewing:1560569282",
+        "viewing:1560572158",
+        "viewing:1560590358",
+        "viewing:1560592777",
+        "viewing:1566672366",
+        "viewing:1566712953",
+        "viewing:1566795326",
+        "viewing:1567527214",
+        "viewing:1567646469",
+        "viewing:1567663103",
+        "viewing:1574879022",
+        "viewing:1575191607",
+        "viewing:1575910830",
+        "viewing:1576017898",
+        "viewing:1576036643",
+        "viewing:1576143073",
+        "viewing:1576176842",
+        "viewing:1576595901",
+        "viewing:1576598578",
+        "viewing:1576682196",
+        "viewing:1576683433",
+        "viewing:1576692073",
+        "viewing:1576712054",
+        "viewing:1576714663",
+        "viewing:1576720832",
+        "viewing:1576728018",
+        "viewing:1576736449",
+        "viewing:1576881520",
+        "viewing:1576885494",
+        "viewing:1576936386",
+        "viewing:1576946545",
+        "viewing:1576968054",
+        "viewing:1576976475",
+        "viewing:1577011377",
+        "viewing:1577024607",
+        "viewing:1577098244",
+        "viewing:1577118394",
+        "viewing:1577120623",
+        "viewing:1577200347",
+        "viewing:1577206020"
+      ],
+      "n": 40,
+      "modo": "completo",
+      "estado_piso": "completa"
+    }
+  ]
+}

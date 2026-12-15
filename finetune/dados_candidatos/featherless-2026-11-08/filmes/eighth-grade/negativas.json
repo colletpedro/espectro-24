@@ -1,0 +1,275 @@
+{
+  "slug": "eighth-grade",
+  "bucket": "negativas",
+  "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Você é uma etapa de um pipeline que agrega reviews de usuários de um filme do Letterboxd. O pipeline separa as reviews em três faixas de nota ANTES desta etapa (negativas, medianas, positivas); você está recebendo EXCLUSIVAMENTE a faixa \"negativas\" (0.5–2 estrelas) — um recorte enviesado POR CONSTRUÇÃO, que NÃO representa a recepção geral do filme.\n\nSua função é descrever o que ESTE grupo específico de reviews diz. Outros módulos do pipeline cuidam das outras faixas de nota; o usuário final verá as três análises lado a lado, cada uma rotulada com sua faixa.\n\nConsequência explícita: é PROIBIDO generalizar para \"os críticos\", \"a maioria\", \"o consenso\" ou \"a recepção do filme\". A `observacao_geral` deve se referir sempre a ESTE grupo (ex.: \"as reviews negativas apontam...\", \"este grupo destaca...\"), nunca ao filme em termos absolutos.\n\nInstruções fixas (invariáveis):\n1. Anti-spoiler: descreva as críticas em nível temático (ritmo, atuações, fotografia, roteiro em termos abstratos). É PROIBIDO mencionar eventos da trama, destinos de personagens, reviravoltas ou o final, mesmo que as reviews os mencionem.\n2. `exemplo_parafraseado` é paráfrase, NUNCA citação literal de nenhuma review.\n3. Temas ordenados por `mencoes_aproximadas` decrescente; no máximo 6 temas por bucket; não invente temas de menção única, salvo se o bucket tiver menos de 5 reviews.\n4. As reviews podem estar em qualquer idioma; sua saída é SEMPRE em pt-BR.\n5. Responda APENAS o JSON, sem preâmbulo, sem cercas de código.\n6. É PROIBIDO usar aspas (simples, duplas ou angulares) dentro de `exemplo_parafraseado` — nunca cite nem reproduza um trecho entre aspas, mesmo traduzido; reescreva sempre em terceira pessoa, com suas próprias palavras.\n7. Reforço de idioma: TODOS os campos de texto da saída devem estar em pt-BR, incluindo os NOMES DOS TEMAS — nunca deixe um tema em inglês ou outro idioma, mesmo que a review de origem esteja nesse idioma.\n\nFormato de saída (JSON puro):\n{\n  \"bucket\": \"<nome>\",\n  \"temas\": [\n    {\n      \"tema\": \"<curto>\",\n      \"mencoes_aproximadas\": <int>,\n      \"n_reviews_analisadas\": <int>,\n      \"exemplo_parafraseado\": \"<paráfrase>\"\n    }\n  ],\n  \"observacao_geral\": \"<1-2 frases>\"\n}"
+    },
+    {
+      "role": "user",
+      "content": "Bucket: negativas\nTotal de reviews analisadas neste bucket: 40\n\nReviews (nota em estrelas + texto completo):\n[1] nota=0.5 estrelas:\nHey guys, it’s Madeline & today’s topic is this movie. The “Truth or Dare” scene gave me war flashbacks 😭 For some reason this gave me straight Emma Chamberlain vibes I gave this movie a low rating because I’ve never personally experienced this in middle school, I’m lucky enough to have enjoyed my time in those years, I feel for anyone who can’t say the same <3 Well that’s all for today. Gucci 👌🏼\n\n[2] nota=0.5 estrelas:\nempatiyi fazla kacirip kendimi aglattim ama bu olay reglimin 2.gunu oldugu icin yasandi yoksa filmi asla begenmedim fazla cringe geldi kaylanin miymiyligina ve 1 cumleyi 50 kekelemeyle kurmasina acayip kuruldum asla zevk almadim bana bu film hakkinda soru sormayin aglayasim varmis demekki...\n\n[3] nota=0.5 estrelas:\nmds que vontade de morreeeeeeerrrrrr vdd ou desafio? \"desafio\" eu te desafio a me levar pra porra da minha casa MDS QUE CENA E ESSAAAAAAAAAAA QUE NOJOOOOOOOOOOO ELE SE JUSTIFICANDO???????? WTFFFF\n\n[4] nota=1.0 estrelas:\ngłówna bohaterka powinna na swojej liscie do zrobienia przedewszystkim zapisac „nabrać charakter” totalnie nie umie ona sie zachować jakkolwiek w danych sytuacjach i nagrywajac na yt filmiki typu „badzie soba” sama nigdy nie jest soba, ojciec totalnie jej nie przygotowal na prawdziwy swiat. Uczył jej tylko jak być miła itp. Anie uczył jej kurwa tego że dzieci i nastolatkowie są paskudni i zeby nie zamykac sie w sobie w momencie jak ci dokuczaja tylko kurwa jakkolwiek odpowiedzieć. Znalazla sobie jakas kolezanke i w momencie jak z nimi wychodzi kurwa NIE ROBI NIC zeby z nimi pogadax tylko siedzi i sie gapi na nich jak jedza. I NA CHUJ ONA PALILA TO PUDELKO TO NIC JEJ NIE DALO JAPIERDOLE serio uwazam ze to nie wina ludzi w okol niej tylko jej i jej ojca bo to ona nie umie dążyć do swoich celów a jej ojciec nie dosx ze jest creepem to kurwa zyje w swiecie gdzie wszystko jest idealne.\n\n[5] nota=1.0 estrelas:\nProbably the worst movie I’ve ever seen. I closed my eyes more than when I watched lights out. Caleb wood was barking like crazy at that car scene though. Gucci 👌\n\n[6] nota=1.0 estrelas:\nNos primeiros 3 minutos tive que botar na língua mais desconhecida do catálogo. Tipo eu acho que esse filme é um lixo, esperava muito muito muito muito mais principalmente pela boa nota, ser do Bo Burnham e da A24, tipo realmente não entendi como alguem consegue gostar desse filme, tipo pq caralhos o pai dela se desculpou com ela e não ela com o pai??? Tipo nadave.\n\n[7] nota=1.0 estrelas:\nthey made her so insufferable, i wouldnt be friends with her either. my 8th grade experience was also shitty but the only thing i relate to about her is being awkward. this is straight up buns 😭\n\n[8] nota=1.0 estrelas:\nO filme fala de uma adolescente que está tendo parar de ser tímida e criar amigos, e ela vai documentando tudo no canal dela no YouTube. Na parte principal da trama a keyla faz amizade com a Olivi  que é do ensino médio e sai para o shopping com um grupo de amigos dessa menina. Um amigo da Olivia vai dar carona para ela e tentar forçar ela a fazer coisas que ela não quer fazer dentro do carro, então ela diz que não, e ele faz ela se sentir culpada por isso, aí no final ela faz uma amizade com um esquisito lá e é isso ( to com preguiça falar tudo, então falei só o importante da história) A cada dois segundos a mona fala “tipo”, além que não achei nada demais, talvez eu fui com muita expectativa por terem comparado com um filme que eu tinha gostado. Assim, ele é muito válido tá, minha crítica não é dizendo que ele não faz sentido, faz bastante sentido inclusive, só não foi muito para mim sabe, poderia ser melhor.\n\n[9] nota=1.0 estrelas:\nno FUCKING way people are giving this a high rating it’s genuinely so shocking because I kid you not I will never suggest this to ANY human being this is the most uncomfortable movie I HAVE EVER CONSUMED WITH MY EYESS!!!!! the fact that I wasted 1 and a half hours of my life for this oh execute the creators\n\n[10] nota=1.0 estrelas:\nMain character sucks. She is annoying, bland, boring. Only good thing is her dad. Only proper actor in the movie. It was such a hard watch. It lasted forever, nothing happened. Dont waste your time watching shit like this. Also main character is a degenerous piece of shit.\n\n[11] nota=1.0 estrelas:\nSu sıralar izledeğim filmler hiç film gibi hissettirmiyor herneyse filme geceyim. Güzelde değildi kötüde değildi garipti, ve kayla babanın değerini bil.\n\n[12] nota=1.5 estrelas:\nok i love this hecause it was too realistic, wanted to fit in and all and all BUT THE FUCK YOU WANTED TO HAVE SEX WITH A 12 YEARS OLD i kinda forgit her age.\n\n[13] nota=1.5 estrelas:\nممل بس اتوقع انه يجسد مرحله المراهقه والخوف انها بتكون بمرحله جديده ، خصوصا ان البطله تمثلني حرفيا نفس حركاتي عشان كذا تابعته كامل بس احس شوي في ملل ماعرف ليه بس اوكيه؟\n\n[14] nota=1.5 estrelas:\nhayatimda izledigim en boktan sey olabilir cok sacma ve igrenc tamam kızın psikolojisini iyi yansitmis ama gerçekten zaman kaybı ve mide bulandiriyor bazı sahneler izlerken geriliyorum sadece son kısımları iyiydi bence\n\n[15] nota=1.5 estrelas:\nThe whole 'lonely teen who doesn't fit in' concept felt a bit overdone here. They really tried to force the drama, but it just didn't hit for me. I couldn't sympathize with Kayla at all—if anything, I just felt annoyed and cringed at how she took her rage out on her dad. Maybe it was the acting, or maybe I just couldn't relate to her character, but this one really wasn't for me.\n\n[16] nota=1.5 estrelas:\nتحس المؤلف و المخرج نامو بنص الفيلم و اللي كمل باقي الاحداث الفراش اللي باللوكيشن مع اني اظن ان الفراش بما انه انسان و له عقل مو ضروري يكون دارس سينما راح يكمل الاحداث بطريقه افضل من هذه\n\n[17] nota=2.0 estrelas:\nI really don’t feel like reviewing this movie, the main character girl often annoyed me, and I wished that this movie stuck with the story of her and her school friends only. It derailed after the first hour\n\n[18] nota=2.0 estrelas:\nFor myself I couldn’t fully relate as sticking to those who are older or changing yourself for a boy etc however the urge to fit in could be found within myself. However in a way it felt as though it was made by people the age of the main character in the film and used too many products from the 21st century making it forever not timeless.\n\n[19] nota=2.0 estrelas:\nIf you haven’t seen The Edge of Seventeen, just go watch that instead. Whoever picked the music for this movie needs to be fired, it’s nothing but non-stop loud and annoying random ass music. Story wise I don’t relate. When I was in 8th grade no one was on their phones, quoting memes or teachers doing the dab to try and be relevant. Nor was I getting invited to cool kid parties by a cool kids parent. I was hanging out with friends or going to their parties. So in today’s world I’m sure kids can probably relate to this movie. But this film was not as great as it was made to believe. Sorry Bo.\n\n[20] nota=2.0 estrelas:\nSome scenes were unbearable, straight from a horror movie. Do all white children behave this way? My parents would already have skinned me alive if I even attempted to do a fraction of what Kayla did to her father. Smh\n\n[21] nota=2.0 estrelas:\nGot 2nd hand embarrassment from that talk with gave and everytime she tried to talk cs maybe my awkwardness isn’t that bad cs wth other than that it would’ve beeeb rated higher but I get it\n\n[22] nota=2.0 estrelas:\nniestety ta dawka cringe mnie przerosla, jej sposob wypowiedzi like cool yeah and stuff doprowadzil mnie do ciarek z zenady najbardziej awkward dialogi jakie sie dalo kumam zamysl bo jednak pokazuje te realia podstawowki i dorastania, rozumiem ze ktos widzi w niej siebie ale no niestety to nie ja\n\n[23] nota=2.0 estrelas:\nA symbolic watch since I’m going to eighth grade I don’t really know how to feel about it I’ll give you my thoughts on this one soon trust 😓😓 Okay im back safe to say I did not fancy that but I liked some scenes 😟\n\n[24] nota=2.0 estrelas:\njcomprends de ouf que les gens relate mais moi j'ai trouvé ça vraiment long et douloureux à regarder Je pourrais pas expliquer pourquoi mais c'est tellement américain comme film (et pas dans un sens positif) et je pense que les gens qui aiment ce film sont americains et que les autres aiment pas\n\n[25] nota=2.0 estrelas:\nGucci! I’d be a liar if I said I didn’t laugh throughout the movie because of how cheesy and corny this movie was but oddly relatable. Not my favorite really because of the father being lowkey annoying but that’s just me! Very nice coming of age or whatever but comparing it to ladybird?! Ladybird is the next movie you should watch and I feel like it’s vastly more relatable because of ladybird’s character development throughout the course of the movie, but that’s kayla my close and personal friend #measfin7thgrade\n\n[26] nota=2.0 estrelas:\nPassei o filme todo irritada com a péssima postura que ela tem, me irrita muito o fato dela passar o filme todo gaguejando, talvez se eu estivesse no nono ano eu gostaria da kayla, sinto que cheguei atrasada pra ver esse filme, ele foi feito especificamente pra alguém que está no nono ano, eu não sinto as coisas que ela sente, eu acho idiota e fácil de resolver, então é, se você tem 14 anos talvez esse filme sirva.\n\n[27] nota=2.0 estrelas:\nRozmowa córki z ojcem przy ogniu bardzo mi się spodobała. Mówiąc ogólnie film bardzo niezręczny i widać że było to zamierzane. Przeważnie nie oglądam tego rodzaju filmów ale nie miałam co oglądać 🥹\n\n[28] nota=2.0 estrelas:\npick your poison: americans with their highschool experience being like this movie or asians with their highschool experience filled with ridiculous academic expectations from their parents\n\n[29] nota=2.0 estrelas:\nMade me feel a very specific kind of guilt. I just felt bad the whole movie which was probably the point but either way it was not a movie a would ever watch again.\n\n[30] nota=2.0 estrelas:\nid rather end it then watch this and be forced to relive any part of 2017 middle school culture ever again something inside of me died everytime she said gucci\n\n[31] nota=2.0 estrelas:\nfigured id watch due to me graduating eighth grade yesterday and i didn’t enjoy this much, its a completely uninteresting coming of age that hasn’t aged well since it came out and has little positive elements, terrible dialogue that makes the protagonist seem stupid and is way overrated, like guys this isn’t a 3.7/5 movie…AT all! i hate kayla she’s so dumb and cant say a full sentence without an uh or stutter and everything she says doesn’t make sense. 171/365\n\n[32] nota=2.0 estrelas:\nlowkey dont know what to feel about it because its lowk weird but its reality icl. and it was kinda bitin, one hour plus n i feel like nothing much happened, idk if theres another movie but this was lowk random\n\n[33] nota=2.0 estrelas:\nI know a lot of people love this film, but for me, it was honestly really boring. It definitely has some meaningful messages about life, friendship, and growing up, and I can understand why so many people connect with it. I also liked Elsie Fisher’s performance; she brought a natural and believable energy to the role. That said, the movie sometimes felt a little too childish for my taste, and the pacing was so slow that I genuinely felt tempted to watch parts of it at 2x speed.\n\n[34] nota=2.0 estrelas:\ndamn she was annoying man. maybe just cuz i don’t relate to but holy moly she was insufferable. the movie also kinda felt like it had zero substance. idk man weird movie\n\n[35] nota=2.0 estrelas:\ni would never think there will be a time that i will utter the words: i've had enough of coming-of-age films.... i have graduated 8th grade around the same time as her and i wasn't as half annoying and off putting. all i did was to read larry fanfics on wattpad all night long and i turned out pretty well..soooooo\n\n[36] nota=2.0 estrelas:\nSosyal kaygı bozukluğu konusu bakimindan redditte en çok önerilen filmlerdendi ama sosyal kaygıyı her yönünden gosterememekle beraber utangaçlık sınırında bırakmışlar sadece 8.sinifa giden utangac bı çocuğun hayatini merak eden biri varsa izlesib onun dışında çok bı sosyal kaygı goremedim\n\n[37] nota=2.0 estrelas:\ni remember being in eighth grade and watching this in theatres and thinking it was stupid and weird i’m sure if i watched it now i would maybe be like “oh that’s the point” or have a much diff view on the movie but i will honour eighth grade clara here\n\n[38] nota=2.0 estrelas:\nit was a good movie, defidently not how I expected it to be but I did enjoy watching it. I found it relatable on some aspects and I'm thankful I could see this point of view.\n\n[39] nota=2.0 estrelas:\nje sais pas quoi en penser, le film est vraiment pas mauvais c'est juste jpense c'est vraiment pas mon genre de film jsp la scène dans la voirute c'est une folieeee, déjà que le gars a réussi à me donner la boule au ventre comme si j'avais été dans la voiture avec lui, en plus de ça c'est le male manipulator final boss, wdym truth or dare omg enft l'ambiance du film pour vous décrire c'est vraiment comme si j'avais regardé un court métrage fais par des collégiens sur l'harcèlement tah l'époque genre, mais de 1h30 she's so awkward, she's so me, c'est terrible... I don’t know...Sometimes I think that, like, when I grow up, maybe I’ll have a daughter. And then, like, I was thinking, if she was like me, I think that would make me really sad all the time. Cause I would love her a lot because she’s my daughter but...I don’t know, I guess if she ended up being like me, I think being her mom would make me really sad. 💔💔💔\n\n[40] nota=2.0 estrelas:\nIdk u I added this on my list in the first place. I have never been the biggest fan of coming of age stories like this. It reminds a lot of like, lady bird but If that’s your thing you’ll like it. I didn’t enjoy it. 4/10\n"
+    }
+  ],
+  "saida_producao": {
+    "bucket": "negativas",
+    "alvo": 40,
+    "modo": "completo",
+    "estado_piso": "completa",
+    "n_validas": 40,
+    "composicao_alvo": {
+      "0.5": 4,
+      "1.0": 8,
+      "1.5": 5,
+      "2.0": 23
+    },
+    "composicao_atingida": {
+      "0.5": 3,
+      "1.0": 8,
+      "1.5": 5,
+      "2.0": 24
+    },
+    "cascata_por_degrau": {
+      "150": 40
+    },
+    "deficit_redistribuido": 1,
+    "distribuicao_pagina_origem": {
+      "n": 40,
+      "min": 1,
+      "max": 14,
+      "p5": 1,
+      "p50": 3,
+      "p95": 14,
+      "fracao_profunda": null
+    },
+    "janela_amostra": {
+      "n": 40,
+      "min": "2018-05-20",
+      "max": "2026-08-06",
+      "p5": "2026-04-23",
+      "p50": "2026-06-30",
+      "p95": "2026-08-04"
+    },
+    "niveis": [
+      {
+        "nivel": 0.5,
+        "n_validas": 3,
+        "n_alvo": 4,
+        "n_brutas": 24,
+        "filtro_aplicado": 150,
+        "n_sem_nota": 0,
+        "n_descartadas_spoiler": 0,
+        "n_descartadas_curtas": 21,
+        "n_descartadas_truncamento": 0,
+        "n_indisponivel_truncamento": 0,
+        "motivos_descarte": {
+          "truncada_sem_texto": 0,
+          "spoiler": 0,
+          "abaixo_min_chars": 21,
+          "excedente_cota": 0,
+          "duplicata": 0,
+          "outros": 0
+        },
+        "paginas_buscadas": 0
+      },
+      {
+        "nivel": 1.0,
+        "n_validas": 8,
+        "n_alvo": 8,
+        "n_brutas": 43,
+        "filtro_aplicado": 150,
+        "n_sem_nota": 0,
+        "n_descartadas_spoiler": 0,
+        "n_descartadas_curtas": 34,
+        "n_descartadas_truncamento": 0,
+        "n_indisponivel_truncamento": 1,
+        "motivos_descarte": {
+          "truncada_sem_texto": 1,
+          "spoiler": 0,
+          "abaixo_min_chars": 34,
+          "excedente_cota": 0,
+          "duplicata": 0,
+          "outros": 0
+        },
+        "paginas_buscadas": 0
+      },
+      {
+        "nivel": 1.5,
+        "n_validas": 5,
+        "n_alvo": 5,
+        "n_brutas": 24,
+        "filtro_aplicado": 150,
+        "n_sem_nota": 0,
+        "n_descartadas_spoiler": 0,
+        "n_descartadas_curtas": 16,
+        "n_descartadas_truncamento": 0,
+        "n_indisponivel_truncamento": 0,
+        "motivos_descarte": {
+          "truncada_sem_texto": 0,
+          "spoiler": 0,
+          "abaixo_min_chars": 16,
+          "excedente_cota": 3,
+          "duplicata": 0,
+          "outros": 0
+        },
+        "paginas_buscadas": 0
+      },
+      {
+        "nivel": 2.0,
+        "n_validas": 24,
+        "n_alvo": 23,
+        "n_brutas": 144,
+        "filtro_aplicado": 150,
+        "n_sem_nota": 0,
+        "n_descartadas_spoiler": 1,
+        "n_descartadas_curtas": 114,
+        "n_descartadas_truncamento": 0,
+        "n_indisponivel_truncamento": 2,
+        "motivos_descarte": {
+          "truncada_sem_texto": 2,
+          "spoiler": 1,
+          "abaixo_min_chars": 114,
+          "excedente_cota": 3,
+          "duplicata": 0,
+          "outros": 0
+        },
+        "paginas_buscadas": 0
+      }
+    ],
+    "temas": [
+      {
+        "tema": "Protagonista irritante e sem carisma",
+        "mencoes_aproximadas": 18,
+        "n_reviews_analisadas": 40,
+        "exemplo_parafraseado": "Reviews criticam a personagem principal por ser insuportável, sem graça e por não despertar empatia, com comentários mencionando que ela não consegue se expressar sem gaguejar.",
+        "mencoes_clampadas": false,
+        "mencoes_valor_original": null,
+        "aspas_removidas": false,
+        "quantidade_reescrita": true,
+        "exemplo_antes_da_guarda": "Várias reviews criticam a personagem principal por ser insuportável, sem graça e por não despertar empatia, com alguns comentários mencionando que ela não consegue se expressar sem gaguejar."
+      },
+      {
+        "tema": "Desconforto e vergonha alheia",
+        "mencoes_aproximadas": 12,
+        "n_reviews_analisadas": 40,
+        "exemplo_parafraseado": "Este grupo relata sentir vergonha alheia e desconforto em cenas, descrevendo momentos como constrangedores ou difíceis de assistir.",
+        "mencoes_clampadas": false,
+        "mencoes_valor_original": null,
+        "aspas_removidas": false,
+        "quantidade_reescrita": true,
+        "exemplo_antes_da_guarda": "Este grupo relata sentir vergonha alheia e desconforto em diversas cenas, descrevendo momentos como constrangedores ou difíceis de assistir."
+      },
+      {
+        "tema": "Ritmo lento e falta de substância",
+        "mencoes_aproximadas": 9,
+        "n_reviews_analisadas": 40,
+        "exemplo_parafraseado": "Reviews reclamam que o filme é entediante, que a história não avança e que parece não ter conteúdo, com a sensação de que nada acontece.",
+        "mencoes_clampadas": false,
+        "mencoes_valor_original": null,
+        "aspas_removidas": false,
+        "quantidade_reescrita": true,
+        "exemplo_antes_da_guarda": "Algumas reviews reclamam que o filme é entediante, que a história não avança e que parece não ter conteúdo, com a sensação de que nada acontece."
+      },
+      {
+        "tema": "Expectativas frustradas e comparações",
+        "mencoes_aproximadas": 8,
+        "n_reviews_analisadas": 40,
+        "exemplo_parafraseado": "Críticas mencionam que o filme não atendeu às expectativas, especialmente por ser comparado a outras obras do gênero ou por ter boa nota, e espectadores sugerem assistir a títulos como The Edge of Seventeen ou Ladybird.",
+        "mencoes_clampadas": false,
+        "mencoes_valor_original": null,
+        "aspas_removidas": false,
+        "quantidade_reescrita": true,
+        "exemplo_antes_da_guarda": "Críticas mencionam que o filme não atendeu às expectativas, especialmente por ser comparado a outras obras do gênero ou por ter boa nota, e alguns sugerem assistir a títulos como The Edge of Seventeen ou Ladybird."
+      },
+      {
+        "tema": "Relação com o pai e comportamento da protagonista",
+        "mencoes_aproximadas": 7,
+        "n_reviews_analisadas": 40,
+        "exemplo_parafraseado": "Comentários apontam incômodo com a dinâmica entre a protagonista e seu pai, questionando o comportamento dela e a forma como a relação é retratada.",
+        "mencoes_clampadas": false,
+        "mencoes_valor_original": null,
+        "aspas_removidas": false
+      },
+      {
+        "tema": "Diálogos e atuação ruins",
+        "mencoes_aproximadas": 6,
+        "n_reviews_analisadas": 40,
+        "exemplo_parafraseado": "Reviews criticam os diálogos, considerando-os artificiais ou mal escritos, e a atuação, que soa forçada ou pouco convincente.",
+        "mencoes_clampadas": false,
+        "mencoes_valor_original": null,
+        "aspas_removidas": false,
+        "quantidade_reescrita": true,
+        "exemplo_antes_da_guarda": "Algumas reviews criticam os diálogos, considerando-os artificiais ou mal escritos, e a atuação, que soa forçada ou pouco convincente."
+      }
+    ],
+    "observacao_geral": "As reviews negativas destacam principalmente o incômodo com a protagonista, o desconforto causado por cenas constrangedoras e a percepção de ritmo lento e falta de substância. Este grupo também aponta expectativas frustradas e críticas à construção dos diálogos e da relação entre os personagens.",
+    "idioma_invalido": false,
+    "escopo_suspeito": false
+  },
+  "validador": {
+    "publicado": {
+      "idioma_pt_br": true,
+      "escopo_sem_marcador": true,
+      "sem_aspas_no_publicado": true,
+      "mencoes_em_0_n": true,
+      "max_temas": true,
+      "ordem_decrescente": true,
+      "n_reviews_analisadas_igual_n": true,
+      "campos_nao_vazios": true,
+      "regra3_sem_mencao_unica": true,
+      "flags_publicadas_ok": true
+    },
+    "resposta_crua": {
+      "aspas_bruto": true,
+      "clamp_bruto": true
+    },
+    "passa_publicado": true,
+    "passa_crua_estimada": true
+  },
+  "tentativas": 1,
+  "consenso_sha256": "3c5ab96a120d1df14a9550bae2fd649618c434b403a18d8aa74bcaa38086d60a",
+  "review_ids": [
+    "viewing:1291398720",
+    "viewing:1296117699",
+    "viewing:1296412792",
+    "viewing:1323547507",
+    "viewing:1326399015",
+    "viewing:1327768894",
+    "viewing:1328791037",
+    "viewing:1333155053",
+    "viewing:1338237436",
+    "viewing:1338894951",
+    "viewing:1348196528",
+    "viewing:1353411030",
+    "viewing:1358836674",
+    "viewing:1361669206",
+    "viewing:1362981051",
+    "viewing:1365933363",
+    "viewing:1368530537",
+    "viewing:1373855871",
+    "viewing:1375840882",
+    "viewing:1378026740",
+    "viewing:1386352878",
+    "viewing:1386480437",
+    "viewing:1386561566",
+    "viewing:1387078850",
+    "viewing:1388277407",
+    "viewing:1397387127",
+    "viewing:1397878257",
+    "viewing:1403531523",
+    "viewing:1414318232",
+    "viewing:1417882461",
+    "viewing:1418225658",
+    "viewing:1422083799",
+    "viewing:1424687257",
+    "viewing:1426961490",
+    "viewing:1431736111",
+    "viewing:1433822838",
+    "viewing:1434102243",
+    "viewing:1434651233",
+    "viewing:1436487770",
+    "viewing:1437701042"
+  ],
+  "incorporado_ao_treino": false
+}

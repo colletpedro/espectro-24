@@ -1,0 +1,273 @@
+{
+  "slug": "the-godfather-part-ii",
+  "bucket": "negativas",
+  "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Você é uma etapa de um pipeline que agrega reviews de usuários de um filme do Letterboxd. O pipeline separa as reviews em três faixas de nota ANTES desta etapa (negativas, medianas, positivas); você está recebendo EXCLUSIVAMENTE a faixa \"negativas\" (0.5–2 estrelas) — um recorte enviesado POR CONSTRUÇÃO, que NÃO representa a recepção geral do filme.\n\nSua função é descrever o que ESTE grupo específico de reviews diz. Outros módulos do pipeline cuidam das outras faixas de nota; o usuário final verá as três análises lado a lado, cada uma rotulada com sua faixa.\n\nConsequência explícita: é PROIBIDO generalizar para \"os críticos\", \"a maioria\", \"o consenso\" ou \"a recepção do filme\". A `observacao_geral` deve se referir sempre a ESTE grupo (ex.: \"as reviews negativas apontam...\", \"este grupo destaca...\"), nunca ao filme em termos absolutos.\n\nInstruções fixas (invariáveis):\n1. Anti-spoiler: descreva as críticas em nível temático (ritmo, atuações, fotografia, roteiro em termos abstratos). É PROIBIDO mencionar eventos da trama, destinos de personagens, reviravoltas ou o final, mesmo que as reviews os mencionem.\n2. `exemplo_parafraseado` é paráfrase, NUNCA citação literal de nenhuma review.\n3. Temas ordenados por `mencoes_aproximadas` decrescente; no máximo 6 temas por bucket; não invente temas de menção única, salvo se o bucket tiver menos de 5 reviews.\n4. As reviews podem estar em qualquer idioma; sua saída é SEMPRE em pt-BR.\n5. Responda APENAS o JSON, sem preâmbulo, sem cercas de código.\n6. É PROIBIDO usar aspas (simples, duplas ou angulares) dentro de `exemplo_parafraseado` — nunca cite nem reproduza um trecho entre aspas, mesmo traduzido; reescreva sempre em terceira pessoa, com suas próprias palavras.\n7. Reforço de idioma: TODOS os campos de texto da saída devem estar em pt-BR, incluindo os NOMES DOS TEMAS — nunca deixe um tema em inglês ou outro idioma, mesmo que a review de origem esteja nesse idioma.\n\nFormato de saída (JSON puro):\n{\n  \"bucket\": \"<nome>\",\n  \"temas\": [\n    {\n      \"tema\": \"<curto>\",\n      \"mencoes_aproximadas\": <int>,\n      \"n_reviews_analisadas\": <int>,\n      \"exemplo_parafraseado\": \"<paráfrase>\"\n    }\n  ],\n  \"observacao_geral\": \"<1-2 frases>\"\n}"
+    },
+    {
+      "role": "user",
+      "content": "Bucket: negativas\nTotal de reviews analisadas neste bucket: 40\n\nReviews (nota em estrelas + texto completo):\n[1] nota=0.5 estrelas:\nWatched 26 Aug 2026 JOSH’s review published on Letterboxd: I’ve seen this movie, but I guess I forgot to log it. It’s a basic pick but Godfather Pt 2 is absolutely as good as people say. Incredible movie with incredible acting and an incredible story. I watched half of it the night before I had to go to work and all throughout the day I was anticipating coming home and finishing it.\n\n[2] nota=0.5 estrelas:\nThis movie is so fucking masturbatory it makes me actually mad IRL. The same 6 guys walk back and forth to the same 4 Italian music pieces and have the same banal conversation about gabagooling a guy that looked at him funny for damn near half a workday. Characters are flat, nobody goes through anything even RESEMBLING a character arc, and the story is so boring that I was glad when Mikey starts killing his associates just to finally have something happen. This would have been a waste of time if it was a 30 minute short film.\n\n[3] nota=0.5 estrelas:\nThere is a difference between slow-burning contemplation and self-indulgent fart sniffing. This thing is dog food. Classic cinema for the mentally slow. For 30+ years I've heard this is peak. In that way, it's kind of astounding to behold.\n\n[4] nota=0.5 estrelas:\nوربي ياهوو فكك وكئيب بشكل يبوي القصه كانها قصص مسلسلات امبيسي ون ذيك الكئيبه الي تجي بعد صدى الملاعب آخر اليل الزبده بالموت تحملت اشوفه ثلاثة ساعات مدري كيف بكمل الأخير\n\n[5] nota=1.0 estrelas:\nPareil que pour le premier, je trouve qu’on n’a pas assez de précisions, ce qui, du coup, nous laisse dans l’incompréhension et le flou. Je suis désolé, mais ça ne vaut pas tout le buzz qu’il y a eu autour.\n\n[6] nota=1.0 estrelas:\nIf I die soon after this is posted, it will explain why there are so many 5 star reviews for this film…. 3 hours and 9 minutes?! I’m amazed I made it to the end. There’s at least 2 hours of wasted resources in this sequel. Somehow I still felt suspense at odd moments along the way, probably because Al Pacino is such an incredibly convincing actor along with others. I barely recognised Robert de Niro but another great job for him as always. After a sequence that made no sense to me and I never understood how it related or had any significance… It proceeds to start so punchy, so much action and uproar. Who in their right mind thought that should be followed by an entire hour of unnecessary context and boredom SOLELY IN Italian!? It was like the film was being narrated by that relative that takes every possible tangent and never gets to the good part until everyone’s lost interest. I zoned back in when the wife kicks off. Fair to say, I knew it wasn’t going to end well for her but I was rooting for her to just shoot the fool. I did not expect Michael to get so lost towards the end and for it to end that way but that’s not actually a negative at all, it’s a far more interesting narrative. As an edited down 90min film: decent worthwhile sequel. As it is: waste of my life I’ll never get back.\n\n[7] nota=1.0 estrelas:\nYes i watched this two weeks ago, thrice. However I didn’t retain any of the information, and if you were to ask me what it was about…unfortunately, i wouldn’t be able to tell you.\n\n[8] nota=1.0 estrelas:\nyeah these films arnt for me, i genuinely find them so boring and it’s just filled with yap. I can see the writing is good this and i love the setting for this film but yea just not for me. I don’t find them entertaining or good at all. Maybe will give a final rewatch in the future 🤷\n\n[9] nota=1.0 estrelas:\ni hated this this shit dragged so fucking bad i appreciate the character study on michael and the familial cycles but this shit was so boring and could’ve been an email i literally didn’t gaf.\n\n[10] nota=1.0 estrelas:\nI know this is supposed to be one of the best movies ever made, but I really struggled to stay interested. The story felt too slow for me and I found the whole mafia world hard to get into. I can appreciate the incredible performances, the filmmaking and the importance of the movie, but none of that changed the fact that I wasn't enjoying watching it. There were definitely some great scenes and performances, especially from Al Pacino and Robert De Niro, but I never became emotionally invested in the story or the characters. I know it's a classic, but mafia movies really aren't for me, and this one was no exception.\n\n[11] nota=1.0 estrelas:\nI got an hour into this movie and it is not for me. I’m all for talky, slow burn movies but this is just boring the story does not captivate me at all. I can’t understand why everyone thinks it’s the best movie of all time.\n\n[12] nota=1.5 estrelas:\nthe only two movies i’ve ever fallen asleep to is this and a new hope. i get it’s big grain writing but its just not for me. i’ll be taking my horse head with me as I leave. Oh wait i’ve just realised this is a review for part 2. whoops.\n\n[13] nota=1.5 estrelas:\ngenuinely the two most boring movies ive ever seen im upset why are they 80 hours long why does nothing happen what a horrible experience. assuming lovers of this movie are the same people that like the shining. or call me by your name. hey waiter can i have the order of nothing with a side of ABORTION\n\n[14] nota=1.5 estrelas:\nFoi muito menos pior que eu esperava e foi muito melhor doq o poderoso chefão parte I ok \"Agora assiste a parte 3\" ah não... O al pacino tá velho já nesse filme... Ah não...\n\n[15] nota=1.5 estrelas:\n\"I know it was you, Fredo. You broke my heart. You broke my heart!\" Well, that was a watch. Even with a dual timeline tracking Vito's rise and Michael's cold isolation, The Godfather Part II was an exhausting, three-hour ride that bored me. Contrasting a sympathetic young Vito with a paranoid, brother-killing Michael should have hooked me, but this slow-paced, calculated hunger for control felt completely draining. I genuinely don't understand why it took a whole 3 hours and 22 minutes. Instead of being moved by Michael's tragic downfall or his broken marriage, I was left thoroughly uninvested, feeling nothing but ready for the credits to roll.\n\n[16] nota=2.0 estrelas:\nFilm de mec chiant a mourir je me suis forcé a regarder pr la culture c vrmt un film de bandeur de baron de la drogue juste pcq ils vivent dans le 93 et ont touché quelques fois mtn leurs pseudo c manny\n\n[17] nota=2.0 estrelas:\nI technically started watching this on November 1st, but then discovered that the movie was split across 2 DVDs, and I only had 1, so it was finished on 11/2. Man, who knew the Godfather was like the god damn Lord of the Rings??? I do think as far as sequels go, it does cover interesting ground, and it's not a bad movie. I feel like modern sequels would be hung up on 'we have to bring back Marlin Brando and play the big hits again', but the movie had a lot of restraint (only 1 'I'll make him an offer he can't refuse'), covered new ground, and was thoughtful about how the 2 storylines, one in the past and one in the present, connect and parallel each other. That said: I do miss Marlin Brando.....I don't think it would make any sense for him to return considering how the first movie ended. My friend said it didn't really feel like there was a performance that had a bit of goofy energy to it, save for the old family friend, and I think that touches on why I miss seeing Brando so much. Sometimes I'm able to watch old movies and really connect with it, ala Casablanca or The Good, the Bad and the Ugly. The Godfather movies so far have been interesting watches, especially thinking about how much dads and guys seem to be incredibly fond of the movies, but it just doesn't resonate with me the same way. I don't know if it's a guy culture thing?\n\n[18] nota=2.0 estrelas:\nreally couldnt give a shit about this one. one of those movies where my phone just teleports into my hand and i stop paying attention because its so boring\n\n[19] nota=2.0 estrelas:\nEu realmente tô confusa se assisti o mesmo filme que as pessoas dessas avaliações assistiram🤡. A história é tão confusa, com muitos personagens, e muito mais parado que o primeiro. O primeiro tem seu ritmo lento, mas a história em si, prende sua atenção. Diferente deste, que a história é um pouco tediosa em algumas partes. É claro que vai ter pontos bons, como a participação de Robert de Niro. Mas ainda sim, é uma sequência muito superestimada.\n\n[20] nota=2.0 estrelas:\nEl Sherk dos de los cinéfilos que aplauden 15 minutos de pie... Lo entiendo, lo celebro, lo admiro, pero no lo comparto, me dormí a la mitad. Puede ser que la historia de un gánster italiano no sea para mi. Prefiero algo más personal, como la historia de una princesa que debe volver a la casa de sus papás a presentar a su nuevo esposo que la tiene viviendo en un pantano. Eso es mucho más cercano a mi realidad.\n\n[21] nota=2.0 estrelas:\nNa twee weken lang over deze torrie gedaan te hebben, kwam ik er achter dat het gewoon best een saaie film is! Michael Corleone wel echt een ijskonijn!\n\n[22] nota=2.0 estrelas:\nDeadset, this was a 2 star movie at best. So boring, especially with all the flashbacks of Vito. I found myself zoning out because I just didn’t care. The first half, with Michael, was good, but the second half just dragged and got dull. The first movie was so much better. It had this seductive, appealing quality that drew you into the world of crime and made you want to be a part of it. This one, on the other hand, just made it all feel boring.\n\n[23] nota=2.0 estrelas:\nPues vaya decepción Es soporífera a no más poder, si en la primera pasaban cosas cada 10 minutos, en esta no pasa NADA, al menos en la parte de Michael, apenas hay un par de escenas icónicas, además que es un capullazo integral, las partes de vito de joven son maravillosas, si no fueran por esas partes, te diría que fácilmente es de las pelis más aburridas que he visto, no diría mala, porque una vez más las actuaciones, decorado y banda sonora son increíbles, pero si absurdamente lenta y aburrida, encima en la 3 ya se lo que pasa por el título, ya hay que tener poca vergüenza para llamar a la última entrega así, espero que al menos sea más entretenida, porque de verdad que esta se me ha hecho eterna\n\n[24] nota=2.0 estrelas:\nGodfather 1 had a fantastic ending. This film ruins any suspense or mystery that made the ending to 1 interesting. Also a good chunk of the film is a flashback so there are parts with 0 stake or tension. Drags on and insists upon itself\n\n[25] nota=2.0 estrelas:\nللأسف كنت متأمل ان هذا الجزء يعوضني عن خذلان الأول لكنه مازادني غير خذلانًا أكثر وعلى عكس الجزء الأول الي كنت مستمتع فيه بحضور شخصية فيتو وكتابته ومبادئه.. في هذا الفلم اعتقد اني افتقدت هذه الإيجابية بشدة لعل الشيء الوحيد الجيد بالفلم كان خط فيتو كورليوني الشاب وكيف كسب احترامه وعاد الانتقام مع انه للأسف برضو كان بهيكل قصصي اعتيادي، مجرد طفل يتعرض للظلم ويعود للانتقام ماكان فيه عمق كافي في شخصية فيتو وكتابته لذلك كانت مجرد دراما عادية اما بالنسبة لمايكل فهنا تظهر الكوارث، يعني على الاقل الجزء الأول كان فيه تحول شخصية مايكل عندما يصبح الدون حتى وإن كان عندي مشاكل في هذا التحول، ولكن مايكل في هذا الفلم شخصية سطحية فارغة لم تتغير حتى بل ظل كما هو وانتهى كما هو بنفس شخصيته، الشيء الوحيد الي تغير أنه أصبح وحيد الان وهذا التغير كان يفتقر بشدة للتأسيس العاطفي اذا كانت ذروة الفلم هي خسارة مايكل لعائلته وكونه أصبح وحيدًا فلابد ان تكون هذه الذروة مسبوقة بتأسيس عاطفي وبناء يجعلك تتعاطف مع الشخصية، لكن الي بتشوفه بالفلم مجرد علاقات مكتوبة على الورق فمثلا كاي كانت تظهر كمجرد رمز للزوجة التي ترفض عمل زوجها لتحريك الحبكة فقط ولم يتم تقديمها كشخصية نعيش معها صراع حقيقي ببناء محكم ولا تمتلك اي عمق، وفريدو الي المفروض انه الأخ والأقرب لشخصية مايكل ماتم التعمق ابدًا في علاقتهم المتوترة وكان فريدو مجرد شخصية ضعيفة وفجأة أصبح الخائن، وكيف اتعاطف مع موته في النهاية وان مايكل أصبح وحيدًا وانا ماشفت اي علاقة أخوية بينهم اصلا ؟ مافي اي بناء او صراع يجعل المشاهد يشعر بالدراما بين الشخصيات بل مجرد احداث لتحريك الشخصيات وعدة مشاهد متفرقة مبعثرة والفلم كان يفتقر أيضا لحضور الشخصيات الجانبية او تطورها، يعني توم هيدجن على سبيل المثال وجوده في هذا الفلم هو نفس وجوده بالفلم الأول بدون مروره بصراعات او اي تقدم او تطور في شخصيته وكان أيضا مجرد أداة لتحريك الحبكة وكل وظيفته ان ينفذ أوامر مايكل ونهاية الفلم مكررة ومبتذلة بنفس نهاية الفلم الأول مايكل يقتل اعداءه مره أخرى بدون اي تغير او تطور في شخصيته.. بس الفرق الوحيد انه هالمرة قتل اخوه الي علاقته معاه سطحية أصلا ومافيها كتابة تقييمي للفيلم هو : 4/10.\n\n[26] nota=2.0 estrelas:\nАналогичная часть крёстного батьки 2, но только ещё более скучнее и хуже. Хронометраж растянут на 3 с половиной часа и слушать эти ебучие диалоги на протяжении всего фильма,просто невозможно, на второй половине фильма хотелось просто разъебать свою голову об стол, чтобы не слушать этой нудятины. Но оценки пользователей к этой части стали только ещё лучше, не знаю мне кажется что это всемирный рофл, и всех людей подкупили чтобы поставить фильму 5 звёзд.до сих пор не верится что этот фильм стоит в топ 8 в списке 500 фильмов леттербоксд.\n\n[27] nota=2.0 estrelas:\nBence fredoyu öldürmekte biraz da olsa haklıydı fredo aileye ihanet etti yaanii kay meselesinde tokat atana kadar micheal haklıydı tokat attığı an bitmiştir\n\n[28] nota=2.0 estrelas:\nIn all honesty I do not understand the high praise this has.. Sure it's worth watching for the cinematography and score, and even for the impact it's undoubtedly had on all films which follow it, but when you watch it as a standalone piece it's a predictable plot with slow pacing. It insists upon itself.\n\n[29] nota=2.0 estrelas:\nL'est pas frais vôtre arrancini surgelé, pourtant c'est qu'il rendait bien derrière la vitrine. À peine l'ombre d'un pur cru, qui respecterait ses ingrédients.. l'aurait dû prendre plus de cours de cuisine chez Visconti c'lui-là !\n\n[30] nota=2.0 estrelas:\nHad to watch this in three sittings cos it’s so long and so dry, it’s like eating burnt toast with wood chip jam. It’s so fucking superficially ‘deep’ about family and capitalism just everyone be quiet rn the Godfather MCU is ok that’s it everyone sit down take a seat be quiet watch the Harry hill movie shut up don’t utter another word the godfather is tolerable for 90 mins THREE HOURS shut your trap goodness me in the Harry hill movie Johnny vegas is a hamster puppet and you think THIS is better just STOP TALKING and watch the Harry hill movie. Seriously. Silence. Thank you.\n\n[31] nota=2.0 estrelas:\nAlright so... i hate to be that guy because I hate people who use this as a \"critique\" when in reality its just their way of excusing their terrible attention spans but here we go.... HOLY FUUUUUUCK! THE GODFATHER PART II IS SO SO SO FUCKING BORING!! FUCK!! I came in swinging with good intentions, finally after years of fear and doubt i watched the first movie and honestly loved it. Now you'd think, wow! Double the story and double the star power with De Niro taking on a younger Vito Corleone! Question: what could go wrong? Answer: everything that doesn't fucking involve Robert De Niro! Jesus christ, Francis Ford! This was a lay-up, easily!! Everything related to Al Pacino in this is so dull. I know these were his first real movies but how is the most charismatic man of the late 70s, 80s and 90s such a void and vacuum of any and all emotion, intention and character. How, goddammit?! I don't buy a single second of this half-cocked psuedo- machiavellian bobbins. There's no hook. The film just expects you, on the good will created from the first, to just ride or die for this shit despite the fact that from seemingly out of nowhere, Michael (Pacino) went from war hero to vengeful but righteous mob boss to a stone cold boring heartless selfish fool who kills his family from the inside out? Fuck all the way off. As I said, De Niro is great - but fuck it, De Niro is great even in Dirty Grandpa so that ain't saying much. John Cazale is fantastic, a talent taken too soon. As for its merrits, it is clear from the rip that everyone involved is so much more confident making movies, given the first of the trilogy was \"the big break\" for most involved. This second go around, everything feels larger and a noticeable bit more effortless. The shot compositions are stronger, the use of space and props and extras and locations is more generous and ambitious. In terms of the structure and pace, I do actually like what they went for in regards to mirroring Vito's rise and Michael's self sabotage, that was nicely done. I think the story, funnily enough, is really awesome! I just don't understand why its presented to us in such a lifeless, dull, dead series of scenes and line-deliveries. Maybe i'm missing something and this just wasn't my day to \"get\" this film. I really hope so. I was really hoping that I could like this. No i am not watching the third one any time soon. I have enough on my plate right now!\n\n[32] nota=2.0 estrelas:\nDidn’t like this as much as the first. It was much more difficult to follow along. I got lost several times and was not sure who was betraying who. I did appreciate the continuity, it was maybe some of the most best examples of this I’ve seen. There was the obvious inclusion of the foreshadowing oranges again. Moreover, there were several scenes that took place in the same area in the past and present, and the plant growth from the years between was reflected beautifully. Not super inclined to watch the third one.\n\n[33] nota=2.0 estrelas:\nwhat is everyone on???? no wonder this film is about 50hours long a prequel & a sequel in one, but hardly feel related???? vito's not even in this one move on why do we need his stuff\n\n[34] nota=2.0 estrelas:\nStill not for me. However, it did solidify the fact that I’m a De Niro girl rather than a Pacino girl, so I suppose at least I got something out of it.\n\n[35] nota=2.0 estrelas:\nWhoops, looks like everyone forgot to show any emotion other than anger (the shouty men) in their acting once again Completely and utterly uninvested and detached from every character I miss Sonny ://\n\n[36] nota=2.0 estrelas:\nMight be my hottest take, I understand that this is a very good film considering when it was made, however it felt like an absolute drag, 3hr 20m and I cannot name a single scene that I really enjoyed\n\n[37] nota=2.0 estrelas:\nje viens de le Parain 2 Et ma note sera en lien avec le titre du film 2⭐️ Long, très long , trop long j’ai pas compris grand-chose y’a trop de personnages pourtant j’étais concentré mais c’est incompréhensible. Je suis désolé. C’est tellement lent y a tellement de paroles pour rien J’ai pas du tout accroché Je ne sais même pas comment j’ai tenu les trois heures Pas du tout mon kiff faut arrêter 4,6⭐️ en moyenne sur l’appli Les gens font trop genre ! Nul !\n\n[38] nota=2.0 estrelas:\n-I havnt finished it yet and im only like 40 mins in and ive still got like almost 3 hrs left but so far its so boring and slow like im acc praying it picks up cause its like watching paint dry so far. -I did like vitos parts tbf and i hope theres a lot more focus in that\n\n[39] nota=2.0 estrelas:\nc’est super car michael corleone brise la “famille” et son modèle. par contre je me suis ennuyée à beaucoup de moments... j’ai eu l’impression qu’il ne se passait pas grand chose pendant les 3h heures.\n\n[40] nota=2.0 estrelas:\nMême pour un film de l’époque qui faut respecter et tout j’ai surtout l’impression qu’on c’est foutu de ma gueule avec la hipe, le 1 en + et largement mieux\n"
+    }
+  ],
+  "saida_producao": {
+    "bucket": "negativas",
+    "alvo": 40,
+    "modo": "completo",
+    "estado_piso": "completa",
+    "n_validas": 40,
+    "composicao_alvo": {
+      "0.5": 4,
+      "1.0": 7,
+      "1.5": 4,
+      "2.0": 25
+    },
+    "composicao_atingida": {
+      "0.5": 4,
+      "1.0": 7,
+      "1.5": 4,
+      "2.0": 25
+    },
+    "cascata_por_degrau": {
+      "150": 40
+    },
+    "deficit_redistribuido": 0,
+    "distribuicao_pagina_origem": {
+      "n": 40,
+      "min": 1,
+      "max": 9,
+      "p5": 1,
+      "p50": 3,
+      "p95": 9,
+      "fracao_profunda": null
+    },
+    "janela_amostra": {
+      "n": 40,
+      "min": "2024-08-13",
+      "max": "2026-11-07",
+      "p5": "2026-08-12",
+      "p50": "2026-09-22",
+      "p95": "2026-11-02"
+    },
+    "niveis": [
+      {
+        "nivel": 0.5,
+        "n_validas": 4,
+        "n_alvo": 4,
+        "n_brutas": 36,
+        "filtro_aplicado": 150,
+        "n_sem_nota": 0,
+        "n_descartadas_spoiler": 0,
+        "n_descartadas_curtas": 32,
+        "n_descartadas_truncamento": 0,
+        "n_indisponivel_truncamento": 0,
+        "motivos_descarte": {
+          "truncada_sem_texto": 0,
+          "spoiler": 0,
+          "abaixo_min_chars": 32,
+          "excedente_cota": 0,
+          "duplicata": 0,
+          "outros": 0
+        },
+        "paginas_buscadas": 0
+      },
+      {
+        "nivel": 1.0,
+        "n_validas": 7,
+        "n_alvo": 7,
+        "n_brutas": 48,
+        "filtro_aplicado": 150,
+        "n_sem_nota": 0,
+        "n_descartadas_spoiler": 0,
+        "n_descartadas_curtas": 38,
+        "n_descartadas_truncamento": 0,
+        "n_indisponivel_truncamento": 0,
+        "motivos_descarte": {
+          "truncada_sem_texto": 0,
+          "spoiler": 0,
+          "abaixo_min_chars": 38,
+          "excedente_cota": 3,
+          "duplicata": 0,
+          "outros": 0
+        },
+        "paginas_buscadas": 0
+      },
+      {
+        "nivel": 1.5,
+        "n_validas": 4,
+        "n_alvo": 4,
+        "n_brutas": 12,
+        "filtro_aplicado": 150,
+        "n_sem_nota": 0,
+        "n_descartadas_spoiler": 0,
+        "n_descartadas_curtas": 7,
+        "n_descartadas_truncamento": 0,
+        "n_indisponivel_truncamento": 0,
+        "motivos_descarte": {
+          "truncada_sem_texto": 0,
+          "spoiler": 0,
+          "abaixo_min_chars": 7,
+          "excedente_cota": 1,
+          "duplicata": 0,
+          "outros": 0
+        },
+        "paginas_buscadas": 0
+      },
+      {
+        "nivel": 2.0,
+        "n_validas": 25,
+        "n_alvo": 25,
+        "n_brutas": 108,
+        "filtro_aplicado": 150,
+        "n_sem_nota": 0,
+        "n_descartadas_spoiler": 1,
+        "n_descartadas_curtas": 73,
+        "n_descartadas_truncamento": 0,
+        "n_indisponivel_truncamento": 1,
+        "motivos_descarte": {
+          "truncada_sem_texto": 1,
+          "spoiler": 1,
+          "abaixo_min_chars": 73,
+          "excedente_cota": 8,
+          "duplicata": 0,
+          "outros": 0
+        },
+        "paginas_buscadas": 0
+      }
+    ],
+    "temas": [
+      {
+        "tema": "Duração excessiva e ritmo arrastado",
+        "mencoes_aproximadas": 22,
+        "n_reviews_analisadas": 40,
+        "exemplo_parafraseado": "As reviews negativas reclamam que o filme é longo demais e que o ritmo é lento, com pouca coisa acontecendo ao longo de mais de três horas, tornando a experiência cansativa e entediante.",
+        "mencoes_clampadas": false,
+        "mencoes_valor_original": null,
+        "aspas_removidas": false
+      },
+      {
+        "tema": "Tédio e falta de envolvimento",
+        "mencoes_aproximadas": 20,
+        "n_reviews_analisadas": 40,
+        "exemplo_parafraseado": "Este grupo relata que o filme é enfadonho e não consegue prender a atenção, com pessoas dizendo que se distraíram ou até dormiram durante a exibição.",
+        "mencoes_clampadas": false,
+        "mencoes_valor_original": null,
+        "aspas_removidas": false,
+        "quantidade_reescrita": true,
+        "exemplo_antes_da_guarda": "Este grupo relata que o filme é enfadonho e não consegue prender a atenção, com várias pessoas dizendo que se distraíram ou até dormiram durante a exibição."
+      },
+      {
+        "tema": "Roteiro confuso e personagens rasos",
+        "mencoes_aproximadas": 12,
+        "n_reviews_analisadas": 40,
+        "exemplo_parafraseado": "As críticas apontam que a trama é confusa, com personagens e falta de clareza sobre quem está traindo quem, além de personagens sem profundidade ou arcos de desenvolvimento.",
+        "mencoes_clampadas": false,
+        "mencoes_valor_original": null,
+        "aspas_removidas": false,
+        "quantidade_reescrita": true,
+        "exemplo_antes_da_guarda": "As críticas apontam que a trama é confusa, com muitos personagens e falta de clareza sobre quem está traindo quem, além de personagens sem profundidade ou arcos de desenvolvimento."
+      },
+      {
+        "tema": "Excesso de diálogos e cenas paradas",
+        "mencoes_aproximadas": 10,
+        "n_reviews_analisadas": 40,
+        "exemplo_parafraseado": "Reviews negativas mencionam que há conversas demais e cenas sem ação, o que torna o filme maçante e difícil de acompanhar.",
+        "mencoes_clampadas": false,
+        "mencoes_valor_original": null,
+        "aspas_removidas": false,
+        "quantidade_reescrita": true,
+        "exemplo_antes_da_guarda": "Muitas reviews negativas mencionam que há conversas demais e cenas sem ação, o que torna o filme maçante e difícil de acompanhar."
+      },
+      {
+        "tema": "Superestimado e não corresponde ao hype",
+        "mencoes_aproximadas": 9,
+        "n_reviews_analisadas": 40,
+        "exemplo_parafraseado": "Este grupo questiona a alta avaliação geral, considerando o filme superestimado e sem corresponder à expectativa criada em torno dele.",
+        "mencoes_clampadas": false,
+        "mencoes_valor_original": null,
+        "aspas_removidas": false
+      },
+      {
+        "tema": "Falta de emoção e atuações apáticas",
+        "mencoes_aproximadas": 6,
+        "n_reviews_analisadas": 40,
+        "exemplo_parafraseado": "Reviews criticam a falta de emoção nas atuações, com personagens que parecem apáticos ou monocromáticos, o que dificulta a conexão do espectador.",
+        "mencoes_clampadas": false,
+        "mencoes_valor_original": null,
+        "aspas_removidas": false,
+        "quantidade_reescrita": true,
+        "exemplo_antes_da_guarda": "Algumas reviews criticam a falta de emoção nas atuações, com personagens que parecem apáticos ou monocromáticos, o que dificulta a conexão do espectador."
+      }
+    ],
+    "observacao_geral": "As reviews negativas deste grupo destacam principalmente a duração excessiva, o ritmo lento e o tédio, além de considerarem a trama confusa e os personagens pouco desenvolvidos. Apesar de reconhecerem qualidades técnicas, como atuações e fotografia, estes espectadores não se sentiram envolvidos pelo filme.",
+    "idioma_invalido": false,
+    "escopo_suspeito": false
+  },
+  "validador": {
+    "publicado": {
+      "idioma_pt_br": true,
+      "escopo_sem_marcador": true,
+      "sem_aspas_no_publicado": true,
+      "mencoes_em_0_n": true,
+      "max_temas": true,
+      "ordem_decrescente": true,
+      "n_reviews_analisadas_igual_n": true,
+      "campos_nao_vazios": true,
+      "regra3_sem_mencao_unica": true,
+      "flags_publicadas_ok": true
+    },
+    "resposta_crua": {
+      "aspas_bruto": true,
+      "clamp_bruto": true
+    },
+    "passa_publicado": true,
+    "passa_crua_estimada": true
+  },
+  "tentativas": 1,
+  "consenso_sha256": "79e0e528e25391d0e80bf02a9a258c8901e63dfc219925a57373fc8a29aa103c",
+  "review_ids": [
+    "viewing:1438339686",
+    "viewing:1446914785",
+    "viewing:1448153611",
+    "viewing:1448333604",
+    "viewing:1450616444",
+    "viewing:1451015506",
+    "viewing:1454263166",
+    "viewing:1458249566",
+    "viewing:1459031765",
+    "viewing:1466518537",
+    "viewing:1470932901",
+    "viewing:1474567304",
+    "viewing:1482295927",
+    "viewing:1485035751",
+    "viewing:1485508153",
+    "viewing:1487619443",
+    "viewing:1489785656",
+    "viewing:1492089813",
+    "viewing:1496548253",
+    "viewing:1497632703",
+    "viewing:1507219660",
+    "viewing:1509776386",
+    "viewing:1510320903",
+    "viewing:1514149509",
+    "viewing:1530461816",
+    "viewing:1535669255",
+    "viewing:1538984643",
+    "viewing:1539347477",
+    "viewing:1539387197",
+    "viewing:1541700960",
+    "viewing:1544201312",
+    "viewing:1544970478",
+    "viewing:1559360437",
+    "viewing:1562021465",
+    "viewing:1565842865",
+    "viewing:1568478558",
+    "viewing:1568771741",
+    "viewing:1569367396",
+    "viewing:1570498236",
+    "viewing:1576184643"
+  ],
+  "incorporado_ao_treino": false
+}

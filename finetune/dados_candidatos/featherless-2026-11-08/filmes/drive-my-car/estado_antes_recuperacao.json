@@ -1,0 +1,8 @@
+{
+  "slug": "drive-my-car",
+  "estado": "falha",
+  "completo": false,
+  "inicio_utc": "2026-11-09T02:28:10.931770+00:00",
+  "buckets": {},
+  "categoria": "TypeError"
+}

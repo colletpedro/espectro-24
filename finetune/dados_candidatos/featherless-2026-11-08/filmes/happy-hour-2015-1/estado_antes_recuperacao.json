@@ -1,0 +1,8 @@
+{
+  "slug": "happy-hour-2015-1",
+  "estado": "falha",
+  "completo": false,
+  "inicio_utc": "2026-11-09T02:28:20.467605+00:00",
+  "buckets": {},
+  "categoria": "TypeError"
+}

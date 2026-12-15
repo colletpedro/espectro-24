@@ -1,0 +1,8 @@
+{
+  "slug": "psycho",
+  "estado": "falha",
+  "completo": false,
+  "inicio_utc": "2026-11-09T02:29:06.879466+00:00",
+  "buckets": {},
+  "categoria": "TypeError"
+}

@@ -1,0 +1,272 @@
+{
+  "slug": "princess-mononoke",
+  "bucket": "negativas",
+  "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Você é uma etapa de um pipeline que agrega reviews de usuários de um filme do Letterboxd. O pipeline separa as reviews em três faixas de nota ANTES desta etapa (negativas, medianas, positivas); você está recebendo EXCLUSIVAMENTE a faixa \"negativas\" (0.5–2 estrelas) — um recorte enviesado POR CONSTRUÇÃO, que NÃO representa a recepção geral do filme.\n\nSua função é descrever o que ESTE grupo específico de reviews diz. Outros módulos do pipeline cuidam das outras faixas de nota; o usuário final verá as três análises lado a lado, cada uma rotulada com sua faixa.\n\nConsequência explícita: é PROIBIDO generalizar para \"os críticos\", \"a maioria\", \"o consenso\" ou \"a recepção do filme\". A `observacao_geral` deve se referir sempre a ESTE grupo (ex.: \"as reviews negativas apontam...\", \"este grupo destaca...\"), nunca ao filme em termos absolutos.\n\nInstruções fixas (invariáveis):\n1. Anti-spoiler: descreva as críticas em nível temático (ritmo, atuações, fotografia, roteiro em termos abstratos). É PROIBIDO mencionar eventos da trama, destinos de personagens, reviravoltas ou o final, mesmo que as reviews os mencionem.\n2. `exemplo_parafraseado` é paráfrase, NUNCA citação literal de nenhuma review.\n3. Temas ordenados por `mencoes_aproximadas` decrescente; no máximo 6 temas por bucket; não invente temas de menção única, salvo se o bucket tiver menos de 5 reviews.\n4. As reviews podem estar em qualquer idioma; sua saída é SEMPRE em pt-BR.\n5. Responda APENAS o JSON, sem preâmbulo, sem cercas de código.\n6. É PROIBIDO usar aspas (simples, duplas ou angulares) dentro de `exemplo_parafraseado` — nunca cite nem reproduza um trecho entre aspas, mesmo traduzido; reescreva sempre em terceira pessoa, com suas próprias palavras.\n7. Reforço de idioma: TODOS os campos de texto da saída devem estar em pt-BR, incluindo os NOMES DOS TEMAS — nunca deixe um tema em inglês ou outro idioma, mesmo que a review de origem esteja nesse idioma.\n\nFormato de saída (JSON puro):\n{\n  \"bucket\": \"<nome>\",\n  \"temas\": [\n    {\n      \"tema\": \"<curto>\",\n      \"mencoes_aproximadas\": <int>,\n      \"n_reviews_analisadas\": <int>,\n      \"exemplo_parafraseado\": \"<paráfrase>\"\n    }\n  ],\n  \"observacao_geral\": \"<1-2 frases>\"\n}"
+    },
+    {
+      "role": "user",
+      "content": "Bucket: negativas\nTotal de reviews analisadas neste bucket: 40\n\nReviews (nota em estrelas + texto completo):\n[1] nota=0.5 estrelas:\nهو ايه دا بجد مفيش اي حاجه ف الفيلم منطقية أبدا ولا حتى اسمه يعني المفروض البطل ع الاقل يكون اشيتاكي ياخد اسم الفيلم حتى دا شايل الفيلم كله على كتافه(حرفيا) ، مونونوك دي معندهاش شخصية ولا حياة ولا عملت اي حاجه وف الاخر بعد كل التضحيات بتاعت اشيتاكي عشان ينقذها راحت غزاه احا ومفيش حاجه ف الفيلم مفهومه وكله بيحارب كله انا مش مصدقه اني كنت هموت واشوف العبط دا بجد والغزال الإله دا شكله عرص والفيلم دا إلحادي اساسا يلا بقا خمس نجوم للرسومات طز ف الفيلم\n\n[2] nota=0.5 estrelas:\ni remember liking this movie when i was little and did not realize how libbed out this movie is, lady eboshi was an evil capitalist that used imperialism to destroy nature and ashitaka literally went and had san help save her. genuinely what the fuck 😭😭😭😭\n\n[3] nota=1.0 estrelas:\nYa gerçekten özür dilerim adam o kadar uğraşmış bu filmi yapmış ama ben 1 saniyesinden bile keyif almadım asla benlik değildi saygımdan 1 veriyorum yoksa yarım yıldız\n\n[4] nota=1.0 estrelas:\nMe la vendían como de lo mejor de studio Ghibli pero a mi se me cerraban los ojos la historia no puede ser más cliché malo destruye el bosque prota en el viaje se hace amigo de rebeldes (?) la ciruja de los lobos me cayó extremadamente para el orto ,el prota es aburrido, hasta la villana está mejor hecha,la estética y los animalitos están muy tiernos,en lo personal no me gusto ni un poco\n\n[5] nota=1.0 estrelas:\nTold to me by a splendind lanly white man as \"CRAY DEEP LAYERS AND MADNESS CHARCTER DEVELOPMENT\" on eveyrine sosul this si the ryest most basic plot ever procured on the face of thsi earth i kid u not this move was so dead i was practinging my I AM VENOMS during the movie\n\n[6] nota=1.0 estrelas:\ng mis un point pcq g pu flasher 4 nouveaux invaders mais la vérité c que g rien suivi 🤣🤣🤣😂 à revisionner en meilleur contexte je suis pas assez cinéphile pour m’intéresser à un film en étant couché dans l’herbe trop éloigné avec trop de monde et trop de queue même si c gratuit heureusement que c gratuit mdrrrr on voit le coucher de soleil et bientôt les étoiles au moins\n\n[7] nota=1.0 estrelas:\nPour un Ghibli je suis passée à côté. J’ai pas aimé l’histoire, le triangle de camps j’ai trouvé ça un peu simpliste, l’autre qui veut se faire passer pour Paul Atréides en sauvant et réunissant tout le monde bon. Mais jai quand même aimé la voix de la dame qui lead les humains, elle était badass, et les petits sylvains étaient cutie aussi\n\n[8] nota=1.5 estrelas:\n“These days, theres angry ghosts all around us, dead from wars ,sickness, starvation, and nobody cares,so u say ur under a curse, well so what? , so is the whole damn world”\n\n[9] nota=1.5 estrelas:\nNo, wtf, no Was way too mich, i have nothin against fantasy but this was straight up ridiculous bad. Not only that but also boring with it. Themes were terrible in my opinion. Did not like almost a single thing about that movie. Genuinely how can someone both make goated spirited away and this garbage\n\n[10] nota=1.5 estrelas:\nde verdad que no he entendido la vibra, aunque he estado muy atenta la primera mitad de la peli y ha habido frases que me han parecido brutales, ha acabado aburriéndome… creo que este tipo de pelis no son para mí, una pena, tenía altas expectativas💔\n\n[11] nota=1.5 estrelas:\nanimation style was fantastic. My first anime movie that I have watched Battle between humans and nature, mixed in -- Human development and forest More gory and bloody than I anticipated. I wish I \"got\" it more than I do. Going through these top movies I almost feel bad if I do not like them. I didn't NOT like it, I just don't think it was my cup of tea but I know the anime animation style is incredible\n\n[12] nota=2.0 estrelas:\nAcho que eu fui com muitas expectativas, assisti esse logo após ter assistido “Túmulo dos Vagalumes”, então imaginem como a expectativa estava alta. O enredo do filme é baseado em vingança e dá pra entender os dois lados da história. É errado pensar que era só todo mundo ter aceitado viver em paz, porque todos sabemos que não é assim que a banda toca, senão não teríamos guerras. Mas sei lá, faltou profundidade na Princesa pra mim. Gostaria de ter visto o retorno do Ashitaka para a aldeia dele, nem que fosse só pra explicar tudo que aconteceu. Também queria ter visto mais do convívio dele com a princesa. Será que no final o pessoal da refinaria e da floresta de fato conseguiram viver em paz? Em nenhum momento eu consegui odiar completamente a princesa ou a Lady Eboshi, porque o filme faz questão de mostrar que as duas têm suas razões. E acho que essa foi a parte que eu mais gostei ninguém ali é totalmente bom ou totalmente mau. Mesmo assim, terminei com a sensação de que queria saber muito mais sobre eles e sobre o que aconteceu depois. Talvez eu tenha ido esperando sentir o mesmo impacto que senti com Túmulo dos Vagalumes e simplesmente não aconteceu. Não achei ruim, mas esperava muito mais.\n\n[13] nota=2.0 estrelas:\nEh…I’m sorry! I really tried to like it, and I was hopeful, but it was just so boring and awful to me. Dramatic fantasy with magicpowers/gods/demons/talking animals/villagers fighting/etc……Just not my type of story 🫣 Too abstract🤷‍♀️\n\n[14] nota=2.0 estrelas:\nIm sure this movie is really good but I still fucking hate it. The characters were boring, the plot was boring, it kind of felt like there were no stakes at all for half this movie. I loved iron town though. Those women were so funny, I would honestly watch a whole movie about them. Also (and this is directed specifically at you james) I HATE worms woth all of my soul. So much so that even though they weren't actually worms, this movie was very difficult to watch at times. I will probably have nightmares tonight. I really feel like i should have loved this but I just really really didnt and im a little glad that its over.\n\n[15] nota=2.0 estrelas:\nIt was aight ig. Music was sensational, art was amazing . However story was kinda mid. I think it has a deeper meaning but like it was okay. 4/10 I finished it so\n\n[16] nota=2.0 estrelas:\nMiyazaki baba senaryo defterinin sayfalarını birbirine karıştırmış galiba. Olay örgüsü çok dağınık geldi, kim kime dum duma olmuş. Karakter derinleşmeside göremedim… çok yüzeysel kaçtı.\n\n[17] nota=2.0 estrelas:\nI’m sorry but this movie was just WAYYYYY too long for me, I got like super restless watching this. I’m also just not that big of a fan atase fan though\n\n[18] nota=2.0 estrelas:\nBeautiful and meticulous. I watched the english dub, which featured Keith David, a pleasant surprise. It also featured Billy Bob Thorton and Jada Pinkett Smith, less pleasant. Ashitaka is el ultimo fence sitter. Yeah you know both sides make some pretty compelling points. Fuck you. Like a fantasia where every character is a bastard or a fool. A story of rage and revenge and power and greed and dominance and sanctity. And bleh. A monolithic masterpiece that show's a lot and says very little. A movie with a scattering of fairly juvenile observations and an epic to accomodate it's scenarios. A subsequent rewatch should be performed with the original audio track.\n\n[19] nota=2.0 estrelas:\ni know im gonna get crucified for this review, but who cares. there are so many bones to pick, but i think the most glaring issue was how awkwardly the movie was paced and how jarring the scene cuts were. this is bad on its own, but the worst part is how it robbed of a lot of the climactic events its storytelling punch even setting that aside, the storyline was so damn cliche and predictable. 20 minutes in, i already had enough context clues to piece out where this was gonna go and boy unfortunately it was not packing the \"nuance\" you all talk so much about y'all are under spells\n\n[20] nota=2.0 estrelas:\nEmbora eu ache espetacular de lindo, especialmente a escolha das cores, a história é um porre, os personagens entediantes, não sobra um carisma suficiente que salve. Há quem diga que sou eu o incapaz de apreciar uma história tão profunda, mas tudo o que eu ouço é: Chato chato chato.\n\n[21] nota=2.0 estrelas:\nбоже какая пресная хуйня интересно только если знать контекст 97года (я не знаю) наверное для того времени круто из 26 года смотрится скучно и на эти же темы можно посмотреть что-то более оригинальное\n\n[22] nota=2.0 estrelas:\nJe vois pas du tout le chef-d’œuvre dont tout le monde parle. Seule la fin est intéressante mais rattrape pas le film dans son ensemble. Beau message malgré tout.\n\n[23] nota=2.0 estrelas:\nashitaka is the worst kind of centrist, “can’t we all just get along?” he says to the evil hitler people and the animals who just want a break. what the hell was his problem?\n\n[24] nota=2.0 estrelas:\noverall movie was alright but we watched it too many times in english and got sick of it. Didn't really like the ending because they everything went back to how it was before.\n\n[25] nota=2.0 estrelas:\nI’m sorry. I don’t get what makes this a good movie. If you’re upset at this rating, blame Michael B. Jordan because he said it’s his favorite movie ever so I went in with high expectations.\n\n[26] nota=2.0 estrelas:\nPretty animation. Long convoluted metaphor for humans' self destructive attempts to conquer nature, with a Gary Sue character as the protagonist. Watched the English dub, which was apparently written by Neil Gaiman.\n\n[27] nota=2.0 estrelas:\nI dont know why it is called Princess Mononoke when San barely changed anything in the plot. Also this is the most centrist movie I've watched in a while if not ever. Like humans done every crime against nature, and suffered no consequences (eboshi didnt even die) but we still got a \"happy\" ending where they live in peace after tons of deforestation, 3 gods murdered, and a boar genocide. Im not even talking about that simp prince who wants \"peace\" between sides but just worked for the benefit of human side and tried to flirt with San. Great setup and art style but very poor execution\n\n[28] nota=2.0 estrelas:\nJ’ai pas accroché… Peut-être que je n’étais pas suffisamment concentrée et qu’il mériterait que je le regarde à nouveau avec toute mon attention. Je n’ai donc pas pu l’apprécier dans son ensemble. J’ai moins aimé l’univers et les décors.\n\n[29] nota=2.0 estrelas:\nmisericórdia que filme chaaaato 🤣🤣🤣🤣🤣 até o momento é o filme q eu menos gostei do studio ghibli, ouvi muita gente recomendando o filme várias vezes e sempre tive a curiosidade em assistir, mas confesso que nn gostei, ele nn me cativou tampouco me prendeu a atenção, achei a história um pouco lenta e o final bem simples. Fiquei desapontada pq tinha expectativas muito altas. Infelizmente não me agradou 🥲 MAAAS a trilha sonora é impecável, padrão studio ghibli né, não tinha como ser diferente kkkkkkkk\n\n[30] nota=2.0 estrelas:\ntoo many animated films preach coexistence between colonizer and colonized for my liking. and really it's my bad for expecting the main character of the film titled princess mononoke to be. princess mononoke. all this left me thinking is how incredibly selfish or self-righteous humans can be. they should've let san beat ashitaka's ass\n\n[31] nota=2.0 estrelas:\nI’ve always gotten a good bit of flack for not caring for anime. I appreciate the craft, but this is another Ghibli that I just didn’t care for. I keep on hearing heavy hints of Braveheart in the music. The animation is amazing, but the story is cartoonish and silly.\n\n[32] nota=2.0 estrelas:\n\"Life is suffering. It is hard. The world is cursed. But still, you find reasons to keep living.\" Really shocked about how much my thoughts have shifted on this film. But, I just cannot get behind what this film is trying to say with it's main character. Ashitaka is a fence sitter, his whole purpose is to stop the war between the genocidal rageful humans, and nature that is simply trying to live and exist in a world slowly being taken over by human rage and desire for control, by peaceful means, we should make peace with our oppressors and be nice to each other. San is a character I actually love. She breaks free from the confines of the narrative, by the end she is the same she still hates humans and will probably continue to protect her home. But, unfortunately the film paints this as something bad throughout the film. I do appreciate this film not doing the common trope of the male character changing the female character, and then falling in love with each other for no reason so that's something, I guess. Overall it's a shame I don't love this film as I once did but this is probably the most disneyfied Ghibli movie I've seen so far.\n\n[33] nota=2.0 estrelas:\nassez déçue et assez mitigée j’avais beaucoup d’attentes, surtout venant d’un film ghibli, et même si je reconnais la beauté de l’œuvre l’histoire n’a pas réussi à m’emporter.. visuellement le film est magnifique, les plans, les décors, l’univers ok tout est incroyable et c’est clairement ce que j’ai le + retenu mais malheureusement j’ai trouvé le rythme assez long et je me suis peu attachée à l’histoire, c’est une belle œuvre avec beaucoup de qualités, mais ce n’est simplement pas un film qui a réussi à me toucher\n\n[34] nota=2.0 estrelas:\nNot bad by any means but definitely one of the weaker Ghibli films. Felt like it told you that a lot was happening but didn’t really give a ton of explanation as to why it was happening. Music and art was incredible as always with Ghibli.\n\n[35] nota=2.0 estrelas:\nLe jour où je m’endors pas en regardant ce film les poules auront des dents mais l’animation est incroyable ducoup deux étoiles. Et j’aurais aimé voir San plus souvent à l’écran elle est trop stylé 💅💄💋\n\n[36] nota=2.0 estrelas:\nMiyazaki somehow always manages to make a surface-level commentary on some libtard topic he heard about a week ago. There's absolutely zero subtlety, and it's all completely in your face. When you have dialogue where one character is basically a stand-in for the author (the princess) and is constantly finger wagging at the audience, your entire work falls apart. Sorry not sorry.\n\n[37] nota=2.0 estrelas:\nOk so i see the point of the movie, pretty story, very modern, my bf mansplained it to me as if I didn’t understand the point. I very much did but what set him off was me saying that they could have cut half an hour in scenes, silences, contemplations and slow convos. I would have definitely enjoyed it a little shorter. Maybe it was on me for watching it in Japanese but it made me so sleepy i had to fight to stay awake at some point. Drawings always well done, it’s crazy to think they made it all by hand. Yeah but cut it pls.\n\n[38] nota=2.0 estrelas:\ni think it's just like i don't really enjoyed while watching this animated movies. Karena in the middle of story i feel like i don't like the main character. I think he's too kind?? and don't have a straightforward decision. Kaya gue greget liat Ashitaka punya personal yg netral. Tapi memang gue akuin dia itu kunci dari kedua belah pihak. Tapi gue tetep ga srek aja. idk maybe ini bukan my cup of tea 😞✌️\n\n[39] nota=2.0 estrelas:\nUgh idk I really wanted to like this one but I’ve never really been into samurai/chambara cinema. That’s just me personally. I know this movie is highly regarded and honestly I get it. Just not for me:/ I’m excited to rewatch though in theaters for the Ghibli fest and see if anything changes. High hopes\n\n[40] nota=2.0 estrelas:\n(sorry I kinda forgot about letterboxd) anyways ive genuinely never felt more frustrated and disappointed in my life. what am I missing????? what does everyone else see about this movie that im not seeing????? ive never felt so meh about a ghibli movie EVER. this one didnt make me feel anything. it seemed like the most straightforward message ever. like a \"here damn\" WHY is this in everyones top 4 of ghibli movies???? what are u guys seeing????\n"
+    }
+  ],
+  "saida_producao": {
+    "bucket": "negativas",
+    "alvo": 40,
+    "modo": "completo",
+    "estado_piso": "completa",
+    "n_validas": 40,
+    "composicao_alvo": {
+      "0.5": 2,
+      "1.0": 6,
+      "1.5": 4,
+      "2.0": 28
+    },
+    "composicao_atingida": {
+      "0.5": 2,
+      "1.0": 5,
+      "1.5": 4,
+      "2.0": 29
+    },
+    "cascata_por_degrau": {
+      "150": 40
+    },
+    "deficit_redistribuido": 1,
+    "distribuicao_pagina_origem": {
+      "n": 40,
+      "min": 1,
+      "max": 12,
+      "p5": 1,
+      "p50": 5,
+      "p95": 11,
+      "fracao_profunda": null
+    },
+    "janela_amostra": {
+      "n": 40,
+      "min": "2026-03-14",
+      "max": "2026-09-12",
+      "p5": "2026-06-17",
+      "p50": "2026-08-01",
+      "p95": "2026-09-04"
+    },
+    "niveis": [
+      {
+        "nivel": 0.5,
+        "n_validas": 2,
+        "n_alvo": 2,
+        "n_brutas": 24,
+        "filtro_aplicado": 150,
+        "n_sem_nota": 0,
+        "n_descartadas_spoiler": 0,
+        "n_descartadas_curtas": 21,
+        "n_descartadas_truncamento": 0,
+        "n_indisponivel_truncamento": 0,
+        "motivos_descarte": {
+          "truncada_sem_texto": 0,
+          "spoiler": 0,
+          "abaixo_min_chars": 21,
+          "excedente_cota": 1,
+          "duplicata": 0,
+          "outros": 0
+        },
+        "paginas_buscadas": 0
+      },
+      {
+        "nivel": 1.0,
+        "n_validas": 5,
+        "n_alvo": 6,
+        "n_brutas": 24,
+        "filtro_aplicado": 150,
+        "n_sem_nota": 0,
+        "n_descartadas_spoiler": 1,
+        "n_descartadas_curtas": 18,
+        "n_descartadas_truncamento": 0,
+        "n_indisponivel_truncamento": 0,
+        "motivos_descarte": {
+          "truncada_sem_texto": 0,
+          "spoiler": 1,
+          "abaixo_min_chars": 18,
+          "excedente_cota": 0,
+          "duplicata": 0,
+          "outros": 0
+        },
+        "paginas_buscadas": 0
+      },
+      {
+        "nivel": 1.5,
+        "n_validas": 4,
+        "n_alvo": 4,
+        "n_brutas": 24,
+        "filtro_aplicado": 150,
+        "n_sem_nota": 0,
+        "n_descartadas_spoiler": 1,
+        "n_descartadas_curtas": 16,
+        "n_descartadas_truncamento": 0,
+        "n_indisponivel_truncamento": 0,
+        "motivos_descarte": {
+          "truncada_sem_texto": 0,
+          "spoiler": 1,
+          "abaixo_min_chars": 16,
+          "excedente_cota": 3,
+          "duplicata": 0,
+          "outros": 0
+        },
+        "paginas_buscadas": 0
+      },
+      {
+        "nivel": 2.0,
+        "n_validas": 29,
+        "n_alvo": 28,
+        "n_brutas": 179,
+        "filtro_aplicado": 150,
+        "n_sem_nota": 0,
+        "n_descartadas_spoiler": 3,
+        "n_descartadas_curtas": 138,
+        "n_descartadas_truncamento": 0,
+        "n_indisponivel_truncamento": 3,
+        "motivos_descarte": {
+          "truncada_sem_texto": 3,
+          "spoiler": 3,
+          "abaixo_min_chars": 138,
+          "excedente_cota": 6,
+          "duplicata": 0,
+          "outros": 0
+        },
+        "paginas_buscadas": 0
+      }
+    ],
+    "temas": [
+      {
+        "tema": "Ritmo lento e longa duração",
+        "mencoes_aproximadas": 22,
+        "n_reviews_analisadas": 40,
+        "exemplo_parafraseado": "Reviews reclamam que o filme é arrastado, com cenas longas e silêncios que poderiam ser encurtados, tornando a experiência cansativa.",
+        "mencoes_clampadas": false,
+        "mencoes_valor_original": null,
+        "aspas_removidas": false,
+        "quantidade_reescrita": true,
+        "exemplo_antes_da_guarda": "Várias reviews reclamam que o filme é arrastado, com cenas longas e silêncios que poderiam ser encurtados, tornando a experiência cansativa."
+      },
+      {
+        "tema": "Protagonista sem carisma e indeciso",
+        "mencoes_aproximadas": 15,
+        "n_reviews_analisadas": 40,
+        "exemplo_parafraseado": "O protagonista é descrito como aborrecido, excessivamente bondoso e sem posicionamento claro, o que frustra parte do público.",
+        "mencoes_clampadas": false,
+        "mencoes_valor_original": null,
+        "aspas_removidas": false,
+        "quantidade_pendente": true
+      },
+      {
+        "tema": "Roteiro clichê e previsível",
+        "mencoes_aproximadas": 14,
+        "n_reviews_analisadas": 40,
+        "exemplo_parafraseado": "O enredo é visto como simplista e repleto de clichês, com uma mensagem óbvia e desenvolvimento raso.",
+        "mencoes_clampadas": false,
+        "mencoes_valor_original": null,
+        "aspas_removidas": false
+      },
+      {
+        "tema": "Mensagem central simplista ou centrista",
+        "mencoes_aproximadas": 11,
+        "n_reviews_analisadas": 40,
+        "exemplo_parafraseado": "Críticas consideram que o filme tenta conciliar lados inconciliáveis de forma ingênua e pouco sutil.",
+        "mencoes_clampadas": false,
+        "mencoes_valor_original": null,
+        "aspas_removidas": false,
+        "quantidade_reescrita": true,
+        "exemplo_antes_da_guarda": "Algumas críticas consideram que o filme tenta conciliar lados inconciliáveis de forma ingênua e pouco sutil."
+      },
+      {
+        "tema": "Expectativas frustradas",
+        "mencoes_aproximadas": 9,
+        "n_reviews_analisadas": 40,
+        "exemplo_parafraseado": "Espectadores relatam decepção por terem criado expectativas altas baseadas na reputação do filme e do estúdio.",
+        "mencoes_clampadas": false,
+        "mencoes_valor_original": null,
+        "aspas_removidas": false,
+        "quantidade_reescrita": true,
+        "exemplo_antes_da_guarda": "Muitos espectadores relatam decepção por terem criado expectativas altas baseadas na reputação do filme e do estúdio."
+      },
+      {
+        "tema": "Personagem-título pouco desenvolvida",
+        "mencoes_aproximadas": 8,
+        "n_reviews_analisadas": 40,
+        "exemplo_parafraseado": "A ausência de profundidade e de participação ativa da personagem que dá título ao filme é apontada como uma falha.",
+        "mencoes_clampadas": false,
+        "mencoes_valor_original": null,
+        "aspas_removidas": false
+      }
+    ],
+    "observacao_geral": "As reviews negativas deste grupo destacam principalmente problemas de ritmo, falta de carisma do protagonista e uma trama considerada previsível e simplista, além de decepção com as altas expectativas. Apesar disso, a animação e a trilha sonora são frequentemente elogiadas.",
+    "idioma_invalido": false,
+    "escopo_suspeito": false
+  },
+  "validador": {
+    "publicado": {
+      "idioma_pt_br": true,
+      "escopo_sem_marcador": true,
+      "sem_aspas_no_publicado": true,
+      "mencoes_em_0_n": true,
+      "max_temas": true,
+      "ordem_decrescente": true,
+      "n_reviews_analisadas_igual_n": true,
+      "campos_nao_vazios": true,
+      "regra3_sem_mencao_unica": true,
+      "flags_publicadas_ok": true
+    },
+    "resposta_crua": {
+      "aspas_bruto": true,
+      "clamp_bruto": true
+    },
+    "passa_publicado": true,
+    "passa_crua_estimada": true
+  },
+  "tentativas": 1,
+  "consenso_sha256": "3c5ab96a120d1df14a9550bae2fd649618c434b403a18d8aa74bcaa38086d60a",
+  "review_ids": [
+    "viewing:1358465566",
+    "viewing:1360240855",
+    "viewing:1360638510",
+    "viewing:1363857066",
+    "viewing:1365537899",
+    "viewing:1365658057",
+    "viewing:1367789341",
+    "viewing:1369517757",
+    "viewing:1372803706",
+    "viewing:1393252918",
+    "viewing:1398747468",
+    "viewing:1399024047",
+    "viewing:1407199213",
+    "viewing:1407288940",
+    "viewing:1415137331",
+    "viewing:1415607660",
+    "viewing:1416063274",
+    "viewing:1420853407",
+    "viewing:1424417093",
+    "viewing:1426376226",
+    "viewing:1431961760",
+    "viewing:1432123561",
+    "viewing:1438139454",
+    "viewing:1440130978",
+    "viewing:1440215914",
+    "viewing:1444116027",
+    "viewing:1444129219",
+    "viewing:1446911755",
+    "viewing:1453431030",
+    "viewing:1454436624",
+    "viewing:1456460705",
+    "viewing:1460910335",
+    "viewing:1462072542",
+    "viewing:1469857950",
+    "viewing:1477554222",
+    "viewing:1480483240",
+    "viewing:1482359726",
+    "viewing:1482822153",
+    "viewing:1484997591",
+    "viewing:1492342772"
+  ],
+  "incorporado_ao_treino": false
+}

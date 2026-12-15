@@ -1,0 +1,8 @@
+{
+  "slug": "casablanca",
+  "estado": "falha",
+  "completo": false,
+  "inicio_utc": "2026-11-09T02:27:58.364371+00:00",
+  "buckets": {},
+  "categoria": "TypeError"
+}
