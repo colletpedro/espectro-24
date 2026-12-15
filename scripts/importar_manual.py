@@ -272,12 +272,16 @@ def _sem_campo_desconhecido(obj: dict, permitidos: tuple, onde: str) -> None:
 
 
 def _histograma_v1(hist) -> None:
-    """v1: as 10 chaves, com uma casa decimal (`"1.0"`, não `"1"`), nenhuma faltando."""
+    """v1: as 10 chaves, nenhuma faltando nem repetida. Cada nível com uma casa decimal (`"1.0"`); o nível
+    inteiro também vale sem casa (`"1"`), forma do exportador dos lotes 17-19 (aval do Pedro em 2026-12-15).
+    `"1.00"`, `"01"` ou `"1"` e `"1.0"` juntos continuam recusando."""
     esperadas = [f"{n:.1f}" for n in NIVEIS]
-    if not isinstance(hist, dict) or sorted(hist) != sorted(esperadas):
+    aceitas = {f"{n:.1f}": f"{n:.1f}" for n in NIVEIS} | {f"{int(n)}": f"{n:.1f}" for n in NIVEIS if n == int(n)}
+    if not isinstance(hist, dict) or any(k not in aceitas for k in hist) or \
+            sorted(aceitas[k] for k in hist) != sorted(esperadas):
         recebidas = sorted(hist) if isinstance(hist, dict) else hist
         raise ImportacaoRecusada(f"meta.json: histograma no formato {FORMATO_V1} exige as chaves "
-                                 f"{esperadas}; veio {recebidas!r}")
+                                 f"{esperadas} (nível inteiro também sem casa: \"1\"); veio {recebidas!r}")
 
 
 def _iso_com_hora_e_fuso(valor, onde: str) -> None:

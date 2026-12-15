@@ -660,9 +660,19 @@ def test_arquivo_sem_formato_segue_o_caminho_de_antes(tmp_path):
     assert rel["n_novas"] == 1 and "formato" not in rel
 
 
+def test_v1_aceita_nivel_inteiro_sem_casa_decimal(tmp_path):
+    """Exportador dos lotes 17-19: `"1"` em vez de `"1.0"` (aval do Pedro em 2026-12-15). O bruto sai igual."""
+    rel = _importar_v1(tmp_path, _meta_v1(histograma=dict(HIST)), [_rev_v1()])
+    assert rel["n_novas"] == 1 and rel["formato"] == IM.FORMATO_V1
+    meta = json.loads((tmp_path / "bruto" / "filme-x" / "meta.json").read_text(encoding="utf-8"))
+    assert meta["histograma_bruto"] == {f"{n:.1f}": v for n, v in zip(IM.NIVEIS, range(1, 11))}
+
+
 @pytest.mark.parametrize("mudanca,trecho", [
     ({"exportador": "x"}, "campo desconhecido.*exportador"),
-    ({"histograma": dict(HIST)}, "histograma no formato"),
+    ({"histograma": {("1.00" if k == "1.0" else k): v for k, v in HIST_V1.items()}}, "histograma no formato"),
+    ({"histograma": {("01" if k == "1.0" else k): v for k, v in HIST_V1.items()}}, "histograma no formato"),
+    ({"histograma": {**HIST_V1, "1": 0}}, "histograma no formato"),  # "1" e "1.0" juntos
     ({"histograma": {k: v for k, v in HIST_V1.items() if k != "0.5"}}, "histograma no formato"),
     ({"coletado_em": "2026-12-10"}, "sem hora e fuso"),
     ({"coletado_em": "2026-12-10T14:31:12"}, "sem hora e fuso"),
