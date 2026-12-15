@@ -90,6 +90,40 @@ def teto_da_sessao(pasta=None) -> str:
     return TETO_USD
 
 
+class TetoNaoComportaConcorrencia(SystemExit):
+    """A partida é recusada: o saldo do teto não cobre a reserva de pior caso da concorrência."""
+
+
+def reserva_pior_caso_nano(unidades: int, contexto_maximo: int | None = None) -> int:
+    """Reserva de pior caso com `unidades` de concorrência: chamadas simultâneas possíveis
+    (`unidades // concurrency_cost` do modelo) × a reserva da chamada mais cara do pipeline
+    (janela de entrada inteira + o maior `max_tokens` dos estágios, a mesma conta de
+    `featherless.resposta`)."""
+    from espectro24 import featherless as F
+    from espectro24.config import LLM_MAX_TOKENS, PROSA_MAX_TOKENS
+    p = F.FEATHERLESS_PRECOS[DS]
+    ctx = min(p["context_length"], contexto_maximo or p["context_length"])
+    por_chamada = F.custo_nano(DS, ctx, max(LLM_MAX_TOKENS, PROSA_MAX_TOKENS))
+    return (int(unidades) // int(p["concurrency_cost"])) * por_chamada
+
+
+def conferir_teto_comporta_concorrencia(sessao) -> None:
+    """Decisão da master (2026-12-14): o teto da sessão tem de comportar a reserva de pior caso da
+    concorrência configurada. Sem isso o livro recusa as chamadas uma a uma (lote 10, 14/12: 101/109
+    recusadas com teto US$ 0,50 e 100 unidades). Recusa a PARTIDA, com mensagem clara."""
+    import sqlite3
+    with sqlite3.connect(sessao.pasta / "caixa.sqlite3") as db:
+        gasto = db.execute("SELECT coalesce(sum(coalesce(custo,reservado)),0) FROM chamadas").fetchone()[0]
+    livre = sessao.teto - gasto
+    pior = reserva_pior_caso_nano(sessao.unidades, sessao.contexto_maximo)
+    if livre < pior:
+        raise TetoNaoComportaConcorrencia(
+            f"partida recusada: o teto da sessão não comporta a concorrência configurada. "
+            f"Teto US$ {sessao.teto/1e9:.2f}, já lançado US$ {gasto/1e9:.6f}, livre US$ {livre/1e9:.6f} < "
+            f"reserva de pior caso US$ {pior/1e9:.6f} ({sessao.unidades} unidades). "
+            f"Reduza FEATHERLESS_CONCURRENCY_UNITS (sessão nova) ou abra a sessão com teto maior.")
+
+
 def ambiente():
     from dotenv import load_dotenv
     load_dotenv(ROOT / ".env")
@@ -308,6 +342,9 @@ if __name__ == "__main__":
     if a.cmd == "preparar":
         preparar()
     elif a.cmd == "rodar":
+        from espectro24 import featherless as F
+        ambiente()
+        conferir_teto_comporta_concorrencia(F.sessao_ambiente())
         for s in a.slugs or SLUGS:
             rodar_filme(s)
     elif a.cmd == "relatorio":
