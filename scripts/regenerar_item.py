@@ -53,6 +53,19 @@ def _agora():
     return datetime.now(timezone.utc).isoformat()
 
 
+def _fonte(p: Path) -> str:
+    try:
+        return str(p.resolve().relative_to(ROOT))
+    except ValueError:
+        return str(p)
+
+
+def _vetar(p: Path, slug: str, texto: str, campo: str, motivo: str) -> None:
+    """Trava da master (2026-12-14): todo texto substituído vai para `dados/vetados/<slug>.json`."""
+    from espectro24 import vetados as V
+    V.registrar(slug, texto, campo, motivo, _fonte(p))
+
+
 def _registrar(p: Path, reg: dict) -> None:
     est = IPP.ler(p / "estado.json")
     est.setdefault("itens_regerados", []).append({**reg, "em_utc": _agora()})
@@ -189,6 +202,8 @@ def regenerar_exemplo(out: Path, slug: str, bucket_nome: str, tema_nome: str, *,
     assert estado["validadores_bullets"][bucket_nome]["passa_publicado"], "bucket reprovou nos validadores"
     IPP.salvar(dest, doc)
     IPP.salvar(p / "estado.json", estado)
+    _vetar(p, slug, antigo, f"buckets[{bucket_nome}].temas[{tema_nome}].exemplo_parafraseado",
+           "substituído por regenerar_item (exemplo)")
     _registrar(p, {"tipo": "exemplo", "bucket": bucket_nome, "tema": tema_nome, "antes": antigo,
                    "depois": texto, "celulas_eixos": n_eixos, "tentativas": len(tentativas)})
     IPP.conferir_invariantes()
@@ -249,6 +264,19 @@ def regenerar_bucket(out: Path, slug: str, bucket_nome: str) -> dict:
     novo = next(b for b in doc["buckets"] if b["bucket"] == bucket_nome)
     outros_iguais = all(
         a["temas"] == b["temas"] for a, b in zip(doc_antes["buckets"], doc["buckets"]) if a["bucket"] != bucket_nome)
+    from espectro24 import vetados as V
+    ficam = {V.normalizar(x) for _, x in V.textos_publicaveis(
+        {**doc, "condicoes": IPP.ler(p / "condicoes" / "condicoes_publicaveis.json")})}
+    conds_antes = (IPP.ler(anterior / "condicoes" / "condicoes_publicaveis.json")
+                   if (anterior / "condicoes" / "condicoes_publicaveis.json").exists() else {})
+    saem = [(f"buckets[{bucket_nome}].tema", t["tema"]) for t in ant["temas"]] + \
+        [(f"buckets[{bucket_nome}].temas[{t['tema']}].exemplo_parafraseado", t["exemplo_parafraseado"])
+         for t in ant["temas"]] + \
+        [(f"condicoes.{lado}[{c.get('tema_origem')}]", c["texto"])
+         for lado in ("vale_a_pena", "talvez_evite") for c in conds_antes.get(lado) or []]
+    for campo, texto in saem:
+        if V.normalizar(texto) not in ficam:
+            _vetar(anterior, slug, texto, campo, f"substituído por regeneração de bucket ({bucket_nome})")
     _registrar(p, {"tipo": "bucket", "bucket": bucket_nome, "arquivado_em": str(anterior.relative_to(ROOT)),
                    "temas_antes": [t["tema"] for t in ant["temas"]], "temas_depois": [t["tema"] for t in novo["temas"]],
                    "outros_buckets_inalterados": outros_iguais})
@@ -324,6 +352,8 @@ def regenerar_condicao(out: Path, slug: str, tema_id: str, problema: str | None 
     estado["condicoes_retiradas_r13"] = n_ret
     IPP.salvar(p / "condicoes" / "condicoes_publicaveis.json", bloco)
     IPP.salvar(p / "estado.json", estado)
+    if atual["texto"] != nova["texto"]:
+        _vetar(p, slug, atual["texto"], f"condicoes.{lado}[{tema_id}]", "substituído por regenerar_item (condição)")
     _registrar(p, {"tipo": "condicao", "tema_origem": tema_id, "lado": lado, "antes": atual["texto"],
                    "depois": nova["texto"], "tentativas": len(tentativas)})
     IPP.conferir_invariantes()

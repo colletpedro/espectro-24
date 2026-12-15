@@ -27,6 +27,10 @@ DATA_EN_JS = FRONTEND / "js" / "data_en.js"
 DATA_EN_HOME_JS = FRONTEND / "js" / "data_en_home.js"
 LOGOS_EN = ROOT / "dados" / "logos_en.json"
 
+import sys  # noqa: E402
+sys.path.insert(0, str(ROOT / "src"))
+from espectro24 import vetados as V  # noqa: E402
+
 
 def _extrator():
     spec = importlib.util.spec_from_file_location(
@@ -63,6 +67,8 @@ def montar_payload(entrada: Path = ENTRADA, avisar=print) -> dict:
                    f"(sha diferente); {len(sumidos)} tradução(ões) omitida(s) por não "
                    f"existir(em) mais no resultado — rode scripts/i18n_extrair_en.py")
             textos = {k: v for k, v in textos.items() if k in vivos}
+        # trava da master (2026-12-14): a tradução que a página mostraria também não pode ser texto vetado
+        V.conferir(slug, d, en={**vocab, **textos})
         entrada_filme = {}
         if obj.get("titulo_en"):
             entrada_filme["titulo_en"] = obj["titulo_en"]

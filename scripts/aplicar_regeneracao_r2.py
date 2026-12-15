@@ -64,6 +64,8 @@ def montar_documento(slug: str) -> dict:
     assert "REPROVADO" not in est["condicoes_validar_bloco"], f"{slug}: trava de condições reprovou"
     doc["condicoes"] = ler(OUT / slug / "condicoes" / "condicoes_publicaveis.json")
     assert doc["ficha"].get("paises"), f"{slug}: ficha sem paises"
+    from espectro24 import vetados as V
+    V.conferir(slug, doc)  # trava da master (2026-12-14): texto vetado do filme não volta
     return doc
 
 

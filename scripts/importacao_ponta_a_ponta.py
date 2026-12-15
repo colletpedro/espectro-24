@@ -257,6 +257,8 @@ def rodar_filme(slug):
     estado["condicoes_retiradas_r13"] = n_ret
     salvar(pdest, bloco)
 
+    from espectro24 import vetados as V
+    estado["vetados_de_volta"] = V.violacoes(slug, {**ler(dest), "condicoes": bloco})
     estado.update(estado="gerado", fim_utc=datetime.now(timezone.utc).isoformat())
     salvar(estado_p, estado)
     conferir_invariantes()

@@ -25,6 +25,7 @@ LOGOS_OVERRIDE = ROOT / "dados" / "logos_override.json"
 
 sys.path.insert(0, str(ROOT / "src"))
 from espectro24 import eixos as _E  # noqa: E402
+from espectro24 import vetados as V  # noqa: E402
 
 
 # [v1.9.34] O bloco `eixos` do filme sintético passa a ser GERADO pelo mesmo
@@ -334,6 +335,8 @@ def main():
         # [2026-09-22, C22] proveniência de LLM da exceção Gemini: operacional
         # (para o dono escolher o que recoletar), nunca página
         data.pop("proveniencia_llm", None)
+        # trava da master (2026-12-14): bullets/condições iguais a um texto vetado do filme recusam o build
+        V.conferir(slug, data)
         sem_motivo_de_recusa(data)
         com_logo(data, logos.get(slug), overrides.get(slug))
         filmes[slug] = data
