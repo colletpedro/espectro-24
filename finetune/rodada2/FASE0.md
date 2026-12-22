@@ -470,3 +470,41 @@ O roteiro é `COMANDOS_FASE0.md`. O revisor de spoiler está autorizado até **U
 A mensagem do dono veio com o campo em branco (`[PREENCHER com o plano do dono]`). Até a resposta, a
 elegibilidade das saídas via Featherless segue "sim pelo texto, com a ressalva do plano" (§8.3). Isso não bloqueia
 os testes baratos: eles não usam saída do Featherless em treino.
+
+### 9.7 Q6_K e Q8_0 do kernel de quantização: aceitos com ressalva (DECISÃO, 2026-12-22)
+
+O kernel `pedrocollet1/espectro24-finetune-quant-qwen3` (versão 1, 2026-12-22, 17:05–17:47 UTC) terminou sem erro.
+A conferência do `log.json` deu `True False True True False`, e o ⏸ PARE de `q4_reproduz` disparou. O dono aceitou
+o Q6_K e o Q8_0 para o teste de quantização e liberou a importação e as 4 variantes.
+
+**Ressalva (MEDIDO): `q4_reproduz = False`.** O Q4_K_M reexportado não é byte a byte o da rodada 1.
+
+| | rodada 1 | kernel de 2026-12-22 |
+|---|---|---|
+| sha256 do Q4_K_M | `e488697e…` | `0818e599…` |
+| tamanho (bytes) | 5.027.784.288 | 5.027.784.288 |
+| `bitsandbytes` | 0.50.2 | 0.51.0 |
+| sha256 do `llama-quantize` compilado | `edc6220b…` | `1d01070a…` |
+
+Iguais nos dois: sha256 do adaptador, commit do llama.cpp (`6d194531…`), `unsloth`, `transformers`, `torch`, `peft`
+e GPU. Sha256 dos aceitos: Q6_K `c6aa89e2…`, Q8_0 `74b1b349…`.
+
+**Evidência (MEDIDO, sha256 por tensor nos `tensores.json`).** O Q4_K_M guarda parte dos tensores em Q6_K e F32, os
+mesmos formatos do arquivo Q6_K. Dos 399 tensores, 182 são comparáveis:
+
+| comparação | Q6_K | F32 |
+|---|---|---|
+| Q6 novo × Q4 da rodada 1 | **37 de 37 iguais** | 145 de 145 iguais |
+| controle: Q6 novo × Q4 da base sem treino | 36 de 37 diferem | 145 de 145 iguais |
+
+O controle mostra que os tensores em Q6_K enxergam o treino; os F32 são iguais também na base e não distinguem nada.
+
+**Limites:** os outros 217 tensores têm formatos diferentes nos dois arquivos e não foram comparados. O Q8_0 não foi
+comparado diretamente (só vem da mesma execução). O Q4 novo não foi guardado, então a causa da diferença
+(`bitsandbytes`, `llama-quantize` recompilado ou metadados) não está provada.
+
+**Regra para a rodada 2 (DECISÃO):** toda ablação de quantização usa artefatos exportados na MESMA execução do kernel,
+incluindo o Q4. O teste atual é anterior à regra e a exceção é esta: `q4_treino` e `q4_atual` usam o Q4 da rodada 1, e
+o Q6 e o Q8 vêm do kernel de 2026-12-22. A comparação (a) leva a ressalva; a (b) usa o mesmo Q4 dos dois lados e não é
+afetada. Para cumprir a regra, o kernel terá de guardar também o Q4: os três somam 20,46 GB, acima dos 20 GB de
+saída, e isso precisa ser resolvido antes da próxima ablação.

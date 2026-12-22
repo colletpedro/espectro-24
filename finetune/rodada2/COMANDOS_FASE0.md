@@ -18,6 +18,9 @@ Variantes (30 buckets cada; ESTIMADO ~7 h de Windows no total, ver §4):
 | `q8_treino` | Q8_0 (kernel abaixo) | o do treino | (a) |
 | `q4_atual` | Q4_K_M da rodada 1 | o atual, com a régua (`725050c`) | (b) |
 
+**Situação em 2026-12-22:** §1 FEITO (kernel versão 1, `COMPLETE`). `q4_reproduz` deu `False`; o dono aceitou o Q6_K e
+o Q8_0 com a ressalva de `FASE0.md` §9.7. **Liberados: a importação (§3) e as 4 variantes (§4).** Não reenvie o kernel.
+
 ---
 
 ## 1. Kaggle — exportar Q4_K_M, Q6_K e Q8_0 do MESMO adaptador (Mac)
@@ -79,8 +82,8 @@ Copy-Item $Q\quant\log.json, $Q\quant\resumo.json finetune\rodada2\testes\kaggle
 .\venv\Scripts\python.exe -c "import json; d=json.load(open('finetune/rodada2/testes/kaggle_quant/log.json',encoding='utf-8')); e=d['exportacoes']; print(d['adaptador']['ok'], d.get('q4_reproduz'), e['q6_k'].get('gguf_ok'), e['q8_0'].get('gguf_ok'), 'erro' in d)"
 ```
 
-Tem de imprimir `True True True True False`. Com `True False True True False` (Q4 não reproduziu): ⏸ PARE e
-mande o log. Qualquer outra saída: ⏸ PARE.
+Tem de imprimir `True False True True False`: é a saída da versão 1 do kernel, aceita pelo dono em 2026-12-22 com a
+ressalva de `FASE0.md` §9.7 (o `False` do meio é o `q4_reproduz`). Qualquer outra saída: ⏸ PARE e mande o log.
 
 ```powershell
 git add finetune\rodada2\testes\kaggle_quant
