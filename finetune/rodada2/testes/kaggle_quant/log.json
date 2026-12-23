@@ -1,0 +1,148 @@
+{
+ "modelo": "qwen3-8b-treinado",
+ "repo": "unsloth/Qwen3-8B-unsloth-bnb-4bit",
+ "revisao_esperada": "62efd7f9d748e394734a7adae2adf96e13a2abc8",
+ "lora": {
+  "r": 16,
+  "lora_alpha": 16,
+  "lora_dropout": 0,
+  "seed": 3407
+ },
+ "quants": [
+  "q4_k_m",
+  "q6_k",
+  "q8_0"
+ ],
+ "llama_cpp_esperado": "6d194531e1e5876d5d1a0641ce3ca7dae23f94ad",
+ "gguf_q4_rodada1": "e488697e7215f12c35c7fdfe9206a5af4438bfe47512a91a8698ad98cdcd6eac",
+ "inicio": "2026-12-22T17:05:38Z",
+ "adaptador": {
+  "pasta": "/kaggle/input/notebooks/pedrocollet1/espectro24-finetune-treino-qwen3/treino/qwen3-8b-treinado__12288/adaptador_escolhido",
+  "sha256_lidos": {
+   "adapter_config.json": "1cd24792292fabeca65fca258bc8164b45eabb638d318c6c36e7c4a1cf793789",
+   "adapter_model.safetensors": "18e0e68877cc6849a720970d7b350a91d3358f8844e7ae03310b90cbc10036d4",
+   "chat_template.jinja": "f2e03cfdf930fb26e7c88ca83abc3a0c1e7c5b1fe68ee43ba81d0c47c8460ceb",
+   "tokenizer.json": "476870a1f2fb6f6a2759a6ede2383bf9d5d738f17844563b65c91965b722ae09",
+   "tokenizer_config.json": "d1c413325be7b54aff47239f0177e2527ddf1e6af4f50780fba274a66302f8e0"
+  },
+  "difere": {},
+  "ok": true
+ },
+ "llama_cpp_preparo": {
+  "commit_pedido": "6d194531e1e5876d5d1a0641ce3ca7dae23f94ad",
+  "commit_clonado": "6d194531e1e5876d5d1a0641ce3ca7dae23f94ad",
+  "commit_compilado": "6d19453",
+  "commit_no_binario": true,
+  "llama_quantize_sha256": "1d01070aaf919731ca41b55165f7046b3536ade3da670671440829d7570edcc2",
+  "llama_quantize_versao": null,
+  "ok": true,
+  "s": 256.7,
+  "deps_instaladas": [],
+  "cmake": [
+   "-DCMAKE_BUILD_TYPE=Release",
+   "-DGGML_CUDA=OFF",
+   "-DLLAMA_OPENSSL=OFF",
+   "-DBUILD_SHARED_LIBS=OFF",
+   "-DLLAMA_BUILD_TESTS=OFF",
+   "-DLLAMA_BUILD_EXAMPLES=OFF",
+   "-DLLAMA_BUILD_SERVER=OFF"
+  ]
+ },
+ "gpu": "Tesla T4",
+ "versoes": {
+  "python": "3.13.16",
+  "unsloth": "2026.10.7",
+  "unsloth_zoo": "2026.10.7",
+  "transformers": "5.17.0",
+  "torch": "2.11.0+cu130",
+  "peft": "0.21.2",
+  "bitsandbytes": "0.51.0",
+  "safetensors": "0.8.0",
+  "huggingface_hub": "1.33.0"
+ },
+ "repo_confirmado": {
+  "id": "unsloth/Qwen3-8B-unsloth-bnb-4bit",
+  "sha": "62efd7f9d748e394734a7adae2adf96e13a2abc8"
+ },
+ "carga_adaptador": {
+  "chaves": 504,
+  "inesperadas": []
+ },
+ "exportacoes": {
+  "q4_k_m": {
+   "tempo_s": 806.6,
+   "llama_cpp_depois": {
+    "commit_pedido": "6d194531e1e5876d5d1a0641ce3ca7dae23f94ad",
+    "commit_clonado": "6d194531e1e5876d5d1a0641ce3ca7dae23f94ad",
+    "commit_compilado": "6d19453",
+    "commit_no_binario": true,
+    "llama_quantize_sha256": "1d01070aaf919731ca41b55165f7046b3536ade3da670671440829d7570edcc2",
+    "llama_quantize_versao": null,
+    "ok": true,
+    "llama_cpp_padrao_do_unsloth_existe": false,
+    "mesmo_binario_do_preparo": true,
+    "arvore_alterada": [
+     " M conversion/base.py"
+    ]
+   },
+   "nome": "Qwen3-8B.Q4_K_M.gguf",
+   "bytes": 5027784288,
+   "sha256": "0818e5997f057367d2d172bcafd962abbb1ecfdffd90e970f8ffb6f851fd8ffb",
+   "gguf_ok": true
+  },
+  "q6_k": {
+   "tempo_s": 680.4,
+   "llama_cpp_depois": {
+    "commit_pedido": "6d194531e1e5876d5d1a0641ce3ca7dae23f94ad",
+    "commit_clonado": "6d194531e1e5876d5d1a0641ce3ca7dae23f94ad",
+    "commit_compilado": "6d19453",
+    "commit_no_binario": true,
+    "llama_quantize_sha256": "1d01070aaf919731ca41b55165f7046b3536ade3da670671440829d7570edcc2",
+    "llama_quantize_versao": null,
+    "ok": true,
+    "llama_cpp_padrao_do_unsloth_existe": false,
+    "mesmo_binario_do_preparo": true,
+    "arvore_alterada": [
+     " M conversion/base.py"
+    ]
+   },
+   "nome": "Qwen3-8B.Q6_K.gguf",
+   "bytes": 6725899872,
+   "sha256": "c6aa89e21732d73f7ee7cc319147a82ab5054d48fcc2bde83de964887b0c44ab",
+   "gguf_ok": true,
+   "copiado_sha256": "c6aa89e21732d73f7ee7cc319147a82ab5054d48fcc2bde83de964887b0c44ab",
+   "pasta": "/kaggle/working/quant/qwen3-8b-treinado-q6k__12288"
+  },
+  "q8_0": {
+   "tempo_s": 387.2,
+   "llama_cpp_depois": {
+    "commit_pedido": "6d194531e1e5876d5d1a0641ce3ca7dae23f94ad",
+    "commit_clonado": "6d194531e1e5876d5d1a0641ce3ca7dae23f94ad",
+    "commit_compilado": "6d19453",
+    "commit_no_binario": true,
+    "llama_quantize_sha256": "1d01070aaf919731ca41b55165f7046b3536ade3da670671440829d7570edcc2",
+    "llama_quantize_versao": null,
+    "ok": true,
+    "llama_cpp_padrao_do_unsloth_existe": false,
+    "mesmo_binario_do_preparo": true,
+    "arvore_alterada": [
+     " M conversion/base.py"
+    ]
+   },
+   "nome": "Qwen3-8B.Q8_0.gguf",
+   "bytes": 8709518944,
+   "sha256": "74b1b34957dd56cca6e40814fb56851f04f6b378a19e1a123e63cbd90f071086",
+   "gguf_ok": true,
+   "copiado_sha256": "74b1b34957dd56cca6e40814fb56851f04f6b378a19e1a123e63cbd90f071086",
+   "pasta": "/kaggle/working/quant/qwen3-8b-treinado-q80__12288"
+  }
+ },
+ "q4_reproduz": false,
+ "llama_cpp": {
+  "existe": true,
+  "commit": "6d194531e1e5876d5d1a0641ce3ca7dae23f94ad",
+  "describe": "6d19453"
+ },
+ "mesmo_caminho_provado": false,
+ "fim": "2026-12-22T17:47:43Z"
+}
