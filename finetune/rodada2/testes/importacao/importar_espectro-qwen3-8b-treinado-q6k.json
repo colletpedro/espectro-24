@@ -1,0 +1,26 @@
+{
+ "quant": "q6_k",
+ "nome_ollama": "espectro-qwen3-8b-treinado-q6k",
+ "gguf": "C:\\Users\\salve\\espectro24-kaggle\\qwen3\\quant\\quant\\qwen3-8b-treinado-q6k__12288\\Qwen3-8B.Q6_K.gguf",
+ "gguf_sha256": "c6aa89e21732d73f7ee7cc319147a82ab5054d48fcc2bde83de964887b0c44ab",
+ "gguf_bytes": 6725899872,
+ "kernel": {
+  "sha256": "c6aa89e21732d73f7ee7cc319147a82ab5054d48fcc2bde83de964887b0c44ab",
+  "nome": "Qwen3-8B.Q6_K.gguf",
+  "q4_reproduz": false,
+  "mesmo_caminho_provado": false
+ },
+ "removido_antes": {
+  "existia": false
+ },
+ "create": {
+  "rc": 0,
+  "s": 74.0,
+  "stderr_fim": "Ggathering model components \u001b[K\ncopying file sha256:c6aa89e21732d73f7ee7cc319147a82ab5054d48fcc2bde83de964887b0c44ab 95% ⠸ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[A\u001b[1Ggathering model components \u001b[K\ncopying file sha256:c6aa89e21732d73f7ee7cc319147a82ab5054d48fcc2bde83de964887b0c44ab 97% ⠼ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[A\u001b[1Ggathering model components \u001b[K\ncopying file sha256:c6aa89e21732d73f7ee7cc319147a82ab5054d48fcc2bde83de964887b0c44ab 99% ⠴ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[A\u001b[1Ggathering model components \u001b[K\ncopying file sha256:c6aa89e21732d73f7ee7cc319147a82ab5054d48fcc2bde83de964887b0c44ab 100% \u001b[K\nparsing GGUF ⠋ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[A\u001b[A\u001b[1Ggathering model components \u001b[K\ncopying file sha256:c6aa89e21732d73f7ee7cc319147a82ab5054d48fcc2bde83de964887b0c44ab 100% \u001b[K\nparsing GGUF ⠙ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[A\u001b[A\u001b[1Ggathering model components \u001b[K\ncopying file sha256:c6aa89e21732d73f7ee7cc319147a82ab5054d48fcc2bde83de964887b0c44ab 100% \u001b[K\nparsing GGUF ⠹ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[A\u001b[A\u001b[1Ggathering model components \u001b[K\ncopying file sha256:c6aa89e21732d73f7ee7cc319147a82ab5054d48fcc2bde83de964887b0c44ab 100% \u001b[K\nparsing GGUF \u001b[K\nusing existing layer sha256:c6aa89e21732d73f7ee7cc319147a82ab5054d48fcc2bde83de964887b0c44ab \u001b[K\ncreating new layer sha256:84f542b6545db0d7d9db8ac900308b434c4b17e37145d2c71119cf5951d8374a \u001b[K\ncreating new layer sha256:675f47e7a5e850b01bdf411318e02a902fb5533e305c100ebe25b41c52744479 \u001b[K\nwriting manifest \u001b[K\nsuccess \u001b[K\u001b[?25h\u001b[?2026l\n"
+ },
+ "ollama_list": [
+  "espectro-qwen3-8b-treinado-q6k:latest    ffc7df7afe96    6.7 GB    Less than a second ago    "
+ ],
+ "ollama_versao": "Warning: could not connect to a running Ollama instance\nWarning: client version is 0.40.21",
+ "ts": "2026-12-23T04:37:15+00:00"
+}
