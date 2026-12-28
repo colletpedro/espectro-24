@@ -1,0 +1,187 @@
+{
+  "utc": "2026-12-28T14:28:32.277848+00:00",
+  "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "origem": "execucoes/lotes/14-19-2026-12-15",
+  "slugs": [
+    "about-time",
+    "aliens",
+    "amelie",
+    "black-panther",
+    "black-swan",
+    "bruce-almighty",
+    "despicable-me",
+    "frozen-2013",
+    "gravity-2013",
+    "inside-out-2-2024",
+    "iron-man-2008",
+    "it-2017",
+    "jaws",
+    "john-wick",
+    "kung-fu-panda",
+    "mean-girls",
+    "minority-report",
+    "monsters-inc",
+    "my-neighbor-totoro",
+    "pride-prejudice",
+    "spider-man-2",
+    "tenet",
+    "the-avengers-2012",
+    "the-hunger-games",
+    "the-mask-1994",
+    "zootopia"
+  ],
+  "n_pares": 78,
+  "excluidos": {
+    "c22_e_avaliacao": "lista C22 (excecao_c22), split/avaliações do finetune e reserva da rodada 2: nenhum slug do registro está lá",
+    "retidos": [
+      "the-notebook",
+      "home-alone"
+    ]
+  },
+  "itens_regerados_condicoes": [
+    {
+      "slug": "spider-man-2",
+      "tipo": "condicao",
+      "tema_origem": "POS-B",
+      "lado": "vale_a_pena",
+      "antes": "aprecia a construção de um vilão com arco trágico e atuação marcante",
+      "depois": "aprecia um vilão trágico com motivações próprias e atuação marcante",
+      "tentativas": 1,
+      "em_utc": "2026-12-15T05:18:17.102512+00:00"
+    }
+  ],
+  "fontes_sha256": {
+    "about-time": {
+      "resultado": "266a6e91b594e74ecacf33444dccd4cdb84eee25f3037ace83c5f7170322d092",
+      "consenso_execucao": "73e00e70efbfa418e49a242ecc68817d4d41614cae12243738800c3a97af44d1",
+      "pasta": "execucoes/lotes/14-19-2026-12-15/about-time"
+    },
+    "aliens": {
+      "resultado": "7f0a8602220fb9c05fbc8019f8229131aca5c6f065fa7ada3ca156df45ca361d",
+      "consenso_execucao": "30da7a5acdafff34e5e4321d19b7f4052ec60f28758d223016c35550611e0b8d",
+      "pasta": "execucoes/lotes/14-19-2026-12-15/aliens"
+    },
+    "amelie": {
+      "resultado": "69ec7b714f612f49b471957447814b4418e68fd6d915d575e828dbe797540b1c",
+      "consenso_execucao": "f0e8b3bcd87f23599fa9c6bee8e02c663d6d594884aa125c35a5ecb3f678530c",
+      "pasta": "execucoes/lotes/14-19-2026-12-15/amelie"
+    },
+    "black-panther": {
+      "resultado": "1566c33f7faaf06bd2ccca3046ac88e7af93522b587e495b16f701b3b90cab21",
+      "consenso_execucao": "cc2352046c73ff1138ddc2d6958ca90d4bab3bba35c60cfa795aeada2ba64cab",
+      "pasta": "execucoes/lotes/14-19-2026-12-15/black-panther"
+    },
+    "black-swan": {
+      "resultado": "0b7d61e72c1310da1a4448939843468f4fbf131a21cc832fe7a7982ef833b024",
+      "consenso_execucao": "6865e71f10b41766d6b1f7e8931a47488aa05b12aee2411f7944a426957274c7",
+      "pasta": "execucoes/lotes/14-19-2026-12-15/black-swan"
+    },
+    "bruce-almighty": {
+      "resultado": "67e0b3eec4774599fe0679c1ff30ee068ec3c93eaa2e8aa7ef112907d2c89768",
+      "consenso_execucao": "1849f43998712543c3ab890dddb8dc87007326f416f24e4fd11f36d702edad03",
+      "pasta": "execucoes/lotes/14-19-2026-12-15/bruce-almighty"
+    },
+    "despicable-me": {
+      "resultado": "f8b3553390e83e0a79ebd3c4a8d5b2a418e6923bf22d87ab2fcc7099590469d7",
+      "consenso_execucao": "36bf4eedfcdb61097aaa96fdaee1ac225b30a7851e14e625d4793aa8ca18826a",
+      "pasta": "execucoes/lotes/14-19-2026-12-15/despicable-me"
+    },
+    "frozen-2013": {
+      "resultado": "fe33b367723b7be737de6e5d5e53dd10ea5af9a23f636afd5ef1adf2f23f366a",
+      "consenso_execucao": "233da2453778e06b6a3e15934f46f51ba5b680f167767811eb85e4087807394b",
+      "pasta": "execucoes/lotes/14-19-2026-12-15/frozen-2013"
+    },
+    "gravity-2013": {
+      "resultado": "9f5ceb6f1a788b179ad284c8da8ca8c10a4eb6c457240ff70bc568b987a87338",
+      "consenso_execucao": "bcffdcbab8788621b77f434fadcb27b3eefbd67dfc988b75c9393b25d8085d75",
+      "pasta": "execucoes/lotes/14-19-2026-12-15/gravity-2013"
+    },
+    "inside-out-2-2024": {
+      "resultado": "252503f746ed4bb82cfffd2a08115f58c5e3fa88ee1af3098afc1d7c69295a8d",
+      "consenso_execucao": "df44c206f0789e92dae722b815857bd4da37ae56e148126c3a8a1df2db79b0e6",
+      "pasta": "execucoes/lotes/14-19-2026-12-15/inside-out-2-2024"
+    },
+    "iron-man-2008": {
+      "resultado": "998b309ed0ce7a635c5c5496089d4e2a2b2e231550d08b3978e74fd82522fe0b",
+      "consenso_execucao": "1d6a2fc42ca20e2bd79ddab75602cbf8963110a8305c2c1760a59f6e92e8a4d9",
+      "pasta": "execucoes/lotes/14-19-2026-12-15/iron-man-2008"
+    },
+    "it-2017": {
+      "resultado": "2ea816c1c26d163eb15ca61f2084b420118f8f9bff40603694c1fbbe769138f7",
+      "consenso_execucao": "2ac00dbb826636558bdf230a267b709d604e42d65c42bd9ec040d156ebc92291",
+      "pasta": "execucoes/lotes/14-19-2026-12-15/it-2017"
+    },
+    "jaws": {
+      "resultado": "486d0a79a8b356f99b64cc02a9a877abbb3e5af5beb9487d3ca4e0451555113c",
+      "consenso_execucao": "eb32beb14dbfa6da3a04abab6ce919f4ae059e083e991c6e72530e04d18f67c8",
+      "pasta": "execucoes/lotes/14-19-2026-12-15/jaws"
+    },
+    "john-wick": {
+      "resultado": "2d41c506edbc2a4405da877505baca6cf8b1cdad0c673fb89f33a1fb194d1456",
+      "consenso_execucao": "420d8589118b9293ae26e381caf6b9c125443cf8327d09a0c68b2f1cef49e027",
+      "pasta": "execucoes/lotes/14-19-2026-12-15/john-wick"
+    },
+    "kung-fu-panda": {
+      "resultado": "80210e6bb6fe87b68d37a6ac93469d624be96b57de611a2e7537dd0ce9d5b1a6",
+      "consenso_execucao": "73d62d96f51e868893faad80148b9e5bdaa89c2fc4fae7baedcfca07450421b0",
+      "pasta": "execucoes/lotes/14-19-2026-12-15/kung-fu-panda"
+    },
+    "mean-girls": {
+      "resultado": "4c767379c086d339c7a5533f23e62f9f595cbf130d324c8d95255baad05c88e2",
+      "consenso_execucao": "b3d981308c057c709df306236a677e2dc4b9f3ed0776a4a322f8d83fe486d322",
+      "pasta": "execucoes/lotes/14-19-2026-12-15/mean-girls"
+    },
+    "minority-report": {
+      "resultado": "c74e2afe647dafe78fd0937ffef429388db21d8cae1dc45bd3603572da8ed5b2",
+      "consenso_execucao": "ed5ddb7aeab5edfa7713c0a36436a26bb2a3a1727c858c5e79e549a2f088234f",
+      "pasta": "execucoes/lotes/14-19-2026-12-15/minority-report"
+    },
+    "monsters-inc": {
+      "resultado": "3925c20b172192161de94c6949fb98f41e0ba5230e0d5f4f3cbcfd83943b0c81",
+      "consenso_execucao": "fa2fa7119093798c6076c271b1be2e139edfb9b946d94a92817e1758a23da15c",
+      "pasta": "execucoes/lotes/14-19-2026-12-15/monsters-inc"
+    },
+    "my-neighbor-totoro": {
+      "resultado": "a7681644e71693bdfb0fe36296a4d0d8fcd3e99d3f5ba46353893fa0cb10a404",
+      "consenso_execucao": "081dd3787d7d280a3f1268a19a30eb70580d5d141fb95bbb97af207d8433b3da",
+      "pasta": "execucoes/lotes/14-19-2026-12-15/my-neighbor-totoro"
+    },
+    "pride-prejudice": {
+      "resultado": "1c4ac7302bb3cd1c12c541bf5c603e592bd465e376e841f5ef89c79696d85f1f",
+      "consenso_execucao": "a2c7532dba75d26c7c633279dadbea5a0534db0c92e88583855068f468dcc533",
+      "pasta": "execucoes/lotes/14-19-2026-12-15/pride-prejudice"
+    },
+    "spider-man-2": {
+      "resultado": "17bb87a57e12eb16e0f7c359e0f6974875da8737b2afd8decf8649cf375ac795",
+      "consenso_execucao": "6619641c1caf66e287c3f85b2ab8aac5be27701ffdff30dfa9aa4cce2ae1e5c8",
+      "pasta": "execucoes/lotes/14-19-2026-12-15/spider-man-2"
+    },
+    "tenet": {
+      "resultado": "cdbf8c64623c0bc2c925579782b48cbb554e708e8865e46fdd5c7bd2bc09a722",
+      "consenso_execucao": "d49514bc4333491b3e0d41357c5d4ffaf773e325f8f54e2d7bc62163e4b75bfb",
+      "pasta": "execucoes/lotes/14-19-2026-12-15/tenet"
+    },
+    "the-avengers-2012": {
+      "resultado": "5d6a6c66ec9ae353d08b4fcabace331d0a82ce0e59d028353b9d47ca99119fdc",
+      "consenso_execucao": "ba97badde1e4eff0aeb9f8f6e6b8590df0077216928d6999032cea6daa99c597",
+      "pasta": "execucoes/lotes/14-19-2026-12-15/the-avengers-2012"
+    },
+    "the-hunger-games": {
+      "resultado": "a8e52ab77f17eaac35eed4605640a20388eb8de3a2ef1b5112ed63759100e992",
+      "consenso_execucao": "66de6a985eb887bd2c92c9efa9cfbbccbaddb08e6445c93965d21b0c337dfa66",
+      "pasta": "execucoes/lotes/14-19-2026-12-15/the-hunger-games"
+    },
+    "the-mask-1994": {
+      "resultado": "0c55bebf78e7a1a7fab986403907d90ff6bc5bf96802a2db766bc457bf39f3f2",
+      "consenso_execucao": "c62a15cf605155e8c2c3f64d1b70c55bd0a30db427847c438f6f5cb3189805bb",
+      "pasta": "execucoes/lotes/14-19-2026-12-15/the-mask-1994"
+    },
+    "zootopia": {
+      "resultado": "42984a7b093ecaf57f0036dfd7f531bce602997e138612055e144bfb57d03ece",
+      "consenso_execucao": "afc446b4081d8ce58c407f293b2c2e6e92f1a76f685a917f0dc8b0c33c3e0820",
+      "pasta": "execucoes/lotes/14-19-2026-12-15/zootopia"
+    }
+  },
+  "pares_sha256": "4374623a9db0095a84a889e611aa714cd1113d19304e13ce0b6dc78d55310312",
+  "incorporado_ao_treino": false
+}

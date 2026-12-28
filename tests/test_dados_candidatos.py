@@ -44,7 +44,7 @@ def _ler(d):
 
 def test_ha_registros_versionados():
     assert {"lotes-5-6-7-2026-12-01", "lotes-8-9-2026-12-06", "lotes-10-13-2026-12-07",
-            "featherless-2026-11-08"} <= {d.name for d in REGISTROS}
+            "lotes-14-19-2026-12-15", "featherless-2026-11-08"} <= {d.name for d in REGISTROS}
 
 
 @pytest.mark.parametrize("d", REGISTROS, ids=lambda d: d.name)
