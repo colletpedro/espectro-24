@@ -1,0 +1,60 @@
+{
+ "variante": "q4_atual",
+ "slug": "the-lord-of-the-rings-the-return-of-the-king",
+ "versao": "v2",
+ "tentativas": [
+  {
+   "ok": false,
+   "erro": "18 trechos sem avaliação"
+  },
+  {
+   "ok": true,
+   "problemas": []
+  }
+ ],
+ "resposta": "{\"avaliacoes\":[{\"n\":1,\"defeitos\":[]},{\"n\":2,\"defeitos\":[]},{\"n\":3,\"defeitos\":[]},{\"n\":4,\"defeitos\":[]},{\"n\":5,\"defeitos\":[]},{\"n\":6,\"defeitos\":[]},{\"n\":7,\"defeitos\":[]},{\"n\":8,\"defeitos\":[{\"tipo\":\"escrita\",\"citacao\":\"Eowyn\"}]},{\"n\":9,\"defeitos\":[]},{\"n\":10,\"defeitos\":[]},{\"n\":11,\"defeitos\":[{\"tipo\":\"escrita\",\"citacao\":\"alguns resenham\"}]},{\"n\":12,\"defeitos\":[]},{\"n\":13,\"defeitos\":[]},{\"n\":14,\"defeitos\":[]},{\"n\":15,\"defeitos\":[]},{\"n\":16,\"defeitos\":[]},{\"n\":17,\"defeitos\":[{\"tipo\":\"spoiler\",\"citacao\":\"Frodo não consegue carregar a responsabilidade do Anel\"}]},{\"n\":18,\"defeitos\":[{\"tipo\":\"escrita\",\"citacao\":\"Eowyn\"}]}]}",
+ "avaliacoes": {
+  "q4_atual/the-lord-of-the-rings-the-return-of-the-king#negativas:0": [],
+  "q4_atual/the-lord-of-the-rings-the-return-of-the-king#negativas:1": [],
+  "q4_atual/the-lord-of-the-rings-the-return-of-the-king#negativas:2": [],
+  "q4_atual/the-lord-of-the-rings-the-return-of-the-king#negativas:3": [],
+  "q4_atual/the-lord-of-the-rings-the-return-of-the-king#negativas:4": [],
+  "q4_atual/the-lord-of-the-rings-the-return-of-the-king#negativas:5": [],
+  "q4_atual/the-lord-of-the-rings-the-return-of-the-king#positivas:0": [],
+  "q4_atual/the-lord-of-the-rings-the-return-of-the-king#positivas:1": [
+   {
+    "tipo": "escrita",
+    "citacao": "Eowyn",
+    "confere": true
+   }
+  ],
+  "q4_atual/the-lord-of-the-rings-the-return-of-the-king#positivas:2": [],
+  "q4_atual/the-lord-of-the-rings-the-return-of-the-king#positivas:3": [],
+  "q4_atual/the-lord-of-the-rings-the-return-of-the-king#positivas:4": [
+   {
+    "tipo": "escrita",
+    "citacao": "alguns resenham",
+    "confere": true
+   }
+  ],
+  "q4_atual/the-lord-of-the-rings-the-return-of-the-king#positivas:5": [],
+  "q4_atual/the-lord-of-the-rings-the-return-of-the-king#medianas:0": [],
+  "q4_atual/the-lord-of-the-rings-the-return-of-the-king#medianas:1": [],
+  "q4_atual/the-lord-of-the-rings-the-return-of-the-king#medianas:2": [],
+  "q4_atual/the-lord-of-the-rings-the-return-of-the-king#medianas:3": [],
+  "q4_atual/the-lord-of-the-rings-the-return-of-the-king#medianas:4": [
+   {
+    "tipo": "spoiler",
+    "citacao": "Frodo não consegue carregar a responsabilidade do Anel",
+    "confere": true
+   }
+  ],
+  "q4_atual/the-lord-of-the-rings-the-return-of-the-king#medianas:5": [
+   {
+    "tipo": "escrita",
+    "citacao": "Eowyn",
+    "confere": true
+   }
+  ]
+ }
+}

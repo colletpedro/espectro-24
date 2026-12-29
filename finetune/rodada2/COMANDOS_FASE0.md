@@ -18,8 +18,8 @@ Variantes (30 buckets cada; ESTIMADO ~7 h de Windows no total, ver §4):
 | `q8_treino` | Q8_0 (kernel abaixo) | o do treino | (a) |
 | `q4_atual` | Q4_K_M da rodada 1 | o atual, com a régua (`725050c`) | (b) |
 
-**Situação em 2026-12-22:** §1 FEITO (kernel versão 1, `COMPLETE`). `q4_reproduz` deu `False`; o dono aceitou o Q6_K e
-o Q8_0 com a ressalva de `FASE0.md` §9.7. **Liberados: a importação (§3) e as 4 variantes (§4).** Não reenvie o kernel.
+**Situação em 2026-12-28:** §1 a §6 FEITOS. Números e decisões em `FASE0.md` §9.7 e §9.8. O `q4_reproduz` deu `False` e
+o dono aceitou o Q6_K e o Q8_0 com ressalva; o revisor de spoiler ficou INCONCLUSIVO. Não rode de novo.
 
 ---
 

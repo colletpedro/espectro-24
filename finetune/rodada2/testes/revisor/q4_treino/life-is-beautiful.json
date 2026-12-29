@@ -1,0 +1,32 @@
+{
+ "variante": "q4_treino",
+ "slug": "life-is-beautiful",
+ "versao": "v2",
+ "tentativas": [
+  {
+   "ok": true,
+   "problemas": []
+  }
+ ],
+ "resposta": "{\"avaliacoes\":[{\"n\":1,\"defeitos\":[]},{\"n\":2,\"defeitos\":[]},{\"n\":3,\"defeitos\":[]},{\"n\":4,\"defeitos\":[]},{\"n\":5,\"defeitos\":[]},{\"n\":6,\"defeitos\":[]},{\"n\":7,\"defeitos\":[]},{\"n\":8,\"defeitos\":[]},{\"n\":9,\"defeitos\":[]},{\"n\":10,\"defeitos\":[]},{\"n\":11,\"defeitos\":[]},{\"n\":12,\"defeitos\":[]},{\"n\":13,\"defeitos\":[]},{\"n\":14,\"defeitos\":[]},{\"n\":15,\"defeitos\":[]},{\"n\":16,\"defeitos\":[]},{\"n\":17,\"defeitos\":[]},{\"n\":18,\"defeitos\":[]}]}",
+ "avaliacoes": {
+  "q4_treino/life-is-beautiful#medianas:0": [],
+  "q4_treino/life-is-beautiful#medianas:1": [],
+  "q4_treino/life-is-beautiful#medianas:2": [],
+  "q4_treino/life-is-beautiful#medianas:3": [],
+  "q4_treino/life-is-beautiful#medianas:4": [],
+  "q4_treino/life-is-beautiful#medianas:5": [],
+  "q4_treino/life-is-beautiful#positivas:0": [],
+  "q4_treino/life-is-beautiful#positivas:1": [],
+  "q4_treino/life-is-beautiful#positivas:2": [],
+  "q4_treino/life-is-beautiful#positivas:3": [],
+  "q4_treino/life-is-beautiful#positivas:4": [],
+  "q4_treino/life-is-beautiful#positivas:5": [],
+  "q4_treino/life-is-beautiful#negativas:0": [],
+  "q4_treino/life-is-beautiful#negativas:1": [],
+  "q4_treino/life-is-beautiful#negativas:2": [],
+  "q4_treino/life-is-beautiful#negativas:3": [],
+  "q4_treino/life-is-beautiful#negativas:4": [],
+  "q4_treino/life-is-beautiful#negativas:5": []
+ }
+}

@@ -60,7 +60,10 @@ MODELOS = {"q4_k_m": "espectro-qwen3-8b-treinado",
 VARIANTES = {"q4_treino": ("q4_k_m", "treino"), "q6_treino": ("q6_k", "treino"),
              "q8_treino": ("q8_0", "treino"), "q4_atual": ("q4_k_m", "atual")}
 # revisor LLM (indicador; negativo na validação, finetune/revisor/RELATORIO.md)
-TETO_REVISOR_USD = "0.05"     # aval do dono, 2026-12-14
+TETO_REVISOR_USD = "0.05"     # gasto REAL; aval do dono, 2026-12-14: chegou aqui, nenhuma chamada nova
+# Trava do livro-caixa, que reserva a janela inteira por chamada (US$ 0,0644): com 0,05 ela recusava
+# até a primeira. Aval do dono, 2026-12-28.
+TRAVA_REVISOR_USD = "0.10"
 
 
 SRC_MAIN: Path | None = None
@@ -506,10 +509,14 @@ def cmd_revisor(a) -> None:
         raise SystemExit("o prompt do revisor mudou depois do congelamento")
     plano = ler(ARQ_PLANO)
     RD.OUT = RAIZ / "execucoes" / "rodada2-testes-revisor"          # livro-caixa fora do git
-    RD.TETO_USD = TETO_REVISOR_USD
+    RD.TETO_USD = TRAVA_REVISOR_USD
     RD.ambiente_so_featherless()
     from espectro24 import featherless as F
-    from montar_resultado_c22 import DS
+    from montar_resultado_c22 import DS, conta
+    RD.OUT.mkdir(parents=True, exist_ok=True)                       # preparo igual ao do revisor original
+    for nome, endpoint in (("plano.json", "v1/plan"), ("saldo_inicial.json", "credits/balance")):
+        if not (RD.OUT / nome).exists():
+            gravar(RD.OUT / nome, conta(endpoint))
     sistema = prompt.read_text(encoding="utf-8")
     titulos = {s: s for s in plano["dev"]}
     for v in ("q4_treino", "q4_atual"):
@@ -520,6 +527,9 @@ def cmd_revisor(a) -> None:
             user = RD.mensagem_usuario(f"{v}/{slug}", trechos, titulos[slug])
             reg = {"variante": v, "slug": slug, "versao": congelado["versao"], "tentativas": []}
             for _ in (1, 2):
+                g = F.sessao_ambiente().resumo()
+                if g["custo_usd"] + g["reservas_pendentes_usd"] >= float(TETO_REVISOR_USD):
+                    raise SystemExit(f"gasto real ou incerto chegou a US$ {TETO_REVISOR_USD}: parado ({g})")
                 r = F.resposta(sistema, user, DS, max_tokens=6000, json_mode=True, temperature=0,
                                estagio="revisor_rodada2_testes", slug=slug)
                 txt = r.choices[0].message.content

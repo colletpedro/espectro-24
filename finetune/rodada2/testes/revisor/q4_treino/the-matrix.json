@@ -1,0 +1,38 @@
+{
+ "variante": "q4_treino",
+ "slug": "the-matrix",
+ "versao": "v2",
+ "tentativas": [
+  {
+   "ok": true,
+   "problemas": []
+  }
+ ],
+ "resposta": "{\"avaliacoes\":[{\"n\":1,\"defeitos\":[]},{\"n\":2,\"defeitos\":[]},{\"n\":3,\"defeitos\":[]},{\"n\":4,\"defeitos\":[]},{\"n\":5,\"defeitos\":[]},{\"n\":6,\"defeitos\":[]},{\"n\":7,\"defeitos\":[]},{\"n\":8,\"defeitos\":[]},{\"n\":9,\"defeitos\":[]},{\"n\":10,\"defeitos\":[]},{\"n\":11,\"defeitos\":[]},{\"n\":12,\"defeitos\":[]},{\"n\":13,\"defeitos\":[]},{\"n\":14,\"defeitos\":[{\"tipo\":\"escrita\",\"citacao\":\"lutas de prontidão\"}]},{\"n\":15,\"defeitos\":[]},{\"n\":16,\"defeitos\":[]},{\"n\":17,\"defeitos\":[]},{\"n\":18,\"defeitos\":[]}]}",
+ "avaliacoes": {
+  "q4_treino/the-matrix#negativas:0": [],
+  "q4_treino/the-matrix#negativas:1": [],
+  "q4_treino/the-matrix#negativas:2": [],
+  "q4_treino/the-matrix#negativas:3": [],
+  "q4_treino/the-matrix#negativas:4": [],
+  "q4_treino/the-matrix#negativas:5": [],
+  "q4_treino/the-matrix#medianas:0": [],
+  "q4_treino/the-matrix#medianas:1": [],
+  "q4_treino/the-matrix#medianas:2": [],
+  "q4_treino/the-matrix#medianas:3": [],
+  "q4_treino/the-matrix#medianas:4": [],
+  "q4_treino/the-matrix#medianas:5": [],
+  "q4_treino/the-matrix#positivas:0": [],
+  "q4_treino/the-matrix#positivas:1": [
+   {
+    "tipo": "escrita",
+    "citacao": "lutas de prontidão",
+    "confere": true
+   }
+  ],
+  "q4_treino/the-matrix#positivas:2": [],
+  "q4_treino/the-matrix#positivas:3": [],
+  "q4_treino/the-matrix#positivas:4": [],
+  "q4_treino/the-matrix#positivas:5": []
+ }
+}

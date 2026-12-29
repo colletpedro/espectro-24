@@ -1,0 +1,42 @@
+{
+ "variante": "q4_treino",
+ "slug": "the-usual-suspects",
+ "versao": "v2",
+ "tentativas": [
+  {
+   "ok": false,
+   "erro": "18 trechos sem avaliação"
+  },
+  {
+   "ok": true,
+   "problemas": []
+  }
+ ],
+ "resposta": "{\"avaliacoes\":[{\"n\":1,\"defeitos\":[]},{\"n\":2,\"defeitos\":[]},{\"n\":3,\"defeitos\":[]},{\"n\":4,\"defeitos\":[]},{\"n\":5,\"defeitos\":[]},{\"n\":6,\"defeitos\":[]},{\"n\":7,\"defeitos\":[{\"tipo\":\"escrita\",\"citacao\":\"espetador\"}]},{\"n\":8,\"defeitos\":[]},{\"n\":9,\"defeitos\":[]},{\"n\":10,\"defeitos\":[]},{\"n\":11,\"defeitos\":[]},{\"n\":12,\"defeitos\":[]},{\"n\":13,\"defeitos\":[]},{\"n\":14,\"defeitos\":[]},{\"n\":15,\"defeitos\":[]},{\"n\":16,\"defeitos\":[]},{\"n\":17,\"defeitos\":[]},{\"n\":18,\"defeitos\":[]}]}",
+ "avaliacoes": {
+  "q4_treino/the-usual-suspects#medianas:0": [],
+  "q4_treino/the-usual-suspects#medianas:1": [],
+  "q4_treino/the-usual-suspects#medianas:2": [],
+  "q4_treino/the-usual-suspects#medianas:3": [],
+  "q4_treino/the-usual-suspects#medianas:4": [],
+  "q4_treino/the-usual-suspects#medianas:5": [],
+  "q4_treino/the-usual-suspects#negativas:0": [
+   {
+    "tipo": "escrita",
+    "citacao": "espetador",
+    "confere": true
+   }
+  ],
+  "q4_treino/the-usual-suspects#negativas:1": [],
+  "q4_treino/the-usual-suspects#negativas:2": [],
+  "q4_treino/the-usual-suspects#negativas:3": [],
+  "q4_treino/the-usual-suspects#negativas:4": [],
+  "q4_treino/the-usual-suspects#negativas:5": [],
+  "q4_treino/the-usual-suspects#positivas:0": [],
+  "q4_treino/the-usual-suspects#positivas:1": [],
+  "q4_treino/the-usual-suspects#positivas:2": [],
+  "q4_treino/the-usual-suspects#positivas:3": [],
+  "q4_treino/the-usual-suspects#positivas:4": [],
+  "q4_treino/the-usual-suspects#positivas:5": []
+ }
+}

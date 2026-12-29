@@ -1,0 +1,15 @@
+{
+ "variante": "q4_treino",
+ "slug": "the-lord-of-the-rings-the-two-towers",
+ "versao": "v2",
+ "tentativas": [
+  {
+   "ok": false,
+   "erro": "18 trechos sem avaliação"
+  },
+  {
+   "ok": false,
+   "erro": "18 trechos sem avaliação"
+  }
+ ]
+}

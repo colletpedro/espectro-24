@@ -508,3 +508,44 @@ incluindo o Q4. O teste atual é anterior à regra e a exceção é esta: `q4_tr
 o Q6 e o Q8 vêm do kernel de 2026-12-22. A comparação (a) leva a ressalva; a (b) usa o mesmo Q4 dos dois lados e não é
 afetada. Para cumprir a regra, o kernel terá de guardar também o Q4: os três somam 20,46 GB, acima dos 20 GB de
 saída, e isso precisa ser resolvido antes da próxima ablação.
+
+### 9.8 Resultado dos testes baratos (MEDIDO, 2026-12-28) e spoiler INCONCLUSIVO (DECISÃO do dono, 2026-12-28)
+
+120 gerações no Windows (`64a3037`), medidas no Mac em `testes/medicoes.json`: 30 buckets de 10 filmes `dev` por
+variante, uma geração por bucket.
+
+| | `q4_treino` | `q6_treino` | `q8_treino` | `q4_atual` |
+|---|---|---|---|---|
+| buckets ok | 30 | 30 | 30 | 30 |
+| JSON na 1ª tentativa | 30 | 30 | 29 | 30 |
+| buckets com letra não latina | 0 | 0 | 0 | 0 |
+| palavras fora do dicionário | 17 | 9 | 11 | 18 |
+| M1 antes da guarda | 143/180 (79,4%) | 126/177 (71,2%) | 131/180 (72,8%) | 146/180 (81,1%) |
+| M1 depois da guarda | 6/180 | 5/177 | 5/180 | 9/180 |
+| buckets com pendente | 6 | 5 | 5 | 7 |
+| tempo total (h) | 0,89 | 1,15 | 1,76 | 0,84 |
+| RAM livre mínima, buckets concluídos (GB) | 3,09 | 2,21 | 2,21 | 2,82 |
+| paradas pela guarda de RAM | 0 | 1 | 4 | 0 |
+| `fora_por_memoria` | 0 | 0 | 0 | 0 |
+
+**(a) Quantização.** Diferença do M1 antes da guarda, com bootstrap por filme (10.000 reamostragens; análise fora do
+roteiro, exploratória): Q4 → Q6 −8,3 pp, IC 95% [−14,9; −1,7]; Q4 → Q8 −6,7 pp [−14,4; +1,1]; Q6 → Q8 +1,6 pp
+[−2,2; +4,8]. Depois da guarda as três quase empatam. Vale a ressalva de §9.7: o Q4 é de outra execução do kernel.
+
+**Memória.** Os 5 buckets derrubados passaram na segunda tentativa, com o Ollama reiniciado. A RAM livre cai ~0,5 GB
+por bucket no mesmo `num_ctx` e volta quando ele muda ou o servidor reinicia: as paradas parecem acúmulo na fila, não o
+tamanho do modelo (causa não provada). O Q6 e o Q8 cabem no notebook, com reinícios.
+
+**(b) Prompt atual (régua).** Nenhuma medida automática melhorou: M1 antes da guarda +1,7 pp [−7,2; +10,6]. O efeito em
+spoiler, o alvo da régua, fica **sem resposta**.
+
+**Revisor de spoiler: INCONCLUSIVO.** 36 chamadas, US$ 0,0085. Só 7 das 20 unidades tiveram avaliação válida:
+`q4_treino` 5 de 10 filmes (0 marcações em 90 bullets), `q4_atual` 1 de 10 (1 em 18). Só um filme foi avaliado nas duas
+(0/18 contra 1/18). Em 29 chamadas a resposta veio quase vazia (9 tokens em 28, 16 em uma) e nenhum dos 18 trechos foi
+avaliado; em 01/12 isso ocorreu em 1 de 57. Causa desconhecida. O script não guarda o texto das tentativas que falham. A
+lista vazia NÃO foi contada como "sem defeito", e nada foi repetido além da retentativa prevista. Os totais de
+`testes/revisor/resumo.json` não são comparáveis entre as variantes.
+
+**Mudança no `revisor` do `rodada2_testes.py`** (aval do dono, 2026-12-28): o livro-caixa reserva US$ 0,0644 por chamada
+(janela inteira), então o teto de US$ 0,05 recusava até a primeira. A trava técnica foi para US$ 0,10, com parada
+quando o gasto real ou incerto chega a US$ 0,05. Entrou também o preparo que faltava (`plano.json` da conta).
