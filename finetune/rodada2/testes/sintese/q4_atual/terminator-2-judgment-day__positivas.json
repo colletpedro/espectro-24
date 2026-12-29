@@ -1,0 +1,149 @@
+{
+ "variante": "q4_atual",
+ "quant": "q4_k_m",
+ "prompt": "atual",
+ "modelo": "espectro-qwen3-8b-treinado",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado",
+  "gguf_sha256": "e488697e7215f12c35c7fdfe9206a5af4438bfe47512a91a8698ad98cdcd6eac"
+ },
+ "slug": "terminator-2-judgment-day",
+ "bucket": "positivas",
+ "num_ctx": 10240,
+ "tokens_prompt_plano": 5885,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+ "user_sha256": "d1a9a8c4779183f775e613f55c9981d99d94a1238faca3ee31e0ca82fd5a15e5",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.88,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1611328125,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-23T06:06:35+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Efeitos práticos e digitais impressionantes",
+    "mencoes_aproximadas": 20,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews destacam que os efeitos especiais, tanto práticos quanto digitais, ainda impressionam por sua qualidade e têm resistido ao tempo, sendo considerados revolucionários para a época.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atores e atuações",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores elogiam a atuação de Arnold Schwarzenegger, chamando-o de ícone, e também a de Robert Patrick como o vilão, além da performance de Linda Hamilton como Sarah Connor.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos elogiam a atuação de Arnold Schwarzenegger, chamando-o de ícone, e também a de Robert Patrick como o vilão, além da performance de Linda Hamilton como Sarah Connor.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e ação intensa",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O ritmo acelerado e as sequências de ação são citados como pontos altos, com cenas memoráveis de perseguições e combates que mantêm o espectador engajado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O ritmo acelerado e as sequências de ação são frequentemente citados como pontos altos, com cenas memoráveis de perseguições e combates que mantêm o espectador engajado.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagem da criança e atuação",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews mencionam que a atuação do jovem ator é um pouco irritante, com momentos de irritabilidade, mas ainda assim é considerado um papel importante para o desenvolvimento da história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews mencionam que a atuação do jovem ator é um pouco irritante, com momentos de irritabilidade, mas ainda assim é considerado um papel importante para o desenvolvimento da história.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Melhoria em relação ao primeiro filme",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews afirmam que este filme supera o original em qualidade, trilha e execução, sendo considerado uma continuação mais bem-sucedida e que amplia o universo criado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews afirmam que este filme supera o original em qualidade, trilha e execução, sendo considerado uma continuação mais bem-sucedida e que amplia o universo criado.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e música",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A trilha sonora e a música são mencionadas como elementos que contribuem para a atmosfera e o impacto emocional do filme, especialmente em cenas de ação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a qualidade técnica do filme, os efeitos práticos e digitais, a atuação dos elencos e a intensa ação como pontos altos. Muitos consideram que este filme supera o original, sendo uma obra-prima da ação e do cinema de ficção científica.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 89.9,
+ "memoria": {
+  "ram_usada_gb": 8.88,
+  "ram_livre_min_gb": 6.31,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.46
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "texto": "{\n  \"bucket\": \"positivas\",\n  \"temas\": [\n    {\n      \"tema\": \"Efeitos práticos e digitais impressionantes\",\n      \"mencoes_aproximadas\": 20,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"As reviews destacam que os efeitos especiais, tanto práticos quanto digitais, ainda impressionam por sua qualidade e têm resistido ao tempo, sendo considerados revolucionários para a época.\"\n    },\n    {\n      \"tema\": \"Atores e atuações\",\n      \"mencoes_aproximadas\": 18,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Muitos elogiam a atuação de Arnold Schwarzenegger, chamando-o de ícone, e também a de Robert Patrick como o vilão, além da performance de Linda Hamilton como Sarah Connor.\"\n    },\n    {\n      \"tema\": \"Ritmo e ação intensa\",\n      \"mencoes_aproximadas\": 15,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"O ritmo acelerado e as sequências de ação são frequentemente citados como pontos altos, com cenas memoráveis de perseguições e combates que mantêm o espectador engajado.\"\n    },\n    {\n      \"tema\": \"Personagem da criança e atuação\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Algumas reviews mencionam que a atuação do jovem ator é um pouco irritante, com momentos de irritabilidade, mas ainda assim é considerado um papel importante para o desenvolvimento da história.\"\n    },\n    {\n      \"tema\": \"Melhoria em relação ao primeiro filme\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Várias reviews afirmam que este filme supera o original em qualidade, trilha e execução, sendo considerado uma continuação mais bem-sucedida e que amplia o universo criado.\"\n    },\n    {\n      \"tema\": \"Trilha sonora e música\",\n      \"mencoes_aproximadas\": 5,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A trilha sonora e a música são mencionadas como elementos que contribuem para a atmosfera e o impacto emocional do filme, especialmente em cenas de ação.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews positivas destacam a qualidade técnica do filme, os efeitos práticos e digitais, a atuação dos elencos e a intensa ação como pontos altos. Muitos consideram que este filme supera o original, sendo uma obra-prima da ação e do cinema de ficção científica.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado",
+   "finish_reason": "stop",
+   "latencia_s": 89.92,
+   "leitura_prompt_s": 8.298,
+   "geracao_s": 79.473,
+   "carga_s": 0.005,
+   "prompt_eval_count": 5885,
+   "eval_count": 684
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

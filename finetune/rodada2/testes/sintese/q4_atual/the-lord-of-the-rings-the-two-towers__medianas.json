@@ -1,0 +1,149 @@
+{
+ "variante": "q4_atual",
+ "quant": "q4_k_m",
+ "prompt": "atual",
+ "modelo": "espectro-qwen3-8b-treinado",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado",
+  "gguf_sha256": "e488697e7215f12c35c7fdfe9206a5af4438bfe47512a91a8698ad98cdcd6eac"
+ },
+ "slug": "the-lord-of-the-rings-the-two-towers",
+ "bucket": "medianas",
+ "num_ctx": 10240,
+ "tokens_prompt_plano": 5572,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+ "user_sha256": "c8f468cdb44bf4ff82055e8928c9622b4a31f6e486cb005f23fd12829f6c5d9b",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.88,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1611328125,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-23T06:14:09+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Duração e ritmo arrastados",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas criticam a longa duração do filme, dizendo que ele parece arrastado e que o ritmo é lento em certos momentos, o que torna a experiência cansativa e difícil de manter o interesse.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas criticam a longa duração do filme, dizendo que ele parece arrastado e que o ritmo é lento em certos momentos, o que torna a experiência cansativa e difícil de manter o interesse.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Cenas de guerra e batalhas",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo de reviews aponta que as cenas de guerra e batalhas são um ponto forte, especialmente a Batalha de Helms Deep, mas espectadores a consideram longas demais e repetitivas, contribuindo para a sensação de que o filme é apenas um prelúdio para o terceiro ato.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": true,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo de reviews aponta que as cenas de guerra e batalhas são um ponto forte, especialmente a Batalha de Helms Deep, mas alguns a consideram longas demais e repetitivas, contribuindo para a sensação de que o filme é apenas um prelúdio para o terceiro ato.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e roteiro",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas mencionam que a divisão dos personagens em múltiplas tramas e a falta de desenvolvimento de certos personagens, como Aragorn e Faramir, são desvantagens. Além disso, o roteiro é criticado por ser arrastado e por não sustentar bem a narrativa fragmentada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Frodo e Gollum",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas elogiam a dinâmica entre Frodo e Gollum, considerando-a interessante e um dos pontos altos do filme, enquanto outras criticam a presença de Gollum, achando que ele é irritante ou que sua trama é pouco explorada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas elogiam a dinâmica entre Frodo e Gollum, considerando-a interessante e um dos pontos altos do filme, enquanto outras criticam a presença de Gollum, achando que ele é irritante ou que sua trama é pouco explorada.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação com o primeiro filme",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas comparam o filme com o primeiro da trilogia, apontando que este é menos envolvente e que a experiência se estende demais, sem atender às expectativas criadas pelo primeiro ato.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews medianas comparam o filme com o primeiro da trilogia, apontando que este é menos envolvente e que a experiência se estende demais, sem atender às expectativas criadas pelo primeiro ato.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e efeitos práticos",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca que a fotografia e os efeitos práticos são impressionantes, especialmente na Batalha de Helms Deep, e que a grandiosidade visual é um ponto positivo, embora não compensar a falta de ritmo em outras partes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": true,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam que o filme é tecnicamente impressionante e tem momentos memoráveis, mas sofre com a longa duração, o ritmo arrastado e a divisão da narrativa em múltiplas tramas. Este grupo destaca que, apesar de ser bom, não se sustenta sozinho e parece mais como uma ponte para o terceiro ato.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 105.1,
+ "memoria": {
+  "ram_usada_gb": 11.18,
+  "ram_livre_min_gb": 4.01,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.46
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "texto": "{\n  \"bucket\": \"medianas\",\n  \"temas\": [\n    {\n      \"tema\": \"Duração e ritmo arrastados\",\n      \"mencoes_aproximadas\": 18,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Várias reviews medianas criticam a longa duração do filme, dizendo que ele parece arrastado e que o ritmo é lento em certos momentos, o que torna a experiência cansativa e difícil de manter o interesse.\"\n    },\n    {\n      \"tema\": \"Cenas de guerra e batalhas\",\n      \"mencoes_aproximadas\": 14,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Este grupo de reviews aponta que as cenas de guerra e batalhas são um ponto forte, especialmente a Batalha de Helm’s Deep, mas alguns a consideram longas demais e repetitivas, contribuindo para a sensação de que o filme é apenas um prelúdio para o terceiro ato.\"\n    },\n    {\n      \"tema\": \"Personagens e roteiro\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"As reviews medianas mencionam que a divisão dos personagens em múltiplas tramas e a falta de desenvolvimento de certos personagens, como Aragorn e Faramir, são desvantagens. Além disso, o roteiro é criticado por ser arrastado e por não sustentar bem a narrativa fragmentada.\"\n    },\n    {\n      \"tema\": \"Frodo e Gollum\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Algumas reviews medianas elogiam a dinâmica entre Frodo e Gollum, considerando-a interessante e um dos pontos altos do filme, enquanto outras criticam a presença de Gollum, achando que ele é irritante ou que sua trama é pouco explorada.\"\n    },\n    {\n      \"tema\": \"Comparação com o primeiro filme\",\n      \"mencoes_aproximadas\": 9,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Muitas reviews medianas comparam o filme com o primeiro da trilogia, apontando que este é menos envolvente e que a experiência se estende demais, sem atender às expectativas criadas pelo primeiro ato.\"\n    },\n    {\n      \"tema\": \"Fotografia e efeitos práticos\",\n      \"mencoes_aproximadas\": 7,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Este grupo destaca que a fotografia e os efeitos práticos são impressionantes, especialmente na Batalha de Helm’s Deep, e que a grandiosidade visual é um ponto positivo, embora não compensar a falta de ritmo em outras partes.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews medianas apontam que o filme é tecnicamente impressionante e tem momentos memoráveis, mas sofre com a longa duração, o ritmo arrastado e a divisão da narrativa em múltiplas tramas. Este grupo destaca que, apesar de ser bom, não se sustenta sozinho e parece mais como uma ponte para o terceiro ato.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado",
+   "finish_reason": "stop",
+   "latencia_s": 105.0,
+   "leitura_prompt_s": 7.644,
+   "geracao_s": 95.149,
+   "carga_s": 0.005,
+   "prompt_eval_count": 5572,
+   "eval_count": 813
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

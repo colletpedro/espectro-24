@@ -1,0 +1,149 @@
+{
+ "variante": "q8_treino",
+ "quant": "q8_0",
+ "prompt": "treino",
+ "modelo": "espectro-qwen3-8b-treinado-q80",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado-q80",
+  "gguf_sha256": "74b1b34957dd56cca6e40814fb56851f04f6b378a19e1a123e63cbd90f071086"
+ },
+ "slug": "the-matrix",
+ "bucket": "positivas",
+ "num_ctx": 10240,
+ "tokens_prompt_plano": 5184,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "c3fc5682985aca2874c592803fc9bf12235d016ae89c624532c8d603791da73c",
+ "user_sha256": "2aec492f708fb77700ac1e0e8135fb39a795132e324fe3e29228d014a897c820",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.25,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.166015625,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-28T17:03:17+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ficção científica e conceito original",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 36,
+    "exemplo_parafraseado": "Reviews destacam que o filme apresenta uma ideia única sobre a realidade virtual e inteligência artificial, antecipando discussões atuais sobre tecnologia e ética.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews destacam que o filme apresenta uma ideia única sobre a realidade virtual e inteligência artificial, antecipando discussões atuais sobre tecnologia e ética.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Filosofia e questionamentos sobre a realidade",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 36,
+    "exemplo_parafraseado": "Espectadores apreciam como o filme eleva a narrativa com perguntas filosóficas sobre a percepção, liberdade e a natureza da realidade, inspirando reflexão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos espectadores apreciam como o filme eleva a narrativa com perguntas filosóficas sobre a percepção, liberdade e a natureza da realidade, inspirando reflexão.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ação e cenas memoráveis",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 36,
+    "exemplo_parafraseado": "A sequência de ação com efeitos de tempo lento e o desempenho de Keanu Reeves são citados como pontos altos, embora espectadores achem as cenas repetitivas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A sequência de ação com efeitos de tempo lento e o desempenho de Keanu Reeves são frequentemente citados como pontos altos, embora alguns achem as cenas repetitivas.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e elenco",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 36,
+    "exemplo_parafraseado": "As performances de Hugo Weaving, Laurence Fishburne e Carrie-Anne Moss são elogiadas, com destaque para a expressão robótica de Smith e a carisma de Neo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Estética e design",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 36,
+    "exemplo_parafraseado": "A estética cyberpunk, a fotografia em tons de verde e o design de mundo virtual são mencionados como aspectos visualmente marcantes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Influência cultural e legado",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 36,
+    "exemplo_parafraseado": "O filme é visto como um marco da cultura pop, influenciando linguagem, moda e outras obras, e mantendo relevância apesar da idade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam o conceito original e a profundidade filosófica do filme, além de elogiarem a ação e as atuações. Este grupo também reconhece seu impacto cultural e sua capacidade de provocar reflexão, embora alguns apontem que a execução pode ter pontos que cansam.",
+  "n_validas": 36,
+  "n_analisadas": 36,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 201.6,
+ "memoria": {
+  "ram_usada_gb": 12.86,
+  "ram_livre_min_gb": 2.33,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.34
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "c3fc5682985aca2874c592803fc9bf12235d016ae89c624532c8d603791da73c",
+   "texto": "{\n  \"bucket\": \"positivas\",\n  \"temas\": [\n    {\n      \"tema\": \"Ficção científica e conceito original\",\n      \"mencoes_aproximadas\": 18,\n      \"n_reviews_analisadas\": 36,\n      \"exemplo_parafraseado\": \"Várias reviews destacam que o filme apresenta uma ideia única sobre a realidade virtual e inteligência artificial, antecipando discussões atuais sobre tecnologia e ética.\"\n    },\n    {\n      \"tema\": \"Filosofia e questionamentos sobre a realidade\",\n      \"mencoes_aproximadas\": 14,\n      \"n_reviews_analisadas\": 36,\n      \"exemplo_parafraseado\": \"Muitos espectadores apreciam como o filme eleva a narrativa com perguntas filosóficas sobre a percepção, liberdade e a natureza da realidade, inspirando reflexão.\"\n    },\n    {\n      \"tema\": \"Ação e cenas memoráveis\",\n      \"mencoes_aproximadas\": 13,\n      \"n_reviews_analisadas\": 36,\n      \"exemplo_parafraseado\": \"A sequência de ação com efeitos de tempo lento e o desempenho de Keanu Reeves são frequentemente citados como pontos altos, embora alguns achem as cenas repetitivas.\"\n    },\n    {\n      \"tema\": \"Atuações e elenco\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 36,\n      \"exemplo_parafraseado\": \"As performances de Hugo Weaving, Laurence Fishburne e Carrie-Anne Moss são elogiadas, com destaque para a expressão robótica de Smith e a carisma de Neo.\"\n    },\n    {\n      \"tema\": \"Estética e design\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 36,\n      \"exemplo_parafraseado\": \"A estética cyberpunk, a fotografia em tons de verde e o design de mundo virtual são mencionados como aspectos visualmente marcantes.\"\n    },\n    {\n      \"tema\": \"Influência cultural e legado\",\n      \"mencoes_aproximadas\": 7,\n      \"n_reviews_analisadas\": 36,\n      \"exemplo_parafraseado\": \"O filme é visto como um marco da cultura pop, influenciando linguagem, moda e outras obras, e mantendo relevância apesar da idade.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews positivas destacam o conceito original e a profundidade filosófica do filme, além de elogiarem a ação e as atuações. Este grupo também reconhece seu impacto cultural e sua capacidade de provocar reflexão, embora alguns apontem que a execução pode ter pontos que cansam.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado-q80",
+   "finish_reason": "stop",
+   "latencia_s": 201.48,
+   "leitura_prompt_s": 9.562,
+   "geracao_s": 189.716,
+   "carga_s": 0.006,
+   "prompt_eval_count": 5184,
+   "eval_count": 663
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

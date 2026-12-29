@@ -1,0 +1,149 @@
+{
+ "variante": "q4_atual",
+ "quant": "q4_k_m",
+ "prompt": "atual",
+ "modelo": "espectro-qwen3-8b-treinado",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado",
+  "gguf_sha256": "e488697e7215f12c35c7fdfe9206a5af4438bfe47512a91a8698ad98cdcd6eac"
+ },
+ "slug": "the-lord-of-the-rings-the-return-of-the-king",
+ "bucket": "positivas",
+ "num_ctx": 10240,
+ "tokens_prompt_plano": 6185,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+ "user_sha256": "9cc87965c189720e25e8a9429e1046cbcf30e4216f5a67f92fc61904a1163363",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.88,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1611328125,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-23T06:12:32+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Frodo e Sam como destaque",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "As reviews positivas destacam a lealdade de Sam e sua importância como personagem, enquanto reviews reclamam que as cenas de Frodo arrastam o ritmo e não geram tanta empolgação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As reviews positivas frequentemente destacam a lealdade de Sam e sua importância como personagem, enquanto algumas reclamam que as cenas de Frodo arrastam o ritmo e não geram tanta empolgação.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e personagens",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "Espectadores elogiam a atuação de Samwise, considerando-o um dos melhores personagens da trilogia, e destacam a química entre os membros da companhia. Resenhas também elogiam a presença de Gandalf e o desempenho de Eowyn.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos elogiam a atuação de Samwise, considerando-o um dos melhores personagens da trilogia, e destacam a química entre os membros da companhia. Algumas resenhas também elogiam a presença de Gandalf e o desempenho de Eowyn.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e duração",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "Reviews mencionam que o filme é longo e que as cenas de Frodo e do anel arrastam o ritmo, mas que a direção e a qualidade dos efeitos visuais compensam o tempo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews mencionam que o filme é longo e que as cenas de Frodo e do anel arrastam o ritmo, mas que a direção e a qualidade dos efeitos visuais compensam o tempo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Cinematografia e efeitos visuais",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "A fotografia, a direção de arte e os efeitos visuais são elogiados, com comentários sobre como a trilogia se mantém visualmente impressionante mesmo após muitos anos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A fotografia, a direção de arte e os efeitos visuais são frequentemente elogiados, com comentários sobre como a trilogia se mantém visualmente impressionante mesmo após muitos anos.",
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Final e conclusão da trilogia",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "O desfecho é descrito como satisfatório e emocionante, embora alguns resenham que o final é anticlimático ou que a conclusão da trilogia poderia ter sido mais épica.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Diversidade e representação",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "Reviews mencionam a falta de diversidade em relação à representação de personagens femininas e não brancos, apontando que a trilogia poderia ter abordado melhor esse aspecto.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews mencionam a falta de diversidade em relação à representação de personagens femininas e não brancos, apontando que a trilogia poderia ter abordado melhor esse aspecto.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a beleza cinematográfica, a atuação de Samwise e a lealdade como pontos altos da trilogia. Muitas resenham reclamam que o ritmo arrasta e que a duração é longa, mas elogiam a conclusão da história e a qualidade dos efeitos visuais.",
+  "n_validas": 33,
+  "n_analisadas": 33,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 97.3,
+ "memoria": {
+  "ram_usada_gb": 10.66,
+  "ram_livre_min_gb": 4.53,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.46
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "texto": "{\n  \"bucket\": \"positivas\",\n  \"temas\": [\n    {\n      \"tema\": \"Frodo e Sam como destaque\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 33,\n      \"exemplo_parafraseado\": \"As reviews positivas frequentemente destacam a lealdade de Sam e sua importância como personagem, enquanto algumas reclamam que as cenas de Frodo arrastam o ritmo e não geram tanta empolgação.\"\n    },\n    {\n      \"tema\": \"Atuações e personagens\",\n      \"mencoes_aproximadas\": 9,\n      \"n_reviews_analisadas\": 33,\n      \"exemplo_parafraseado\": \"Muitos elogiam a atuação de Samwise, considerando-o um dos melhores personagens da trilogia, e destacam a química entre os membros da companhia. Algumas resenhas também elogiam a presença de Gandalf e o desempenho de Eowyn.\"\n    },\n    {\n      \"tema\": \"Ritmo e duração\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 33,\n      \"exemplo_parafraseado\": \"Várias reviews mencionam que o filme é longo e que as cenas de Frodo e do anel arrastam o ritmo, mas que a direção e a qualidade dos efeitos visuais compensam o tempo.\"\n    },\n    {\n      \"tema\": \"Cinematografia e efeitos visuais\",\n      \"mencoes_aproximadas\": 7,\n      \"n_reviews_analisadas\": 33,\n      \"exemplo_parafraseado\": \"A fotografia, a direção de arte e os efeitos visuais são frequentemente elogiados, com comentários sobre como a trilogia se mantém visualmente impressionante mesmo após muitos anos.\"\n    },\n    {\n      \"tema\": \"Final e conclusão da trilogia\",\n      \"mencoes_aproximadas\": 6,\n      \"n_reviews_analisadas\": 33,\n      \"exemplo_parafraseado\": \"O desfecho é descrito como satisfatório e emocionante, embora alguns resenham que o final é anticlimático ou que a conclusão da trilogia poderia ter sido mais épica.\"\n    },\n    {\n      \"tema\": \"Diversidade e representação\",\n      \"mencoes_aproximadas\": 5,\n      \"n_reviews_analisadas\": 33,\n      \"exemplo_parafraseado\": \"Algumas reviews mencionam a falta de diversidade em relação à representação de personagens femininas e não brancos, apontando que a trilogia poderia ter abordado melhor esse aspecto.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews positivas destacam a beleza cinematográfica, a atuação de Samwise e a lealdade como pontos altos da trilogia. Muitas resenham reclamam que o ritmo arrasta e que a duração é longa, mas elogiam a conclusão da história e a qualidade dos efeitos visuais.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado",
+   "finish_reason": "stop",
+   "latencia_s": 97.22,
+   "leitura_prompt_s": 8.564,
+   "geracao_s": 86.407,
+   "carga_s": 0.005,
+   "prompt_eval_count": 6185,
+   "eval_count": 731
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

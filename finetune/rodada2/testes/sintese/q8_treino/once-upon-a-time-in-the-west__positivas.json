@@ -1,0 +1,149 @@
+{
+ "variante": "q8_treino",
+ "quant": "q8_0",
+ "prompt": "treino",
+ "modelo": "espectro-qwen3-8b-treinado-q80",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado-q80",
+  "gguf_sha256": "74b1b34957dd56cca6e40814fb56851f04f6b378a19e1a123e63cbd90f071086"
+ },
+ "slug": "once-upon-a-time-in-the-west",
+ "bucket": "positivas",
+ "num_ctx": 11264,
+ "tokens_prompt_plano": 6792,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "c3fc5682985aca2874c592803fc9bf12235d016ae89c624532c8d603791da73c",
+ "user_sha256": "7a7f7a5379c3f606422fabb41a516af8b58bed37d6f051f41ae78d4dcb51f45a",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.69,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.169921875,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-28T17:21:17+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Fotografia e direção de arte",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews positivas destacam a direção de Sergio Leone e a fotografia como pontos altos, descrevendo os quadros como belos e cheios de atmosfera, com composições que parecem pinturas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e música de Ennio Morricone",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A trilha sonora de Morricone é citada como um dos principais elementos que elevam a experiência, com uma música que se torna parte da própria narrativa e intensifica as cenas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A trilha sonora de Morricone é frequentemente citada como um dos principais elementos que elevam a experiência, com uma música que se torna parte da própria narrativa e intensifica as cenas.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento e duração",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews mencionam que o ritmo é lento, com longos trechos que podem parecer arrastados, embora espectadores defendam que isso é intencional e contribui para a atmosfera do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews mencionam que o ritmo é lento, com longos trechos que podem parecer arrastados, embora alguns defendam que isso é intencional e contribui para a atmosfera do filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e personagens",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As atuações, especialmente as de Henry Fonda e Charles Bronson, são elogiadas, com alguns destacadando que os personagens são complexos e bem desenvolvidos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As atuações, especialmente as de Henry Fonda e Charles Bronson, são frequentemente elogiadas, com alguns destacadando que os personagens são complexos e bem desenvolvidos.",
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Roteiro e desenvolvimento da história",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O roteiro é mencionado como bem construído e matura, com um desenvolvimento que, apesar de lento, oferece profundidade e tensão suficiente para manter o interesse.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Direção de Sergio Leone",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A direção de Sergio Leone é descrita como genial e revolucionária, com uma visão única e uma capacidade de criar imagens que parecem mágicas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A direção de Sergio Leone é frequentemente descrita como genial e revolucionária, com uma visão única e uma capacidade de criar imagens que parecem mágicas.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas apontam que o filme é um grande clássico do gênero, com elogios à fotografia, trilha sonora e direção de Leone, embora alguns ainda considerem o ritmo lento e a duração longa.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 187.2,
+ "memoria": {
+  "ram_usada_gb": 12.86,
+  "ram_livre_min_gb": 2.33,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.35
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "c3fc5682985aca2874c592803fc9bf12235d016ae89c624532c8d603791da73c",
+   "texto": "{\n  \"bucket\": \"positivas\",\n  \"temas\": [\n    {\n      \"tema\": \"Fotografia e direção de arte\",\n      \"mencoes_aproximadas\": 22,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"As reviews positivas destacam a direção de Sergio Leone e a fotografia como pontos altos, descrevendo os quadros como belos e cheios de atmosfera, com composições que parecem pinturas.\"\n    },\n    {\n      \"tema\": \"Trilha sonora e música de Ennio Morricone\",\n      \"mencoes_aproximadas\": 18,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A trilha sonora de Morricone é frequentemente citada como um dos principais elementos que elevam a experiência, com uma música que se torna parte da própria narrativa e intensifica as cenas.\"\n    },\n    {\n      \"tema\": \"Ritmo lento e duração\",\n      \"mencoes_aproximadas\": 16,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Muitas reviews mencionam que o ritmo é lento, com longos trechos que podem parecer arrastados, embora alguns defendam que isso é intencional e contribui para a atmosfera do filme.\"\n    },\n    {\n      \"tema\": \"Atuações e personagens\",\n      \"mencoes_aproximadas\": 15,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"As atuações, especialmente as de Henry Fonda e Charles Bronson, são frequentemente elogiadas, com alguns destacadando que os personagens são complexos e bem desenvolvidos.\"\n    },\n    {\n      \"tema\": \"Roteiro e desenvolvimento da história\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"O roteiro é mencionado como bem construído e matura, com um desenvolvimento que, apesar de lento, oferece profundidade e tensão suficiente para manter o interesse.\"\n    },\n    {\n      \"tema\": \"Direção de Sergio Leone\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A direção de Sergio Leone é frequentemente descrita como genial e revolucionária, com uma visão única e uma capacidade de criar imagens que parecem mágicas.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews positivas apontam que o filme é um grande clássico do gênero, com elogios à fotografia, trilha sonora e direção de Leone, embora alguns ainda considerem o ritmo lento e a duração longa.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado-q80",
+   "finish_reason": "stop",
+   "latencia_s": 187.08,
+   "leitura_prompt_s": 13.119,
+   "geracao_s": 171.705,
+   "carga_s": 0.006,
+   "prompt_eval_count": 6792,
+   "eval_count": 686
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

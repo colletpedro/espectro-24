@@ -1,0 +1,149 @@
+{
+ "variante": "q8_treino",
+ "quant": "q8_0",
+ "prompt": "treino",
+ "modelo": "espectro-qwen3-8b-treinado-q80",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado-q80",
+  "gguf_sha256": "74b1b34957dd56cca6e40814fb56851f04f6b378a19e1a123e63cbd90f071086"
+ },
+ "slug": "the-incredibles",
+ "bucket": "negativas",
+ "num_ctx": 10240,
+ "tokens_prompt_plano": 5903,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "0f86c66705c3808593fa15384267b03cfc245e619517b83920e52297b01ddb67",
+ "user_sha256": "f014469fc4c0c603214d497f38c099337bd7e9725445d47469325e7ee71e6f70",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.72,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1611328125,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-23T14:38:11+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Dinâmica familiar e abandono da esposa",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 24,
+    "exemplo_parafraseado": "As reviews negativas destacam que o protagonista deixa sua família em situação precária, com a esposa assumindo sozinha a carga doméstica e os filhos sem atenção adequada, enquanto ele se distrai com sua vida de super-herói.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e desenvolvimento fracos",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 24,
+    "exemplo_parafraseado": "Espectadores comentam que a história é previsível, mal desenvolvida e cheia de furos, com personagens que não evoluem de maneira satisfatória e uma trama que não explora todo o potencial apresentado no início.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos comentam que a história é previsível, mal desenvolvida e cheia de furos, com personagens que não evoluem de maneira satisfatória e uma trama que não explora todo o potencial apresentado no início.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Animação e estilo visual",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 24,
+    "exemplo_parafraseado": "A animação é criticada por ser rústica, datada e comparada negativamente com outras produções do mesmo estúdio, com espectadores considerando o visual desagradável e o desenho dos personagens vazado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A animação é criticada por ser rústica, datada e comparada negativamente com outras produções do mesmo estúdio, com alguns considerando o visual desagradável e o desenho dos personagens vazado.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Temas e valores conservadores",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 24,
+    "exemplo_parafraseado": "Espectadores do grupo apontam que o filme reforça hierarquias de poder, meritocracia e uma visão machista, com a esposa e as mulheres sendo subordinadas e a vida comum sendo depreciada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo aponta que o filme reforça hierarquias de poder, meritocracia e uma visão machista, com a esposa e as mulheres sendo subordinadas e a vida comum sendo depreciada.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro infantil e falta de profundidade",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 24,
+    "exemplo_parafraseado": "Espectadores criticam que o filme é infantil demais e não dá profundidade aos temas apresentados, tratando a família e os valores de forma simplista e sem explorar as implicações sociais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Alguns criticam que o filme é infantil demais e não dá profundidade aos temas apresentados, tratando a família e os valores de forma simplista e sem explorar as implicações sociais.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens femininas e falta de desenvolvimento",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 24,
+    "exemplo_parafraseado": "As reviews mencionam que as personagens femininas, especialmente a esposa e a filha mais nova, são desenvolvidas de forma genérica e que a protagonista masculina recebe mais atenção e desenvolvimento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas apontam principalmente para falhas na dinâmica familiar, roteiro e desenvolvimento, além de críticas ao estilo visual e a valores considerados conservadores. Este grupo destaca uma experiência frustrante e pouco satisfatória, com ressalvas para a animação e a presença de personagens femininas.",
+  "n_validas": 24,
+  "n_analisadas": 24,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 194.4,
+ "memoria": {
+  "ram_usada_gb": 12.48,
+  "ram_livre_min_gb": 2.71,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.34
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "0f86c66705c3808593fa15384267b03cfc245e619517b83920e52297b01ddb67",
+   "texto": "{\n  \"bucket\": \"negativas\",\n  \"temas\": [\n    {\n      \"tema\": \"Dinâmica familiar e abandono da esposa\",\n      \"mencoes_aproximadas\": 14,\n      \"n_reviews_analisadas\": 24,\n      \"exemplo_parafraseado\": \"As reviews negativas destacam que o protagonista deixa sua família em situação precária, com a esposa assumindo sozinha a carga doméstica e os filhos sem atenção adequada, enquanto ele se distrai com sua vida de super-herói.\"\n    },\n    {\n      \"tema\": \"Roteiro e desenvolvimento fracos\",\n      \"mencoes_aproximadas\": 9,\n      \"n_reviews_analisadas\": 24,\n      \"exemplo_parafraseado\": \"Muitos comentam que a história é previsível, mal desenvolvida e cheia de furos, com personagens que não evoluem de maneira satisfatória e uma trama que não explora todo o potencial apresentado no início.\"\n    },\n    {\n      \"tema\": \"Animação e estilo visual\",\n      \"mencoes_aproximadas\": 7,\n      \"n_reviews_analisadas\": 24,\n      \"exemplo_parafraseado\": \"A animação é criticada por ser rústica, datada e comparada negativamente com outras produções do mesmo estúdio, com alguns considerando o visual desagradável e o desenho dos personagens vazado.\"\n    },\n    {\n      \"tema\": \"Temas e valores conservadores\",\n      \"mencoes_aproximadas\": 6,\n      \"n_reviews_analisadas\": 24,\n      \"exemplo_parafraseado\": \"Parte do grupo aponta que o filme reforça hierarquias de poder, meritocracia e uma visão machista, com a esposa e as mulheres sendo subordinadas e a vida comum sendo depreciada.\"\n    },\n    {\n      \"tema\": \"Roteiro infantil e falta de profundidade\",\n      \"mencoes_aproximadas\": 5,\n      \"n_reviews_analisadas\": 24,\n      \"exemplo_parafraseado\": \"Alguns criticam que o filme é infantil demais e não dá profundidade aos temas apresentados, tratando a família e os valores de forma simplista e sem explorar as implicações sociais.\"\n    },\n    {\n      \"tema\": \"Personagens femininas e falta de desenvolvimento\",\n      \"mencoes_aproximadas\": 4,\n      \"n_reviews_analisadas\": 24,\n      \"exemplo_parafraseado\": \"As reviews mencionam que as personagens femininas, especialmente a esposa e a filha mais nova, são desenvolvidas de forma genérica e que a protagonista masculina recebe mais atenção e desenvolvimento.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews negativas apontam principalmente para falhas na dinâmica familiar, roteiro e desenvolvimento, além de críticas ao estilo visual e a valores considerados conservadores. Este grupo destaca uma experiência frustrante e pouco satisfatória, com ressalvas para a animação e a presença de personagens femininas.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado-q80",
+   "finish_reason": "stop",
+   "latencia_s": 194.23,
+   "leitura_prompt_s": 11.125,
+   "geracao_s": 180.897,
+   "carga_s": 0.005,
+   "prompt_eval_count": 5903,
+   "eval_count": 725
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

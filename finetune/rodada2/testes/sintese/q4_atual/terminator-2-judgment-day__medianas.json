@@ -1,0 +1,149 @@
+{
+ "variante": "q4_atual",
+ "quant": "q4_k_m",
+ "prompt": "atual",
+ "modelo": "espectro-qwen3-8b-treinado",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado",
+  "gguf_sha256": "e488697e7215f12c35c7fdfe9206a5af4438bfe47512a91a8698ad98cdcd6eac"
+ },
+ "slug": "terminator-2-judgment-day",
+ "bucket": "medianas",
+ "num_ctx": 13312,
+ "tokens_prompt_plano": 8179,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+ "user_sha256": "79ba33a96d59b7ef8fb66df7e823402c964c755fd38419972bd2b9199e0e1dcd",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.88,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1611328125,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-23T06:38:40+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Duração e ritmo arrastados",
+    "mencoes_aproximadas": 25,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas criticam que o filme é longo e que o ritmo se arrasta, com cenas repetitivas de perseguições e ação que deixam a experiência cansativa e monótona.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas criticam que o filme é longo e que o ritmo se arrasta, com muitas cenas repetitivas de perseguições e ação que deixam a experiência cansativa e monótona.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagem do garoto (John Connor) irritante",
+    "mencoes_aproximadas": 20,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores consideram o garoto John Connor irritante e pouco carismático, achando que ele é chato e que sua atuação, especialmente sua voz, não contribui de forma positiva para a narrativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos espectadores consideram o garoto John Connor irritante e pouco carismático, achando que ele é chato e que sua atuação, especialmente sua voz, não contribui de forma positiva para a narrativa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Efeitos práticos e efeitos digitais",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas elogiam os efeitos práticos e a combinação com efeitos digitais, destacando a impressionante capacidade de moldagem do T-1000 e a qualidade dos efeitos de ação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e elenco",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A atuação de Arnold Schwarzenegger é amplamente elogiada, sendo considerada o ponto alto do filme, enquanto a performance de Linda Hamilton também recebe elogios, embora espectadores achem que o elenco sofre com a duração e o ritmo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A atuação de Arnold Schwarzenegger é amplamente elogiada, sendo considerada o ponto alto do filme, enquanto a performance de Linda Hamilton também recebe elogios, embora alguns achem que o elenco sofre com a duração e o ritmo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação com o primeiro filme",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas comparam o filme com o primeiro Terminator, considerando-o inferior em termos de narrativa e atmosfera, embora reconheçam o progresso técnico e a maior escala de ação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas comparam o filme com o primeiro Terminator, muitas vezes considerando-o inferior em termos de narrativa e atmosfera, embora reconheçam o progresso técnico e a maior escala de ação.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e desenvolvimento de personagens",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O roteiro e o desenvolvimento dos personagens são criticados por serem fracos, com personagens que não se desenvolvem de forma satisfatória e com diálogos rígidos e pouco naturais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam que o filme é bem executado em termos técnicos, com efeitos práticos e digitais impressionantes, mas sofre com um ritmo arrastado e uma duração que muitos consideram longa. O personagem do garoto também é frequentemente criticado por ser irritante, e o roteiro e o desenvolvimento de personagens são vistos como fracos, com diálogos pouco fluidos. Este grupo destaca que, apesar de alguns elogios, a experiência não supera a expectativa criada pelo primeiro filme.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 121.2,
+ "memoria": {
+  "ram_usada_gb": 9.99,
+  "ram_livre_min_gb": 5.2,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.42
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "texto": "{\n  \"bucket\": \"medianas\",\n  \"temas\": [\n    {\n      \"tema\": \"Duração e ritmo arrastados\",\n      \"mencoes_aproximadas\": 25,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Várias reviews medianas criticam que o filme é longo e que o ritmo se arrasta, com muitas cenas repetitivas de perseguições e ação que deixam a experiência cansativa e monótona.\"\n    },\n    {\n      \"tema\": \"Personagem do garoto (John Connor) irritante\",\n      \"mencoes_aproximadas\": 20,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Muitos espectadores consideram o garoto John Connor irritante e pouco carismático, achando que ele é chato e que sua atuação, especialmente sua voz, não contribui de forma positiva para a narrativa.\"\n    },\n    {\n      \"tema\": \"Efeitos práticos e efeitos digitais\",\n      \"mencoes_aproximadas\": 18,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"As reviews medianas elogiam os efeitos práticos e a combinação com efeitos digitais, destacando a impressionante capacidade de moldagem do T-1000 e a qualidade dos efeitos de ação.\"\n    },\n    {\n      \"tema\": \"Atuações e elenco\",\n      \"mencoes_aproximadas\": 15,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A atuação de Arnold Schwarzenegger é amplamente elogiada, sendo considerada o ponto alto do filme, enquanto a performance de Linda Hamilton também recebe elogios, embora alguns achem que o elenco sofre com a duração e o ritmo.\"\n    },\n    {\n      \"tema\": \"Comparação com o primeiro filme\",\n      \"mencoes_aproximadas\": 14,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Várias reviews medianas comparam o filme com o primeiro Terminator, muitas vezes considerando-o inferior em termos de narrativa e atmosfera, embora reconheçam o progresso técnico e a maior escala de ação.\"\n    },\n    {\n      \"tema\": \"Roteiro e desenvolvimento de personagens\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"O roteiro e o desenvolvimento dos personagens são criticados por serem fracos, com personagens que não se desenvolvem de forma satisfatória e com diálogos rígidos e pouco naturais.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews medianas apontam que o filme é bem executado em termos técnicos, com efeitos práticos e digitais impressionantes, mas sofre com um ritmo arrastado e uma duração que muitos consideram longa. O personagem do garoto também é frequentemente criticado por ser irritante, e o roteiro e o desenvolvimento de personagens são vistos como fracos, com diálogos pouco fluidos. Este grupo destaca que, apesar de alguns elogios, a experiência não supera a expectativa criada pelo primeiro filme.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado",
+   "finish_reason": "stop",
+   "latencia_s": 121.23,
+   "leitura_prompt_s": 11.849,
+   "geracao_s": 107.206,
+   "carga_s": 0.006,
+   "prompt_eval_count": 8179,
+   "eval_count": 804
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

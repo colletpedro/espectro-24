@@ -1,0 +1,149 @@
+{
+ "variante": "q8_treino",
+ "quant": "q8_0",
+ "prompt": "treino",
+ "modelo": "espectro-qwen3-8b-treinado-q80",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado-q80",
+  "gguf_sha256": "74b1b34957dd56cca6e40814fb56851f04f6b378a19e1a123e63cbd90f071086"
+ },
+ "slug": "once-upon-a-time-in-the-west",
+ "bucket": "medianas",
+ "num_ctx": 11264,
+ "tokens_prompt_plano": 6705,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "3ccc0876bfb920dfa115e721aa609da47ced0d4eb6c1e0d10addad42824ebcfa",
+ "user_sha256": "b097463c0e0de8ca485029974a738ce1bdc934a92f9830286607687b3d1e8eab",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.69,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.169921875,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-28T17:18:11+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e duração excessiva",
+    "mencoes_aproximadas": 28,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas reclamam que o filme se arrasta, com longos trechos sem ação e uma duração de quase três horas que dificulta o envolvimento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas reclamam que o filme se arrasta, com longos trechos sem ação e uma duração de quase três horas que dificulta o envolvimento.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora marcante e uso do harmonica",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A trilha sonora de Ennio Morricone é citada como um dos pontos altos, com o uso do harmonica se destacando como um elemento icônico e atmosférico.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A trilha sonora de Ennio Morricone é frequentemente citada como um dos pontos altos, com o uso do harmonica se destacando como um elemento icônico e atmosférico.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e composição de imagem",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia e a composição dos planos são elogiadas por sua grandiosidade e atenção aos detalhes, criando uma experiência visual imersiva.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e desenvolvimento dos personagens",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores medianos consideram o roteiro pouco envolvente e os personagens desenvolvidos de forma insuficiente, com motivações que não convencem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Alguns espectadores medianos consideram o roteiro pouco envolvente e os personagens desenvolvidos de forma insuficiente, com motivações que não convencem.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagem de Claudia Cardinale",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A atuação de Claudia Cardinale é mencionada como um ponto positivo, mas espectadores comentam que seu papel soa pouco desenvolvido ou que ela não carrega a mesma presença dos demais personagens.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A atuação de Claudia Cardinale é mencionada como um ponto positivo, mas alguns comentam que seu papel soa pouco desenvolvido ou que ela não carrega a mesma presença dos demais personagens.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Dificuldade de acompanhamento e falta de clareza",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que a história é confusa ou difícil de acompanhar, com diálogos escassos e uma narrativa que não explica bem os eventos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews apontam que a história é confusa ou difícil de acompanhar, com diálogos escassos e uma narrativa que não explica bem os eventos.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam uma recepção mista, com elogios à trilha sonora e à fotografia, mas críticas ao ritmo lento e à duração excessiva. Este grupo destaca que o filme é belamente filmado e bem executado, porém não consegue manter o interesse por todo o tempo.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 186.1,
+ "memoria": {
+  "ram_usada_gb": 12.36,
+  "ram_livre_min_gb": 2.83,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.35
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "3ccc0876bfb920dfa115e721aa609da47ced0d4eb6c1e0d10addad42824ebcfa",
+   "texto": "{\n  \"bucket\": \"medianas\",\n  \"temas\": [\n    {\n      \"tema\": \"Ritmo lento e duração excessiva\",\n      \"mencoes_aproximadas\": 28,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Várias reviews medianas reclamam que o filme se arrasta, com longos trechos sem ação e uma duração de quase três horas que dificulta o envolvimento.\"\n    },\n    {\n      \"tema\": \"Trilha sonora marcante e uso do harmonica\",\n      \"mencoes_aproximadas\": 15,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A trilha sonora de Ennio Morricone é frequentemente citada como um dos pontos altos, com o uso do harmonica se destacando como um elemento icônico e atmosférico.\"\n    },\n    {\n      \"tema\": \"Fotografia e composição de imagem\",\n      \"mencoes_aproximadas\": 14,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A fotografia e a composição dos planos são elogiadas por sua grandiosidade e atenção aos detalhes, criando uma experiência visual imersiva.\"\n    },\n    {\n      \"tema\": \"Roteiro e desenvolvimento dos personagens\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Alguns espectadores medianos consideram o roteiro pouco envolvente e os personagens desenvolvidos de forma insuficiente, com motivações que não convencem.\"\n    },\n    {\n      \"tema\": \"Personagem de Claudia Cardinale\",\n      \"mencoes_aproximadas\": 7,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A atuação de Claudia Cardinale é mencionada como um ponto positivo, mas alguns comentam que seu papel soa pouco desenvolvido ou que ela não carrega a mesma presença dos demais personagens.\"\n    },\n    {\n      \"tema\": \"Dificuldade de acompanhamento e falta de clareza\",\n      \"mencoes_aproximadas\": 6,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Algumas reviews apontam que a história é confusa ou difícil de acompanhar, com diálogos escassos e uma narrativa que não explica bem os eventos.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews medianas apontam uma recepção mista, com elogios à trilha sonora e à fotografia, mas críticas ao ritmo lento e à duração excessiva. Este grupo destaca que o filme é belamente filmado e bem executado, porém não consegue manter o interesse por todo o tempo.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado-q80",
+   "finish_reason": "stop",
+   "latencia_s": 185.86,
+   "leitura_prompt_s": 12.369,
+   "geracao_s": 171.275,
+   "carga_s": 0.005,
+   "prompt_eval_count": 6705,
+   "eval_count": 685
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

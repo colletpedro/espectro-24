@@ -1,0 +1,149 @@
+{
+ "variante": "q8_treino",
+ "quant": "q8_0",
+ "prompt": "treino",
+ "modelo": "espectro-qwen3-8b-treinado-q80",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado-q80",
+  "gguf_sha256": "74b1b34957dd56cca6e40814fb56851f04f6b378a19e1a123e63cbd90f071086"
+ },
+ "slug": "the-lord-of-the-rings-the-two-towers",
+ "bucket": "positivas",
+ "num_ctx": 11264,
+ "tokens_prompt_plano": 6137,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "c3fc5682985aca2874c592803fc9bf12235d016ae89c624532c8d603791da73c",
+ "user_sha256": "cebe1299018100c59a2c0304d81d26398c0e5ae6e05ef73307b1fcdd214803b3",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.8,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.166015625,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-28T18:54:30+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento no início, aceleração no final",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews positivas apontam que a primeira parte do filme é arrastada, com duração que poderia ser encurtada, mas a segunda metade ganha ritmo e culmina em uma conclusão empolgante, compensando o tempo inicial.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews positivas apontam que a primeira parte do filme é arrastada, com duração que poderia ser encurtada, mas a segunda metade ganha ritmo e culmina em uma conclusão empolgante, compensando o tempo inicial.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Batalha de Helm's Deep e ação épica",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A batalha de Helms Deep é citada como um dos momentos mais intensos e bem-executados do filme, com espectadores elogiando a escala e a direção da cena.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": true,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A batalha de Helms Deep é frequentemente citada como um dos momentos mais intensos e bem-executados do filme, com muitos elogiando a escala e a direção da cena.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Gollum e sua complexidade",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A atuação de Andy Serkis como Gollum é elogiada, com destaque para a profundidade de seu personagem e a forma como sua dualidade é apresentada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e elenco",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews positivas destacam as atuações, especialmente as de Aragorn, Legolas e Gimli, e também elogiam a química entre os membros do grupo principal.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e direção de arte",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia, a direção de arte e os efeitos práticos são elogiados, com menções à grandiosidade visual e à construção de mundo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A fotografia, a direção de arte e os efeitos práticos são frequentemente elogiados, com menções à grandiosidade visual e à construção de mundo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens secundários e desenvolvimento",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores mencionam que personagens secundários, como os anões e os elfos, são bem desenvolvidos, e que a presença de novos rostos contribui para a trama.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Alguns espectadores mencionam que personagens secundários, como os anões e os elfos, são bem desenvolvidos, e que a presença de novos rostos contribui para a trama.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas apontam que este filme, embora com ritmo lento no início, oferece uma experiência épica e intensa, especialmente na batalha de Helm's Deep e na atuação de Gollum. Este grupo destaca a qualidade técnica e a profundidade dos personagens, mas ainda assim considera o filme um pouco inferior aos dois primeiros da trilogia.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 209.1,
+ "memoria": {
+  "ram_usada_gb": 12.6,
+  "ram_livre_min_gb": 2.59,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.35
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "c3fc5682985aca2874c592803fc9bf12235d016ae89c624532c8d603791da73c",
+   "texto": "{\n  \"bucket\": \"positivas\",\n  \"temas\": [\n    {\n      \"tema\": \"Ritmo lento no início, aceleração no final\",\n      \"mencoes_aproximadas\": 18,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Várias reviews positivas apontam que a primeira parte do filme é arrastada, com duração que poderia ser encurtada, mas a segunda metade ganha ritmo e culmina em uma conclusão empolgante, compensando o tempo inicial.\"\n    },\n    {\n      \"tema\": \"Batalha de Helm's Deep e ação épica\",\n      \"mencoes_aproximadas\": 14,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A batalha de Helm's Deep é frequentemente citada como um dos momentos mais intensos e bem-executados do filme, com muitos elogiando a escala e a direção da cena.\"\n    },\n    {\n      \"tema\": \"Gollum e sua complexidade\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A atuação de Andy Serkis como Gollum é elogiada, com destaque para a profundidade de seu personagem e a forma como sua dualidade é apresentada.\"\n    },\n    {\n      \"tema\": \"Atuações e elenco\",\n      \"mencoes_aproximadas\": 9,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"As reviews positivas destacam as atuações, especialmente as de Aragorn, Legolas e Gimli, e também elogiam a química entre os membros do grupo principal.\"\n    },\n    {\n      \"tema\": \"Fotografia e direção de arte\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A fotografia, a direção de arte e os efeitos práticos são frequentemente elogiados, com menções à grandiosidade visual e à construção de mundo.\"\n    },\n    {\n      \"tema\": \"Personagens secundários e desenvolvimento\",\n      \"mencoes_aproximadas\": 7,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Alguns espectadores mencionam que personagens secundários, como os anões e os elfos, são bem desenvolvidos, e que a presença de novos rostos contribui para a trama.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews positivas apontam que este filme, embora com ritmo lento no início, oferece uma experiência épica e intensa, especialmente na batalha de Helm's Deep e na atuação de Gollum. Este grupo destaca a qualidade técnica e a profundidade dos personagens, mas ainda assim considera o filme um pouco inferior aos dois primeiros da trilogia.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado-q80",
+   "finish_reason": "stop",
+   "latencia_s": 208.81,
+   "leitura_prompt_s": 10.586,
+   "geracao_s": 196.01,
+   "carga_s": 0.016,
+   "prompt_eval_count": 6137,
+   "eval_count": 712
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

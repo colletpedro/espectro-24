@@ -1,0 +1,149 @@
+{
+ "variante": "q6_treino",
+ "quant": "q6_k",
+ "prompt": "treino",
+ "modelo": "espectro-qwen3-8b-treinado-q6k",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado-q6k",
+  "gguf_sha256": "c6aa89e21732d73f7ee7cc319147a82ab5054d48fcc2bde83de964887b0c44ab"
+ },
+ "slug": "terminator-2-judgment-day",
+ "bucket": "medianas",
+ "num_ctx": 13312,
+ "tokens_prompt_plano": 7879,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "3ccc0876bfb920dfa115e721aa609da47ced0d4eb6c1e0d10addad42824ebcfa",
+ "user_sha256": "79ba33a96d59b7ef8fb66df7e823402c964c755fd38419972bd2b9199e0e1dcd",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 9.35,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1611328125,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-28T14:49:31+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Duração e ritmo",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas reclamam que a duração parece longa, com momentos que se arrastam e uma sequência de ações repetitivas que tornam a experiência cansativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas reclamam que a duração parece longa, com momentos que se arrastam e uma sequência de ações repetitivas que tornam a experiência cansativa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagem da criança",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O protagonista adolescente é criticado por ser irritante e pouco envolvente, com comportamentos que atrapalham a narrativa e geram desconforto.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O protagonista adolescente é frequentemente criticado por ser irritante e pouco envolvente, com comportamentos que atrapalham a narrativa e geram desconforto.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Efeitos práticos e tecnologia",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas elogiam os efeitos práticos e a tecnologia da época, especialmente a capacidade do T-1000 em se transformar, considerando-os ainda impressionantes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews medianas elogiam os efeitos práticos e a tecnologia da época, especialmente a capacidade do T-1000 em se transformar, considerando-os ainda impressionantes.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e desenvolvimento",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O roteiro é apontado como confuso, repetitivo e sem profundidade, com personagens que não evoluem de forma convincente e uma trama que se perde em detalhes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As atuações, especialmente a de Linda Hamilton e Robert Patrick, são destacadas como um dos pontos fortes da obra, capazes de sustentar a narrativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As atuações, especialmente a de Linda Hamilton e Robert Patrick, são frequentemente destacadas como um dos pontos fortes da obra, capazes de sustentar a narrativa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação com o primeiro filme",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas comparam o filme com o primeiro, considerando-o inferior em aspectos, embora reconheçam a melhoria técnica e visual.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews medianas comparam o filme com o primeiro, considerando-o inferior em diversos aspectos, embora reconheçam a melhoria técnica e visual.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam que este grupo enxerga um filme com qualidades técnicas e efeitos impressionantes, mas que sofre com a duração excessiva, um roteiro repetitivo e um personagem adolescente pouco envolvente. A comparação com o primeiro filme também é recorrente, com muitos considerando-o inferior.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 130.5,
+ "memoria": {
+  "ram_usada_gb": 11.14,
+  "ram_livre_min_gb": 4.05,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.49
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "3ccc0876bfb920dfa115e721aa609da47ced0d4eb6c1e0d10addad42824ebcfa",
+   "texto": "{\n  \"bucket\": \"medianas\",\n  \"temas\": [\n    {\n      \"tema\": \"Duração e ritmo\",\n      \"mencoes_aproximadas\": 15,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Várias reviews medianas reclamam que a duração parece longa, com momentos que se arrastam e uma sequência de ações repetitivas que tornam a experiência cansativa.\"\n    },\n    {\n      \"tema\": \"Personagem da criança\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"O protagonista adolescente é frequentemente criticado por ser irritante e pouco envolvente, com comportamentos que atrapalham a narrativa e geram desconforto.\"\n    },\n    {\n      \"tema\": \"Efeitos práticos e tecnologia\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Muitas reviews medianas elogiam os efeitos práticos e a tecnologia da época, especialmente a capacidade do T-1000 em se transformar, considerando-os ainda impressionantes.\"\n    },\n    {\n      \"tema\": \"Roteiro e desenvolvimento\",\n      \"mencoes_aproximadas\": 9,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"O roteiro é apontado como confuso, repetitivo e sem profundidade, com personagens que não evoluem de forma convincente e uma trama que se perde em detalhes.\"\n    },\n    {\n      \"tema\": \"Atuações\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"As atuações, especialmente a de Linda Hamilton e Robert Patrick, são frequentemente destacadas como um dos pontos fortes da obra, capazes de sustentar a narrativa.\"\n    },\n    {\n      \"tema\": \"Comparação com o primeiro filme\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Muitas reviews medianas comparam o filme com o primeiro, considerando-o inferior em diversos aspectos, embora reconheçam a melhoria técnica e visual.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews medianas apontam que este grupo enxerga um filme com qualidades técnicas e efeitos impressionantes, mas que sofre com a duração excessiva, um roteiro repetitivo e um personagem adolescente pouco envolvente. A comparação com o primeiro filme também é recorrente, com muitos considerando-o inferior.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado-q6k",
+   "finish_reason": "stop",
+   "latencia_s": 130.52,
+   "leitura_prompt_s": 13.741,
+   "geracao_s": 114.538,
+   "carga_s": 0.005,
+   "prompt_eval_count": 7879,
+   "eval_count": 665
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

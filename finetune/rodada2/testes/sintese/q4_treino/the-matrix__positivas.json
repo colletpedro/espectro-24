@@ -1,0 +1,149 @@
+{
+ "variante": "q4_treino",
+ "quant": "q4_k_m",
+ "prompt": "treino",
+ "modelo": "espectro-qwen3-8b-treinado",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado",
+  "gguf_sha256": "e488697e7215f12c35c7fdfe9206a5af4438bfe47512a91a8698ad98cdcd6eac"
+ },
+ "slug": "the-matrix",
+ "bucket": "positivas",
+ "num_ctx": 10240,
+ "tokens_prompt_plano": 5184,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "c3fc5682985aca2874c592803fc9bf12235d016ae89c624532c8d603791da73c",
+ "user_sha256": "2aec492f708fb77700ac1e0e8135fb39a795132e324fe3e29228d014a897c820",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.52,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.16015625,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-23T05:26:46+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Originalidade e conceito revolucionário",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 36,
+    "exemplo_parafraseado": "Comentários destacam a ousadia do filme em apresentar uma distopia baseada em simulações e inteligência artificial, além de questionar a realidade e a natureza da percepção humana. Essa abordagem é vista como pioneira e influente na ficção científica.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos comentários destacam a ousadia do filme em apresentar uma distopia baseada em simulações e inteligência artificial, além de questionar a realidade e a natureza da percepção humana. Essa abordagem é vista como pioneira e influente na ficção científica.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ação e combate memoráveis",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 36,
+    "exemplo_parafraseado": "As reviews positivas elogiam a execução da ação, especialmente as sequências de desvio de tiros e lutas de prontidão, que são descritas como impressionantes e marcantes para a era.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A maioria das reviews positivas elogia a execução da ação, especialmente as sequências de desvio de tiros e lutas de prontidão, que são descritas como impressionantes e marcantes para a era.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e estilo visual",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 36,
+    "exemplo_parafraseado": "A fotografia, o uso de tons verdes e a atmosfera sombria são citados como aspectos que contribuem para a identidade visual única e marcante do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A fotografia, o uso de tons verdes e a atmosfera sombria são frequentemente citados como aspectos que contribuem para a identidade visual única e marcante do filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Filosofia e discussões sobre realidade",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 36,
+    "exemplo_parafraseado": "Reviews mencionam a abordagem filosófica e as perguntas levantadas sobre a natureza da realidade, a liberdade e a ética, com comparações a filósofos como Platão e a influência da ideia de que a vida pode ser uma simulação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews mencionam a abordagem filosófica e as perguntas levantadas sobre a natureza da realidade, a liberdade e a ética, com comparações a filósofos como Platão e a influência da ideia de que a vida pode ser uma simulação.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e elenco",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 36,
+    "exemplo_parafraseado": "As atuações, especialmente a de Hugo Weaving como o Agente Smith e a presença de Keanu Reeves, são elogiadas por sua intensidade e capacidade de transmitir a dualidade da personagem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As atuações, especialmente a de Hugo Weaving como o Agente Smith e a presença de Keanu Reeves, são frequentemente elogiadas por sua intensidade e capacidade de transmitir a dualidade da personagem.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Influência cultural e legado",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 36,
+    "exemplo_parafraseado": "Comentários reconhecem o impacto duradouro do filme na cultura pop, na linguagem e no cinema de ação, além de considerarem que ele continua relevante em tempos de avanço tecnológico.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos comentários reconhecem o impacto duradouro do filme na cultura pop, na linguagem e no cinema de ação, além de considerarem que ele continua relevante em tempos de avanço tecnológico.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a originalidade e o conceito revolucionário do filme, sua ação marcante e a fotografia visual, além de elogiarem a filosofia e a abordagem de realidade. Este grupo também reconhece o legado cultural e a influência duradoura do filme, mesmo em uma era tecnologicamente avançada.",
+  "n_validas": 36,
+  "n_analisadas": 36,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 98.3,
+ "memoria": {
+  "ram_usada_gb": 11.8,
+  "ram_livre_min_gb": 3.39,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.47
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "c3fc5682985aca2874c592803fc9bf12235d016ae89c624532c8d603791da73c",
+   "texto": "{\n  \"bucket\": \"positivas\",\n  \"temas\": [\n    {\n      \"tema\": \"Originalidade e conceito revolucionário\",\n      \"mencoes_aproximadas\": 14,\n      \"n_reviews_analisadas\": 36,\n      \"exemplo_parafraseado\": \"Muitos comentários destacam a ousadia do filme em apresentar uma distopia baseada em simulações e inteligência artificial, além de questionar a realidade e a natureza da percepção humana. Essa abordagem é vista como pioneira e influente na ficção científica.\"\n    },\n    {\n      \"tema\": \"Ação e combate memoráveis\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 36,\n      \"exemplo_parafraseado\": \"A maioria das reviews positivas elogia a execução da ação, especialmente as sequências de desvio de tiros e lutas de prontidão, que são descritas como impressionantes e marcantes para a era.\"\n    },\n    {\n      \"tema\": \"Fotografia e estilo visual\",\n      \"mencoes_aproximadas\": 9,\n      \"n_reviews_analisadas\": 36,\n      \"exemplo_parafraseado\": \"A fotografia, o uso de tons verdes e a atmosfera sombria são frequentemente citados como aspectos que contribuem para a identidade visual única e marcante do filme.\"\n    },\n    {\n      \"tema\": \"Filosofia e discussões sobre realidade\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 36,\n      \"exemplo_parafraseado\": \"Várias reviews mencionam a abordagem filosófica e as perguntas levantadas sobre a natureza da realidade, a liberdade e a ética, com comparações a filósofos como Platão e a influência da ideia de que a vida pode ser uma simulação.\"\n    },\n    {\n      \"tema\": \"Atuações e elenco\",\n      \"mencoes_aproximadas\": 7,\n      \"n_reviews_analisadas\": 36,\n      \"exemplo_parafraseado\": \"As atuações, especialmente a de Hugo Weaving como o Agente Smith e a presença de Keanu Reeves, são frequentemente elogiadas por sua intensidade e capacidade de transmitir a dualidade da personagem.\"\n    },\n    {\n      \"tema\": \"Influência cultural e legado\",\n      \"mencoes_aproximadas\": 6,\n      \"n_reviews_analisadas\": 36,\n      \"exemplo_parafraseado\": \"Muitos comentários reconhecem o impacto duradouro do filme na cultura pop, na linguagem e no cinema de ação, além de considerarem que ele continua relevante em tempos de avanço tecnológico.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews positivas destacam a originalidade e o conceito revolucionário do filme, sua ação marcante e a fotografia visual, além de elogiarem a filosofia e a abordagem de realidade. Este grupo também reconhece o legado cultural e a influência duradoura do filme, mesmo em uma era tecnologicamente avançada.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado",
+   "finish_reason": "stop",
+   "latencia_s": 98.12,
+   "leitura_prompt_s": 7.166,
+   "geracao_s": 88.785,
+   "carga_s": 0.004,
+   "prompt_eval_count": 5184,
+   "eval_count": 757
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

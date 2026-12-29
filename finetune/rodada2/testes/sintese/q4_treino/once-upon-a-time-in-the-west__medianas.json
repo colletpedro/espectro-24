@@ -1,0 +1,149 @@
+{
+ "variante": "q4_treino",
+ "quant": "q4_k_m",
+ "prompt": "treino",
+ "modelo": "espectro-qwen3-8b-treinado",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado",
+  "gguf_sha256": "e488697e7215f12c35c7fdfe9206a5af4438bfe47512a91a8698ad98cdcd6eac"
+ },
+ "slug": "once-upon-a-time-in-the-west",
+ "bucket": "medianas",
+ "num_ctx": 11264,
+ "tokens_prompt_plano": 6705,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "3ccc0876bfb920dfa115e721aa609da47ced0d4eb6c1e0d10addad42824ebcfa",
+ "user_sha256": "b097463c0e0de8ca485029974a738ce1bdc934a92f9830286607687b3d1e8eab",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.52,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.16015625,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-23T05:33:05+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e duração excessiva",
+    "mencoes_aproximadas": 24,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas reclamam que o filme se arrasta, com longos períodos sem ação e um ritmo que os faz perder o interesse, tornando a experiência tediosa, mesmo que os elementos técnicos sejam elogiados.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas reclamam que o filme se arrasta, com longos períodos sem ação e um ritmo que os faz perder o interesse, tornando a experiência tediosa, mesmo que os elementos técnicos sejam elogiados.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e uso da fisarmonica",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A trilha sonora e o uso da fisarmonica são destacados como pontos altos, com espectadores considerando o som um dos maiores destaques do filme, embora espectadores apontem que a música poderia ser usada de forma mais eficaz.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A trilha sonora e o uso da fisarmonica são frequentemente destacados como pontos altos, com muitos considerando o som um dos maiores destaques do filme, embora alguns apontem que a música poderia ser usada de forma mais eficaz.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de envolvimento com a história e personagens",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas mencionam que a história e os personagens não geram o mesmo envolvimento esperado, com personagens que parecem superficiais ou sem desenvolvimento suficiente, e uma trama que não motiva a acompanhar o longo desenrolar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas mencionam que a história e os personagens não geram o mesmo envolvimento esperado, com personagens que parecem superficiais ou sem desenvolvimento suficiente, e uma trama que não motiva a acompanhar o longo desenrolar.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Cinematografia e composição de imagem",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A cinematografia e a composição das imagens são bastante elogiadas, com espectadores elogiando a forma como as cenas são construídas e o visual que se torna marcante, contribuindo para a experiência do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A cinematografia e a composição das imagens são bastante elogiadas, com muitos elogiando a forma como as cenas são construídas e o visual que se torna marcante, contribuindo para a experiência do filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e personagens",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As atuações e a construção dos personagens são mencionadas de forma variável, com espectadores destacando o carisma de certos atores e outros achando que os personagens não se desenvolvem de maneira satisfatória.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As atuações e a construção dos personagens são mencionadas de forma variável, com alguns destacando o carisma de certos atores e outros achando que os personagens não se desenvolvem de maneira satisfatória.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação com outras obras do diretor",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas comparam o filme a outras obras do diretor, mencionando que, embora bem executado, não atinge o mesmo nível de impacto ou carisma de outras produções da trilogia dos dólares.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Certas reviews medianas comparam o filme a outras obras do diretor, mencionando que, embora bem executado, não atinge o mesmo nível de impacto ou carisma de outras produções da trilogia dos dólares.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas destacam a qualidade técnica do filme, como a trilha sonora e a cinematografia, mas apontam para problemas de ritmo lento e falta de envolvimento com a história e os personagens. Este grupo parece dividido entre quem aprecia o estilo e a grandiosidade do longa e quem considera a experiência arrastada e pouco cativante.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 104.9,
+ "memoria": {
+  "ram_usada_gb": 9.09,
+  "ram_livre_min_gb": 6.1,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.5
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "3ccc0876bfb920dfa115e721aa609da47ced0d4eb6c1e0d10addad42824ebcfa",
+   "texto": "{\n  \"bucket\": \"medianas\",\n  \"temas\": [\n    {\n      \"tema\": \"Ritmo lento e duração excessiva\",\n      \"mencoes_aproximadas\": 24,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Várias reviews medianas reclamam que o filme se arrasta, com longos períodos sem ação e um ritmo que os faz perder o interesse, tornando a experiência tediosa, mesmo que os elementos técnicos sejam elogiados.\"\n    },\n    {\n      \"tema\": \"Trilha sonora e uso da fisarmonica\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A trilha sonora e o uso da fisarmonica são frequentemente destacados como pontos altos, com muitos considerando o som um dos maiores destaques do filme, embora alguns apontem que a música poderia ser usada de forma mais eficaz.\"\n    },\n    {\n      \"tema\": \"Falta de envolvimento com a história e personagens\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Algumas reviews medianas mencionam que a história e os personagens não geram o mesmo envolvimento esperado, com personagens que parecem superficiais ou sem desenvolvimento suficiente, e uma trama que não motiva a acompanhar o longo desenrolar.\"\n    },\n    {\n      \"tema\": \"Cinematografia e composição de imagem\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A cinematografia e a composição das imagens são bastante elogiadas, com muitos elogiando a forma como as cenas são construídas e o visual que se torna marcante, contribuindo para a experiência do filme.\"\n    },\n    {\n      \"tema\": \"Atuações e personagens\",\n      \"mencoes_aproximadas\": 6,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"As atuações e a construção dos personagens são mencionadas de forma variável, com alguns destacando o carisma de certos atores e outros achando que os personagens não se desenvolvem de maneira satisfatória.\"\n    },\n    {\n      \"tema\": \"Comparação com outras obras do diretor\",\n      \"mencoes_aproximadas\": 5,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Certas reviews medianas comparam o filme a outras obras do diretor, mencionando que, embora bem executado, não atinge o mesmo nível de impacto ou carisma de outras produções da trilogia dos dólares.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews medianas destacam a qualidade técnica do filme, como a trilha sonora e a cinematografia, mas apontam para problemas de ritmo lento e falta de envolvimento com a história e os personagens. Este grupo parece dividido entre quem aprecia o estilo e a grandiosidade do longa e quem considera a experiência arrastada e pouco cativante.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado",
+   "finish_reason": "stop",
+   "latencia_s": 104.73,
+   "leitura_prompt_s": 9.339,
+   "geracao_s": 93.241,
+   "carga_s": 0.005,
+   "prompt_eval_count": 6705,
+   "eval_count": 771
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

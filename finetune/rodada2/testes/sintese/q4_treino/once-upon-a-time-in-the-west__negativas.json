@@ -1,0 +1,149 @@
+{
+ "variante": "q4_treino",
+ "quant": "q4_k_m",
+ "prompt": "treino",
+ "modelo": "espectro-qwen3-8b-treinado",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado",
+  "gguf_sha256": "e488697e7215f12c35c7fdfe9206a5af4438bfe47512a91a8698ad98cdcd6eac"
+ },
+ "slug": "once-upon-a-time-in-the-west",
+ "bucket": "negativas",
+ "num_ctx": 12288,
+ "tokens_prompt_plano": 7556,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "0f86c66705c3808593fa15384267b03cfc245e619517b83920e52297b01ddb67",
+ "user_sha256": "5f332a4221b3c6888c195008c2dc831f3f59d3319e321df93784318812490ff1",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.52,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.16015625,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-23T05:39:55+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e duração excessiva",
+    "mencoes_aproximadas": 34,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas apontam que o ritmo excessivamente lento e a duração de quase três horas tornam a experiência tediosa, com longos períodos em que quase nada acontece. Espectadores relatam que quase dormem ou que se sentem a ponto de desistir durante a exibição.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As reviews negativas apontam que o ritmo excessivamente lento e a duração de quase três horas tornam a experiência tediosa, com longos períodos em que quase nada acontece. Muitos espectadores relatam que quase dormem ou que se sentem a ponto de desistir durante a exibição.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro fraco e falta de tensão",
+    "mencoes_aproximadas": 24,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca que o roteiro parece vazio, com desenvolvimento lento e sem motivação clara para os personagens. A tensão que o filme tenta criar é considerada insuficiente, e espectadores sentem que a história não se desenvolve de forma envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo destaca que o roteiro parece vazio, com desenvolvimento lento e sem motivação clara para os personagens. A tensão que o filme tenta criar é considerada insuficiente, e muitos espectadores sentem que a história não se desenvolve de forma envolvente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens unidimensionais e falta de carisma",
+    "mencoes_aproximadas": 20,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas criticam a falta de profundidade dos personagens, que são vistos como caricaturas sem motivações claras. A ausência de carisma e o fato de certos personagens serem considerados apenas dispositivos narrativos prejudicam o engajamento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As reviews negativas criticam a falta de profundidade dos personagens, que são vistos como caricaturas sem motivações claras. A ausência de carisma e o fato de alguns personagens serem considerados apenas dispositivos narrativos prejudicam o engajamento.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Música e trilha sonora",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo menciona que a música, embora tecnicamente boa, pode se tornar repetitiva e irritante, especialmente após exibições. A trilha sonora é citada como um ponto positivo, mas não é suficiente para compensar o ritmo lento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo menciona que a música, embora tecnicamente boa, pode se tornar repetitiva e irritante, especialmente após várias exibições. A trilha sonora é frequentemente citada como um ponto positivo, mas não é suficiente para compensar o ritmo lento.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e direção de arte",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia e a direção de arte são elogiadas, com comentários sobre a beleza visual e a grandiosidade dos cenários. No entanto, esses aspectos técnicos são vistos como insuficientes para sustentar a longa duração do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A fotografia e a direção de arte são frequentemente elogiadas, com comentários sobre a beleza visual e a grandiosidade dos cenários. No entanto, esses aspectos técnicos são vistos como insuficientes para sustentar a longa duração do filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tratamento desfavorável para as mulheres",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que o filme trata as mulheres de forma misógina, com cenas que soam antiquadas e desrespeitosas. Essa abordagem é criticada como um ponto negativo que prejudica a experiência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que o filme trata as mulheres de forma misógina, com cenas que soam antiquadas e desrespeitosas. Essa abordagem é frequentemente criticada como um ponto negativo que prejudica a experiência.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas destacam principalmente o ritmo lento e a duração excessiva como os principais problemas, com muitos espectadores descrevendo a experiência como tediosa e sem envolvimento. Embora alguns reconheçam a beleza visual e a trilha sonora, esses aspectos não compensam a falta de tensão e o roteiro fraco.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 125.9,
+ "memoria": {
+  "ram_usada_gb": 10.78,
+  "ram_livre_min_gb": 4.42,
+  "ws_ollama_gb": 0.2,
+  "vram_gb": 2.5
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "0f86c66705c3808593fa15384267b03cfc245e619517b83920e52297b01ddb67",
+   "texto": "{\n  \"bucket\": \"negativas\",\n  \"temas\": [\n    {\n      \"tema\": \"Ritmo lento e duração excessiva\",\n      \"mencoes_aproximadas\": 34,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"As reviews negativas apontam que o ritmo excessivamente lento e a duração de quase três horas tornam a experiência tediosa, com longos períodos em que quase nada acontece. Muitos espectadores relatam que quase dormem ou que se sentem a ponto de desistir durante a exibição.\"\n    },\n    {\n      \"tema\": \"Roteiro fraco e falta de tensão\",\n      \"mencoes_aproximadas\": 24,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Este grupo destaca que o roteiro parece vazio, com desenvolvimento lento e sem motivação clara para os personagens. A tensão que o filme tenta criar é considerada insuficiente, e muitos espectadores sentem que a história não se desenvolve de forma envolvente.\"\n    },\n    {\n      \"tema\": \"Personagens unidimensionais e falta de carisma\",\n      \"mencoes_aproximadas\": 20,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"As reviews negativas criticam a falta de profundidade dos personagens, que são vistos como caricaturas sem motivações claras. A ausência de carisma e o fato de alguns personagens serem considerados apenas dispositivos narrativos prejudicam o engajamento.\"\n    },\n    {\n      \"tema\": \"Música e trilha sonora\",\n      \"mencoes_aproximadas\": 18,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Este grupo menciona que a música, embora tecnicamente boa, pode se tornar repetitiva e irritante, especialmente após várias exibições. A trilha sonora é frequentemente citada como um ponto positivo, mas não é suficiente para compensar o ritmo lento.\"\n    },\n    {\n      \"tema\": \"Fotografia e direção de arte\",\n      \"mencoes_aproximadas\": 15,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A fotografia e a direção de arte são frequentemente elogiadas, com comentários sobre a beleza visual e a grandiosidade dos cenários. No entanto, esses aspectos técnicos são vistos como insuficientes para sustentar a longa duração do filme.\"\n    },\n    {\n      \"tema\": \"Tratamento desfavorável para as mulheres\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Várias reviews apontam que o filme trata as mulheres de forma misógina, com cenas que soam antiquadas e desrespeitosas. Essa abordagem é frequentemente criticada como um ponto negativo que prejudica a experiência.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews negativas destacam principalmente o ritmo lento e a duração excessiva como os principais problemas, com muitos espectadores descrevendo a experiência como tediosa e sem envolvimento. Embora alguns reconheçam a beleza visual e a trilha sonora, esses aspectos não compensam a falta de tensão e o roteiro fraco.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado",
+   "finish_reason": "stop",
+   "latencia_s": 125.75,
+   "leitura_prompt_s": 10.848,
+   "geracao_s": 107.379,
+   "carga_s": 5.45,
+   "prompt_eval_count": 7556,
+   "eval_count": 833
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

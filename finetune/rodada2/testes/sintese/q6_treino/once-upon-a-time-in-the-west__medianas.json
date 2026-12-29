@@ -1,0 +1,149 @@
+{
+ "variante": "q6_treino",
+ "quant": "q6_k",
+ "prompt": "treino",
+ "modelo": "espectro-qwen3-8b-treinado-q6k",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado-q6k",
+  "gguf_sha256": "c6aa89e21732d73f7ee7cc319147a82ab5054d48fcc2bde83de964887b0c44ab"
+ },
+ "slug": "once-upon-a-time-in-the-west",
+ "bucket": "medianas",
+ "num_ctx": 11264,
+ "tokens_prompt_plano": 6705,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "3ccc0876bfb920dfa115e721aa609da47ced0d4eb6c1e0d10addad42824ebcfa",
+ "user_sha256": "b097463c0e0de8ca485029974a738ce1bdc934a92f9830286607687b3d1e8eab",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 9.35,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1611328125,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-28T14:30:25+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e duração excessiva",
+    "mencoes_aproximadas": 28,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas reclamam que o filme se arrasta, com longos trechos sem ação e uma duração de quase três horas que dificulta o engajamento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas reclamam que o filme se arrasta, com longos trechos sem ação e uma duração de quase três horas que dificulta o engajamento.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora marcante",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A trilha sonora, especialmente o uso da gaita, é amplamente elogiada como um dos pontos altos do filme, com reviews considerando-a iconica e capaz de elevar a experiência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A trilha sonora, especialmente o uso da gaita, é amplamente elogiada como um dos pontos altos do filme, com muitas reviews considerando-a iconica e capaz de elevar a experiência.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e enquadramentos",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia e os enquadramentos são mencionados como aspectos técnicos bem executados, com planos longos e composições que criam uma atmosfera épica e visualmente impressionante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A fotografia e os enquadramentos são frequentemente mencionados como aspectos técnicos bem executados, com planos longos e composições que criam uma atmosfera épica e visualmente impressionante.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens pouco carismáticos ou desenvolvidos",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores consideram que os personagens não têm o mesmo carisma ou profundidade dos trabalhos anteriores do diretor, com desenvolvimento apressado e motivações pouco convincentes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Alguns espectadores consideram que os personagens não têm o mesmo carisma ou profundidade dos trabalhos anteriores do diretor, com desenvolvimento apressado e motivações pouco convincentes.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e narrativa confusos",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A complexidade da trama e a falta de explicações suficientes levam a confusão em parte do público, com reviews apontando que a história poderia ser mais clara.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A complexidade da trama e a falta de explicações suficientes levam a confusão em parte do público, com algumas reviews apontando que a história poderia ser mais clara.",
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Expectativa frustrada",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas expressam decepção com o filme, comparando-o desfavoravelmente a outras obras do mesmo gênero ou ao trabalho de Sergio Leone anterior, como a Trilogia dos Dólares.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews medianas expressam decepção com o filme, comparando-o desfavoravelmente a outras obras do mesmo gênero ou ao trabalho de Sergio Leone anterior, como a Trilogia dos Dólares.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas destacam uma recepção mista, com elogios à trilha sonora e à fotografia, mas críticas recorrentes ao ritmo lento e à duração excessiva. Este grupo também menciona que os personagens e a narrativa não atendem às expectativas, especialmente quando comparados a outras obras do diretor.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 134.2,
+ "memoria": {
+  "ram_usada_gb": 11.15,
+  "ram_livre_min_gb": 4.04,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.44
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "3ccc0876bfb920dfa115e721aa609da47ced0d4eb6c1e0d10addad42824ebcfa",
+   "texto": "{\n  \"bucket\": \"medianas\",\n  \"temas\": [\n    {\n      \"tema\": \"Ritmo lento e duração excessiva\",\n      \"mencoes_aproximadas\": 28,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Várias reviews medianas reclamam que o filme se arrasta, com longos trechos sem ação e uma duração de quase três horas que dificulta o engajamento.\"\n    },\n    {\n      \"tema\": \"Trilha sonora marcante\",\n      \"mencoes_aproximadas\": 18,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A trilha sonora, especialmente o uso da gaita, é amplamente elogiada como um dos pontos altos do filme, com muitas reviews considerando-a iconica e capaz de elevar a experiência.\"\n    },\n    {\n      \"tema\": \"Fotografia e enquadramentos\",\n      \"mencoes_aproximadas\": 14,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A fotografia e os enquadramentos são frequentemente mencionados como aspectos técnicos bem executados, com planos longos e composições que criam uma atmosfera épica e visualmente impressionante.\"\n    },\n    {\n      \"tema\": \"Personagens pouco carismáticos ou desenvolvidos\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Alguns espectadores consideram que os personagens não têm o mesmo carisma ou profundidade dos trabalhos anteriores do diretor, com desenvolvimento apressado e motivações pouco convincentes.\"\n    },\n    {\n      \"tema\": \"Roteiro e narrativa confusos\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A complexidade da trama e a falta de explicações suficientes levam a confusão em parte do público, com algumas reviews apontando que a história poderia ser mais clara.\"\n    },\n    {\n      \"tema\": \"Expectativa frustrada\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Diversas reviews medianas expressam decepção com o filme, comparando-o desfavoravelmente a outras obras do mesmo gênero ou ao trabalho de Sergio Leone anterior, como a Trilogia dos Dólares.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews medianas destacam uma recepção mista, com elogios à trilha sonora e à fotografia, mas críticas recorrentes ao ritmo lento e à duração excessiva. Este grupo também menciona que os personagens e a narrativa não atendem às expectativas, especialmente quando comparados a outras obras do diretor.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado-q6k",
+   "finish_reason": "stop",
+   "latencia_s": 134.17,
+   "leitura_prompt_s": 11.245,
+   "geracao_s": 120.701,
+   "carga_s": 0.006,
+   "prompt_eval_count": 6705,
+   "eval_count": 713
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

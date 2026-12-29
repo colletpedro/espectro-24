@@ -1,0 +1,149 @@
+{
+ "variante": "q4_atual",
+ "quant": "q4_k_m",
+ "prompt": "atual",
+ "modelo": "espectro-qwen3-8b-treinado",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado",
+  "gguf_sha256": "e488697e7215f12c35c7fdfe9206a5af4438bfe47512a91a8698ad98cdcd6eac"
+ },
+ "slug": "platoon",
+ "bucket": "negativas",
+ "num_ctx": 15360,
+ "tokens_prompt_plano": 10178,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+ "user_sha256": "8fb6345838b648366acd15bb794e79d8e9b5759837198f6be5f1a13667b7ceba",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.88,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1611328125,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-23T06:40:42+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e tédio",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews reclamam que o filme é longo demais e que boa parte da narrativa se arrasta, com cenas de soldados caminhando pela floresta ou atirando no escuro, o que torna a experiência entediante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews reclamam que o filme é longo demais e que boa parte da narrativa se arrasta, com muitas cenas de soldados caminhando pela floresta ou atirando no escuro, o que torna a experiência entediante.",
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Roteiro pretensioso e sem profundidade",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores consideram o roteiro superficial e maniqueísta, reduzindo a guerra a um confronto entre bontade e crueldade sem explorar as complexidades do conflito e das motivações dos personagens.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos espectadores consideram o roteiro superficial e maniqueísta, reduzindo a guerra a um confronto entre bontade e crueldade sem explorar as complexidades do conflito e das motivações dos personagens.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações fracassadas e narrador desconexo",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews criticam as atuações do elenco, especialmente a de Charlie Sheen, que parece desconectado do material, e apontam que o narrador solitário não contribui para a imersão na história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews criticam as atuações do elenco, especialmente a de Charlie Sheen, que parece desconectado do material, e apontam que o narrador solitário não contribui para a imersão na história.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e efeitos de época",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores comentam que a fotografia e os efeitos visuais são datados, com explosões e flash de revólver que lembram produções dos anos 70, o que soa antiquado em comparação com outros filmes de guerra.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Alguns comentam que a fotografia e os efeitos visuais são datados, com explosões e flash de revólver que lembram produções dos anos 70, o que soa antiquado em comparação com outros filmes de guerra.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Dedicação irreverente à guerra e ao exército",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Há críticas que consideram a dedicação final ao exército e aos veteranos como uma tentativa de justificar as ações do filme, que retrata os soldados de forma negativa, o que gera desconforto.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Abordagem do tema da guerra como antikrieg",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que a abordagem do filme como antikrieg é previsível e pouco original, repetindo um discurso que já foi explorado em outros filmes, o que não gera impacto.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews apontam que a abordagem do filme como antikrieg é previsível e pouco original, repetindo um discurso que já foi explorado em outros filmes, o que não gera impacto.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas destacam que o filme é tediante, com ritmo lento e roteiro pretensioso, e que a atuação e a fotografia não convencem. Além disso, a dedicação final à guerra e ao exército é vista como irônica ou desconexa com a crítica que o filme pretende fazer.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 131.4,
+ "memoria": {
+  "ram_usada_gb": 9.98,
+  "ram_livre_min_gb": 5.22,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.48
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "texto": "{\n  \"bucket\": \"negativas\",\n  \"temas\": [\n    {\n      \"tema\": \"Ritmo lento e tédio\",\n      \"mencoes_aproximadas\": 15,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Várias reviews reclamam que o filme é longo demais e que boa parte da narrativa se arrasta, com muitas cenas de soldados caminhando pela floresta ou atirando no escuro, o que torna a experiência entediante.\"\n    },\n    {\n      \"tema\": \"Roteiro pretensioso e sem profundidade\",\n      \"mencoes_aproximadas\": 14,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Muitos espectadores consideram o roteiro superficial e maniqueísta, reduzindo a guerra a um confronto entre bontade e crueldade sem explorar as complexidades do conflito e das motivações dos personagens.\"\n    },\n    {\n      \"tema\": \"Atuações fracassadas e narrador desconexo\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Algumas reviews criticam as atuações do elenco, especialmente a de Charlie Sheen, que parece desconectado do material, e apontam que o narrador solitário não contribui para a imersão na história.\"\n    },\n    {\n      \"tema\": \"Fotografia e efeitos de época\",\n      \"mencoes_aproximadas\": 9,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Alguns comentam que a fotografia e os efeitos visuais são datados, com explosões e flash de revólver que lembram produções dos anos 70, o que soa antiquado em comparação com outros filmes de guerra.\"\n    },\n    {\n      \"tema\": \"Dedicação irreverente à guerra e ao exército\",\n      \"mencoes_aproximadas\": 7,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Há críticas que consideram a dedicação final ao exército e aos veteranos como uma tentativa de justificar as ações do filme, que retrata os soldados de forma negativa, o que gera desconforto.\"\n    },\n    {\n      \"tema\": \"Abordagem do tema da guerra como antikrieg\",\n      \"mencoes_aproximadas\": 6,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Algumas reviews apontam que a abordagem do filme como antikrieg é previsível e pouco original, repetindo um discurso que já foi explorado em outros filmes, o que não gera impacto.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews negativas destacam que o filme é tediante, com ritmo lento e roteiro pretensioso, e que a atuação e a fotografia não convencem. Além disso, a dedicação final à guerra e ao exército é vista como irônica ou desconexa com a crítica que o filme pretende fazer.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado",
+   "finish_reason": "stop",
+   "latencia_s": 131.44,
+   "leitura_prompt_s": 15.103,
+   "geracao_s": 109.686,
+   "carga_s": 4.553,
+   "prompt_eval_count": 10178,
+   "eval_count": 762
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

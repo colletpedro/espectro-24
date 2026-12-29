@@ -1,0 +1,149 @@
+{
+ "variante": "q8_treino",
+ "quant": "q8_0",
+ "prompt": "treino",
+ "modelo": "espectro-qwen3-8b-treinado-q80",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado-q80",
+  "gguf_sha256": "74b1b34957dd56cca6e40814fb56851f04f6b378a19e1a123e63cbd90f071086"
+ },
+ "slug": "modern-times",
+ "bucket": "negativas",
+ "num_ctx": 11264,
+ "tokens_prompt_plano": 6731,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "0f86c66705c3808593fa15384267b03cfc245e619517b83920e52297b01ddb67",
+ "user_sha256": "f4788fb46fb48cb4b1d32f178cc94f5d2271b953d55ff0e251a87f81c22f9b7d",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.69,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.169921875,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-28T17:11:55+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Humor burlesco e repetitivo",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews criticam a comédia física, considerando que as piadas são simples, longas e não geram risadas, tornando a experiência tediosa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews criticam a comédia física, considerando que as piadas são simples, longas e não geram risadas, tornando a experiência tediosa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Duração excessiva e ritmo lento",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores reclamam que o filme é arrastado e que a duração parece maior do que realmente é, com cenas que se repetem e não se desenvolvem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos espectadores reclamam que o filme é arrastado e que a duração parece maior do que realmente é, com cenas que se repetem e não se desenvolvem.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro fraco e falta de desenvolvimento",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que a história é confusa, sem profundidade e que os personagens não têm evolução, resultando em uma narrativa vazia.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews apontam que a história é confusa, sem profundidade e que os personagens não têm evolução, resultando em uma narrativa vazia.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Crítica social simplista",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews afirmam que a mensagem social do filme é superficial, falta nuances e não é bem desenvolvida, deixando a crítica pouco impactante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte das reviews afirma que a mensagem social do filme é superficial, falta nuances e não é bem desenvolvida, deixando a crítica pouco impactante.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Dificuldade em conectar-se com o público moderno",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas consideram que o estilo de comédia e o formato mudo não são atraentes para o público atual, tornando a experiência desconectada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas pessoas consideram que o estilo de comédia e o formato mudo não são atraentes para o público atual, tornando a experiência desconectada.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e personagens irritantes",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews mencionam que o personagem principal é irritante, suas expressões e gestos são repetitivos e que a comédia física soa artificial.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Certas reviews mencionam que o personagem principal é irritante, suas expressões e gestos são repetitivos e que a comédia física soa artificial.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas destacam principalmente o humor burlesco repetitivo, a duração excessiva e o ritmo lento como os principais defeitos do filme. Além disso, apontam que o roteiro é fraco e que a crítica social é simplista, dificultando a conexão com o público moderno.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 195.8,
+ "memoria": {
+  "ram_usada_gb": 11.76,
+  "ram_livre_min_gb": 3.44,
+  "ws_ollama_gb": 0.06,
+  "vram_gb": 2.35
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "0f86c66705c3808593fa15384267b03cfc245e619517b83920e52297b01ddb67",
+   "texto": "{\n  \"bucket\": \"negativas\",\n  \"temas\": [\n    {\n      \"tema\": \"Humor burlesco e repetitivo\",\n      \"mencoes_aproximadas\": 18,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Várias reviews criticam a comédia física, considerando que as piadas são simples, longas e não geram risadas, tornando a experiência tediosa.\"\n    },\n    {\n      \"tema\": \"Duração excessiva e ritmo lento\",\n      \"mencoes_aproximadas\": 14,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Muitos espectadores reclamam que o filme é arrastado e que a duração parece maior do que realmente é, com cenas que se repetem e não se desenvolvem.\"\n    },\n    {\n      \"tema\": \"Roteiro fraco e falta de desenvolvimento\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Algumas reviews apontam que a história é confusa, sem profundidade e que os personagens não têm evolução, resultando em uma narrativa vazia.\"\n    },\n    {\n      \"tema\": \"Crítica social simplista\",\n      \"mencoes_aproximadas\": 9,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Parte das reviews afirma que a mensagem social do filme é superficial, falta nuances e não é bem desenvolvida, deixando a crítica pouco impactante.\"\n    },\n    {\n      \"tema\": \"Dificuldade em conectar-se com o público moderno\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Algumas pessoas consideram que o estilo de comédia e o formato mudo não são atraentes para o público atual, tornando a experiência desconectada.\"\n    },\n    {\n      \"tema\": \"Atuações e personagens irritantes\",\n      \"mencoes_aproximadas\": 6,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Certas reviews mencionam que o personagem principal é irritante, suas expressões e gestos são repetitivos e que a comédia física soa artificial.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews negativas destacam principalmente o humor burlesco repetitivo, a duração excessiva e o ritmo lento como os principais defeitos do filme. Além disso, apontam que o roteiro é fraco e que a crítica social é simplista, dificultando a conexão com o público moderno.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado-q80",
+   "finish_reason": "stop",
+   "latencia_s": 195.61,
+   "leitura_prompt_s": 13.085,
+   "geracao_s": 166.494,
+   "carga_s": 13.959,
+   "prompt_eval_count": 6731,
+   "eval_count": 653
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

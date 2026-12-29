@@ -1,0 +1,149 @@
+{
+ "variante": "q4_treino",
+ "quant": "q4_k_m",
+ "prompt": "treino",
+ "modelo": "espectro-qwen3-8b-treinado",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado",
+  "gguf_sha256": "e488697e7215f12c35c7fdfe9206a5af4438bfe47512a91a8698ad98cdcd6eac"
+ },
+ "slug": "modern-times",
+ "bucket": "medianas",
+ "num_ctx": 9216,
+ "tokens_prompt_plano": 4991,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "3ccc0876bfb920dfa115e721aa609da47ced0d4eb6c1e0d10addad42824ebcfa",
+ "user_sha256": "66c0f28e8cb43e15b2cce37f433524d2ad70084b6dc9a8070f852cd020f300e2",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.52,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.16015625,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-23T05:06:04+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo e duração",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores consideraram o filme longo demais e que a trama se arrasta, com acontecimentos acontecendo em cenas curtas e sem desenvolvimento suficiente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Vários espectadores consideraram o filme longo demais e que a trama se arrasta, com muitos acontecimentos acontecendo em cenas curtas e sem desenvolvimento suficiente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor e comédia física",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores apreciaram o humor físico de Chaplin, com gags repetitivos e ações exageradas, embora espectadores consideraram a comédia sem graça ou pouco engraçada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos apreciaram o humor físico de Chaplin, com gags repetitivos e ações exageradas, embora alguns consideraram a comédia sem graça ou pouco engraçada.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Crítica social e capitalismo",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O filme é visto como um retrato crítico da sociedade industrial e do capitalismo, com reflexões que ainda são relevantes para o público contemporâneo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Experiência de assistir a filmes mudo",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A ausência de diálogos e o uso de legendas para transmitir informações foram mencionados como um ponto de dificuldade, especialmente para quem não gosta de filmes mudo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Relevância e atemporalidade",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O filme foi elogiado por sua capacidade de manter a atualidade, com temas que ainda provocam pensamento e ressoam com as questões sociais atuais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e performance de Chaplin",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A atuação física de Chaplin foi destacada como impressionante e coreografada com precisão, embora alguns tenham achado que ele se torna irritante em certos momentos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A atuação física de Chaplin foi frequentemente destacada como impressionante e coreografada com precisão, embora alguns tenham achado que ele se torna irritante em certos momentos.",
+    "quantidade_pendente": true
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam que o filme é um clássico relevante, com humor físico e crítica social que ainda ressoam, mas muitos espectadores consideram o ritmo arrastado e a experiência de assistir a um filme mudo desafiadora. Apesar disso, a maioria reconhece a importância e a qualidade do trabalho de Chaplin.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 99.4,
+ "memoria": {
+  "ram_usada_gb": 8.57,
+  "ram_livre_min_gb": 6.62,
+  "ws_ollama_gb": 0.24,
+  "vram_gb": 2.49
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "3ccc0876bfb920dfa115e721aa609da47ced0d4eb6c1e0d10addad42824ebcfa",
+   "texto": "{\n  \"bucket\": \"medianas\",\n  \"temas\": [\n    {\n      \"tema\": \"Ritmo e duração\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Vários espectadores consideraram o filme longo demais e que a trama se arrasta, com muitos acontecimentos acontecendo em cenas curtas e sem desenvolvimento suficiente.\"\n    },\n    {\n      \"tema\": \"Humor e comédia física\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Muitos apreciaram o humor físico de Chaplin, com gags repetitivos e ações exageradas, embora alguns consideraram a comédia sem graça ou pouco engraçada.\"\n    },\n    {\n      \"tema\": \"Crítica social e capitalismo\",\n      \"mencoes_aproximadas\": 9,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"O filme é visto como um retrato crítico da sociedade industrial e do capitalismo, com reflexões que ainda são relevantes para o público contemporâneo.\"\n    },\n    {\n      \"tema\": \"Experiência de assistir a filmes mudo\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A ausência de diálogos e o uso de legendas para transmitir informações foram mencionados como um ponto de dificuldade, especialmente para quem não gosta de filmes mudo.\"\n    },\n    {\n      \"tema\": \"Relevância e atemporalidade\",\n      \"mencoes_aproximadas\": 7,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"O filme foi elogiado por sua capacidade de manter a atualidade, com temas que ainda provocam pensamento e ressoam com as questões sociais atuais.\"\n    },\n    {\n      \"tema\": \"Atuações e performance de Chaplin\",\n      \"mencoes_aproximadas\": 6,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A atuação física de Chaplin foi frequentemente destacada como impressionante e coreografada com precisão, embora alguns tenham achado que ele se torna irritante em certos momentos.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews medianas apontam que o filme é um clássico relevante, com humor físico e crítica social que ainda ressoam, mas muitos espectadores consideram o ritmo arrastado e a experiência de assistir a um filme mudo desafiadora. Apesar disso, a maioria reconhece a importância e a qualidade do trabalho de Chaplin.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado",
+   "finish_reason": "stop",
+   "latencia_s": 99.39,
+   "leitura_prompt_s": 6.918,
+   "geracao_s": 84.741,
+   "carga_s": 5.677,
+   "prompt_eval_count": 4991,
+   "eval_count": 673
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

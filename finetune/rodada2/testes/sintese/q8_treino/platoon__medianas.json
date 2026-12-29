@@ -1,0 +1,149 @@
+{
+ "variante": "q8_treino",
+ "quant": "q8_0",
+ "prompt": "treino",
+ "modelo": "espectro-qwen3-8b-treinado-q80",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado-q80",
+  "gguf_sha256": "74b1b34957dd56cca6e40814fb56851f04f6b378a19e1a123e63cbd90f071086"
+ },
+ "slug": "platoon",
+ "bucket": "medianas",
+ "num_ctx": 10240,
+ "tokens_prompt_plano": 5123,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "3ccc0876bfb920dfa115e721aa609da47ced0d4eb6c1e0d10addad42824ebcfa",
+ "user_sha256": "6018ec80cd1567a358653b8736372ea4c7916751631f81e3f3e01f9b30bcd254",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.72,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1611328125,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-23T14:28:29+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuações e elenco",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 26,
+    "exemplo_parafraseado": "As atuações variam, com Willem Dafoe sendo amplamente elogiado como a melhor performance, enquanto Charlie Sheen e Tom Berenger recebem críticas por serem irritantes ou sem carisma.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e desenvolvimento das personagens",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 26,
+    "exemplo_parafraseado": "O roteiro é considerado raso e sem profundidade, com personagens que carecem de carisma e desenvolvimento, exceto por certos atores que conseguem carregar a história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O roteiro é considerado raso e sem profundidade, com personagens que carecem de carisma e desenvolvimento, exceto por alguns atores que conseguem carregar a história.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e duração",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 26,
+    "exemplo_parafraseado": "O ritmo é lento e a duração longa, com cenas repetitivas e sem avanço significativo, tornando a experiência arrastada para espectadores.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O ritmo é lento e a duração longa, com muitas cenas repetitivas e sem avanço significativo, tornando a experiência arrastada para alguns espectadores.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e trilha sonora",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 26,
+    "exemplo_parafraseado": "A fotografia e a trilha sonora são bem executadas, com elogios à ambientação e à atmosfera sombria, embora a trilha sonora seja repetitiva e incomodante para espectadores.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A fotografia e a trilha sonora são bem executadas, com elogios à ambientação e à atmosfera sombria, embora a trilha sonora seja repetitiva e incomodante para alguns.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Perspectiva e crítica à guerra",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 26,
+    "exemplo_parafraseado": "A crítica à guerra é vista como superficial, com reviews apontando que a obra não consegue ser anti-imperialista o suficiente ou que a perspectiva americana é limitante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A crítica à guerra é vista como superficial, com algumas reviews apontando que a obra não consegue ser anti-imperialista o suficiente ou que a perspectiva americana é limitante.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Até que ponto é um filme de guerra original",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 26,
+    "exemplo_parafraseado": "Reviews consideram o filme repetitivo dentro da categoria de guerra, comparando-o desfavoravelmente a outras obras do gênero e sentindo falta de inovação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews consideram o filme repetitivo dentro da categoria de guerra, comparando-o desfavoravelmente a outras obras do gênero e sentindo falta de inovação.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam que o filme tem boas qualidades técnicas e algumas atuações marcantes, mas sofre com um roteiro raso, ritmo arrastado e uma crítica à guerra que parece superficial ou pouco convincente. Este grupo destaca a falta de profundidade e o aspecto repetitivo, que compromete a experiência para muitos espectadores.",
+  "n_validas": 26,
+  "n_analisadas": 26,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 196.9,
+ "memoria": {
+  "ram_usada_gb": 11.53,
+  "ram_livre_min_gb": 3.67,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.33
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "3ccc0876bfb920dfa115e721aa609da47ced0d4eb6c1e0d10addad42824ebcfa",
+   "texto": "{\n  \"bucket\": \"medianas\",\n  \"temas\": [\n    {\n      \"tema\": \"Atuações e elenco\",\n      \"mencoes_aproximadas\": 15,\n      \"n_reviews_analisadas\": 26,\n      \"exemplo_parafraseado\": \"As atuações variam, com Willem Dafoe sendo amplamente elogiado como a melhor performance, enquanto Charlie Sheen e Tom Berenger recebem críticas por serem irritantes ou sem carisma.\"\n    },\n    {\n      \"tema\": \"Roteiro e desenvolvimento das personagens\",\n      \"mencoes_aproximadas\": 14,\n      \"n_reviews_analisadas\": 26,\n      \"exemplo_parafraseado\": \"O roteiro é considerado raso e sem profundidade, com personagens que carecem de carisma e desenvolvimento, exceto por alguns atores que conseguem carregar a história.\"\n    },\n    {\n      \"tema\": \"Ritmo e duração\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 26,\n      \"exemplo_parafraseado\": \"O ritmo é lento e a duração longa, com muitas cenas repetitivas e sem avanço significativo, tornando a experiência arrastada para alguns espectadores.\"\n    },\n    {\n      \"tema\": \"Fotografia e trilha sonora\",\n      \"mencoes_aproximadas\": 9,\n      \"n_reviews_analisadas\": 26,\n      \"exemplo_parafraseado\": \"A fotografia e a trilha sonora são bem executadas, com elogios à ambientação e à atmosfera sombria, embora a trilha sonora seja repetitiva e incomodante para alguns.\"\n    },\n    {\n      \"tema\": \"Perspectiva e crítica à guerra\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 26,\n      \"exemplo_parafraseado\": \"A crítica à guerra é vista como superficial, com algumas reviews apontando que a obra não consegue ser anti-imperialista o suficiente ou que a perspectiva americana é limitante.\"\n    },\n    {\n      \"tema\": \"Até que ponto é um filme de guerra original\",\n      \"mencoes_aproximadas\": 7,\n      \"n_reviews_analisadas\": 26,\n      \"exemplo_parafraseado\": \"Algumas reviews consideram o filme repetitivo dentro da categoria de guerra, comparando-o desfavoravelmente a outras obras do gênero e sentindo falta de inovação.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews medianas apontam que o filme tem boas qualidades técnicas e algumas atuações marcantes, mas sofre com um roteiro raso, ritmo arrastado e uma crítica à guerra que parece superficial ou pouco convincente. Este grupo destaca a falta de profundidade e o aspecto repetitivo, que compromete a experiência para muitos espectadores.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado-q80",
+   "finish_reason": "stop",
+   "latencia_s": 196.94,
+   "leitura_prompt_s": 9.657,
+   "geracao_s": 172.447,
+   "carga_s": 12.729,
+   "prompt_eval_count": 5123,
+   "eval_count": 695
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

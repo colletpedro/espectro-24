@@ -1,0 +1,149 @@
+{
+ "variante": "q4_treino",
+ "quant": "q4_k_m",
+ "prompt": "treino",
+ "modelo": "espectro-qwen3-8b-treinado",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado",
+  "gguf_sha256": "e488697e7215f12c35c7fdfe9206a5af4438bfe47512a91a8698ad98cdcd6eac"
+ },
+ "slug": "the-usual-suspects",
+ "bucket": "negativas",
+ "num_ctx": 9216,
+ "tokens_prompt_plano": 4410,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "0f86c66705c3808593fa15384267b03cfc245e619517b83920e52297b01ddb67",
+ "user_sha256": "63f7d32996a0517945db85adfc9666464d01b77fcc1eceedacc4e809f56bf5d3",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.52,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.16015625,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-23T05:12:46+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Enredo previsível e reviravolta óbvia",
+    "mencoes_aproximadas": 28,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews apontam que a premissa do filme é tão óbvia e previsível que o espetador já intui o desfecho desde o início, o que prejudica a surpresa e o impacto da reviravolta.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento e tédio",
+    "mencoes_aproximadas": 19,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticas reclamam que o filme é entediante, com longos períodos sem ação e que o espectador adormece ou perde o interesse ao longo da exibição.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias críticas reclamam que o filme é entediante, com longos períodos sem ação e que o espectador adormece ou perde o interesse ao longo da exibição.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e elenco",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews mencionam que as atuações são boas, especialmente a de Benicio del Toro, mas outras criticam a falta de carisma dos personagens e a monotonia do elenco.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews mencionam que as atuações são boas, especialmente a de Benicio del Toro, mas outras criticam a falta de carisma dos personagens e a monotonia do elenco.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Direção e roteiro considerados fracos",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Há comentários que apontam falhas na direção e no roteiro, como direção confusa, subtramas mal desenvolvidas e uma história que não se sustenta.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de envolvimento e personagens pouco interessantes",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores sentiram falta de personagens cativantes e de motivações críveis, o que tornou a narrativa difícil de se importar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos espectadores sentiram falta de personagens cativantes e de motivações críveis, o que tornou a narrativa difícil de se importar.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e estilo considerados ruins",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticas criticam a fotografia por ser monótona e a coloração pouco atraente, contribuindo para o tédio da experiência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas críticas criticam a fotografia por ser monótona e a coloração pouco atraente, contribuindo para o tédio da experiência.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam principalmente a previsibilidade da trama e a reviravolta óbvia, além de um ritmo lento e personagens pouco interessantes. Muitos espectadores consideram o filme entediante e desapontado com a alta avaliação que recebeu.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 88.1,
+ "memoria": {
+  "ram_usada_gb": 9.65,
+  "ram_livre_min_gb": 5.54,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.43
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "0f86c66705c3808593fa15384267b03cfc245e619517b83920e52297b01ddb67",
+   "texto": "{\n  \"bucket\": \"negativas\",\n  \"temas\": [\n    {\n      \"tema\": \"Enredo previsível e reviravolta óbvia\",\n      \"mencoes_aproximadas\": 28,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"As reviews apontam que a premissa do filme é tão óbvia e previsível que o espetador já intui o desfecho desde o início, o que prejudica a surpresa e o impacto da reviravolta.\"\n    },\n    {\n      \"tema\": \"Ritmo lento e tédio\",\n      \"mencoes_aproximadas\": 19,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Várias críticas reclamam que o filme é entediante, com longos períodos sem ação e que o espectador adormece ou perde o interesse ao longo da exibição.\"\n    },\n    {\n      \"tema\": \"Atuações e elenco\",\n      \"mencoes_aproximadas\": 15,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Algumas reviews mencionam que as atuações são boas, especialmente a de Benicio del Toro, mas outras criticam a falta de carisma dos personagens e a monotonia do elenco.\"\n    },\n    {\n      \"tema\": \"Direção e roteiro considerados fracos\",\n      \"mencoes_aproximadas\": 13,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Há comentários que apontam falhas na direção e no roteiro, como direção confusa, subtramas mal desenvolvidas e uma história que não se sustenta.\"\n    },\n    {\n      \"tema\": \"Falta de envolvimento e personagens pouco interessantes\",\n      \"mencoes_aproximadas\": 11,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Muitos espectadores sentiram falta de personagens cativantes e de motivações críveis, o que tornou a narrativa difícil de se importar.\"\n    },\n    {\n      \"tema\": \"Fotografia e estilo considerados ruins\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Algumas críticas criticam a fotografia por ser monótona e a coloração pouco atraente, contribuindo para o tédio da experiência.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews negativas deste grupo destacam principalmente a previsibilidade da trama e a reviravolta óbvia, além de um ritmo lento e personagens pouco interessantes. Muitos espectadores consideram o filme entediante e desapontado com a alta avaliação que recebeu.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado",
+   "finish_reason": "stop",
+   "latencia_s": 88.05,
+   "leitura_prompt_s": 6.152,
+   "geracao_s": 79.721,
+   "carga_s": 0.005,
+   "prompt_eval_count": 4410,
+   "eval_count": 688
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

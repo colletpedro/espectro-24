@@ -1,0 +1,113 @@
+{
+ "variante": "q6_treino",
+ "quant": "q6_k",
+ "prompt": "treino",
+ "modelo": "espectro-qwen3-8b-treinado-q6k",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado-q6k",
+  "gguf_sha256": "c6aa89e21732d73f7ee7cc319147a82ab5054d48fcc2bde83de964887b0c44ab"
+ },
+ "slug": "the-lord-of-the-rings-the-return-of-the-king",
+ "bucket": "positivas",
+ "num_ctx": 10240,
+ "tokens_prompt_plano": 5885,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "c3fc5682985aca2874c592803fc9bf12235d016ae89c624532c8d603791da73c",
+ "user_sha256": "9cc87965c189720e25e8a9429e1046cbcf30e4216f5a67f92fc61904a1163363",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.78,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1611328125,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-23T07:10:37+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Personagens e atuações",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "Reviews elogiam a atuação do elenco, especialmente destacando o carisma e a lealdade de Samwise Gamgee, além de mencionarem a presença marcante de Gandalf e o desenvolvimento da relação entre Frodo e Gollum.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews elogiam a atuação do elenco, especialmente destacando o carisma e a lealdade de Samwise Gamgee, além de mencionarem a presença marcante de Gandalf e o desenvolvimento da relação entre Frodo e Gollum.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elogio à conclusão e ao encerramento da trilogia",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "Espectadores comentam que o filme encerra a trilogia de forma satisfatória, entregando uma conclusão épica e emocionante, com momentos que recompensam a jornada até então.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos comentam que o filme encerra a trilogia de forma satisfatória, entregando uma conclusão épica e emocionante, com momentos que recompensam a jornada até então.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Cenas e momentos memoráveis",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "As reviews destacam cenas como a entrada de Eowyn na batalha, o confronto entre Elvira e o Rei-Sorcerio, o momento em que Frodo diz ",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "",
+  "n_validas": 33,
+  "n_analisadas": 33,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 78.1,
+ "memoria": {
+  "ram_usada_gb": 11.95,
+  "ram_livre_min_gb": 3.24,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.42
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "c3fc5682985aca2874c592803fc9bf12235d016ae89c624532c8d603791da73c",
+   "texto": "{\n  \"bucket\": \"positivas\",\n  \"temas\": [\n    {\n      \"tema\": \"Personagens e atuações\",\n      \"mencoes_aproximadas\": 15,\n      \"n_reviews_analisadas\": 33,\n      \"exemplo_parafraseado\": \"Várias reviews elogiam a atuação do elenco, especialmente destacando o carisma e a lealdade de Samwise Gamgee, além de mencionarem a presença marcante de Gandalf e o desenvolvimento da relação entre Frodo e Gollum.\"\n    },\n    {\n      \"tema\": \"Elogio à conclusão e ao encerramento da trilogia\",\n      \"mencoes_aproximadas\": 14,\n      \"n_reviews_analisadas\": 33,\n      \"exemplo_parafraseado\": \"Muitos comentam que o filme encerra a trilogia de forma satisfatória, entregando uma conclusão épica e emocionante, com momentos que recompensam a jornada até então.\"\n    },\n    {\n      \"tema\": \"Cenas e momentos memoráveis\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 33,\n      \"exemplo_parafraseado\": \"As reviews destacam cenas como a entrada de Eowyn na batalha, o confronto entre Elvira e o Rei-Sorcerio, o momento em que Frodo diz \",\"I am no man\":\"\",\n      \"e a relação entre Sam e Frodo após a libertação da Torre do Guardião como pontos que ficam marcados para sempre na memória do espectador. 33, \":\n      \"exemplo_parafraseado\" }]\n    }",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado-q6k",
+   "finish_reason": "stop",
+   "latencia_s": 78.09,
+   "leitura_prompt_s": 10.051,
+   "geracao_s": 65.851,
+   "carga_s": 0.006,
+   "prompt_eval_count": 5885,
+   "eval_count": 392
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

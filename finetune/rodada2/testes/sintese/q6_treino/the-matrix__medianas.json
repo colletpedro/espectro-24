@@ -1,0 +1,149 @@
+{
+ "variante": "q6_treino",
+ "quant": "q6_k",
+ "prompt": "treino",
+ "modelo": "espectro-qwen3-8b-treinado-q6k",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado-q6k",
+  "gguf_sha256": "c6aa89e21732d73f7ee7cc319147a82ab5054d48fcc2bde83de964887b0c44ab"
+ },
+ "slug": "the-matrix",
+ "bucket": "medianas",
+ "num_ctx": 10240,
+ "tokens_prompt_plano": 5762,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "3ccc0876bfb920dfa115e721aa609da47ced0d4eb6c1e0d10addad42824ebcfa",
+ "user_sha256": "7b78288156edde50fa8355fa99ca7c113d4d0f81201e7fa47c8912ece59fde09",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.78,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1611328125,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-23T07:14:07+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Efeitos especiais e visual",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas mencionam que os efeitos especiais do filme, embora tenham sido revolucionários para a época, hoje parecem datados e pouco sofisticados, contribuindo para a sensação de que a produção sofreu com o passar do tempo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas mencionam que os efeitos especiais do filme, embora tenham sido revolucionários para a época, hoje parecem datados e pouco sofisticados, contribuindo para a sensação de que a produção sofreu com o passar do tempo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e duração",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas reclamam que o filme tem um ritmo irregular, com um início lento e uma conclusão acelerada que compensa a falta de desenvolvimento em partes importantes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews medianas reclamam que o filme tem um ritmo irregular, com um início lento e uma conclusão acelerada que compensa a falta de desenvolvimento em partes importantes.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e desenvolvimento de personagens",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Comentários medianos apontam que o roteiro é fraco e que os personagens são mal desenvolvidos, com roteiros que chegam a ser repetitivos e sem profundidade emocional.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Alguns comentários medianos apontam que o roteiro é fraco e que os personagens são mal desenvolvidos, com roteiros que chegam a ser repetitivos e sem profundidade emocional.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e elenco",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As atuações são elogiadas, especialmente a de Keanu Reeves e Laurence Fishburne, mas há críticas pontuais sobre a falta de química ou desenvolvimento dos demais atores.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As atuações são frequentemente elogiadas, especialmente a de Keanu Reeves e Laurence Fishburne, mas há críticas pontuais sobre a falta de química ou desenvolvimento dos demais atores.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Conceito e filosofia",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas reconhecem o conceito original e as perguntas filosóficas que o filme propõe, mas acham que a execução não é tão impactante quanto o esperado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews medianas reconhecem o conceito original e as perguntas filosóficas que o filme propõe, mas acham que a execução não é tão impactante quanto o esperado.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ação e cenas de combate",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As cenas de ação são um ponto alto para comentários medianos, mas há opiniões divergentes sobre a qualidade técnica e o estilo, com espectadores considerando as ações exageradas ou artificiais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As cenas de ação são um ponto alto para muitos comentários medianos, mas há opiniões divergentes sobre a qualidade técnica e o estilo, com alguns considerando as ações exageradas ou artificiais.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam uma recepção mista, com reconhecimento ao conceito original e à qualidade visual, mas também críticas ao ritmo irregular, roteiro fraco e efeitos datados. Este grupo destaca a importância do estilo e da atuação, porém não chega a um consenso sobre a profundidade ou a execução da trama.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 135.1,
+ "memoria": {
+  "ram_usada_gb": 12.98,
+  "ram_livre_min_gb": 2.21,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.42
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "3ccc0876bfb920dfa115e721aa609da47ced0d4eb6c1e0d10addad42824ebcfa",
+   "texto": "{\n  \"bucket\": \"medianas\",\n  \"temas\": [\n    {\n      \"tema\": \"Efeitos especiais e visual\",\n      \"mencoes_aproximadas\": 18,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Várias reviews medianas mencionam que os efeitos especiais do filme, embora tenham sido revolucionários para a época, hoje parecem datados e pouco sofisticados, contribuindo para a sensação de que a produção sofreu com o passar do tempo.\"\n    },\n    {\n      \"tema\": \"Ritmo e duração\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Diversas reviews medianas reclamam que o filme tem um ritmo irregular, com um início lento e uma conclusão acelerada que compensa a falta de desenvolvimento em partes importantes.\"\n    },\n    {\n      \"tema\": \"Roteiro e desenvolvimento de personagens\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Alguns comentários medianos apontam que o roteiro é fraco e que os personagens são mal desenvolvidos, com roteiros que chegam a ser repetitivos e sem profundidade emocional.\"\n    },\n    {\n      \"tema\": \"Atuações e elenco\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"As atuações são frequentemente elogiadas, especialmente a de Keanu Reeves e Laurence Fishburne, mas há críticas pontuais sobre a falta de química ou desenvolvimento dos demais atores.\"\n    },\n    {\n      \"tema\": \"Conceito e filosofia\",\n      \"mencoes_aproximadas\": 7,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Muitas reviews medianas reconhecem o conceito original e as perguntas filosóficas que o filme propõe, mas acham que a execução não é tão impactante quanto o esperado.\"\n    },\n    {\n      \"tema\": \"Ação e cenas de combate\",\n      \"mencoes_aproximadas\": 6,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"As cenas de ação são um ponto alto para muitos comentários medianos, mas há opiniões divergentes sobre a qualidade técnica e o estilo, com alguns considerando as ações exageradas ou artificiais.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews medianas apontam uma recepção mista, com reconhecimento ao conceito original e à qualidade visual, mas também críticas ao ritmo irregular, roteiro fraco e efeitos datados. Este grupo destaca a importância do estilo e da atuação, porém não chega a um consenso sobre a profundidade ou a execução da trama.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado-q6k",
+   "finish_reason": "stop",
+   "latencia_s": 135.06,
+   "leitura_prompt_s": 8.598,
+   "geracao_s": 124.253,
+   "carga_s": 0.005,
+   "prompt_eval_count": 5762,
+   "eval_count": 730
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

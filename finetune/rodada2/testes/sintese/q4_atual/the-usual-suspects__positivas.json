@@ -1,0 +1,149 @@
+{
+ "variante": "q4_atual",
+ "quant": "q4_k_m",
+ "prompt": "atual",
+ "modelo": "espectro-qwen3-8b-treinado",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado",
+  "gguf_sha256": "e488697e7215f12c35c7fdfe9206a5af4438bfe47512a91a8698ad98cdcd6eac"
+ },
+ "slug": "the-usual-suspects",
+ "bucket": "positivas",
+ "num_ctx": 10240,
+ "tokens_prompt_plano": 5420,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+ "user_sha256": "5960a8c22819cf9bb5738ee9684ea15392ffe2a11770c7d44f246ed5fe66b902",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.88,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1611328125,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-23T06:19:11+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Final surpreendente e giro de trama",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "Reviews positivas destacam que o desfecho do filme é um dos maiores giro de trama do cinema, deixando a história completamente diferente da que parece, e espectadores dizem que é difícil não ser surpreendido pela reviravolta.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews positivas destacam que o desfecho do filme é um dos maiores giro de trama do cinema, deixando a história completamente diferente da que parece, e muitos dizem que é difícil não ser surpreendido pela reviravolta.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e desempenho dos atores",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "As atuações são elogiadas, especialmente a de Kevin Spacey, que é descrito como impecável, e outros atores como Gabriel Byrne e Benicio del Toro também são mencionados como pontos altos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As atuações são frequentemente elogiadas, especialmente a de Kevin Spacey, que é descrito como impecável, e outros atores como Gabriel Byrne e Benicio del Toro também são mencionados como pontos altos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro inteligente e trilha sonora",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "O roteiro é considerado inteligente, com uma trama bem construída e um tom que mantém o interesse do espectador, além de uma trilha sonora que contribui para a atmosfera de mistério e tensão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e tensão",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "Comentários elogiam o ritmo bem controlado e a tensão que o filme mantém desde o início até o fim, sem que a narrativa fique lenta ou confusa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Vários comentários elogiam o ritmo bem controlado e a tensão que o filme mantém desde o início até o fim, sem que a narrativa fique lenta ou confusa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tom noir e estilo de direção",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "O filme é comparado a clássicos do cinema de noire, com um estilo de direção que mistura suspense, humor negro e uma narrativa não cronológica que envolve o espectador.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Recomendação e legado",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "Reviews positivas recomendam o filme como um clássico do gênero, dizendo que é um dos melhores de sua categoria e que ainda inspira filmes modernos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews positivas recomendam o filme como um clássico do gênero, dizendo que é um dos melhores de sua categoria e que ainda inspira filmes modernos.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam o giro de trama como um dos pontos mais marcantes, além de elogios às atuações e ao roteiro inteligente. Este grupo também valoriza o ritmo e a tensão do filme, e muitos o consideram um clássico do cinema.",
+  "n_validas": 39,
+  "n_analisadas": 39,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 91.1,
+ "memoria": {
+  "ram_usada_gb": 12.37,
+  "ram_livre_min_gb": 2.82,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.46
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "texto": "{\n  \"bucket\": \"positivas\",\n  \"temas\": [\n    {\n      \"tema\": \"Final surpreendente e giro de trama\",\n      \"mencoes_aproximadas\": 22,\n      \"n_reviews_analisadas\": 39,\n      \"exemplo_parafraseado\": \"Muitas reviews positivas destacam que o desfecho do filme é um dos maiores giro de trama do cinema, deixando a história completamente diferente da que parece, e muitos dizem que é difícil não ser surpreendido pela reviravolta.\"\n    },\n    {\n      \"tema\": \"Atuações e desempenho dos atores\",\n      \"mencoes_aproximadas\": 18,\n      \"n_reviews_analisadas\": 39,\n      \"exemplo_parafraseado\": \"As atuações são frequentemente elogiadas, especialmente a de Kevin Spacey, que é descrito como impecável, e outros atores como Gabriel Byrne e Benicio del Toro também são mencionados como pontos altos.\"\n    },\n    {\n      \"tema\": \"Roteiro inteligente e trilha sonora\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 39,\n      \"exemplo_parafraseado\": \"O roteiro é considerado inteligente, com uma trama bem construída e um tom que mantém o interesse do espectador, além de uma trilha sonora que contribui para a atmosfera de mistério e tensão.\"\n    },\n    {\n      \"tema\": \"Ritmo e tensão\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 39,\n      \"exemplo_parafraseado\": \"Vários comentários elogiam o ritmo bem controlado e a tensão que o filme mantém desde o início até o fim, sem que a narrativa fique lenta ou confusa.\"\n    },\n    {\n      \"tema\": \"Tom noir e estilo de direção\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 39,\n      \"exemplo_parafraseado\": \"O filme é comparado a clássicos do cinema de noire, com um estilo de direção que mistura suspense, humor negro e uma narrativa não cronológica que envolve o espectador.\"\n    },\n    {\n      \"tema\": \"Recomendação e legado\",\n      \"mencoes_aproximadas\": 7,\n      \"n_reviews_analisadas\": 39,\n      \"exemplo_parafraseado\": \"Muitas reviews positivas recomendam o filme como um clássico do gênero, dizendo que é um dos melhores de sua categoria e que ainda inspira filmes modernos.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews positivas destacam o giro de trama como um dos pontos mais marcantes, além de elogios às atuações e ao roteiro inteligente. Este grupo também valoriza o ritmo e a tensão do filme, e muitos o consideram um clássico do cinema.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado",
+   "finish_reason": "stop",
+   "latencia_s": 90.97,
+   "leitura_prompt_s": 6.272,
+   "geracao_s": 82.487,
+   "carga_s": 0.015,
+   "prompt_eval_count": 5420,
+   "eval_count": 710
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

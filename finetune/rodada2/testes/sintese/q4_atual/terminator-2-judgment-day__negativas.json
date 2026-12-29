@@ -1,0 +1,149 @@
+{
+ "variante": "q4_atual",
+ "quant": "q4_k_m",
+ "prompt": "atual",
+ "modelo": "espectro-qwen3-8b-treinado",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado",
+  "gguf_sha256": "e488697e7215f12c35c7fdfe9206a5af4438bfe47512a91a8698ad98cdcd6eac"
+ },
+ "slug": "terminator-2-judgment-day",
+ "bucket": "negativas",
+ "num_ctx": 16384,
+ "tokens_prompt_plano": 11003,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+ "user_sha256": "291e6f24a59a930afda66238dbc583f9974e3c8567e5b46bd2e8974442cdf907",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.88,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1611328125,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-23T06:44:52+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Duração e ritmo repetitivos",
+    "mencoes_aproximadas": 25,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews reclamam que o filme é muito longo e que as cenas de perseguição e ação se repetem demais, tornando a experiência arrastada e difícil de manter o interesse.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews reclamam que o filme é muito longo e que as cenas de perseguição e ação se repetem demais, tornando a experiência arrastada e difícil de manter o interesse.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e personagens problemáticos",
+    "mencoes_aproximadas": 20,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Há críticas à atuação do personagem principal, que é considerado irritante e pouco carismático, além de certos elogios à atriz que interpreta a mãe.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Há críticas à atuação do personagem principal, que é considerado irritante e pouco carismático, além de alguns elogios à atriz que interpreta a mãe.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro fraco e falta de profundidade",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que o roteiro é simples e que a história não desenvolve bem os temas de inteligência artificial e destino, deixando a impressão de ser superficial.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews apontam que o roteiro é simples e que a história não desenvolve bem os temas de inteligência artificial e destino, deixando a impressão de ser superficial.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Efeitos especiais e CGI superados",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores comentam que os efeitos visuais, embora revolucionários para a época, soam datados e que o CGI ainda tem aspectos pouco convincentes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Alguns comentam que os efeitos visuais, embora revolucionários para a época, soam datados e que o CGI ainda tem aspectos pouco convincentes.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação negativa com o primeiro filme",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews afirmam que este filme não alcança a qualidade do original e que a sequência se perde em tentativas de ser mais grandiosa, resultando em um produto menos satisfatório.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews afirmam que este filme não alcança a qualidade do original e que a sequência se perde em tentativas de ser mais grandiosa, resultando em um produto menos satisfatório.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tratamento de gênero e violência",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Há críticas ao tom de ação e violência que, para espectadores, soam gratuitas e excessivas, e a forma como o filme aborda questões de gênero e autoridade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Há críticas ao tom de ação e violência que, para alguns, soam gratuitas e excessivas, e a forma como o filme aborda questões de gênero e autoridade.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas destacam principalmente a duração e o ritmo repetitivos, a atuação problemática e o roteiro fraco, além de comparações desfavoráveis com o primeiro filme. Este grupo também critica a falta de profundidade nos temas e a superação dos efeitos visuais.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 118.4,
+ "memoria": {
+  "ram_usada_gb": 9.73,
+  "ram_livre_min_gb": 5.47,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.51
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "texto": "{\n  \"bucket\": \"negativas\",\n  \"temas\": [\n    {\n      \"tema\": \"Duração e ritmo repetitivos\",\n      \"mencoes_aproximadas\": 25,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Várias reviews reclamam que o filme é muito longo e que as cenas de perseguição e ação se repetem demais, tornando a experiência arrastada e difícil de manter o interesse.\"\n    },\n    {\n      \"tema\": \"Atuações e personagens problemáticos\",\n      \"mencoes_aproximadas\": 20,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Há críticas à atuação do personagem principal, que é considerado irritante e pouco carismático, além de alguns elogios à atriz que interpreta a mãe.\"\n    },\n    {\n      \"tema\": \"Roteiro fraco e falta de profundidade\",\n      \"mencoes_aproximadas\": 15,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Algumas reviews apontam que o roteiro é simples e que a história não desenvolve bem os temas de inteligência artificial e destino, deixando a impressão de ser superficial.\"\n    },\n    {\n      \"tema\": \"Efeitos especiais e CGI superados\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Alguns comentam que os efeitos visuais, embora revolucionários para a época, soam datados e que o CGI ainda tem aspectos pouco convincentes.\"\n    },\n    {\n      \"tema\": \"Comparação negativa com o primeiro filme\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Muitas reviews afirmam que este filme não alcança a qualidade do original e que a sequência se perde em tentativas de ser mais grandiosa, resultando em um produto menos satisfatório.\"\n    },\n    {\n      \"tema\": \"Tratamento de gênero e violência\",\n      \"mencoes_aproximadas\": 7,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Há críticas ao tom de ação e violência que, para alguns, soam gratuitas e excessivas, e a forma como o filme aborda questões de gênero e autoridade.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews negativas destacam principalmente a duração e o ritmo repetitivos, a atuação problemática e o roteiro fraco, além de comparações desfavoráveis com o primeiro filme. Este grupo também critica a falta de profundidade nos temas e a superação dos efeitos visuais.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado",
+   "finish_reason": "stop",
+   "latencia_s": 118.39,
+   "leitura_prompt_s": 15.341,
+   "geracao_s": 100.835,
+   "carga_s": 0.006,
+   "prompt_eval_count": 11003,
+   "eval_count": 681
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

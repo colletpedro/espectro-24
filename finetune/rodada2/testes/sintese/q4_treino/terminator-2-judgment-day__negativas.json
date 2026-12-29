@@ -1,0 +1,149 @@
+{
+ "variante": "q4_treino",
+ "quant": "q4_k_m",
+ "prompt": "treino",
+ "modelo": "espectro-qwen3-8b-treinado",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado",
+  "gguf_sha256": "e488697e7215f12c35c7fdfe9206a5af4438bfe47512a91a8698ad98cdcd6eac"
+ },
+ "slug": "terminator-2-judgment-day",
+ "bucket": "negativas",
+ "num_ctx": 16384,
+ "tokens_prompt_plano": 10703,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "0f86c66705c3808593fa15384267b03cfc245e619517b83920e52297b01ddb67",
+ "user_sha256": "291e6f24a59a930afda66238dbc583f9974e3c8567e5b46bd2e8974442cdf907",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.52,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.16015625,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-23T05:54:07+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Duração e ritmo repetitivos",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews criticam a duração excessiva e o ritmo arrastado, com sequências de perseguição e combate que se repetem, tornando a experiência cansativa e difícil de manter o interesse.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews criticam a duração excessiva e o ritmo arrastado, com sequências de perseguição e combate que se repetem, tornando a experiência cansativa e difícil de manter o interesse.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e dublagem problemáticas",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As atuações são citadas como frágeis, com dublagem pouco convincente e o ator principal sendo considerado irritante, especialmente seu comportamento e voz.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As atuações são frequentemente citadas como frágeis, com dublagem pouco convincente e o ator principal sendo considerado irritante, especialmente seu comportamento e voz.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro fraco e desenvolvimento insuficiente",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O roteiro é apontado como confuso, sem profundidade e com ideias mal exploradas, especialmente a relação entre o protagonista e o robô, que parece artificial e pouco convincente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de originalidade e inspiração",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Comentários consideram a obra derivada e sem inovação, repetindo fórmulas de ação que tornaram-se previsíveis, especialmente para quem já conhece as sequências de perseguição e batalhas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos comentários consideram a obra derivada e sem inovação, repetindo fórmulas de ação que tornaram-se previsíveis, especialmente para quem já conhece as sequências de perseguição e batalhas.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Efeitos especiais e CGI antiquados",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews mencionam que os efeitos visuais, embora impressionantes para a época, parecem datados e pouco convincentes quando comparados a tecnologias mais recentes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews mencionam que os efeitos visuais, embora impressionantes para a época, parecem datados e pouco convincentes quando comparados a tecnologias mais recentes.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens pouco carismáticos",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O protagonista é descrito como irritante e pouco envolvente, e a trama parece se centrar mais na ação do que na construção de personagens memoráveis.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas apontam principalmente para a duração excessiva e o ritmo repetitivo, além de atuações e dublagem consideradas problemáticas. Este grupo destaca também a falta de originalidade e um roteiro que não desenvolve bem suas ideias, tornando a experiência cansativa e pouco envolvente.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 119.9,
+ "memoria": {
+  "ram_usada_gb": 9.56,
+  "ram_livre_min_gb": 5.63,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.51
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "0f86c66705c3808593fa15384267b03cfc245e619517b83920e52297b01ddb67",
+   "texto": "{\n  \"bucket\": \"negativas\",\n  \"temas\": [\n    {\n      \"tema\": \"Duração e ritmo repetitivos\",\n      \"mencoes_aproximadas\": 22,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Várias reviews criticam a duração excessiva e o ritmo arrastado, com sequências de perseguição e combate que se repetem, tornando a experiência cansativa e difícil de manter o interesse.\"\n    },\n    {\n      \"tema\": \"Atuações e dublagem problemáticas\",\n      \"mencoes_aproximadas\": 18,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"As atuações são frequentemente citadas como frágeis, com dublagem pouco convincente e o ator principal sendo considerado irritante, especialmente seu comportamento e voz.\"\n    },\n    {\n      \"tema\": \"Roteiro fraco e desenvolvimento insuficiente\",\n      \"mencoes_aproximadas\": 15,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"O roteiro é apontado como confuso, sem profundidade e com ideias mal exploradas, especialmente a relação entre o protagonista e o robô, que parece artificial e pouco convincente.\"\n    },\n    {\n      \"tema\": \"Falta de originalidade e inspiração\",\n      \"mencoes_aproximadas\": 14,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Muitos comentários consideram a obra derivada e sem inovação, repetindo fórmulas de ação que tornaram-se previsíveis, especialmente para quem já conhece as sequências de perseguição e batalhas.\"\n    },\n    {\n      \"tema\": \"Efeitos especiais e CGI antiquados\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Algumas reviews mencionam que os efeitos visuais, embora impressionantes para a época, parecem datados e pouco convincentes quando comparados a tecnologias mais recentes.\"\n    },\n    {\n      \"tema\": \"Personagens pouco carismáticos\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"O protagonista é descrito como irritante e pouco envolvente, e a trama parece se centrar mais na ação do que na construção de personagens memoráveis.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews negativas apontam principalmente para a duração excessiva e o ritmo repetitivo, além de atuações e dublagem consideradas problemáticas. Este grupo destaca também a falta de originalidade e um roteiro que não desenvolve bem suas ideias, tornando a experiência cansativa e pouco envolvente.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado",
+   "finish_reason": "stop",
+   "latencia_s": 119.78,
+   "leitura_prompt_s": 15.203,
+   "geracao_s": 102.303,
+   "carga_s": 0.006,
+   "prompt_eval_count": 10703,
+   "eval_count": 701
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

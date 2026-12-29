@@ -1,0 +1,149 @@
+{
+ "variante": "q4_atual",
+ "quant": "q4_k_m",
+ "prompt": "atual",
+ "modelo": "espectro-qwen3-8b-treinado",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado",
+  "gguf_sha256": "e488697e7215f12c35c7fdfe9206a5af4438bfe47512a91a8698ad98cdcd6eac"
+ },
+ "slug": "the-matrix",
+ "bucket": "negativas",
+ "num_ctx": 9216,
+ "tokens_prompt_plano": 4805,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+ "user_sha256": "30a1bbb542fe41493138b55184a80e1c18a9e92cdc3c7bac541899e9bf3e5951",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.88,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1611328125,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-23T06:00:47+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e tédio",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "Reviews reclamam que o filme é cansativo, com longos períodos sem diálogos e combates seguidos, tornando a experiência arrastada e difícil de manter o interesse.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews reclamam que o filme é cansativo, com longos períodos sem diálogos e muitos combates seguidos, tornando a experiência arrastada e difícil de manter o interesse.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro confuso e falta de profundidade",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "O roteiro é criticado por ser desconexo, com uma trama que não explica bem suas ideias e que parece não ter um propósito claro, deixando a sensação de que a história não se sustenta.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O roteiro é frequentemente criticado por ser desconexo, com uma trama que não explica bem suas ideias e que parece não ter um propósito claro, deixando a sensação de que a história não se sustenta.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações fracassadas",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "Reviews apontam que a atuação do elenco é ruim, com Keanu Reeves sendo citado como especialmente deslocado no papel, o que prejudica a conexão com os personagens.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews apontam que a atuação do elenco é ruim, com Keanu Reeves sendo citado como especialmente deslocado no papel, o que prejudica a conexão com os personagens.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Excesso de ação e combates",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "Reviews criticam o número excessivo de cenas de ação e lutas, que parecem repetitivas e sem uma construção narrativa que justifique tanto movimento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews criticam o número excessivo de cenas de ação e lutas, que parecem repetitivas e sem uma construção narrativa que justifique tanto movimento.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens sem desenvolvimento",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "Há críticas dizendo que os personagens são mal desenvolvidos, com pouca profundidade emocional, o que dificulta formar qualquer tipo de empatia ou interesse pelo que acontece com eles.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de mensagem ou significado",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "Reviews apontam que o filme não entrega uma mensagem ou reflexão significativa, com ideias que soam vazias ou que não se concretizam de forma convincente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews apontam que o filme não entrega uma mensagem ou reflexão significativa, com ideias que soam vazias ou que não se concretizam de forma convincente.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam principalmente o ritmo lento, o roteiro confuso e a falta de profundidade, além de críticas à atuação e à excessiva quantidade de ação. Este grupo também menciona que o filme não entrega uma mensagem ou significado satisfatório, tornando a experiência arrastada e pouco envolvente.",
+  "n_validas": 33,
+  "n_analisadas": 33,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 88.2,
+ "memoria": {
+  "ram_usada_gb": 9.27,
+  "ram_livre_min_gb": 5.93,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.43
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "texto": "{\n  \"bucket\": \"negativas\",\n  \"temas\": [\n    {\n      \"tema\": \"Ritmo lento e tédio\",\n      \"mencoes_aproximadas\": 22,\n      \"n_reviews_analisadas\": 33,\n      \"exemplo_parafraseado\": \"Várias reviews reclamam que o filme é cansativo, com longos períodos sem diálogos e muitos combates seguidos, tornando a experiência arrastada e difícil de manter o interesse.\"\n    },\n    {\n      \"tema\": \"Roteiro confuso e falta de profundidade\",\n      \"mencoes_aproximadas\": 18,\n      \"n_reviews_analisadas\": 33,\n      \"exemplo_parafraseado\": \"O roteiro é frequentemente criticado por ser desconexo, com uma trama que não explica bem suas ideias e que parece não ter um propósito claro, deixando a sensação de que a história não se sustenta.\"\n    },\n    {\n      \"tema\": \"Atuações fracassadas\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 33,\n      \"exemplo_parafraseado\": \"Algumas reviews apontam que a atuação do elenco é ruim, com Keanu Reeves sendo citado como especialmente deslocado no papel, o que prejudica a conexão com os personagens.\"\n    },\n    {\n      \"tema\": \"Excesso de ação e combates\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 33,\n      \"exemplo_parafraseado\": \"Muitas reviews criticam o número excessivo de cenas de ação e lutas, que parecem repetitivas e sem uma construção narrativa que justifique tanto movimento.\"\n    },\n    {\n      \"tema\": \"Personagens sem desenvolvimento\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 33,\n      \"exemplo_parafraseado\": \"Há críticas dizendo que os personagens são mal desenvolvidos, com pouca profundidade emocional, o que dificulta formar qualquer tipo de empatia ou interesse pelo que acontece com eles.\"\n    },\n    {\n      \"tema\": \"Falta de mensagem ou significado\",\n      \"mencoes_aproximadas\": 7,\n      \"n_reviews_analisadas\": 33,\n      \"exemplo_parafraseado\": \"Algumas reviews apontam que o filme não entrega uma mensagem ou reflexão significativa, com ideias que soam vazias ou que não se concretizam de forma convincente.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews negativas deste grupo destacam principalmente o ritmo lento, o roteiro confuso e a falta de profundidade, além de críticas à atuação e à excessiva quantidade de ação. Este grupo também menciona que o filme não entrega uma mensagem ou significado satisfatório, tornando a experiência arrastada e pouco envolvente.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado",
+   "finish_reason": "stop",
+   "latencia_s": 88.22,
+   "leitura_prompt_s": 5.522,
+   "geracao_s": 80.517,
+   "carga_s": 0.004,
+   "prompt_eval_count": 4805,
+   "eval_count": 697
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

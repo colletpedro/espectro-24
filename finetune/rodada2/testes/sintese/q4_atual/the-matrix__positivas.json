@@ -1,0 +1,149 @@
+{
+ "variante": "q4_atual",
+ "quant": "q4_k_m",
+ "prompt": "atual",
+ "modelo": "espectro-qwen3-8b-treinado",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado",
+  "gguf_sha256": "e488697e7215f12c35c7fdfe9206a5af4438bfe47512a91a8698ad98cdcd6eac"
+ },
+ "slug": "the-matrix",
+ "bucket": "positivas",
+ "num_ctx": 10240,
+ "tokens_prompt_plano": 5484,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+ "user_sha256": "2aec492f708fb77700ac1e0e8135fb39a795132e324fe3e29228d014a897c820",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.88,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1611328125,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-23T06:17:34+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Originalidade e influência cultural",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 36,
+    "exemplo_parafraseado": "Reviews positivas destacam que o filme é uma revolução na ficção científica, com uma ideia original que impactou a cultura pop e ainda é relevante hoje em dia, influenciando gerações de cinema e linguagem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews positivas destacam que o filme é uma revolução na ficção científica, com uma ideia original que impactou a cultura pop e ainda é relevante hoje em dia, influenciando gerações de cinema e linguagem.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fundações filosóficas e questionamentos sobre a realidade",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 36,
+    "exemplo_parafraseado": "Comentários elogiam a forma como o filme aborda temas filosóficos, como a natureza da realidade e a manipulação da consciência, levando ao questionamento sobre o que é real e a liberdade humana.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Vários comentários elogiam a forma como o filme aborda temas filosóficos, como a natureza da realidade e a manipulação da consciência, levando ao questionamento sobre o que é real e a liberdade humana.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e elenco",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 36,
+    "exemplo_parafraseado": "A atuação de Keanu Reeves, Hugo Weaving e o elenco são citadas como pontos fortes, com elogios à presença física e à expressão das personagens, especialmente do personagem Smith.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A atuação de Keanu Reeves, Hugo Weaving e o elenco são frequentemente citadas como pontos fortes, com elogios à presença física e à expressão das personagens, especialmente do personagem Smith.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Sequências de ação e combate",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 36,
+    "exemplo_parafraseado": "As cenas de ação e o combate são muito elogiadas, com destaque para a coreografia de acrobacias e o uso de efeitos de tempo lento, que impressionam pela originalidade e pela execução técnica.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e estilo visual",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 36,
+    "exemplo_parafraseado": "A fotografia, a coloração verde e o estilo visual são descritos como marcantes e que contribuem para a atmosfera e o tom do filme, criando uma identidade visual única.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A fotografia, a coloração verde e o estilo visual são frequentemente descritos como marcantes e que contribuem para a atmosfera e o tom do filme, criando uma identidade visual única.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Efeitos visuais e CGI",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 36,
+    "exemplo_parafraseado": "Os efeitos visuais, incluindo a CGI de 1999, são mencionados como impressionantes para a época, com comentários reconhecendo que, apesar de antigos, ainda parecem impressionantes e contribuem para o impacto visual do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Os efeitos visuais, incluindo a CGI de 1999, são mencionados como impressionantes para a época, com alguns comentários reconhecendo que, apesar de antigos, ainda parecem impressionantes e contribuem para o impacto visual do filme.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a originalidade e a influência cultural do filme, além de elogiarem as atuações, as cenas de ação e o estilo visual. Este grupo também valoriza a profundidade filosófica e os questionamentos sobre a realidade, embora alguns apontem que a obra não soa tão revolucionária quanto no passado.",
+  "n_validas": 36,
+  "n_analisadas": 36,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 97.0,
+ "memoria": {
+  "ram_usada_gb": 11.92,
+  "ram_livre_min_gb": 3.27,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.46
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "texto": "{\n  \"bucket\": \"positivas\",\n  \"temas\": [\n    {\n      \"tema\": \"Originalidade e influência cultural\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 36,\n      \"exemplo_parafraseado\": \"Muitas reviews positivas destacam que o filme é uma revolução na ficção científica, com uma ideia original que impactou a cultura pop e ainda é relevante hoje em dia, influenciando gerações de cinema e linguagem.\"\n    },\n    {\n      \"tema\": \"Fundações filosóficas e questionamentos sobre a realidade\",\n      \"mencoes_aproximadas\": 9,\n      \"n_reviews_analisadas\": 36,\n      \"exemplo_parafraseado\": \"Vários comentários elogiam a forma como o filme aborda temas filosóficos, como a natureza da realidade e a manipulação da consciência, levando ao questionamento sobre o que é real e a liberdade humana.\"\n    },\n    {\n      \"tema\": \"Atuações e elenco\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 36,\n      \"exemplo_parafraseado\": \"A atuação de Keanu Reeves, Hugo Weaving e o elenco são frequentemente citadas como pontos fortes, com elogios à presença física e à expressão das personagens, especialmente do personagem Smith.\"\n    },\n    {\n      \"tema\": \"Sequências de ação e combate\",\n      \"mencoes_aproximadas\": 7,\n      \"n_reviews_analisadas\": 36,\n      \"exemplo_parafraseado\": \"As cenas de ação e o combate são muito elogiadas, com destaque para a coreografia de acrobacias e o uso de efeitos de tempo lento, que impressionam pela originalidade e pela execução técnica.\"\n    },\n    {\n      \"tema\": \"Fotografia e estilo visual\",\n      \"mencoes_aproximadas\": 6,\n      \"n_reviews_analisadas\": 36,\n      \"exemplo_parafraseado\": \"A fotografia, a coloração verde e o estilo visual são frequentemente descritos como marcantes e que contribuem para a atmosfera e o tom do filme, criando uma identidade visual única.\"\n    },\n    {\n      \"tema\": \"Efeitos visuais e CGI\",\n      \"mencoes_aproximadas\": 5,\n      \"n_reviews_analisadas\": 36,\n      \"exemplo_parafraseado\": \"Os efeitos visuais, incluindo a CGI de 1999, são mencionados como impressionantes para a época, com alguns comentários reconhecendo que, apesar de antigos, ainda parecem impressionantes e contribuem para o impacto visual do filme.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews positivas destacam a originalidade e a influência cultural do filme, além de elogiarem as atuações, as cenas de ação e o estilo visual. Este grupo também valoriza a profundidade filosófica e os questionamentos sobre a realidade, embora alguns apontem que a obra não soa tão revolucionária quanto no passado.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado",
+   "finish_reason": "stop",
+   "latencia_s": 97.03,
+   "leitura_prompt_s": 7.691,
+   "geracao_s": 87.128,
+   "carga_s": 0.005,
+   "prompt_eval_count": 5484,
+   "eval_count": 746
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

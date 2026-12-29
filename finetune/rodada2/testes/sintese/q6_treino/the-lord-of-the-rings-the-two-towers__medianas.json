@@ -1,0 +1,149 @@
+{
+ "variante": "q6_treino",
+ "quant": "q6_k",
+ "prompt": "treino",
+ "modelo": "espectro-qwen3-8b-treinado-q6k",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado-q6k",
+  "gguf_sha256": "c6aa89e21732d73f7ee7cc319147a82ab5054d48fcc2bde83de964887b0c44ab"
+ },
+ "slug": "the-lord-of-the-rings-the-two-towers",
+ "bucket": "medianas",
+ "num_ctx": 10240,
+ "tokens_prompt_plano": 5272,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "3ccc0876bfb920dfa115e721aa609da47ced0d4eb6c1e0d10addad42824ebcfa",
+ "user_sha256": "c8f468cdb44bf4ff82055e8928c9622b4a31f6e486cb005f23fd12829f6c5d9b",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.78,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1611328125,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-23T07:11:55+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Duração e ritmo lento",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas reclamam que o filme é longo e arrastado, com trechos que parecem estender-se desnecessariamente, tornando a experiência cansativa e difícil de manter o interesse.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas reclamam que o filme é longo e arrastado, com trechos que parecem estender-se desnecessariamente, tornando a experiência cansativa e difícil de manter o interesse.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e narrativa fragmentada",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo critica a divisão em múltiplas tramas e a falta de foco, resultando em uma narrativa dispersa que não consegue manter a tensão ou envolver o espectador de forma consistente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e personagens",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas mencionam que certas atuações, como a de Sean Astin e o trio de Aragorn, Legolas e Gimli, são bem-sucedidas, enquanto personagens como Gollum e Frodo recebem opiniões mistas ou críticas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As reviews medianas mencionam que algumas atuações, como a de Sean Astin e o trio de Aragorn, Legolas e Gimli, são bem-sucedidas, enquanto personagens como Gollum e Frodo recebem opiniões mistas ou críticas.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e efeitos práticos",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas elogiam a fotografia e os efeitos práticos, especialmente a batalha de Helms Deep, que é vista como um dos pontos altos do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": true,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews medianas elogiam a fotografia e os efeitos práticos, especialmente a batalha de Helms Deep, que é vista como um dos pontos altos do filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação com a primeira parte",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo comumente compara o filme à primeira parte da trilogia, considerando-o inferior ou menos envolvente, embora espectadores reconheçam que ele é uma transição necessária para o terceiro filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo comumente compara o filme à primeira parte da trilogia, muitas vezes considerando-o inferior ou menos envolvente, embora alguns reconheçam que ele é uma transição necessária para o terceiro filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens de guerra e romance",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas apontam que os personagens de guerra, como Aragorn, são centrais, mas que o romance entre ele e Arwen é estranho e não contribui positivamente para a história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas destacam principalmente a duração lenta e o ritmo arrastado como os principais defeitos do filme, além de criticarem a fragmentação da narrativa e a dispersão dos focos. Apesar disso, reconhecem a qualidade técnica e alguns momentos memoráveis, como as cenas de ação e a fotografia.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 132.4,
+ "memoria": {
+  "ram_usada_gb": 12.4,
+  "ram_livre_min_gb": 2.79,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.42
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "3ccc0876bfb920dfa115e721aa609da47ced0d4eb6c1e0d10addad42824ebcfa",
+   "texto": "{\n  \"bucket\": \"medianas\",\n  \"temas\": [\n    {\n      \"tema\": \"Duração e ritmo lento\",\n      \"mencoes_aproximadas\": 15,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Várias reviews medianas reclamam que o filme é longo e arrastado, com trechos que parecem estender-se desnecessariamente, tornando a experiência cansativa e difícil de manter o interesse.\"\n    },\n    {\n      \"tema\": \"Roteiro e narrativa fragmentada\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Este grupo critica a divisão em múltiplas tramas e a falta de foco, resultando em uma narrativa dispersa que não consegue manter a tensão ou envolver o espectador de forma consistente.\"\n    },\n    {\n      \"tema\": \"Atuações e personagens\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"As reviews medianas mencionam que algumas atuações, como a de Sean Astin e o trio de Aragorn, Legolas e Gimli, são bem-sucedidas, enquanto personagens como Gollum e Frodo recebem opiniões mistas ou críticas.\"\n    },\n    {\n      \"tema\": \"Fotografia e efeitos práticos\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Muitas reviews medianas elogiam a fotografia e os efeitos práticos, especialmente a batalha de Helm’s Deep, que é vista como um dos pontos altos do filme.\"\n    },\n    {\n      \"tema\": \"Comparação com a primeira parte\",\n      \"mencoes_aproximadas\": 7,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Este grupo comumente compara o filme à primeira parte da trilogia, muitas vezes considerando-o inferior ou menos envolvente, embora alguns reconheçam que ele é uma transição necessária para o terceiro filme.\"\n    },\n    {\n      \"tema\": \"Personagens de guerra e romance\",\n      \"mencoes_aproximadas\": 6,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"As reviews medianas apontam que os personagens de guerra, como Aragorn, são centrais, mas que o romance entre ele e Arwen é estranho e não contribui positivamente para a história.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews medianas destacam principalmente a duração lenta e o ritmo arrastado como os principais defeitos do filme, além de criticarem a fragmentação da narrativa e a dispersão dos focos. Apesar disso, reconhecem a qualidade técnica e alguns momentos memoráveis, como as cenas de ação e a fotografia.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado-q6k",
+   "finish_reason": "stop",
+   "latencia_s": 132.31,
+   "leitura_prompt_s": 8.917,
+   "geracao_s": 121.182,
+   "carga_s": 0.015,
+   "prompt_eval_count": 5272,
+   "eval_count": 728
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

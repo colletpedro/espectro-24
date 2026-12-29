@@ -1,0 +1,149 @@
+{
+ "variante": "q4_atual",
+ "quant": "q4_k_m",
+ "prompt": "atual",
+ "modelo": "espectro-qwen3-8b-treinado",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado",
+  "gguf_sha256": "e488697e7215f12c35c7fdfe9206a5af4438bfe47512a91a8698ad98cdcd6eac"
+ },
+ "slug": "modern-times",
+ "bucket": "negativas",
+ "num_ctx": 11264,
+ "tokens_prompt_plano": 7031,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+ "user_sha256": "f4788fb46fb48cb4b1d32f178cc94f5d2271b953d55ff0e251a87f81c22f9b7d",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.88,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1611328125,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-23T06:20:42+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Humor e comédia física",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews criticam o humor de slapstick e a comédia física como repetitivos, sem graça e cansativos, resultando em uma experiência tediosa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews criticam o humor de slapstick e a comédia física como repetitivos, sem graça e cansativos, resultando em uma experiência tediosa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento e duração excessiva",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas reclamam que o filme é lento, se estende demais e poderia ter sido mais curto, tornando a assistência arrastada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas pessoas reclamam que o filme é lento, se estende demais e poderia ter sido mais curto, tornando a assistência arrastada.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro fraco e falta de desenvolvimento",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que a trama carece de profundidade, com personagens pouco desenvolvidos e uma crítica social que parece simplista e pouco convincente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews apontam que a trama carece de profundidade, com personagens pouco desenvolvidos e uma crítica social que parece simplista e pouco convincente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de conexão pessoal",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores não conseguiram se envolver com a história, achando a abordagem distante e sem significado pessoal.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Certos espectadores não conseguiram se envolver com a história, achando a abordagem distante e sem significado pessoal.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Silêncio e formato antiquado",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Há críticas sobre o formato de filme mudo, considerado datado e difícil de assistir, com falta de diálogos que poderiam enriquecer a narrativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Crítica social simplista e pouco impactante",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews afirmam que a crítica à industrialização e ao capitalismo é superficial, sem nuances e pouco eficaz em transmitir sua mensagem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews afirmam que a crítica à industrialização e ao capitalismo é superficial, sem nuances e pouco eficaz em transmitir sua mensagem.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas destacam principalmente o humor de slapstick como repetitivo e sem graça, além de criticarem o ritmo lento e a duração excessiva. Muitos espectadores também mencionam que o roteiro carece de profundidade e que o formato de filme mudo é desconfortável para eles.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 96.1,
+ "memoria": {
+  "ram_usada_gb": 12.36,
+  "ram_livre_min_gb": 2.84,
+  "ws_ollama_gb": 0.07,
+  "vram_gb": 2.5
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "texto": "{\n  \"bucket\": \"negativas\",\n  \"temas\": [\n    {\n      \"tema\": \"Humor e comédia física\",\n      \"mencoes_aproximadas\": 18,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Várias reviews criticam o humor de slapstick e a comédia física como repetitivos, sem graça e cansativos, resultando em uma experiência tediosa.\"\n    },\n    {\n      \"tema\": \"Ritmo lento e duração excessiva\",\n      \"mencoes_aproximadas\": 15,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Muitas pessoas reclamam que o filme é lento, se estende demais e poderia ter sido mais curto, tornando a assistência arrastada.\"\n    },\n    {\n      \"tema\": \"Roteiro fraco e falta de desenvolvimento\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Algumas reviews apontam que a trama carece de profundidade, com personagens pouco desenvolvidos e uma crítica social que parece simplista e pouco convincente.\"\n    },\n    {\n      \"tema\": \"Falta de conexão pessoal\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Certos espectadores não conseguiram se envolver com a história, achando a abordagem distante e sem significado pessoal.\"\n    },\n    {\n      \"tema\": \"Silêncio e formato antiquado\",\n      \"mencoes_aproximadas\": 9,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Há críticas sobre o formato de filme mudo, considerado datado e difícil de assistir, com falta de diálogos que poderiam enriquecer a narrativa.\"\n    },\n    {\n      \"tema\": \"Crítica social simplista e pouco impactante\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Algumas reviews afirmam que a crítica à industrialização e ao capitalismo é superficial, sem nuances e pouco eficaz em transmitir sua mensagem.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews negativas destacam principalmente o humor de slapstick como repetitivo e sem graça, além de criticarem o ritmo lento e a duração excessiva. Muitos espectadores também mencionam que o roteiro carece de profundidade e que o formato de filme mudo é desconfortável para eles.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado",
+   "finish_reason": "stop",
+   "latencia_s": 96.16,
+   "leitura_prompt_s": 9.87,
+   "geracao_s": 77.705,
+   "carga_s": 6.492,
+   "prompt_eval_count": 7031,
+   "eval_count": 641
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

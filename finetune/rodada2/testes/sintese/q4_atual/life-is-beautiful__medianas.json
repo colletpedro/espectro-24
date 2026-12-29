@@ -1,0 +1,149 @@
+{
+ "variante": "q4_atual",
+ "quant": "q4_k_m",
+ "prompt": "atual",
+ "modelo": "espectro-qwen3-8b-treinado",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado",
+  "gguf_sha256": "e488697e7215f12c35c7fdfe9206a5af4438bfe47512a91a8698ad98cdcd6eac"
+ },
+ "slug": "life-is-beautiful",
+ "bucket": "medianas",
+ "num_ctx": 13312,
+ "tokens_prompt_plano": 8255,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+ "user_sha256": "be041e689221fa1a3e5f3d91a83847164b261aba182dd6dc4de77c2655b01ac4",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.88,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1611328125,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-23T06:35:00+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo e mudança de tom",
+    "mencoes_aproximadas": 25,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas criticam o deslocamento abrupto do tom de comédia romântica para drama sombrio, considerando essa transição desagradável e pouco fluida, especialmente no meio do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews medianas criticam o deslocamento abrupto do tom de comédia romântica para drama sombrio, considerando essa transição desagradável e pouco fluida, especialmente no meio do filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor e trivialização do Holocausto",
+    "mencoes_aproximadas": 20,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo de reviews medianas aponta que a comédia e a fábula utilizadas para tratar do Holocausto parecem desconectar-se da realidade e da gravidade da história, sendo vistas como uma abordagem pouco respeitosa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Benigni e personagem principal",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas mencionam que a atuação de Benigni é calorosa e envolvente, enquanto outras criticam a caricatura do protagonista e sua forma exagerada de encarar a situação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas mencionam que a atuação de Benigni é calorosa e envolvente, enquanto outras criticam a caricatura do protagonista e sua forma exagerada de encarar a situação.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Primeira metade entediante ou sem graça",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas reclamam que a primeira parte do filme é cansativa, monótona ou que a comédia não funciona bem, deixando uma sensação de tédio.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas reclamam que a primeira parte do filme é cansativa, monótona ou que a comédia não funciona bem, deixando uma sensação de tédio.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Segunda metade eficaz em termos emocionais",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A segunda metade do filme é elogiada por ser mais séria, dramática e capaz de provocar emoções fortes, embora ainda assim não convencer todos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A segunda metade do filme é frequentemente elogiada por ser mais séria, dramática e capaz de provocar emoções fortes, embora ainda assim não convencer todos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mensagem de esperança e resiliência",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo de reviews medianas reconhece que a mensagem de esperança e a resiliência humana são fortes, mas reviews consideram que isso pode soar artificial ou forçado em relação ao horror do Holocausto.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo de reviews medianas reconhece que a mensagem de esperança e a resiliência humana são fortes, mas algumas consideram que isso pode soar artificial ou forçado em relação ao horror do Holocausto.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam que o filme sofre com uma transição abrupta de tom, com a primeira metade sendo entediante ou sem graça, enquanto a segunda metade consegue provocar emoção, mas muitos consideram a abordagem humorística e fábula pouco respeitosa à gravidade do Holocausto.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 115.2,
+ "memoria": {
+  "ram_usada_gb": 8.99,
+  "ram_livre_min_gb": 6.2,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.42
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "texto": "{\n  \"bucket\": \"medianas\",\n  \"temas\": [\n    {\n      \"tema\": \"Ritmo e mudança de tom\",\n      \"mencoes_aproximadas\": 25,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Muitas reviews medianas criticam o deslocamento abrupto do tom de comédia romântica para drama sombrio, considerando essa transição desagradável e pouco fluida, especialmente no meio do filme.\"\n    },\n    {\n      \"tema\": \"Humor e trivialização do Holocausto\",\n      \"mencoes_aproximadas\": 20,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Este grupo de reviews medianas aponta que a comédia e a fábula utilizadas para tratar do Holocausto parecem desconectar-se da realidade e da gravidade da história, sendo vistas como uma abordagem pouco respeitosa.\"\n    },\n    {\n      \"tema\": \"Atuação de Benigni e personagem principal\",\n      \"mencoes_aproximadas\": 15,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Algumas reviews medianas mencionam que a atuação de Benigni é calorosa e envolvente, enquanto outras criticam a caricatura do protagonista e sua forma exagerada de encarar a situação.\"\n    },\n    {\n      \"tema\": \"Primeira metade entediante ou sem graça\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Várias reviews medianas reclamam que a primeira parte do filme é cansativa, monótona ou que a comédia não funciona bem, deixando uma sensação de tédio.\"\n    },\n    {\n      \"tema\": \"Segunda metade eficaz em termos emocionais\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A segunda metade do filme é frequentemente elogiada por ser mais séria, dramática e capaz de provocar emoções fortes, embora ainda assim não convencer todos.\"\n    },\n    {\n      \"tema\": \"Mensagem de esperança e resiliência\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Este grupo de reviews medianas reconhece que a mensagem de esperança e a resiliência humana são fortes, mas algumas consideram que isso pode soar artificial ou forçado em relação ao horror do Holocausto.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews medianas apontam que o filme sofre com uma transição abrupta de tom, com a primeira metade sendo entediante ou sem graça, enquanto a segunda metade consegue provocar emoção, mas muitos consideram a abordagem humorística e fábula pouco respeitosa à gravidade do Holocausto.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado",
+   "finish_reason": "stop",
+   "latencia_s": 115.19,
+   "leitura_prompt_s": 12.11,
+   "geracao_s": 96.421,
+   "carga_s": 4.552,
+   "prompt_eval_count": 8255,
+   "eval_count": 723
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

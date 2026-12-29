@@ -1,0 +1,149 @@
+{
+ "variante": "q4_atual",
+ "quant": "q4_k_m",
+ "prompt": "atual",
+ "modelo": "espectro-qwen3-8b-treinado",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado",
+  "gguf_sha256": "e488697e7215f12c35c7fdfe9206a5af4438bfe47512a91a8698ad98cdcd6eac"
+ },
+ "slug": "platoon",
+ "bucket": "positivas",
+ "num_ctx": 11264,
+ "tokens_prompt_plano": 7125,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+ "user_sha256": "73960c2e0ca5dff903d5d4c14dfdfb8fa5f33d9c8451201cd8fb5dfc977e3d74",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.88,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1611328125,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-23T06:27:19+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuações e elenco",
+    "mencoes_aproximadas": 30,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews positivas destacam que o elenco, incluindo atores como Charlie Sheen, Willem Dafoe e Tom Berenger, entrega desempenhos memoráveis, com destaque para a atuação de Dafoe que é citada como um dos pontos altos do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As reviews positivas destacam que o elenco, incluindo atores como Charlie Sheen, Willem Dafoe e Tom Berenger, entrega desempenhos memoráveis, com destaque para a atuação de Dafoe que é frequentemente citada como um dos pontos altos do filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Realismo e retrato da guerra",
+    "mencoes_aproximadas": 28,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews positivas elogiam a abordagem realista e o retrato crítico da guerra, destacando como o filme retrata a brutalidade, a falta de sentido e os horrores da guerra de forma impactante e sem glorificação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews positivas elogiam a abordagem realista e o retrato crítico da guerra, destacando como o filme retrata a brutalidade, a falta de sentido e os horrores da guerra de forma impactante e sem glorificação.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Música e trilha sonora",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A trilha sonora, especialmente a utilização da Adagio for Strings de Samuel Barber, é mencionada como um dos pontos mais marcantes do filme, contribuindo para a atmosfera e o impacto emocional.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A trilha sonora, especialmente a utilização da Adagio for Strings de Samuel Barber, é frequentemente mencionada como um dos pontos mais marcantes do filme, contribuindo para a atmosfera e o impacto emocional.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e direção de arte",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia de Robert Richardson e o uso do cenário natural da floresta vietnamita são elogiados como elementos que imergem o espectador na atmosfera e no caos da guerra.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Crítica ao militarismo e ao imperialismo",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews positivas ressaltam que o filme é uma crítica ao militarismo e ao imperialismo norte-americano, mostrando a desumanização do combate e as atrocidades cometidas por soldados americanos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews positivas ressaltam que o filme é uma crítica ao militarismo e ao imperialismo norte-americano, mostrando a desumanização do combate e as atrocidades cometidas por soldados americanos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Impacto emocional e duradouro",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews positivas comentam que o filme é emocionalmente impactante e que sua mensagem sobre a guerra e seus efeitos duradouros deixam uma impressão duradoura, mesmo após o término da exibição.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews positivas comentam que o filme é emocionalmente impactante e que sua mensagem sobre a guerra e seus efeitos duradouros deixam uma impressão duradoura, mesmo após o término da exibição.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas analisadas destacam o elenco talentoso, a abordagem realista e crítica da guerra e a trilha sonora marcante como pontos fortes do filme. Este grupo também menciona a fotografia de qualidade e a crítica ao militarismo, embora a maioria não generalize a recepção do filme como um todo.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 102.0,
+ "memoria": {
+  "ram_usada_gb": 10.64,
+  "ram_livre_min_gb": 4.55,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.5
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "texto": "{\n  \"bucket\": \"positivas\",\n  \"temas\": [\n    {\n      \"tema\": \"Atuações e elenco\",\n      \"mencoes_aproximadas\": 30,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"As reviews positivas destacam que o elenco, incluindo atores como Charlie Sheen, Willem Dafoe e Tom Berenger, entrega desempenhos memoráveis, com destaque para a atuação de Dafoe que é frequentemente citada como um dos pontos altos do filme.\"\n    },\n    {\n      \"tema\": \"Realismo e retrato da guerra\",\n      \"mencoes_aproximadas\": 28,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Muitas reviews positivas elogiam a abordagem realista e o retrato crítico da guerra, destacando como o filme retrata a brutalidade, a falta de sentido e os horrores da guerra de forma impactante e sem glorificação.\"\n    },\n    {\n      \"tema\": \"Música e trilha sonora\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A trilha sonora, especialmente a utilização da Adagio for Strings de Samuel Barber, é frequentemente mencionada como um dos pontos mais marcantes do filme, contribuindo para a atmosfera e o impacto emocional.\"\n    },\n    {\n      \"tema\": \"Fotografia e direção de arte\",\n      \"mencoes_aproximadas\": 9,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A fotografia de Robert Richardson e o uso do cenário natural da floresta vietnamita são elogiados como elementos que imergem o espectador na atmosfera e no caos da guerra.\"\n    },\n    {\n      \"tema\": \"Crítica ao militarismo e ao imperialismo\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Algumas reviews positivas ressaltam que o filme é uma crítica ao militarismo e ao imperialismo norte-americano, mostrando a desumanização do combate e as atrocidades cometidas por soldados americanos.\"\n    },\n    {\n      \"tema\": \"Impacto emocional e duradouro\",\n      \"mencoes_aproximadas\": 7,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Várias reviews positivas comentam que o filme é emocionalmente impactante e que sua mensagem sobre a guerra e seus efeitos duradouros deixam uma impressão duradoura, mesmo após o término da exibição.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews positivas analisadas destacam o elenco talentoso, a abordagem realista e crítica da guerra e a trilha sonora marcante como pontos fortes do filme. Este grupo também menciona a fotografia de qualidade e a crítica ao militarismo, embora a maioria não generalize a recepção do filme como um todo.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado",
+   "finish_reason": "stop",
+   "latencia_s": 102.0,
+   "leitura_prompt_s": 8.806,
+   "geracao_s": 90.954,
+   "carga_s": 0.011,
+   "prompt_eval_count": 7125,
+   "eval_count": 743
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

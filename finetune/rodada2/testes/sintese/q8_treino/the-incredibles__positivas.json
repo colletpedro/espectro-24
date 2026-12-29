@@ -1,0 +1,149 @@
+{
+ "variante": "q8_treino",
+ "quant": "q8_0",
+ "prompt": "treino",
+ "modelo": "espectro-qwen3-8b-treinado-q80",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado-q80",
+  "gguf_sha256": "74b1b34957dd56cca6e40814fb56851f04f6b378a19e1a123e63cbd90f071086"
+ },
+ "slug": "the-incredibles",
+ "bucket": "positivas",
+ "num_ctx": 7168,
+ "tokens_prompt_plano": 3018,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "c3fc5682985aca2874c592803fc9bf12235d016ae89c624532c8d603791da73c",
+ "user_sha256": "0974b90b5dac7297e19b708ed4e48361448669adbdca4dc938aa6ff5fa657647",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.31,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1611328125,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-23T13:54:08+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Qualidade da animação e do design",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "As reviews positivas elogiam a qualidade da animação, o design dos personagens e a estética visual do filme, que mistura elementos de retrofuturismo e estilo de espião de forma marcante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e desenvolvimento de personagens",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "Este grupo valoriza o roteiro bem construído e a profundidade dos personagens, destacando como a história aborda temas adultos como crise de meia-idade, infidelidade e família desgastada de forma humorística e envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e voz",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "As reviews positivas mencionam as atuações marcantes, especialmente as de Craig T. Nelson e Holly Hunter, e os diálogos memoráveis que contribuem para o impacto emocional do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Maturidade e abordagem de temas adultos",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "Este grupo aponta que o filme trata temas como depressão, infidelidade e responsabilidade de forma madura, mantendo ainda a diversão e a ação, o que o torna acessível tanto para crianças quanto para adultos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Vilão e personagens secundários",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "As reviews positivas elogiam o vilão Syndrome como uma criação original e marcante, além de destacarem a importância e a carisma dos personagens secundários, como Edna Mode.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Dinâmica familiar e humor",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "Reviews positivas apreciam a dinâmica familiar e o humor que envolve a família Parr, considerando-o um dos pontos mais fortes e divertidos do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews positivas apreciam a dinâmica familiar e o humor que envolve a família Parr, considerando-o um dos pontos mais fortes e divertidos do filme.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a qualidade da animação, o roteiro maduro e as atuações, além de elogiarem a abordagem de temas adultos e a dinâmica familiar. Este grupo também valoriza a nostalgia e a capacidade do filme de manter o interesse e a diversão mesmo para adultos.",
+  "n_validas": 23,
+  "n_analisadas": 23,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 212.9,
+ "memoria": {
+  "ram_usada_gb": 12.06,
+  "ram_livre_min_gb": 3.13,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.49
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "c3fc5682985aca2874c592803fc9bf12235d016ae89c624532c8d603791da73c",
+   "texto": "{\n  \"bucket\": \"positivas\",\n  \"temas\": [\n    {\n      \"tema\": \"Qualidade da animação e do design\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 23,\n      \"exemplo_parafraseado\": \"As reviews positivas elogiam a qualidade da animação, o design dos personagens e a estética visual do filme, que mistura elementos de retrofuturismo e estilo de espião de forma marcante.\"\n    },\n    {\n      \"tema\": \"Roteiro e desenvolvimento de personagens\",\n      \"mencoes_aproximadas\": 11,\n      \"n_reviews_analisadas\": 23,\n      \"exemplo_parafraseado\": \"Este grupo valoriza o roteiro bem construído e a profundidade dos personagens, destacando como a história aborda temas adultos como crise de meia-idade, infidelidade e família desgastada de forma humorística e envolvente.\"\n    },\n    {\n      \"tema\": \"Atuações e voz\",\n      \"mencoes_aproximadas\": 9,\n      \"n_reviews_analisadas\": 23,\n      \"exemplo_parafraseado\": \"As reviews positivas mencionam as atuações marcantes, especialmente as de Craig T. Nelson e Holly Hunter, e os diálogos memoráveis que contribuem para o impacto emocional do filme.\"\n    },\n    {\n      \"tema\": \"Maturidade e abordagem de temas adultos\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 23,\n      \"exemplo_parafraseado\": \"Este grupo aponta que o filme trata temas como depressão, infidelidade e responsabilidade de forma madura, mantendo ainda a diversão e a ação, o que o torna acessível tanto para crianças quanto para adultos.\"\n    },\n    {\n      \"tema\": \"Vilão e personagens secundários\",\n      \"mencoes_aproximadas\": 6,\n      \"n_reviews_analisadas\": 23,\n      \"exemplo_parafraseado\": \"As reviews positivas elogiam o vilão Syndrome como uma criação original e marcante, além de destacarem a importância e a carisma dos personagens secundários, como Edna Mode.\"\n    },\n    {\n      \"tema\": \"Dinâmica familiar e humor\",\n      \"mencoes_aproximadas\": 6,\n      \"n_reviews_analisadas\": 23,\n      \"exemplo_parafraseado\": \"Muitas reviews positivas apreciam a dinâmica familiar e o humor que envolve a família Parr, considerando-o um dos pontos mais fortes e divertidos do filme.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews positivas destacam a qualidade da animação, o roteiro maduro e as atuações, além de elogiarem a abordagem de temas adultos e a dinâmica familiar. Este grupo também valoriza a nostalgia e a capacidade do filme de manter o interesse e a diversão mesmo para adultos.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado-q80",
+   "finish_reason": "stop",
+   "latencia_s": 212.69,
+   "leitura_prompt_s": 14.63,
+   "geracao_s": 183.409,
+   "carga_s": 12.524,
+   "prompt_eval_count": 3018,
+   "eval_count": 701
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

@@ -1,0 +1,149 @@
+{
+ "variante": "q4_atual",
+ "quant": "q4_k_m",
+ "prompt": "atual",
+ "modelo": "espectro-qwen3-8b-treinado",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado",
+  "gguf_sha256": "e488697e7215f12c35c7fdfe9206a5af4438bfe47512a91a8698ad98cdcd6eac"
+ },
+ "slug": "once-upon-a-time-in-the-west",
+ "bucket": "negativas",
+ "num_ctx": 12288,
+ "tokens_prompt_plano": 7856,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+ "user_sha256": "5f332a4221b3c6888c195008c2dc831f3f59d3319e321df93784318812490ff1",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.88,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1611328125,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-23T06:30:41+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e duração excessiva",
+    "mencoes_aproximadas": 34,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca que o filme é extremamente lento, com cenas que se arrastam e uma duração de quase três horas que torna a experiência tediosa e exige grande paciência, com certos momentos que parecem se estender além do necessário.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo destaca que o filme é extremamente lento, com cenas que se arrastam e uma duração de quase três horas que torna a experiência tediosa e exige grande paciência, com muitos momentos que parecem se estender além do necessário.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de tensão e engajamento",
+    "mencoes_aproximadas": 28,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas apontam que o filme não consegue gerar tensão ou interesse, com uma narrativa vazia que faz o espectador se sentir como se estivesse perdendo tempo, e que as cenas se estendem sem propósito, tornando a história sem apelo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens unidimensionais e atuações fracas",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews criticam a falta de profundidade dos personagens, que são vistos como rasos e sem motivações claras, e a atuação de certos elencos que não consegue sustentar o interesse, com personagens que parecem ser meros dispositivos narrativos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews criticam a falta de profundidade dos personagens, que são vistos como rasos e sem motivações claras, e a atuação de alguns elencos que não consegue sustentar o interesse, com personagens que parecem ser meros dispositivos narrativos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro confuso e falta de propósito",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores consideram o roteiro confuso, com uma trama que parece ser montada a partir de elementos dispersos e sem uma narrativa coerente, deixando a história sem um propósito claro ou uma construção que justifique a duração.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Alguns espectadores consideram o roteiro confuso, com uma trama que parece ser montada a partir de elementos dispersos e sem uma narrativa coerente, deixando a história sem um propósito claro ou uma construção que justifique a duração.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Feminismo crítico e misoginia",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca que o filme é misógino, com tratamento desrespeitoso das mulheres e cenas que parecem reforçar estereótipos sexuais, levantando críticas à forma como as personagens femininas são apresentadas e usadas na trama.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e música",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A trilha sonora é mencionada tanto positivamente quanto negativamente: enquanto espectadores elogiam a música de Morricone, outros criticam o fato de ela soar repetitiva e exagerada, especialmente quando usada de forma excessiva ao longo da duração.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A trilha sonora é mencionada tanto positivamente quanto negativamente: enquanto alguns elogiam a música de Morricone, outros criticam o fato de ela soar repetitiva e exagerada, especialmente quando usada de forma excessiva ao longo da duração.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas destacam principalmente o ritmo lento e a duração excessiva como os principais problemas, descrevendo a experiência como tediosa e sem engajamento. Outras críticas apontam para personagens unidimensionais, roteiro confuso e falta de tensão, além de comentários feministas sobre o tratamento das mulheres no filme.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 125.9,
+ "memoria": {
+  "ram_usada_gb": 11.2,
+  "ram_livre_min_gb": 3.99,
+  "ws_ollama_gb": 0.17,
+  "vram_gb": 2.5
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "texto": "{\n  \"bucket\": \"negativas\",\n  \"temas\": [\n    {\n      \"tema\": \"Ritmo lento e duração excessiva\",\n      \"mencoes_aproximadas\": 34,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Este grupo destaca que o filme é extremamente lento, com cenas que se arrastam e uma duração de quase três horas que torna a experiência tediosa e exige grande paciência, com muitos momentos que parecem se estender além do necessário.\"\n    },\n    {\n      \"tema\": \"Falta de tensão e engajamento\",\n      \"mencoes_aproximadas\": 28,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"As reviews negativas apontam que o filme não consegue gerar tensão ou interesse, com uma narrativa vazia que faz o espectador se sentir como se estivesse perdendo tempo, e que as cenas se estendem sem propósito, tornando a história sem apelo.\"\n    },\n    {\n      \"tema\": \"Personagens unidimensionais e atuações fracas\",\n      \"mencoes_aproximadas\": 18,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Muitas reviews criticam a falta de profundidade dos personagens, que são vistos como rasos e sem motivações claras, e a atuação de alguns elencos que não consegue sustentar o interesse, com personagens que parecem ser meros dispositivos narrativos.\"\n    },\n    {\n      \"tema\": \"Roteiro confuso e falta de propósito\",\n      \"mencoes_aproximadas\": 14,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Alguns espectadores consideram o roteiro confuso, com uma trama que parece ser montada a partir de elementos dispersos e sem uma narrativa coerente, deixando a história sem um propósito claro ou uma construção que justifique a duração.\"\n    },\n    {\n      \"tema\": \"Feminismo crítico e misoginia\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Este grupo destaca que o filme é misógino, com tratamento desrespeitoso das mulheres e cenas que parecem reforçar estereótipos sexuais, levantando críticas à forma como as personagens femininas são apresentadas e usadas na trama.\"\n    },\n    {\n      \"tema\": \"Trilha sonora e música\",\n      \"mencoes_aproximadas\": 9,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A trilha sonora é mencionada tanto positivamente quanto negativamente: enquanto alguns elogiam a música de Morricone, outros criticam o fato de ela soar repetitiva e exagerada, especialmente quando usada de forma excessiva ao longo da duração.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews negativas destacam principalmente o ritmo lento e a duração excessiva como os principais problemas, descrevendo a experiência como tediosa e sem engajamento. Outras críticas apontam para personagens unidimensionais, roteiro confuso e falta de tensão, além de comentários feministas sobre o tratamento das mulheres no filme.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado",
+   "finish_reason": "stop",
+   "latencia_s": 125.81,
+   "leitura_prompt_s": 11.436,
+   "geracao_s": 106.57,
+   "carga_s": 5.691,
+   "prompt_eval_count": 7856,
+   "eval_count": 813
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

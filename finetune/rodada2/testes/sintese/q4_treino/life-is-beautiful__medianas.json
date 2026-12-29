@@ -1,0 +1,149 @@
+{
+ "variante": "q4_treino",
+ "quant": "q4_k_m",
+ "prompt": "treino",
+ "modelo": "espectro-qwen3-8b-treinado",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado",
+  "gguf_sha256": "e488697e7215f12c35c7fdfe9206a5af4438bfe47512a91a8698ad98cdcd6eac"
+ },
+ "slug": "life-is-beautiful",
+ "bucket": "medianas",
+ "num_ctx": 13312,
+ "tokens_prompt_plano": 7955,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "3ccc0876bfb920dfa115e721aa609da47ced0d4eb6c1e0d10addad42824ebcfa",
+ "user_sha256": "be041e689221fa1a3e5f3d91a83847164b261aba182dd6dc4de77c2655b01ac4",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.52,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.16015625,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-23T05:44:06+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo e mudança de tom",
+    "mencoes_aproximadas": 25,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas apontam que o filme começa com uma comédia romântica leve e divertida, mas a segunda metade muda drasticamente de tom, tornando-se mais sombria e triste. Essa transição é vista como abrupta e desconexa, o que prejudica a experiência emocional do espectador.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews medianas apontam que o filme começa com uma comédia romântica leve e divertida, mas a segunda metade muda drasticamente de tom, tornando-se mais sombria e triste. Essa transição é vista como abrupta e desconexa, o que prejudica a experiência emocional do espectador.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mistura de comédia e drama",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas criticam a tentativa de misturar humor com uma história tão sombria e trágica, como o Holocausto. Espectadores consideram que essa abordagem soa superficial e insensível, especialmente quando comparada a outras obras que tratam do mesmo tema de forma mais respeitosa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A maioria das reviews medianas critica a tentativa de misturar humor com uma história tão sombria e trágica, como o Holocausto. Muitos consideram que essa abordagem soa superficial e insensível, especialmente quando comparada a outras obras que tratam do mesmo tema de forma mais respeitosa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e personagens",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas elogiam a atuação de Roberto Benigni, destacando sua energia e carisma, mas outras reclamam que ele parece estranho e exagerado. A relação entre ele e a personagem Dora também é citada como doce e envolvente, embora espectadores não se sintam confortáveis com o tom cômico da trama.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas elogiam a atuação de Roberto Benigni, destacando sua energia e carisma, mas outras reclamam que ele parece estranho e exagerado. A relação entre ele e a personagem Dora também é citada como doce e envolvente, embora alguns espectadores não se sintam confortáveis com o tom cômico da trama.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tratamento do Holocausto",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas questionam a forma como o Holocausto é abordado, achando que o filme trivializa uma tragédia real e que o humor é inadequado para o contexto. Espectadores apontam que a abordagem é problemática e que o filme não consegue equilibrar a esperança com a realidade horrorosa do que está sendo contado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas questionam a forma como o Holocausto é abordado, achando que o filme trivializa uma tragédia real e que o humor é inadequado para o contexto. Muitos apontam que a abordagem é problemática e que o filme não consegue equilibrar a esperança com a realidade horrorosa do que está sendo contado.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Finais e expectativas",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas comentam que o filme não cumpre as expectativas criadas pela primeira metade, que é mais leve e divertida. A segunda metade é vista como mais sombria e emocionante, mas espectadores acham que a conclusão não é satisfatória ou que a história se desgasta.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas comentam que o filme não cumpre as expectativas criadas pela primeira metade, que é mais leve e divertida. A segunda metade é vista como mais sombria e emocionante, mas alguns espectadores acham que a conclusão não é satisfatória ou que a história se desgasta.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e trilha sonora",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia e a trilha sonora são mencionadas de forma mais parcimoniosa nas reviews medianas, com certos elogios à beleza visual e à trilha sonora que acompanha bem a narrativa. No entanto, não há menção constante ou elogios repetidos, o que sugere que esses aspectos não são o foco principal para esse grupo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A fotografia e a trilha sonora são mencionadas de forma mais parcimoniosa nas reviews medianas, com alguns elogios à beleza visual e à trilha sonora que acompanha bem a narrativa. No entanto, não há menção constante ou elogios repetidos, o que sugere que esses aspectos não são o foco principal para esse grupo.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam que o filme tem uma mistura de humor e drama que divide opiniões, com muitos considerando essa abordagem problemática para um tema tão sombrio. A mudança de tom entre as duas metades é frequentemente criticada, e a atuação de Roberto Benigni recebe tanto elogios quanto críticas. Este grupo destaca que o filme não atende às expectativas criadas pela primeira metade e que o tratamento do Holocausto é visto como insensível.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 141.8,
+ "memoria": {
+  "ram_usada_gb": 9.09,
+  "ram_livre_min_gb": 6.1,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.42
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "3ccc0876bfb920dfa115e721aa609da47ced0d4eb6c1e0d10addad42824ebcfa",
+   "texto": "{\n  \"bucket\": \"medianas\",\n  \"temas\": [\n    {\n      \"tema\": \"Ritmo e mudança de tom\",\n      \"mencoes_aproximadas\": 25,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Muitas reviews medianas apontam que o filme começa com uma comédia romântica leve e divertida, mas a segunda metade muda drasticamente de tom, tornando-se mais sombria e triste. Essa transição é vista como abrupta e desconexa, o que prejudica a experiência emocional do espectador.\"\n    },\n    {\n      \"tema\": \"Mistura de comédia e drama\",\n      \"mencoes_aproximadas\": 22,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A maioria das reviews medianas critica a tentativa de misturar humor com uma história tão sombria e trágica, como o Holocausto. Muitos consideram que essa abordagem soa superficial e insensível, especialmente quando comparada a outras obras que tratam do mesmo tema de forma mais respeitosa.\"\n    },\n    {\n      \"tema\": \"Atuações e personagens\",\n      \"mencoes_aproximadas\": 18,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Algumas reviews medianas elogiam a atuação de Roberto Benigni, destacando sua energia e carisma, mas outras reclamam que ele parece estranho e exagerado. A relação entre ele e a personagem Dora também é citada como doce e envolvente, embora alguns espectadores não se sintam confortáveis com o tom cômico da trama.\"\n    },\n    {\n      \"tema\": \"Tratamento do Holocausto\",\n      \"mencoes_aproximadas\": 15,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Várias reviews medianas questionam a forma como o Holocausto é abordado, achando que o filme trivializa uma tragédia real e que o humor é inadequado para o contexto. Muitos apontam que a abordagem é problemática e que o filme não consegue equilibrar a esperança com a realidade horrorosa do que está sendo contado.\"\n    },\n    {\n      \"tema\": \"Finais e expectativas\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Algumas reviews medianas comentam que o filme não cumpre as expectativas criadas pela primeira metade, que é mais leve e divertida. A segunda metade é vista como mais sombria e emocionante, mas alguns espectadores acham que a conclusão não é satisfatória ou que a história se desgasta.\"\n    },\n    {\n      \"tema\": \"Fotografia e trilha sonora\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A fotografia e a trilha sonora são mencionadas de forma mais parcimoniosa nas reviews medianas, com alguns elogios à beleza visual e à trilha sonora que acompanha bem a narrativa. No entanto, não há menção constante ou elogios repetidos, o que sugere que esses aspectos não são o foco principal para esse grupo.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews medianas apontam que o filme tem uma mistura de humor e drama que divide opiniões, com muitos considerando essa abordagem problemática para um tema tão sombrio. A mudança de tom entre as duas metades é frequentemente criticada, e a atuação de Roberto Benigni recebe tanto elogios quanto críticas. Este grupo destaca que o filme não atende às expectativas criadas pela primeira metade e que o tratamento do Holocausto é visto como insensível.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado",
+   "finish_reason": "stop",
+   "latencia_s": 141.8,
+   "leitura_prompt_s": 11.515,
+   "geracao_s": 123.672,
+   "carga_s": 4.519,
+   "prompt_eval_count": 7955,
+   "eval_count": 934
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

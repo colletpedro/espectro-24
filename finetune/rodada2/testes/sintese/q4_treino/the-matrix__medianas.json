@@ -1,0 +1,149 @@
+{
+ "variante": "q4_treino",
+ "quant": "q4_k_m",
+ "prompt": "treino",
+ "modelo": "espectro-qwen3-8b-treinado",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado",
+  "gguf_sha256": "e488697e7215f12c35c7fdfe9206a5af4438bfe47512a91a8698ad98cdcd6eac"
+ },
+ "slug": "the-matrix",
+ "bucket": "medianas",
+ "num_ctx": 10240,
+ "tokens_prompt_plano": 5762,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "3ccc0876bfb920dfa115e721aa609da47ced0d4eb6c1e0d10addad42824ebcfa",
+ "user_sha256": "7b78288156edde50fa8355fa99ca7c113d4d0f81201e7fa47c8912ece59fde09",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.52,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.16015625,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-23T05:25:06+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Efeitos especiais e visual",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas elogiam os efeitos visuais e a estética do filme, mas apontam que a tecnologia de 1999 sofreu muito com o passar do tempo, tornando parte do visual datado e pouco convincente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas elogiam os efeitos visuais e a estética do filme, mas apontam que a tecnologia de 1999 sofreu muito com o passar do tempo, tornando parte do visual datado e pouco convincente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento e duração",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo considera que o filme tem um ritmo lento, especialmente no início, o que torna a experiência arrastada e pouco envolvente para espectadores.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo considera que o filme tem um ritmo lento, especialmente no início, o que torna a experiência arrastada e pouco envolvente para muitos espectadores.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e desenvolvimento de personagens",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas criticam a falta de profundidade na trama e o desenvolvimento dos personagens, que são vistos como superficiais ou mal desenvolvidos, especialmente para um filme que pretende abordar questões existenciais complexas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Filosofia e crítica social",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo reconhece a abordagem filosófica e crítica social do filme como um ponto positivo, mas espectadores acham que a mensagem é mal desenvolvida ou exagerada, e que a trama não consegue sustentar as ideias que apresenta.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo reconhece a abordagem filosófica e crítica social do filme como um ponto positivo, mas muitos acham que a mensagem é mal desenvolvida ou exagerada, e que a trama não consegue sustentar as ideias que apresenta.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e elenco",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas elogiam as atuações, especialmente a de Keanu Reeves e Laurence Fishburne, mas outras criticam a falta de química entre os atores ou a execução teatral do elenco.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas elogiam as atuações, especialmente a de Keanu Reeves e Laurence Fishburne, mas outras criticam a falta de química entre os atores ou a execução teatral do elenco.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Impacto da hype e comparações",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca que o filme tem uma reputação de hype muito grande, mas reviews medianas dizem não ter sentido essa mesma adesão, achando a recepção exagerada ou a obra inferior ao que se diz.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo destaca que o filme tem uma reputação de hype muito grande, mas muitos reviews medianas dizem não ter sentido essa mesma adesão, achando a recepção exagerada ou a obra inferior ao que se diz.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam que o filme é tecnicamente impressionante, com efeitos visuais que, apesar de datados, ainda são reconhecidos, mas muitos consideram o ritmo lento e a trama pouco desenvolvida. Este grupo destaca que a filosofia e a crítica social são pontos fortes, porém não são suficientes para tornar a experiência memorável para todos.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 99.4,
+ "memoria": {
+  "ram_usada_gb": 11.26,
+  "ram_livre_min_gb": 3.93,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.47
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "3ccc0876bfb920dfa115e721aa609da47ced0d4eb6c1e0d10addad42824ebcfa",
+   "texto": "{\n  \"bucket\": \"medianas\",\n  \"temas\": [\n    {\n      \"tema\": \"Efeitos especiais e visual\",\n      \"mencoes_aproximadas\": 18,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Várias reviews medianas elogiam os efeitos visuais e a estética do filme, mas apontam que a tecnologia de 1999 sofreu muito com o passar do tempo, tornando parte do visual datado e pouco convincente.\"\n    },\n    {\n      \"tema\": \"Ritmo lento e duração\",\n      \"mencoes_aproximadas\": 15,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Este grupo considera que o filme tem um ritmo lento, especialmente no início, o que torna a experiência arrastada e pouco envolvente para muitos espectadores.\"\n    },\n    {\n      \"tema\": \"Roteiro e desenvolvimento de personagens\",\n      \"mencoes_aproximadas\": 14,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"As reviews medianas criticam a falta de profundidade na trama e o desenvolvimento dos personagens, que são vistos como superficiais ou mal desenvolvidos, especialmente para um filme que pretende abordar questões existenciais complexas.\"\n    },\n    {\n      \"tema\": \"Filosofia e crítica social\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Este grupo reconhece a abordagem filosófica e crítica social do filme como um ponto positivo, mas muitos acham que a mensagem é mal desenvolvida ou exagerada, e que a trama não consegue sustentar as ideias que apresenta.\"\n    },\n    {\n      \"tema\": \"Atuações e elenco\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Algumas reviews medianas elogiam as atuações, especialmente a de Keanu Reeves e Laurence Fishburne, mas outras criticam a falta de química entre os atores ou a execução teatral do elenco.\"\n    },\n    {\n      \"tema\": \"Impacto da hype e comparações\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Este grupo destaca que o filme tem uma reputação de hype muito grande, mas muitos reviews medianas dizem não ter sentido essa mesma adesão, achando a recepção exagerada ou a obra inferior ao que se diz.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews medianas apontam que o filme é tecnicamente impressionante, com efeitos visuais que, apesar de datados, ainda são reconhecidos, mas muitos consideram o ritmo lento e a trama pouco desenvolvida. Este grupo destaca que a filosofia e a crítica social são pontos fortes, porém não são suficientes para tornar a experiência memorável para todos.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado",
+   "finish_reason": "stop",
+   "latencia_s": 99.25,
+   "leitura_prompt_s": 7.121,
+   "geracao_s": 89.955,
+   "carga_s": 0.015,
+   "prompt_eval_count": 5762,
+   "eval_count": 762
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

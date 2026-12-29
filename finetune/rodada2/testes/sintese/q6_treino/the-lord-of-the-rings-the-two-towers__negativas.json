@@ -1,0 +1,149 @@
+{
+ "variante": "q6_treino",
+ "quant": "q6_k",
+ "prompt": "treino",
+ "modelo": "espectro-qwen3-8b-treinado-q6k",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado-q6k",
+  "gguf_sha256": "c6aa89e21732d73f7ee7cc319147a82ab5054d48fcc2bde83de964887b0c44ab"
+ },
+ "slug": "the-lord-of-the-rings-the-two-towers",
+ "bucket": "negativas",
+ "num_ctx": 9216,
+ "tokens_prompt_plano": 4872,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "0f86c66705c3808593fa15384267b03cfc245e619517b83920e52297b01ddb67",
+ "user_sha256": "a0297b0a3ee354e698ad0a4a59ece7c00f713e87912c0bd642d4c7f108f88cfe",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.78,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1611328125,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-23T06:51:42+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e longa duração",
+    "mencoes_aproximadas": 24,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews criticam a duração excessiva da obra e o ritmo arrastado, com certos trechos que parecem se estender sem necessidade e causam sono.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews criticam a duração excessiva da obra e o ritmo arrastado, com muitos trechos que parecem se estender sem necessidade e causam sono.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de foco em Frodo e o Anel",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo reclama que o filme dedica pouco tempo à jornada de Frodo e ao Anel, fazendo com que o protagonista pareça secundário e a trama se torne menos envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Batalhas excessivas e repetitivas",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As sequências de batalha são citadas como longas, repetitivas e sem propósito, contribuindo para a tédio geral.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As sequências de batalha são frequentemente citadas como longas, repetitivas e sem propósito, contribuindo para a tédio geral.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e desenvolvimento de personagens",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que as atuações não atingem o mesmo nível do primeiro filme e que os personagens carecem de profundidade e carisma.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews apontam que as atuações não atingem o mesmo nível do primeiro filme e que os personagens carecem de profundidade e carisma.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "CGI e efeitos práticos",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Há críticas sobre o uso excessivo de CGI, que é considerado cringue, e falta de efeitos práticos em certas cenas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e falta de história",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo afirma que o roteiro é confuso, sem uma história clara e que as cenas parecem ser apenas prelúdios para a próxima parte.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas destacam principalmente o ritmo lento, a longa duração e a falta de foco na trama principal, além de críticas às batalhas excessivas e à qualidade dos efeitos visuais. Este grupo também menciona a ausência de desenvolvimento de personagens e a repetição de eventos.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 120.1,
+ "memoria": {
+  "ram_usada_gb": 10.28,
+  "ram_livre_min_gb": 4.91,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.4
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "0f86c66705c3808593fa15384267b03cfc245e619517b83920e52297b01ddb67",
+   "texto": "{\n  \"bucket\": \"negativas\",\n  \"temas\": [\n    {\n      \"tema\": \"Ritmo lento e longa duração\",\n      \"mencoes_aproximadas\": 24,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Várias reviews criticam a duração excessiva da obra e o ritmo arrastado, com muitos trechos que parecem se estender sem necessidade e causam sono.\"\n    },\n    {\n      \"tema\": \"Falta de foco em Frodo e o Anel\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Este grupo reclama que o filme dedica pouco tempo à jornada de Frodo e ao Anel, fazendo com que o protagonista pareça secundário e a trama se torne menos envolvente.\"\n    },\n    {\n      \"tema\": \"Batalhas excessivas e repetitivas\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"As sequências de batalha são frequentemente citadas como longas, repetitivas e sem propósito, contribuindo para a tédio geral.\"\n    },\n    {\n      \"tema\": \"Atuações e desenvolvimento de personagens\",\n      \"mencoes_aproximadas\": 9,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Algumas reviews apontam que as atuações não atingem o mesmo nível do primeiro filme e que os personagens carecem de profundidade e carisma.\"\n    },\n    {\n      \"tema\": \"CGI e efeitos práticos\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Há críticas sobre o uso excessivo de CGI, que é considerado cringue, e falta de efeitos práticos em certas cenas.\"\n    },\n    {\n      \"tema\": \"Roteiro e falta de história\",\n      \"mencoes_aproximadas\": 7,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Este grupo afirma que o roteiro é confuso, sem uma história clara e que as cenas parecem ser apenas prelúdios para a próxima parte.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews negativas destacam principalmente o ritmo lento, a longa duração e a falta de foco na trama principal, além de críticas às batalhas excessivas e à qualidade dos efeitos visuais. Este grupo também menciona a ausência de desenvolvimento de personagens e a repetição de eventos.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado-q6k",
+   "finish_reason": "stop",
+   "latencia_s": 119.89,
+   "leitura_prompt_s": 8.223,
+   "geracao_s": 109.437,
+   "carga_s": 0.014,
+   "prompt_eval_count": 4872,
+   "eval_count": 665
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

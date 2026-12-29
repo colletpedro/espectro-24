@@ -1,0 +1,149 @@
+{
+ "variante": "q8_treino",
+ "quant": "q8_0",
+ "prompt": "treino",
+ "modelo": "espectro-qwen3-8b-treinado-q80",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado-q80",
+  "gguf_sha256": "74b1b34957dd56cca6e40814fb56851f04f6b378a19e1a123e63cbd90f071086"
+ },
+ "slug": "the-usual-suspects",
+ "bucket": "negativas",
+ "num_ctx": 9216,
+ "tokens_prompt_plano": 4410,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "0f86c66705c3808593fa15384267b03cfc245e619517b83920e52297b01ddb67",
+ "user_sha256": "63f7d32996a0517945db85adfc9666464d01b77fcc1eceedacc4e809f56bf5d3",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.72,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1611328125,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-23T14:25:24+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Final previsível e sem impacto",
+    "mencoes_aproximadas": 20,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que a reviravolta é extremamente óbvia, tornando a conclusão pouco surpreendente e sem efeito dramático, já que espectadores adivinhavam o desfecho desde o início.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que a reviravolta é extremamente óbvia, tornando a conclusão pouco surpreendente e sem efeito dramático, já que muitos espectadores adivinhavam o desfecho desde o início.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento e tédio",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas reclamam que o filme é arrastado, entediante e difícil de acompanhar, com longos períodos em que perdem o interesse e se distraem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas pessoas reclamam que o filme é arrastado, entediante e difícil de acompanhar, com longos períodos em que perdem o interesse e se distraem.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações elogiadas, mas não salvam o filme",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Embora a atuação de Benicio del Toro e Kevin Spacey seja destacada, espectadores consideram que esses pontos positivos não compensam as falhas de roteiro, direção e desenvolvimento dos personagens.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Embora a atuação de Benicio del Toro e Kevin Spacey seja frequentemente destacada, muitos consideram que esses pontos positivos não compensam as falhas de roteiro, direção e desenvolvimento dos personagens.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro confuso e mal construído",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As críticas apontam que a trama é confusa, com personagens sem motivações claras e uma estrutura narrativa que dificulta a conexão emocional.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de originalidade e uso excessivo do clichê do giro",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores consideram que o uso do giro de personagem não confiável é repetitivo e pouco original, tornando a obra menos impactante do que o esperado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Alguns espectadores consideram que o uso do giro de personagem não confiável é repetitivo e pouco original, tornando a obra menos impactante do que o esperado.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Direção e fotografia criticadas",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A direção de Bryan Singer e a fotografia são criticadas por serem monótonas, técnicas e contribuírem para a sensação de tédio.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A direção de Bryan Singer e a fotografia são frequentemente criticadas por serem monótonas, técnicas e contribuírem para a sensação de tédio.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas destacam principalmente o final previsível e o ritmo lento como os principais defeitos, apontando que o filme é entediante e mal construído, apesar de algumas atuações serem elogiadas.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 185.7,
+ "memoria": {
+  "ram_usada_gb": 12.16,
+  "ram_livre_min_gb": 3.03,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.31
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "0f86c66705c3808593fa15384267b03cfc245e619517b83920e52297b01ddb67",
+   "texto": "{\n  \"bucket\": \"negativas\",\n  \"temas\": [\n    {\n      \"tema\": \"Final previsível e sem impacto\",\n      \"mencoes_aproximadas\": 20,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Várias reviews apontam que a reviravolta é extremamente óbvia, tornando a conclusão pouco surpreendente e sem efeito dramático, já que muitos espectadores adivinhavam o desfecho desde o início.\"\n    },\n    {\n      \"tema\": \"Ritmo lento e tédio\",\n      \"mencoes_aproximadas\": 15,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Muitas pessoas reclamam que o filme é arrastado, entediante e difícil de acompanhar, com longos períodos em que perdem o interesse e se distraem.\"\n    },\n    {\n      \"tema\": \"Atuações elogiadas, mas não salvam o filme\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Embora a atuação de Benicio del Toro e Kevin Spacey seja frequentemente destacada, muitos consideram que esses pontos positivos não compensam as falhas de roteiro, direção e desenvolvimento dos personagens.\"\n    },\n    {\n      \"tema\": \"Roteiro confuso e mal construído\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"As críticas apontam que a trama é confusa, com personagens sem motivações claras e uma estrutura narrativa que dificulta a conexão emocional.\"\n    },\n    {\n      \"tema\": \"Falta de originalidade e uso excessivo do clichê do giro\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Alguns espectadores consideram que o uso do giro de personagem não confiável é repetitivo e pouco original, tornando a obra menos impactante do que o esperado.\"\n    },\n    {\n      \"tema\": \"Direção e fotografia criticadas\",\n      \"mencoes_aproximadas\": 7,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A direção de Bryan Singer e a fotografia são frequentemente criticadas por serem monótonas, técnicas e contribuírem para a sensação de tédio.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews negativas destacam principalmente o final previsível e o ritmo lento como os principais defeitos, apontando que o filme é entediante e mal construído, apesar de algumas atuações serem elogiadas.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado-q80",
+   "finish_reason": "stop",
+   "latencia_s": 185.53,
+   "leitura_prompt_s": 8.368,
+   "geracao_s": 175.007,
+   "carga_s": 0.017,
+   "prompt_eval_count": 4410,
+   "eval_count": 687
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

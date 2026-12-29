@@ -1,0 +1,149 @@
+{
+ "variante": "q8_treino",
+ "quant": "q8_0",
+ "prompt": "treino",
+ "modelo": "espectro-qwen3-8b-treinado-q80",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado-q80",
+  "gguf_sha256": "74b1b34957dd56cca6e40814fb56851f04f6b378a19e1a123e63cbd90f071086"
+ },
+ "slug": "the-usual-suspects",
+ "bucket": "positivas",
+ "num_ctx": 10240,
+ "tokens_prompt_plano": 5120,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "c3fc5682985aca2874c592803fc9bf12235d016ae89c624532c8d603791da73c",
+ "user_sha256": "5960a8c22819cf9bb5738ee9684ea15392ffe2a11770c7d44f246ed5fe66b902",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.69,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.169921875,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-28T17:08:19+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Final surpreendente e reviravolta",
+    "mencoes_aproximadas": 24,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "O grupo destaca que o final é um dos melhores giros de trama do cinema, com uma reviravolta tão bem construída que faz a história se reinventar e surpreende mesmo após terem sido informados sobre o desfecho.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Kevin Spacey",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "Espectadores elogiam a atuação de Kevin Spacey, considerando-a um dos destaques do elenco, com destaque para sua capacidade de fingir inocência e manipular os outros personagens.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos elogiam a atuação de Kevin Spacey, considerando-a um dos destaques do elenco, com destaque para sua capacidade de fingir inocência e manipular os outros personagens.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro inteligente e construção da trama",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "O roteiro é visto como inteligente e bem construído, com uma narrativa não cronológica que mantém o espectador engajado e intrigado sem confundi-lo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e tensão",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "Espectadores comentam que o filme mantém um bom ritmo, com tensão constante que sustenta o interesse até o final, apesar de certos momentos inicialmente confusos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Vários comentam que o filme mantém um bom ritmo, com tensão constante que sustenta o interesse até o final, apesar de alguns momentos inicialmente confusos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e direção",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "A direção e a fotografia são mencionadas como pontos fortes, com elogios à forma como a cena do interrogatório é usada para revelar informações importantes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comédia e humor negro",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "Reviews apontam que o filme possui um humor negro bem equilibrado, contribuindo para a atmosfera tensa e divertida ao mesmo tempo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews apontam que o filme possui um humor negro bem equilibrado, contribuindo para a atmosfera tensa e divertida ao mesmo tempo.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam principalmente o final surpreendente e a construção da trama, além da atuação de Kevin Spacey e da inteligência do roteiro. Este grupo considera o filme um clássico do cinema, capaz de manter o interesse e provocar reações fortes mesmo após terem sido informados sobre o desfecho.",
+  "n_validas": 39,
+  "n_analisadas": 39,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 216.4,
+ "memoria": {
+  "ram_usada_gb": 11.96,
+  "ram_livre_min_gb": 3.24,
+  "ws_ollama_gb": 0.13,
+  "vram_gb": 2.34
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "c3fc5682985aca2874c592803fc9bf12235d016ae89c624532c8d603791da73c",
+   "texto": "{\n  \"bucket\": \"positivas\",\n  \"temas\": [\n    {\n      \"tema\": \"Final surpreendente e reviravolta\",\n      \"mencoes_aproximadas\": 24,\n      \"n_reviews_analisadas\": 39,\n      \"exemplo_parafraseado\": \"O grupo destaca que o final é um dos melhores giros de trama do cinema, com uma reviravolta tão bem construída que faz a história se reinventar e surpreende mesmo após terem sido informados sobre o desfecho.\"\n    },\n    {\n      \"tema\": \"Atuação de Kevin Spacey\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 39,\n      \"exemplo_parafraseado\": \"Muitos elogiam a atuação de Kevin Spacey, considerando-a um dos destaques do elenco, com destaque para sua capacidade de fingir inocência e manipular os outros personagens.\"\n    },\n    {\n      \"tema\": \"Roteiro inteligente e construção da trama\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 39,\n      \"exemplo_parafraseado\": \"O roteiro é visto como inteligente e bem construído, com uma narrativa não cronológica que mantém o espectador engajado e intrigado sem confundi-lo.\"\n    },\n    {\n      \"tema\": \"Ritmo e tensão\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 39,\n      \"exemplo_parafraseado\": \"Vários comentam que o filme mantém um bom ritmo, com tensão constante que sustenta o interesse até o final, apesar de alguns momentos inicialmente confusos.\"\n    },\n    {\n      \"tema\": \"Fotografia e direção\",\n      \"mencoes_aproximadas\": 6,\n      \"n_reviews_analisadas\": 39,\n      \"exemplo_parafraseado\": \"A direção e a fotografia são mencionadas como pontos fortes, com elogios à forma como a cena do interrogatório é usada para revelar informações importantes.\"\n    },\n    {\n      \"tema\": \"Comédia e humor negro\",\n      \"mencoes_aproximadas\": 5,\n      \"n_reviews_analisadas\": 39,\n      \"exemplo_parafraseado\": \"Algumas reviews apontam que o filme possui um humor negro bem equilibrado, contribuindo para a atmosfera tensa e divertida ao mesmo tempo.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews positivas destacam principalmente o final surpreendente e a construção da trama, além da atuação de Kevin Spacey e da inteligência do roteiro. Este grupo considera o filme um clássico do cinema, capaz de manter o interesse e provocar reações fortes mesmo após terem sido informados sobre o desfecho.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado-q80",
+   "finish_reason": "stop",
+   "latencia_s": 216.36,
+   "leitura_prompt_s": 9.634,
+   "geracao_s": 192.393,
+   "carga_s": 12.266,
+   "prompt_eval_count": 5120,
+   "eval_count": 680
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 1,
+ "fora_por_memoria": false
+}

@@ -1,0 +1,149 @@
+{
+ "variante": "q8_treino",
+ "quant": "q8_0",
+ "prompt": "treino",
+ "modelo": "espectro-qwen3-8b-treinado-q80",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado-q80",
+  "gguf_sha256": "74b1b34957dd56cca6e40814fb56851f04f6b378a19e1a123e63cbd90f071086"
+ },
+ "slug": "life-is-beautiful",
+ "bucket": "positivas",
+ "num_ctx": 13312,
+ "tokens_prompt_plano": 8036,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "c3fc5682985aca2874c592803fc9bf12235d016ae89c624532c8d603791da73c",
+ "user_sha256": "5769fadd103e6fc5325418c096b447697239691db4b8a9997ee9a924d4491049",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.8,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.166015625,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-28T19:09:38+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Comédia e humor como mecanismo de resistência e sobrevivência",
+    "mencoes_aproximadas": 28,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews destacam que o humor e a comédia são usados como forma de manter a esperança e proteger a inocência da criança, tornando a experiência mais suportável e transmitindo uma mensagem de resistência diante da adversidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Amor paterno e sacrifício",
+    "mencoes_aproximadas": 25,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews ressaltam o amor incondicional e o sacrifício do pai para preservar a inocência do filho, descrevendo essa relação como um dos pontos mais emocionantes e marcantes do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews ressaltam o amor incondicional e o sacrifício do pai para preservar a inocência do filho, descrevendo essa relação como um dos pontos mais emocionantes e marcantes do filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Conflito entre humor e realidade trágica",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Há comentários que apontam uma tensão entre a comédia e a gravidade do Holocausto, questionando se a abordagem leve minimiza a dor e o horror dos eventos históricos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elogio ao ator e à atuação",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews elogiam a atuação do protagonista e sua capacidade de equilibrar humor e drama, considerando-a fundamental para o sucesso da obra.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews elogiam a atuação do protagonista e sua capacidade de equilibrar humor e drama, considerando-a fundamental para o sucesso da obra.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Impacto emocional e reviravolta dramática",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews mencionam o poder emocional do filme, especialmente a reviravolta de tons que transforma uma comédia romântica em uma história trágica, gerando um forte impacto no espectador.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As reviews frequentemente mencionam o poder emocional do filme, especialmente a reviravolta de tons que transforma uma comédia romântica em uma história trágica, gerando um forte impacto no espectador.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e uso da imaginação",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews destacam a forma como a imaginação do personagem é visualizada, criando um mundo alternativo que protege a criança e transmite uma mensagem de beleza e esperança.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews destacam a forma como a imaginação do personagem é visualizada, criando um mundo alternativo que protege a criança e transmite uma mensagem de beleza e esperança.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam o equilíbrio entre humor e drama, o amor paterno como ponto central e o impacto emocional do filme. Apesar de alguns questionamentos sobre a abordagem da trágica realidade histórica, a maioria valoriza a atuação e a forma como a história é contada.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 214.6,
+ "memoria": {
+  "ram_usada_gb": 12.48,
+  "ram_livre_min_gb": 2.72,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.39
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "c3fc5682985aca2874c592803fc9bf12235d016ae89c624532c8d603791da73c",
+   "texto": "{\n  \"bucket\": \"positivas\",\n  \"temas\": [\n    {\n      \"tema\": \"Comédia e humor como mecanismo de resistência e sobrevivência\",\n      \"mencoes_aproximadas\": 28,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"As reviews destacam que o humor e a comédia são usados como forma de manter a esperança e proteger a inocência da criança, tornando a experiência mais suportável e transmitindo uma mensagem de resistência diante da adversidade.\"\n    },\n    {\n      \"tema\": \"Amor paterno e sacrifício\",\n      \"mencoes_aproximadas\": 25,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Muitas reviews ressaltam o amor incondicional e o sacrifício do pai para preservar a inocência do filho, descrevendo essa relação como um dos pontos mais emocionantes e marcantes do filme.\"\n    },\n    {\n      \"tema\": \"Conflito entre humor e realidade trágica\",\n      \"mencoes_aproximadas\": 18,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Há comentários que apontam uma tensão entre a comédia e a gravidade do Holocausto, questionando se a abordagem leve minimiza a dor e o horror dos eventos históricos.\"\n    },\n    {\n      \"tema\": \"Elogio ao ator e à atuação\",\n      \"mencoes_aproximadas\": 16,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Várias reviews elogiam a atuação do protagonista e sua capacidade de equilibrar humor e drama, considerando-a fundamental para o sucesso da obra.\"\n    },\n    {\n      \"tema\": \"Impacto emocional e reviravolta dramática\",\n      \"mencoes_aproximadas\": 15,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"As reviews frequentemente mencionam o poder emocional do filme, especialmente a reviravolta de tons que transforma uma comédia romântica em uma história trágica, gerando um forte impacto no espectador.\"\n    },\n    {\n      \"tema\": \"Fotografia e uso da imaginação\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Algumas reviews destacam a forma como a imaginação do personagem é visualizada, criando um mundo alternativo que protege a criança e transmite uma mensagem de beleza e esperança.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews positivas destacam o equilíbrio entre humor e drama, o amor paterno como ponto central e o impacto emocional do filme. Apesar de alguns questionamentos sobre a abordagem da trágica realidade histórica, a maioria valoriza a atuação e a forma como a história é contada.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado-q80",
+   "finish_reason": "stop",
+   "latencia_s": 214.58,
+   "leitura_prompt_s": 15.53,
+   "geracao_s": 196.831,
+   "carga_s": 0.007,
+   "prompt_eval_count": 8036,
+   "eval_count": 723
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

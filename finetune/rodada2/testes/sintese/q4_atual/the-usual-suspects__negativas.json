@@ -1,0 +1,149 @@
+{
+ "variante": "q4_atual",
+ "quant": "q4_k_m",
+ "prompt": "atual",
+ "modelo": "espectro-qwen3-8b-treinado",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado",
+  "gguf_sha256": "e488697e7215f12c35c7fdfe9206a5af4438bfe47512a91a8698ad98cdcd6eac"
+ },
+ "slug": "the-usual-suspects",
+ "bucket": "negativas",
+ "num_ctx": 9216,
+ "tokens_prompt_plano": 4710,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+ "user_sha256": "63f7d32996a0517945db85adfc9666464d01b77fcc1eceedacc4e809f56bf5d3",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.88,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1611328125,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-23T06:03:38+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Reviravolta óbvia e previsível",
+    "mencoes_aproximadas": 26,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas destacam que a reviravolta do filme é tão óbvia e previsível que quase não gera impacto, sendo considerada uma trama frágil e sem sustentação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento e tédio",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews reclamam que o filme é arrastado e entediante, com longos períodos em que o espectador se distrai ou até adormece.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews reclamam que o filme é arrastado e entediante, com longos períodos em que o espectador se distrai ou até adormece.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e direção criticados",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A atuação de Kevin Spacey e Bryan Singer são mencionadas como pontos negativos, com críticas à direção e à execução técnica.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A atuação de Kevin Spacey e Bryan Singer são frequentemente mencionadas como pontos negativos, com críticas à direção e à execução técnica.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens pouco cativantes",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Os personagens são descritos como sem motivação ou interesse, tornando difícil se importar com a trama e com o desenvolvimento dos personagens.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e fotografia ruins",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que a fotografia é monótona e a trilha sonora não contribui para a tensão ou para o ritmo do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews apontam que a fotografia é monótona e a trilha sonora não contribui para a tensão ou para o ritmo do filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Expectativa versus realidade",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Há críticas sobre o filme não corresponder às altas expectativas devido à sua reputação, sendo considerado superestimado e sem a originalidade prometida.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas apontam que o filme é arrastado, entediante e com uma reviravolta previsível que não gera impacto. A atuação de Kevin Spacey e a direção de Bryan Singer também são criticadas, além de personagens pouco cativantes e uma trilha sonora e fotografia que não sustentam o ritmo.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 85.9,
+ "memoria": {
+  "ram_usada_gb": 9.84,
+  "ram_livre_min_gb": 5.35,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.43
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "texto": "{\n  \"bucket\": \"negativas\",\n  \"temas\": [\n    {\n      \"tema\": \"Reviravolta óbvia e previsível\",\n      \"mencoes_aproximadas\": 26,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"As reviews negativas destacam que a reviravolta do filme é tão óbvia e previsível que quase não gera impacto, sendo considerada uma trama frágil e sem sustentação.\"\n    },\n    {\n      \"tema\": \"Ritmo lento e tédio\",\n      \"mencoes_aproximadas\": 18,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Muitas reviews reclamam que o filme é arrastado e entediante, com longos períodos em que o espectador se distrai ou até adormece.\"\n    },\n    {\n      \"tema\": \"Atuações e direção criticados\",\n      \"mencoes_aproximadas\": 15,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A atuação de Kevin Spacey e Bryan Singer são frequentemente mencionadas como pontos negativos, com críticas à direção e à execução técnica.\"\n    },\n    {\n      \"tema\": \"Personagens pouco cativantes\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Os personagens são descritos como sem motivação ou interesse, tornando difícil se importar com a trama e com o desenvolvimento dos personagens.\"\n    },\n    {\n      \"tema\": \"Trilha sonora e fotografia ruins\",\n      \"mencoes_aproximadas\": 7,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Algumas reviews apontam que a fotografia é monótona e a trilha sonora não contribui para a tensão ou para o ritmo do filme.\"\n    },\n    {\n      \"tema\": \"Expectativa versus realidade\",\n      \"mencoes_aproximadas\": 6,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Há críticas sobre o filme não corresponder às altas expectativas devido à sua reputação, sendo considerado superestimado e sem a originalidade prometida.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews negativas apontam que o filme é arrastado, entediante e com uma reviravolta previsível que não gera impacto. A atuação de Kevin Spacey e a direção de Bryan Singer também são criticadas, além de personagens pouco cativantes e uma trilha sonora e fotografia que não sustentam o ritmo.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado",
+   "finish_reason": "stop",
+   "latencia_s": 85.72,
+   "leitura_prompt_s": 6.664,
+   "geracao_s": 76.907,
+   "carga_s": 0.005,
+   "prompt_eval_count": 4710,
+   "eval_count": 662
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

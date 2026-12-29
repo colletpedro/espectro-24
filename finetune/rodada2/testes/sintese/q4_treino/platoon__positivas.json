@@ -1,0 +1,149 @@
+{
+ "variante": "q4_treino",
+ "quant": "q4_k_m",
+ "prompt": "treino",
+ "modelo": "espectro-qwen3-8b-treinado",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado",
+  "gguf_sha256": "e488697e7215f12c35c7fdfe9206a5af4438bfe47512a91a8698ad98cdcd6eac"
+ },
+ "slug": "platoon",
+ "bucket": "positivas",
+ "num_ctx": 11264,
+ "tokens_prompt_plano": 6825,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "c3fc5682985aca2874c592803fc9bf12235d016ae89c624532c8d603791da73c",
+ "user_sha256": "73960c2e0ca5dff903d5d4c14dfdfb8fa5f33d9c8451201cd8fb5dfc977e3d74",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.52,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.16015625,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-23T05:36:27+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuações marcantes",
+    "mencoes_aproximadas": 28,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As atuações do elenco, especialmente as de Willem Dafoe e Tom Berenger, são destacadas como um dos pilares da força do filme. A química entre os atores e a profundidade dos personagens são mencionadas como fatores que tornam a experiência emocionante e imersiva.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As atuações do elenco, especialmente as de Willem Dafoe e Tom Berenger, são frequentemente destacadas como um dos pilares da força do filme. A química entre os atores e a profundidade dos personagens são mencionadas como fatores que tornam a experiência emocionante e imersiva.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e atmosfera",
+    "mencoes_aproximadas": 25,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia e a atmosfera da guerra são descritas como imersivas e realistas, transmitindo a sensação de um ambiente hostil e opressivo. A utilização da luz natural e a captura do cenário tropical contribuem para um retrato sombrio e opressivo da guerra.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Música e trilha sonora",
+    "mencoes_aproximadas": 20,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A trilha sonora, incluindo a famosa peça Adagio for Strings de Samuel Barber, é elogiada por sua capacidade de intensificar a emoção e criar um clima sombrio. A música é mencionada como um dos elementos que tornam a experiência ainda mais intensa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A trilha sonora, incluindo a famosa peça Adagio for Strings de Samuel Barber, é frequentemente elogiada por sua capacidade de intensificar a emoção e criar um clima sombrio. A música é mencionada como um dos elementos que tornam a experiência ainda mais intensa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e crítica à guerra",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O roteiro é visto como uma crítica profunda à guerra, mostrando a brutalidade e a falta de sentido da intervenção americana. A abordagem realista e a falta de glorificação do heroísmo são pontos que ressaltam a profundidade da obra.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e narrativa",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O ritmo e a narrativa são descritos como envolventes, com uma construção que mantém o interesse até o final. A trama é bem estruturada e capaz de equilibrar ação e reflexão sobre as consequências da guerra.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Impacto emocional",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O impacto emocional do filme é mencionado, com espectadores relatando que a experiência é difícil de esquecer e que a obra provoca sentimentos intensos, como tristeza, raiva e solidariedade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O impacto emocional do filme é frequentemente mencionado, com muitos espectadores relatando que a experiência é difícil de esquecer e que a obra provoca sentimentos intensos, como tristeza, raiva e solidariedade.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam o poder emocional e a abordagem realista do filme, com elogios à atuação, à fotografia e à trilha sonora. Este grupo considera a obra um marco na crítica à guerra e na retratando a complexidade da experiência de soldados.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 106.5,
+ "memoria": {
+  "ram_usada_gb": 10.24,
+  "ram_livre_min_gb": 4.95,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.5
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "c3fc5682985aca2874c592803fc9bf12235d016ae89c624532c8d603791da73c",
+   "texto": "{\n  \"bucket\": \"positivas\",\n  \"temas\": [\n    {\n      \"tema\": \"Atuações marcantes\",\n      \"mencoes_aproximadas\": 28,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"As atuações do elenco, especialmente as de Willem Dafoe e Tom Berenger, são frequentemente destacadas como um dos pilares da força do filme. A química entre os atores e a profundidade dos personagens são mencionadas como fatores que tornam a experiência emocionante e imersiva.\"\n    },\n    {\n      \"tema\": \"Fotografia e atmosfera\",\n      \"mencoes_aproximadas\": 25,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A fotografia e a atmosfera da guerra são descritas como imersivas e realistas, transmitindo a sensação de um ambiente hostil e opressivo. A utilização da luz natural e a captura do cenário tropical contribuem para um retrato sombrio e opressivo da guerra.\"\n    },\n    {\n      \"tema\": \"Música e trilha sonora\",\n      \"mencoes_aproximadas\": 20,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A trilha sonora, incluindo a famosa peça Adagio for Strings de Samuel Barber, é frequentemente elogiada por sua capacidade de intensificar a emoção e criar um clima sombrio. A música é mencionada como um dos elementos que tornam a experiência ainda mais intensa.\"\n    },\n    {\n      \"tema\": \"Roteiro e crítica à guerra\",\n      \"mencoes_aproximadas\": 18,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"O roteiro é visto como uma crítica profunda à guerra, mostrando a brutalidade e a falta de sentido da intervenção americana. A abordagem realista e a falta de glorificação do heroísmo são pontos que ressaltam a profundidade da obra.\"\n    },\n    {\n      \"tema\": \"Ritmo e narrativa\",\n      \"mencoes_aproximadas\": 15,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"O ritmo e a narrativa são descritos como envolventes, com uma construção que mantém o interesse até o final. A trama é bem estruturada e capaz de equilibrar ação e reflexão sobre as consequências da guerra.\"\n    },\n    {\n      \"tema\": \"Impacto emocional\",\n      \"mencoes_aproximadas\": 14,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"O impacto emocional do filme é frequentemente mencionado, com muitos espectadores relatando que a experiência é difícil de esquecer e que a obra provoca sentimentos intensos, como tristeza, raiva e solidariedade.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews positivas destacam o poder emocional e a abordagem realista do filme, com elogios à atuação, à fotografia e à trilha sonora. Este grupo considera a obra um marco na crítica à guerra e na retratando a complexidade da experiência de soldados.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado",
+   "finish_reason": "stop",
+   "latencia_s": 106.5,
+   "leitura_prompt_s": 8.717,
+   "geracao_s": 95.577,
+   "carga_s": 0.006,
+   "prompt_eval_count": 6825,
+   "eval_count": 787
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

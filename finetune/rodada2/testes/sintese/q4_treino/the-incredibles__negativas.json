@@ -1,0 +1,149 @@
+{
+ "variante": "q4_treino",
+ "quant": "q4_k_m",
+ "prompt": "treino",
+ "modelo": "espectro-qwen3-8b-treinado",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado",
+  "gguf_sha256": "e488697e7215f12c35c7fdfe9206a5af4438bfe47512a91a8698ad98cdcd6eac"
+ },
+ "slug": "the-incredibles",
+ "bucket": "negativas",
+ "num_ctx": 10240,
+ "tokens_prompt_plano": 5903,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "0f86c66705c3808593fa15384267b03cfc245e619517b83920e52297b01ddb67",
+ "user_sha256": "f014469fc4c0c603214d497f38c099337bd7e9725445d47469325e7ee71e6f70",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.52,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.16015625,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-23T05:19:00+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuações e personagens deslocados",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 24,
+    "exemplo_parafraseado": "Reviews criticam a falta de química entre os personagens e a atuação pouco convincente, especialmente a de Mr. Incredible, que parece pouco desenvolvido e sem evolução.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews criticam a falta de química entre os personagens e a atuação pouco convincente, especialmente a de Mr. Incredible, que parece pouco desenvolvido e sem evolução.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro fraco e desenvolvimento insuficiente",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 24,
+    "exemplo_parafraseado": "Reviews apontam que o roteiro é previsível, pouco explorado e que os temas apresentados são mal desenvolvidos, resultando em uma narrativa vazia.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que o roteiro é previsível, pouco explorado e que os temas apresentados são mal desenvolvidos, resultando em uma narrativa vazia.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e animação desagradáveis",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 24,
+    "exemplo_parafraseado": "Espectadores reclamam que a animação é ruim, com arte digital que soa antiga e que as cenas são desagradáveis à vista.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Alguns espectadores reclamam que a animação é ruim, com arte digital que soa antiga e que as cenas são desagradáveis à vista.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento e tédio",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 24,
+    "exemplo_parafraseado": "Reviews mencionam que o filme se arrasta e que é difícil manter o interesse durante toda a duração, resultando em tédio.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews mencionam que o filme se arrasta e que é difícil manter o interesse durante toda a duração, resultando em tédio.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Racismo e estereótipo de gênero",
+    "mencoes_aproximadas": 3,
+    "n_reviews_analisadas": 24,
+    "exemplo_parafraseado": "Reviews criticam o filme por ser racista e por perpetuar estereótipos de gênero, especialmente em relação à representação de mulheres e à dinâmica familiar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews criticam o filme por ser racista e por perpetuar estereótipos de gênero, especialmente em relação à representação de mulheres e à dinâmica familiar.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagem do marido infiel e desprezador",
+    "mencoes_aproximadas": 3,
+    "n_reviews_analisadas": 24,
+    "exemplo_parafraseado": "Reviews destacam a irritação com o personagem do marido, que é descrito como infiel, desprezador e negligente em relação à família.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews destacam a irritação com o personagem do marido, que é descrito como infiel, desprezador e negligente em relação à família.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas apontam para problemas de roteiro fraco, desenvolvimento insuficiente e animação desagradável, além de críticas a estereótipos e personagens pouco convincentes. Este grupo destaca também a impressão de que o filme é lento e pouco envolvente.",
+  "n_validas": 24,
+  "n_analisadas": 24,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 89.0,
+ "memoria": {
+  "ram_usada_gb": 9.26,
+  "ram_livre_min_gb": 5.93,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.46
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "0f86c66705c3808593fa15384267b03cfc245e619517b83920e52297b01ddb67",
+   "texto": "{\n  \"bucket\": \"negativas\",\n  \"temas\": [\n    {\n      \"tema\": \"Atuações e personagens deslocados\",\n      \"mencoes_aproximadas\": 6,\n      \"n_reviews_analisadas\": 24,\n      \"exemplo_parafraseado\": \"Algumas reviews criticam a falta de química entre os personagens e a atuação pouco convincente, especialmente a de Mr. Incredible, que parece pouco desenvolvido e sem evolução.\"\n    },\n    {\n      \"tema\": \"Roteiro fraco e desenvolvimento insuficiente\",\n      \"mencoes_aproximadas\": 5,\n      \"n_reviews_analisadas\": 24,\n      \"exemplo_parafraseado\": \"Várias reviews apontam que o roteiro é previsível, pouco explorado e que os temas apresentados são mal desenvolvidos, resultando em uma narrativa vazia.\"\n    },\n    {\n      \"tema\": \"Fotografia e animação desagradáveis\",\n      \"mencoes_aproximadas\": 5,\n      \"n_reviews_analisadas\": 24,\n      \"exemplo_parafraseado\": \"Alguns espectadores reclamam que a animação é ruim, com arte digital que soa antiga e que as cenas são desagradáveis à vista.\"\n    },\n    {\n      \"tema\": \"Ritmo lento e tédio\",\n      \"mencoes_aproximadas\": 4,\n      \"n_reviews_analisadas\": 24,\n      \"exemplo_parafraseado\": \"Diversas reviews mencionam que o filme se arrasta e que é difícil manter o interesse durante toda a duração, resultando em tédio.\"\n    },\n    {\n      \"tema\": \"Racismo e estereótipo de gênero\",\n      \"mencoes_aproximadas\": 3,\n      \"n_reviews_analisadas\": 24,\n      \"exemplo_parafraseado\": \"Algumas reviews criticam o filme por ser racista e por perpetuar estereótipos de gênero, especialmente em relação à representação de mulheres e à dinâmica familiar.\"\n    },\n    {\n      \"tema\": \"Personagem do marido infiel e desprezador\",\n      \"mencoes_aproximadas\": 3,\n      \"n_reviews_analisadas\": 24,\n      \"exemplo_parafraseado\": \"Várias reviews destacam a irritação com o personagem do marido, que é descrito como infiel, desprezador e negligente em relação à família.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews negativas apontam para problemas de roteiro fraco, desenvolvimento insuficiente e animação desagradável, além de críticas a estereótipos e personagens pouco convincentes. Este grupo destaca também a impressão de que o filme é lento e pouco envolvente.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado",
+   "finish_reason": "stop",
+   "latencia_s": 88.89,
+   "leitura_prompt_s": 8.294,
+   "geracao_s": 78.428,
+   "carga_s": 0.005,
+   "prompt_eval_count": 5903,
+   "eval_count": 667
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

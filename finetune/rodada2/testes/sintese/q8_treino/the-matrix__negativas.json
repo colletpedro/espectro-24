@@ -1,0 +1,149 @@
+{
+ "variante": "q8_treino",
+ "quant": "q8_0",
+ "prompt": "treino",
+ "modelo": "espectro-qwen3-8b-treinado-q80",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado-q80",
+  "gguf_sha256": "74b1b34957dd56cca6e40814fb56851f04f6b378a19e1a123e63cbd90f071086"
+ },
+ "slug": "the-matrix",
+ "bucket": "negativas",
+ "num_ctx": 9216,
+ "tokens_prompt_plano": 4505,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "0f86c66705c3808593fa15384267b03cfc245e619517b83920e52297b01ddb67",
+ "user_sha256": "30a1bbb542fe41493138b55184a80e1c18a9e92cdc3c7bac541899e9bf3e5951",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.31,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1611328125,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-23T14:04:53+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e tédio",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "Reviews reclamam que o filme é muito longo e arrastado, com cenas que se estendem sem necessidade, fazendo com que o espectador perca o interesse e se sinta entediado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews reclamam que o filme é muito longo e arrastado, com cenas que se estendem sem necessidade, fazendo com que o espectador perca o interesse e se sinta entediado.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro confuso e falta de profundidade",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "Pessoas criticam o roteiro por ser confuso e não desenvolver ideias de forma coesa, com diálogos explicativos e uma mensagem pouco clara ou que soa vazia.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas pessoas criticam o roteiro por ser confuso e não desenvolver ideias de forma coesa, com diálogos explicativos e uma mensagem pouco clara ou que soa vazia.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações fracas e personagens pouco carismáticos",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "Reviews apontam que as atuações são fracas, especialmente a de Keanu Reeves, e que os personagens são difíceis de se importar, o que prejudica a conexão emocional.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews apontam que as atuações são fracas, especialmente a de Keanu Reeves, e que os personagens são difíceis de se importar, o que prejudica a conexão emocional.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Excesso de ação e cenas repetitivas",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "O grupo destaca que há uma quantidade excessiva de cenas de ação, muitas delas repetitivas e sem variação, o que torna a experiência cansativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Falta de química romântica e romance mal desenvolvido",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "Reviews comentam que o romance entre os personagens principais é apressado e sem química, com um desenvolvimento que não convence.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews comentam que o romance entre os personagens principais é apressado e sem química, com um desenvolvimento que não convence.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Efeitos visuais e CGI desgastados",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "Pessoas consideram os efeitos visuais e o CGI datados, especialmente em comparação com filmes mais recentes, o que faz com que a experiência soe antiquada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas pessoas consideram os efeitos visuais e o CGI datados, especialmente em comparação com filmes mais recentes, o que faz com que a experiência soe antiquada.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas apontam principalmente para um ritmo lento e tédio, roteiro confuso e falta de profundidade, além de atuações e personagens pouco carismáticos. Este grupo também critica o excesso de ação, a falta de química romântica e os efeitos visuais desgastados.",
+  "n_validas": 33,
+  "n_analisadas": 33,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 184.9,
+ "memoria": {
+  "ram_usada_gb": 12.06,
+  "ram_livre_min_gb": 3.14,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.32
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "0f86c66705c3808593fa15384267b03cfc245e619517b83920e52297b01ddb67",
+   "texto": "{\n  \"bucket\": \"negativas\",\n  \"temas\": [\n    {\n      \"tema\": \"Ritmo lento e tédio\",\n      \"mencoes_aproximadas\": 18,\n      \"n_reviews_analisadas\": 33,\n      \"exemplo_parafraseado\": \"Várias reviews reclamam que o filme é muito longo e arrastado, com cenas que se estendem sem necessidade, fazendo com que o espectador perca o interesse e se sinta entediado.\"\n    },\n    {\n      \"tema\": \"Roteiro confuso e falta de profundidade\",\n      \"mencoes_aproximadas\": 15,\n      \"n_reviews_analisadas\": 33,\n      \"exemplo_parafraseado\": \"Muitas pessoas criticam o roteiro por ser confuso e não desenvolver ideias de forma coesa, com diálogos explicativos e uma mensagem pouco clara ou que soa vazia.\"\n    },\n    {\n      \"tema\": \"Atuações fracas e personagens pouco carismáticos\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 33,\n      \"exemplo_parafraseado\": \"Algumas reviews apontam que as atuações são fracas, especialmente a de Keanu Reeves, e que os personagens são difíceis de se importar, o que prejudica a conexão emocional.\"\n    },\n    {\n      \"tema\": \"Excesso de ação e cenas repetitivas\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 33,\n      \"exemplo_parafraseado\": \"O grupo destaca que há uma quantidade excessiva de cenas de ação, muitas delas repetitivas e sem variação, o que torna a experiência cansativa.\"\n    },\n    {\n      \"tema\": \"Falta de química romântica e romance mal desenvolvido\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 33,\n      \"exemplo_parafraseado\": \"Várias reviews comentam que o romance entre os personagens principais é apressado e sem química, com um desenvolvimento que não convence.\"\n    },\n    {\n      \"tema\": \"Efeitos visuais e CGI desgastados\",\n      \"mencoes_aproximadas\": 7,\n      \"n_reviews_analisadas\": 33,\n      \"exemplo_parafraseado\": \"Algumas pessoas consideram os efeitos visuais e o CGI datados, especialmente em comparação com filmes mais recentes, o que faz com que a experiência soe antiquada.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews negativas apontam principalmente para um ritmo lento e tédio, roteiro confuso e falta de profundidade, além de atuações e personagens pouco carismáticos. Este grupo também critica o excesso de ação, a falta de química romântica e os efeitos visuais desgastados.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado-q80",
+   "finish_reason": "stop",
+   "latencia_s": 184.91,
+   "leitura_prompt_s": 7.384,
+   "geracao_s": 175.371,
+   "carga_s": 0.005,
+   "prompt_eval_count": 4505,
+   "eval_count": 710
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

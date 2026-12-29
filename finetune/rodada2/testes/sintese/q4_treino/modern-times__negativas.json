@@ -1,0 +1,149 @@
+{
+ "variante": "q4_treino",
+ "quant": "q4_k_m",
+ "prompt": "treino",
+ "modelo": "espectro-qwen3-8b-treinado",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado",
+  "gguf_sha256": "e488697e7215f12c35c7fdfe9206a5af4438bfe47512a91a8698ad98cdcd6eac"
+ },
+ "slug": "modern-times",
+ "bucket": "negativas",
+ "num_ctx": 11264,
+ "tokens_prompt_plano": 6731,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "0f86c66705c3808593fa15384267b03cfc245e619517b83920e52297b01ddb67",
+ "user_sha256": "f4788fb46fb48cb4b1d32f178cc94f5d2271b953d55ff0e251a87f81c22f9b7d",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.52,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.16015625,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-23T05:29:48+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e repetitivo",
+    "mencoes_aproximadas": 20,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews reclamam que o filme se arrasta por quase duas horas, com cenas que se repetem demais e sem avanço significativo, tornando a experiência entediante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews reclamam que o filme se arrasta por quase duas horas, com cenas que se repetem demais e sem avanço significativo, tornando a experiência entediante.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor físico e slapstick",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo critica o estilo de humor físico e o slapstick, considerando as piadas antiquadas, repetitivas e pouco divertidas, especialmente em comparação com outras comédias do período.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de enredo e desenvolvimento",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas dizem que a trama é fraca, sem profundidade, e que os personagens não se desenvolvem, deixando a história sem impacto emocional ou intelectual.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas pessoas dizem que a trama é fraca, sem profundidade, e que os personagens não se desenvolvem, deixando a história sem impacto emocional ou intelectual.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro sem nuances",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Há críticas apontando que a crítica social é simplista, reduzida e falta de complexidade, não dialogando de forma eficaz com as questões do tempo presente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tédio e sono",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores relatam que tiveram vontade de dormir durante a exibição, pois a falta de diálogos e o ritmo arrastado tornaram a experiência desagradável e cansativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Vários espectadores relatam que tiveram vontade de dormir durante a exibição, pois a falta de diálogos e o ritmo arrastado tornaram a experiência desagradável e cansativa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação e físico do protagonista",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews mencionam que a atuação de Chaplin, apesar de técnica, é irritante ou cansativa, com movimentos excessivos e uma expressão facial que dificulta a conexão emocional.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews mencionam que a atuação de Chaplin, apesar de técnica, é irritante ou cansativa, com movimentos excessivos e uma expressão facial que dificulta a conexão emocional.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas destacam principalmente o ritmo lento e a repetição como problemas recorrentes, além de criticarem o humor físico e a falta de enredo. Este grupo também aponta que a crítica social é simplista e que o filme é tedioso, mesmo para quem respeita a obra de Chaplin.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 99.9,
+ "memoria": {
+  "ram_usada_gb": 12.09,
+  "ram_livre_min_gb": 3.11,
+  "ws_ollama_gb": 0.21,
+  "vram_gb": 2.5
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "0f86c66705c3808593fa15384267b03cfc245e619517b83920e52297b01ddb67",
+   "texto": "{\n  \"bucket\": \"negativas\",\n  \"temas\": [\n    {\n      \"tema\": \"Ritmo lento e repetitivo\",\n      \"mencoes_aproximadas\": 20,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Várias reviews reclamam que o filme se arrasta por quase duas horas, com cenas que se repetem demais e sem avanço significativo, tornando a experiência entediante.\"\n    },\n    {\n      \"tema\": \"Humor físico e slapstick\",\n      \"mencoes_aproximadas\": 18,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Este grupo critica o estilo de humor físico e o slapstick, considerando as piadas antiquadas, repetitivas e pouco divertidas, especialmente em comparação com outras comédias do período.\"\n    },\n    {\n      \"tema\": \"Falta de enredo e desenvolvimento\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Algumas pessoas dizem que a trama é fraca, sem profundidade, e que os personagens não se desenvolvem, deixando a história sem impacto emocional ou intelectual.\"\n    },\n    {\n      \"tema\": \"Roteiro sem nuances\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Há críticas apontando que a crítica social é simplista, reduzida e falta de complexidade, não dialogando de forma eficaz com as questões do tempo presente.\"\n    },\n    {\n      \"tema\": \"Tédio e sono\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Vários espectadores relatam que tiveram vontade de dormir durante a exibição, pois a falta de diálogos e o ritmo arrastado tornaram a experiência desagradável e cansativa.\"\n    },\n    {\n      \"tema\": \"Atuação e físico do protagonista\",\n      \"mencoes_aproximadas\": 7,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Algumas reviews mencionam que a atuação de Chaplin, apesar de técnica, é irritante ou cansativa, com movimentos excessivos e uma expressão facial que dificulta a conexão emocional.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews negativas destacam principalmente o ritmo lento e a repetição como problemas recorrentes, além de criticarem o humor físico e a falta de enredo. Este grupo também aponta que a crítica social é simplista e que o filme é tedioso, mesmo para quem respeita a obra de Chaplin.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado",
+   "finish_reason": "stop",
+   "latencia_s": 99.92,
+   "leitura_prompt_s": 9.598,
+   "geracao_s": 81.768,
+   "carga_s": 6.478,
+   "prompt_eval_count": 6731,
+   "eval_count": 677
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

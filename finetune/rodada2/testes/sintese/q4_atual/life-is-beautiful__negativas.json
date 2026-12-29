@@ -1,0 +1,149 @@
+{
+ "variante": "q4_atual",
+ "quant": "q4_k_m",
+ "prompt": "atual",
+ "modelo": "espectro-qwen3-8b-treinado",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado",
+  "gguf_sha256": "e488697e7215f12c35c7fdfe9206a5af4438bfe47512a91a8698ad98cdcd6eac"
+ },
+ "slug": "life-is-beautiful",
+ "bucket": "negativas",
+ "num_ctx": 16384,
+ "tokens_prompt_plano": 11124,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+ "user_sha256": "e8ed91d5413669642b87ae43937dcc2f942a37d6398da51b7a36994727b3ae9b",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.88,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1611328125,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-23T06:42:53+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Mistura de humor e Holocausto",
+    "mencoes_aproximadas": 32,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas criticam a tentativa de tratar um evento histórico trágico com humor, considerando que isso desumaniza a tragédia e ofende a memória das vítimas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de respeito à história real",
+    "mencoes_aproximadas": 28,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que o filme simplifica demais a realidade do Holocausto, o que é visto como uma abordagem desrespeitosa e imatura.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que o filme simplifica demais a realidade do Holocausto, o que é visto como uma abordagem desrespeitosa e imatura.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor infantil e cômico excessivo",
+    "mencoes_aproximadas": 25,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticos consideram o humor do protagonista excessivamente infantil e artificial, gerando desconforto e irritação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos críticos consideram o humor do protagonista excessivamente infantil e artificial, gerando desconforto e irritação.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e performance de Roberto Benigni",
+    "mencoes_aproximadas": 20,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews negativas mencionam que a atuação de Roberto Benigni é cansativa e pouco engraçada, tornando o filme tedioso.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews negativas mencionam que a atuação de Roberto Benigni é cansativa e pouco engraçada, tornando o filme tedioso.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de tensão e dramatismo",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticas apontam que o filme não consegue criar tensão ou dramatismo suficiente, deixando a experiência vazia e sem impacto.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tratamento do Holocausto como trama secundária",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews criticam a forma como o Holocausto é apresentado de forma secundária, sem explorar adequadamente as consequências e o horror do evento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews criticam a forma como o Holocausto é apresentado de forma secundária, sem explorar adequadamente as consequências e o horror do evento.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas destacam a falta de respeito ao tratamento do Holocausto e a abordagem humorística excessiva como principais pontos de crítica. Muitos espectadores consideram que o filme simplifica demais a história e não consegue equilibrar o humor com a seriedade do tema.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 119.4,
+ "memoria": {
+  "ram_usada_gb": 8.85,
+  "ram_livre_min_gb": 6.34,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.51
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "texto": "{\n  \"bucket\": \"negativas\",\n  \"temas\": [\n    {\n      \"tema\": \"Mistura de humor e Holocausto\",\n      \"mencoes_aproximadas\": 32,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"As reviews negativas criticam a tentativa de tratar um evento histórico trágico com humor, considerando que isso desumaniza a tragédia e ofende a memória das vítimas.\"\n    },\n    {\n      \"tema\": \"Falta de respeito à história real\",\n      \"mencoes_aproximadas\": 28,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Várias reviews apontam que o filme simplifica demais a realidade do Holocausto, o que é visto como uma abordagem desrespeitosa e imatura.\"\n    },\n    {\n      \"tema\": \"Humor infantil e cômico excessivo\",\n      \"mencoes_aproximadas\": 25,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Muitos críticos consideram o humor do protagonista excessivamente infantil e artificial, gerando desconforto e irritação.\"\n    },\n    {\n      \"tema\": \"Atuações e performance de Roberto Benigni\",\n      \"mencoes_aproximadas\": 20,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Algumas reviews negativas mencionam que a atuação de Roberto Benigni é cansativa e pouco engraçada, tornando o filme tedioso.\"\n    },\n    {\n      \"tema\": \"Falta de tensão e dramatismo\",\n      \"mencoes_aproximadas\": 18,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Críticas apontam que o filme não consegue criar tensão ou dramatismo suficiente, deixando a experiência vazia e sem impacto.\"\n    },\n    {\n      \"tema\": \"Tratamento do Holocausto como trama secundária\",\n      \"mencoes_aproximadas\": 15,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Algumas reviews criticam a forma como o Holocausto é apresentado de forma secundária, sem explorar adequadamente as consequências e o horror do evento.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews negativas destacam a falta de respeito ao tratamento do Holocausto e a abordagem humorística excessiva como principais pontos de crítica. Muitos espectadores consideram que o filme simplifica demais a história e não consegue equilibrar o humor com a seriedade do tema.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado",
+   "finish_reason": "stop",
+   "latencia_s": 119.39,
+   "leitura_prompt_s": 16.732,
+   "geracao_s": 96.034,
+   "carga_s": 4.535,
+   "prompt_eval_count": 11124,
+   "eval_count": 647
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

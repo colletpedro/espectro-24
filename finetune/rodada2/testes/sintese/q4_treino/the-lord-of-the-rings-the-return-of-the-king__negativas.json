@@ -1,0 +1,149 @@
+{
+ "variante": "q4_treino",
+ "quant": "q4_k_m",
+ "prompt": "treino",
+ "modelo": "espectro-qwen3-8b-treinado",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado",
+  "gguf_sha256": "e488697e7215f12c35c7fdfe9206a5af4438bfe47512a91a8698ad98cdcd6eac"
+ },
+ "slug": "the-lord-of-the-rings-the-return-of-the-king",
+ "bucket": "negativas",
+ "num_ctx": 10240,
+ "tokens_prompt_plano": 5565,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "0f86c66705c3808593fa15384267b03cfc245e619517b83920e52297b01ddb67",
+ "user_sha256": "0caab76d31c3b74e5210e9d7e877c6a63c3d481571c06db27ef7ff47c3b37f54",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.52,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.16015625,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-23T05:20:29+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Duração excessiva e ritmo lento",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "Espectadores consideram que a trilogia demora demais para chegar ao desfecho, com cenas de batalha repetitivas e um ritmo que parece prolongar desnecessariamente a experiência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos espectadores consideram que a trilogia demora demais para chegar ao desfecho, com cenas de batalha repetitivas e um ritmo que parece prolongar desnecessariamente a experiência.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de desenvolvimento dos personagens",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "As reviews apontam que os personagens são rasteiros e que nenhum deles gera empatia, com desenvolvimento superficial e relações que parecem superficiais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro fraco e falta de tensão",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "O roteiro é criticado por ser previsível e fraco, com uma falta de tensão que faz as cenas de batalha parecerem sem perigo real.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações medíocres e direção repetitiva",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "As atuações são descritas como fracassadas e a direção de Peter Jackson é considerada repetitiva e sem suspense.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Efeitos visuais e CGI questionados",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "Espectadores criticam os efeitos visuais e o CGI, considerando-os bons para a época, mas insuficientes para sustentar a trilogia.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Alguns espectadores criticam os efeitos visuais e o CGI, considerando-os bons para a época, mas insuficientes para sustentar a trilogia.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Final sem sentido e desfecho arrastado",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "A conclusão é vista como confusa e prolongada, com múltiplos finais que não justificam a longa duração.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas destacam principalmente a duração excessiva, o ritmo lento e a falta de desenvolvimento dos personagens. Muitos espectadores criticam o roteiro fraco e a direção repetitiva, considerando a trilogia arrastada e sem tensão.",
+  "n_validas": 30,
+  "n_analisadas": 30,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 87.0,
+ "memoria": {
+  "ram_usada_gb": 9.86,
+  "ram_livre_min_gb": 5.33,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.46
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "0f86c66705c3808593fa15384267b03cfc245e619517b83920e52297b01ddb67",
+   "texto": "{\n  \"bucket\": \"negativas\",\n  \"temas\": [\n    {\n      \"tema\": \"Duração excessiva e ritmo lento\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 30,\n      \"exemplo_parafraseado\": \"Muitos espectadores consideram que a trilogia demora demais para chegar ao desfecho, com cenas de batalha repetitivas e um ritmo que parece prolongar desnecessariamente a experiência.\"\n    },\n    {\n      \"tema\": \"Falta de desenvolvimento dos personagens\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 30,\n      \"exemplo_parafraseado\": \"As reviews apontam que os personagens são rasteiros e que nenhum deles gera empatia, com desenvolvimento superficial e relações que parecem superficiais.\"\n    },\n    {\n      \"tema\": \"Roteiro fraco e falta de tensão\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 30,\n      \"exemplo_parafraseado\": \"O roteiro é criticado por ser previsível e fraco, com uma falta de tensão que faz as cenas de batalha parecerem sem perigo real.\"\n    },\n    {\n      \"tema\": \"Atuações medíocres e direção repetitiva\",\n      \"mencoes_aproximadas\": 7,\n      \"n_reviews_analisadas\": 30,\n      \"exemplo_parafraseado\": \"As atuações são descritas como fracassadas e a direção de Peter Jackson é considerada repetitiva e sem suspense.\"\n    },\n    {\n      \"tema\": \"Efeitos visuais e CGI questionados\",\n      \"mencoes_aproximadas\": 5,\n      \"n_reviews_analisadas\": 30,\n      \"exemplo_parafraseado\": \"Alguns espectadores criticam os efeitos visuais e o CGI, considerando-os bons para a época, mas insuficientes para sustentar a trilogia.\"\n    },\n    {\n      \"tema\": \"Final sem sentido e desfecho arrastado\",\n      \"mencoes_aproximadas\": 4,\n      \"n_reviews_analisadas\": 30,\n      \"exemplo_parafraseado\": \"A conclusão é vista como confusa e prolongada, com múltiplos finais que não justificam a longa duração.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews negativas destacam principalmente a duração excessiva, o ritmo lento e a falta de desenvolvimento dos personagens. Muitos espectadores criticam o roteiro fraco e a direção repetitiva, considerando a trilogia arrastada e sem tensão.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado",
+   "finish_reason": "stop",
+   "latencia_s": 86.78,
+   "leitura_prompt_s": 6.965,
+   "geracao_s": 77.631,
+   "carga_s": 0.004,
+   "prompt_eval_count": 5565,
+   "eval_count": 654
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

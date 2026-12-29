@@ -1,0 +1,149 @@
+{
+ "variante": "q4_atual",
+ "quant": "q4_k_m",
+ "prompt": "atual",
+ "modelo": "espectro-qwen3-8b-treinado",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado",
+  "gguf_sha256": "e488697e7215f12c35c7fdfe9206a5af4438bfe47512a91a8698ad98cdcd6eac"
+ },
+ "slug": "once-upon-a-time-in-the-west",
+ "bucket": "positivas",
+ "num_ctx": 11264,
+ "tokens_prompt_plano": 7092,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+ "user_sha256": "7a7f7a5379c3f606422fabb41a516af8b58bed37d6f051f41ae78d4dcb51f45a",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.88,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1611328125,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-23T06:25:40+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Trilha sonora e música de Ennio Morricone",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A música de Morricone é elogiada por criar uma atmosfera mágica e emocionante, sendo considerada um dos maiores pontos altos do filme e essencial para a narrativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A música de Morricone é frequentemente elogiada por criar uma atmosfera mágica e emocionante, sendo considerada um dos maiores pontos altos do filme e essencial para a narrativa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Direção de Sergio Leone e estilo visual",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A direção de Leone é amplamente elogiada por sua maestria em direção de imagens, composição de quadros e uso da lente lenta, que imergem o espectador na atmosfera do Velho Oeste.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e duração do filme",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews destacam que o ritmo é lento, mas isso é compensado pela qualidade do filme, e a duração de quase três horas não sente peso.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews destacam que o ritmo é lento, mas isso é compensado pela qualidade do filme, e a duração de quase três horas não sente peso.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e composição de quadros",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia é elogiada por sua beleza, com planos magníficos e uma paleta de cores que remetem ao deserto, reforçando a atmosfera do Velho Oeste.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e elenco",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As atuações são mencionadas como um dos pontos fortes, com destaque para o elenco principal, incluindo Henry Fonda e Charles Bronson.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As atuações são frequentemente mencionadas como um dos pontos fortes, com destaque para o elenco principal, incluindo Henry Fonda e Charles Bronson.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e desenvolvimento de personagens",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O roteiro é elogiado por sua maturidade e desenvolvimento de personagens, abordando temas como vingança, moral e poder, com uma trama que se desenvolve de forma envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a trilha sonora de Ennio Morricone, a direção visual de Sergio Leone e a fotografia como os principais elogios. Apesar de alguns comentarem que o ritmo é lento, a maioria considera o filme um dos melhores westerns de todos os tempos, com um elenco talentoso e um roteiro bem desenvolvido.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 99.3,
+ "memoria": {
+  "ram_usada_gb": 10.05,
+  "ram_livre_min_gb": 5.14,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.5
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "texto": "{\n  \"bucket\": \"positivas\",\n  \"temas\": [\n    {\n      \"tema\": \"Trilha sonora e música de Ennio Morricone\",\n      \"mencoes_aproximadas\": 18,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A música de Morricone é frequentemente elogiada por criar uma atmosfera mágica e emocionante, sendo considerada um dos maiores pontos altos do filme e essencial para a narrativa.\"\n    },\n    {\n      \"tema\": \"Direção de Sergio Leone e estilo visual\",\n      \"mencoes_aproximadas\": 16,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A direção de Leone é amplamente elogiada por sua maestria em direção de imagens, composição de quadros e uso da lente lenta, que imergem o espectador na atmosfera do Velho Oeste.\"\n    },\n    {\n      \"tema\": \"Ritmo e duração do filme\",\n      \"mencoes_aproximadas\": 14,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Algumas reviews destacam que o ritmo é lento, mas isso é compensado pela qualidade do filme, e a duração de quase três horas não sente peso.\"\n    },\n    {\n      \"tema\": \"Fotografia e composição de quadros\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A fotografia é elogiada por sua beleza, com planos magníficos e uma paleta de cores que remetem ao deserto, reforçando a atmosfera do Velho Oeste.\"\n    },\n    {\n      \"tema\": \"Atuações e elenco\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"As atuações são frequentemente mencionadas como um dos pontos fortes, com destaque para o elenco principal, incluindo Henry Fonda e Charles Bronson.\"\n    },\n    {\n      \"tema\": \"Roteiro e desenvolvimento de personagens\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"O roteiro é elogiado por sua maturidade e desenvolvimento de personagens, abordando temas como vingança, moral e poder, com uma trama que se desenvolve de forma envolvente.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews positivas destacam a trilha sonora de Ennio Morricone, a direção visual de Sergio Leone e a fotografia como os principais elogios. Apesar de alguns comentarem que o ritmo é lento, a maioria considera o filme um dos melhores westerns de todos os tempos, com um elenco talentoso e um roteiro bem desenvolvido.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado",
+   "finish_reason": "stop",
+   "latencia_s": 99.34,
+   "leitura_prompt_s": 9.953,
+   "geracao_s": 87.203,
+   "carga_s": 0.006,
+   "prompt_eval_count": 7092,
+   "eval_count": 715
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

@@ -1,0 +1,149 @@
+{
+ "variante": "q8_treino",
+ "quant": "q8_0",
+ "prompt": "treino",
+ "modelo": "espectro-qwen3-8b-treinado-q80",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado-q80",
+  "gguf_sha256": "74b1b34957dd56cca6e40814fb56851f04f6b378a19e1a123e63cbd90f071086"
+ },
+ "slug": "terminator-2-judgment-day",
+ "bucket": "negativas",
+ "num_ctx": 16384,
+ "tokens_prompt_plano": 10703,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "0f86c66705c3808593fa15384267b03cfc245e619517b83920e52297b01ddb67",
+ "user_sha256": "291e6f24a59a930afda66238dbc583f9974e3c8567e5b46bd2e8974442cdf907",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.8,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.166015625,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-28T19:23:35+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Duração e ritmo repetitivos",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que o filme é excessivamente longo e que o ritmo se torna repetitivo, com cenas de perseguição e confrontos que se sucedem de forma monótona, levando à fadiga e à necessidade de pausas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que o filme é excessivamente longo e que o ritmo se torna repetitivo, com cenas de perseguição e confrontos que se sucedem de forma monótona, levando à fadiga e à necessidade de pausas.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações problemáticas",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As atuações são criticadas, com destaque para a irritação causada pelo personagem adolescente e pela suposta falta de talento do elenco, especialmente em comparação com a performance de Linda Hamilton.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As atuações são frequentemente criticadas, com destaque para a irritação causada pelo personagem adolescente e pela suposta falta de talento do elenco, especialmente em comparação com a performance de Linda Hamilton.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e trama considerados fracos",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O roteiro é descrito como pouco desenvolvido, com ideias interessantes que não são exploradas adequadamente, e a trama soa arrastada ou sem profundidade, contribuindo para a sensação de que o filme não consegue engajar emocionalmente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Efeitos visuais e CGI",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Apesar dos efeitos visuais impressionantes para a época, espectadores consideram o CGI hoje em dia datado ou pouco convincente, e apontam falhas na qualidade da animação do T-1000.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Apesar dos efeitos visuais impressionantes para a época, alguns espectadores consideram o CGI hoje em dia datado ou pouco convincente, e apontam falhas na qualidade da animação do T-1000.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagem adolescente e comportamento",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O comportamento irritante e a voz do personagem adolescente são mencionados como pontos negativos, com espectadores considerando-o arrogante e pouco carismático.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O comportamento irritante e a voz do personagem adolescente são frequentemente mencionados como pontos negativos, com muitos espectadores considerando-o arrogante e pouco carismático.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparações desfavoráveis com o primeiro filme",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews afirmam que o filme não se compara bem ao original, sendo visto como inferior em termos de tensão, originalidade e profundidade, apesar de reconhecerem os avanços técnicos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews afirmam que o filme não se compara bem ao original, sendo visto como inferior em termos de tensão, originalidade e profundidade, apesar de reconhecerem os avanços técnicos.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas destacam principalmente a duração excessiva, o ritmo repetitivo e as atuações problemáticas, além de críticas ao roteiro e à trama. Este grupo também compara o filme desfavoravelmente com o primeiro da série e aponta defeitos nos efeitos visuais e no personagem adolescente.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 204.2,
+ "memoria": {
+  "ram_usada_gb": 12.73,
+  "ram_livre_min_gb": 2.46,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.44
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "0f86c66705c3808593fa15384267b03cfc245e619517b83920e52297b01ddb67",
+   "texto": "{\n  \"bucket\": \"negativas\",\n  \"temas\": [\n    {\n      \"tema\": \"Duração e ritmo repetitivos\",\n      \"mencoes_aproximadas\": 22,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Várias reviews apontam que o filme é excessivamente longo e que o ritmo se torna repetitivo, com cenas de perseguição e confrontos que se sucedem de forma monótona, levando à fadiga e à necessidade de pausas.\"\n    },\n    {\n      \"tema\": \"Atuações problemáticas\",\n      \"mencoes_aproximadas\": 14,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"As atuações são frequentemente criticadas, com destaque para a irritação causada pelo personagem adolescente e pela suposta falta de talento do elenco, especialmente em comparação com a performance de Linda Hamilton.\"\n    },\n    {\n      \"tema\": \"Roteiro e trama considerados fracos\",\n      \"mencoes_aproximadas\": 13,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"O roteiro é descrito como pouco desenvolvido, com ideias interessantes que não são exploradas adequadamente, e a trama soa arrastada ou sem profundidade, contribuindo para a sensação de que o filme não consegue engajar emocionalmente.\"\n    },\n    {\n      \"tema\": \"Efeitos visuais e CGI\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Apesar dos efeitos visuais impressionantes para a época, alguns espectadores consideram o CGI hoje em dia datado ou pouco convincente, e apontam falhas na qualidade da animação do T-1000.\"\n    },\n    {\n      \"tema\": \"Personagem adolescente e comportamento\",\n      \"mencoes_aproximadas\": 9,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"O comportamento irritante e a voz do personagem adolescente são frequentemente mencionados como pontos negativos, com muitos espectadores considerando-o arrogante e pouco carismático.\"\n    },\n    {\n      \"tema\": \"Comparações desfavoráveis com o primeiro filme\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Muitas reviews afirmam que o filme não se compara bem ao original, sendo visto como inferior em termos de tensão, originalidade e profundidade, apesar de reconhecerem os avanços técnicos.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews negativas destacam principalmente a duração excessiva, o ritmo repetitivo e as atuações problemáticas, além de críticas ao roteiro e à trama. Este grupo também compara o filme desfavoravelmente com o primeiro da série e aponta defeitos nos efeitos visuais e no personagem adolescente.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado-q80",
+   "finish_reason": "stop",
+   "latencia_s": 204.16,
+   "leitura_prompt_s": 19.798,
+   "geracao_s": 182.065,
+   "carga_s": 0.015,
+   "prompt_eval_count": 10703,
+   "eval_count": 739
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

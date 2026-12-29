@@ -1,0 +1,149 @@
+{
+ "variante": "q6_treino",
+ "quant": "q6_k",
+ "prompt": "treino",
+ "modelo": "espectro-qwen3-8b-treinado-q6k",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado-q6k",
+  "gguf_sha256": "c6aa89e21732d73f7ee7cc319147a82ab5054d48fcc2bde83de964887b0c44ab"
+ },
+ "slug": "the-lord-of-the-rings-the-two-towers",
+ "bucket": "positivas",
+ "num_ctx": 11264,
+ "tokens_prompt_plano": 6137,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "c3fc5682985aca2874c592803fc9bf12235d016ae89c624532c8d603791da73c",
+ "user_sha256": "cebe1299018100c59a2c0304d81d26398c0e5ae6e05ef73307b1fcdd214803b3",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 9.35,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1611328125,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-28T14:37:04+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Batalha de Helm's Deep",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews positivas destacam a batalha de Helms Deep como um dos momentos mais impressionantes do filme, com ação épica e uma longa duração que contribui para o clímax emocionante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": true,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews positivas apontam que o primeiro terço do filme é mais lento, mas que o segundo terço acelera e compensa o tempo gasto, especialmente com a batalha.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews positivas apontam que o primeiro terço do filme é mais lento, mas que o segundo terço acelera e compensa o tempo gasto, especialmente com a batalha.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e personagens",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As atuações são elogiadas, com destaque para o elenco de Aragorn, Legolas e Gimli, e para a performance de Andy Serkis como Gollum.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As atuações são frequentemente elogiadas, com destaque para o elenco de Aragorn, Legolas e Gimli, e para a performance de Andy Serkis como Gollum.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Efeitos visuais e CGI",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Os efeitos visuais e a tecnologia de animação 3D são elogiados, embora reviews mencionem pequenos defeitos aqui e ali.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Os efeitos visuais e a tecnologia de animação 3D são elogiados, embora alguns reviews mencionem pequenos defeitos aqui e ali.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagem de Gollum",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Gollum é um dos personagens mais complexos e emocionantes, com uma arcada que gera emoções e momentos memoráveis.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Gollum é um dos personagens mais complexos e emocionantes, com uma arcada que gera muitas emoções e momentos memoráveis.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Última hora do filme",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A última parte do filme é descrita como a melhor, com um clímax épico que compensa o ritmo lento anterior.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A última parte do filme é frequentemente descrita como a melhor, com um clímax épico que compensa o ritmo lento anterior.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a batalha de Helm's Deep como um dos pontos altos, além de elogios ao ritmo e aos efeitos visuais. Apesar de alguns considerarem o início lento, a maioria aprecia a construção de tensão que leva ao clímax emocionante.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 119.8,
+ "memoria": {
+  "ram_usada_gb": 12.51,
+  "ram_livre_min_gb": 2.68,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.44
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "c3fc5682985aca2874c592803fc9bf12235d016ae89c624532c8d603791da73c",
+   "texto": "{\n  \"bucket\": \"positivas\",\n  \"temas\": [\n    {\n      \"tema\": \"Batalha de Helm's Deep\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"As reviews positivas destacam a batalha de Helm's Deep como um dos momentos mais impressionantes do filme, com ação épica e uma longa duração que contribui para o clímax emocionante.\"\n    },\n    {\n      \"tema\": \"Ritmo lento\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Várias reviews positivas apontam que o primeiro terço do filme é mais lento, mas que o segundo terço acelera e compensa o tempo gasto, especialmente com a batalha.\"\n    },\n    {\n      \"tema\": \"Atuações e personagens\",\n      \"mencoes_aproximadas\": 9,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"As atuações são frequentemente elogiadas, com destaque para o elenco de Aragorn, Legolas e Gimli, e para a performance de Andy Serkis como Gollum.\"\n    },\n    {\n      \"tema\": \"Efeitos visuais e CGI\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Os efeitos visuais e a tecnologia de animação 3D são elogiados, embora alguns reviews mencionem pequenos defeitos aqui e ali.\"\n    },\n    {\n      \"tema\": \"Personagem de Gollum\",\n      \"mencoes_aproximadas\": 7,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Gollum é um dos personagens mais complexos e emocionantes, com uma arcada que gera muitas emoções e momentos memoráveis.\"\n    },\n    {\n      \"tema\": \"Última hora do filme\",\n      \"mencoes_aproximadas\": 7,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A última parte do filme é frequentemente descrita como a melhor, com um clímax épico que compensa o ritmo lento anterior.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews positivas destacam a batalha de Helm's Deep como um dos pontos altos, além de elogios ao ritmo e aos efeitos visuais. Apesar de alguns considerarem o início lento, a maioria aprecia a construção de tensão que leva ao clímax emocionante.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado-q6k",
+   "finish_reason": "stop",
+   "latencia_s": 119.66,
+   "leitura_prompt_s": 9.442,
+   "geracao_s": 108.001,
+   "carga_s": 0.005,
+   "prompt_eval_count": 6137,
+   "eval_count": 648
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

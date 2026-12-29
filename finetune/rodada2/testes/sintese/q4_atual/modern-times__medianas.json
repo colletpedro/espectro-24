@@ -1,0 +1,149 @@
+{
+ "variante": "q4_atual",
+ "quant": "q4_k_m",
+ "prompt": "atual",
+ "modelo": "espectro-qwen3-8b-treinado",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado",
+  "gguf_sha256": "e488697e7215f12c35c7fdfe9206a5af4438bfe47512a91a8698ad98cdcd6eac"
+ },
+ "slug": "modern-times",
+ "bucket": "medianas",
+ "num_ctx": 9216,
+ "tokens_prompt_plano": 5291,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+ "user_sha256": "66c0f28e8cb43e15b2cce37f433524d2ad70084b6dc9a8070f852cd020f300e2",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.88,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1611328125,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-23T05:57:44+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo e duração",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas mencionam que o filme é longo demais ou que o ritmo se torna arrastado no segundo ato, com cenas que se repetem ou acontecem em sequência rápida sem dar tempo para o espectador acompanhar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas mencionam que o filme é longo demais ou que o ritmo se torna arrastado no segundo ato, com muitas cenas que se repetem ou acontecem em sequência rápida sem dar tempo para o espectador acompanhar.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor físico e comédia",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo reconhece a habilidade de Chaplin em comédia física, destacando piadas visuais e gags que ainda são divertidas, embora pessoas não se sintam engraçadas o suficiente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo reconhece a habilidade de Chaplin em comédia física, destacando piadas visuais e gags que ainda são divertidas, embora algumas pessoas não se sintam engraçadas o suficiente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Crítica social e crítica ao capitalismo",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas apontam que o filme critica de forma eficaz o capitalismo e as condições de trabalho da época, ainda considerando essas reflexões relevantes hoje.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A maioria das reviews medianas aponta que o filme critica de forma eficaz o capitalismo e as condições de trabalho da época, ainda considerando essas reflexões relevantes hoje.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Experiência de assistir a filmes mudo",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Comentários medianos indicam que a ausência de diálogos e a dependência de título de legenda tornam a experiência desafiadora, com espectadores sentindo dificuldade em acompanhar a narrativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Alguns comentários medianos indicam que a ausência de diálogos e a dependência de título de legenda tornam a experiência desafiadora, com alguns espectadores sentindo dificuldade em acompanhar a narrativa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e performance de Chaplin",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A performance física de Chaplin é elogiada, com espectadores considerando sua energia e criatividade inspiradoras, embora alguns não se impressionem tanto.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A performance física de Chaplin é frequentemente elogiada, com muitos considerando sua energia e criatividade inspiradoras, embora alguns não se impressionem tanto.",
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Relevância histórica e importância",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas reconhecem o status de clássico do filme e sua importância na história do cinema, ainda que alguns não deem a mesma pontuação devido à idade e ao estilo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas reconhecem o status de clássico do filme e sua importância na história do cinema, ainda que alguns não deem a mesma pontuação devido à idade e ao estilo.",
+    "quantidade_pendente": true
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam que o filme é um clássico relevante, com crítica social e comédia física bem executadas, mas muitos consideram o ritmo lento e a experiência de assistir a um filme mudo desafiadora, resultando em uma avaliação mais baixa.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 94.3,
+ "memoria": {
+  "ram_usada_gb": 8.25,
+  "ram_livre_min_gb": 6.94,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.49
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "texto": "{\n  \"bucket\": \"medianas\",\n  \"temas\": [\n    {\n      \"tema\": \"Ritmo e duração\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Várias reviews medianas mencionam que o filme é longo demais ou que o ritmo se torna arrastado no segundo ato, com muitas cenas que se repetem ou acontecem em sequência rápida sem dar tempo para o espectador acompanhar.\"\n    },\n    {\n      \"tema\": \"Humor físico e comédia\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Este grupo reconhece a habilidade de Chaplin em comédia física, destacando piadas visuais e gags que ainda são divertidas, embora algumas pessoas não se sintam engraçadas o suficiente.\"\n    },\n    {\n      \"tema\": \"Crítica social e crítica ao capitalismo\",\n      \"mencoes_aproximadas\": 9,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A maioria das reviews medianas aponta que o filme critica de forma eficaz o capitalismo e as condições de trabalho da época, ainda considerando essas reflexões relevantes hoje.\"\n    },\n    {\n      \"tema\": \"Experiência de assistir a filmes mudo\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Alguns comentários medianos indicam que a ausência de diálogos e a dependência de título de legenda tornam a experiência desafiadora, com alguns espectadores sentindo dificuldade em acompanhar a narrativa.\"\n    },\n    {\n      \"tema\": \"Atuações e performance de Chaplin\",\n      \"mencoes_aproximadas\": 7,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A performance física de Chaplin é frequentemente elogiada, com muitos considerando sua energia e criatividade inspiradoras, embora alguns não se impressionem tanto.\"\n    },\n    {\n      \"tema\": \"Relevância histórica e importância\",\n      \"mencoes_aproximadas\": 6,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Várias reviews medianas reconhecem o status de clássico do filme e sua importância na história do cinema, ainda que alguns não deem a mesma pontuação devido à idade e ao estilo.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews medianas apontam que o filme é um clássico relevante, com crítica social e comédia física bem executadas, mas muitos consideram o ritmo lento e a experiência de assistir a um filme mudo desafiadora, resultando em uma avaliação mais baixa.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado",
+   "finish_reason": "stop",
+   "latencia_s": 94.11,
+   "leitura_prompt_s": 7.339,
+   "geracao_s": 80.114,
+   "carga_s": 4.559,
+   "prompt_eval_count": 5291,
+   "eval_count": 692
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

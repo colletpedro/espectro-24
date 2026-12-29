@@ -1,0 +1,149 @@
+{
+ "variante": "q4_treino",
+ "quant": "q4_k_m",
+ "prompt": "treino",
+ "modelo": "espectro-qwen3-8b-treinado",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado",
+  "gguf_sha256": "e488697e7215f12c35c7fdfe9206a5af4438bfe47512a91a8698ad98cdcd6eac"
+ },
+ "slug": "once-upon-a-time-in-the-west",
+ "bucket": "positivas",
+ "num_ctx": 11264,
+ "tokens_prompt_plano": 6792,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "c3fc5682985aca2874c592803fc9bf12235d016ae89c624532c8d603791da73c",
+ "user_sha256": "7a7f7a5379c3f606422fabb41a516af8b58bed37d6f051f41ae78d4dcb51f45a",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.52,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.16015625,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-23T05:34:50+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Trilha sonora e música de Ennio Morricone",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A música de Morricone é elogiada por sua beleza e capacidade de elevar o filme, tornando-se um dos pontos mais marcantes e essenciais da experiência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A música de Morricone é frequentemente elogiada por sua beleza e capacidade de elevar o filme, tornando-se um dos pontos mais marcantes e essenciais da experiência.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Direção e estilo visual de Sergio Leone",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A direção de Leone é descrita como genial e marcante, com planos de longa duração, enquadramentos precisos e uma estética que impressiona mesmo após tantos anos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento e duração longa",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores comentam que o ritmo é lento e a duração de quase três horas pode ser arrastada, embora espectadores ainda afirmem que isso não prejudique a imersão no filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos espectadores comentam que o ritmo é lento e a duração de quase três horas pode ser arrastada, embora alguns ainda afirmem que isso não prejudique a imersão no filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e composição de imagem",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia e a composição visual são elogiadas por sua beleza e capacidade de criar um mundo imersivo e visualmente impressionante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A fotografia e a composição visual são frequentemente elogiadas por sua beleza e capacidade de criar um mundo imersivo e visualmente impressionante.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e atuações",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As atuações e os personagens são bem recebidos, com destaque para o vilão de Henry Fonda e o cowboy de Jason Robards, que se tornam favoritos entre os espectadores.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e desenvolvimento da história",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O roteiro e o desenvolvimento da história são apreciados por sua maturidade e profundidade, embora espectadores comentem que a trama poderia ter sido mais clara ou mais dinâmica.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O roteiro e o desenvolvimento da história são apreciados por sua maturidade e profundidade, embora alguns comentem que a trama poderia ter sido mais clara ou mais dinâmica.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam o filme como um clássico de cinema, com uma trilha sonora e direção de Sergio Leone que impressionam, mesmo com um ritmo lento e uma duração longa. A fotografia e as atuações são também pontos altos, embora alguns ainda sintam que a história poderia ter sido mais envolvente.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 97.1,
+ "memoria": {
+  "ram_usada_gb": 9.72,
+  "ram_livre_min_gb": 5.47,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.5
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "c3fc5682985aca2874c592803fc9bf12235d016ae89c624532c8d603791da73c",
+   "texto": "{\n  \"bucket\": \"positivas\",\n  \"temas\": [\n    {\n      \"tema\": \"Trilha sonora e música de Ennio Morricone\",\n      \"mencoes_aproximadas\": 18,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A música de Morricone é frequentemente elogiada por sua beleza e capacidade de elevar o filme, tornando-se um dos pontos mais marcantes e essenciais da experiência.\"\n    },\n    {\n      \"tema\": \"Direção e estilo visual de Sergio Leone\",\n      \"mencoes_aproximadas\": 16,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A direção de Leone é descrita como genial e marcante, com planos de longa duração, enquadramentos precisos e uma estética que impressiona mesmo após tantos anos.\"\n    },\n    {\n      \"tema\": \"Ritmo lento e duração longa\",\n      \"mencoes_aproximadas\": 14,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Muitos espectadores comentam que o ritmo é lento e a duração de quase três horas pode ser arrastada, embora alguns ainda afirmem que isso não prejudique a imersão no filme.\"\n    },\n    {\n      \"tema\": \"Fotografia e composição de imagem\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A fotografia e a composição visual são frequentemente elogiadas por sua beleza e capacidade de criar um mundo imersivo e visualmente impressionante.\"\n    },\n    {\n      \"tema\": \"Personagens e atuações\",\n      \"mencoes_aproximadas\": 11,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"As atuações e os personagens são bem recebidos, com destaque para o vilão de Henry Fonda e o cowboy de Jason Robards, que se tornam favoritos entre os espectadores.\"\n    },\n    {\n      \"tema\": \"Roteiro e desenvolvimento da história\",\n      \"mencoes_aproximadas\": 9,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"O roteiro e o desenvolvimento da história são apreciados por sua maturidade e profundidade, embora alguns comentem que a trama poderia ter sido mais clara ou mais dinâmica.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews positivas destacam o filme como um clássico de cinema, com uma trilha sonora e direção de Sergio Leone que impressionam, mesmo com um ritmo lento e uma duração longa. A fotografia e as atuações são também pontos altos, embora alguns ainda sintam que a história poderia ter sido mais envolvente.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado",
+   "finish_reason": "stop",
+   "latencia_s": 97.12,
+   "leitura_prompt_s": 9.737,
+   "geracao_s": 85.181,
+   "carga_s": 0.005,
+   "prompt_eval_count": 6792,
+   "eval_count": 701
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

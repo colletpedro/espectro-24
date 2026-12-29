@@ -1,0 +1,149 @@
+{
+ "variante": "q4_atual",
+ "quant": "q4_k_m",
+ "prompt": "atual",
+ "modelo": "espectro-qwen3-8b-treinado",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado",
+  "gguf_sha256": "e488697e7215f12c35c7fdfe9206a5af4438bfe47512a91a8698ad98cdcd6eac"
+ },
+ "slug": "the-incredibles",
+ "bucket": "positivas",
+ "num_ctx": 7168,
+ "tokens_prompt_plano": 3318,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+ "user_sha256": "0974b90b5dac7297e19b708ed4e48361448669adbdca4dc938aa6ff5fa657647",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.88,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1611328125,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-23T05:56:25+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Animação e design de ação",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "Reviews destacam a qualidade impressionante da animação e o desenho de ação, que combinam perfeitamente para criar sequências intensas e visualmente deslumbrantes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews destacam a qualidade impressionante da animação e o desenho de ação, que combinam perfeitamente para criar sequências intensas e visualmente deslumbrantes.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e temas adultos",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "Reviews elogiam o roteiro por abordar temas como infidelidade, crise de meia-idade e responsabilidades familiares de forma madura, sem perder o entretenimento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews elogiam o roteiro por abordar temas como infidelidade, crise de meia-idade e responsabilidades familiares de forma madura, sem perder o entretenimento.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Família e dinâmica familiar",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "A dinâmica da família e a forma como os personagens lidam com conflitos domésticos e responsabilidades são citadas como pontos fortes que tornam a história envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A dinâmica da família e a forma como os personagens lidam com conflitos domésticos e responsabilidades são frequentemente citadas como pontos fortes que tornam a história envolvente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens marcantes",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "A desenvoltura e a carisma dos personagens, incluindo Bob Parr e Edna Mode, são destacados como elementos que contribuem para o carinho e a identificação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A desenvoltura e a carisma dos personagens, incluindo Bob Parr e Edna Mode, são frequentemente destacados como elementos que contribuem para o carinho e a identificação.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Duração e ritmo",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "Reviews mencionam que o filme é longo, mas ainda assim mantém o ritmo envolvente e divertido, especialmente para crianças e adultos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews mencionam que o filme é longo, mas ainda assim mantém o ritmo envolvente e divertido, especialmente para crianças e adultos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Crítica social e humor",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "O filme é elogiado por sua crítica social à vida suburbana e pela forma como mistura humor com uma história séria, criando um equilíbrio único.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a animação, o roteiro maduro e a dinâmica familiar como pontos fortes, além de elogiar a abordagem humorística e crítica social do filme.",
+  "n_validas": 23,
+  "n_analisadas": 23,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 79.2,
+ "memoria": {
+  "ram_usada_gb": 8.0,
+  "ram_livre_min_gb": 7.2,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.49
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "texto": "{\n  \"bucket\": \"positivas\",\n  \"temas\": [\n    {\n      \"tema\": \"Animação e design de ação\",\n      \"mencoes_aproximadas\": 14,\n      \"n_reviews_analisadas\": 23,\n      \"exemplo_parafraseado\": \"Várias reviews destacam a qualidade impressionante da animação e o desenho de ação, que combinam perfeitamente para criar sequências intensas e visualmente deslumbrantes.\"\n    },\n    {\n      \"tema\": \"Roteiro e temas adultos\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 23,\n      \"exemplo_parafraseado\": \"Muitas reviews elogiam o roteiro por abordar temas como infidelidade, crise de meia-idade e responsabilidades familiares de forma madura, sem perder o entretenimento.\"\n    },\n    {\n      \"tema\": \"Família e dinâmica familiar\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 23,\n      \"exemplo_parafraseado\": \"A dinâmica da família e a forma como os personagens lidam com conflitos domésticos e responsabilidades são frequentemente citadas como pontos fortes que tornam a história envolvente.\"\n    },\n    {\n      \"tema\": \"Personagens marcantes\",\n      \"mencoes_aproximadas\": 9,\n      \"n_reviews_analisadas\": 23,\n      \"exemplo_parafraseado\": \"A desenvoltura e a carisma dos personagens, incluindo Bob Parr e Edna Mode, são frequentemente destacados como elementos que contribuem para o carinho e a identificação.\"\n    },\n    {\n      \"tema\": \"Duração e ritmo\",\n      \"mencoes_aproximadas\": 6,\n      \"n_reviews_analisadas\": 23,\n      \"exemplo_parafraseado\": \"Algumas reviews mencionam que o filme é longo, mas ainda assim mantém o ritmo envolvente e divertido, especialmente para crianças e adultos.\"\n    },\n    {\n      \"tema\": \"Crítica social e humor\",\n      \"mencoes_aproximadas\": 5,\n      \"n_reviews_analisadas\": 23,\n      \"exemplo_parafraseado\": \"O filme é elogiado por sua crítica social à vida suburbana e pela forma como mistura humor com uma história séria, criando um equilíbrio único.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews positivas destacam a animação, o roteiro maduro e a dinâmica familiar como pontos fortes, além de elogiar a abordagem humorística e crítica social do filme.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado",
+   "finish_reason": "stop",
+   "latencia_s": 79.17,
+   "leitura_prompt_s": 4.438,
+   "geracao_s": 69.272,
+   "carga_s": 3.397,
+   "prompt_eval_count": 3318,
+   "eval_count": 634
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

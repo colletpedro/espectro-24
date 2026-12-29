@@ -1,0 +1,149 @@
+{
+ "variante": "q4_atual",
+ "quant": "q4_k_m",
+ "prompt": "atual",
+ "modelo": "espectro-qwen3-8b-treinado",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado",
+  "gguf_sha256": "e488697e7215f12c35c7fdfe9206a5af4438bfe47512a91a8698ad98cdcd6eac"
+ },
+ "slug": "the-incredibles",
+ "bucket": "medianas",
+ "num_ctx": 10240,
+ "tokens_prompt_plano": 5552,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+ "user_sha256": "fa6894229843ea8302f3a1b8929682a54376a8fee7f909f3ec1e098da190917b",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.88,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1611328125,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-23T06:08:05+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e duração excessiva",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "Reviews medianas reclamam que o filme tem longos períodos sem muita ação, o que torna a experiência cansativa e quebra o ritmo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas reclamam que o filme tem longos períodos sem muita ação, o que torna a experiência cansativa e quebra o ritmo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e atuações",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "Críticas medianas elogiam a dinâmica familiar e as atuações, mas outras apontam que os personagens são superestereotipados ou que a química entre eles não é tão forte quanto esperado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas críticas medianas elogiam a dinâmica familiar e as atuações, mas outras apontam que os personagens são superestereotipados ou que a química entre eles não é tão forte quanto esperado.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro previsível e falta de originalidade",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "Reviews medianas consideram o roteiro previsível, com reviravoltas fáceis de antecipar, e que a abordagem não traz nada realmente novo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews medianas consideram o roteiro previsível, com reviravoltas fáceis de antecipar, e que a abordagem não traz nada realmente novo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Animação e visual",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "Reviews medianas destacam a animação competente, mas outras apontam que a tecnologia parece datada e que certos elementos visuais, como efeitos de fogo, soam ruins.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas destacam a animação competente, mas outras apontam que a tecnologia parece datada e que certos elementos visuais, como efeitos de fogo, soam ruins.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Vilão e antagonista",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "Há críticas medianas que consideram o vilão pouco envolvente e previsível, enquanto outras o elogiam como um dos melhores de todos os tempos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Expectativa versus realidade",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "Reviews medianas mencionam que o filme não correspondeu às altas expectativas criadas, especialmente quando comparado a outras produções da Pixar ou ao segundo filme da franquia.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas mencionam que o filme não correspondeu às altas expectativas criadas, especialmente quando comparado a outras produções da Pixar ou ao segundo filme da franquia.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam que o filme é competente e divertido, mas deixa a desejar em ritmo, originalidade e profundidade, com muitas críticas à previsibilidade do roteiro e à duração excessiva.",
+  "n_validas": 30,
+  "n_analisadas": 30,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 87.6,
+ "memoria": {
+  "ram_usada_gb": 9.35,
+  "ram_livre_min_gb": 5.85,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.46
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "texto": "{\n  \"bucket\": \"medianas\",\n  \"temas\": [\n    {\n      \"tema\": \"Ritmo lento e duração excessiva\",\n      \"mencoes_aproximadas\": 14,\n      \"n_reviews_analisadas\": 30,\n      \"exemplo_parafraseado\": \"Várias reviews medianas reclamam que o filme tem longos períodos sem muita ação, o que torna a experiência cansativa e quebra o ritmo.\"\n    },\n    {\n      \"tema\": \"Personagens e atuações\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 30,\n      \"exemplo_parafraseado\": \"Algumas críticas medianas elogiam a dinâmica familiar e as atuações, mas outras apontam que os personagens são superestereotipados ou que a química entre eles não é tão forte quanto esperado.\"\n    },\n    {\n      \"tema\": \"Roteiro previsível e falta de originalidade\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 30,\n      \"exemplo_parafraseado\": \"Muitas reviews medianas consideram o roteiro previsível, com reviravoltas fáceis de antecipar, e que a abordagem não traz nada realmente novo.\"\n    },\n    {\n      \"tema\": \"Animação e visual\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 30,\n      \"exemplo_parafraseado\": \"Algumas reviews medianas destacam a animação competente, mas outras apontam que a tecnologia parece datada e que certos elementos visuais, como efeitos de fogo, soam ruins.\"\n    },\n    {\n      \"tema\": \"Vilão e antagonista\",\n      \"mencoes_aproximadas\": 7,\n      \"n_reviews_analisadas\": 30,\n      \"exemplo_parafraseado\": \"Há críticas medianas que consideram o vilão pouco envolvente e previsível, enquanto outras o elogiam como um dos melhores de todos os tempos.\"\n    },\n    {\n      \"tema\": \"Expectativa versus realidade\",\n      \"mencoes_aproximadas\": 6,\n      \"n_reviews_analisadas\": 30,\n      \"exemplo_parafraseado\": \"Várias reviews medianas mencionam que o filme não correspondeu às altas expectativas criadas, especialmente quando comparado a outras produções da Pixar ou ao segundo filme da franquia.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews medianas apontam que o filme é competente e divertido, mas deixa a desejar em ritmo, originalidade e profundidade, com muitas críticas à previsibilidade do roteiro e à duração excessiva.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado",
+   "finish_reason": "stop",
+   "latencia_s": 87.61,
+   "leitura_prompt_s": 7.651,
+   "geracao_s": 77.779,
+   "carga_s": 0.014,
+   "prompt_eval_count": 5552,
+   "eval_count": 668
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

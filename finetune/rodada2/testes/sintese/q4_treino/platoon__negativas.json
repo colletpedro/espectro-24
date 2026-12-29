@@ -1,0 +1,149 @@
+{
+ "variante": "q4_treino",
+ "quant": "q4_k_m",
+ "prompt": "treino",
+ "modelo": "espectro-qwen3-8b-treinado",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado",
+  "gguf_sha256": "e488697e7215f12c35c7fdfe9206a5af4438bfe47512a91a8698ad98cdcd6eac"
+ },
+ "slug": "platoon",
+ "bucket": "negativas",
+ "num_ctx": 15360,
+ "tokens_prompt_plano": 9878,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "0f86c66705c3808593fa15384267b03cfc245e619517b83920e52297b01ddb67",
+ "user_sha256": "8fb6345838b648366acd15bb794e79d8e9b5759837198f6be5f1a13667b7ceba",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.52,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.16015625,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-23T05:49:52+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e tédio",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews reclamam que o filme é cansativo e sem um enredo claro, com cenas de soldados caminhando no mato e tiroteios que não levam a lugar nenhum.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews reclamam que o filme é cansativo e sem um enredo claro, com muitas cenas de soldados caminhando no mato e tiroteios que não levam a lugar nenhum.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro pretensioso e clichês",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores criticam que o roteiro é simples e que o filme tenta soar mais intelectual do que é, usando frases que soam forçadas e recorrer a estereótipos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Alguns espectadores criticam que o roteiro é simples e que o filme tenta soar mais intelectual do que é, usando frases que soam forçadas e recorrer a estereótipos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações fracassadas e narrador irritante",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que as atuações são fracassadas e que o narrador do protagonista é arrastado e pouco envolvente, fazendo o filme ser menos impactante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews apontam que as atuações são fracassadas e que o narrador do protagonista é arrastado e pouco envolvente, fazendo o filme ser menos impactante.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e efeitos primitivos",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia e os efeitos visuais são criticados por parecerem datados, com explosões e fumaça que lembram filmes de 1970, o que soa desatualizado e pouco realista.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro sem profundidade e sem identidade",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Outros espectadores sentem que o filme aborda um tema sério, mas não desenvolve a história de forma convincente, e que falta uma identidade clara ao longo da narrativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mensagem antiamericana e falta de crítica",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews criticam que o filme é antiamericano e que não critica a intervenção norte-americana de forma abrangente, apenas mostrando violência sem se questionar a guerra em si.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews criticam que o filme é antiamericano e que não critica a intervenção norte-americana de forma abrangente, apenas mostrando violência sem se questionar a guerra em si.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas destacam problemas de ritmo lento, roteiro pretensioso e atuações fracassadas, além de críticas à fotografia e à falta de profundidade da trama.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 119.3,
+ "memoria": {
+  "ram_usada_gb": 9.56,
+  "ram_livre_min_gb": 5.63,
+  "ws_ollama_gb": 0.32,
+  "vram_gb": 2.48
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "0f86c66705c3808593fa15384267b03cfc245e619517b83920e52297b01ddb67",
+   "texto": "{\n  \"bucket\": \"negativas\",\n  \"temas\": [\n    {\n      \"tema\": \"Ritmo lento e tédio\",\n      \"mencoes_aproximadas\": 18,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Várias reviews reclamam que o filme é cansativo e sem um enredo claro, com muitas cenas de soldados caminhando no mato e tiroteios que não levam a lugar nenhum.\"\n    },\n    {\n      \"tema\": \"Roteiro pretensioso e clichês\",\n      \"mencoes_aproximadas\": 15,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Alguns espectadores criticam que o roteiro é simples e que o filme tenta soar mais intelectual do que é, usando frases que soam forçadas e recorrer a estereótipos.\"\n    },\n    {\n      \"tema\": \"Atuações fracassadas e narrador irritante\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Algumas reviews apontam que as atuações são fracassadas e que o narrador do protagonista é arrastado e pouco envolvente, fazendo o filme ser menos impactante.\"\n    },\n    {\n      \"tema\": \"Fotografia e efeitos primitivos\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A fotografia e os efeitos visuais são criticados por parecerem datados, com explosões e fumaça que lembram filmes de 1970, o que soa desatualizado e pouco realista.\"\n    },\n    {\n      \"tema\": \"Roteiro sem profundidade e sem identidade\",\n      \"mencoes_aproximadas\": 9,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Outros espectadores sentem que o filme aborda um tema sério, mas não desenvolve a história de forma convincente, e que falta uma identidade clara ao longo da narrativa.\"\n    },\n    {\n      \"tema\": \"Mensagem antiamericana e falta de crítica\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Algumas reviews criticam que o filme é antiamericano e que não critica a intervenção norte-americana de forma abrangente, apenas mostrando violência sem se questionar a guerra em si.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews negativas destacam problemas de ritmo lento, roteiro pretensioso e atuações fracassadas, além de críticas à fotografia e à falta de profundidade da trama.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado",
+   "finish_reason": "stop",
+   "latencia_s": 119.34,
+   "leitura_prompt_s": 14.713,
+   "geracao_s": 97.72,
+   "carga_s": 4.822,
+   "prompt_eval_count": 9878,
+   "eval_count": 690
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

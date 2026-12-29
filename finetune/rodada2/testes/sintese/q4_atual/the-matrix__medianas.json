@@ -1,0 +1,149 @@
+{
+ "variante": "q4_atual",
+ "quant": "q4_k_m",
+ "prompt": "atual",
+ "modelo": "espectro-qwen3-8b-treinado",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado",
+  "gguf_sha256": "e488697e7215f12c35c7fdfe9206a5af4438bfe47512a91a8698ad98cdcd6eac"
+ },
+ "slug": "the-matrix",
+ "bucket": "medianas",
+ "num_ctx": 10240,
+ "tokens_prompt_plano": 6062,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+ "user_sha256": "7b78288156edde50fa8355fa99ca7c113d4d0f81201e7fa47c8912ece59fde09",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.88,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1611328125,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-23T06:15:55+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e tédio",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas mencionam que o filme se arrasta no início, tornando-se monótono e difícil de acompanhar, e que a narrativa demora a engrenar, o que reduz a experiência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas mencionam que o filme se arrasta no início, tornando-se monótono e difícil de acompanhar, e que a narrativa demora a engrenar, o que reduz a experiência.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Efeitos especiais e CGI envelhecidos",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que os efeitos visuais e a computação gráfica não sustentam o peso da obra, parecendo desatualizados, o que prejudica a imersão e a qualidade geral.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews apontam que os efeitos visuais e a computação gráfica não sustentam o peso da obra, parecendo desatualizados, o que prejudica a imersão e a qualidade geral.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro confuso e informações redundantes",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews criticam a complexidade da trama e a repetição de explicações sobre a Matrix, que soam forçadas e que não fluem naturalmente, deixando a narrativa menos envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews criticam a complexidade da trama e a repetição de explicações sobre a Matrix, que soam forçadas e que não fluem naturalmente, deixando a narrativa menos envolvente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atores e atuações",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A atuação do elenco é elogiada, especialmente a de Laurence Fishburne, mas outras reviews mencionam que as performances não são convincentes o suficiente, e que o roteiro limita o desenvolvimento dos personagens.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A atuação do elenco é frequentemente elogiada, especialmente a de Laurence Fishburne, mas outras reviews mencionam que as performances não são convincentes o suficiente, e que o roteiro limita o desenvolvimento dos personagens.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ação e cenas de combate",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As sequências de ação são destacadas como um ponto alto, mas reviews apontam que elas são exageradas, artificiais e, em certos momentos, cansativas, sem sustentação de uma luta real.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As sequências de ação são destacadas como um ponto alto, mas várias reviews apontam que elas são exageradas, artificiais e, em alguns momentos, cansativas, sem sustentação de uma luta real.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Filosofia e crítica social",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A abordagem filosófica e crítica à realidade simulada é vista como um dos pontos fortes, levantando questões existenciais e sociais, embora reviews considerem que a mensagem não é bem desenvolvida.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A abordagem filosófica e crítica à realidade simulada é vista como um dos pontos fortes, levantando questões existenciais e sociais, embora algumas reviews considerem que a mensagem não é bem desenvolvida.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam que o filme tem uma premissa interessante e momentos de ação impressionantes, mas sofre com ritmo lento, efeitos visuais desatualizados e um roteiro confuso que não sustenta a expectativa. Este grupo destaca que, apesar das qualidades, o filme não se encaixa no estilo de muitos críticos e não é considerado um dos melhores da sua geração.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 99.1,
+ "memoria": {
+  "ram_usada_gb": 11.65,
+  "ram_livre_min_gb": 3.54,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.46
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "texto": "{\n  \"bucket\": \"medianas\",\n  \"temas\": [\n    {\n      \"tema\": \"Ritmo lento e tédio\",\n      \"mencoes_aproximadas\": 15,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Várias reviews medianas mencionam que o filme se arrasta no início, tornando-se monótono e difícil de acompanhar, e que a narrativa demora a engrenar, o que reduz a experiência.\"\n    },\n    {\n      \"tema\": \"Efeitos especiais e CGI envelhecidos\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Muitas reviews apontam que os efeitos visuais e a computação gráfica não sustentam o peso da obra, parecendo desatualizados, o que prejudica a imersão e a qualidade geral.\"\n    },\n    {\n      \"tema\": \"Roteiro confuso e informações redundantes\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Algumas reviews criticam a complexidade da trama e a repetição de explicações sobre a Matrix, que soam forçadas e que não fluem naturalmente, deixando a narrativa menos envolvente.\"\n    },\n    {\n      \"tema\": \"Atores e atuações\",\n      \"mencoes_aproximadas\": 9,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A atuação do elenco é frequentemente elogiada, especialmente a de Laurence Fishburne, mas outras reviews mencionam que as performances não são convincentes o suficiente, e que o roteiro limita o desenvolvimento dos personagens.\"\n    },\n    {\n      \"tema\": \"Ação e cenas de combate\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"As sequências de ação são destacadas como um ponto alto, mas várias reviews apontam que elas são exageradas, artificiais e, em alguns momentos, cansativas, sem sustentação de uma luta real.\"\n    },\n    {\n      \"tema\": \"Filosofia e crítica social\",\n      \"mencoes_aproximadas\": 7,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A abordagem filosófica e crítica à realidade simulada é vista como um dos pontos fortes, levantando questões existenciais e sociais, embora algumas reviews considerem que a mensagem não é bem desenvolvida.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews medianas apontam que o filme tem uma premissa interessante e momentos de ação impressionantes, mas sofre com ritmo lento, efeitos visuais desatualizados e um roteiro confuso que não sustenta a expectativa. Este grupo destaca que, apesar das qualidades, o filme não se encaixa no estilo de muitos críticos e não é considerado um dos melhores da sua geração.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado",
+   "finish_reason": "stop",
+   "latencia_s": 98.88,
+   "leitura_prompt_s": 7.185,
+   "geracao_s": 89.519,
+   "carga_s": 0.005,
+   "prompt_eval_count": 6062,
+   "eval_count": 762
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

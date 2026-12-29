@@ -1,0 +1,149 @@
+{
+ "variante": "q6_treino",
+ "quant": "q6_k",
+ "prompt": "treino",
+ "modelo": "espectro-qwen3-8b-treinado-q6k",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado-q6k",
+  "gguf_sha256": "c6aa89e21732d73f7ee7cc319147a82ab5054d48fcc2bde83de964887b0c44ab"
+ },
+ "slug": "the-incredibles",
+ "bucket": "positivas",
+ "num_ctx": 7168,
+ "tokens_prompt_plano": 3018,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "c3fc5682985aca2874c592803fc9bf12235d016ae89c624532c8d603791da73c",
+ "user_sha256": "0974b90b5dac7297e19b708ed4e48361448669adbdca4dc938aa6ff5fa657647",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.78,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1611328125,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-23T06:47:09+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Dinâmica familiar e crise de meia-idade",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "As reviews positivas destacam como a trama se enquadra em um drama familiar que aborda tensões conjugais, crise de meia-idade e inseguranças dos adultos, sendo uma representação realista e envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro maduro e temas adultos",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "Este grupo enfatiza que o filme não apenas oferece entretenimento para crianças, mas também aborda temas como infidelidade, responsabilidades, e busca pela glória perdida de maneira madura e inteligente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e diálogos marcantes",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "As reviews positivas elogiam as atuações de Craig T. Nelson e Holly Hunter, além de citações de diálogos icônicos que permanecem memoráveis mesmo anos depois.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Animação e design de produção",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "Reviews comentam sobre a qualidade da animação, o design de produção retro-futurista e a sensação de que a obra é uma referência visual para animações subsequentes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews comentam sobre a qualidade da animação, o design de produção retro-futurista e a sensação de que a obra é uma referência visual para animações subsequentes.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Vilão e personagens secundários",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "Este grupo destaca o vilão Syndrome como uma criação original e marcante, bem como personagens secundários como Edna Mode, que são amplamente elogiados por sua personalidade única.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Retrato da vida adulta e nostalgia",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "Reviews mencionam que, ao assistir como adulto, o filme ganha uma camada de significado sobre a rotina da vida adulta e o desejo de recapturar a glória do passado, gerando nostalgia.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews mencionam que, ao assistir como adulto, o filme ganha uma camada de significado sobre a rotina da vida adulta e o desejo de recapturar a glória do passado, gerando nostalgia.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas apontam que o filme é uma obra-prima de Pixar, capaz de equilibrar entretenimento familiar e temas adultos de forma envolvente. Este grupo destaca a dinâmica familiar, o roteiro maduro, a animação de qualidade e as atuações marcantes, além de considerá-lo um marco para a animação.",
+  "n_validas": 23,
+  "n_analisadas": 23,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 133.9,
+ "memoria": {
+  "ram_usada_gb": 9.81,
+  "ram_livre_min_gb": 5.38,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.35
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "c3fc5682985aca2874c592803fc9bf12235d016ae89c624532c8d603791da73c",
+   "texto": "{\n  \"bucket\": \"positivas\",\n  \"temas\": [\n    {\n      \"tema\": \"Dinâmica familiar e crise de meia-idade\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 23,\n      \"exemplo_parafraseado\": \"As reviews positivas destacam como a trama se enquadra em um drama familiar que aborda tensões conjugais, crise de meia-idade e inseguranças dos adultos, sendo uma representação realista e envolvente.\"\n    },\n    {\n      \"tema\": \"Roteiro maduro e temas adultos\",\n      \"mencoes_aproximadas\": 9,\n      \"n_reviews_analisadas\": 23,\n      \"exemplo_parafraseado\": \"Este grupo enfatiza que o filme não apenas oferece entretenimento para crianças, mas também aborda temas como infidelidade, responsabilidades, e busca pela glória perdida de maneira madura e inteligente.\"\n    },\n    {\n      \"tema\": \"Atuações e diálogos marcantes\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 23,\n      \"exemplo_parafraseado\": \"As reviews positivas elogiam as atuações de Craig T. Nelson e Holly Hunter, além de citações de diálogos icônicos que permanecem memoráveis mesmo anos depois.\"\n    },\n    {\n      \"tema\": \"Animação e design de produção\",\n      \"mencoes_aproximadas\": 7,\n      \"n_reviews_analisadas\": 23,\n      \"exemplo_parafraseado\": \"Muitas reviews comentam sobre a qualidade da animação, o design de produção retro-futurista e a sensação de que a obra é uma referência visual para animações subsequentes.\"\n    },\n    {\n      \"tema\": \"Vilão e personagens secundários\",\n      \"mencoes_aproximadas\": 5,\n      \"n_reviews_analisadas\": 23,\n      \"exemplo_parafraseado\": \"Este grupo destaca o vilão Syndrome como uma criação original e marcante, bem como personagens secundários como Edna Mode, que são amplamente elogiados por sua personalidade única.\"\n    },\n    {\n      \"tema\": \"Retrato da vida adulta e nostalgia\",\n      \"mencoes_aproximadas\": 4,\n      \"n_reviews_analisadas\": 23,\n      \"exemplo_parafraseado\": \"Várias reviews mencionam que, ao assistir como adulto, o filme ganha uma camada de significado sobre a rotina da vida adulta e o desejo de recapturar a glória do passado, gerando nostalgia.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews positivas apontam que o filme é uma obra-prima de Pixar, capaz de equilibrar entretenimento familiar e temas adultos de forma envolvente. Este grupo destaca a dinâmica familiar, o roteiro maduro, a animação de qualidade e as atuações marcantes, além de considerá-lo um marco para a animação.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado-q6k",
+   "finish_reason": "stop",
+   "latencia_s": 133.89,
+   "leitura_prompt_s": 4.91,
+   "geracao_s": 117.428,
+   "carga_s": 9.443,
+   "prompt_eval_count": 3018,
+   "eval_count": 719
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

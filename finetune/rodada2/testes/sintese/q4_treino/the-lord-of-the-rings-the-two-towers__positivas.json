@@ -1,0 +1,149 @@
+{
+ "variante": "q4_treino",
+ "quant": "q4_k_m",
+ "prompt": "treino",
+ "modelo": "espectro-qwen3-8b-treinado",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado",
+  "gguf_sha256": "e488697e7215f12c35c7fdfe9206a5af4438bfe47512a91a8698ad98cdcd6eac"
+ },
+ "slug": "the-lord-of-the-rings-the-two-towers",
+ "bucket": "positivas",
+ "num_ctx": 11264,
+ "tokens_prompt_plano": 6137,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "c3fc5682985aca2874c592803fc9bf12235d016ae89c624532c8d603791da73c",
+ "user_sha256": "cebe1299018100c59a2c0304d81d26398c0e5ae6e05ef73307b1fcdd214803b3",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.52,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.16015625,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-23T05:38:14+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento no início",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews positivas mencionam que o filme se estende por longos períodos sem muita ação, tornando a primeira metade arrastada, mas que a narrativa ganha impulso na parte final e compensa o ritmo lento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews positivas mencionam que o filme se estende por longos períodos sem muita ação, tornando a primeira metade arrastada, mas que a narrativa ganha impulso na parte final e compensa o ritmo lento.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Batalha de Helm's Deep",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A batalha de Helms Deep é destacada como um dos momentos mais emocionantes e épicos do filme, com espectadores elogiando a grandiosidade e a intensidade das cenas de ação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": true,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A batalha de Helms Deep é frequentemente destacada como um dos momentos mais emocionantes e épicos do filme, com muitos elogiando a grandiosidade e a intensidade das cenas de ação.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e personagens",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews positivas elogiam a atuação de Andy Serkis como Gollum, a química entre Aragorn e Legolas, além de destacarem personagens como Gimli como fonte de risadas e Legolas como um guerreiro habilidoso.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e efeitos visuais",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia e os efeitos visuais, incluindo as cenas com as árvores e os cavaleiros de Rohan, são citados como impressionantes, contribuindo para a grandiosidade do universo de Middle-earth.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A fotografia e os efeitos visuais, incluindo as cenas com as árvores e os cavaleiros de Rohan, são frequentemente citados como impressionantes, contribuindo para a grandiosidade do universo de Middle-earth.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Duração e experiência de maratona",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews positivas comentam que o filme é longo, mas que a experiência de assistir em maratona é envolvente, e que a duração não é um problema para quem gosta do ritmo mais lento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews positivas comentam que o filme é longo, mas que a experiência de assistir em maratona é envolvente, e que a duração não é um problema para quem gosta do ritmo mais lento.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e desenvolvimento da trama",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews positivas mencionam que o roteiro é mais simples do que o esperado, com uma trama que se concentra em levar o grupo para a batalha, mas que ainda assim consegue envolver e preparar para o terceiro filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews positivas mencionam que o roteiro é mais simples do que o esperado, com uma trama que se concentra em levar o grupo para a batalha, mas que ainda assim consegue envolver e preparar para o terceiro filme.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam que, apesar de uma duração longa e de um ritmo lento na primeira metade, o filme se compensa com uma batalha épica de Helm's Deep e atuações memoráveis, especialmente de Gollum e Legolas. Muitos consideram a experiência de maratona envolvente e a grandiosidade visual como pontos altos.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 101.6,
+ "memoria": {
+  "ram_usada_gb": 10.79,
+  "ram_livre_min_gb": 4.4,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.5
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "c3fc5682985aca2874c592803fc9bf12235d016ae89c624532c8d603791da73c",
+   "texto": "{\n  \"bucket\": \"positivas\",\n  \"temas\": [\n    {\n      \"tema\": \"Ritmo lento no início\",\n      \"mencoes_aproximadas\": 18,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Várias reviews positivas mencionam que o filme se estende por longos períodos sem muita ação, tornando a primeira metade arrastada, mas que a narrativa ganha impulso na parte final e compensa o ritmo lento.\"\n    },\n    {\n      \"tema\": \"Batalha de Helm's Deep\",\n      \"mencoes_aproximadas\": 16,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A batalha de Helm's Deep é frequentemente destacada como um dos momentos mais emocionantes e épicos do filme, com muitos elogiando a grandiosidade e a intensidade das cenas de ação.\"\n    },\n    {\n      \"tema\": \"Atuações e personagens\",\n      \"mencoes_aproximadas\": 14,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"As reviews positivas elogiam a atuação de Andy Serkis como Gollum, a química entre Aragorn e Legolas, além de destacarem personagens como Gimli como fonte de risadas e Legolas como um guerreiro habilidoso.\"\n    },\n    {\n      \"tema\": \"Fotografia e efeitos visuais\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A fotografia e os efeitos visuais, incluindo as cenas com as árvores e os cavaleiros de Rohan, são frequentemente citados como impressionantes, contribuindo para a grandiosidade do universo de Middle-earth.\"\n    },\n    {\n      \"tema\": \"Duração e experiência de maratona\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 43,\n      \"exemplo_parafraseado\": \"Várias reviews positivas comentam que o filme é longo, mas que a experiência de assistir em maratona é envolvente, e que a duração não é um problema para quem gosta do ritmo mais lento.\"\n    },\n    {\n      \"tema\": \"Roteiro e desenvolvimento da trama\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Algumas reviews positivas mencionam que o roteiro é mais simples do que o esperado, com uma trama que se concentra em levar o grupo para a batalha, mas que ainda assim consegue envolver e preparar para o terceiro filme.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews positivas destacam que, apesar de uma duração longa e de um ritmo lento na primeira metade, o filme se compensa com uma batalha épica de Helm's Deep e atuações memoráveis, especialmente de Gollum e Legolas. Muitos consideram a experiência de maratona envolvente e a grandiosidade visual como pontos altos.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado",
+   "finish_reason": "stop",
+   "latencia_s": 101.56,
+   "leitura_prompt_s": 7.748,
+   "geracao_s": 91.584,
+   "carga_s": 0.014,
+   "prompt_eval_count": 6137,
+   "eval_count": 775
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

@@ -1,0 +1,149 @@
+{
+ "variante": "q4_treino",
+ "quant": "q4_k_m",
+ "prompt": "treino",
+ "modelo": "espectro-qwen3-8b-treinado",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado",
+  "gguf_sha256": "e488697e7215f12c35c7fdfe9206a5af4438bfe47512a91a8698ad98cdcd6eac"
+ },
+ "slug": "the-matrix",
+ "bucket": "negativas",
+ "num_ctx": 9216,
+ "tokens_prompt_plano": 4505,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "0f86c66705c3808593fa15384267b03cfc245e619517b83920e52297b01ddb67",
+ "user_sha256": "30a1bbb542fe41493138b55184a80e1c18a9e92cdc3c7bac541899e9bf3e5951",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.52,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.16015625,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-23T05:09:42+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e tédio",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "Reviews deste grupo consideram o filme arrastado, com longos períodos sem diálogo que tornam a experiência maçante e difícil de manter o interesse.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews deste grupo consideram o filme arrastado, com longos períodos sem diálogo que tornam a experiência maçante e difícil de manter o interesse.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro confuso e falta de profundidade",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "Este grupo critica o roteiro por ser confuso, sem uma narrativa coerente e por não oferecer reflexões significativas sobre realidade ou livre arbítrio.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de conexão com os personagens",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "Espectadores deste grupo não conseguiram se envolver com os personagens, sentindo que nenhum deles é desenvolvido de forma satisfatória.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos espectadores deste grupo não conseguiram se envolver com os personagens, sentindo que nenhum deles é desenvolvido de forma satisfatória.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e elenco criticados",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "Espectadores comentam que as atuações são fracas, com uma execução que não corresponde ao potencial do elenco, especialmente mencionando Keanu Reeves.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Alguns comentam que as atuações são fracas, com uma execução que não corresponde ao potencial do elenco, especialmente mencionando Keanu Reeves.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Efeitos visuais e CGI insuficientes",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "Há críticas à qualidade dos efeitos visuais e ao CGI, que são considerados ruins ou superados por tecnologias posteriores.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Excesso de ação e cenas repetitivas",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "Reviews apontam que o filme se torna cansativo com uma sequência de lutas sem fim, que parecem repetitivas e sem variação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews apontam que o filme se torna cansativo com uma sequência de lutas sem fim, que parecem repetitivas e sem variação.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas destacam principalmente o ritmo lento e a falta de profundidade do roteiro, além de criticarem a conexão com os personagens e a qualidade dos efeitos visuais. Este grupo considera a obra superestimada e pouco original.",
+  "n_validas": 33,
+  "n_analisadas": 33,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 93.6,
+ "memoria": {
+  "ram_usada_gb": 9.18,
+  "ram_livre_min_gb": 6.01,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.43
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "0f86c66705c3808593fa15384267b03cfc245e619517b83920e52297b01ddb67",
+   "texto": "{\n  \"bucket\": \"negativas\",\n  \"temas\": [\n    {\n      \"tema\": \"Ritmo lento e tédio\",\n      \"mencoes_aproximadas\": 15,\n      \"n_reviews_analisadas\": 33,\n      \"exemplo_parafraseado\": \"Várias reviews deste grupo consideram o filme arrastado, com longos períodos sem diálogo que tornam a experiência maçante e difícil de manter o interesse.\"\n    },\n    {\n      \"tema\": \"Roteiro confuso e falta de profundidade\",\n      \"mencoes_aproximadas\": 14,\n      \"n_reviews_analisadas\": 33,\n      \"exemplo_parafraseado\": \"Este grupo critica o roteiro por ser confuso, sem uma narrativa coerente e por não oferecer reflexões significativas sobre realidade ou livre arbítrio.\"\n    },\n    {\n      \"tema\": \"Falta de conexão com os personagens\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 33,\n      \"exemplo_parafraseado\": \"Muitos espectadores deste grupo não conseguiram se envolver com os personagens, sentindo que nenhum deles é desenvolvido de forma satisfatória.\"\n    },\n    {\n      \"tema\": \"Atuações e elenco criticados\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 33,\n      \"exemplo_parafraseado\": \"Alguns comentam que as atuações são fracas, com uma execução que não corresponde ao potencial do elenco, especialmente mencionando Keanu Reeves.\"\n    },\n    {\n      \"tema\": \"Efeitos visuais e CGI insuficientes\",\n      \"mencoes_aproximadas\": 6,\n      \"n_reviews_analisadas\": 33,\n      \"exemplo_parafraseado\": \"Há críticas à qualidade dos efeitos visuais e ao CGI, que são considerados ruins ou superados por tecnologias posteriores.\"\n    },\n    {\n      \"tema\": \"Excesso de ação e cenas repetitivas\",\n      \"mencoes_aproximadas\": 5,\n      \"n_reviews_analisadas\": 33,\n      \"exemplo_parafraseado\": \"Algumas reviews apontam que o filme se torna cansativo com uma sequência de lutas sem fim, que parecem repetitivas e sem variação.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews negativas destacam principalmente o ritmo lento e a falta de profundidade do roteiro, além de criticarem a conexão com os personagens e a qualidade dos efeitos visuais. Este grupo considera a obra superestimada e pouco original.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado",
+   "finish_reason": "stop",
+   "latencia_s": 93.39,
+   "leitura_prompt_s": 5.472,
+   "geracao_s": 85.768,
+   "carga_s": 0.005,
+   "prompt_eval_count": 4505,
+   "eval_count": 636
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

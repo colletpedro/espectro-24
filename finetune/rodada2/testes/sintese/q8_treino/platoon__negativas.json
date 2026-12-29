@@ -1,0 +1,149 @@
+{
+ "variante": "q8_treino",
+ "quant": "q8_0",
+ "prompt": "treino",
+ "modelo": "espectro-qwen3-8b-treinado-q80",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado-q80",
+  "gguf_sha256": "74b1b34957dd56cca6e40814fb56851f04f6b378a19e1a123e63cbd90f071086"
+ },
+ "slug": "platoon",
+ "bucket": "negativas",
+ "num_ctx": 15360,
+ "tokens_prompt_plano": 9878,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "0f86c66705c3808593fa15384267b03cfc245e619517b83920e52297b01ddb67",
+ "user_sha256": "8fb6345838b648366acd15bb794e79d8e9b5759837198f6be5f1a13667b7ceba",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.8,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.166015625,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-28T19:16:36+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Roteiro pretensioso e simplista",
+    "mencoes_aproximadas": 25,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews criticam o roteiro por ser vazio e maniqueísta, reduzindo personagens a símbolos de virtude e vício, sem desenvolvimento psicológico ou moral complexo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações fracas e narrativa arrastada",
+    "mencoes_aproximadas": 20,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticas apontam que a atuação de Charlie Sheen é medíocre e que o filme é lento, com longos trechos sem avanço, resultando em tédio.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias críticas apontam que a atuação de Charlie Sheen é medíocre e que o filme é lento, com longos trechos sem avanço, resultando em tédio.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e efeitos primitivos",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews mencionam que a fotografia e os efeitos visuais são antiquados, com explosões e luzes que remetem a filmes de 1970.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews mencionam que a fotografia e os efeitos visuais são antiquados, com explosões e luzes que remetem a filmes de 1970.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento e falta de enredo",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A lentidão e a falta de uma trama clara são citadas, com espectadores desistindo após poucas horas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A lentidão e a falta de uma trama clara são frequentemente citadas, com muitos espectadores desistindo após poucas horas.",
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Crítica simplista à guerra e à máquina militar",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews criticam a abordagem simplista do filme, que parece exaltar a violência e a crueldade, mas não questionar a guerra como um todo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews criticam a abordagem simplista do filme, que parece exaltar a violência e a crueldade, mas não questionar a guerra como um todo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Uso excessivo de música e narração",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A música Adagio for Strings e a narração do protagonista são mencionadas como irritantes e redundantes, com repetições que quebram o ritmo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas apontam para um roteiro pretensioso e simplista, atuações fracas e um ritmo lento que dificulta o envolvimento. Muitos espectadores consideram o filme cansativo e sem uma trama clara, com críticas também à fotografia e ao uso excessivo de música e narração.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 206.3,
+ "memoria": {
+  "ram_usada_gb": 12.72,
+  "ram_livre_min_gb": 2.48,
+  "ws_ollama_gb": 0.06,
+  "vram_gb": 2.43
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "0f86c66705c3808593fa15384267b03cfc245e619517b83920e52297b01ddb67",
+   "texto": "{\n  \"bucket\": \"negativas\",\n  \"temas\": [\n    {\n      \"tema\": \"Roteiro pretensioso e simplista\",\n      \"mencoes_aproximadas\": 25,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"As reviews criticam o roteiro por ser vazio e maniqueísta, reduzindo personagens a símbolos de virtude e vício, sem desenvolvimento psicológico ou moral complexo.\"\n    },\n    {\n      \"tema\": \"Atuações fracas e narrativa arrastada\",\n      \"mencoes_aproximadas\": 20,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Várias críticas apontam que a atuação de Charlie Sheen é medíocre e que o filme é lento, com longos trechos sem avanço, resultando em tédio.\"\n    },\n    {\n      \"tema\": \"Fotografia e efeitos primitivos\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Algumas reviews mencionam que a fotografia e os efeitos visuais são antiquados, com explosões e luzes que remetem a filmes de 1970.\"\n    },\n    {\n      \"tema\": \"Ritmo lento e falta de enredo\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A lentidão e a falta de uma trama clara são frequentemente citadas, com muitos espectadores desistindo após poucas horas.\"\n    },\n    {\n      \"tema\": \"Crítica simplista à guerra e à máquina militar\",\n      \"mencoes_aproximadas\": 9,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Algumas reviews criticam a abordagem simplista do filme, que parece exaltar a violência e a crueldade, mas não questionar a guerra como um todo.\"\n    },\n    {\n      \"tema\": \"Uso excessivo de música e narração\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A música Adagio for Strings e a narração do protagonista são mencionadas como irritantes e redundantes, com repetições que quebram o ritmo.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews negativas apontam para um roteiro pretensioso e simplista, atuações fracas e um ritmo lento que dificulta o envolvimento. Muitos espectadores consideram o filme cansativo e sem uma trama clara, com críticas também à fotografia e ao uso excessivo de música e narração.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado-q80",
+   "finish_reason": "stop",
+   "latencia_s": 206.31,
+   "leitura_prompt_s": 19.301,
+   "geracao_s": 172.378,
+   "carga_s": 12.514,
+   "prompt_eval_count": 9878,
+   "eval_count": 684
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

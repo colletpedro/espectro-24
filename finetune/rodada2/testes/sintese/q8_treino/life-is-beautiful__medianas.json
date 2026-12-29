@@ -1,0 +1,149 @@
+{
+ "variante": "q8_treino",
+ "quant": "q8_0",
+ "prompt": "treino",
+ "modelo": "espectro-qwen3-8b-treinado-q80",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado-q80",
+  "gguf_sha256": "74b1b34957dd56cca6e40814fb56851f04f6b378a19e1a123e63cbd90f071086"
+ },
+ "slug": "life-is-beautiful",
+ "bucket": "medianas",
+ "num_ctx": 13312,
+ "tokens_prompt_plano": 7955,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "3ccc0876bfb920dfa115e721aa609da47ced0d4eb6c1e0d10addad42824ebcfa",
+ "user_sha256": "be041e689221fa1a3e5f3d91a83847164b261aba182dd6dc4de77c2655b01ac4",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.8,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.166015625,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-28T19:05:33+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo e transição entre humor e drama",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas criticam a transição abrupta do humor romântico para a tragicidade do campo de concentração, considerando essa mudança deslocada e desconfortável.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews medianas criticam a transição abrupta do humor romântico para a tragicidade do campo de concentração, considerando essa mudança deslocada e desconfortável.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tom e abordagem do Holocausto",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo aponta que a fábula e o uso de comédia para tratar de um tema tão sombrio parecem desconectados da realidade, gerando uma sensação de trivialização ou distorção histórica.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Benigni e seu estilo",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A atuação de Benigni é amplamente elogiada, mas espectadores a consideram exagerada ou desconfortável, especialmente em relação ao seu comportamento cômico e à maneira como se enquadra no papel.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A atuação de Benigni é amplamente elogiada, mas alguns a consideram exagerada ou desconfortável, especialmente em relação ao seu comportamento cômico e à maneira como se enquadra no papel.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e construção da história",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O roteiro é apontado como inconsistente ou pouco convincente, com espectadores considerando que as situações são artificiais e que a segunda metade não sustenta o tom inicial.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O roteiro é apontado como inconsistente ou pouco convincente, com alguns considerando que as situações são artificiais e que a segunda metade não sustenta o tom inicial.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Impacto emocional e falta de lágrimas",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas mencionam que o filme não conseguiu fazer chorar, apesar de ser emocionante, e que a falta de uma resposta forte em termos de emoção é um ponto fraco.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas mencionam que o filme não conseguiu fazer chorar, apesar de ser emocionante, e que a falta de uma resposta forte em termos de emoção é um ponto fraco.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e direção",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia e a direção são elogiadas por sua colorida e nostálgica abordagem visual, mas espectadores comentam que a estética pode ser desconectada do horror do Holocausto.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A fotografia e a direção são elogiadas por sua colorida e nostálgica abordagem visual, mas alguns comentam que a estética pode ser desconectada do horror do Holocausto.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas destacam uma divisão de opiniões: enquanto muitos reconhecem a intenção bem-intencionada e a atuação de Benigni, criticam a abordagem mista de humor e drama, a transição entre as duas partes e a sensação de trivialização do Holocausto. Este grupo também aponta inconsistências no roteiro e no ritmo, com algumas reviews considerando o filme mais divertido do que emocionante.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 245.3,
+ "memoria": {
+  "ram_usada_gb": 12.29,
+  "ram_livre_min_gb": 2.91,
+  "ws_ollama_gb": 0.06,
+  "vram_gb": 2.39
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "3ccc0876bfb920dfa115e721aa609da47ced0d4eb6c1e0d10addad42824ebcfa",
+   "texto": "{\n  \"bucket\": \"medianas\",\n  \"temas\": [\n    {\n      \"tema\": \"Ritmo e transição entre humor e drama\",\n      \"mencoes_aproximadas\": 22,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Muitas reviews medianas criticam a transição abrupta do humor romântico para a tragicidade do campo de concentração, considerando essa mudança deslocada e desconfortável.\"\n    },\n    {\n      \"tema\": \"Tom e abordagem do Holocausto\",\n      \"mencoes_aproximadas\": 18,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Este grupo aponta que a fábula e o uso de comédia para tratar de um tema tão sombrio parecem desconectados da realidade, gerando uma sensação de trivialização ou distorção histórica.\"\n    },\n    {\n      \"tema\": \"Atuação de Benigni e seu estilo\",\n      \"mencoes_aproximadas\": 15,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A atuação de Benigni é amplamente elogiada, mas alguns a consideram exagerada ou desconfortável, especialmente em relação ao seu comportamento cômico e à maneira como se enquadra no papel.\"\n    },\n    {\n      \"tema\": \"Roteiro e construção da história\",\n      \"mencoes_aproximadas\": 14,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"O roteiro é apontado como inconsistente ou pouco convincente, com alguns considerando que as situações são artificiais e que a segunda metade não sustenta o tom inicial.\"\n    },\n    {\n      \"tema\": \"Impacto emocional e falta de lágrimas\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Algumas reviews medianas mencionam que o filme não conseguiu fazer chorar, apesar de ser emocionante, e que a falta de uma resposta forte em termos de emoção é um ponto fraco.\"\n    },\n    {\n      \"tema\": \"Fotografia e direção\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A fotografia e a direção são elogiadas por sua colorida e nostálgica abordagem visual, mas alguns comentam que a estética pode ser desconectada do horror do Holocausto.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews medianas destacam uma divisão de opiniões: enquanto muitos reconhecem a intenção bem-intencionada e a atuação de Benigni, criticam a abordagem mista de humor e drama, a transição entre as duas partes e a sensação de trivialização do Holocausto. Este grupo também aponta inconsistências no roteiro e no ritmo, com algumas reviews considerando o filme mais divertido do que emocionante.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado-q80",
+   "finish_reason": "stop",
+   "latencia_s": 245.27,
+   "leitura_prompt_s": 15.4,
+   "geracao_s": 214.112,
+   "carga_s": 13.655,
+   "prompt_eval_count": 7955,
+   "eval_count": 732
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

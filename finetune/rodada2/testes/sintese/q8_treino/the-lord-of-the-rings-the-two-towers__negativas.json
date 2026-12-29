@@ -1,0 +1,149 @@
+{
+ "variante": "q8_treino",
+ "quant": "q8_0",
+ "prompt": "treino",
+ "modelo": "espectro-qwen3-8b-treinado-q80",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado-q80",
+  "gguf_sha256": "74b1b34957dd56cca6e40814fb56851f04f6b378a19e1a123e63cbd90f071086"
+ },
+ "slug": "the-lord-of-the-rings-the-two-towers",
+ "bucket": "negativas",
+ "num_ctx": 9216,
+ "tokens_prompt_plano": 4872,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "0f86c66705c3808593fa15384267b03cfc245e619517b83920e52297b01ddb67",
+ "user_sha256": "a0297b0a3ee354e698ad0a4a59ece7c00f713e87912c0bd642d4c7f108f88cfe",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.31,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1611328125,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-23T14:01:14+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e longa duração",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews criticam a duração excessiva da obra e o ritmo arrastado, com cenas que parecem repetitivas ou sem propósito, tornando o filme difícil de acompanhar e entediante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews criticam a duração excessiva da obra e o ritmo arrastado, com muitas cenas que parecem repetitivas ou sem propósito, tornando o filme difícil de acompanhar e entediante.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de foco em Frodo e no Anel",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo aponta que o filme não dá o devido destaque à jornada de Frodo e ao Anel, dedicando mais tempo a cenas de batalha e a personagens secundários, o que faz com que a narrativa perca o foco principal.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens pouco desenvolvidos",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas destacam que personagens carecem de personalidade e desenvolvimento, sendo vistos apenas como peças em uma grande batalha, sem profundidade emocional ou motivação clara.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As reviews negativas destacam que muitos personagens carecem de personalidade e desenvolvimento, sendo vistos apenas como peças em uma grande batalha, sem profundidade emocional ou motivação clara.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Sequências de batalha excessivas e repetitivas",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticas apontam que as sequências de batalha são longas, sem variação e repetitivas, contribuindo para a sensação de tédio e desinteresse no filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias críticas apontam que as sequências de batalha são longas, sem variação e frequentemente repetitivas, contribuindo para a sensação de tédio e desinteresse no filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de carisma e humor",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo considera que o filme carece de humor e carisma, com personagens como o elfo e o anão sendo descritos como irritantes e sem graça, e cenas que não geram risos ou conexão emocional.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Representação de mulheres e falta de desenvolvimento de personagens femininas",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews criticam a representação das mulheres no filme, afirmando que elas são relegadas a papéis secundários e que a falta de desenvolvimento das personagens femininas é um ponto negativo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews criticam a representação das mulheres no filme, afirmando que elas são relegadas a papéis secundários e que a falta de desenvolvimento das personagens femininas é um ponto negativo.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam principalmente o ritmo lento, a longa duração e a falta de foco em Frodo e no Anel, além de personagens pouco desenvolvidos e sequências de batalha excessivas. Este grupo também aponta problemas de humor, carisma e representação feminina, contribuindo para uma experiência entediante e pouco envolvente.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 219.6,
+ "memoria": {
+  "ram_usada_gb": 12.56,
+  "ram_livre_min_gb": 2.63,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.32
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "0f86c66705c3808593fa15384267b03cfc245e619517b83920e52297b01ddb67",
+   "texto": "{\n  \"bucket\": \"negativas\",\n  \"temas\": [\n    {\n      \"tema\": \"Ritmo lento e longa duração\",\n      \"mencoes_aproximadas\": 16,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Várias reviews criticam a duração excessiva da obra e o ritmo arrastado, com muitas cenas que parecem repetitivas ou sem propósito, tornando o filme difícil de acompanhar e entediante.\"\n    },\n    {\n      \"tema\": \"Falta de foco em Frodo e no Anel\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Este grupo aponta que o filme não dá o devido destaque à jornada de Frodo e ao Anel, dedicando mais tempo a cenas de batalha e a personagens secundários, o que faz com que a narrativa perca o foco principal.\"\n    },\n    {\n      \"tema\": \"Personagens pouco desenvolvidos\",\n      \"mencoes_aproximadas\": 7,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"As reviews negativas destacam que muitos personagens carecem de personalidade e desenvolvimento, sendo vistos apenas como peças em uma grande batalha, sem profundidade emocional ou motivação clara.\"\n    },\n    {\n      \"tema\": \"Sequências de batalha excessivas e repetitivas\",\n      \"mencoes_aproximadas\": 7,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Várias críticas apontam que as sequências de batalha são longas, sem variação e frequentemente repetitivas, contribuindo para a sensação de tédio e desinteresse no filme.\"\n    },\n    {\n      \"tema\": \"Falta de carisma e humor\",\n      \"mencoes_aproximadas\": 5,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Este grupo considera que o filme carece de humor e carisma, com personagens como o elfo e o anão sendo descritos como irritantes e sem graça, e cenas que não geram risos ou conexão emocional.\"\n    },\n    {\n      \"tema\": \"Representação de mulheres e falta de desenvolvimento de personagens femininas\",\n      \"mencoes_aproximadas\": 4,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Algumas reviews criticam a representação das mulheres no filme, afirmando que elas são relegadas a papéis secundários e que a falta de desenvolvimento das personagens femininas é um ponto negativo.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews negativas deste grupo destacam principalmente o ritmo lento, a longa duração e a falta de foco em Frodo e no Anel, além de personagens pouco desenvolvidos e sequências de batalha excessivas. Este grupo também aponta problemas de humor, carisma e representação feminina, contribuindo para uma experiência entediante e pouco envolvente.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado-q80",
+   "finish_reason": "stop",
+   "latencia_s": 219.58,
+   "leitura_prompt_s": 9.37,
+   "geracao_s": 208.018,
+   "carga_s": 0.015,
+   "prompt_eval_count": 4872,
+   "eval_count": 759
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

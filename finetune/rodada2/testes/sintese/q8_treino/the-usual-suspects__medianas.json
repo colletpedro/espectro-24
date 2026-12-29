@@ -1,0 +1,149 @@
+{
+ "variante": "q8_treino",
+ "quant": "q8_0",
+ "prompt": "treino",
+ "modelo": "espectro-qwen3-8b-treinado-q80",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado-q80",
+  "gguf_sha256": "74b1b34957dd56cca6e40814fb56851f04f6b378a19e1a123e63cbd90f071086"
+ },
+ "slug": "the-usual-suspects",
+ "bucket": "medianas",
+ "num_ctx": 9216,
+ "tokens_prompt_plano": 4269,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "3ccc0876bfb920dfa115e721aa609da47ced0d4eb6c1e0d10addad42824ebcfa",
+ "user_sha256": "cb1c997e5f862157e3d812faa4c1663cec429d7d6e7bb5314ec80f4ba03433c2",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.72,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1611328125,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-23T14:21:48+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Desenvolvimento lento e ritmo irregular",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores consideraram o início arrastado e a velocidade do filme variável, com espectadores descrevendo períodos em que a história parece se estender demais sem avanço significativo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Vários espectadores consideraram o início arrastado e a velocidade do filme variável, com alguns descrevendo períodos em que a história parece se estender demais sem avanço significativo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Final previsível e reviravolta mal aproveitada",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que a reviravolta é previsível desde cedo, e que, apesar de bem executada, não sustenta o interesse que se espera.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews apontam que a reviravolta é previsível desde cedo, e que, apesar de bem executada, não sustenta o interesse que se espera.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações elogiadas, mas personagens pouco cativantes",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A atuação do elenco é elogiada, especialmente a de Kevin Spacey, mas espectadores sentiram que os personagens carecem de profundidade e dificultam o envolvimento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A atuação do elenco é frequentemente elogiada, especialmente a de Kevin Spacey, mas alguns espectadores sentiram que os personagens carecem de profundidade e dificultam o envolvimento.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro confuso e falta de clareza",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Há comentários sobre a trama ser pouco clara e a estrutura narrativa complicada, resultando em confusão e dificuldade de acompanhar o desenvolvimento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de envolvimento e experiência pouco marcante",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores mencionaram que não conseguiram se conectar com a história, achando a experiência sem graça e sem gerar sentimentos fortes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Alguns espectadores mencionaram que não conseguiram se conectar com a história, achando a experiência sem graça e sem gerar sentimentos fortes.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elogio à direção e à fotografia",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A direção e a fotografia são elogiadas por sua qualidade técnica, com destaque para o estilo e a construção de tensão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A direção e a fotografia são frequentemente elogiadas por sua qualidade técnica, com destaque para o estilo e a construção de tensão.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas destacam que o filme é tecnicamente competente, com atuações boas e uma direção envolvente, mas que o ritmo é irregular e a trama confusa, resultando em uma experiência que não desperta grande envolvimento. A reviravolta, embora bem executada, é vista como previsível e não compensa as falhas.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 215.5,
+ "memoria": {
+  "ram_usada_gb": 11.85,
+  "ram_livre_min_gb": 3.35,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.31
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "3ccc0876bfb920dfa115e721aa609da47ced0d4eb6c1e0d10addad42824ebcfa",
+   "texto": "{\n  \"bucket\": \"medianas\",\n  \"temas\": [\n    {\n      \"tema\": \"Desenvolvimento lento e ritmo irregular\",\n      \"mencoes_aproximadas\": 15,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Vários espectadores consideraram o início arrastado e a velocidade do filme variável, com alguns descrevendo períodos em que a história parece se estender demais sem avanço significativo.\"\n    },\n    {\n      \"tema\": \"Final previsível e reviravolta mal aproveitada\",\n      \"mencoes_aproximadas\": 14,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Muitas reviews apontam que a reviravolta é previsível desde cedo, e que, apesar de bem executada, não sustenta o interesse que se espera.\"\n    },\n    {\n      \"tema\": \"Atuações elogiadas, mas personagens pouco cativantes\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A atuação do elenco é frequentemente elogiada, especialmente a de Kevin Spacey, mas alguns espectadores sentiram que os personagens carecem de profundidade e dificultam o envolvimento.\"\n    },\n    {\n      \"tema\": \"Roteiro confuso e falta de clareza\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Há comentários sobre a trama ser pouco clara e a estrutura narrativa complicada, resultando em confusão e dificuldade de acompanhar o desenvolvimento.\"\n    },\n    {\n      \"tema\": \"Falta de envolvimento e experiência pouco marcante\",\n      \"mencoes_aproximadas\": 7,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Alguns espectadores mencionaram que não conseguiram se conectar com a história, achando a experiência sem graça e sem gerar sentimentos fortes.\"\n    },\n    {\n      \"tema\": \"Elogio à direção e à fotografia\",\n      \"mencoes_aproximadas\": 6,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A direção e a fotografia são frequentemente elogiadas por sua qualidade técnica, com destaque para o estilo e a construção de tensão.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews medianas destacam que o filme é tecnicamente competente, com atuações boas e uma direção envolvente, mas que o ritmo é irregular e a trama confusa, resultando em uma experiência que não desperta grande envolvimento. A reviravolta, embora bem executada, é vista como previsível e não compensa as falhas.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado-q80",
+   "finish_reason": "stop",
+   "latencia_s": 215.45,
+   "leitura_prompt_s": 8.269,
+   "geracao_s": 192.24,
+   "carga_s": 12.849,
+   "prompt_eval_count": 4269,
+   "eval_count": 688
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 1,
+ "fora_por_memoria": false
+}

@@ -1,0 +1,149 @@
+{
+ "variante": "q4_atual",
+ "quant": "q4_k_m",
+ "prompt": "atual",
+ "modelo": "espectro-qwen3-8b-treinado",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado",
+  "gguf_sha256": "e488697e7215f12c35c7fdfe9206a5af4438bfe47512a91a8698ad98cdcd6eac"
+ },
+ "slug": "the-lord-of-the-rings-the-return-of-the-king",
+ "bucket": "medianas",
+ "num_ctx": 12288,
+ "tokens_prompt_plano": 8048,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+ "user_sha256": "3595b0dfec09bea1575a28d47eeeff355c8812afb0ee951a87f18faf0cabd792",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.88,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1611328125,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-23T06:32:47+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Roteiro e desenvolvimento de personagens",
+    "mencoes_aproximadas": 35,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas apontam que o roteiro parece repetitivo e que os personagens são pouco desenvolvidos, com roteiro que não explora adequadamente os motivos dos personagens ou que deixa alguns deles em funções semelhantes. Certas menções criticam a falta de profundidade nas tramas e a dificuldade de acompanhar a complexidade das linhas de ação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews medianas apontam que o roteiro parece repetitivo e que os personagens são pouco desenvolvidos, com roteiro que não explora adequadamente os motivos dos personagens ou que deixa alguns deles em funções semelhantes. Algumas menções criticam a falta de profundidade nas tramas e a dificuldade de acompanhar a complexidade das linhas de ação.",
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Atuações e dublê",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas mencionam que as atuações são frágeis ou que a dublê não está bem realizada, contribuindo para uma experiência menos envolvente. Isso inclui comentários sobre atuações que não convencem ou que deixam a impressão de que os personagens não estão totalmente em seu papel.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas mencionam que as atuações são frágeis ou que a dublê não está bem realizada, contribuindo para uma experiência menos envolvente. Isso inclui comentários sobre atuações que não convencem ou que deixam a impressão de que os personagens não estão totalmente em seu papel.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Duração e ritmo",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A duração longa e o ritmo arrastado são citados nas reviews medianas. Espectadores dizem que o filme se estende demais, com cenas que poderiam ser mais concisas, e que o ritmo deixa a sensação de tédio, especialmente em certos momentos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A duração longa e o ritmo arrastado são frequentemente citados nas reviews medianas. Muitos espectadores dizem que o filme se estende demais, com cenas que poderiam ser mais concisas, e que o ritmo deixa a sensação de tédio, especialmente em certos momentos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Efeitos visuais e CGI",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O CGI e os efeitos visuais são mencionados como bons, mas espectadores apontam que há limitações em relação à tecnologia da época, o que faz com que certas sequências pareçam menos impressionantes do que poderiam ser. Isso inclui comentários sobre cenários que parecem feitos com planos de fundo em verde.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O CGI e os efeitos visuais são mencionados como bons, mas alguns apontam que há limitações em relação à tecnologia da época, o que faz com que certas sequências pareçam menos impressionantes do que poderiam ser. Isso inclui comentários sobre cenários que parecem feitos com planos de fundo em verde.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagem de Frodo e Sam",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Frodo é criticado por sua falta de força e resiliência, enquanto Sam é elogiado como o verdadeiro herói da trilogia. Reviews medianas destacam que Frodo não consegue carregar a responsabilidade do Anel, enquanto Sam é visto como o suporte essencial para a jornada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Frodo é criticado por sua falta de força e resiliência, enquanto Sam é frequentemente elogiado como o verdadeiro herói da trilogia. Algumas reviews medianas destacam que Frodo não consegue carregar a responsabilidade do Anel, enquanto Sam é visto como o suporte essencial para a jornada.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Feminilidade e representação de gênero",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas abordam a representação de gênero e a feminilidade no filme, criticando como as personagens femininas são tratadas, especialmente a forma como suas agências são limitadas ou recompensadas por relacionamentos amorosos. Isso inclui comentários sobre a trama de Eowyn e Arwen.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas abordam a representação de gênero e a feminilidade no filme, criticando como as personagens femininas são tratadas, especialmente a forma como suas agências são limitadas ou recompensadas por relacionamentos amorosos. Isso inclui comentários sobre a trama de Eowyn e Arwen.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam que a trilogia é tecnicamente impressionante, mas que o roteiro e a desenvoltura dos personagens deixam a desejar, resultando em uma experiência que não cativa completamente. Este grupo destaca também a duração excessiva e a falta de ritmo, com personagens que muitos acham pouco convincentes.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 133.0,
+ "memoria": {
+  "ram_usada_gb": 8.99,
+  "ram_livre_min_gb": 6.21,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.39
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "texto": "{\n  \"bucket\": \"medianas\",\n  \"temas\": [\n    {\n      \"tema\": \"Roteiro e desenvolvimento de personagens\",\n      \"mencoes_aproximadas\": 35,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Muitas reviews medianas apontam que o roteiro parece repetitivo e que os personagens são pouco desenvolvidos, com roteiro que não explora adequadamente os motivos dos personagens ou que deixa alguns deles em funções semelhantes. Algumas menções criticam a falta de profundidade nas tramas e a dificuldade de acompanhar a complexidade das linhas de ação.\"\n    },\n    {\n      \"tema\": \"Atuações e dublê\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Algumas reviews medianas mencionam que as atuações são frágeis ou que a dublê não está bem realizada, contribuindo para uma experiência menos envolvente. Isso inclui comentários sobre atuações que não convencem ou que deixam a impressão de que os personagens não estão totalmente em seu papel.\"\n    },\n    {\n      \"tema\": \"Duração e ritmo\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A duração longa e o ritmo arrastado são frequentemente citados nas reviews medianas. Muitos espectadores dizem que o filme se estende demais, com cenas que poderiam ser mais concisas, e que o ritmo deixa a sensação de tédio, especialmente em certos momentos.\"\n    },\n    {\n      \"tema\": \"Efeitos visuais e CGI\",\n      \"mencoes_aproximadas\": 9,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"O CGI e os efeitos visuais são mencionados como bons, mas alguns apontam que há limitações em relação à tecnologia da época, o que faz com que certas sequências pareçam menos impressionantes do que poderiam ser. Isso inclui comentários sobre cenários que parecem feitos com planos de fundo em verde.\"\n    },\n    {\n      \"tema\": \"Personagem de Frodo e Sam\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Frodo é criticado por sua falta de força e resiliência, enquanto Sam é frequentemente elogiado como o verdadeiro herói da trilogia. Algumas reviews medianas destacam que Frodo não consegue carregar a responsabilidade do Anel, enquanto Sam é visto como o suporte essencial para a jornada.\"\n    },\n    {\n      \"tema\": \"Feminilidade e representação de gênero\",\n      \"mencoes_aproximadas\": 5,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Algumas reviews medianas abordam a representação de gênero e a feminilidade no filme, criticando como as personagens femininas são tratadas, especialmente a forma como suas agências são limitadas ou recompensadas por relacionamentos amorosos. Isso inclui comentários sobre a trama de Eowyn e Arwen.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews medianas apontam que a trilogia é tecnicamente impressionante, mas que o roteiro e a desenvoltura dos personagens deixam a desejar, resultando em uma experiência que não cativa completamente. Este grupo destaca também a duração excessiva e a falta de ritmo, com personagens que muitos acham pouco convincentes.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado",
+   "finish_reason": "stop",
+   "latencia_s": 133.0,
+   "leitura_prompt_s": 11.69,
+   "geracao_s": 119.124,
+   "carga_s": 0.005,
+   "prompt_eval_count": 8048,
+   "eval_count": 899
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

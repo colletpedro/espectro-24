@@ -1,0 +1,149 @@
+{
+ "variante": "q8_treino",
+ "quant": "q8_0",
+ "prompt": "treino",
+ "modelo": "espectro-qwen3-8b-treinado-q80",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado-q80",
+  "gguf_sha256": "74b1b34957dd56cca6e40814fb56851f04f6b378a19e1a123e63cbd90f071086"
+ },
+ "slug": "platoon",
+ "bucket": "positivas",
+ "num_ctx": 11264,
+ "tokens_prompt_plano": 6825,
+ "num_predict": 3000,
+ "think": "false",
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "system_sha256": "c3fc5682985aca2874c592803fc9bf12235d016ae89c624532c8d603791da73c",
+ "user_sha256": "73960c2e0ca5dff903d5d4c14dfdfb8fa5f33d9c8451201cd8fb5dfc977e3d74",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 10.8,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.166015625,
+  "limpa": true
+ },
+ "guarda_sha256": "61da0b7d059c7c129532b55bf3d61ab516f991eae1eba2b6af1b80af2c671794",
+ "ts": "2026-12-28T18:50:38+00:00",
+ "ok": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuações marcantes",
+    "mencoes_aproximadas": 28,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As atuações do elenco são citadas como um dos grandes pontos fortes do filme, com destaque especial para Willem Dafoe e Tom Berenger, que carregam seus papéis com força e intensidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As atuações do elenco são frequentemente citadas como um dos grandes pontos fortes do filme, com destaque especial para Willem Dafoe e Tom Berenger, que carregam seus papéis com força e intensidade.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e direção de Oliver Stone",
+    "mencoes_aproximadas": 25,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O roteiro e a direção de Oliver Stone são elogiados por retratarem de forma realista e crua a guerra, sem glorificá-la, e por explorarem o conflito moral interno dos soldados.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Música e trilha sonora",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A trilha sonora, especialmente a utilização da Adagio for Strings de Samuel Barber, é mencionada como um elemento emocionante que intensifica a atmosfera do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A trilha sonora, especialmente a utilização da Adagio for Strings de Samuel Barber, é frequentemente mencionada como um elemento emocionante que intensifica a atmosfera do filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e direção de arte",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia e a direção de arte são destacadas pela forma como criam uma atmosfera imersiva e desagradável da selva vietnamita, com uma imagem que parece quase real.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Violência e realismo",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O tratamento da violência e o realismo do filme são elogiados por retratarem a guerra de forma dura e sem romantizar o conflito, mostrando seu impacto psicológico.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O tratamento da violência e o realismo do filme são frequentemente elogiados por retratarem a guerra de forma dura e sem romantizar o conflito, mostrando seu impacto psicológico.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e tensão",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O ritmo e a tensão do filme são citados como elementos que mantêm o interesse e a atenção do espectador, com cenas de combate bem construídas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam o filme como uma obra marcante e realista sobre a guerra do Vietnã, com elogios às atuações, à direção de Oliver Stone e à trilha sonora. Este grupo também valoriza a fotografia e o realismo crudo, embora alguns apontem que o ritmo e a tensão podem ser elevados demais para alguns.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "json_parseia": true,
+ "json_parseia_1a_tentativa": true,
+ "parede_s": 232.1,
+ "memoria": {
+  "ram_usada_gb": 11.88,
+  "ram_livre_min_gb": 3.31,
+  "ws_ollama_gb": 0.07,
+  "vram_gb": 2.35
+ },
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "c3fc5682985aca2874c592803fc9bf12235d016ae89c624532c8d603791da73c",
+   "texto": "{\n  \"bucket\": \"positivas\",\n  \"temas\": [\n    {\n      \"tema\": \"Atuações marcantes\",\n      \"mencoes_aproximadas\": 28,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"As atuações do elenco são frequentemente citadas como um dos grandes pontos fortes do filme, com destaque especial para Willem Dafoe e Tom Berenger, que carregam seus papéis com força e intensidade.\"\n    },\n    {\n      \"tema\": \"Roteiro e direção de Oliver Stone\",\n      \"mencoes_aproximadas\": 25,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"O roteiro e a direção de Oliver Stone são elogiados por retratarem de forma realista e crua a guerra, sem glorificá-la, e por explorarem o conflito moral interno dos soldados.\"\n    },\n    {\n      \"tema\": \"Música e trilha sonora\",\n      \"mencoes_aproximadas\": 18,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A trilha sonora, especialmente a utilização da Adagio for Strings de Samuel Barber, é frequentemente mencionada como um elemento emocionante que intensifica a atmosfera do filme.\"\n    },\n    {\n      \"tema\": \"Fotografia e direção de arte\",\n      \"mencoes_aproximadas\": 16,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A fotografia e a direção de arte são destacadas pela forma como criam uma atmosfera imersiva e desagradável da selva vietnamita, com uma imagem que parece quase real.\"\n    },\n    {\n      \"tema\": \"Violência e realismo\",\n      \"mencoes_aproximadas\": 15,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"O tratamento da violência e o realismo do filme são frequentemente elogiados por retratarem a guerra de forma dura e sem romantizar o conflito, mostrando seu impacto psicológico.\"\n    },\n    {\n      \"tema\": \"Ritmo e tensão\",\n      \"mencoes_aproximadas\": 13,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"O ritmo e a tensão do filme são citados como elementos que mantêm o interesse e a atenção do espectador, com cenas de combate bem construídas.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews positivas destacam o filme como uma obra marcante e realista sobre a guerra do Vietnã, com elogios às atuações, à direção de Oliver Stone e à trilha sonora. Este grupo também valoriza a fotografia e o realismo crudo, embora alguns apontem que o ritmo e a tensão podem ser elevados demais para alguns.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado-q80",
+   "finish_reason": "stop",
+   "latencia_s": 232.09,
+   "leitura_prompt_s": 13.111,
+   "geracao_s": 204.834,
+   "carga_s": 12.05,
+   "prompt_eval_count": 6825,
+   "eval_count": 704
+  }
+ ],
+ "n_chamadas": 1,
+ "abortado_por_memoria": false,
+ "abortos_memoria": 1,
+ "fora_por_memoria": false
+}
