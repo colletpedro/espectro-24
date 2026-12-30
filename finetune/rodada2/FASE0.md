@@ -549,3 +549,19 @@ lista vazia NÃO foi contada como "sem defeito", e nada foi repetido além da re
 **Mudança no `revisor` do `rodada2_testes.py`** (aval do dono, 2026-12-28): o livro-caixa reserva US$ 0,0644 por chamada
 (janela inteira), então o teto de US$ 0,05 recusava até a primeira. A trava técnica foi para US$ 0,10, com parada
 quando o gasto real ou incerto chega a US$ 0,05. Entrou também o preparo que faltava (`plano.json` da conta).
+
+### 9.9 Gate da Fase 0: FECHADO (DECISÕES do dono, 2026-12-30)
+
+1. **Quantização padrão da rodada 2: Q6_K.** O Q8_0 sai da ablação: sem ganho sobre o Q6 (+1,6 pp no M1,
+   IC [−2,2; +4,8]), ~50% mais lento (1,76 h contra 1,15 h) e mais paradas de RAM (4 contra 1). A ablação fica
+   **Q4_K_M × Q6_K**, os dois exportados na MESMA execução do kernel (§9.7).
+   **Cabe (MEDIDO):** 5.027.784.288 + 6.725.899.872 = 11.753.684.160 bytes, **11,75 GB** dos 20 GB de saída.
+   Falta no código: `kernel_quant/exportar_quant.py` ainda exporta o Q8 e descarta o Q4 (`QUANTS`, `COPIAR`).
+2. **Prompt de treino da rodada 2: o prompt ATUAL de produção**, com a régua de spoiler. O teste automático não
+   mostrou efeito (§9.8); spoiler será medido só pela leitura do dono.
+3. **O revisor LLM não mede spoiler na rodada 2**: dois resultados negativos ou inconclusivos (01/12 e 28/12).
+4. **Plano do Featherless: ainda não informado** (a mensagem veio com `[o dono informa]`; §9.6 segue pendente). Até
+   lá, **nenhum dado via Featherless entra em treino**. A Fase 1 é desenhada com e sem eles.
+
+Próximo passo: `FASE1_PROPOSTA.md`. Ela reconta a reamostragem e **corrige §2.4 e §8.7**: sobra muito menos review
+longa do que parecia.
