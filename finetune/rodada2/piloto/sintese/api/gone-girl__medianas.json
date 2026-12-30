@@ -1,0 +1,106 @@
+{
+ "lado": "api",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "slug": "gone-girl",
+ "bucket": "medianas",
+ "user_sha256": "b1d8f72ecadb11f4c299e7012ad9a7fcdb16498855cb7a5e69a284bac345cf52",
+ "ts": "2026-12-30T20:19:33+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Personagens e relacionamento tóxico",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que ambos os protagonistas são pessoas falhas e pouco simpáticas, que mereciam um ao outro em uma relação doentia e manipuladora, sem que o espectador consiga torcer por ninguém.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que ambos os protagonistas são pessoas falhas e pouco simpáticas, que mereciam um ao outro em uma relação doentia e manipuladora, sem que o espectador consiga torcer por ninguém.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Duração e ritmo",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo reclama do ritmo irregular e do excesso de duração, dizendo que a primeira metade prende mas a segunda se arrasta ou que certos trechos parecem desnecessários.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo reclama do ritmo irregular e do excesso de duração, dizendo que a primeira metade prende mas a segunda se arrasta ou que muitos trechos parecem desnecessários.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e reviravoltas previsíveis",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas consideram o texto fraco e as guinadas da história fáceis de antecipar, sentindo que faltou um desenvolvimento ou um golpe de efeito mais satisfatório.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Expectativa frustrada e hype",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews contam que criaram expectativas altas por causa da fama e da comparação com o livro ou com outros thrillers do diretor, e saíram decepcionadas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews contam que criaram expectativas altas por causa da fama e da comparação com o livro ou com outros thrillers do diretor, e saíram decepcionadas.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mensagem e retrato da mulher",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo questionam o discurso do filme sobre casamento e gênero, achando que a obra reforça estereótipos ou que a personagem feminina é retratada de forma genérica e problemática.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo questiona o discurso do filme sobre casamento e gênero, achando que a obra reforça estereótipos ou que a personagem feminina é retratada de forma genérica e problemática.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Frieza emocional e falta de envolvimento",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews mencionam dificuldade de se conectar com a história, sentindo o filme distante, artificial ou sem emoção reconhecível, o que impediu um mergulho maior.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews mencionam dificuldade de se conectar com a história, sentindo o filme distante, artificial ou sem emoção reconhecível, o que impediu um mergulho maior.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas destacam personagens difíceis de gostar, ritmo irregular e reviravoltas previsíveis, além de uma decepção em relação às expectativas criadas em torno do filme. Este grupo específico também questiona o retrato da mulher e a frieza emocional da obra, sem chegar a uma reprovação unânime.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Personagens e relacionamento tóxico\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam que ambos os protagonistas são pessoas falhas e pouco simpáticas, que mereciam um ao outro em uma relação doentia e manipuladora, sem que o espectador consiga torcer por ninguém.\"},{\"tema\":\"Duração e ritmo\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo reclama do ritmo irregular e do excesso de duração, dizendo que a primeira metade prende mas a segunda se arrasta ou que muitos trechos parecem desnecessários.\"},{\"tema\":\"Roteiro e reviravoltas previsíveis\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas consideram o texto fraco e as guinadas da história fáceis de antecipar, sentindo que faltou um desenvolvimento ou um golpe de efeito mais satisfatório.\"},{\"tema\":\"Expectativa frustrada e hype\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews contam que criaram expectativas altas por causa da fama e da comparação com o livro ou com outros thrillers do diretor, e saíram decepcionadas.\"},{\"tema\":\"Mensagem e retrato da mulher\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo questiona o discurso do filme sobre casamento e gênero, achando que a obra reforça estereótipos ou que a personagem feminina é retratada de forma genérica e problemática.\"},{\"tema\":\"Frieza emocional e falta de envolvimento\",\"mencoes_aproximadas\":7,\"n_reviews_parafraseado\":40,\"exemplo_parafraseado\":\"Algumas reviews mencionam dificuldade de se conectar com a história, sentindo o filme distante, artificial ou sem emoção reconhecível, o que impediu um mergulho maior.\"}],\"observacao_geral\":\"As reviews medianas destacam personagens difíceis de gostar, ritmo irregular e reviravoltas previsíveis, além de uma decepção em relação às expectativas criadas em torno do filme. Este grupo específico também questiona o retrato da mulher e a frieza emocional da obra, sem chegar a uma reprovação unânime.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6116,
+    "completion_tokens": 624
+   }
+  }
+ ],
+ "n_chamadas": 1
+}

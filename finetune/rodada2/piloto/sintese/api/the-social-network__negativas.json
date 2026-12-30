@@ -1,0 +1,106 @@
+{
+ "lado": "api",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "slug": "the-social-network",
+ "bucket": "negativas",
+ "user_sha256": "4d35038586d72f244bc9b669d380ce17d205ef8396bf9230782ad34e20becf36",
+ "ts": "2026-12-30T20:17:59+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Misoginia e tratamento das mulheres",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 32,
+    "exemplo_parafraseado": "Reviews apontam que o filme reduz as personagens femininas a objetos ou a meros instrumentos para o desenvolvimento do protagonista, sem profundidade própria.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que o filme reduz as personagens femininas a objetos ou a meros instrumentos para o desenvolvimento do protagonista, sem profundidade própria.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Protagonista detestável e sem carisma",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 32,
+    "exemplo_parafraseado": "Este grupo descreve o protagonista como alguém insuportável e desagradável, e afirma não ter sentido empatia ou interesse por ele em momento algum.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo arrastado e tédio",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 32,
+    "exemplo_parafraseado": "As reviews negativas reclamam que o filme é longo e entediante, com dificuldade de engatar atenção e sensação de tempo desperdiçado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e diálogos artificiais",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 32,
+    "exemplo_parafraseado": "Críticas apontam que falar rápido e acumular referências não sustenta o roteiro, e que os diálogos soam falsos e sem conexão emocional entre os personagens.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Glória e romantização dos ricos",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 32,
+    "exemplo_parafraseado": "Espectadores do grupo criticam o que enxerga como glorificação da vida festiva e do status dos universitários ricos, e a falta de uma condenação mais firme dessa cultura.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo critica o que enxerga como glorificação da vida festiva e do status dos universitários ricos, e a falta de uma condenação mais firme dessa cultura.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Superestimado e desalinhado com o hype",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 32,
+    "exemplo_parafraseado": "Pessoas dizem não entender a aclamação em torno do filme e se sentiram decepcionadas diante da reputação de obra-prima que ele carrega.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias pessoas dizem não entender a aclamação em torno do filme e se sentiram decepcionadas diante da reputação de obra-prima que ele carrega.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo concentram-se em incômodo com a misoginia percebida, um protagonista detestável e um ritmo arrastado, além de criticarem o roteiro e o excesso de hype em torno do filme. As opiniões aqui refletem apenas esta faixa de notas e não representam a recepção geral da obra.",
+  "n_validas": 32,
+  "n_analisadas": 32,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "texto": "{\"bucket\":null,\"temas\":[{\"tema\":\"Misoginia e tratamento das mulheres\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":32,\"exemplo_parafraseado\":\"Várias reviews apontam que o filme reduz as personagens femininas a objetos ou a meros instrumentos para o desenvolvimento do protagonista, sem profundidade própria.\"},{\"tema\":\"Protagonista detestável e sem carisma\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":32,\"exemplo_parafraseado\":\"Este grupo descreve o protagonista como alguém insuportável e desagradável, e afirma não ter sentido empatia ou interesse por ele em momento algum.\"},{\"tema\":\"Ritmo arrastado e tédio\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":32,\"exemplo_parafraseado\":\"As reviews negativas reclamam que o filme é longo e entediante, com dificuldade de engatar atenção e sensação de tempo desperdiçado.\"},{\"tema\":\"Roteiro e diálogos artificiais\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":32,\"exemplo_parafraseado\":\"Críticas apontam que falar rápido e acumular referências não sustenta o roteiro, e que os diálogos soam falsos e sem conexão emocional entre os personagens.\"},{\"tema\":\"Glória e romantização dos ricos\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":32,\"exemplo_parafraseado\":\"Parte do grupo critica o que enxerga como glorificação da vida festiva e do status dos universitários ricos, e a falta de uma condenação mais firme dessa cultura.\"},{\"tema\":\"Superestimado e desalinhado com o hype\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":32,\"exemplo_parafraseado\":\"Várias pessoas dizem não entender a aclamação em torno do filme e se sentiram decepcionadas diante da reputação de obra-prima que ele carrega.\"}],\"observacao_geral\":\"As reviews negativas deste grupo concentram-se em incômodo com a misoginia percebida, um protagonista detestável e um ritmo arrastado, além de criticarem o roteiro e o excesso de hype em torno do filme. As opiniões aqui refletem apenas esta faixa de notas e não representam a recepção geral da obra.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6487,
+    "completion_tokens": 586
+   }
+  }
+ ],
+ "n_chamadas": 1
+}

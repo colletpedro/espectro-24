@@ -193,3 +193,22 @@ def test_gerar_local_recusa_rodar_dentro_do_claude_code(monkeypatch):
     monkeypatch.setenv("CLAUDECODE", "1")
     with pytest.raises(SystemExit, match="FORA"):
         P.cmd_gerar(None)
+
+
+def test_funcoes_do_lado_pago_sao_iguais_as_da_fase_local_e_nao_carregam_a_trava():
+    import inspect
+    import subprocess
+    import c22
+    import gerar_sintese_teste as G
+
+    def corpo(f):
+        no = ast.parse(inspect.getsource(f)).body[0]
+        if ast.get_docstring(no):
+            no.body = no.body[1:]
+        return [ast.dump(x) for x in no.body]
+    assert corpo(P.bucket_da_entrada) == corpo(c22.bucket_da_entrada)
+    assert corpo(P.bucket_final) == corpo(G.bucket_final)
+    # processo limpo: conferir a entrada de um par não instala `_guarda`
+    cod = ("import sys; sys.path.insert(0, %r); import rodada2_piloto as P, rodada2_api, comum; "
+           "P.bucket_da_entrada(P.ler(next(P.DIR_ENTRADA.glob('*.json')))); assert '_guarda' not in sys.modules" % str(FT))
+    subprocess.run([sys.executable, "-c", cod], check=True, cwd=RAIZ)

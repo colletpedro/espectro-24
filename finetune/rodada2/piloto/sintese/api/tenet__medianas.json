@@ -1,0 +1,106 @@
+{
+ "lado": "api",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "slug": "tenet",
+ "bucket": "medianas",
+ "user_sha256": "70f0b5ee31c2421c5fa30dcbff64e4051903bcd3f103cb7dbae017c620e666dc",
+ "ts": "2026-12-30T20:18:40+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Complexidade confusa do enredo",
+    "mencoes_aproximadas": 24,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas relatam dificuldade em acompanhar a lógica da inversão temporal, dizendo que a trama exige explicações externas ou revisões para fazer sentido.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas relatam dificuldade em acompanhar a lógica da inversão temporal, dizendo que a trama exige explicações externas ou revisões para fazer sentido.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Exposição excessiva e diálogos artificiais",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo critica o excesso de explicações verbais e considera que as falas soam forçadas, como se os personagens apenas recitassem informações.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens sem profundidade emocional",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas apontam falta de conexão com os personagens, descrevendo figuras rasas ou que existem apenas para mover a trama.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elogio ao visual e à trilha sonora",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Mesmo entre as críticas, reviews medianas reconhecem a fotografia impressionante e a trilha marcante como pontos altos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Mesmo entre as críticas, muitas reviews medianas reconhecem a fotografia impressionante e a trilha marcante como pontos altos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Boa premissa mal executada",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo considera a ideia da inversão temporal fascinante, mas avalia que a execução desperdiça o potencial do conceito.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo irregular e momentos arrastados",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas mencionam trechos lentos, especialmente no meio do filme, que tornam a experiência cansativa apesar de sequências de ação eficazes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas mencionam trechos lentos, especialmente no meio do filme, que tornam a experiência cansativa apesar de sequências de ação eficazes.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas deste grupo destacam sobretudo a dificuldade de acompanhar a trama de inversão temporal e a falta de envolvimento com os personagens, embora reconheçam qualidades visuais e sonoras. Este conjunto valoriza a ambição do conceito, mas aponta problemas de execução, exposição e ritmo.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Complexidade confusa do enredo\",\"mencoes_aproximadas\":24,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas relatam dificuldade em acompanhar a lógica da inversão temporal, dizendo que a trama exige explicações externas ou revisões para fazer sentido.\"},{\"tema\":\"Exposição excessiva e diálogos artificiais\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo critica o excesso de explicações verbais e considera que as falas soam forçadas, como se os personagens apenas recitassem informações.\"},{\"tema\":\"Personagens sem profundidade emocional\",\"mencoes_aproximadas\":11,\"n_reviews_parafraseado\":\"\",\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas apontam falta de conexão com os personagens, descrevendo figuras rasas ou que existem apenas para mover a trama.\"},{\"tema\":\"Elogio ao visual e à trilha sonora\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Mesmo entre as críticas, muitas reviews medianas reconhecem a fotografia impressionante e a trilha marcante como pontos altos.\"},{\"tema\":\"Boa premissa mal executada\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo considera a ideia da inversão temporal fascinante, mas avalia que a execução desperdiça o potencial do conceito.\"},{\"tema\":\"Ritmo irregular e momentos arrastados\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas mencionam trechos lentos, especialmente no meio do filme, que tornam a experiência cansativa apesar de sequências de ação eficazes.\"}],\"observacao_geral\":\"As reviews medianas deste grupo destacam sobretudo a dificuldade de acompanhar a trama de inversão temporal e a falta de envolvimento com os personagens, embora reconheçam qualidades visuais e sonoras. Este conjunto valoriza a ambição do conceito, mas aponta problemas de execução, exposição e ritmo.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6810,
+    "completion_tokens": 559
+   }
+  }
+ ],
+ "n_chamadas": 1
+}

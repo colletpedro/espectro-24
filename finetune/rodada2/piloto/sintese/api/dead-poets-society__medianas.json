@@ -1,0 +1,106 @@
+{
+ "lado": "api",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "slug": "dead-poets-society",
+ "bucket": "medianas",
+ "user_sha256": "b285ed17c69fb21f2b77bdae1ba564ce76443f4189aa14c9e4d7f3b84fc07ee1",
+ "ts": "2026-12-30T20:19:46+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Expectativa frustrada pelo hype",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas dizem que o filme não correspondeu à fama enorme que o cerca, soando mais simples ou menos marcante do que o entusiasmo geral sugeria.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas dizem que o filme não correspondeu à fama enorme que o cerca, soando mais simples ou menos marcante do que o entusiasmo geral sugeria.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento e momentos de tédio",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo reclama de um ritmo arrastado, com trechos do início e do meio considerados enfadonhos ou pouco envolventes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro confuso e pouco aprofundado",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews apontam um roteiro disperso, que espalha subtramas e não aprofunda personagens nem emoções como poderia.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e elenco pouco distintos",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Os rapazes do grupo parecem intercambiáveis, com personalidades pouco marcadas, o que dificulta acompanhar quem é quem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas vezes os rapazes do grupo parecem intercambiáveis, com personalidades pouco marcadas, o que dificulta acompanhar quem é quem.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mensagem percebida como panfletária",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo sentem que o filme tenta ensinar lições de forma explícita, com um discurso motivacional que soa mais superficial do que profundo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo sente que o filme tenta ensinar lições de forma explícita, com um discurso motivacional que soa mais superficial do que profundo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Robin Williams",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O professor vivido por Robin Williams divide opiniões: espectadores elogiam seu carisma, outros o veem mais como um animador de palco do que como educador convincente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O professor vivido por Robin Williams divide opiniões: alguns elogiam seu carisma, outros o veem mais como um animador de palco do que como educador convincente.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas destacam frustração com o hype e com o ritmo arrastado, considerando o roteiro disperso e a mensagem um tanto óbvia; ainda assim, várias reconhecem qualidades na atuação de Robin Williams e em momentos isolados. Este grupo trata o filme como bom, mas aquém da reputação de obra-prima que o cerca.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Expectativa frustrada pelo hype\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas dizem que o filme não correspondeu à fama enorme que o cerca, soando mais simples ou menos marcante do que o entusiasmo geral sugeria.\"},{\"tema\":\"Ritmo lento e momentos de tédio\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo reclama de um ritmo arrastado, com trechos do início e do meio considerados enfadonhos ou pouco envolventes.\"},{\"tema\":\"Roteiro confuso e pouco aprofundado\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews apontam um roteiro disperso, que espalha subtramas e não aprofunda personagens nem emoções como poderia.\"},{\"tema\":\"Personagens e elenco pouco distintos\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas vezes os rapazes do grupo parecem intercambiáveis, com personalidades pouco marcadas, o que dificulta acompanhar quem é quem.\"},{\"tema\":\"Mensagem percebida como panfletária\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo sente que o filme tenta ensinar lições de forma explícita, com um discurso motivacional que soa mais superficial do que profundo.\"},{\"tema\":\"Atuação de Robin Williams\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O professor vivido por Robin Williams divide opiniões: alguns elogiam seu carisma, outros o veem mais como um animador de palco do que como educador convincente.\"}],\"observacao_geral\":\"As reviews medianas destacam frustração com o hype e com o ritmo arrastado, considerando o roteiro disperso e a mensagem um tanto óbvia; ainda assim, várias reconhecem qualidades na atuação de Robin Williams e em momentos isolados. Este grupo trata o filme como bom, mas aquém da reputação de obra-prima que o cerca.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 8060,
+    "completion_tokens": 569
+   }
+  }
+ ],
+ "n_chamadas": 1
+}

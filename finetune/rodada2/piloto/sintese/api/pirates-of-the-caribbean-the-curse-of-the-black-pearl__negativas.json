@@ -1,0 +1,106 @@
+{
+ "lado": "api",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "slug": "pirates-of-the-caribbean-the-curse-of-the-black-pearl",
+ "bucket": "negativas",
+ "user_sha256": "67158a33afeb6fa74534c22fdbf1b89f1b8fca43df6aa671408555153f0254be",
+ "ts": "2026-12-30T20:19:53+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Duração e ritmo arrastado",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "Reviews reclamam que o filme é longo demais e se arrasta, com trechos que parecem não terminar e um ritmo que leva ao tédio.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews reclamam que o filme é longo demais e se arrasta, com trechos que parecem não terminar e um ritmo que leva ao tédio.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Johnny Depp",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "Pessoas consideram a performance de Depp exagerada e cansativa, com trejeitos que se esgotam rápido e soam gratuitos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias pessoas consideram a performance de Depp exagerada e cansativa, com trejeitos que se esgotam rápido e soam gratuitos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro raso e previsível",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "O texto é descrito como unidimensional, repleto de clichês e de reviravoltas previsíveis, sem arcos narrativos consistentes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tom infantil e bobo",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "Este grupo critica o excesso de palhaçada e o humor que não funciona, achando o filme bobo demais para ser levado a sério.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Superestimado",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "Espectadores dizem que a obra é supervalorizada e não corresponde à fama de clássico que recebeu ao longo dos anos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Há quem diga que a obra é supervalorizada e não corresponde à fama de clássico que recebeu ao longo dos anos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Direção e ação confusas",
+    "mencoes_aproximadas": 3,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "A realização das cenas de ação é criticada pela montagem confusa e pela câmera inquieta, que tornam a geografia das sequências difícil de acompanhar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo o ritmo arrastado, a atuação exagerada de Johnny Depp e um roteiro visto como raso e previsível. Este recorte também aponta tom infantil, superestimação e problemas na direção das cenas de ação.",
+  "n_validas": 22,
+  "n_analisadas": 22,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "texto": "{\"bucket\":\">=0.5 e <2.5\",\"temas\":[{\"tema\":\"Duração e ritmo arrastado\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"Diversas reviews reclamam que o filme é longo demais e se arrasta, com trechos que parecem não terminar e um ritmo que leva ao tédio.\"},{\"tema\":\"Atuação de Johnny Depp\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"Várias pessoas consideram a performance de Depp exagerada e cansativa, com trejeitos que se esgotam rápido e soam gratuitos.\"},{\"tema\":\"Roteiro raso e previsível\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"O texto é descrito como unidimensional, repleto de clichês e de reviravoltas previsíveis, sem arcos narrativos consistentes.\"},{\"tema\":\"Tom infantil e bobo\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"Este grupo critica o excesso de palhaçada e o humor que não funciona, achando o filme bobo demais para ser levado a sério.\"},{\"tema\":\"Superestimado\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"Há quem diga que a obra é supervalorizada e não corresponde à fama de clássico que recebeu ao longo dos anos.\"},{\"tema\":\"Direção e ação confusas\",\"mencoes_aproximadas\":3,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"A realização das cenas de ação é criticada pela montagem confusa e pela câmera inquieta, que tornam a geografia das sequências difícil de acompanhar.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo o ritmo arrastado, a atuação exagerada de Johnny Depp e um roteiro visto como raso e previsível. Este recorte também aponta tom infantil, superestimação e problemas na direção das cenas de ação.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 3867,
+    "completion_tokens": 545
+   }
+  }
+ ],
+ "n_chamadas": 1
+}

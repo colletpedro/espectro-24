@@ -131,15 +131,34 @@ def cmd_plano(a) -> None:
 
 # =========================================================================== geração (os dois lados)
 
+# As duas funções abaixo repetem `c22.bucket_da_entrada` e `gerar_sintese_teste.bucket_final` (testado): importar
+# aqueles módulos instala a trava "nenhuma rede" (`_guarda`), que é deles e fica ligada. O lado pago não os carrega.
+
+def bucket_da_entrada(d: dict):
+    from espectro24.models import BucketResult, LevelResult, Review
+    revs = [Review(viewing_id=r["viewing_id"], rating=r["rating"], text=r["text"], truncated=False,
+                   full_text_url=None, spoiler=False) for r in d["reviews"]]
+    nivel = LevelResult(nivel=0.0, filtro_aplicado=0, paginas_buscadas=0, n_brutas=len(revs), n_sem_nota=0,
+                        n_descartadas_spoiler=0, n_descartadas_curtas=0, n_descartadas_truncamento=0,
+                        validas=revs, n_alvo=len(revs))
+    return BucketResult(nome=d["bucket"], alvo=d["alvo"], modo=d["modo"], estado_piso=d["estado_piso"], niveis=[nivel])
+
+
+def bucket_final(b) -> dict:
+    from dataclasses import asdict
+    return {"temas": [asdict(t) for t in b.temas], "observacao_geral": b.observacao_geral,
+            "n_validas": b.n_validas, "n_analisadas": len(b.reviews_analisadas),
+            "idioma_invalido": b.idioma_invalido, "escopo_suspeito": b.escopo_suspeito}
+
+
 def conferir_entrada(p: dict, plano: dict):
     """O `BucketResult` da entrada congelada; aborta se entrada, prompt ou mensagem não forem os do plano."""
     import comum as K
-    import c22
     from espectro24 import synthesize as S
     arq = DIR_ENTRADA / f"{p['slug']}__{p['bucket']}.json"
     if K.sha256_arquivo(arq) != p["entrada_sha256"]:
         raise SystemExit(f"{arq.name}: a entrada mudou desde o plano")
-    b = c22.bucket_da_entrada(ler(arq))
+    b = bucket_da_entrada(ler(arq))
     if K.sha256_texto(S.build_system_prompt(p["bucket"])) != plano["sistemas_sha256"][p["bucket"]]:
         raise SystemExit("o src deste checkout não tem o prompt do plano: rode o bloco 0")
     if K.sha256_texto(S.build_user_message(b)) != p["user_sha256"]:
@@ -149,11 +168,10 @@ def conferir_entrada(p: dict, plano: dict):
 
 def produzir(b, modelo: str, client_call) -> dict:
     """A produção inteira, igual nos dois lados (inclui a chamada extra da guarda de quantidade)."""
-    import gerar_sintese_teste as G
     from espectro24 import synthesize as S
     final = S.synthesize_bucket(copy.deepcopy(b), model=modelo, client_call=client_call, fallback_quantidade=True)
     json_ok = final.observacao_geral != "Falha ao obter JSON válido do LLM."
-    return {"ok": True, "json_parseia": json_ok, "bucket_final": G.bucket_final(final),
+    return {"ok": True, "json_parseia": json_ok, "bucket_final": bucket_final(final),
             "quantidade_fallback": final.quantidade_fallback}
 
 
@@ -163,6 +181,8 @@ def cmd_api(a) -> None:
     import rodada2_api as A
     plano = ler(ARQ_PLANO)
     recusar_inelegivel(plano["filmes"])
+    if "_guarda" in sys.modules:
+        raise SystemExit("a trava sem rede (`_guarda`) está carregada: o lado pago não pode importar c22 nem G")
     conf = A.preparar(Path(a.env))
     print(conf, flush=True)
     for n, p in enumerate(plano["pares"], 1):
@@ -298,7 +318,8 @@ def documento(plano: dict, regs: dict, regua: str) -> tuple[str, list[dict], lis
          "- `publicavel_A` e `publicavel_B`: S ou N, cada versão por si, pela regra abaixo.",
          f"- `defeito_A` e `defeito_B`: {', '.join(DEFEITOS)}. Mais de um: separe com `+`. Sem defeito: deixe vazio. "
          "Defeito com S é ressalva; com N é o que reprovou.",
-         "- `trecho_A` e `trecho_B`: as palavras do defeito, copiadas.", "",
+         "- `trecho_A` e `trecho_B`: as palavras do defeito, copiadas.",
+         "- Onde a regra abaixo fala na coluna `ressalva`, use `defeito` e `trecho`.", "",
          "Leia na ordem e **pare quando der cerca de 1 hora**, de preferência no fim de um filme. O que ficar em "
          "branco conta como não lido, e a parte lida vale. Pausa longa: anote o fim antes e escreva `pausa` em `obs`.",
          "", regua, "", "---", ""]

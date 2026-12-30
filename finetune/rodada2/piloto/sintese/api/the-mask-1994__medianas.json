@@ -1,0 +1,106 @@
+{
+ "lado": "api",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "slug": "the-mask-1994",
+ "bucket": "medianas",
+ "user_sha256": "ddfc44b27b46adf2ac4c50ef4fc80b11668e0f326c18a40d79b72f498ae11c0b",
+ "ts": "2026-12-30T20:19:21+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuação de Jim Carrey",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "Reviews medianas consideram que o filme se sustenta quase inteiramente na energia e no carisma de Jim Carrey, com sua performance exagerada sendo apontada como o principal motivo para o filme funcionar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas consideram que o filme se sustenta quase inteiramente na energia e no carisma de Jim Carrey, com sua performance exagerada sendo apontada como o principal motivo para o filme funcionar.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor pastelão e caricato",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "Este grupo descreve o humor como escrachado e exagerado, com espectadores achando as piadas divertidas e outros considerando o estilo cansativo ou irritante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo descreve o humor como escrachado e exagerado, com alguns achando as piadas divertidas e outros considerando o estilo cansativo ou irritante.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Cameron Diaz e o olhar masculino",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "As reviews medianas destacam a presença de Cameron Diaz, mas criticam a forma como a personagem é reduzida a objeto de desejo e filmada de maneira excessivamente centrada no olhar masculino.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tom cartunesco e efeitos visuais",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "O grupo comenta a estética cartunesca do filme e seus efeitos práticos e digitais, elogiando certos gags visuais enquanto outros acham a CGI datada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O grupo comenta a estética cartunesca do filme e seus efeitos práticos e digitais, elogiando alguns gags visuais enquanto outros acham a CGI datada.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Envelhecimento e nostalgia",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "Reviews medianas comparam a experiência de assistir na infância com a de rever na vida adulta, notando que partes do filme envelheceram mal ou perderam a graça.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews medianas comparam a experiência de assistir na infância com a de rever na vida adulta, notando que partes do filme envelheceram mal ou perderam a graça.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro irregular e vilão fraco",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "Este grupo aponta que o roteiro se torna repetitivo ou previsível, especialmente na reta final, e considera o antagonista pouco interessante em comparação ao protagonista.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam um filme sustentado pela performance exagerada de Jim Carrey e pelo tom cartunesco, mas frequentemente criticam o roteiro irregular, o humor datado e o tratamento dispensado à personagem de Cameron Diaz. Este grupo oscila entre a diversão nostálgica e o incômodo com escolhas que envelheceram mal.",
+  "n_validas": 39,
+  "n_analisadas": 39,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Atuação de Jim Carrey\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"Várias reviews medianas consideram que o filme se sustenta quase inteiramente na energia e no carisma de Jim Carrey, com sua performance exagerada sendo apontada como o principal motivo para o filme funcionar.\"},{\"tema\":\"Humor pastelão e caricato\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"Este grupo descreve o humor como escrachado e exagerado, com alguns achando as piadas divertidas e outros considerando o estilo cansativo ou irritante.\"},{\"tema\":\"Cameron Diaz e o olhar masculino\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"As reviews medianas destacam a presença de Cameron Diaz, mas criticam a forma como a personagem é reduzida a objeto de desejo e filmada de maneira excessivamente centrada no olhar masculino.\"},{\"tema\":\"Tom cartunesco e efeitos visuais\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"O grupo comenta a estética cartunesca do filme e seus efeitos práticos e digitais, elogiando alguns gags visuais enquanto outros acham a CGI datada.\"},{\"tema\":\"Envelhecimento e nostalgia\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"Muitas reviews medianas comparam a experiência de assistir na infância com a de rever na vida adulta, notando que partes do filme envelheceram mal ou perderam a graça.\"},{\"tema\":\"Roteiro irregular e vilão fraco\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"Este grupo aponta que o roteiro se torna repetitivo ou previsível, especialmente na reta final, e considera o antagonista pouco interessante em comparação ao protagonista.\"}],\"observacao_geral\":\"As reviews medianas apontam um filme sustentado pela performance exagerada de Jim Carrey e pelo tom cartunesco, mas frequentemente criticam o roteiro irregular, o humor datado e o tratamento dispensado à personagem de Cameron Diaz. Este grupo oscila entre a diversão nostálgica e o incômodo com escolhas que envelheceram mal.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5422,
+    "completion_tokens": 606
+   }
+  }
+ ],
+ "n_chamadas": 1
+}

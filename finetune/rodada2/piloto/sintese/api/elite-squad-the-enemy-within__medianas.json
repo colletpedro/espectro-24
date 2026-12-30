@@ -1,0 +1,106 @@
+{
+ "lado": "api",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "slug": "elite-squad-the-enemy-within",
+ "bucket": "medianas",
+ "user_sha256": "7c5eceb9c1ae6e682db41c1fb5cab74be73c60119823fb16744b540f567c10a1",
+ "ts": "2026-12-30T20:18:22+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Comparação desfavorável com o primeiro filme",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas consideram esta continuação inferior ao original, apontando perda da essência, menos ação e uma impressão de decadência em relação ao que já havia sido construído.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews medianas consideram esta continuação inferior ao original, apontando perda da essência, menos ação e uma impressão de decadência em relação ao que já havia sido construído.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Corrupção política e o sistema",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo destaca que o filme desloca o foco para a corrupção política e institucional, mostrando como interesses e o sistema se reorganizam e contaminam esferas da sociedade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O grupo destaca que o filme desloca o foco para a corrupção política e institucional, mostrando como interesses e o sistema se reorganizam e contaminam diversas esferas da sociedade.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Narração em voz off excessiva",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A narração constante do protagonista é criticada por explicar demais a tese do filme e substituir a encenação, tornando-se repetitiva e cansativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Menos ação e ritmo mais lento",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews apontam um filme mais parado e com menos cenas de ação que o anterior, o que contribui para uma sensação de arrastamento em certos momentos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As reviews apontam um filme mais parado e com menos cenas de ação que o anterior, o que contribui para uma sensação de arrastamento em vários momentos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Wagner Moura",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A performance do protagonista é elogiada como o grande ponto forte, capaz de sustentar o filme praticamente sozinha.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mensagem política simplista ou confusa",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo consideram o discurso político do filme mal conduzido, ora simplista, ora confuso, com certo descaso em relação a temas como direitos humanos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo considera o discurso político do filme mal conduzido, ora simplista, ora confuso, com certo descaso em relação a temas como direitos humanos.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam um filme que expande o debate para a corrupção política e o sistema, mas que é frequentemente comparado de forma desfavorável ao original. Este grupo destaca a atuação de Wagner Moura, ao mesmo tempo que critica a narração excessiva, o ritmo mais lento e a abordagem política considerada por vezes simplista.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Comparação desfavorável com o primeiro filme\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews medianas consideram esta continuação inferior ao original, apontando perda da essência, menos ação e uma impressão de decadência em relação ao que já havia sido construído.\"},{\"tema\":\"Corrupção política e o sistema\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo destaca que o filme desloca o foco para a corrupção política e institucional, mostrando como interesses e o sistema se reorganizam e contaminam diversas esferas da sociedade.\"},{\"tema\":\"Narração em voz off excessiva\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A narração constante do protagonista é criticada por explicar demais a tese do filme e substituir a encenação, tornando-se repetitiva e cansativa.\"},{\"tema\":\"Menos ação e ritmo mais lento\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews apontam um filme mais parado e com menos cenas de ação que o anterior, o que contribui para uma sensação de arrastamento em vários momentos.\"},{\"tema\":\"Atuação de Wagner Moura\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A performance do protagonista é elogiada como o grande ponto forte, capaz de sustentar o filme praticamente sozinha.\"},{\"tema\":\"Mensagem política simplista ou confusa\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo considera o discurso político do filme mal conduzido, ora simplista, ora confuso, com certo descaso em relação a temas como direitos humanos.\"}],\"observacao_geral\":\"As reviews medianas apontam um filme que expande o debate para a corrupção política e o sistema, mas que é frequentemente comparado de forma desfavorável ao original. Este grupo destaca a atuação de Wagner Moura, ao mesmo tempo que critica a narração excessiva, o ritmo mais lento e a abordagem política considerada por vezes simplista.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6219,
+    "completion_tokens": 582
+   }
+  }
+ ],
+ "n_chamadas": 1
+}

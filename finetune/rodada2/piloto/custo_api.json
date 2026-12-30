@@ -1,0 +1,26 @@
+{
+ "ts": "2026-12-30T20:20:08+00:00",
+ "conferencia": {
+  "modelo": {
+   "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "created": 1792322457,
+   "model_class": "deepseek4-763b",
+   "preco_usd_por_token": {
+    "prompt": "0.000000225",
+    "completion": "0.0000009"
+   },
+   "concurrency_cost": 4
+  },
+  "plano_nome_na_api": "Request Pricing",
+  "saldo_usd": "15.595543524"
+ },
+ "teto_fase1_usd": "3.00",
+ "por_estagio": {
+  "piloto_sintese_api": {
+   "chamadas": 33,
+   "custo_usd": 0.052285983,
+   "sem_custo": 3
+  }
+ },
+ "saldo_depois_usd": "15.543257541"
+}

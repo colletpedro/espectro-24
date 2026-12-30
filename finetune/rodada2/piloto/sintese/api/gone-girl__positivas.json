@@ -1,0 +1,106 @@
+{
+ "lado": "api",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "slug": "gone-girl",
+ "bucket": "positivas",
+ "user_sha256": "5510dd7e73dc81e92b725e15f8821f8bbcc9d82850b7b643a3a286fc1ee37311",
+ "ts": "2026-12-30T20:19:37+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuação de Rosamund Pike",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 19,
+    "exemplo_parafraseado": "Reviews positivas elogiam a performance de Rosamund Pike como um dos grandes destaques do filme, com uma delas chegando a questionar por que ela não levou o Oscar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews positivas elogiam a performance de Rosamund Pike como um dos grandes destaques do filme, com uma delas chegando a questionar por que ela não levou o Oscar.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Direção e estilo de David Fincher",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 19,
+    "exemplo_parafraseado": "Este grupo enaltece a assinatura de Fincher, o clima sombrio, a condução da tensão e a qualidade técnica da direção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Narrativa e reviravoltas do roteiro",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 19,
+    "exemplo_parafraseado": "As reviews positivas destacam a estrutura que muda de perspectiva, as reviravoltas e o ritmo envolvente que não deixa o espectador entediado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Relação tóxica e casal no centro da história",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 19,
+    "exemplo_parafraseado": "Reviews falam do retrato de um relacionamento destrutivo e do casal central como um dos mais perturbadores do cinema.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews falam do retrato de um relacionamento destrutivo e do casal central como um dos mais perturbadores do cinema.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagem feminina ambígua e fascinante",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 19,
+    "exemplo_parafraseado": "Reviews descrevem a protagonista como uma figura complexa, contraditória e difícil de decifrar, ao mesmo tempo fascinante e desconcertante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews descrevem a protagonista como uma figura complexa, contraditória e difícil de decifrar, ao mesmo tempo fascinante e desconcertante.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Crítica social às expectativas sobre a mulher",
+    "mencoes_aproximadas": 3,
+    "n_reviews_analisadas": 19,
+    "exemplo_parafraseado": "Reviews apontam que o filme discute a imagem da esposa ideal e a pressão que a sociedade impõe às mulheres nas relações amorosas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Certas reviews apontam que o filme discute a imagem da esposa ideal e a pressão que a sociedade impõe às mulheres nas relações amorosas.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam principalmente a atuação de Rosamund Pike, a direção de Fincher e a estrutura envolvente do roteiro, além do retrato de uma relação tóxica e de uma protagonista ambígua. Este grupo valoriza o thriller como tenso e tecnicamente sólido, embora alguns apontem pequenas ressalvas pontuais.",
+  "n_validas": 19,
+  "n_analisadas": 19,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "texto": "{\"bucket\":null,\"temas\":[{\"tema\":\"Atuação de Rosamund Pike\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":19,\"exemplo_parafraseado\":\"Diversas reviews positivas elogiam a performance de Rosamund Pike como um dos grandes destaques do filme, com uma delas chegando a questionar por que ela não levou o Oscar.\"},{\"tema\":\"Direção e estilo de David Fincher\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":19,\"exemplo_parafraseado\":\"Este grupo enaltece a assinatura de Fincher, o clima sombrio, a condução da tensão e a qualidade técnica da direção.\"},{\"tema\":\"Narrativa e reviravoltas do roteiro\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":19,\"exemplo_parafraseado\":\"As reviews positivas destacam a estrutura que muda de perspectiva, as reviravoltas e o ritmo envolvente que não deixa o espectador entediado.\"},{\"tema\":\"Relação tóxica e casal no centro da história\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":19,\"exemplo_parafraseado\":\"Várias reviews falam do retrato de um relacionamento destrutivo e do casal central como um dos mais perturbadores do cinema.\"},{\"tema\":\"Personagem feminina ambígua e fascinante\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":19,\"exemplo_parafraseado\":\"Algumas reviews descrevem a protagonista como uma figura complexa, contraditória e difícil de decifrar, ao mesmo tempo fascinante e desconcertante.\"},{\"tema\":\"Crítica social às expectativas sobre a mulher\",\"mencoes_aproximadas\":3,\"n_reviews_analisadas\":19,\"exemplo_parafraseado\":\"Certas reviews apontam que o filme discute a imagem da esposa ideal e a pressão que a sociedade impõe às mulheres nas relações amorosas.\"}],\"observacao_geral\":\"As reviews positivas destacam principalmente a atuação de Rosamund Pike, a direção de Fincher e a estrutura envolvente do roteiro, além do retrato de uma relação tóxica e de uma protagonista ambígua. Este grupo valoriza o thriller como tenso e tecnicamente sólido, embora alguns apontem pequenas ressalvas pontuais.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4436,
+    "completion_tokens": 580
+   }
+  }
+ ],
+ "n_chamadas": 1
+}
