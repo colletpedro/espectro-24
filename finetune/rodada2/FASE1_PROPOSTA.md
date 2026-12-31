@@ -19,9 +19,22 @@ As recomendações deste documento foram aceitas, **exceto** a de gerar alvos pe
 | g | Texto local aprovado pelo dono pode ser o "escolhido" no DPO, só sem ressalva de spoiler ou de escrita. |
 | h | Fora do treino: C22 e o gabarito dela, 40 reservados, dev, textos do Gemini, revisões manuais 141/366. Saída local nunca é alvo de SFT. |
 
-**Ressalva de (d):** os planos individuais do Featherless trazem a cláusula "interactive use or prototyping and
-experimentation". A API da conta declara o plano como "Request Pricing", com créditos por uso (MEDIDO, 2026-12-30). O
-nome do plano fica **a confirmar pelo dono**; não trava o piloto.
+**Modalidade do Featherless (registrada em 2026-12-31): "Request Pricing"**, como a API mostra. A documentação dá esse nome
+ao plano Pay-As-You-Go: "Organizations on request pricing (the Pay-As-You-Go plan)"
+(<https://featherless.ai/docs/api-reference-credits>).
+
+**Termos relidos em 2026-12-31** (<https://featherless.ai/terms>, atualizados em 10/06/2024; HTML lido inteiro):
+
+- **Treino:** nenhuma cláusula restringe usar as saídas para treinar outro modelo. A §5 deixa com o usuário a titularidade
+  delas. **Não há motivo para PARE.**
+- **Cláusula de uso (§3):** "Individual plans are for interactive use or proto-typing and experimentation by the
+  purchaser." Ela se refere a "Individual plans" e isenta os "Scale plans". Os termos **não citam** Pay-As-You-Go nem Request
+  Pricing, então o texto não decide sozinho.
+- **Leitura (INFERIDA):** a cláusula provavelmente não vale para a nossa modalidade. A página de planos, editada em
+  02/12/2026, destina o Pay-As-You-Go a "automated workflows, application backends, and agent workloads" e reserva o uso
+  interativo e humano ao plano Chat (<https://featherless.ai/docs/plans>).
+- **Ressalva que fica:** os termos são mais antigos que os planos atuais. Só o Featherless pode confirmar por escrito. Isto
+  não é parecer jurídico.
 
 **Modelo (MEDIDO no catálogo, 2026-12-30):** `deepseek-ai/DeepSeek-V4.1-Flash-1017`, US$ 0,225 por milhão de tokens de
 entrada e US$ 0,90 de saída, igual a `preco.py`. É o da produção. O catálogo também tem `-1214` (0,10 / 0,60) e o nome
@@ -260,9 +273,9 @@ cego; tratamento de empate; critérios de sucesso; plano de análise. Uma execu�
 
 | decisão | quando |
 |---|---|
-| nome do plano do Featherless | antes de gerar os alvos de SFT |
+| nome do plano do Featherless | **fechado (2026-12-31):** "Request Pricing" (Pay-As-You-Go) |
 | se o braço DPO existe e o mínimo de pares | **adiado pelo dono (2026-12-31)** para depois do SFT-r2; ver `piloto/RESULTADO_PILOTO.md` |
-| ajustar ou não o prompt contra fórmulas repetidas, tópicos duplicados e anglicismos | antes de gerar os alvos de SFT |
+| ajustar ou não o prompt contra fórmulas repetidas, tópicos duplicados e anglicismos | em teste: `prompt/CRITERIO_PROMPT.md`; antes de gerar os alvos de SFT |
 | critério de sucesso de final × API | antes de abrir os reservados |
 
 As outras decisões da proposta estão fechadas na tabela do início.
