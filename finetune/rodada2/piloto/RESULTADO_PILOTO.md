@@ -47,6 +47,28 @@ quantos bastam. Os 18 do piloto não contam, porque o lado local deles é o SFT-
    SFT-r1 ficariam velhos.
 3. Decidir depois do SFT-r2, com uma leitura curta no dev. Se a API ainda vencer com folga, o DPO volta à mesa.
 
+**DECISÃO do dono (2026-12-31): braço DPO adiado.** Volta a ser decidido depois do SFT-r2, com uma leitura cega curta no
+dev, sem anotar tempo.
+
+## Vícios apontados pelo dono, por origem
+
+O dono listou os vícios por versão A/B; aqui estão separados pelo mapa.
+
+| origem | vícios |
+|---|---|
+| local | "o voz-off", "zanzarróico", "obstrusivos", "no meio do espectro", "novel", "quente e natural", "impressionam a todos", tópicos genéricos, 1 spoiler |
+| API | "o que enxerga", "cansa a paciência", "rewatches", "rewatchável", "Cerveja e amizade", tópico duplicado, "sem que isso se traduza…" |
+
+Ele também apontou, nos dois lados: fórmulas repetidas, observação geral que repete os tópicos, temas parecidos separados
+para completar seis e adjetivos genéricos. Dois deles foram contados (MEDIDO):
+
+| | local | API |
+|---|---|---|
+| tópicos que abrem com "Reviews", "Este grupo", "Espectadores", "Pessoas" ou "Críticas" | 71 de 144 | 106 de 144 |
+| "envolvente", "marcante", "impactante", "cativante" | 36 | 18 |
+
+A fórmula de abertura é mais forte na API, a professora: alvos gerados com o prompt atual tendem a ensiná-la.
+
 ## O que isto diz sobre o critério final
 
 - Com a preferência de hoje, a chance de aprovar é ~0% em todos os pacotes do rascunho. Para passar, o local teria de

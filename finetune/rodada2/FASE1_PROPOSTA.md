@@ -261,7 +261,8 @@ cego; tratamento de empate; critérios de sucesso; plano de análise. Uma execu�
 | decisão | quando |
 |---|---|
 | nome do plano do Featherless | antes de gerar os alvos de SFT |
-| se o braço DPO existe e o mínimo de pares | depois da leitura do piloto |
+| se o braço DPO existe e o mínimo de pares | **adiado pelo dono (2026-12-31)** para depois do SFT-r2; ver `piloto/RESULTADO_PILOTO.md` |
+| ajustar ou não o prompt contra fórmulas repetidas, tópicos duplicados e anglicismos | antes de gerar os alvos de SFT |
 | critério de sucesso de final × API | antes de abrir os reservados |
 
 As outras decisões da proposta estão fechadas na tabela do início.
