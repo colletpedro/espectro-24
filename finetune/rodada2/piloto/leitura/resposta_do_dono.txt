@@ -1,0 +1,39 @@
+FILME: a rede social
+1 | melhor A | A S escrita "o que enxerga" | B S escrita "durante a todo o filme"
+2 | melhor A | A S escrita "Personagens antipáticos e difícil de torcer" | B S escrita "a de Garfield quente e natural"
+3 | melhor A | A S | B S generico "Os personagens são considerados bem desenvolvidos e complexos, com suas motivações e conflitos internos explorados de forma envolvente."
+
+FILME: tropa de elite 2
+4 | melhor B | A S escrita "o voz-off" | B S
+5 | melhor A | A S | B S
+6 | melhor B | A S | B S
+
+FILME: tenet
+7 | melhor A | A S | B S escrita "pessoas que o público possa se importar"
+8 | melhor B | A S escrita+outro "considerando-os fortes" / "os efeitos visuais não são suficientemente explicados" (imprecisão conceitual) | B S
+9 | melhor A | A S | B S outro "os efeitos práticos que impressionam a todos" (generalização excessiva)
+
+FILME: taxi driver
+10 | melhor B | A S escrita "jazzy" | B S
+11 | melhor B | A S | B S outro "sem que isso se traduza em uma recepção geral do filme" (conclusão pouco inteligível)
+12 | melhor A | A S | B S
+
+FILME: o máskara
+13 | melhor B | A S escrita+outro "male gaze" / "Roteiro feminista problemático" (título incoerente com o conteúdo) | B S
+14 | melhor B | A N escrita+spoiler "zanzarróico" / "obstrusivos" / "a tomada da máscara" | B S escrita "certos gags"
+15 | melhor B | A S generico "A energia constante e o tom divertido são descritos como elementos que mantêm o espectador engajado e deixam uma impressão positiva de entretenimento." | B S escrita "rewatches"
+
+FILME: garota exemplar
+16 | melhor B | A S escrita "os personagens são difíceis de se importar" | B S outro "mais de duas horas e meia" (imprecisão menor de duração)
+17 | melhor A | A S | B S escrita "novel"
+18 | melhor B | A S | B S
+
+FILME: sociedade dos poetas mortos
+19 | melhor A | A S | B S escrita "e que a narrativa se arrasta"
+20 | melhor B | A S escrita "no meio do espectro" | B S
+21 | melhor A | A S generico "A fotografia e a direção são elogiadas por criar uma atmosfera visual marcante e contribuir para a construção emocional da história." | B S outro "Ode à literatura e à arte" (tópico duplicado) / "Cerveja e amizade" (título incoerente com o conteúdo)
+
+FILME: piratas do caribe
+22 | melhor B | A S | B S
+23 | melhor A | A S escrita "cansa a paciência" | B S
+24 | melhor B | A S | B S escrita "Espectadores do grupo associam o filme à infância e relata" / "rewatchável"

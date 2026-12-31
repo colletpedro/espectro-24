@@ -1,0 +1,154 @@
+{
+ "gerado_por": "scripts/finetune/rodada2_piloto.py avaliar",
+ "ts": "2026-12-31T22:54:53+00:00",
+ "respostas_sha256": "243ffc1d9a7f2ea7435e71b80d615a9ec355ba5094d2ac9946c0fa60e73334fe",
+ "tempo_nao_usado": [],
+ "buckets_lidos": 24,
+ "pares_uteis": 18,
+ "motivos": {
+  "melhor_com_spoiler_ou_escrita": 6,
+  "par_preferencia": 18
+ },
+ "preferencia_por_origem": {
+  "api": 22,
+  "local": 2
+ },
+ "escolhido_por_origem": {
+  "api": 16,
+  "local": 2
+ },
+ "por_origem": {
+  "local": {
+   "lidos": 24,
+   "publicavel": 23,
+   "defeitos": {
+    "escrita": 11,
+    "generico": 3,
+    "outro": 3,
+    "spoiler": 1
+   }
+  },
+  "api": {
+   "lidos": 24,
+   "publicavel": 24,
+   "defeitos": {
+    "escrita": 7,
+    "outro": 3
+   }
+  }
+ },
+ "horas_medidas": 0.0,
+ "buckets_com_tempo": 0,
+ "pares_uteis_por_hora": null,
+ "minutos_por_filme": null,
+ "pares": [
+  {
+   "filme": "the-social-network",
+   "bucket": "positivas",
+   "escolhido": "api",
+   "tipo": "par_preferencia"
+  },
+  {
+   "filme": "elite-squad-the-enemy-within",
+   "bucket": "negativas",
+   "escolhido": "api",
+   "tipo": "par_preferencia"
+  },
+  {
+   "filme": "elite-squad-the-enemy-within",
+   "bucket": "medianas",
+   "escolhido": "api",
+   "tipo": "par_preferencia"
+  },
+  {
+   "filme": "elite-squad-the-enemy-within",
+   "bucket": "positivas",
+   "escolhido": "api",
+   "tipo": "par_preferencia"
+  },
+  {
+   "filme": "tenet",
+   "bucket": "negativas",
+   "escolhido": "api",
+   "tipo": "par_preferencia"
+  },
+  {
+   "filme": "tenet",
+   "bucket": "medianas",
+   "escolhido": "api",
+   "tipo": "par_preferencia"
+  },
+  {
+   "filme": "tenet",
+   "bucket": "positivas",
+   "escolhido": "api",
+   "tipo": "par_preferencia"
+  },
+  {
+   "filme": "taxi-driver",
+   "bucket": "negativas",
+   "escolhido": "local",
+   "tipo": "par_preferencia"
+  },
+  {
+   "filme": "taxi-driver",
+   "bucket": "medianas",
+   "escolhido": "api",
+   "tipo": "par_preferencia"
+  },
+  {
+   "filme": "taxi-driver",
+   "bucket": "positivas",
+   "escolhido": "api",
+   "tipo": "par_preferencia"
+  },
+  {
+   "filme": "the-mask-1994",
+   "bucket": "negativas",
+   "escolhido": "api",
+   "tipo": "par_preferencia"
+  },
+  {
+   "filme": "gone-girl",
+   "bucket": "negativas",
+   "escolhido": "api",
+   "tipo": "par_preferencia"
+  },
+  {
+   "filme": "gone-girl",
+   "bucket": "medianas",
+   "escolhido": "api",
+   "tipo": "par_preferencia"
+  },
+  {
+   "filme": "gone-girl",
+   "bucket": "positivas",
+   "escolhido": "api",
+   "tipo": "par_preferencia"
+  },
+  {
+   "filme": "dead-poets-society",
+   "bucket": "negativas",
+   "escolhido": "api",
+   "tipo": "par_preferencia"
+  },
+  {
+   "filme": "dead-poets-society",
+   "bucket": "medianas",
+   "escolhido": "api",
+   "tipo": "par_preferencia"
+  },
+  {
+   "filme": "dead-poets-society",
+   "bucket": "positivas",
+   "escolhido": "local",
+   "tipo": "par_preferencia"
+  },
+  {
+   "filme": "pirates-of-the-caribbean-the-curse-of-the-black-pearl",
+   "bucket": "negativas",
+   "escolhido": "api",
+   "tipo": "par_preferencia"
+  }
+ ]
+}

@@ -1,25 +1,25 @@
 ordem,filme,bucket,melhor,publicavel_A,publicavel_B,defeito_A,trecho_A,defeito_B,trecho_B
-1,the-social-network,negativas,,,,,,,
-2,the-social-network,medianas,,,,,,,
-3,the-social-network,positivas,,,,,,,
-4,elite-squad-the-enemy-within,negativas,,,,,,,
-5,elite-squad-the-enemy-within,medianas,,,,,,,
-6,elite-squad-the-enemy-within,positivas,,,,,,,
-7,tenet,negativas,,,,,,,
-8,tenet,medianas,,,,,,,
-9,tenet,positivas,,,,,,,
-10,taxi-driver,negativas,,,,,,,
-11,taxi-driver,medianas,,,,,,,
-12,taxi-driver,positivas,,,,,,,
-13,the-mask-1994,negativas,,,,,,,
-14,the-mask-1994,medianas,,,,,,,
-15,the-mask-1994,positivas,,,,,,,
-16,gone-girl,negativas,,,,,,,
-17,gone-girl,medianas,,,,,,,
-18,gone-girl,positivas,,,,,,,
-19,dead-poets-society,negativas,,,,,,,
-20,dead-poets-society,medianas,,,,,,,
-21,dead-poets-society,positivas,,,,,,,
-22,pirates-of-the-caribbean-the-curse-of-the-black-pearl,negativas,,,,,,,
-23,pirates-of-the-caribbean-the-curse-of-the-black-pearl,medianas,,,,,,,
-24,pirates-of-the-caribbean-the-curse-of-the-black-pearl,positivas,,,,,,,
+1,the-social-network,negativas,A,S,S,escrita,"""o que enxerga""",escrita,"""durante a todo o filme"""
+2,the-social-network,medianas,A,S,S,escrita,"""Personagens antipáticos e difícil de torcer""",escrita,"""a de Garfield quente e natural"""
+3,the-social-network,positivas,A,S,S,,,generico,"""Os personagens são considerados bem desenvolvidos e complexos, com suas motivações e conflitos internos explorados de forma envolvente."""
+4,elite-squad-the-enemy-within,negativas,B,S,S,escrita,"""o voz-off""",,
+5,elite-squad-the-enemy-within,medianas,A,S,S,,,,
+6,elite-squad-the-enemy-within,positivas,B,S,S,,,,
+7,tenet,negativas,A,S,S,,,escrita,"""pessoas que o público possa se importar"""
+8,tenet,medianas,B,S,S,escrita+outro,"""considerando-os fortes"" / ""os efeitos visuais não são suficientemente explicados"" (imprecisão conceitual)",,
+9,tenet,positivas,A,S,S,,,outro,"""os efeitos práticos que impressionam a todos"" (generalização excessiva)"
+10,taxi-driver,negativas,B,S,S,escrita,"""jazzy""",,
+11,taxi-driver,medianas,B,S,S,,,outro,"""sem que isso se traduza em uma recepção geral do filme"" (conclusão pouco inteligível)"
+12,taxi-driver,positivas,A,S,S,,,,
+13,the-mask-1994,negativas,B,S,S,escrita+outro,"""male gaze"" / ""Roteiro feminista problemático"" (título incoerente com o conteúdo)",,
+14,the-mask-1994,medianas,B,N,S,escrita+spoiler,"""zanzarróico"" / ""obstrusivos"" / ""a tomada da máscara""",escrita,"""certos gags"""
+15,the-mask-1994,positivas,B,S,S,generico,"""A energia constante e o tom divertido são descritos como elementos que mantêm o espectador engajado e deixam uma impressão positiva de entretenimento.""",escrita,"""rewatches"""
+16,gone-girl,negativas,B,S,S,escrita,"""os personagens são difíceis de se importar""",outro,"""mais de duas horas e meia"" (imprecisão menor de duração)"
+17,gone-girl,medianas,A,S,S,,,escrita,"""novel"""
+18,gone-girl,positivas,B,S,S,,,,
+19,dead-poets-society,negativas,A,S,S,,,escrita,"""e que a narrativa se arrasta"""
+20,dead-poets-society,medianas,B,S,S,escrita,"""no meio do espectro""",,
+21,dead-poets-society,positivas,A,S,S,generico,"""A fotografia e a direção são elogiadas por criar uma atmosfera visual marcante e contribuir para a construção emocional da história.""",outro,"""Ode à literatura e à arte"" (tópico duplicado) / ""Cerveja e amizade"" (título incoerente com o conteúdo)"
+22,pirates-of-the-caribbean-the-curse-of-the-black-pearl,negativas,B,S,S,,,,
+23,pirates-of-the-caribbean-the-curse-of-the-black-pearl,medianas,A,S,S,escrita,"""cansa a paciência""",,
+24,pirates-of-the-caribbean-the-curse-of-the-black-pearl,positivas,B,S,S,,,escrita,"""Espectadores do grupo associam o filme à infância e relata"" / ""rewatchável"""
