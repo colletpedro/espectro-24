@@ -1,0 +1,173 @@
+{
+ "semente": 20261230,
+ "itens": [
+  {
+   "ordem": 1,
+   "filme": "the-social-network",
+   "bucket": "negativas",
+   "A": "api",
+   "B": "local"
+  },
+  {
+   "ordem": 2,
+   "filme": "the-social-network",
+   "bucket": "medianas",
+   "A": "api",
+   "B": "local"
+  },
+  {
+   "ordem": 3,
+   "filme": "the-social-network",
+   "bucket": "positivas",
+   "A": "api",
+   "B": "local"
+  },
+  {
+   "ordem": 4,
+   "filme": "elite-squad-the-enemy-within",
+   "bucket": "negativas",
+   "A": "local",
+   "B": "api"
+  },
+  {
+   "ordem": 5,
+   "filme": "elite-squad-the-enemy-within",
+   "bucket": "medianas",
+   "A": "api",
+   "B": "local"
+  },
+  {
+   "ordem": 6,
+   "filme": "elite-squad-the-enemy-within",
+   "bucket": "positivas",
+   "A": "local",
+   "B": "api"
+  },
+  {
+   "ordem": 7,
+   "filme": "tenet",
+   "bucket": "negativas",
+   "A": "api",
+   "B": "local"
+  },
+  {
+   "ordem": 8,
+   "filme": "tenet",
+   "bucket": "medianas",
+   "A": "local",
+   "B": "api"
+  },
+  {
+   "ordem": 9,
+   "filme": "tenet",
+   "bucket": "positivas",
+   "A": "api",
+   "B": "local"
+  },
+  {
+   "ordem": 10,
+   "filme": "taxi-driver",
+   "bucket": "negativas",
+   "A": "api",
+   "B": "local"
+  },
+  {
+   "ordem": 11,
+   "filme": "taxi-driver",
+   "bucket": "medianas",
+   "A": "local",
+   "B": "api"
+  },
+  {
+   "ordem": 12,
+   "filme": "taxi-driver",
+   "bucket": "positivas",
+   "A": "api",
+   "B": "local"
+  },
+  {
+   "ordem": 13,
+   "filme": "the-mask-1994",
+   "bucket": "negativas",
+   "A": "local",
+   "B": "api"
+  },
+  {
+   "ordem": 14,
+   "filme": "the-mask-1994",
+   "bucket": "medianas",
+   "A": "local",
+   "B": "api"
+  },
+  {
+   "ordem": 15,
+   "filme": "the-mask-1994",
+   "bucket": "positivas",
+   "A": "local",
+   "B": "api"
+  },
+  {
+   "ordem": 16,
+   "filme": "gone-girl",
+   "bucket": "negativas",
+   "A": "local",
+   "B": "api"
+  },
+  {
+   "ordem": 17,
+   "filme": "gone-girl",
+   "bucket": "medianas",
+   "A": "api",
+   "B": "local"
+  },
+  {
+   "ordem": 18,
+   "filme": "gone-girl",
+   "bucket": "positivas",
+   "A": "local",
+   "B": "api"
+  },
+  {
+   "ordem": 19,
+   "filme": "dead-poets-society",
+   "bucket": "negativas",
+   "A": "api",
+   "B": "local"
+  },
+  {
+   "ordem": 20,
+   "filme": "dead-poets-society",
+   "bucket": "medianas",
+   "A": "local",
+   "B": "api"
+  },
+  {
+   "ordem": 21,
+   "filme": "dead-poets-society",
+   "bucket": "positivas",
+   "A": "local",
+   "B": "api"
+  },
+  {
+   "ordem": 22,
+   "filme": "pirates-of-the-caribbean-the-curse-of-the-black-pearl",
+   "bucket": "negativas",
+   "A": "local",
+   "B": "api"
+  },
+  {
+   "ordem": 23,
+   "filme": "pirates-of-the-caribbean-the-curse-of-the-black-pearl",
+   "bucket": "medianas",
+   "A": "api",
+   "B": "local"
+  },
+  {
+   "ordem": 24,
+   "filme": "pirates-of-the-caribbean-the-curse-of-the-black-pearl",
+   "bucket": "positivas",
+   "A": "local",
+   "B": "api"
+  }
+ ]
+}

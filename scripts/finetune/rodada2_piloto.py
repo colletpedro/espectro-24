@@ -17,6 +17,7 @@ import argparse
 import collections
 import copy
 import csv
+import io
 import os
 import random
 import re
@@ -412,8 +413,19 @@ def par_da_resposta(r: dict) -> tuple[str | None, str]:
     return m, "par_defeito" if not r["publicavel_" + ("B" if m == "A" else "A")] else "par_preferencia"
 
 
+def ler_csv(arq: Path) -> list[dict]:
+    """Aceita o que Excel e Numbers em pt-BR gravam: `;` no lugar da vírgula e cp1252. O conteúdo não muda."""
+    bruto = arq.read_bytes()
+    try:
+        texto = bruto.decode("utf-8-sig")
+    except UnicodeDecodeError:
+        texto = bruto.decode("cp1252")
+    cab = texto.split("\n", 1)[0]
+    return list(csv.DictReader(io.StringIO(texto, newline=""), delimiter=";" if cab.count(";") > cab.count(",") else ","))
+
+
 def minutos(inicio: str, fim: str) -> float:
-    a, b = (datetime.strptime(x.strip(), "%H:%M") for x in (inicio, fim))
+    a, b = (datetime.strptime(":".join(x.strip().split(":")[:2]), "%H:%M") for x in (inicio, fim))
     d = (b - a).total_seconds() / 60
     return d if d >= 0 else d + 1440
 
@@ -453,19 +465,17 @@ def cmd_avaliar(a) -> None:
     if K.sha256_arquivo(ARQ_MAPA) != mont["mapa_sha256"] or K.sha256_arquivo(ARQ_DOC) != mont["documento_sha256"]:
         raise SystemExit("o mapa ou o documento mudou depois da montagem")
     mapa = {(m["filme"], m["bucket"]): m for m in ler(ARQ_MAPA)["itens"]}
-    with ARQ_RESPOSTAS.open(encoding="utf-8-sig", newline="") as f:
-        resp = [x for x in map(ler_resposta, csv.DictReader(f)) if x]
+    resp = [x for x in map(ler_resposta, ler_csv(ARQ_RESPOSTAS)) if x]
     lidos = collections.Counter(r["filme"] for r in resp)
     total = collections.Counter(f for f, _ in mapa)
     tempos, sem_uso = {}, []
-    with ARQ_TEMPOS.open(encoding="utf-8-sig", newline="") as f:
-        for l in csv.DictReader(f):
-            if not (l["inicio"] or "").strip():
-                continue
-            if (l["fim"] or "").strip() and lidos[l["filme"]] == total[l["filme"]] and "pausa" not in (l["obs"] or ""):
-                tempos[l["filme"]] = minutos(l["inicio"], l["fim"])
-            else:
-                sem_uso.append(l["filme"])
+    for l in ler_csv(ARQ_TEMPOS):
+        if not (l["inicio"] or "").strip():
+            continue
+        if (l["fim"] or "").strip() and lidos[l["filme"]] == total[l["filme"]] and "pausa" not in (l["obs"] or "").lower():
+            tempos[l["filme"]] = minutos(l["inicio"], l["fim"])
+        else:
+            sem_uso.append(l["filme"])
     out = {"gerado_por": "scripts/finetune/rodada2_piloto.py avaliar", "ts": agora(),
            "respostas_sha256": K.sha256_arquivo(ARQ_RESPOSTAS), "tempo_nao_usado": sem_uso, **resumir(resp, mapa, tempos)}
     gravar(ARQ_RESULTADO, out)

@@ -212,3 +212,12 @@ def test_funcoes_do_lado_pago_sao_iguais_as_da_fase_local_e_nao_carregam_a_trava
     cod = ("import sys; sys.path.insert(0, %r); import rodada2_piloto as P, rodada2_api, comum; "
            "P.bucket_da_entrada(P.ler(next(P.DIR_ENTRADA.glob('*.json')))); assert '_guarda' not in sys.modules" % str(FT))
     subprocess.run([sys.executable, "-c", cod], check=True, cwd=RAIZ)
+
+
+def test_csv_salvo_por_excel_em_portugues_e_lido_igual(tmp_path):
+    linhas = [",".join(P.COLUNAS), '1,f,medianas,A,S,N,,,spoiler,"morre, não é?"']
+    a, b = tmp_path / "a.csv", tmp_path / "b.csv"
+    a.write_text("\n".join(linhas) + "\n", encoding="utf-8")
+    b.write_bytes((";".join(P.COLUNAS) + "\r\n1;f;medianas;A;S;N;;;spoiler;morre, não é?\r\n").encode("cp1252"))
+    assert P.ler_csv(a) == P.ler_csv(b) and len(P.ler_csv(a)) == 1
+    assert P.minutos("10:00:00", "10:12:00") == 12
