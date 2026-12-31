@@ -1,0 +1,107 @@
+{
+ "lado": "api",
+ "versao": "v1",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "slug": "the-social-network",
+ "bucket": "negativas",
+ "user_sha256": "4d35038586d72f244bc9b669d380ce17d205ef8396bf9230782ad34e20becf36",
+ "ts": "2026-12-31T23:16:15+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "misoginia e tratamento das mulheres",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 32,
+    "exemplo_parafraseado": "A representação feminina é vista por este grupo como reducionista, com personagens mulheres tratadas como objeto ou moeda social; essas reviews consideram que o filme até encena o problema, mas sem condená-lo de fato.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "protagonista detestável",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 32,
+    "exemplo_parafraseado": "A caracterização do protagonista é apontada como insuportável, e este grupo afirma não suportar passar horas acompanhando alguém que o filme insiste em retratar como gênio incompreendido.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "roteiro e diálogos artificiais",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 32,
+    "exemplo_parafraseado": "O texto é descrito como artificial, com diálogos acelerados que soam esforçados e relações sem profundidade emocional; essas reviews dizem que falar rápido e citar marcas não sustenta a narrativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "ritmo arrastado e desinteresse",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 32,
+    "exemplo_parafraseado": "A duração e o ritmo são criticados por este grupo, que relata tédio e dificuldade de se envolver, chegando a comparar a experiência a assistir a um documentário longo demais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "expectativa frustrada e hype excessivo",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 32,
+    "exemplo_parafraseado": "A distância entre a aclamação que o filme recebe e a experiência concreta é ressaltada por estas reviews, que dizem ter esperado uma obra marcante e encontrado algo supervalorizado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "figura de Zuckerberg e dos bilionários",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 32,
+    "exemplo_parafraseado": "O retrato do criador da rede social é lido por este grupo como glorificação de um bilionário desprezível, e a indignação com a pessoa real transborda para a avaliação do próprio filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas rejeitam o filme sobretudo por considerarem sua postura misógina e por acharem seu protagonista insuportável, somando-se queixas de roteiro artificial e ritmo arrastado. Este grupo também destaca a decepção diante da aclamação que cerca a obra, que julga supervalorizada.",
+  "n_validas": 32,
+  "n_analisadas": 32,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "system_sha256": "4418dde1e10f0de42d0214c179b866e5f2302b79ae5847fb9c857b710b82a6bc",
+   "texto": "{\"bucket\":\".5–2\",\"temas\":[{\"tema\":\"misoginia e tratamento das mulheres\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":32,\"exemplo_parafraseado\":\"A representação feminina é vista por este grupo como reducionista, com personagens mulheres tratadas como objeto ou moeda social; essas reviews consideram que o filme até encena o problema, mas sem condená-lo de fato.\"},{\"tema\":\"protagonista detestável\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":32,\"exemplo_parafraseado\":\"A caracterização do protagonista é apontada como insuportável, e este grupo afirma não suportar passar horas acompanhando alguém que o filme insiste em retratar como gênio incompreendido.\"},{\"tema\":\"roteiro e diálogos artificiais\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":32,\"exemplo_parafraseado\":\"O texto é descrito como artificial, com diálogos acelerados que soam esforçados e relações sem profundidade emocional; essas reviews dizem que falar rápido e citar marcas não sustenta a narrativa.\"},{\"tema\":\"ritmo arrastado e desinteresse\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":32,\"exemplo_parafraseado\":\"A duração e o ritmo são criticados por este grupo, que relata tédio e dificuldade de se envolver, chegando a comparar a experiência a assistir a um documentário longo demais.\"},{\"tema\":\"expectativa frustrada e hype excessivo\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":32,\"exemplo_parafraseado\":\"A distância entre a aclamação que o filme recebe e a experiência concreta é ressaltada por estas reviews, que dizem ter esperado uma obra marcante e encontrado algo supervalorizado.\"},{\"tema\":\"figura de Zuckerberg e dos bilionários\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":32,\"exemplo_parafraseado\":\"O retrato do criador da rede social é lido por este grupo como glorificação de um bilionário desprezível, e a indignação com a pessoa real transborda para a avaliação do próprio filme.\"}],\"observacao_geral\":\"As reviews negativas rejeitam o filme sobretudo por considerarem sua postura misógina e por acharem seu protagonista insuportável, somando-se queixas de roteiro artificial e ritmo arrastado. Este grupo também destaca a decepção diante da aclamação que cerca a obra, que julga supervalorizada.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6671,
+    "completion_tokens": 637
+   }
+  }
+ ],
+ "n_chamadas": 1
+}

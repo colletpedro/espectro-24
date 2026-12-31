@@ -1,0 +1,107 @@
+{
+ "lado": "api",
+ "versao": "v1",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "slug": "dead-poets-society",
+ "bucket": "positivas",
+ "user_sha256": "05ee055b87e45eb1c36393c6ec8cb222728b4a902a6d660c684a0c7cb68abe43",
+ "ts": "2026-12-31T23:18:29+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Mensagem inspiradora e Carpe Diem",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "A mensagem sobre viver intensamente e pensar por conta própria é o que mais marca este grupo, que a considera o grande trunfo do filme e diz sair da sessão querendo olhar o mundo de outro jeito.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Robin Williams",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "A interpretação do professor é vista como extraordinária por estas reviews, que a apontam como um dos motivos para o filme continuar marcante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Carga emocional e final comovente",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "O desfecho é descrito como profundamente tocante, e este grupo relata ter se emocionado ou chorado bastante com a força dramática da história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Crítica à educação repressiva e à autoridade",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "A tensão entre uma instituição rígida e o desejo de autonomia dos alunos é destacada como o eixo que dá força ao filme, na leitura deste grupo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e amizade do grupo",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "O vínculo entre os estudantes e o modo como cada um amadurece ao longo da história são apontados como pontos cativantes por estas reviews.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e estética de época",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "A ambientação de internato clássico e o cuidado visual aparecem como qualidades elogiadas por este grupo, que vê a estética como parte do charme do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam sobretudo a mensagem inspiradora, a atuação de Robin Williams e a carga emocional do filme. Este grupo também valoriza a reflexão sobre educação e autoridade e a construção dos personagens.",
+  "n_validas": 27,
+  "n_analisadas": 27,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "system_sha256": "b046439c51ddfc9549994abf261ed8224304b13d681a9372624a57cfd9ff8032",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Mensagem inspiradora e Carpe Diem\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"A mensagem sobre viver intensamente e pensar por conta própria é o que mais marca este grupo, que a considera o grande trunfo do filme e diz sair da sessão querendo olhar o mundo de outro jeito.\"},{\"tema\":\"Atuação de Robin Williams\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"A interpretação do professor é vista como extraordinária por estas reviews, que a apontam como um dos motivos para o filme continuar marcante.\"},{\"tema\":\"Carga emocional e final comovente\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"O desfecho é descrito como profundamente tocante, e este grupo relata ter se emocionado ou chorado bastante com a força dramática da história.\"},{\"tema\":\"Crítica à educação repressiva e à autoridade\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"A tensão entre uma instituição rígida e o desejo de autonomia dos alunos é destacada como o eixo que dá força ao filme, na leitura deste grupo.\"},{\"tema\":\"Personagens e amizade do grupo\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"O vínculo entre os estudantes e o modo como cada um amadurece ao longo da história são apontados como pontos cativantes por estas reviews.\"},{\"tema\":\"Fotografia e estética de época\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"A ambientação de internato clássico e o cuidado visual aparecem como qualidades elogiadas por este grupo, que vê a estética como parte do charme do filme.\"}],\"observacao_geral\":\"As reviews positivas destacam sobretudo a mensagem inspiradora, a atuação de Robin Williams e a carga emocional do filme. Este grupo também valoriza a reflexão sobre educação e autoridade e a construção dos personagens.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5510,
+    "completion_tokens": 555
+   }
+  }
+ ],
+ "n_chamadas": 1
+}

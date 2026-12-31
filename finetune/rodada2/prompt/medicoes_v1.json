@@ -1,0 +1,130 @@
+{
+ "versao": "v1",
+ "ts": "2026-12-31T23:19:06+00:00",
+ "medidas": {
+  "buckets": 24,
+  "ok": 24,
+  "json_final": 24,
+  "json_1a_tentativa": 24,
+  "temas": 144,
+  "aberturas_com_formula": 0,
+  "aberturas_com_formula_pct": 0.0,
+  "temas_duplicados": 0,
+  "anglicismos": 2,
+  "anglicismos_lista": {
+   "hype": 1,
+   "blockbusters": 1
+  },
+  "quantidade_depois_da_guarda": 9,
+  "descritivo": {
+   "aberturas_ampla": 3,
+   "com_atribuicao": 142,
+   "aberturas_mais_comuns": [
+    [
+     "o ritmo",
+     7
+    ],
+    [
+     "as atuações",
+     6
+    ],
+    [
+     "o roteiro",
+     6
+    ],
+    [
+     "a abordagem",
+     5
+    ],
+    [
+     "a atuação",
+     5
+    ],
+    [
+     "a performance",
+     4
+    ],
+    [
+     "a fotografia",
+     4
+    ],
+    [
+     "a caracterização",
+     3
+    ]
+   ]
+  }
+ },
+ "linha_de_base": {
+  "buckets": 24,
+  "ok": 24,
+  "json_final": 24,
+  "json_1a_tentativa": 24,
+  "temas": 144,
+  "aberturas_com_formula": 106,
+  "aberturas_com_formula_pct": 73.6,
+  "temas_duplicados": 1,
+  "anglicismos": 21,
+  "anglicismos_lista": {
+   "hype": 9,
+   "voz off": 2,
+   "cult": 2,
+   "jazzy": 1,
+   "gags": 1,
+   "timing": 1,
+   "rewatches": 1,
+   "thrillers": 1,
+   "thriller": 1,
+   "rewatchável": 1,
+   "blockbuster": 1
+  },
+  "quantidade_depois_da_guarda": 5,
+  "descritivo": {
+   "aberturas_ampla": 110,
+   "com_atribuicao": 139,
+   "aberturas_mais_comuns": [
+    [
+     "as reviews",
+     18
+    ],
+    [
+     "este grupo",
+     16
+    ],
+    [
+     "espectadores do",
+     10
+    ],
+    [
+     "reviews medianas",
+     9
+    ],
+    [
+     "o grupo",
+     8
+    ],
+    [
+     "reviews apontam",
+     7
+    ],
+    [
+     "reviews positivas",
+     5
+    ],
+    [
+     "reviews descrevem",
+     4
+    ]
+   ]
+  }
+ },
+ "criterios": {
+  "aberturas_ate_30pct": true,
+  "duplicados_nao_aumentam": true,
+  "anglicismos_nao_aumentam": true,
+  "json_nao_piora": true,
+  "temas_nao_pioram": true,
+  "quantidade_nao_piora": false
+ },
+ "passa": false
+}

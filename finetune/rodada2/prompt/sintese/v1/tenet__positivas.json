@@ -1,0 +1,118 @@
+{
+ "lado": "api",
+ "versao": "v1",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "slug": "tenet",
+ "bucket": "positivas",
+ "user_sha256": "2bbcfd824626e61b46847f7338e3b6146ab59ffad683f056a9fb3f79edfe0ba7",
+ "ts": "2026-12-31T23:17:05+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Trama complexa e confusa",
+    "mencoes_aproximadas": 28,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A trama é descrita como embaralhada e de difícil acompanhamento, com a sensação de que seria preciso rever o filme ou buscar explicações externas para compreender o que se passa; ainda assim, a confusão é encarada como parte da diversão por este grupo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Cenas de ação e efeitos práticos",
+    "mencoes_aproximadas": 17,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As sequências de ação são apontadas como o ponto mais forte, com destaque para a inventividade das lutas e para o uso de efeitos práticos em vez de efeitos digitais, o que é visto como um diferencial de qualidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Conceito ambicioso de tempo e inversão",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A ideia de inverter o tempo é tratada como original e ousada, com elogios à forma como o filme explora esse mecanismo de maneira criativa, mesmo quando o resultado é considerado difícil de processar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e som",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A música é elogiada por amplificar a urgência e a grandiosidade das cenas, enquanto a mistura de som é criticada por tornar os diálogos baixos diante dos efeitos sonoros altos, criando incômodo em certos momentos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A música é elogiada por amplificar a urgência e a grandiosidade das cenas, enquanto a mistura de som é criticada por tornar os diálogos baixos diante dos efeitos sonoros altos, criando incômodo em alguns momentos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elenco e personagens",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As atuações recebem elogios, especialmente as de Robert Pattinson e Kenneth Branagh, embora os personagens sejam por vezes descritos como frios ou pouco carismáticos; a conexão emocional é vista como o elo mais fraco do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Homenagem ao cinema de espionagem",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A abordagem é comparada a filmes de espionagem clássicos, com a visão de que o filme traz o melhor desse gênero sem os clichês e sem a misoginia, sendo essa uma das razões pelas quais o grupo aprecia a obra.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam o conceito ambicioso de tempo e a força das sequências de ação, ao mesmo tempo que reconhecem a trama confusa como parte da experiência. Este grupo valoriza a originalidade e a execução técnica do filme, ainda que aponte a falta de conexão emocional como uma limitação.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "system_sha256": "b046439c51ddfc9549994abf261ed8224304b13d681a9372624a57cfd9ff8032",
+   "texto": "{\"bucket\":\">=3.5 estrelas (positivas)\",\"temas\":[{\"tema\":\"Complexidade do roteiro e confusão\",\"mencoes_aproximadas\":32,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O roteiro desta faixa é visto como excessivamente emaranhado: muitas dessas resenhas relatam não ter entendido boa parte do enredo nem com atenção redobrada, e várias consideram que assistir de novo, pausar ou recorrer a explicações externas foi necessário para acompanhar.\"},{\"tema\":\"Cenas de ação e efeitos práticos\",\"mencoes_aproximadas\":19,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As sequências de ação são apontadas por este grupo como o ponto mais forte, com destaque para as lutas em movimento invertido e para a opção de filmar efeitos práticos em vez de recorrer a computação gráfica, o que rende elogios pela inventividade.\"},{\"tema\":\"Conceito de inversão temporal\",\"mencoes_aproximadas\":17,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A ideia de um tempo que corre nos dois sentidos é tratada como ambiciosa e original por várias dessas resenhas, que a consideram a grande força do filme mesmo quando admitem não ter compreendido todos os seus detalhes.\"},{\"tema\":\"Trilha sonora e som\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A música é bastante elogiada neste conjunto de críticas, descrita como marcante e capaz de transmitir urgência, embora parte delas reclame que os diálogos ficam abafados pela mixagem e que os níveis de áudio variam demais.\"},{\"tema\":\"Elenco e personagens\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As atuações dividem esta faixa: Robert Pattinson e Kenneth Branagh recebem elogios frequentes, enquanto parte das resenhas considera o protagonista sem carisma e os personagens pouco desenvolvidos emocionalmente.\"},{\"tema\":\"Fotografia e grandiosidade visual\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O visual é descrito por este grupo como impressionante e feito para a tela grande, com elogios à fotografia e à escala das sequências, ainda que algumas resenhas citem como incômodas as mudanças de proporção da imagem.\"}],\"observacao_geral\":\"As reviews positivas destacam sobretudo a ambição conceitual e a qualidade das sequências de ação, tratando a confusão do roteiro como parte da experiência em vez de defeito eliminatório. Este grupo reconhece limitações no desenvolvimento dos personagens e na clareza da trama, mas valoriza o espetáculo visual e sonoro.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7863,
+    "completion_tokens": 703
+   }
+  },
+  {
+   "system_sha256": "1e4302371e738e0d27e1ff177220ab6cbde906899e11f07f0168a0e7c932e3bf",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Trama complexa e confusa\",\"mencoes_aproximadas\":28,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A trama é descrita como embaralhada e de difícil acompanhamento, com a sensação de que seria preciso rever o filme ou buscar explicações externas para compreender o que se passa; ainda assim, a confusão é encarada como parte da diversão por este grupo.\"},{\"tema\":\"Cenas de ação e efeitos práticos\",\"mencoes_aproximadas\":17,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As sequências de ação são apontadas como o ponto mais forte, com destaque para a inventividade das lutas e para o uso de efeitos práticos em vez de efeitos digitais, o que é visto como um diferencial de qualidade.\"},{\"tema\":\"Conceito ambicioso de tempo e inversão\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A ideia de inverter o tempo é tratada como original e ousada, com elogios à forma como o filme explora esse mecanismo de maneira criativa, mesmo quando o resultado é considerado difícil de processar.\"},{\"tema\":\"Trilha sonora e som\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A música é elogiada por amplificar a urgência e a grandiosidade das cenas, enquanto a mistura de som é criticada por tornar os diálogos baixos diante dos efeitos sonoros altos, criando incômodo em alguns momentos.\"},{\"tema\":\"Elenco e personagens\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As atuações recebem elogios, especialmente as de Robert Pattinson e Kenneth Branagh, embora os personagens sejam por vezes descritos como frios ou pouco carismáticos; a conexão emocional é vista como o elo mais fraco do filme.\"},{\"tema\":\"Homenagem ao cinema de espionagem\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A abordagem é comparada a filmes de espionagem clássicos, com a visão de que o filme traz o melhor desse gênero sem os clichês e sem a misoginia, sendo essa uma das razões pelas quais o grupo aprecia a obra.\"}],\"observacao_geral\":\"As reviews positivas destacam o conceito ambicioso de tempo e a força das sequências de ação, ao mesmo tempo que reconhecem a trama confusa como parte da experiência. Este grupo valoriza a originalidade e a execução técnica do filme, ainda que aponte a falta de conexão emocional como uma limitação.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7990,
+    "completion_tokens": 681
+   }
+  }
+ ],
+ "n_chamadas": 2
+}

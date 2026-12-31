@@ -1,0 +1,107 @@
+{
+ "lado": "api",
+ "versao": "v1",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "slug": "pirates-of-the-caribbean-the-curse-of-the-black-pearl",
+ "bucket": "negativas",
+ "user_sha256": "67158a33afeb6fa74534c22fdbf1b89f1b8fca43df6aa671408555153f0254be",
+ "ts": "2026-12-31T23:18:33+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Duração e ritmo arrastado",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "A extensão do filme é apontada como um problema, com a sensação de que a história demora a engatar e se estende sem necessidade, tornando a experiência cansativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Johnny Depp",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "A caracterização exagerada e os trejeitos do ator são vistos como irritantes e repetitivos, chegando a comprometer o interesse pelo personagem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro previsível e genérico",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "O roteiro é descrito como clichê e sem profundidade, com uma estrutura de acontecimentos encadeados sem arcos bem construídos, o que torna a trama pouco envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor e tom infantis",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "O tom excessivamente bobo e as piadas são criticados por não funcionarem, soando forçados e infantis para espectadores deste grupo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O tom excessivamente bobo e as piadas são criticados por não funcionarem, soando forçados e infantis para parte deste grupo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Superestimação do filme",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "A fama de clássico é questionada, com a opinião de que o filme é superestimado e não corresponde à reputação que construiu ao longo dos anos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Direção e montagem das cenas de ação",
+    "mencoes_aproximadas": 3,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "As sequências de ação são vistas como confusas e mal editadas, com cortes que prejudicam a clareza e a fluidez das cenas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo o ritmo arrastado e a duração excessiva, além de criticarem o humor e a caracterização considerados exagerados. A percepção de que o filme é superestimado e previsível também aparece com força entre estas opiniões.",
+  "n_validas": 22,
+  "n_analisadas": 22,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "system_sha256": "4418dde1e10f0de42d0214c179b866e5f2302b79ae5847fb9c857b710b82a6bc",
+   "texto": "{\"bucket\":\".\",\"temas\":[{\"tema\":\"Duração e ritmo arrastado\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"A extensão do filme é apontada como um problema, com a sensação de que a história demora a engatar e se estende sem necessidade, tornando a experiência cansativa.\"},{\"tema\":\"Atuação de Johnny Depp\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"A caracterização exagerada e os trejeitos do ator são vistos como irritantes e repetitivos, chegando a comprometer o interesse pelo personagem.\"},{\"tema\":\"Roteiro previsível e genérico\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"O roteiro é descrito como clichê e sem profundidade, com uma estrutura de acontecimentos encadeados sem arcos bem construídos, o que torna a trama pouco envolvente.\"},{\"tema\":\"Humor e tom infantis\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"O tom excessivamente bobo e as piadas são criticados por não funcionarem, soando forçados e infantis para parte deste grupo.\"},{\"tema\":\"Superestimação do filme\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"A fama de clássico é questionada, com a opinião de que o filme é superestimado e não corresponde à reputação que construiu ao longo dos anos.\"},{\"tema\":\"Direção e montagem das cenas de ação\",\"mencoes_aproximadas\":3,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"As sequências de ação são vistas como confusas e mal editadas, com cortes que prejudicam a clareza e a fluidez das cenas.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo o ritmo arrastado e a duração excessiva, além de criticarem o humor e a caracterização considerados exagerados. A percepção de que o filme é superestimado e previsível também aparece com força entre estas opiniões.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4051,
+    "completion_tokens": 556
+   }
+  }
+ ],
+ "n_chamadas": 1
+}

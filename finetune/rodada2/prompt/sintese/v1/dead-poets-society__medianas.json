@@ -1,0 +1,118 @@
+{
+ "lado": "api",
+ "versao": "v1",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "slug": "dead-poets-society",
+ "bucket": "medianas",
+ "user_sha256": "b285ed17c69fb21f2b77bdae1ba564ce76443f4189aa14c9e4d7f3b84fc07ee1",
+ "ts": "2026-12-31T23:18:20+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Expectativa frustrada diante da aclamação",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A grande reputação do filme, alimentada por indicações e elogios, cria uma expectativa que este grupo diz não ter sido correspondida, com a obra soando mais simples do que o prestígio histórico sugere.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A grande reputação do filme, alimentada por indicações e elogios recorrentes, cria uma expectativa que este grupo diz não ter sido correspondida, com a obra soando mais simples do que o prestígio histórico sugere.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento e momentos arrastados",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O ritmo é apontado por este grupo como arrastado, com trechos do meio e cenas escolares que tornam a experiência entediante para parte dos que assistiram.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro confuso e mensagem panfletária",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O roteiro é descrito como disperso e didático, tentando abraçar assuntos demais e transmitindo a mensagem de forma explícita, o que soa pouco convincente para quem esperava mais sutileza.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ensino inspirador questionado",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A figura do professor é vista com reservas: em vez de um educador, ele soa como um palestrante motivacional, e a ideia de inconformismo do filme é julgada superficial por este grupo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens pouco distinguíveis",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Os alunos são descritos como parecidos entre si e sem personalidade marcante, o que dificulta acompanhar quem está em cena e cria distância emocional para estas pessoas espectadoras.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Desfecho abrupto e pouco crível",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A virada dramática do desfecho é considerada repentina e sem preparo suficiente, dividindo opiniões: para esta faixa, o peso emocional não é construído de forma convincente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam um descompasso entre a fama do filme e a experiência que ele proporcionou a este grupo, que valoriza as atuações e a força do desfecho, mas critica o ritmo arrastado, o roteiro disperso e a construção pouco convincente dos personagens.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "system_sha256": "840daa63503178e42491f5855b10d3e37daabe1f1199452fb94537bf0fb8cf7e",
+   "texto": "{\"bucket\":\">= 2,5 e < 3,0 estrelas (medianas)\",\"temas\":[{\"tema\":\"Expectativa frustrada diante do hype\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A fama de obra-prima e o entusiasmo de terceiros criaram expectativas que este grupo sentiu não terem sido cumpridas, deixando a impressão de um filme bom, porém mais simples do que o prestígio histórico sugere.\"},{\"tema\":\"Ritmo lento e trechos entediantes\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O ritmo é apontado como arrastado e a duração como cansativa, com parte deste grupo relatando tédio em vários momentos e a sensação de que o interesse só desperta no desfecho.\"},{\"tema\":\"Roteiro disperso e mensagem panfletária\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A escrita é vista como confusa e sem foco, e a moral de aproveitar a vida soa como sermão para parte deste grupo, que sente a mensagem ser dita em vez de demonstrada.\"},{\"tema\":\"Personagens e elenco pouco distinguíveis\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A caracterização é criticada por vários personagens parecerem iguais e carecerem de personalidade marcante, o que dificulta acompanhar quem está em cena.\"},{\"tema\":\"Robin Williams como professor carismático\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A atuação de Robin Williams costuma ser elogiada como o ponto mais cativante, ainda que parte deste grupo a considere mais um discurso motivacional do que um ensino convincente.\"},{\"tema\":\"Incredulidade diante do desfecho dramático\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O tom dramático do encerramento divide opiniões: contrapõe-se a força emocional a uma virada considerada abrupta e difícil de acreditar dentro da lógica da história.\"}],\"observacao_geral\":\"As reviews medianas apontam um descompasso entre a fama de obra-prima e a experiência concreta de quem assistiu. Este grupo destaca, sobretudo, ritmo arrastado, roteiro disperso e personagens pouco individualizados, ainda que reconheça qualidade na atuação de Robin Williams e no impacto emocional de alguns momentos.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 8244,
+    "completion_tokens": 647
+   }
+  },
+  {
+   "system_sha256": "bf2680b919d806f3a89601f2f9881d2a56d0a5fe37954fee8f2109765a6bb8b2",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Expectativa frustrada diante da aclamação\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A grande reputação do filme, alimentada por indicações e elogios recorrentes, cria uma expectativa que este grupo diz não ter sido correspondida, com a obra soando mais simples do que o prestígio histórico sugere.\"},{\"tema\":\"Ritmo lento e momentos arrastados\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O ritmo é apontado por este grupo como arrastado, com trechos do meio e cenas escolares que tornam a experiência entediante para parte dos que assistiram.\"},{\"tema\":\"Roteiro confuso e mensagem panfletária\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O roteiro é descrito como disperso e didático, tentando abraçar assuntos demais e transmitindo a mensagem de forma explícita, o que soa pouco convincente para quem esperava mais sutileza.\"},{\"tema\":\"Ensino inspirador questionado\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A figura do professor é vista com reservas: em vez de um educador, ele soa como um palestrante motivacional, e a ideia de inconformismo do filme é julgada superficial por este grupo.\"},{\"tema\":\"Personagens pouco distinguíveis\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Os alunos são descritos como parecidos entre si e sem personalidade marcante, o que dificulta acompanhar quem está em cena e cria distância emocional para estas pessoas espectadoras.\"},{\"tema\":\"Desfecho abrupto e pouco crível\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A virada dramática do desfecho é considerada repentina e sem preparo suficiente, dividindo opiniões: para esta faixa, o peso emocional não é construído de forma convincente.\"}],\"observacao_geral\":\"As reviews medianas apontam um descompasso entre a fama do filme e a experiência que ele proporcionou a este grupo, que valoriza as atuações e a força do desfecho, mas critica o ritmo arrastado, o roteiro disperso e a construção pouco convincente dos personagens.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 8371,
+    "completion_tokens": 615
+   }
+  }
+ ],
+ "n_chamadas": 2
+}

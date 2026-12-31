@@ -1,0 +1,107 @@
+{
+ "lado": "api",
+ "versao": "v1",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "slug": "the-mask-1994",
+ "bucket": "positivas",
+ "user_sha256": "143c0558c1729d89a1bd748347b9e4c1876cf28d1d952c494b55f8864e23c79f",
+ "ts": "2026-12-31T23:17:48+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuação de Jim Carrey",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 16,
+    "exemplo_parafraseado": "A performance de Jim Carrey é vista por este grupo como o grande motor do filme, com destaque para sua comicidade física e expressividade facial levadas ao limite.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor e diversão",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 16,
+    "exemplo_parafraseado": "O tom cômico e a energia descompromissada são apontados como a principal qualidade, proporcionando uma experiência leve e engraçada do início ao fim.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Cameron Diaz em destaque",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 16,
+    "exemplo_parafraseado": "A estreia de Cameron Diaz é lembrada com entusiasmo por sua presença carismática e pela impressão duradoura que causou em quem assistiu.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Efeitos visuais e identidade cartunesca",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 16,
+    "exemplo_parafraseado": "Os efeitos e a estética inspirada em desenho animado são elogiados por sustentarem uma transição criativa entre o real e o caricato.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Nostalgia e memória afetiva",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 16,
+    "exemplo_parafraseado": "Para espectadores deste grupo, o filme carrega forte valor afetivo, funcionando como uma lembrança querida da infância e sendo revisitado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Para parte deste grupo, o filme carrega forte valor afetivo, funcionando como uma lembrança querida da infância e sendo revisitado com frequência.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Originalidade e criatividade",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 16,
+    "exemplo_parafraseado": "A criatividade visual e a personalidade irreverente são destacadas como traços difíceis de reproduzir, que dão ao filme um caráter único.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam sobretudo a atuação de Jim Carrey e o humor energético como os grandes atrativos do filme, além do carisma de Cameron Diaz e da estética cartunesca. Este grupo também associa a obra a memórias afetivas e a uma originalidade que se mantém divertida mesmo décadas depois.",
+  "n_validas": 16,
+  "n_analisadas": 16,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "system_sha256": "b046439c51ddfc9549994abf261ed8224304b13d681a9372624a57cfd9ff8032",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Atuação de Jim Carrey\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":16,\"exemplo_parafraseado\":\"A performance de Jim Carrey é vista por este grupo como o grande motor do filme, com destaque para sua comicidade física e expressividade facial levadas ao limite.\"},{\"tema\":\"Humor e diversão\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":16,\"exemplo_parafraseado\":\"O tom cômico e a energia descompromissada são apontados como a principal qualidade, proporcionando uma experiência leve e engraçada do início ao fim.\"},{\"tema\":\"Cameron Diaz em destaque\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":16,\"exemplo_parafraseado\":\"A estreia de Cameron Diaz é lembrada com entusiasmo por sua presença carismática e pela impressão duradoura que causou em quem assistiu.\"},{\"tema\":\"Efeitos visuais e identidade cartunesca\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":16,\"exemplo_parafraseado\":\"Os efeitos e a estética inspirada em desenho animado são elogiados por sustentarem uma transição criativa entre o real e o caricato.\"},{\"tema\":\"Nostalgia e memória afetiva\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":16,\"exemplo_parafraseado\":\"Para parte deste grupo, o filme carrega forte valor afetivo, funcionando como uma lembrança querida da infância e sendo revisitado com frequência.\"},{\"tema\":\"Originalidade e criatividade\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":16,\"exemplo_parafraseado\":\"A criatividade visual e a personalidade irreverente são destacadas como traços difíceis de reproduzir, que dão ao filme um caráter único.\"}],\"observacao_geral\":\"As reviews positivas destacam sobretudo a atuação de Jim Carrey e o humor energético como os grandes atrativos do filme, além do carisma de Cameron Diaz e da estética cartunesca. Este grupo também associa a obra a memórias afetivas e a uma originalidade que se mantém divertida mesmo décadas depois.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 3228,
+    "completion_tokens": 561
+   }
+  }
+ ],
+ "n_chamadas": 1
+}

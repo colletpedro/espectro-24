@@ -1,0 +1,107 @@
+{
+ "lado": "api",
+ "versao": "v1",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "slug": "elite-squad-the-enemy-within",
+ "bucket": "negativas",
+ "user_sha256": "ad7fea49da181480e599044ed94530fcb1d15d358aea3416236ccef75558ff87",
+ "ts": "2026-12-31T23:16:33+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Narração didática e excessiva",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A narração em voz alta é apontada como professoral e repetitiva, soando como se o próprio diretor estivesse explicando ao espectador, passo a passo, quem é o herói e quem é o vilão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tentativa de corrigir o filme anterior sem sucesso",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A sequência é vista como um pedido de desculpas pelo primeiro filme, um esforço envergonhado de reparar sua imagem que, na avaliação deste grupo, não convence e ainda repete os mesmos problemas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Discurso sobre o sistema vazio e genérico",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A insistência na palavra sistema é criticada por soar abstrata e imprecisa, sem nomear nada, transformando a indignação em um bordão vago que não sustenta a crítica.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Didatismo político e tom de editorial",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A abordagem política é descrita como explícita e mastigada demais, fazendo o filme parecer mais um editorial dramatizado do que uma obra com ambiguidade e atrito.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo arrastado e roteiro cansativo",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A narrativa é considerada lenta e cheia de digressões sem propósito, com um roteiro que se arrasta e não traz nada de novo, tornando a experiência cansativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagem principal endeusado e isento",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O protagonista é criticado por ser constantemente justificado e colocado como vítima, num esforço de endeusamento que isenta o personagem de responsabilidade e soa risível.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo tratam a sequência como uma tentativa frustrada de corrigir o filme anterior, marcada por narração didática, discurso político vago sobre o sistema e ritmo arrastado. Este recorte destaca ainda o incômodo com o protagonista endeusado e com o tom de editorial que, segundo essas críticas, reduz a obra a uma tese explicada demais.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "system_sha256": "4418dde1e10f0de42d0214c179b866e5f2302b79ae5847fb9c857b710b82a6bc",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Narração didática e excessiva\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A narração em voz alta é apontada como professoral e repetitiva, soando como se o próprio diretor estivesse explicando ao espectador, passo a passo, quem é o herói e quem é o vilão.\"},{\"tema\":\"Tentativa de corrigir o filme anterior sem sucesso\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A sequência é vista como um pedido de desculpas pelo primeiro filme, um esforço envergonhado de reparar sua imagem que, na avaliação deste grupo, não convence e ainda repete os mesmos problemas.\"},{\"tema\":\"Discurso sobre o sistema vazio e genérico\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A insistência na palavra sistema é criticada por soar abstrata e imprecisa, sem nomear nada, transformando a indignação em um bordão vago que não sustenta a crítica.\"},{\"tema\":\"Didatismo político e tom de editorial\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A abordagem política é descrita como explícita e mastigada demais, fazendo o filme parecer mais um editorial dramatizado do que uma obra com ambiguidade e atrito.\"},{\"tema\":\"Ritmo arrastado e roteiro cansativo\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A narrativa é considerada lenta e cheia de digressões sem propósito, com um roteiro que se arrasta e não traz nada de novo, tornando a experiência cansativa.\"},{\"tema\":\"Personagem principal endeusado e isento\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O protagonista é criticado por ser constantemente justificado e colocado como vítima, num esforço de endeusamento que isenta o personagem de responsabilidade e soa risível.\"}],\"observacao_geral\":\"As reviews negativas deste grupo tratam a sequência como uma tentativa frustrada de corrigir o filme anterior, marcada por narração didática, discurso político vago sobre o sistema e ritmo arrastado. Este recorte destaca ainda o incômodo com o protagonista endeusado e com o tom de editorial que, segundo essas críticas, reduz a obra a uma tese explicada demais.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7830,
+    "completion_tokens": 638
+   }
+  }
+ ],
+ "n_chamadas": 1
+}

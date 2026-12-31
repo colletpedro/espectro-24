@@ -1,0 +1,107 @@
+{
+ "lado": "api",
+ "versao": "v1",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "slug": "dead-poets-society",
+ "bucket": "negativas",
+ "user_sha256": "2650301e8dd32a9afaadb6a2f2b1d77ede9bd9c56f9eafcbccdb13340191839e",
+ "ts": "2026-12-31T23:18:16+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e tédio",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O ritmo arrastado é apontado por este grupo como o principal defeito, com a sensação de que a história se prolonga sem necessidade e de que partes poderiam ser encurtadas sem prejuízo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O ritmo arrastado é apontado por este grupo como o principal defeito, com a sensação de que a história se prolonga sem necessidade e de que várias partes poderiam ser encurtadas sem prejuízo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Superestimado e expectativas frustradas",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fama de obra consagrada é vista com desconfiança por estas reviews, que relatam expectativas altas não correspondidas e estranham o volume de elogios que o filme recebe.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e atuações pouco envolventes",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A construção dos personagens é criticada por este grupo como rasa e difícil de diferenciar, com atuações consideradas fracas e figuras que não despertam empatia ou interesse.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mensagem percebida como rasa ou mal executada",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A abordagem do tema do anticonformismo é julgada simplista por estas reviews, que a consideram mal desenvolvida e reducionista na forma como apresenta rebeldia e autoridade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tom melodramático e piegas",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O excesso de sentimentalismo é apontado como um problema, com este grupo descrevendo o filme como piegas e artificial na forma como tenta emocionar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Visão de elite e falta de representatividade",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O recorte social do filme é questionado por estas reviews, que o veem como retrato de uma elite privilegiada e apontam a ausência de diversidade e o tratamento dado às personagens femininas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo concentram-se na lentidão, na percepção de que o filme é superestimado e no sentimentalismo excessivo, além de questionarem a profundidade da mensagem e o recorte social retratado. Este panorama reflete apenas a faixa de notas mais baixas e não a recepção geral do filme.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "system_sha256": "4418dde1e10f0de42d0214c179b866e5f2302b79ae5847fb9c857b710b82a6bc",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Ritmo lento e tédio\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O ritmo arrastado é apontado por este grupo como o principal defeito, com a sensação de que a história se prolonga sem necessidade e de que várias partes poderiam ser encurtadas sem prejuízo.\"},{\"tema\":\"Superestimado e expectativas frustradas\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A fama de obra consagrada é vista com desconfiança por estas reviews, que relatam expectativas altas não correspondidas e estranham o volume de elogios que o filme recebe.\"},{\"tema\":\"Personagens e atuações pouco envolventes\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A construção dos personagens é criticada por este grupo como rasa e difícil de diferenciar, com atuações consideradas fracas e figuras que não despertam empatia ou interesse.\"},{\"tema\":\"Mensagem percebida como rasa ou mal executada\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A abordagem do tema do anticonformismo é julgada simplista por estas reviews, que a consideram mal desenvolvida e reducionista na forma como apresenta rebeldia e autoridade.\"},{\"tema\":\"Tom melodramático e piegas\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O excesso de sentimentalismo é apontado como um problema, com este grupo descrevendo o filme como piegas e artificial na forma como tenta emocionar.\"},{\"tema\":\"Visão de elite e falta de representatividade\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O recorte social do filme é questionado por estas reviews, que o veem como retrato de uma elite privilegiada e apontam a ausência de diversidade e o tratamento dado às personagens femininas.\"}],\"observacao_geral\":\"As reviews negativas deste grupo concentram-se na lentidão, na percepção de que o filme é superestimado e no sentimentalismo excessivo, além de questionarem a profundidade da mensagem e o recorte social retratado. Este panorama reflete apenas a faixa de notas mais baixas e não a recepção geral do filme.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6502,
+    "completion_tokens": 612
+   }
+  }
+ ],
+ "n_chamadas": 1
+}

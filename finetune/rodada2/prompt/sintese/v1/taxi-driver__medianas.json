@@ -1,0 +1,118 @@
+{
+ "lado": "api",
+ "versao": "v1",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "slug": "taxi-driver",
+ "bucket": "medianas",
+ "user_sha256": "157b420cf62fa416dbd6a02f6bc77b1ac7945ff7a5f62b725cae7175425e515f",
+ "ts": "2026-12-31T23:17:17+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "ritmo lento e arrastado",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O ritmo é descrito como arrastado, com trechos do meio considerados enfadonhos e uma sensação de que o filme demora a avançar, chegando a provocar sono em certos casos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O ritmo é frequentemente descrito como arrastado, com trechos do meio considerados enfadonhos e uma sensação de que o filme demora a avançar, chegando a provocar sono em alguns casos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "solidão e isolamento urbano",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A solidão do protagonista e o isolamento em meio à cidade grande são vistos como bem retratados, ainda que espectadores considerem esse tema insuficiente para sustentar o interesse do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A solidão do protagonista e o isolamento em meio à cidade grande são vistos como bem retratados, ainda que alguns considerem esse tema insuficiente para sustentar o interesse do filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "fotografia e trilha sonora elogiadas",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia e a trilha sonora são apontadas como pontos altos, com destaque para a ambientação suja de Nova York e para a música que ganha tons sombrios e ameaçadores.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "atuação de De Niro",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A atuação de De Niro é elogiada pela entrega ao personagem, ainda que parte do grupo considere o protagonista pouco desenvolvido ou difícil de tolerar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "filme superestimado",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O filme é descrito como superestimado em relação à fama que carrega, com a expectativa criada em torno dele sendo apontada como desproporcional ao que a obra entrega.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "masculinidade e violência",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A abordagem da masculinidade e da violência é vista com desconfiança, sendo o protagonista interpretado como alguém que projeta frustrações e complexos de salvador sobre o mundo ao redor.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam um reconhecimento técnico claro, sobretudo em fotografia, trilha e atuação, mas revelam pouco envolvimento com o ritmo e com a condução da história. Este grupo destaca ainda a sensação de que a obra é superestimada e expressa desconforto com a forma como masculinidade e violência são retratadas.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "recusado_sem_ganho",
+ "tentativas": [
+  {
+   "system_sha256": "840daa63503178e42491f5855b10d3e37daabe1f1199452fb94537bf0fb8cf7e",
+   "texto": "{\"bucket\":\">= medianas\",\"temas\":[{\"tema\":\"ritmo lento e arrastado\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O ritmo é frequentemente descrito como arrastado, com trechos do meio considerados enfadonhos e uma sensação de que o filme demora a avançar, chegando a provocar sono em alguns casos.\"},{\"tema\":\"solidão e isolamento urbano\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A solidão do protagonista e o isolamento em meio à cidade grande são vistos como bem retratados, ainda que alguns considerem esse tema insuficiente para sustentar o interesse do filme.\"},{\"tema\":\"fotografia e trilha sonora elogiadas\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A fotografia e a trilha sonora são apontadas como pontos altos, com destaque para a ambientação suja de Nova York e para a música que ganha tons sombrios e ameaçadores.\"},{\"tema\":\"atuação de De Niro\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A atuação de De Niro é elogiada pela entrega ao personagem, ainda que parte do grupo considere o protagonista pouco desenvolvido ou difícil de tolerar.\"},{\"tema\":\"filme superestimado\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O filme é descrito como superestimado em relação à fama que carrega, com a expectativa criada em torno dele sendo apontada como desproporcional ao que a obra entrega.\"},{\"tema\":\"masculinidade e violência\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A abordagem da masculinidade e da violência é vista com desconfiança, sendo o protagonista interpretado como alguém que projeta frustrações e complexos de salvador sobre o mundo ao redor.\"}],\"observacao_geral\":\"As reviews medianas apontam um reconhecimento técnico claro, sobretudo em fotografia, trilha e atuação, mas revelam pouco envolvimento com o ritmo e com a condução da história. Este grupo destaca ainda a sensação de que a obra é superestimada e expressa desconforto com a forma como masculinidade e violência são retratadas.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6658,
+    "completion_tokens": 619
+   }
+  },
+  {
+   "system_sha256": "bf2680b919d806f3a89601f2f9881d2a56d0a5fe37954fee8f2109765a6bb8b2",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Ritmo arrastado e tédio\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O ritmo lento e a sensação de arrastamento são apontados como um problema, com a narrativa parecendo se estender sem necessidade e chegando a provocar sono em certos trechos.\"},{\"tema\":\"Roteiro pouco desenvolvido e desfecho decepcionante\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O roteiro é visto como pouco substancial e mal resolvido, com um desfecho que soa aquém do que a construção anterior parecia prometer, deixando a impressão de que a história não se desenvolve à altura.\"},{\"tema\":\"Solidão e deterioração psicológica do protagonista\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A representação da solidão e do declínio mental do protagonista é reconhecida como bem construída, ainda que parte deste grupo sinta que esse mergulho poderia ter sido levado mais longe ou que não desperta identificação pessoal.\"},{\"tema\":\"Fotografia e trilha sonora elogiadas\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A fotografia e a trilha sonora são tratadas como os pontos mais fortes, com imagens marcantes da cidade e uma música que dá o tom, mesmo quando o restante da experiência não convence.\"},{\"tema\":\"Personagem principal antipático e moralmente problemático\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O protagonista é descrito como alguém de difícil simpatia, cuja arrogância e visão de mundo moralista incomodam, e a forma como o filme o retrata gera desconforto em parte deste grupo.\"},{\"tema\":\"Sensação de superestimação frente à fama\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A obra é vista como superestimada em relação à reputação que carrega, com a expectativa criada pela fama não correspondendo ao que este grupo encontrou ao assistir.\"}],\"observacao_geral\":\"As reviews medianas apontam um reconhecimento técnico claro, sobretudo na fotografia, na trilha sonora e na atuação, mas destacam um ritmo arrastado, um roteiro pouco desenvolvido e um protagonista de difícil simpatia. Este grupo demonstra uma conexão morna com a obra, considerando-a superestimada frente à fama que a cerca.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6785,
+    "completion_tokens": 657
+   }
+  }
+ ],
+ "n_chamadas": 2
+}

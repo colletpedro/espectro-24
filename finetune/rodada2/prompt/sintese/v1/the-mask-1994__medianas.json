@@ -1,0 +1,118 @@
+{
+ "lado": "api",
+ "versao": "v1",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "slug": "the-mask-1994",
+ "bucket": "medianas",
+ "user_sha256": "ddfc44b27b46adf2ac4c50ef4fc80b11668e0f326c18a40d79b72f498ae11c0b",
+ "ts": "2026-12-31T23:17:41+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuação de Jim Carrey",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "A performance energética de Jim Carrey é vista por este grupo como o principal sustentáculo do filme, com sua entrega exagerada sendo apontada como o que faz a obra funcionar, ainda que parte das reviews considere esse mesmo estilo cansativo ou irritante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Humor e nostalgia",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "O humor pastelão e caricato divide as opiniões do grupo: há quem se divirta com as piadas e considere o filme leve e inofensivo, enquanto outros o acham repetitivo, datado ou sem graça fora da infância.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Efeitos visuais e estética cartunesca",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "A estética cartunesca, a fotografia colorida e os efeitos práticos são elogiados por parte deste grupo, que os considera bem executados e marcantes, embora espectadores os vejam como exagerados ou com envelhecimento irregular.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A estética cartunesca, a fotografia colorida e os efeitos práticos são elogiados por parte deste grupo, que os considera bem executados e marcantes, embora alguns os vejam como exagerados ou com envelhecimento irregular.",
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Roteiro e desenvolvimento da trama",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "O roteiro é criticado por este grupo como fraco e previsível, com a trama do crime organizado sendo vista como pouco envolvente e o filme perdendo ritmo e coesão ao longo da projeção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens femininas e tratamento machista",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "A construção das personagens femininas e o olhar da câmera são apontados por este grupo como problemáticos, com críticas ao tratamento das mulheres como objetos e a piadas de teor questionável.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Cameron Diaz em destaque",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "A presença e o carisma de Cameron Diaz são destacados por este grupo como um dos pontos mais agradáveis do filme, mesmo quando sua personagem é considerada rasa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam um filme sustentado pela performance de Jim Carrey e por sua estética cartunesca, mas dividido entre o divertimento nostálgico e críticas ao roteiro fraco e ao tratamento das personagens femininas. Este grupo oscila entre o afeto pela nostalgia e a constatação de que a obra envelheceu de forma irregular.",
+  "n_validas": 39,
+  "n_analisadas": 39,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "recusado_n_bullets",
+ "tentativas": [
+  {
+   "system_sha256": "840daa63503178e42491f5855b10d3e37daabe1f1199452fb94537bf0fb8cf7e",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Atuação de Jim Carrey\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"A performance energética de Jim Carrey é vista por este grupo como o principal sustentáculo do filme, com sua entrega exagerada sendo apontada como o que faz a obra funcionar, ainda que parte das reviews considere esse mesmo estilo cansativo ou irritante.\"},{\"tema\":\"Humor e nostalgia\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"O humor pastelão e caricato divide as opiniões do grupo: há quem se divirta com as piadas e considere o filme leve e inofensivo, enquanto outros o acham repetitivo, datado ou sem graça fora da infância.\"},{\"tema\":\"Efeitos visuais e estética cartunesca\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"A estética cartunesca, a fotografia colorida e os efeitos práticos são elogiados por parte deste grupo, que os considera bem executados e marcantes, embora alguns os vejam como exagerados ou com envelhecimento irregular.\"},{\"tema\":\"Roteiro e desenvolvimento da trama\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"O roteiro é criticado por este grupo como fraco e previsível, com a trama do crime organizado sendo vista como pouco envolvente e o filme perdendo ritmo e coesão ao longo da projeção.\"},{\"tema\":\"Personagens femininas e tratamento machista\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"A construção das personagens femininas e o olhar da câmera são apontados por este grupo como problemáticos, com críticas ao tratamento das mulheres como objetos e a piadas de teor questionável.\"},{\"tema\":\"Cameron Diaz em destaque\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"A presença e o carisma de Cameron Diaz são destacados por este grupo como um dos pontos mais agradáveis do filme, mesmo quando sua personagem é considerada rasa.\"}],\"observacao_geral\":\"As reviews medianas apontam um filme sustentado pela performance de Jim Carrey e por sua estética cartunesca, mas dividido entre o divertimento nostálgico e críticas ao roteiro fraco e ao tratamento das personagens femininas. Este grupo oscila entre o afeto pela nostalgia e a constatação de que a obra envelheceu de forma irregular.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5606,
+    "completion_tokens": 653
+   }
+  },
+  {
+   "system_sha256": "bf2680b919d806f3a89601f2f9881d2a56d0a5fe37954fee8f2109765a6bb8b2",
+   "texto": "{\"bucket\":null,\"temas\":null,\"observacao_geral\":null}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5733,
+    "completion_tokens": 19
+   }
+  }
+ ],
+ "n_chamadas": 2
+}

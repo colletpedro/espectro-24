@@ -1,0 +1,118 @@
+{
+ "lado": "api",
+ "versao": "v1",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "slug": "the-social-network",
+ "bucket": "medianas",
+ "user_sha256": "4785fbe12979fb82df053f5bf6a1a27522ebed41c77c3672ca51eadd1d191b0f",
+ "ts": "2026-12-31T23:16:20+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Personagens e figuras centrais desagradáveis",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A caracterização dos protagonistas é vista por este grupo como antipática, com o protagonista descrito como alguém sem carisma e os demais personagens como interesseiros, o que dificulta criar vínculo com qualquer um deles.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Expectativa frustrada diante do prestígio do filme",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A expectativa criada em torno do prestígio do filme é apontada como desproporcional por estas reviews, que esperavam algo mais marcante e saíram com a sensação de que a obra é apenas razoável.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e estrutura da narrativa",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A condução do relato é considerada arrastada e dispersa por este grupo, com saltos temporais que fragmentam a história e um desfecho pouco empolgante em relação ao que a montagem inicial prometia.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elenco e atuações",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As atuações são o ponto mais elogiado deste conjunto de reviews, com a dupla principal recebendo destaque positivo, embora haja quem considere a interpretação do protagonista contida demais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fidelidade e tratamento da história real",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A relação entre ficção e fato é questionada por estas reviews, que criticam a simplificação da história real e a falta de cuidado ao retratar pessoas de carne e osso.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Retrato das mulheres e do universo masculino",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O tratamento dado às personagens femininas é visto por este grupo como periférico e reducionista, além de o tom das relações ser percebido como gratuito ou pouco convincente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam um filme tecnicamente competente e bem atuado, mas que não corresponde ao prestígio que carrega. Este grupo destaca desconexão com os personagens, ritmo irregular e desconfiança quanto à fidelidade da história real.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "system_sha256": "840daa63503178e42491f5855b10d3e37daabe1f1199452fb94537bf0fb8cf7e",
+   "texto": "{\"bucket\":\">medianas\",\"temas\":[{\"tema\":\"Ritmo e estrutura narrativa\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A montagem alternando passado e julgamento, embora considerada interessante por parte deste grupo, é vista por muitos como dispersa, com o ritmo perdendo força e um subenredo jurídico que se apaga perto do fim.\"},{\"tema\":\"Elenco e atuações\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As atuações são o ponto mais elogiado deste grupo, com destaque para o desempenho de Jesse Eisenberg e a energia de Andrew Garfield, ainda que se aponte repetição na composição do protagonista.\"},{\"tema\":\"Roteiro e compromisso com a realidade\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O roteiro é criticado por simplificar demais uma história real e por misturar ficção sem sinalizar isso ao público, o que incomoda parte deste grupo que esperava um retrato mais cuidadoso.\"},{\"tema\":\"Personagens e falta de empatia\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A dificuldade de torcer por qualquer personagem é recorrente entre estas reviews, que descrevem figuras egoístas e antipáticas e um protagonista de personalidade rasa.\"},{\"tema\":\"Expectativa frustrada e hype\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A expectativa criada em torno do filme é apontada como desproporcional por este grupo, que o considera apenas correto e pouco envolvente diante da fama que carrega.\"},{\"tema\":\"Tom e abordagem do protagonista\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O tom ambíguo do filme divide estas reviews, que ora o acham brando demais com o protagonista, ora consideram exagerada a tentativa de retratá-lo sem glamour.\"}],\"observacao_geral\":\"As reviews medianas apontam um filme tecnicamente competente, com atuações elogiadas e estrutura narrativa que divide opiniões, mas que deixa este grupo com a sensação de que o conjunto não sustenta o prestígio que carrega. Este recorte destaca ainda ressalvas sobre personagens pouco simpáticos e sobre o compromisso do roteiro com a história real.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4893,
+    "completion_tokens": 627
+   }
+  },
+  {
+   "system_sha256": "bf2680b919d806f3a89601f2f9881d2a56d0a5fe37954fee8f2109765a6bb8b2",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Personagens e figuras centrais desagradáveis\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A caracterização dos protagonistas é vista por este grupo como antipática, com o protagonista descrito como alguém sem carisma e os demais personagens como interesseiros, o que dificulta criar vínculo com qualquer um deles.\"},{\"tema\":\"Expectativa frustrada diante do prestígio do filme\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A expectativa criada em torno do prestígio do filme é apontada como desproporcional por estas reviews, que esperavam algo mais marcante e saíram com a sensação de que a obra é apenas razoável.\"},{\"tema\":\"Ritmo e estrutura da narrativa\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A condução do relato é considerada arrastada e dispersa por este grupo, com saltos temporais que fragmentam a história e um desfecho pouco empolgante em relação ao que a montagem inicial prometia.\"},{\"tema\":\"Elenco e atuações\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As atuações são o ponto mais elogiado deste conjunto de reviews, com a dupla principal recebendo destaque positivo, embora haja quem considere a interpretação do protagonista contida demais.\"},{\"tema\":\"Fidelidade e tratamento da história real\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A relação entre ficção e fato é questionada por estas reviews, que criticam a simplificação da história real e a falta de cuidado ao retratar pessoas de carne e osso.\"},{\"tema\":\"Retrato das mulheres e do universo masculino\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O tratamento dado às personagens femininas é visto por este grupo como periférico e reducionista, além de o tom das relações ser percebido como gratuito ou pouco convincente.\"}],\"observacao_geral\":\"As reviews medianas apontam um filme tecnicamente competente e bem atuado, mas que não corresponde ao prestígio que carrega. Este grupo destaca desconexão com os personagens, ritmo irregular e desconfiança quanto à fidelidade da história real.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5020,
+    "completion_tokens": 616
+   }
+  }
+ ],
+ "n_chamadas": 2
+}

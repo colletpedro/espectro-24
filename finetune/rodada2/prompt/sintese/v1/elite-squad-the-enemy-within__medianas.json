@@ -1,0 +1,118 @@
+{
+ "lado": "api",
+ "versao": "v1",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "slug": "elite-squad-the-enemy-within",
+ "bucket": "medianas",
+ "user_sha256": "7c5eceb9c1ae6e682db41c1fb5cab74be73c60119823fb16744b540f567c10a1",
+ "ts": "2026-12-31T23:16:37+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Comparação desfavorável com o primeiro filme",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Em relação ao original, este grupo considera a continuação inferior, com menos ação e menos impacto, ainda que espectadores reconheçam que a nova abordagem é mais consciente e digestiva.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Em relação ao original, este grupo considera a continuação inferior, com menos ação e menos impacto, ainda que alguns reconheçam que a nova abordagem é mais consciente e digestiva.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Foco na corrupção política e nas milícias",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A opção de deslocar o enredo para os bastidores políticos e para as milícias é vista por estas reviews como pertinente e atual, embora parte do grupo sinta que o tema é tratado de forma simplista ou repetitiva.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Narração em voz sobrecarregada",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O recurso à narração constante do protagonista é apontado como excessivo e cansativo, usado para explicar a tese em vez de mostrar a história em cena.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Wagner Moura",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A performance do protagonista é elogiada como o principal sustentáculo do filme, com destaque para a intensidade e o carisma do ator.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo mais lento e arrastado",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O andamento mais lento e a menor frequência de sequências de ação são vistos como pontos fracos, deixando a experiência menos envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Estrutura repetitiva em relação ao original",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A repetição do mesmo esquema narrativo do primeiro filme, com idas e voltas no tempo, é percebida como fórmula desgastada e pouco surpreendente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam para uma continuação que amplia o debate político e a corrupção sistêmica, mas que é frequentemente comparada de forma desfavorável ao original. Este grupo destaca a atuação de Wagner Moura, ao mesmo tempo que critica o ritmo mais lento, a narração excessiva e a estrutura repetitiva.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "recusado_sem_ganho",
+ "tentativas": [
+  {
+   "system_sha256": "840daa63503178e42491f5855b10d3e37daabe1f1199452fb94537bf0fb8cf7e",
+   "texto": "{\"bucket\":\">medianas\",\"temas\":[{\"tema\":\"Comparação desfavorável com o primeiro filme\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Em relação ao original, este grupo considera a continuação inferior, com menos ação e menos impacto, ainda que alguns reconheçam que a nova abordagem é mais consciente e digestiva.\"},{\"tema\":\"Foco na corrupção política e nas milícias\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A opção de deslocar o enredo para os bastidores políticos e para as milícias é vista por estas reviews como pertinente e atual, embora parte do grupo sinta que o tema é tratado de forma simplista ou repetitiva.\"},{\"tema\":\"Narração em voz sobrecarregada\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O recurso à narração constante do protagonista é apontado como excessivo e cansativo, usado para explicar a tese em vez de mostrar a história em cena.\"},{\"tema\":\"Atuação de Wagner Moura\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A performance do protagonista é elogiada como o principal sustentáculo do filme, com destaque para a intensidade e o carisma do ator.\"},{\"tema\":\"Ritmo mais lento e arrastado\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O andamento mais lento e a menor frequência de sequências de ação são vistos como pontos fracos, deixando a experiência menos envolvente.\"},{\"tema\":\"Estrutura repetitiva em relação ao original\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A repetição do mesmo esquema narrativo do primeiro filme, com idas e voltas no tempo, é percebida como fórmula desgastada e pouco surpreendente.\"}],\"observacao_geral\":\"As reviews medianas apontam para uma continuação que amplia o debate político e a corrupção sistêmica, mas que é frequentemente comparada de forma desfavorável ao original. Este grupo destaca a atuação de Wagner Moura, ao mesmo tempo que critica o ritmo mais lento, a narração excessiva e a estrutura repetitiva.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6403,
+    "completion_tokens": 593
+   }
+  },
+  {
+   "system_sha256": "bf2680b919d806f3a89601f2f9881d2a56d0a5fe37954fee8f2109765a6bb8b2",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Comparação desfavorável com o primeiro filme\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Em relação ao original, a continuação é vista como inferior em impacto e força, com menos ação e uma essência perdida, embora parte deste grupo reconheça que ela consegue ser mais coerente em alguns aspectos.\"},{\"tema\":\"Foco na corrupção política e nas instituições\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A abordagem política e institucional é apontada como o eixo central, expondo como a corrupção atravessa o poder público e a polícia, o que para este grupo rende reflexão, ainda que parte considere o tema mal explorado ou cansativo.\"},{\"tema\":\"Narração em voz sobrecarregada\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O recurso da narração em primeira pessoa é criticado por explicar demais a tese do filme e substituir a encenação, sendo considerado repetitivo e por vezes irritante.\"},{\"tema\":\"Ritmo arrastado e menos ação\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O andamento mais lento e a escassez de sequências de ação são vistos como pontos fracos, deixando a experiência mais parada em comparação ao que se esperava de uma franquia policial.\"},{\"tema\":\"Atuação de Wagner Moura\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A interpretação do protagonista é elogiada como o grande sustentáculo do filme, sendo descrita como intensa e capaz de carregar a produção sozinha.\"},{\"tema\":\"Estrutura narrativa repetitiva\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A repetição do formato de montagem e da condução da história é apontada como um desgaste, tornando a experiência previsível mesmo quando bem executada.\"}],\"observacao_geral\":\"As reviews medianas apontam uma continuação que aprofunda o viés político e institucional, mas que é recebida com reservas por este grupo, sobretudo na comparação com o primeiro filme, na narração excessiva e no ritmo mais lento. A atuação do protagonista e a mensagem sobre corrupção aparecem como os pontos mais valorizados.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6530,
+    "completion_tokens": 624
+   }
+  }
+ ],
+ "n_chamadas": 2
+}

@@ -1,0 +1,118 @@
+{
+ "lado": "api",
+ "versao": "v1",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "slug": "gone-girl",
+ "bucket": "positivas",
+ "user_sha256": "5510dd7e73dc81e92b725e15f8821f8bbcc9d82850b7b643a3a286fc1ee37311",
+ "ts": "2026-12-31T23:18:08+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuação de Rosamund Pike",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 19,
+    "exemplo_parafraseado": "A atuação de Rosamund Pike é apontada como um dos grandes trunfos do filme, com a atriz sendo elogiada pela construção de uma personagem complexa e magnética.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tensão e atmosfera de suspense",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 19,
+    "exemplo_parafraseado": "O clima de tensão constante e a atmosfera densa do suspense são destacados como pontos que prendem a atenção do início ao fim.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Relação tóxica e manipulação",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 19,
+    "exemplo_parafraseado": "A forma como o filme retrata uma relação destrutiva e os jogos de manipulação entre o casal é vista como um dos eixos mais interessantes da obra.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e estrutura narrativa",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 19,
+    "exemplo_parafraseado": "A estrutura do roteiro, com mudanças de perspectiva e reviravoltas bem colocadas, é elogiada pela capacidade de surpreender e manter o interesse.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Direção de David Fincher",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 19,
+    "exemplo_parafraseado": "A direção de David Fincher é exaltada pela precisão técnica e pela marca autoral que se reconhece no resultado final.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Aspectos visuais e trilha sonora",
+    "mencoes_aproximadas": 3,
+    "n_reviews_analisadas": 19,
+    "exemplo_parafraseado": "A fotografia bem composta e a trilha sonora usada com parcimônia são citadas como elementos que contribuem para a qualidade audiovisual do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a atuação de Rosamund Pike, a tensão construída por Fincher e a abordagem da relação tóxica como principais qualidades. Este grupo reconhece o filme como um suspense eficiente e envolvente, ainda que com ressalvas pontuais.",
+  "n_validas": 19,
+  "n_analisadas": 19,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "system_sha256": "b046439c51ddfc9549994abf261ed8224304b13d681a9372624a57cfd9ff8032",
+   "texto": "{\"bucket\":\":\",\"temas\":[{\"tema\":\"Atuação de Rosamund Pike\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":19,\"exemplo_parafraseado\":\"A performance de Rosamund Pike é apontada como o grande destaque do filme, com parte deste grupo considerando que a atriz merecia reconhecimento máximo por seu trabalho.\"},{\"tema\":\"Direção e estilo de David Fincher\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":19,\"exemplo_parafraseado\":\"A marca autoral de Fincher é elogiada por este grupo, que valoriza a condução precisa do suspense e a atmosfera sombria característica do diretor.\"},{\"tema\":\"Tensão e clima de suspense\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":19,\"exemplo_parafraseado\":\"O clima de tensão constante é descrito como um dos pontos mais fortes, capaz de manter o espectador apreensivo e envolvido ao longo de toda a projeção.\"},{\"tema\":\"Relacionamento tóxico e manipulação\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":19,\"exemplo_parafraseado\":\"A forma como o filme retrata um relacionamento destrutivo e as dinâmicas de manipulação entre o casal é vista por parte deste grupo como o núcleo mais interessante da obra.\"},{\"tema\":\"Roteiro e estrutura narrativa\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":19,\"exemplo_parafraseado\":\"A estrutura do roteiro, com mudanças de perspectiva e reviravoltas bem posicionadas, é elogiada por este grupo, embora alguns apontem que certas partes poderiam ser mais bem desenvolvidas.\"},{\"tema\":\"Crítica social e papel da mídia\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":19,\"exemplo_parafraseado\":\"O comentário sobre a pressão social em torno da imagem da mulher ideal e o papel da mídia na construção de narrativas é destacado como um dos aspectos mais instigantes do filme.\"}],\"observacao_geral\":\"As reviews positivas destacam principalmente a atuação de Rosamund Pike, a direção de Fincher e a tensão construída ao longo do filme. Este grupo também valoriza o retrato de relações tóxicas e a crítica social embutida na narrativa, ainda que algumas ressalvas pontuais apareçam sobre ritmo e desenvolvimento de personagens.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4620,
+    "completion_tokens": 593
+   }
+  },
+  {
+   "system_sha256": "1e4302371e738e0d27e1ff177220ab6cbde906899e11f07f0168a0e7c932e3bf",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Atuação de Rosamund Pike\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":19,\"exemplo_parafraseado\":\"A atuação de Rosamund Pike é apontada como um dos grandes trunfos do filme, com a atriz sendo elogiada pela construção de uma personagem complexa e magnética.\"},{\"tema\":\"Tensão e atmosfera de suspense\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":19,\"exemplo_parafraseado\":\"O clima de tensão constante e a atmosfera densa do suspense são destacados como pontos que prendem a atenção do início ao fim.\"},{\"tema\":\"Relação tóxica e manipulação\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":19,\"exemplo_parafraseado\":\"A forma como o filme retrata uma relação destrutiva e os jogos de manipulação entre o casal é vista como um dos eixos mais interessantes da obra.\"},{\"tema\":\"Roteiro e estrutura narrativa\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":19,\"exemplo_parafraseado\":\"A estrutura do roteiro, com mudanças de perspectiva e reviravoltas bem colocadas, é elogiada pela capacidade de surpreender e manter o interesse.\"},{\"tema\":\"Direção de David Fincher\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":19,\"exemplo_parafraseado\":\"A direção de David Fincher é exaltada pela precisão técnica e pela marca autoral que se reconhece no resultado final.\"},{\"tema\":\"Aspectos visuais e trilha sonora\",\"mencoes_aproximadas\":3,\"n_reviews_analisadas\":19,\"exemplo_parafraseado\":\"A fotografia bem composta e a trilha sonora usada com parcimônia são citadas como elementos que contribuem para a qualidade audiovisual do filme.\"}],\"observacao_geral\":\"As reviews positivas destacam a atuação de Rosamund Pike, a tensão construída por Fincher e a abordagem da relação tóxica como principais qualidades. Este grupo reconhece o filme como um suspense eficiente e envolvente, ainda que com ressalvas pontuais.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4747,
+    "completion_tokens": 544
+   }
+  }
+ ],
+ "n_chamadas": 2
+}

@@ -1,0 +1,118 @@
+{
+ "lado": "api",
+ "versao": "v1",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "slug": "tenet",
+ "bucket": "medianas",
+ "user_sha256": "70f0b5ee31c2421c5fa30dcbff64e4051903bcd3f103cb7dbae017c620e666dc",
+ "ts": "2026-12-31T23:16:58+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Complexidade do enredo e confusão",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A trama de viagem no tempo é apontada por este grupo como excessivamente confusa, exigindo resumos ou vídeos explicativos para se entender o que realmente acontece na história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Exposição excessiva no roteiro",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O roteiro é criticado por este grupo por excesso de exposição, com diálogos que explicam a mecânica da trama de forma artificial em vez de integrá-la de modo natural.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens sem profundidade",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A falta de desenvolvimento dos personagens é destacada aqui, com figuras que existem apenas para mover a trama e carecem de emoção ou conexão real com o público.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Robert Pattinson é o destaque",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As atuações de Robert Pattinson são elogiadas neste grupo, sendo apontadas como o aspecto mais carismático e interessante do elenco.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As atuações de Robert Pattinson são elogiadas com frequência neste grupo, sendo apontadas como o aspecto mais carismático e interessante do elenco.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Espectador precisa de releitura para entender",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A necessidade de assistir ao filme mais de uma vez ou recorrer a explicações externas é um incômodo recorrente para este grupo, que considera a experiência pouco acessível.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Efeitos visuais e fotografia impressionantes",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia e os efeitos visuais são reconhecidos positivamente por este grupo, com cenas de ação que impressionam pela escala e pela execução técnica.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam um equilíbrio entre admiração pela premissa ambiciosa e frustração com a execução confusa do enredo. Este grupo destaca a complexidade excessiva e a falta de emoção como os principais problemas, embora reconheça méritos técnicos e o carisma de Robert Pattinson.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "recusado_n_bullets",
+ "tentativas": [
+  {
+   "system_sha256": "840daa63503178e42491f5855b10d3e37daabe1f1199452fb94537bf0fb8cf7e",
+   "texto": "{\"bucket\":\".as medianas\",\"temas\":[{\"tema\":\"Complexidade do enredo e confusão\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A trama de viagem no tempo é apontada por este grupo como excessivamente confusa, exigindo resumos ou vídeos explicativos para se entender o que realmente acontece na história.\"},{\"tema\":\"Exposição excessiva no roteiro\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O roteiro é criticado por este grupo por excesso de exposição, com diálogos que explicam a mecânica da trama de forma artificial em vez de integrá-la de modo natural.\"},{\"tema\":\"Personagens sem profundidade\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A falta de desenvolvimento dos personagens é destacada aqui, com figuras que existem apenas para mover a trama e carecem de emoção ou conexão real com o público.\"},{\"tema\":\"Robert Pattinson é o destaque\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As atuações de Robert Pattinson são elogiadas com frequência neste grupo, sendo apontadas como o aspecto mais carismático e interessante do elenco.\"},{\"tema\":\"Espectador precisa de releitura para entender\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A necessidade de assistir ao filme mais de uma vez ou recorrer a explicações externas é um incômodo recorrente para este grupo, que considera a experiência pouco acessível.\"},{\"tema\":\"Efeitos visuais e fotografia impressionantes\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A fotografia e os efeitos visuais são reconhecidos positivamente por este grupo, com cenas de ação que impressionam pela escala e pela execução técnica.\"}],\"observacao_geral\":\"As reviews medianas apontam um equilíbrio entre admiração pela premissa ambiciosa e frustração com a execução confusa do enredo. Este grupo destaca a complexidade excessiva e a falta de emoção como os principais problemas, embora reconheça méritos técnicos e o carisma de Robert Pattinson.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6994,
+    "completion_tokens": 580
+   }
+  },
+  {
+   "system_sha256": "bf2680b919d806f3a89601f2f9881d2a56d0a5fe37954fee8f2109765a6bb8b2",
+   "texto": "{\"bucket\":\"\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7121,
+    "completion_tokens": 6
+   }
+  }
+ ],
+ "n_chamadas": 2
+}

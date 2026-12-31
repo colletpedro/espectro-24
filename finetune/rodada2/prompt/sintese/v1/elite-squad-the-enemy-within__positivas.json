@@ -1,0 +1,118 @@
+{
+ "lado": "api",
+ "versao": "v1",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "slug": "elite-squad-the-enemy-within",
+ "bucket": "positivas",
+ "user_sha256": "e35d190920dd732bb26293500be5eb05a25b89bfc5ccd6736cda94f84b00d1e1",
+ "ts": "2026-12-31T23:16:45+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Crítica social e política",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A crítica social e política é apontada por este grupo como o grande mérito da sequência, que amplia o alvo para as estruturas de poder e a corrupção institucional.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação com o primeiro filme",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O confronto com o filme anterior é frequente entre estas reviews, que ora consideram a continuação superior, ora mais fraca, mas quase sempre mais clara na mensagem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Wagner Moura",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A atuação de Wagner Moura é exaltada por este grupo, que a considera o grande destaque e um espetáculo à parte.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "O sistema como tema central",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A centralidade do sistema como vilão é destacada nas reviews, que veem na obra um retrato de uma engrenagem corrupta que se perpetua.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atualidade do retrato",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A atualidade do retrato é ressaltada por parte deste grupo, que nota como o filme segue descrevendo o presente mesmo anos depois do lançamento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Narração em primeira pessoa",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A narração em primeira pessoa divide as opiniões do grupo: há quem a considere um eixo emocional eficaz e quem a veja como excessivamente explicativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam sobretudo a ambição política da sequência e a atuação de Wagner Moura, ainda que várias ressalvem que a obra é mais explícita e menos sutil que a anterior. Este grupo valoriza a ampliação do foco para a corrupção institucional, tratando-a como o principal acerto do filme.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "recusado_sem_ganho",
+ "tentativas": [
+  {
+   "system_sha256": "b046439c51ddfc9549994abf261ed8224304b13d681a9372624a57cfd9ff8032",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Crítica social e política\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A crítica social e política é apontada por este grupo como o grande mérito da sequência, que amplia o alvo para as estruturas de poder e a corrupção institucional.\"},{\"tema\":\"Comparação com o primeiro filme\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O confronto com o filme anterior é frequente entre estas reviews, que ora consideram a continuação superior, ora mais fraca, mas quase sempre mais clara na mensagem.\"},{\"tema\":\"Atuação de Wagner Moura\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A atuação de Wagner Moura é exaltada por este grupo, que a considera o grande destaque e um espetáculo à parte.\"},{\"tema\":\"O sistema como tema central\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A centralidade do sistema como vilão é destacada nas reviews, que veem na obra um retrato de uma engrenagem corrupta que se perpetua.\"},{\"tema\":\"Atualidade do retrato\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A atualidade do retrato é ressaltada por parte deste grupo, que nota como o filme segue descrevendo o presente mesmo anos depois do lançamento.\"},{\"tema\":\"Narração em primeira pessoa\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A narração em primeira pessoa divide as opiniões do grupo: há quem a considere um eixo emocional eficaz e quem a veja como excessivamente explicativa.\"}],\"observacao_geral\":\"As reviews positivas destacam sobretudo a ambição política da sequência e a atuação de Wagner Moura, ainda que várias ressalvem que a obra é mais explícita e menos sutil que a anterior. Este grupo valoriza a ampliação do foco para a corrupção institucional, tratando-a como o principal acerto do filme.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6381,
+    "completion_tokens": 551
+   }
+  },
+  {
+   "system_sha256": "1e4302371e738e0d27e1ff177220ab6cbde906899e11f07f0168a0e7c932e3bf",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Crítica política e institucional\",\"mencoes_aproximadas\":24,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A ampliação do alvo da crítica para as estruturas políticas e econômicas que sustentam a corrupção é apontada como um dos grandes acertos, com o filme sendo visto como uma denúncia contundente do sistema que lucra com a violência.\"},{\"tema\":\"Comparação com o primeiro filme\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A sequência é vista como superior ao original por trocar o foco da operação policial pela engrenagem política, embora parte do grupo considere o primeiro mais satisfatório em termos de ação e impacto.\"},{\"tema\":\"Atuação de Wagner Moura\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A performance do protagonista é descrita como um espetáculo à parte, com o ator sendo apontado como capaz de superar o próprio trabalho do filme anterior.\"},{\"tema\":\"Evolução do protagonista\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O arco de transformação do capitão, que passa a enxergar o problema para além do confronto direto, é destacado como um dos pontos mais interessantes da continuação.\"},{\"tema\":\"Atualidade e relevância\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O retrato do Rio de Janeiro e da violência política é elogiado por continuar soando atual mesmo anos depois do lançamento, o que gera desconforto e admiração artística.\"},{\"tema\":\"Narração em primeira pessoa\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A voz narrativa do protagonista é vista como eixo moral e emocional do filme, embora parte do grupo a considere por vezes didática demais ou condutora demais da interpretação.\"}],\"observacao_geral\":\"As reviews positivas destacam sobretudo a ambição política da sequência, a atuação do protagonista e a virada de foco para as estruturas de poder, tratando o filme como uma crítica social contundente. Este grupo também sinaliza ressalvas quanto ao didatismo da mensagem e à comparação com o primeiro filme.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6508,
+    "completion_tokens": 603
+   }
+  }
+ ],
+ "n_chamadas": 2
+}

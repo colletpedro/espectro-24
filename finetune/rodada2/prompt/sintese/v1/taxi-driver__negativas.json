@@ -1,0 +1,107 @@
+{
+ "lado": "api",
+ "versao": "v1",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "slug": "taxi-driver",
+ "bucket": "negativas",
+ "user_sha256": "9b0d87cc472178b11696f1b36195cbd30686a5baffd9b810c45ef8d62f55586f",
+ "ts": "2026-12-31T23:17:13+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo arrastado e tédio",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "O ritmo lento e a sensação de que quase nada acontece tornam a experiência entediante para este grupo, com relatos de sono e de assistir a trechos acelerados para conseguir terminar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Protagonista repulsivo e problemático",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "A figura central do filme é vista como doentia e desconectada da realidade, gerando incômodo em vez de empatia entre as críticas negativas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Preocupação com quem admira o filme",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "Chama atenção deste grupo a ideia de que o longa figure entre os favoritos de alguém, tratada como sinal preocupante de identificação com o personagem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mensagem conservadora e recorte racial",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "A abordagem política e a representação de pessoas negras ligada a criminalidade são lidas como reforço de estigmas e de uma visão de mundo reacionária.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha repetitiva e uso excessivo do jazz",
+    "mencoes_aproximadas": 3,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "A trilha jazzística é apontada como desgastante de tanto repetir o mesmo motivo sonoro, chegando a incomodar pelo excesso.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e texto sem interesse",
+    "mencoes_aproximadas": 3,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "Os diálogos e a escrita são descritos como desinteressantes, com a premissa parecendo mais rica do que o próprio desenvolvimento em cena.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo o tédio diante do ritmo, a rejeição ao protagonista e a leitura politicamente problemática da obra, com elogios isolados à fotografia. Ainda assim, tratam-se de opiniões dentro desta faixa de nota, que não representam a recepção geral do filme.",
+  "n_validas": 23,
+  "n_analisadas": 23,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "system_sha256": "4418dde1e10f0de42d0214c179b866e5f2302b79ae5847fb9c857b710b82a6bc",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Ritmo arrastado e tédio\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":23,\"exemplo_parafraseado\":\"O ritmo lento e a sensação de que quase nada acontece tornam a experiência entediante para este grupo, com relatos de sono e de assistir a trechos acelerados para conseguir terminar.\"},{\"tema\":\"Protagonista repulsivo e problemático\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":23,\"exemplo_parafraseado\":\"A figura central do filme é vista como doentia e desconectada da realidade, gerando incômodo em vez de empatia entre as críticas negativas.\"},{\"tema\":\"Preocupação com quem admira o filme\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":23,\"exemplo_parafraseado\":\"Chama atenção deste grupo a ideia de que o longa figure entre os favoritos de alguém, tratada como sinal preocupante de identificação com o personagem.\"},{\"tema\":\"Mensagem conservadora e recorte racial\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":23,\"exemplo_parafraseado\":\"A abordagem política e a representação de pessoas negras ligada a criminalidade são lidas como reforço de estigmas e de uma visão de mundo reacionária.\"},{\"tema\":\"Trilha repetitiva e uso excessivo do jazz\",\"mencoes_aproximadas\":3,\"n_reviews_analisadas\":23,\"exemplo_parafraseado\":\"A trilha jazzística é apontada como desgastante de tanto repetir o mesmo motivo sonoro, chegando a incomodar pelo excesso.\"},{\"tema\":\"Roteiro e texto sem interesse\",\"mencoes_aproximadas\":3,\"n_reviews_analisadas\":23,\"exemplo_parafraseado\":\"Os diálogos e a escrita são descritos como desinteressantes, com a premissa parecendo mais rica do que o próprio desenvolvimento em cena.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo o tédio diante do ritmo, a rejeição ao protagonista e a leitura politicamente problemática da obra, com elogios isolados à fotografia. Ainda assim, tratam-se de opiniões dentro desta faixa de nota, que não representam a recepção geral do filme.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4558,
+    "completion_tokens": 579
+   }
+  }
+ ],
+ "n_chamadas": 1
+}

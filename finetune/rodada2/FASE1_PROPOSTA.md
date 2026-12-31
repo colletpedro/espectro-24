@@ -1,6 +1,6 @@
 # FASE 1 — rodada 2 (proposta e decisões do dono)
 
-Data: 2026-12-30. Nada foi treinado. Gasto até agora: US$ 0,0523, lado API do piloto (MEDIDO). Etiquetas: **MEDIDO** (contado nos arquivos),
+Data: 2026-12-30. Nada foi treinado. Gasto até agora: US$ 0,1207 (MEDIDO). Etiquetas: **MEDIDO** (contado nos arquivos),
 **ESTIMADO** (conta sobre números medidos), **PROPOSTO** (espera o aval do dono).
 Base das contagens: `origin/main` `71c023a` (225 publicados), reserva v2 e split da rodada 1.
 
@@ -238,7 +238,8 @@ compará-lo com o local cru favoreceria a API, e o dono já o leu. Via Featherle
 | custo real por estágio (MEDIDO) | chamadas pagas | US$ |
 |---|---|---|
 | `piloto_sintese_api` | 30 | 0,0523 |
-| **total** | **30** | **0,0523 de 3,00** |
+| `teste_prompt_v1` | 39 | 0,0684 |
+| **total** | **69** | **0,1207 de 3,00** |
 
 A 1ª tentativa do piloto falhou antes de sair da máquina (uma trava de rede minha): 3 tentativas, US$ 0 no saldo. O
 livro-caixa mantém a reserva delas, ~US$ 0,19, contra o teto por segurança.

@@ -1,0 +1,118 @@
+{
+ "lado": "api",
+ "versao": "v1",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "slug": "the-mask-1994",
+ "bucket": "negativas",
+ "user_sha256": "366b54e8911fb89093e3b08f309cb12f4b6bb1be83a4b7b8dcede007b26f7df3",
+ "ts": "2026-12-31T23:17:33+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Humor que não funciona",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A comédia do filme é vista como infantil e sem graça por este grupo, que considera as piadas previsíveis e já vistas em outros filmes e programas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Excesso de efeitos e estilo cartunesco",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O recurso à estética de desenho animado e o uso intenso de efeitos digitais são apontados como exagerados e visualmente datados, ofuscando o desempenho do ator.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Jim Carrey",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O estilo físico e intenso de Jim Carrey divide as opiniões do grupo, que o considera exagerado e cansativo ou, alternativamente, a única coisa que se salva no filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro fraco e personagens rasos",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A narrativa é descrita como previsível e frágil, com personagens secundários pouco desenvolvidos e subtramas que não despertam interesse.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Olhar misógino e tratamento das mulheres",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O modo como as personagens femininas são filmadas e tratadas é criticado como datado e desconfortável, com situações de assédio apresentadas como piada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tom infantil e familiar",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A mistura de humor bobo com momentos açucarados e familiares é vista como desequilibrada e pouco convincente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas apontam para um descontentamento com o humor, os efeitos e o roteiro do filme, além de críticas ao tratamento dado às personagens femininas. Este grupo destaca ainda a atuação de Jim Carrey como um ponto divisivo, ora exagerada, ora a única qualidade do longa.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "system_sha256": "4418dde1e10f0de42d0214c179b866e5f2302b79ae5847fb9c857b710b82a6bc",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"excesso e cansaço do estilo físico de Jim Carrey\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A atuação exagerada do protagonista é vista por este grupo como cansativa, com caretas e energia física que, para essas pessoas, não seguram o filme sozinhas.\"},{\"tema\":\"humor que não funciona\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As piadas são descritas como fracas por boa parte deste grupo, que diz não ter rido em quase nenhum momento e considera o humor mais barulhento do que engraçado.\"},{\"tema\":\"roteiro raso e previsível\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A história é criticada aqui como frágil e previsível, com tramas secundárias demais e personagens sem profundidade que dificultam o envolvimento.\"},{\"tema\":\"efeitos e estética cartunesca datados\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Os efeitos digitais e a mistura de animação com imagem real soam ultrapassados para estas reviews, que os veem como um espetáculo visual que já não impressiona.\"},{\"tema\":\"olhar masculino e tratamento das mulheres\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O modo como as personagens femininas são filmadas e tratadas é apontado como desconfortável por parte deste grupo, que vê um olhar datado e situações de assédio tratadas como piada.\"},{\"tema\":\"tom infantil e clima familiar deslocado\",\"mencoes_aproximadas\":4,\"n_reviews_parafraseado\":\"O clima família-amigável com piadas bobas e cachorro fofo é considerado incoerente com o restante do filme por estas reviews, que acham a combinação estranha e sem graça.\"}],\"observacao_geral\":\"As reviews negativas aqui analisadas convergem em críticas ao humor exagerado, ao roteiro raso e ao estilo visual datado, vistos como os principais pontos fracos. Este grupo também demonstra incômodo com o olhar masculino e com o tom infantil, sem que isso represente a recepção geral do filme.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4759,
+    "completion_tokens": 591
+   }
+  },
+  {
+   "system_sha256": "5a1ace2990d3ff51cb5173b872b1c9af5a49f25e126da82005ca1381d6645038",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Humor que não funciona\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A comédia do filme é vista como infantil e sem graça por este grupo, que considera as piadas previsíveis e já vistas em outros filmes e programas.\"},{\"tema\":\"Excesso de efeitos e estilo cartunesco\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O recurso à estética de desenho animado e o uso intenso de efeitos digitais são apontados como exagerados e visualmente datados, ofuscando o desempenho do ator.\"},{\"tema\":\"Atuação de Jim Carrey\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O estilo físico e intenso de Jim Carrey divide as opiniões do grupo, que o considera exagerado e cansativo ou, alternativamente, a única coisa que se salva no filme.\"},{\"tema\":\"Roteiro fraco e personagens rasos\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A narrativa é descrita como previsível e frágil, com personagens secundários pouco desenvolvidos e subtramas que não despertam interesse.\"},{\"tema\":\"Olhar misógino e tratamento das mulheres\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O modo como as personagens femininas são filmadas e tratadas é criticado como datado e desconfortável, com situações de assédio apresentadas como piada.\"},{\"tema\":\"Tom infantil e familiar\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A mistura de humor bobo com momentos açucarados e familiares é vista como desequilibrada e pouco convincente.\"}],\"observacao_geral\":\"As reviews negativas apontam para um descontentamento com o humor, os efeitos e o roteiro do filme, além de críticas ao tratamento dado às personagens femininas. Este grupo destaca ainda a atuação de Jim Carrey como um ponto divisivo, ora exagerada, ora a única qualidade do longa.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4886,
+    "completion_tokens": 561
+   }
+  }
+ ],
+ "n_chamadas": 2
+}

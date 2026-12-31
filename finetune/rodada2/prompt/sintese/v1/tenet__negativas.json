@@ -1,0 +1,107 @@
+{
+ "lado": "api",
+ "versao": "v1",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "slug": "tenet",
+ "bucket": "negativas",
+ "user_sha256": "8f698b9f9b96b9fde01aaf76fa1cab2734b23183120e8de08cfdc27bd32b9951",
+ "ts": "2026-12-31T23:16:54+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Roteiro confuso e difícil de acompanhar",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 31,
+    "exemplo_parafraseado": "O roteiro é apontado por este grupo como confuso e cheio de exposição que não esclarece nada, com uma trama que exige atenção constante sem recompensar o esforço de compreensão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens sem profundidade e sem carisma",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 31,
+    "exemplo_parafraseado": "Os personagens são descritos por este grupo como rasos e sem personalidade, funcionando apenas como veículos para a trama em vez de pessoas com quem se importar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo acelerado e cansativo",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 31,
+    "exemplo_parafraseado": "O ritmo é criticado por este grupo como acelerado demais, com cenas que se atropelam e não dão tempo para o espectador absorver o que está acontecendo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação do protagonista",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 31,
+    "exemplo_parafraseado": "A atuação do protagonista é vista por este grupo como apática e sem carisma, com uma entrega que não sustenta as cenas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Som e mixagem de áudio",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 31,
+    "exemplo_parafraseado": "A mixagem de som é apontada por este grupo como problemática, com diálogos abafados e música alta demais em certos momentos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A mixagem de som é apontada por este grupo como problemática, com diálogos abafados e música alta demais em vários momentos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tratamento das personagens femininas",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 31,
+    "exemplo_parafraseado": "O tratamento dado às personagens femininas é criticado por este grupo como descuidado e pouco desenvolvido, sem que se crie envolvimento com elas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo um roteiro confuso, personagens sem profundidade e um ritmo que não permite respirar, com queixas recorrentes sobre a mixagem de som e o tratamento das personagens femininas. Este recorte representa apenas a faixa de notas mais baixas e não deve ser lido como a recepção geral do filme.",
+  "n_validas": 31,
+  "n_analisadas": 31,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "system_sha256": "4418dde1e10f0de42d0214c179b866e5f2302b79ae5847fb9c857b710b82a6bc",
+   "texto": "{\"bucket\":\":\",\"temas\":[{\"tema\":\"Roteiro confuso e difícil de acompanhar\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":31,\"exemplo_parafraseado\":\"O roteiro é apontado por este grupo como confuso e cheio de exposição que não esclarece nada, com uma trama que exige atenção constante sem recompensar o esforço de compreensão.\"},{\"tema\":\"Personagens sem profundidade e sem carisma\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":31,\"exemplo_parafraseado\":\"Os personagens são descritos por este grupo como rasos e sem personalidade, funcionando apenas como veículos para a trama em vez de pessoas com quem se importar.\"},{\"tema\":\"Ritmo acelerado e cansativo\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":31,\"exemplo_parafraseado\":\"O ritmo é criticado por este grupo como acelerado demais, com cenas que se atropelam e não dão tempo para o espectador absorver o que está acontecendo.\"},{\"tema\":\"Atuação do protagonista\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":31,\"exemplo_parafraseado\":\"A atuação do protagonista é vista por este grupo como apática e sem carisma, com uma entrega que não sustenta as cenas.\"},{\"tema\":\"Som e mixagem de áudio\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":31,\"exemplo_parafraseado\":\"A mixagem de som é apontada por este grupo como problemática, com diálogos abafados e música alta demais em vários momentos.\"},{\"tema\":\"Tratamento das personagens femininas\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":31,\"exemplo_parafraseado\":\"O tratamento dado às personagens femininas é criticado por este grupo como descuidado e pouco desenvolvido, sem que se crie envolvimento com elas.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo um roteiro confuso, personagens sem profundidade e um ritmo que não permite respirar, com queixas recorrentes sobre a mixagem de som e o tratamento das personagens femininas. Este recorte representa apenas a faixa de notas mais baixas e não deve ser lido como a recepção geral do filme.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5435,
+    "completion_tokens": 574
+   }
+  }
+ ],
+ "n_chamadas": 1
+}

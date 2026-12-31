@@ -1,0 +1,118 @@
+{
+ "lado": "api",
+ "versao": "v1",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "slug": "taxi-driver",
+ "bucket": "positivas",
+ "user_sha256": "9bd4a33b3cc2fe1a0c215a1d19ed0ca1a3d8d156e9fa5ef142f48f7cc544b697",
+ "ts": "2026-12-31T23:17:25+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "solidão e alienação",
+    "mencoes_aproximadas": 21,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A solidão urbana é o que mais marca este grupo; a trajetória do protagonista é lida como um retrato de um homem cercado de gente e ainda assim isolado, e essa sensação de vazio parece conduzir toda a atmosfera do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "atuação de Robert De Niro",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A atuação do protagonista é vista como o eixo emocional do filme; para este grupo, o trabalho de De Niro sustenta o retrato de um homem contido e desconectado, sendo apontado quase sempre como um dos maiores méritos da obra.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "fotografia e atmosfera",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia e o clima das ruas são celebrados como um dos pontos mais fortes; para estes espectadores, a cidade suja e noturna praticamente se torna um personagem e potencializa a sensação de isolamento do protagonista.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "trilha sonora e jazz",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A música, sobretudo o jazz, é elogiada por criar uma atmosfera que combina com o ritmo do filme; para este grupo, a trilha acompanha bem o estado de espírito do protagonista.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "estudo de personagem e deterioração psicológica",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O foco no interior do protagonista é o que mais interessa a esta faixa; a construção gradual do desequilíbrio e da desconexão do personagem é apontada como um dos grandes acertos do roteiro e da direção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "reflexão sobre a sociedade e a violência",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A leitura social do filme agrada esta faixa de notas; a violência é apontada como algo mostrado sem glamour, sem transformar o protagonista em herói, e isso é visto como um ponto forte do longa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam solidão, atuação de De Niro, fotografia e atmosfera como os grandes méritos do filme, com a trilha e a reflexão social como reforços. Este grupo ressalva sobretudo o ritmo lento, mas considera a experiência recompensadora.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "system_sha256": "b046439c51ddfc9549994abf261ed8224304b13d681a9372624a57cfd9ff8032",
+   "texto": "{\"bucket\":\".csillagok\",\"temas\":[{\"tema\":\"Solidão e alienação urbana\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A solidão em meio à multidão de Nova York é apontada como o coração do filme, com a rotina noturna do protagonista servindo para mostrar como é possível estar cercado de gente e ainda assim se sentir vazio.\"},{\"tema\":\"Atuação de Robert De Niro\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A performance de Robert De Niro é exaltada como magnética, com gestos e silêncios que tornam visível o desgaste emocional do protagonista.\"},{\"tema\":\"Fotografia e atmosfera de Nova York\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A cidade filmada à noite, com néon, vapor e sujeira, é valorizada por criar uma atmosfera opressiva que parece um personagem à parte.\"},{\"tema\":\"Trilha sonora e jazz\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A trilha de jazz é elogiada por embalar a ambientação e traduzir o estado interior do protagonista em várias cenas.\"},{\"tema\":\"Ritmo lento e duração\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O ritmo arrastado é visto como um ponto que pode afastar parte do público, embora alguns considerem que a lentidão combina com o clima do filme.\"},{\"tema\":\"Retrato da deterioração psicológica\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A construção gradual do desequilíbrio mental do protagonista é destacada como um estudo de personagem intenso e desconfortável.\"}],\"observacao_geral\":\"As reviews positivas destacam a força da atuação de De Niro, a atmosfera opressiva de Nova York e a trilha de jazz, além de valorizarem o retrato da solidão e da deterioração psicológica do protagonista. Este grupo também reconhece o ritmo lento como um possível obstáculo, mas costuma associá-lo ao clima do filme.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7031,
+    "completion_tokens": 574
+   }
+  },
+  {
+   "system_sha256": "1e4302371e738e0d27e1ff177220ab6cbde906899e11f07f0168a0e7c932e3bf",
+   "texto": "{\"bucket\":\">= 3.5 && <= 5\",\"temas\":[{\"tema\":\"solidão e alienação\",\"mencoes_aproximadas\":21,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A solidão urbana é o que mais marca este grupo; a trajetória do protagonista é lida como um retrato de um homem cercado de gente e ainda assim isolado, e essa sensação de vazio parece conduzir toda a atmosfera do filme.\"},{\"tema\":\"atuação de Robert De Niro\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A atuação do protagonista é vista como o eixo emocional do filme; para este grupo, o trabalho de De Niro sustenta o retrato de um homem contido e desconectado, sendo apontado quase sempre como um dos maiores méritos da obra.\"},{\"tema\":\"fotografia e atmosfera\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A fotografia e o clima das ruas são celebrados como um dos pontos mais fortes; para estes espectadores, a cidade suja e noturna praticamente se torna um personagem e potencializa a sensação de isolamento do protagonista.\"},{\"tema\":\"trilha sonora e jazz\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A música, sobretudo o jazz, é elogiada por criar uma atmosfera que combina com o ritmo do filme; para este grupo, a trilha acompanha bem o estado de espírito do protagonista.\"},{\"tema\":\"estudo de personagem e deterioração psicológica\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O foco no interior do protagonista é o que mais interessa a esta faixa; a construção gradual do desequilíbrio e da desconexão do personagem é apontada como um dos grandes acertos do roteiro e da direção.\"},{\"tema\":\"reflexão sobre a sociedade e a violência\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A leitura social do filme agrada esta faixa de notas; a violência é apontada como algo mostrado sem glamour, sem transformar o protagonista em herói, e isso é visto como um ponto forte do longa.\"},{\"tema\":\"ritmo lento\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O ritmo lento divide a faixa de notas altas; esta faixa reconhece que o desenvolvimento é vagaroso, mas considera que essa lentidão contribui para a imersão.\"}],\"observacao_geral\":\"As reviews positivas destacam solidão, atuação de De Niro, fotografia e atmosfera como os grandes méritos do filme, com a trilha e a reflexão social como reforços. Este grupo ressalva sobretudo o ritmo lento, mas considera a experiência recompensadora.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7158,
+    "completion_tokens": 744
+   }
+  }
+ ],
+ "n_chamadas": 2
+}

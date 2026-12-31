@@ -1,0 +1,107 @@
+{
+ "lado": "api",
+ "versao": "v1",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "slug": "the-social-network",
+ "bucket": "positivas",
+ "user_sha256": "870448be730df897b0059441cb81610f84580a862248488eab6542893e3a714e",
+ "ts": "2026-12-31T23:16:29+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuações",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "As atuações do elenco são vistas por este grupo como ponto alto, com destaque para o ator que interpreta o protagonista e para o intérprete de seu sócio, ambos elogiados pela entrega convincente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Direção e construção do roteiro",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "A direção é considerada precisa e o roteiro ágil, com diálogos afiados que este grupo avalia como capazes de manter o interesse mesmo numa história de bastidores empresariais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e tensão narrativa",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "O ritmo é descrito como envolvente, com tensão constante que prende a atenção do começo ao fim, fazendo as duas horas passarem rápido para quem assistiu.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "A trilha sonora é lembrada como marcante e escolhas musicais específicas são apontadas por este grupo como acertos que se encaixam bem na narrativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Retrato da ambição e das relações de poder",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "A forma como o filme expõe a ambição, o ego competitivo e a necessidade de reconhecimento nas relações masculinas é vista por este grupo como fascinante e bem conduzida.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Interesse na história da criação de uma empresa",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "Acompanhar os bastidores da fundação de uma grande rede social é considerado por estas reviews surpreendentemente interessante, mesmo para quem esperava um tema árido.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam atuações fortes, direção precisa e um roteiro de diálogos afiados que sustenta a tensão do início ao fim. Este grupo também valoriza a trilha sonora e o retrato da ambição e das disputas de poder, considerando o resultado muito mais envolvente do que o tema sugeria.",
+  "n_validas": 34,
+  "n_analisadas": 34,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "system_sha256": "b046439c51ddfc9549994abf261ed8224304b13d681a9372624a57cfd9ff8032",
+   "texto": "{\"bucket\":\". positivas\",\"temas\":[{\"tema\":\"Atuações\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"As atuações do elenco são vistas por este grupo como ponto alto, com destaque para o ator que interpreta o protagonista e para o intérprete de seu sócio, ambos elogiados pela entrega convincente.\"},{\"tema\":\"Direção e construção do roteiro\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"A direção é considerada precisa e o roteiro ágil, com diálogos afiados que este grupo avalia como capazes de manter o interesse mesmo numa história de bastidores empresariais.\"},{\"tema\":\"Ritmo e tensão narrativa\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"O ritmo é descrito como envolvente, com tensão constante que prende a atenção do começo ao fim, fazendo as duas horas passarem rápido para quem assistiu.\"},{\"tema\":\"Trilha sonora\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"A trilha sonora é lembrada como marcante e escolhas musicais específicas são apontadas por este grupo como acertos que se encaixam bem na narrativa.\"},{\"tema\":\"Retrato da ambição e das relações de poder\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"A forma como o filme expõe a ambição, o ego competitivo e a necessidade de reconhecimento nas relações masculinas é vista por este grupo como fascinante e bem conduzida.\"},{\"tema\":\"Interesse na história da criação de uma empresa\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"Acompanhar os bastidores da fundação de uma grande rede social é considerado por estas reviews surpreendentemente interessante, mesmo para quem esperava um tema árido.\"}],\"observacao_geral\":\"As reviews positivas destacam atuações fortes, direção precisa e um roteiro de diálogos afiados que sustenta a tensão do início ao fim. Este grupo também valoriza a trilha sonora e o retrato da ambição e das disputas de poder, considerando o resultado muito mais envolvente do que o tema sugeria.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4745,
+    "completion_tokens": 589
+   }
+  }
+ ],
+ "n_chamadas": 1
+}

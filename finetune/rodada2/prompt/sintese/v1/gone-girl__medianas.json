@@ -1,0 +1,118 @@
+{
+ "lado": "api",
+ "versao": "v1",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "slug": "gone-girl",
+ "bucket": "medianas",
+ "user_sha256": "b1d8f72ecadb11f4c299e7012ad9a7fcdb16498855cb7a5e69a284bac345cf52",
+ "ts": "2026-12-31T23:17:59+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Personagens e relacionamento tóxico",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A dinâmica do casal central é vista por este grupo como profundamente doentia, com os dois lados carregando culpa e nenhum deles despertando real simpatia.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Duração e ritmo",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O ritmo é considerado arrastado e a duração excessiva, com a sensação de que sobra material e falta concisão ao longo da projeção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e desenvolvimento da trama",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O roteiro é criticado por parecer artificial e por apostar em reviravoltas previsíveis, sem oferecer profundidade ou coerência ao que propõe.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Expectativa frustrada e desfecho",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A expectativa criada em torno do filme não se sustenta, e o desfecho é apontado como anticlimático e pouco recompensador para quem acompanhou a história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação com o livro",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A adaptação é vista como inferior à obra literária, com perda de nuances e um desenvolvimento mais apressado do que o texto original.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e elenco",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As atuações dividem este grupo, que reconhece força em certos nomes do elenco mas sente falta de credibilidade em boa parte das interpretações.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As atuações dividem este grupo, que reconhece força em alguns nomes do elenco mas sente falta de credibilidade em boa parte das interpretações.",
+    "quantidade_pendente": true
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam para uma experiência morna: este grupo reconhece algum entretenimento e bons momentos isolados, mas critica com frequência o ritmo, a duração e o caráter pouco convincente do roteiro. A expectativa elevada e a comparação com o livro aparecem como fontes recorrentes de frustração para quem atribuiu notas intermediárias.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "recusado_sem_ganho",
+ "tentativas": [
+  {
+   "system_sha256": "840daa63503178e42491f5855b10d3e37daabe1f1199452fb94537bf0fb8cf7e",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Personagens e relacionamento tóxico\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A dinâmica do casal central é vista por este grupo como profundamente doentia, com os dois lados carregando culpa e nenhum deles despertando real simpatia.\"},{\"tema\":\"Duração e ritmo\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O ritmo é considerado arrastado e a duração excessiva, com a sensação de que sobra material e falta concisão ao longo da projeção.\"},{\"tema\":\"Roteiro e desenvolvimento da trama\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O roteiro é criticado por parecer artificial e por apostar em reviravoltas previsíveis, sem oferecer profundidade ou coerência ao que propõe.\"},{\"tema\":\"Expectativa frustrada e desfecho\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A expectativa criada em torno do filme não se sustenta, e o desfecho é apontado como anticlimático e pouco recompensador para quem acompanhou a história.\"},{\"tema\":\"Comparação com o livro\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A adaptação é vista como inferior à obra literária, com perda de nuances e um desenvolvimento mais apressado do que o texto original.\"},{\"tema\":\"Atuações e elenco\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As atuações dividem este grupo, que reconhece força em alguns nomes do elenco mas sente falta de credibilidade em boa parte das interpretações.\"}],\"observacao_geral\":\"As reviews medianas apontam para uma experiência morna: este grupo reconhece algum entretenimento e bons momentos isolados, mas critica com frequência o ritmo, a duração e o caráter pouco convincente do roteiro. A expectativa elevada e a comparação com o livro aparecem como fontes recorrentes de frustração para quem atribuiu notas intermediárias.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6300,
+    "completion_tokens": 569
+   }
+  },
+  {
+   "system_sha256": "bf2680b919d806f3a89601f2f9881d2a56d0a5fe37954fee8f2109765a6bb8b2",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Personagens e relacionamento tóxico\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A dupla central é vista por este grupo como profundamente disfuncional, com um casamento que os espectadores descrevem como destrutivo e sem figuras com quem torcer; a mulher é qualificada como manipuladora e o marido como alguém de caráter duvidoso, e há quem considere que os dois merecem um ao outro.\"},{\"tema\":\"Ritmo e duração\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A condução do filme é apontada como arrastada em trechos e excessivamente longa para o que a história propõe, com uma avaliação de que sobra material dispensável e que a experiência demora a engatar.\"},{\"tema\":\"Roteiro e desenvolvimento da trama\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O texto é descrito como pouco convincente, com reviravoltas previsíveis e um encadeamento que soa artificial; parte deste grupo sente que a narrativa se resume a um apanhado de acontecimentos sem aprofundamento.\"},{\"tema\":\"Comparação com o livro\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A adaptação é contraposta à obra literária, com a percepção de que o romance desenvolve melhor os acontecimentos e de que o filme corre demais e perde densidade para quem já conhecia a história original.\"},{\"tema\":\"Tom e mensagem do filme\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A abordagem é lida como cínica e ambígua, com questionamentos sobre uma possível misoginia no retrato da protagonista e sobre a frieza com que o filme trata o casamento e a exposição midiática.\"},{\"tema\":\"Expectativa frustrada e final\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A obra não correspondeu ao que este grupo esperava, seja pela fama que a precedia ou pelo desfecho, que é qualificado como anticlimático e pouco recompensador para o tempo investido.\"}],\"observacao_geral\":\"As reviews medianas apontam para uma experiência dividida: este grupo reconhece tensão e personagens marcantes, mas critica o ritmo arrastado, a duração e uma trama que consideram previsível ou artificial. A comparação com o livro e as ressalvas ao tom e ao desfecho também pesam na avaliação deste recorte.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6427,
+    "completion_tokens": 673
+   }
+  }
+ ],
+ "n_chamadas": 2
+}

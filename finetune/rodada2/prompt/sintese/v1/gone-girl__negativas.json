@@ -1,0 +1,118 @@
+{
+ "lado": "api",
+ "versao": "v1",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "slug": "gone-girl",
+ "bucket": "negativas",
+ "user_sha256": "d6cebdb0a78002c86fbfc470c58bb2b4489a92b6cb254eec1adb79fa479080b3",
+ "ts": "2026-12-31T23:17:51+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo arrastado e duração excessiva",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "A extensão do filme é vista como um problema, com a narrativa se esticando além do necessário e tornando a experiência cansativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e diálogos artificiais",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "O texto do filme soa forçado para este grupo, com personagens falando de um jeito que parece ensaiado e pouco natural.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Desfecho decepcionante",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "O desfecho é apontado como o ponto mais fraco, capaz de comprometer a impressão deixada pelo restante da obra.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e relações sem credibilidade",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "As relações entre os personagens soam inverossímeis para este grupo, com motivações que não convencem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Retrato problemático das mulheres",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "A construção das personagens femininas é vista como rasa e carregada de estereótipos, algo que incomoda esta faixa de notas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Cenas sexuais e violência gratuitas",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "O uso de nudez e de momentos de desconforto é considerado desnecessário por esta faixa, soando gratuito em vez de justificado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas destacam sobretudo o ritmo arrastado, diálogos artificiais e um desfecho que consideram fraco, além de incômodo com a construção das personagens e com cenas que julgam gratuitas.",
+  "n_validas": 34,
+  "n_analisadas": 34,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "system_sha256": "4418dde1e10f0de42d0214c179b866e5f2302b79ae5847fb9c857b710b82a6bc",
+   "texto": "{\"bucket\":\">= 4.5\",\"temas\":[{\"tema\":\"Ritmo e duração\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"O ritmo é frequentemente descrito como arrastado e a duração como excessiva, com a sensação de que a história se prolonga sem necessidade e cansa ao longo do caminho.\"},{\"tema\":\"Roteiro e diálogos\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"O roteiro é criticado por diálogos que soam artificiais e constrangedores, com personagens falando de forma pouco natural e sem carisma.\"},{\"tema\":\"Desfecho\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"O desfecho é apontado como decepcionante e mal resolvido, capaz de comprometer a impressão geral sobre o filme mesmo quando o começo agrada.\"},{\"tema\":\"Personagens e relações\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"As relações entre os personagens são vistas como tóxicas e pouco convincentes, com figuras difíceis de torcer a favor e uma dinâmica de casal que gera desconforto.\"},{\"tema\":\"Representação feminina\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"A construção das personagens mulheres é questionada por reforçar estereótipos e servir de forma limitada à trama masculina, o que incomoda parte do grupo.\"},{\"tema\":\"Cenas sexuais e desconforto\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"As cenas de teor sexual são consideradas desnecessárias e incômodas, contribuindo para uma experiência desagradável em vez de acrescentar à história.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo o ritmo arrastado, a duração longa e diálogos que soam artificiais. Também aparece com força a insatisfação com o desfecho, a construção das personagens e o desconforto causado por cenas de teor sexual.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5276,
+    "completion_tokens": 552
+   }
+  },
+  {
+   "system_sha256": "5a1ace2990d3ff51cb5173b872b1c9af5a49f25e126da82005ca1381d6645038",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Ritmo arrastado e duração excessiva\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"A extensão do filme é vista como um problema, com a narrativa se esticando além do necessário e tornando a experiência cansativa.\"},{\"tema\":\"Roteiro e diálogos artificiais\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"O texto do filme soa forçado para este grupo, com personagens falando de um jeito que parece ensaiado e pouco natural.\"},{\"tema\":\"Desfecho decepcionante\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"O desfecho é apontado como o ponto mais fraco, capaz de comprometer a impressão deixada pelo restante da obra.\"},{\"tema\":\"Personagens e relações sem credibilidade\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"As relações entre os personagens soam inverossímeis para este grupo, com motivações que não convencem.\"},{\"tema\":\"Retrato problemático das mulheres\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"A construção das personagens femininas é vista como rasa e carregada de estereótipos, algo que incomoda esta faixa de notas.\"},{\"tema\":\"Cenas sexuais e violência gratuitas\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"O uso de nudez e de momentos de desconforto é considerado desnecessário por esta faixa, soando gratuito em vez de justificado.\"}],\"observacao_geral\":\"As reviews negativas destacam sobretudo o ritmo arrastado, diálogos artificiais e um desfecho que consideram fraco, além de incômodo com a construção das personagens e com cenas que julgam gratuitas.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5403,
+    "completion_tokens": 503
+   }
+  }
+ ],
+ "n_chamadas": 2
+}

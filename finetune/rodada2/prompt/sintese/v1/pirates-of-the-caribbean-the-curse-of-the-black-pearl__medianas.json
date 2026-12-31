@@ -1,0 +1,118 @@
+{
+ "lado": "api",
+ "versao": "v1",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "slug": "pirates-of-the-caribbean-the-curse-of-the-black-pearl",
+ "bucket": "medianas",
+ "user_sha256": "278f7e40be02fa540192923c31f25bbd0d068e08848bbdb8c8003d6fe012da83",
+ "ts": "2026-12-31T23:18:37+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Duração e ritmo arrastado",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "A extensão do filme é vista como excessiva por este grupo, que considera o ritmo lento e a narrativa demorada demais para engatar, com diálogos e cenas que se repetem ao longo da projeção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elenco e personagens",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "As atuações dividem este grupo: o protagonista pirata é apontado como carismático e responsável por sustentar o interesse, enquanto os demais personagens centrais são descritos como sem graça ou pouco envolventes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Efeitos e envelhecimento do visual",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "Os efeitos especiais e o visual são vistos como irregulares por este grupo, que reconhece mérito na produção para a época, mas nota que a computação gráfica e a fotografia em cenas noturnas envelheceram mal.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tom cômico e espírito de aventura",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "O clima leve e aventureiro é recebido com ressalvas por este grupo, que se diverte com o tom descompromissado e as cenas de ação, mas considera o humor pastelão e as piadas repetitivas demais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro previsível e genérico",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "A trama é descrita por este grupo como comum e previsível, apoiada em clichês do gênero de aventura e sem grandes surpresas, o que reduz o envolvimento com a história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Nostalgia e expectativa frustrada",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "A lembrança afetiva é contrastada por este grupo com a experiência atual, que soa menos divertida do que a memória sugeria, e a expectativa criada em torno do filme não se confirma na revisão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam para um divertimento com ressalvas: este grupo reconhece o carisma do protagonista e o capricho da produção, mas critica a duração excessiva, o ritmo lento e o roteiro previsível. A nostalgia aparece como fator ambíguo, já que parte deste grupo sente que o filme rende menos hoje do que na memória.",
+  "n_validas": 33,
+  "n_analisadas": 33,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "system_sha256": "840daa63503178e42491f5855b10d3e37daabe1f1199452fb94537bf0fb8cf7e",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Duração e ritmo\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":33,\"exemplo_parafraseado\":\"A extensão do filme é apontada como excessiva por este grupo, que considera a narrativa arrastada e repleta de atos desnecessários, com diálogos que se prolongam sem acrescentar.\"},{\"tema\":\"Atuação de Johnny Depp\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":33,\"exemplo_parafraseado\":\"A performance de Johnny Depp é vista como o grande destaque, sendo o motivo que sustenta o interesse mesmo quando o restante não agrada a este grupo.\"},{\"tema\":\"Efeitos especiais e envelhecimento\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":33,\"exemplo_parafraseado\":\"Os efeitos especiais dividem opiniões neste grupo: parte os considera bem feitos para a época, enquanto outra parte os acha datados e dif��ceis de levar a sério hoje.\"},{\"tema\":\"Roteiro previsível e repetitivo\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":33,\"exemplo_parafraseado\":\"A trama é descrita como previsível e repetitiva por este grupo, com situações que se repetem e reviravoltas que não surpreendem.\"},{\"tema\":\"Humor e tom infantojuvenil\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":33,\"exemplo_parafraseado\":\"O tom leve e pastelão é considerado exagerado por parte deste grupo, que vê piadas sem graça e um clima infantil demais para o próprio gosto.\"},{\"tema\":\"Direção de arte e figurino\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":33,\"exemplo_parafraseado\":\"O trabalho visual é elogiado por este grupo, que destaca cenários, figurinos e maquiagem como os pontos mais cuidados da produção.\"}],\"observacao_geral\":\"As reviews medianas apontam um filme divertido, mas arrastado e previsível, sustentado principalmente pelo carisma de Johnny Depp e pelo capricho visual. Este grupo reconhece o apelo nostálgico da obra, mas considera que ela não vai além de um entretenimento leve.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4936,
+    "completion_tokens": 563
+   }
+  },
+  {
+   "system_sha256": "bf2680b919d806f3a89601f2f9881d2a56d0a5fe37954fee8f2109765a6bb8b2",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Duração e ritmo arrastado\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":33,\"exemplo_parafraseado\":\"A extensão do filme é vista como excessiva por este grupo, que considera o ritmo lento e a narrativa demorada demais para engatar, com diálogos e cenas que se repetem ao longo da projeção.\"},{\"tema\":\"Elenco e personagens\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":33,\"exemplo_parafraseado\":\"As atuações dividem este grupo: o protagonista pirata é apontado como carismático e responsável por sustentar o interesse, enquanto os demais personagens centrais são descritos como sem graça ou pouco envolventes.\"},{\"tema\":\"Efeitos e envelhecimento do visual\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":33,\"exemplo_parafraseado\":\"Os efeitos especiais e o visual são vistos como irregulares por este grupo, que reconhece mérito na produção para a época, mas nota que a computação gráfica e a fotografia em cenas noturnas envelheceram mal.\"},{\"tema\":\"Tom cômico e espírito de aventura\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":33,\"exemplo_parafraseado\":\"O clima leve e aventureiro é recebido com ressalvas por este grupo, que se diverte com o tom descompromissado e as cenas de ação, mas considera o humor pastelão e as piadas repetitivas demais.\"},{\"tema\":\"Roteiro previsível e genérico\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":33,\"exemplo_parafraseado\":\"A trama é descrita por este grupo como comum e previsível, apoiada em clichês do gênero de aventura e sem grandes surpresas, o que reduz o envolvimento com a história.\"},{\"tema\":\"Nostalgia e expectativa frustrada\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":33,\"exemplo_parafraseado\":\"A lembrança afetiva é contrastada por este grupo com a experiência atual, que soa menos divertida do que a memória sugeria, e a expectativa criada em torno do filme não se confirma na revisão.\"}],\"observacao_geral\":\"As reviews medianas apontam para um divertimento com ressalvas: este grupo reconhece o carisma do protagonista e o capricho da produção, mas critica a duração excessiva, o ritmo lento e o roteiro previsível. A nostalgia aparece como fator ambíguo, já que parte deste grupo sente que o filme rende menos hoje do que na memória.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5063,
+    "completion_tokens": 675
+   }
+  }
+ ],
+ "n_chamadas": 2
+}

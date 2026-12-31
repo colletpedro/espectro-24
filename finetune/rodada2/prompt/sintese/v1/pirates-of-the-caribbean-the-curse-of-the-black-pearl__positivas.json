@@ -1,0 +1,118 @@
+{
+ "lado": "api",
+ "versao": "v1",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "slug": "pirates-of-the-caribbean-the-curse-of-the-black-pearl",
+ "bucket": "positivas",
+ "user_sha256": "faacad28e9b010ebe307ab73c5716999a7bd8d26d61c7860f9d0c84551ae5a74",
+ "ts": "2026-12-31T23:18:45+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuação de Johnny Depp como Jack Sparrow",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "A performance de Johnny Depp é apontada como o grande trunfo do filme, com o carisma e as idiossincrasias do capitão Jack Sparrow tornando cada cena mais divertida e sendo vistos como um dos trabalhos mais marcantes do ator.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Diversão e tom leve de aventura",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "O equilíbrio entre ação, comédia e aventura é celebrado por este grupo, que enxerga no ritmo ágil e na energia das cenas um entretenimento eficaz e sem pretensão, feito para agradar sem se levar a sério demais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora marcante",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "A trilha sonora é lembrada como icônica e capaz de dar peso às sequências de ação, sendo considerada por este grupo um dos elementos que mais elevam a experiência do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Efeitos visuais e qualidade de produção",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "Os efeitos visuais e a produção são vistos como surpreendentemente bem envelhecidos, com cenários, figurinos e criaturas que ainda sustentam a credibilidade do conjunto e superam blockbusters recentes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Os efeitos visuais e a produção são vistos como surpreendentemente bem envelhecidos, com cenários, figurinos e criaturas que ainda sustentam a credibilidade do conjunto e superam muitos blockbusters recentes.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Nostalgia e memória afetiva",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "A relação afetiva com o filme aparece como um fator central para este grupo, que o associa à infância e às revisões frequentes, tratando a experiência como um prazer familiar que se renova a cada reassistida.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elenco de apoio e vilão",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "O restante do elenco é elogiado por este grupo, com destaque para a química entre os protagonistas e para o vilão interpretado por Geoffrey Rush, descrito como ameaçador e ao mesmo tempo muito divertido.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam o filme como uma aventura divertida e criativa, sustentada pelo carisma de Johnny Depp, pela trilha sonora marcante e por uma produção que envelheceu bem. Este grupo também valoriza o vínculo nostálgico com a obra, embora aponte ressalvas pontuais quanto à duração e ao desenvolvimento do romance.",
+  "n_validas": 27,
+  "n_analisadas": 27,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "system_sha256": "b046439c51ddfc9549994abf261ed8224304b13d681a9372624a57cfd9ff8032",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Atuação de Johnny Depp como Jack Sparrow\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"A performance de Johnny Depp é apontada como o grande trunfo do filme, com sua presença carismática e imprevisível tornando cada cena mais divertida; este grupo considera o personagem o maior motivo de interesse da produção.\"},{\"tema\":\"Diversão e tom leve de aventura\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"O equilíbrio entre ação, comédia e aventura é elogiado por este grupo, que vê no filme uma diversão descomplicada e envolvente, sem se levar demasiado a sério.\"},{\"tema\":\"Trilha sonora marcante\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"A trilha sonora é destacada como icônica e capaz de dar energia às cenas de ação, sendo lembrada por este grupo mesmo décadas depois do lançamento.\"},{\"tema\":\"Efeitos visuais e qualidade técnica\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"Os efeitos especiais e o design de produção impressionam este grupo, que os considera bem envelhecidos e superiores aos de muitos filmes mais recentes.\"},{\"tema\":\"Cenas de luta e coreografia\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"As sequências de duelo e combate são vistas por este grupo como criativas e bem coreografadas, com uso inteligente do espaço e dos objetos em cena.\"},{\"tema\":\"Nostalgia e valor de revisitação\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"Para este grupo, o filme carrega um forte valor afetivo e continua recompensador em revisões, sendo lembrado como parte da infância ou juventude de muitos.\"}],\"observacao_geral\":\"As reviews positivas destacam sobretudo o carisma de Johnny Depp, a diversão descomplicada da aventura e a qualidade técnica que envelheceu bem, com viés afetivo evidente. Este grupo trata o filme como um blockbuster eficiente e rewatchável, ainda que reconheça limitações pontuais de ritmo e roteiro.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 11858,
+    "completion_tokens": 605
+   }
+  },
+  {
+   "system_sha256": "1e4302371e738e0d27e1ff177220ab6cbde906899e11f07f0168a0e7c932e3bf",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Atuação de Johnny Depp como Jack Sparrow\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"A performance de Johnny Depp é apontada como o grande trunfo do filme, com o carisma e as idiossincrasias do capitão Jack Sparrow tornando cada cena mais divertida e sendo vistos como um dos trabalhos mais marcantes do ator.\"},{\"tema\":\"Diversão e tom leve de aventura\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"O equilíbrio entre ação, comédia e aventura é celebrado por este grupo, que enxerga no ritmo ágil e na energia das cenas um entretenimento eficaz e sem pretensão, feito para agradar sem se levar a sério demais.\"},{\"tema\":\"Trilha sonora marcante\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"A trilha sonora é lembrada como icônica e capaz de dar peso às sequências de ação, sendo considerada por este grupo um dos elementos que mais elevam a experiência do filme.\"},{\"tema\":\"Efeitos visuais e qualidade de produção\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"Os efeitos visuais e a produção são vistos como surpreendentemente bem envelhecidos, com cenários, figurinos e criaturas que ainda sustentam a credibilidade do conjunto e superam muitos blockbusters recentes.\"},{\"tema\":\"Nostalgia e memória afetiva\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"A relação afetiva com o filme aparece como um fator central para este grupo, que o associa à infância e às revisões frequentes, tratando a experiência como um prazer familiar que se renova a cada reassistida.\"},{\"tema\":\"Elenco de apoio e vilão\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"O restante do elenco é elogiado por este grupo, com destaque para a química entre os protagonistas e para o vilão interpretado por Geoffrey Rush, descrito como ameaçador e ao mesmo tempo muito divertido.\"}],\"observacao_geral\":\"As reviews positivas destacam o filme como uma aventura divertida e criativa, sustentada pelo carisma de Johnny Depp, pela trilha sonora marcante e por uma produção que envelheceu bem. Este grupo também valoriza o vínculo nostálgico com a obra, embora aponte ressalvas pontuais quanto à duração e ao desenvolvimento do romance.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 11985,
+    "completion_tokens": 674
+   }
+  }
+ ],
+ "n_chamadas": 2
+}
