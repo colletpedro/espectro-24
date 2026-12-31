@@ -1,0 +1,142 @@
+{
+ "lado": "local",
+ "modelo": "espectro-qwen3-8b-treinado-q6k",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado-q6k",
+  "gguf_sha256": "c6aa89e21732d73f7ee7cc319147a82ab5054d48fcc2bde83de964887b0c44ab"
+ },
+ "slug": "gone-girl",
+ "bucket": "positivas",
+ "num_ctx": 8192,
+ "num_predict": 3000,
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "user_sha256": "5510dd7e73dc81e92b725e15f8821f8bbcc9d82850b7b643a3a286fc1ee37311",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 9.64,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1708984375,
+  "limpa": true
+ },
+ "ts": "2026-12-31T17:04:03+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuações",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 19,
+    "exemplo_parafraseado": "Reviews elogiam a atuação de Rosamund Pike como Amy, descrevendo-a como genial e capaz de transmitir a complexidade da personagem. Também são mencionados os desempenhos de Ben Affleck e Tyler Perry, embora espectadores considerem o de Affleck apenas adequado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews elogiam a atuação de Rosamund Pike como Amy, descrevendo-a como genial e capaz de transmitir a complexidade da personagem. Também são mencionados os desempenhos de Ben Affleck e Tyler Perry, embora alguns considerem o de Affleck apenas adequado.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e estrutura narrativa",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 19,
+    "exemplo_parafraseado": "O roteiro é destacado por sua abordagem inovadora, com mudanças de perspectiva e revelações que mantêm o interesse. A estrutura de dois atos é mencionada como eficaz, especialmente a parte do desfecho, que deixa a impressão de ser surpreendente e bem construída.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O roteiro é frequentemente destacado por sua abordagem inovadora, com mudanças de perspectiva e revelações que mantêm o interesse. A estrutura de dois atos é mencionada como eficaz, especialmente a parte do desfecho, que deixa a impressão de ser surpreendente e bem construída.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tensão e clima",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 19,
+    "exemplo_parafraseado": "Reviews descrevem o filme como extremamente tenso, com uma atmosfera que mantém o espectador ansioso e engajado, quase como se estivesse dentro da história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews descrevem o filme como extremamente tenso, com uma atmosfera que mantém o espectador ansioso e engajado, quase como se estivesse dentro da história.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Direção de David Fincher",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 19,
+    "exemplo_parafraseado": "A direção de Fincher é elogiada por sua habilidade em criar um thriller psicológico envolvente, com uma fotografia sombria e uma trilha sonora que contribui para o clima opressivo do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e dinâmica do casal",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 19,
+    "exemplo_parafraseado": "A relação entre os personagens é vista como tóxica e manipuladora, e espectadores comentam que a dinâmica do casal é um dos pontos mais marcantes e perturbadores do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A relação entre os personagens é vista como tóxica e manipuladora, e muitos espectadores comentam que a dinâmica do casal é um dos pontos mais marcantes e perturbadores do filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Final e reviravolta",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 19,
+    "exemplo_parafraseado": "O desfecho é descrito como inesperado e satisfatório, com espectadores mencionando que a reviravolta deixa uma impressão duradoura e questiona a percepção de quem é realmente o vilão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O desfecho é frequentemente descrito como inesperado e satisfatório, com alguns espectadores mencionando que a reviravolta deixa uma impressão duradoura e questiona a percepção de quem é realmente o vilão.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam o filme como um thriller psicológico envolvente, com uma direção eficaz, atuações marcantes e uma estrutura narrativa que mantém o interesse até o final. Este grupo também elogia a tensão e a construção de personagens complexos, embora alguns apontem pequenas falhas no ritmo.",
+  "n_validas": 19,
+  "n_analisadas": 19,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "parede_s": 163.3,
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "texto": "{\n  \"bucket\": \"positivas\",\n  \"temas\": [\n    {\n      \"tema\": \"Atuações\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 19,\n      \"exemplo_parafraseado\": \"Muitas reviews elogiam a atuação de Rosamund Pike como Amy, descrevendo-a como genial e capaz de transmitir a complexidade da personagem. Também são mencionados os desempenhos de Ben Affleck e Tyler Perry, embora alguns considerem o de Affleck apenas adequado.\"\n    },\n    {\n      \"tema\": \"Roteiro e estrutura narrativa\",\n      \"mencoes_aproximadas\": 7,\n      \"n_reviews_analisadas\": 19,\n      \"exemplo_parafraseado\": \"O roteiro é frequentemente destacado por sua abordagem inovadora, com mudanças de perspectiva e revelações que mantêm o interesse. A estrutura de dois atos é mencionada como eficaz, especialmente a parte do desfecho, que deixa a impressão de ser surpreendente e bem construída.\"\n    },\n    {\n      \"tema\": \"Tensão e clima\",\n      \"mencoes_aproximadas\": 6,\n      \"n_reviews_analisadas\": 19,\n      \"exemplo_parafraseado\": \"Várias reviews descrevem o filme como extremamente tenso, com uma atmosfera que mantém o espectador ansioso e engajado, quase como se estivesse dentro da história.\"\n    },\n    {\n      \"tema\": \"Direção de David Fincher\",\n      \"mencoes_aproximadas\": 6,\n      \"n_reviews_analisadas\": 19,\n      \"exemplo_parafraseado\": \"A direção de Fincher é elogiada por sua habilidade em criar um thriller psicológico envolvente, com uma fotografia sombria e uma trilha sonora que contribui para o clima opressivo do filme.\"\n    },\n    {\n      \"tema\": \"Personagens e dinâmica do casal\",\n      \"mencoes_aproximadas\": 5,\n      \"n_reviews_analisadas\": 19,\n      \"exemplo_parafraseado\": \"A relação entre os personagens é vista como tóxica e manipuladora, e muitos espectadores comentam que a dinâmica do casal é um dos pontos mais marcantes e perturbadores do filme.\"\n    },\n    {\n      \"tema\": \"Final e reviravolta\",\n      \"mencoes_aproximadas\": 4,\n      \"n_reviews_analisadas\": 19,\n      \"exemplo_parafraseado\": \"O desfecho é frequentemente descrito como inesperado e satisfatório, com alguns espectadores mencionando que a reviravolta deixa uma impressão duradoura e questiona a percepção de quem é realmente o vilão.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews positivas destacam o filme como um thriller psicológico envolvente, com uma direção eficaz, atuações marcantes e uma estrutura narrativa que mantém o interesse até o final. Este grupo também elogia a tensão e a construção de personagens complexos, embora alguns apontem pequenas falhas no ritmo.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado-q6k",
+   "finish_reason": "stop",
+   "latencia_s": 163.3,
+   "leitura_prompt_s": 7.309,
+   "geracao_s": 142.855,
+   "carga_s": 11.038,
+   "prompt_eval_count": 4429,
+   "eval_count": 768
+  }
+ ],
+ "n_chamadas": 1,
+ "memoria": {
+  "ram_usada_gb": 10.67,
+  "ram_livre_min_gb": 4.52,
+  "ws_ollama_gb": 0.22,
+  "vram_gb": 2.38
+ },
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

@@ -1,0 +1,142 @@
+{
+ "lado": "local",
+ "modelo": "espectro-qwen3-8b-treinado-q6k",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado-q6k",
+  "gguf_sha256": "c6aa89e21732d73f7ee7cc319147a82ab5054d48fcc2bde83de964887b0c44ab"
+ },
+ "slug": "the-social-network",
+ "bucket": "positivas",
+ "num_ctx": 9216,
+ "num_predict": 3000,
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "user_sha256": "870448be730df897b0059441cb81610f84580a862248488eab6542893e3a714e",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 9.64,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1708984375,
+  "limpa": true
+ },
+ "ts": "2026-12-31T17:26:29+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuações marcantes",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "As reviews positivas destacam que as atuações são excepcionais, especialmente as de Jesse Eisenberg e Andrew Garfield, que conseguem transmitir nuances e intensidade emocional com maestria.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro inteligente e diálogos memoráveis",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "O roteiro é elogiado por sua sutileza e habilidade em criar tensão, com diálogos ácidos e críveis que elevam a narrativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O roteiro é frequentemente elogiado por sua sutileza e habilidade em criar tensão, com diálogos ácidos e críveis que elevam a narrativa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Direção e fotografia",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "A direção de Fincher é mencionada como um dos pontos altos, com uma fotografia que complementa o ritmo e a atmosfera do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e música",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "A trilha sonora, particularmente a música de Trent Reznor e Atticus Ross, é apontada como um elemento que enriquece a experiência cinematográfica.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elogio à construção de personagens",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "Os personagens são considerados bem desenvolvidos e complexos, com suas motivações e conflitos internos explorados de forma envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e tensão",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "O filme mantém um ritmo envolvente e uma tensão constante, que sustenta o interesse até o final.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam principalmente as atuações, o roteiro e a direção como os principais pontos fortes do filme. Este grupo elogia a capacidade do longa de retratar a criação de uma empresa e as dinâmicas masculinas de forma fascinante, além de valorizar a trilha sonora e a construção de personagens complexos.",
+  "n_validas": 34,
+  "n_analisadas": 34,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "parede_s": 115.6,
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "texto": "{\n  \"bucket\": \"positivas\",\n  \"temas\": [\n    {\n      \"tema\": \"Atuações marcantes\",\n      \"mencoes_aproximadas\": 18,\n      \"n_reviews_analisadas\": 34,\n      \"exemplo_parafraseado\": \"As reviews positivas destacam que as atuações são excepcionais, especialmente as de Jesse Eisenberg e Andrew Garfield, que conseguem transmitir nuances e intensidade emocional com maestria.\"\n    },\n    {\n      \"tema\": \"Roteiro inteligente e diálogos memoráveis\",\n      \"mencoes_aproximadas\": 15,\n      \"n_reviews_analisadas\": 34,\n      \"exemplo_parafraseado\": \"O roteiro é frequentemente elogiado por sua sutileza e habilidade em criar tensão, com diálogos ácidos e críveis que elevam a narrativa.\"\n    },\n    {\n      \"tema\": \"Direção e fotografia\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 34,\n      \"exemplo_parafraseado\": \"A direção de Fincher é mencionada como um dos pontos altos, com uma fotografia que complementa o ritmo e a atmosfera do filme.\"\n    },\n    {\n      \"tema\": \"Trilha sonora e música\",\n      \"mencoes_aproximadas\": 6,\n      \"n_reviews_analisadas\": 34,\n      \"exemplo_parafraseado\": \"A trilha sonora, particularmente a música de Trent Reznor e Atticus Ross, é apontada como um elemento que enriquece a experiência cinematográfica.\"\n    },\n    {\n      \"tema\": \"Elogio à construção de personagens\",\n      \"mencoes_aproximadas\": 5,\n      \"n_reviews_analisadas\": 34,\n      \"exemplo_parafraseado\": \"Os personagens são considerados bem desenvolvidos e complexos, com suas motivações e conflitos internos explorados de forma envolvente.\"\n    },\n    {\n      \"tema\": \"Ritmo e tensão\",\n      \"mencoes_aproximadas\": 5,\n      \"n_reviews_analisadas\": 34,\n      \"exemplo_parafraseado\": \"O filme mantém um ritmo envolvente e uma tensão constante, que sustenta o interesse até o final.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews positivas destacam principalmente as atuações, o roteiro e a direção como os principais pontos fortes do filme. Este grupo elogia a capacidade do longa de retratar a criação de uma empresa e as dinâmicas masculinas de forma fascinante, além de valorizar a trilha sonora e a construção de personagens complexos.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado-q6k",
+   "finish_reason": "stop",
+   "latencia_s": 115.59,
+   "leitura_prompt_s": 7.571,
+   "geracao_s": 105.833,
+   "carga_s": 0.006,
+   "prompt_eval_count": 4516,
+   "eval_count": 645
+  }
+ ],
+ "n_chamadas": 1,
+ "memoria": {
+  "ram_usada_gb": 12.86,
+  "ram_livre_min_gb": 2.33,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.41
+ },
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

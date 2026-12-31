@@ -1,0 +1,142 @@
+{
+ "lado": "local",
+ "modelo": "espectro-qwen3-8b-treinado-q6k",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado-q6k",
+  "gguf_sha256": "c6aa89e21732d73f7ee7cc319147a82ab5054d48fcc2bde83de964887b0c44ab"
+ },
+ "slug": "taxi-driver",
+ "bucket": "negativas",
+ "num_ctx": 8192,
+ "num_predict": 3000,
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "user_sha256": "9b0d87cc472178b11696f1b36195cbd30686a5baffd9b810c45ef8d62f55586f",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 9.64,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1708984375,
+  "limpa": true
+ },
+ "ts": "2026-12-31T17:09:20+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e tédio",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "Reviews descrevem o filme como entediante, com longos períodos sem ação e que exigiram assistir em velocidade acelerada para terminar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews descrevem o filme como entediante, com longos períodos sem ação e que exigiram assistir em velocidade acelerada para terminar.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagem repulsivo e falta de empatia",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "O protagonista é criticado por sua alienação, comportamento antissocial e falta de conexão com o mundo real, tornando difícil se envolver com sua jornada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O protagonista é frequentemente criticado por sua alienação, comportamento antissocial e falta de conexão com o mundo real, tornando difícil se envolver com sua jornada.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro fraco e falta de desenvolvimento",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "O roteiro é considerado plano, sem profundidade, e a história não desperta interesse, com diálogos vazios e uma narrativa que não sustenta a atenção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mensagem política e racismo questionados",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "Críticos apontam a normalização de ressentimentos racistas e a representação negativa dos personagens negros como um problema, considerando a obra como retrógrada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Alguns críticos apontam a normalização de ressentimentos racistas e a representação negativa dos personagens negros como um problema, considerando a obra como retrógrada.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e direção",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "A atuação de De Niro é elogiada, mas o restante do elenco e a direção são criticados por falta de química e decisões que parecem forçadas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e fotografia",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "A trilha sonora jazzística é mencionada como um ponto positivo, mas também como repetitiva, enquanto a fotografia é elogiada por sua qualidade e atmosfera visual.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas destacam principalmente o ritmo arrastado e a falta de envolvimento com o personagem, além de críticas à representação racial e à mensagem política. Este grupo também aponta o roteiro fraco e a direção como fatores que prejudicam a experiência, apesar de alguns reconhecerem a beleza visual e a trilha sonora.",
+  "n_validas": 23,
+  "n_analisadas": 23,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "parede_s": 132.8,
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "texto": "{\n  \"bucket\": \"negativas\",\n  \"temas\": [\n    {\n      \"tema\": \"Ritmo lento e tédio\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 23,\n      \"exemplo_parafraseado\": \"Várias reviews descrevem o filme como entediante, com longos períodos sem ação e que exigiram assistir em velocidade acelerada para terminar.\"\n    },\n    {\n      \"tema\": \"Personagem repulsivo e falta de empatia\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 23,\n      \"exemplo_parafraseado\": \"O protagonista é frequentemente criticado por sua alienação, comportamento antissocial e falta de conexão com o mundo real, tornando difícil se envolver com sua jornada.\"\n    },\n    {\n      \"tema\": \"Roteiro fraco e falta de desenvolvimento\",\n      \"mencoes_aproximadas\": 7,\n      \"n_reviews_analisadas\": 23,\n      \"exemplo_parafraseado\": \"O roteiro é considerado plano, sem profundidade, e a história não desperta interesse, com diálogos vazios e uma narrativa que não sustenta a atenção.\"\n    },\n    {\n      \"tema\": \"Mensagem política e racismo questionados\",\n      \"mencoes_aproximadas\": 6,\n      \"n_reviews_analisadas\": 23,\n      \"exemplo_parafraseado\": \"Alguns críticos apontam a normalização de ressentimentos racistas e a representação negativa dos personagens negros como um problema, considerando a obra como retrógrada.\"\n    },\n    {\n      \"tema\": \"Atuações e direção\",\n      \"mencoes_aproximadas\": 5,\n      \"n_reviews_analisadas\": 23,\n      \"exemplo_parafraseado\": \"A atuação de De Niro é elogiada, mas o restante do elenco e a direção são criticados por falta de química e decisões que parecem forçadas.\"\n    },\n    {\n      \"tema\": \"Trilha sonora e fotografia\",\n      \"mencoes_aproximadas\": 4,\n      \"n_reviews_analisadas\": 23,\n      \"exemplo_parafraseado\": \"A trilha sonora jazzística é mencionada como um ponto positivo, mas também como repetitiva, enquanto a fotografia é elogiada por sua qualidade e atmosfera visual.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews negativas destacam principalmente o ritmo arrastado e a falta de envolvimento com o personagem, além de críticas à representação racial e à mensagem política. Este grupo também aponta o roteiro fraco e a direção como fatores que prejudicam a experiência, apesar de alguns reconhecerem a beleza visual e a trilha sonora.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado-q6k",
+   "finish_reason": "stop",
+   "latencia_s": 132.78,
+   "leitura_prompt_s": 5.914,
+   "geracao_s": 124.711,
+   "carga_s": 0.005,
+   "prompt_eval_count": 4325,
+   "eval_count": 679
+  }
+ ],
+ "n_chamadas": 1,
+ "memoria": {
+  "ram_usada_gb": 11.04,
+  "ram_livre_min_gb": 4.16,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.38
+ },
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

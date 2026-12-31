@@ -1,0 +1,142 @@
+{
+ "lado": "local",
+ "modelo": "espectro-qwen3-8b-treinado-q6k",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado-q6k",
+  "gguf_sha256": "c6aa89e21732d73f7ee7cc319147a82ab5054d48fcc2bde83de964887b0c44ab"
+ },
+ "slug": "pirates-of-the-caribbean-the-curse-of-the-black-pearl",
+ "bucket": "medianas",
+ "num_ctx": 9216,
+ "num_predict": 3000,
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "user_sha256": "278f7e40be02fa540192923c31f25bbd0d068e08848bbdb8c8003d6fe012da83",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 9.64,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1708984375,
+  "limpa": true
+ },
+ "ts": "2026-12-31T17:15:43+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e duração excessiva",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "Reviews apontam que o filme demora a desenvolver a história e se alonga desnecessariamente, tornando a experiência arrastada e difícil de acompanhar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que o filme demora a desenvolver a história e se alonga desnecessariamente, tornando a experiência arrastada e difícil de acompanhar.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e personagens",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "A atuação de Johnny Depp é destacada como o ponto alto do filme, com seu personagem Jack Sparrow sendo considerado icônico e divertido, embora outros atores e personagens sejam criticados por serem chatos ou pouco envolventes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A atuação de Johnny Depp é frequentemente destacada como o ponto alto do filme, com seu personagem Jack Sparrow sendo considerado icônico e divertido, embora outros atores e personagens sejam criticados por serem chatos ou pouco envolventes.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Efeitos visuais e produção",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "As reviews medianas elogiam a produção, os figurinos, as maquiagens e os efeitos especiais, apontando que, embora certos efeitos tenham envelhecido, a qualidade da época ainda impressiona.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As reviews medianas elogiam a produção, os figurinos, as maquiagens e os efeitos especiais, apontando que, embora alguns efeitos tenham envelhecido, a qualidade da época ainda impressiona.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e trama",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "Reviews criticam o roteiro por ser repetitivo, com diálogos pouco memoráveis e subtramas que não se conectam bem, enquanto outras reconhecem que a trama é simples e satisfatória para o gênero.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews criticam o roteiro por ser repetitivo, com diálogos pouco memoráveis e subtramas que não se conectam bem, enquanto outras reconhecem que a trama é simples e satisfatória para o gênero.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor e tom",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "O humor é mencionado de forma mista: espectadores acham as piadas cômicas e divertidas, enquanto outros consideram o tom excessivamente infantil ou sem graça, especialmente em comparação com expectativas adultas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O humor é mencionado de forma mista: alguns acham as piadas cômicas e divertidas, enquanto outros consideram o tom excessivamente infantil ou sem graça, especialmente em comparação com expectativas adultas.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação com a nostalgia",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "Reviews medianas reconhecem que o filme soa melhor em retrospecto, sendo mais divertido quando criança, mas perde parte do encanto ao ser revisitado em idade adulta.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas reconhecem que o filme soa melhor em retrospecto, sendo mais divertido quando criança, mas perde parte do encanto ao ser revisitado em idade adulta.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam que o filme é divertido e bem produzido, com destaque para a atuação de Johnny Depp, mas criticam o ritmo lento, a duração excessiva e a repetição de ideias. Este grupo também menciona que o humor pode soar infantil e que o roteiro não é o mais envolvente, embora reconheça o valor histórico e cultural da obra.",
+  "n_validas": 33,
+  "n_analisadas": 33,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "parede_s": 131.4,
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "texto": "{\n  \"bucket\": \"medianas\",\n  \"temas\": [\n    {\n      \"tema\": \"Ritmo lento e duração excessiva\",\n      \"mencoes_aproximadas\": 11,\n      \"n_reviews_analisadas\": 33,\n      \"exemplo_parafraseado\": \"Várias reviews apontam que o filme demora a desenvolver a história e se alonga desnecessariamente, tornando a experiência arrastada e difícil de acompanhar.\"\n    },\n    {\n      \"tema\": \"Atuações e personagens\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 33,\n      \"exemplo_parafraseado\": \"A atuação de Johnny Depp é frequentemente destacada como o ponto alto do filme, com seu personagem Jack Sparrow sendo considerado icônico e divertido, embora outros atores e personagens sejam criticados por serem chatos ou pouco envolventes.\"\n    },\n    {\n      \"tema\": \"Efeitos visuais e produção\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 33,\n      \"exemplo_parafraseado\": \"As reviews medianas elogiam a produção, os figurinos, as maquiagens e os efeitos especiais, apontando que, embora alguns efeitos tenham envelhecido, a qualidade da época ainda impressiona.\"\n    },\n    {\n      \"tema\": \"Roteiro e trama\",\n      \"mencoes_aproximadas\": 7,\n      \"n_reviews_analisadas\": 33,\n      \"exemplo_parafraseado\": \"Algumas reviews criticam o roteiro por ser repetitivo, com diálogos pouco memoráveis e subtramas que não se conectam bem, enquanto outras reconhecem que a trama é simples e satisfatória para o gênero.\"\n    },\n    {\n      \"tema\": \"Humor e tom\",\n      \"mencoes_aproximadas\": 6,\n      \"n_reviews_analisadas\": 33,\n      \"exemplo_parafraseado\": \"O humor é mencionado de forma mista: alguns acham as piadas cômicas e divertidas, enquanto outros consideram o tom excessivamente infantil ou sem graça, especialmente em comparação com expectativas adultas.\"\n    },\n    {\n      \"tema\": \"Comparação com a nostalgia\",\n      \"mencoes_aproximadas\": 5,\n      \"n_reviews_analisadas\": 33,\n      \"exemplo_parafraseado\": \"Várias reviews medianas reconhecem que o filme soa melhor em retrospecto, sendo mais divertido quando criança, mas perde parte do encanto ao ser revisitado em idade adulta.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews medianas apontam que o filme é divertido e bem produzido, com destaque para a atuação de Johnny Depp, mas criticam o ritmo lento, a duração excessiva e a repetição de ideias. Este grupo também menciona que o humor pode soar infantil e que o roteiro não é o mais envolvente, embora reconheça o valor histórico e cultural da obra.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado-q6k",
+   "finish_reason": "stop",
+   "latencia_s": 131.41,
+   "leitura_prompt_s": 8.204,
+   "geracao_s": 121.054,
+   "carga_s": 0.006,
+   "prompt_eval_count": 4765,
+   "eval_count": 736
+  }
+ ],
+ "n_chamadas": 1,
+ "memoria": {
+  "ram_usada_gb": 10.84,
+  "ram_livre_min_gb": 4.35,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.41
+ },
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

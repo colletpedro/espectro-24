@@ -1,0 +1,142 @@
+{
+ "lado": "local",
+ "modelo": "espectro-qwen3-8b-treinado-q6k",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado-q6k",
+  "gguf_sha256": "c6aa89e21732d73f7ee7cc319147a82ab5054d48fcc2bde83de964887b0c44ab"
+ },
+ "slug": "gone-girl",
+ "bucket": "medianas",
+ "num_ctx": 10240,
+ "num_predict": 3000,
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "user_sha256": "b1d8f72ecadb11f4c299e7012ad9a7fcdb16498855cb7a5e69a284bac345cf52",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 9.64,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1708984375,
+  "limpa": true
+ },
+ "ts": "2026-12-31T17:36:39+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e tédio",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores consideraram a duração excessiva e o ritmo arrastado, com uma primeira metade arrastada que os fez quase desistir, e uma segunda metade que, embora interessante, não compensou o tempo investido.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Vários espectadores consideraram a duração excessiva e o ritmo arrastado, com uma primeira metade arrastada que os fez quase desistir, e uma segunda metade que, embora interessante, não compensou o tempo investido.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens pouco cativantes e atuações fracas",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontaram personagens sem profundidade e atuações que não geraram empatia, tornando difícil se envolver com a história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews apontaram personagens sem profundidade e atuações que não geraram empatia, tornando difícil se envolver com a história.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro fraco e falta de profundidade",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O roteiro foi criticado por ser confuso, sem desenvolvimento e com reviravoltas que não surpreenderam, deixando a impressão de que a narrativa carece de substância.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Final decepcionante e conclusão abrupta",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O desfecho foi considerado insatisfatório e abrupto, com uma tensão que se constrói sem um clímax satisfatório, deixando espectadores frustrados.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O desfecho foi considerado insatisfatório e abrupto, com uma tensão que se constrói sem um clímax satisfatório, deixando muitos espectadores frustrados.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e adaptação do livro",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores compararam a adaptação cinematográfica ao livro, achando que a história funciona melhor como novel, e criticaram a falta de profundidade e desenvolvimento da trama.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Vários espectadores compararam a adaptação cinematográfica ao livro, achando que a história funciona melhor como novel, e criticaram a falta de profundidade e desenvolvimento da trama.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Música e direção de som",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A trilha sonora foi mencionada como um ponto positivo para espectadores, enquanto outros a consideraram distraente ou inadequada, prejudicando o envolvimento com a história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A trilha sonora foi mencionada como um ponto positivo para alguns, enquanto outros a consideraram distraente ou inadequada, prejudicando o envolvimento com a história.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam que este grupo teve uma experiência mista, com muitos espectadores considerando o filme lento, sem profundidade e com personagens pouco cativantes, embora alguns ainda o tenham apreciado por sua trilha sonora ou por terem se engajado com a história em certos momentos.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "parede_s": 161.7,
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "texto": "{\n  \"bucket\": \"medianas\",\n  \"temas\": [\n    {\n      \"tema\": \"Ritmo lento e tédio\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Vários espectadores consideraram a duração excessiva e o ritmo arrastado, com uma primeira metade arrastada que os fez quase desistir, e uma segunda metade que, embora interessante, não compensou o tempo investido.\"\n    },\n    {\n      \"tema\": \"Personagens pouco cativantes e atuações fracas\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Muitas reviews apontaram personagens sem profundidade e atuações que não geraram empatia, tornando difícil se envolver com a história.\"\n    },\n    {\n      \"tema\": \"Roteiro fraco e falta de profundidade\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"O roteiro foi criticado por ser confuso, sem desenvolvimento e com reviravoltas que não surpreenderam, deixando a impressão de que a narrativa carece de substância.\"\n    },\n    {\n      \"tema\": \"Final decepcionante e conclusão abrupta\",\n      \"mencoes_aproximadas\": 7,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"O desfecho foi considerado insatisfatório e abrupto, com uma tensão que se constrói sem um clímax satisfatório, deixando muitos espectadores frustrados.\"\n    },\n    {\n      \"tema\": \"Roteiro e adaptação do livro\",\n      \"mencoes_aproximadas\": 6,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Vários espectadores compararam a adaptação cinematográfica ao livro, achando que a história funciona melhor como novel, e criticaram a falta de profundidade e desenvolvimento da trama.\"\n    },\n    {\n      \"tema\": \"Música e direção de som\",\n      \"mencoes_aproximadas\": 5,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A trilha sonora foi mencionada como um ponto positivo para alguns, enquanto outros a consideraram distraente ou inadequada, prejudicando o envolvimento com a história.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews medianas apontam que este grupo teve uma experiência mista, com muitos espectadores considerando o filme lento, sem profundidade e com personagens pouco cativantes, embora alguns ainda o tenham apreciado por sua trilha sonora ou por terem se engajado com a história em certos momentos.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado-q6k",
+   "finish_reason": "stop",
+   "latencia_s": 161.67,
+   "leitura_prompt_s": 10.167,
+   "geracao_s": 149.242,
+   "carga_s": 0.005,
+   "prompt_eval_count": 5942,
+   "eval_count": 692
+  }
+ ],
+ "n_chamadas": 1,
+ "memoria": {
+  "ram_usada_gb": 11.94,
+  "ram_livre_min_gb": 3.25,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.44
+ },
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

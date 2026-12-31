@@ -1,0 +1,142 @@
+{
+ "lado": "local",
+ "modelo": "espectro-qwen3-8b-treinado-q6k",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado-q6k",
+  "gguf_sha256": "c6aa89e21732d73f7ee7cc319147a82ab5054d48fcc2bde83de964887b0c44ab"
+ },
+ "slug": "gone-girl",
+ "bucket": "negativas",
+ "num_ctx": 9216,
+ "num_predict": 3000,
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "user_sha256": "d6cebdb0a78002c86fbfc470c58bb2b4489a92b6cb254eec1adb79fa479080b3",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 9.64,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1708984375,
+  "limpa": true
+ },
+ "ts": "2026-12-31T17:13:38+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e duração excessiva",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "Reviews negativas reclamam que o filme demora a se desenvolver, com uma duração que poderia ser encurtada, tornando a experiência arrastada e cansativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews negativas reclamam que o filme demora a se desenvolver, com uma duração que poderia ser encurtada, tornando a experiência arrastada e cansativa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Diálogo artificial e falta de naturalidade",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "Críticas apontam que o diálogo é artificial, com personagens falando de forma desengonçada e sem carisma, parecendo mais um espetáculo teatral do que uma narrativa fluida.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas críticas apontam que o diálogo é artificial, com personagens falando de forma desengonçada e sem carisma, parecendo mais um espetáculo teatral do que uma narrativa fluida.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens pouco cativantes e falta de empatia",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "As reviews negativas mencionam que os personagens são difíceis de se importar, com comportamentos que dificultam a identificação e a conexão emocional.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As reviews negativas frequentemente mencionam que os personagens são difíceis de se importar, com comportamentos que dificultam a identificação e a conexão emocional.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Final frustrante e reviravolta mal executada",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "O desfecho é amplamente criticado por ser previsível, mal desenvolvido e sem a profundidade esperada, deixando uma impressão de decepção e tédio.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e trilha sonora desagradáveis",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "Reviews apontam que a fotografia e a trilha sonora são desagradáveis, com cores e sons que contribuem para uma atmosfera desconfortável e pouco envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews apontam que a fotografia e a trilha sonora são desagradáveis, com cores e sons que contribuem para uma atmosfera desconfortável e pouco envolvente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Representação feminina problemática",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "Críticas destacam que a representação feminina é estereotipada e reforça estereótipos machistas, com personagens femininas retratadas de forma negativa e sem profundidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias críticas destacam que a representação feminina é estereotipada e reforça estereótipos machistas, com personagens femininas frequentemente retratadas de forma negativa e sem profundidade.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas destacam principalmente o ritmo lento, o diálogo artificial e a falta de empatia com os personagens. Muitas também criticam o final e a representação feminina, considerando o filme uma experiência arrastada e decepcionante.",
+  "n_validas": 34,
+  "n_analisadas": 34,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "parede_s": 125.3,
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "texto": "{\n  \"bucket\": \"negativas\",\n  \"temas\": [\n    {\n      \"tema\": \"Ritmo lento e duração excessiva\",\n      \"mencoes_aproximadas\": 14,\n      \"n_reviews_analisadas\": 34,\n      \"exemplo_parafraseado\": \"Várias reviews negativas reclamam que o filme demora a se desenvolver, com uma duração que poderia ser encurtada, tornando a experiência arrastada e cansativa.\"\n    },\n    {\n      \"tema\": \"Diálogo artificial e falta de naturalidade\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 34,\n      \"exemplo_parafraseado\": \"Muitas críticas apontam que o diálogo é artificial, com personagens falando de forma desengonçada e sem carisma, parecendo mais um espetáculo teatral do que uma narrativa fluida.\"\n    },\n    {\n      \"tema\": \"Personagens pouco cativantes e falta de empatia\",\n      \"mencoes_aproximadas\": 9,\n      \"n_reviews_analisadas\": 34,\n      \"exemplo_parafraseado\": \"As reviews negativas frequentemente mencionam que os personagens são difíceis de se importar, com comportamentos que dificultam a identificação e a conexão emocional.\"\n    },\n    {\n      \"tema\": \"Final frustrante e reviravolta mal executada\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 34,\n      \"exemplo_parafraseado\": \"O desfecho é amplamente criticado por ser previsível, mal desenvolvido e sem a profundidade esperada, deixando uma impressão de decepção e tédio.\"\n    },\n    {\n      \"tema\": \"Fotografia e trilha sonora desagradáveis\",\n      \"mencoes_aproximadas\": 6,\n      \"n_reviews_analisadas\": 34,\n      \"exemplo_parafraseado\": \"Algumas reviews apontam que a fotografia e a trilha sonora são desagradáveis, com cores e sons que contribuem para uma atmosfera desconfortável e pouco envolvente.\"\n    },\n    {\n      \"tema\": \"Representação feminina problemática\",\n      \"mencoes_aproximadas\": 6,\n      \"n_reviews_analisadas\": 34,\n      \"exemplo_parafraseado\": \"Várias críticas destacam que a representação feminina é estereotipada e reforça estereótipos machistas, com personagens femininas frequentemente retratadas de forma negativa e sem profundidade.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews negativas destacam principalmente o ritmo lento, o diálogo artificial e a falta de empatia com os personagens. Muitas também criticam o final e a representação feminina, considerando o filme uma experiência arrastada e decepcionante.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado-q6k",
+   "finish_reason": "stop",
+   "latencia_s": 125.31,
+   "leitura_prompt_s": 8.386,
+   "geracao_s": 114.702,
+   "carga_s": 0.015,
+   "prompt_eval_count": 5016,
+   "eval_count": 696
+  }
+ ],
+ "n_chamadas": 1,
+ "memoria": {
+  "ram_usada_gb": 10.72,
+  "ram_livre_min_gb": 4.47,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.41
+ },
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

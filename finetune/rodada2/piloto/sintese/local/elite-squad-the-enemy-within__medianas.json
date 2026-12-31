@@ -1,0 +1,142 @@
+{
+ "lado": "local",
+ "modelo": "espectro-qwen3-8b-treinado-q6k",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado-q6k",
+  "gguf_sha256": "c6aa89e21732d73f7ee7cc319147a82ab5054d48fcc2bde83de964887b0c44ab"
+ },
+ "slug": "elite-squad-the-enemy-within",
+ "bucket": "medianas",
+ "num_ctx": 10240,
+ "num_predict": 3000,
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "user_sha256": "7c5eceb9c1ae6e682db41c1fb5cab74be73c60119823fb16744b540f567c10a1",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 9.64,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1708984375,
+  "limpa": true
+ },
+ "ts": "2026-12-31T17:31:21+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Crítica à corrupção política e policial",
+    "mencoes_aproximadas": 28,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas destacam que o filme aborda de forma mais abrangente a corrupção que envolve tanto a polícia quanto a política, revelando como esta estrutura maliciosa se sustenta e influencia a sociedade brasileira.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas destacam que o filme aborda de forma mais abrangente a corrupção que envolve tanto a polícia quanto a política, revelando como esta estrutura maliciosa se sustenta e influencia a sociedade brasileira.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação com o primeiro filme",
+    "mencoes_aproximadas": 20,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas comentam que este filme é uma continuação, mas que sofre comparações desfavoráveis com o primeiro, sendo considerado inferior em certos aspectos como ritmo e complexidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews medianas comentam que este filme é uma continuação, mas que sofre comparações desfavoráveis com o primeiro, sendo considerado inferior em alguns aspectos como ritmo e complexidade.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e narrativa",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas apontam que o roteiro é mais confuso e que a narrativa se torna repetitiva, recorrendo excessivamente a vozes em off para explicar a trama.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas apontam que o roteiro é mais confuso e que a narrativa se torna repetitiva, recorrendo excessivamente a vozes em off para explicar a trama.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e direção",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As atuações são elogiadas, especialmente a de Wagner Moura, e a direção é considerada competente, embora espectadores apontem que o filme perde o impacto emocional do original.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As atuações são frequentemente elogiadas, especialmente a de Wagner Moura, e a direção é considerada competente, embora alguns apontem que o filme perde o impacto emocional do original.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de ação e ritmo",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas mencionam que o filme tem menos cenas de ação e que o ritmo é mais lento, o que pode cansar espectadores.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte das reviews medianas menciona que o filme tem menos cenas de ação e que o ritmo é mais lento, o que pode cansar alguns espectadores.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mensagem política e crítica social",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas valorizam a mensagem política do filme, que critica a corrupção e o sistema, e consideram que isso amplia a discussão sobre temas relevantes da sociedade brasileira.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas valorizam a mensagem política do filme, que critica a corrupção e o sistema, e consideram que isso amplia a discussão sobre temas relevantes da sociedade brasileira.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam que o filme é uma continuação que tenta expandir a crítica social do primeiro, mas sofre comparações desfavoráveis por ser considerado inferior em ritmo e complexidade. Apesar disso, muitos elogiam as atuações e a abordagem política.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "parede_s": 154.8,
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "texto": "{\n  \"bucket\": \"medianas\",\n  \"temas\": [\n    {\n      \"tema\": \"Crítica à corrupção política e policial\",\n      \"mencoes_aproximadas\": 28,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Várias reviews medianas destacam que o filme aborda de forma mais abrangente a corrupção que envolve tanto a polícia quanto a política, revelando como esta estrutura maliciosa se sustenta e influencia a sociedade brasileira.\"\n    },\n    {\n      \"tema\": \"Comparação com o primeiro filme\",\n      \"mencoes_aproximadas\": 20,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Diversas reviews medianas comentam que este filme é uma continuação, mas que sofre comparações desfavoráveis com o primeiro, sendo considerado inferior em alguns aspectos como ritmo e complexidade.\"\n    },\n    {\n      \"tema\": \"Roteiro e narrativa\",\n      \"mencoes_aproximadas\": 14,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Algumas reviews medianas apontam que o roteiro é mais confuso e que a narrativa se torna repetitiva, recorrendo excessivamente a vozes em off para explicar a trama.\"\n    },\n    {\n      \"tema\": \"Atuações e direção\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"As atuações são frequentemente elogiadas, especialmente a de Wagner Moura, e a direção é considerada competente, embora alguns apontem que o filme perde o impacto emocional do original.\"\n    },\n    {\n      \"tema\": \"Falta de ação e ritmo\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Parte das reviews medianas menciona que o filme tem menos cenas de ação e que o ritmo é mais lento, o que pode cansar alguns espectadores.\"\n    },\n    {\n      \"tema\": \"Mensagem política e crítica social\",\n      \"mencoes_aproximadas\": 9,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Algumas reviews medianas valorizam a mensagem política do filme, que critica a corrupção e o sistema, e consideram que isso amplia a discussão sobre temas relevantes da sociedade brasileira.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews medianas apontam que o filme é uma continuação que tenta expandir a crítica social do primeiro, mas sofre comparações desfavoráveis por ser considerado inferior em ritmo e complexidade. Apesar disso, muitos elogiam as atuações e a abordagem política.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado-q6k",
+   "finish_reason": "stop",
+   "latencia_s": 154.81,
+   "leitura_prompt_s": 10.949,
+   "geracao_s": 141.62,
+   "carga_s": 0.015,
+   "prompt_eval_count": 6252,
+   "eval_count": 694
+  }
+ ],
+ "n_chamadas": 1,
+ "memoria": {
+  "ram_usada_gb": 10.91,
+  "ram_livre_min_gb": 4.28,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.44
+ },
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

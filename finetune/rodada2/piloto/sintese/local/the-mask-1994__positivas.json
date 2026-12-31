@@ -1,0 +1,142 @@
+{
+ "lado": "local",
+ "modelo": "espectro-qwen3-8b-treinado-q6k",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado-q6k",
+  "gguf_sha256": "c6aa89e21732d73f7ee7cc319147a82ab5054d48fcc2bde83de964887b0c44ab"
+ },
+ "slug": "the-mask-1994",
+ "bucket": "positivas",
+ "num_ctx": 7168,
+ "num_predict": 3000,
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "user_sha256": "143c0558c1729d89a1bd748347b9e4c1876cf28d1d952c494b55f8864e23c79f",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 9.64,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1708984375,
+  "limpa": true
+ },
+ "ts": "2026-12-31T17:01:32+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuação de Jim Carrey",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 16,
+    "exemplo_parafraseado": "A performance física e expressiva de Jim Carrey é amplamente elogiada como um dos pontos altos do filme, com espectadores destacando sua capacidade de transmitir energia e carisma em todos os momentos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A performance física e expressiva de Jim Carrey é amplamente elogiada como um dos pontos altos do filme, com muitos destacando sua capacidade de transmitir energia e carisma em todos os momentos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor físico e comédia",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 16,
+    "exemplo_parafraseado": "O humor físico e a comédia de ação são citados como fatores que tornam a experiência divertida e cativante, com destaque para a energia contagiante do elenco.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O humor físico e a comédia de ação são frequentemente citados como fatores que tornam a experiência divertida e cativante, com destaque para a energia contagiante do elenco.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Efeitos visuais e design",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 16,
+    "exemplo_parafraseado": "Os efeitos visuais e o design do personagem mascarado são elogiados por sua originalidade e capacidade de criar uma atmosfera única e visualmente marcante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Energia e diversão",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 16,
+    "exemplo_parafraseado": "A energia constante e o tom divertido são descritos como elementos que mantêm o espectador engajado e deixam uma impressão positiva de entretenimento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Cameron Diaz e química do elenco",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 16,
+    "exemplo_parafraseado": "A estreia de Cameron Diaz e a química entre o elenco são mencionadas como contribuições valiosas que enriquecem a narrativa e a atmosfera do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Originalidade e influência",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 16,
+    "exemplo_parafraseado": "A originalidade da abordagem e a influência do filme como um clássico são apontadas como qualidades que garantem sua longevidade e relevância.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam principalmente a atuação de Jim Carrey, o humor físico e a energia do filme, além dos efeitos visuais e a química do elenco. Este grupo valoriza a originalidade e a capacidade do filme de proporcionar entretenimento intenso e divertido.",
+  "n_validas": 16,
+  "n_analisadas": 16,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "parede_s": 151.7,
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "texto": "{\n  \"bucket\": \"positivas\",\n  \"temas\": [\n    {\n      \"tema\": \"Atuação de Jim Carrey\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 16,\n      \"exemplo_parafraseado\": \"A performance física e expressiva de Jim Carrey é amplamente elogiada como um dos pontos altos do filme, com muitos destacando sua capacidade de transmitir energia e carisma em todos os momentos.\"\n    },\n    {\n      \"tema\": \"Humor físico e comédia\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 16,\n      \"exemplo_parafraseado\": \"O humor físico e a comédia de ação são frequentemente citados como fatores que tornam a experiência divertida e cativante, com destaque para a energia contagiante do elenco.\"\n    },\n    {\n      \"tema\": \"Efeitos visuais e design\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 16,\n      \"exemplo_parafraseado\": \"Os efeitos visuais e o design do personagem mascarado são elogiados por sua originalidade e capacidade de criar uma atmosfera única e visualmente marcante.\"\n    },\n    {\n      \"tema\": \"Energia e diversão\",\n      \"mencoes_aproximadas\": 7,\n      \"n_reviews_analisadas\": 16,\n      \"exemplo_parafraseado\": \"A energia constante e o tom divertido são descritos como elementos que mantêm o espectador engajado e deixam uma impressão positiva de entretenimento.\"\n    },\n    {\n      \"tema\": \"Cameron Diaz e química do elenco\",\n      \"mencoes_aproximadas\": 5,\n      \"n_reviews_analisadas\": 16,\n      \"exemplo_parafraseado\": \"A estreia de Cameron Diaz e a química entre o elenco são mencionadas como contribuições valiosas que enriquecem a narrativa e a atmosfera do filme.\"\n    },\n    {\n      \"tema\": \"Originalidade e influência\",\n      \"mencoes_aproximadas\": 4,\n      \"n_reviews_analisadas\": 16,\n      \"exemplo_parafraseado\": \"A originalidade da abordagem e a influência do filme como um clássico são apontadas como qualidades que garantem sua longevidade e relevância.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews positivas destacam principalmente a atuação de Jim Carrey, o humor físico e a energia do filme, além dos efeitos visuais e a química do elenco. Este grupo valoriza a originalidade e a capacidade do filme de proporcionar entretenimento intenso e divertido.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado-q6k",
+   "finish_reason": "stop",
+   "latencia_s": 151.67,
+   "leitura_prompt_s": 5.078,
+   "geracao_s": 133.408,
+   "carga_s": 11.086,
+   "prompt_eval_count": 2970,
+   "eval_count": 657
+  }
+ ],
+ "n_chamadas": 1,
+ "memoria": {
+  "ram_usada_gb": 10.86,
+  "ram_livre_min_gb": 4.33,
+  "ws_ollama_gb": 0.3,
+  "vram_gb": 2.36
+ },
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

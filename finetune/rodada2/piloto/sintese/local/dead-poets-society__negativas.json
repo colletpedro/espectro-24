@@ -1,0 +1,142 @@
+{
+ "lado": "local",
+ "modelo": "espectro-qwen3-8b-treinado-q6k",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado-q6k",
+  "gguf_sha256": "c6aa89e21732d73f7ee7cc319147a82ab5054d48fcc2bde83de964887b0c44ab"
+ },
+ "slug": "dead-poets-society",
+ "bucket": "negativas",
+ "num_ctx": 10240,
+ "num_predict": 3000,
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "user_sha256": "2650301e8dd32a9afaadb6a2f2b1d77ede9bd9c56f9eafcbccdb13340191839e",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 9.64,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1708984375,
+  "limpa": true
+ },
+ "ts": "2026-12-31T17:28:25+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e tédio",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews descrevem a experiência como longa e lenta, com momentos que quase fazem o espectador desligar a tela, e que a narrativa se arrasta por mais de duas horas sem se engrenar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews descrevem a experiência como longa e lenta, com momentos que quase fazem o espectador desligar a tela, e que a narrativa se arrasta por mais de duas horas sem se engrenar.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens sem carisma ou desenvolvimento",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas criticam a falta de interesse pelos personagens, dizendo que não conseguem se importar com suas lutas ou que todos parecem iguais e não evoluem de forma convincente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas pessoas criticam a falta de interesse pelos personagens, dizendo que não conseguem se importar com suas lutas ou que todos parecem iguais e não evoluem de forma convincente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mensagem sobre liberdade e anticonformismo mal representada",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores acham que a mensagem de viver intensamente e resistir à autoridade é superficial ou mal construída, resultando em um desfecho artificial e pouco impactante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Alguns espectadores acham que a mensagem de viver intensamente e resistir à autoridade é superficial ou mal construída, resultando em um desfecho artificial e pouco impactante.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de conexão emocional",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores relatam não ter se emocionado com a história, considerando o filme incapaz de gerar sentimentos autênticos ou de envolver emocionalmente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos relatam não ter se emocionado com a história, considerando o filme incapaz de gerar sentimentos autênticos ou de envolver emocionalmente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Expectativa vs. realidade",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews mencionam que a fama e as recomendações prévias criaram expectativas elevadas, que o filme não correspondeu, resultando em decepção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews mencionam que a fama e as recomendações prévias criaram expectativas elevadas, que o filme não correspondeu, resultando em decepção.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro previsível e clichês",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas criticam a falta de originalidade, com roteiro que parece reutilizar tropos do cinema e que o desfecho poderia ter sido previsto desde o início.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas pessoas criticam a falta de originalidade, com roteiro que parece reutilizar tropos do cinema e que o desfecho poderia ter sido previsto desde o início.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas destacam principalmente o ritmo arrastado e a falta de conexão emocional, além de críticas à representação da mensagem de liberdade e ao desenvolvimento dos personagens. Este grupo também ressalta a decepção com a fama do filme e a sensação de que a história não justifica seu status de cult.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "parede_s": 176.5,
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "texto": "{\n  \"bucket\": \"negativas\",\n  \"temas\": [\n    {\n      \"tema\": \"Ritmo lento e tédio\",\n      \"mencoes_aproximadas\": 18,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Várias reviews descrevem a experiência como longa e lenta, com momentos que quase fazem o espectador desligar a tela, e que a narrativa se arrasta por mais de duas horas sem se engrenar.\"\n    },\n    {\n      \"tema\": \"Personagens sem carisma ou desenvolvimento\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Muitas pessoas criticam a falta de interesse pelos personagens, dizendo que não conseguem se importar com suas lutas ou que todos parecem iguais e não evoluem de forma convincente.\"\n    },\n    {\n      \"tema\": \"Mensagem sobre liberdade e anticonformismo mal representada\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Alguns espectadores acham que a mensagem de viver intensamente e resistir à autoridade é superficial ou mal construída, resultando em um desfecho artificial e pouco impactante.\"\n    },\n    {\n      \"tema\": \"Falta de conexão emocional\",\n      \"mencoes_aproximadas\": 9,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Muitos relatam não ter se emocionado com a história, considerando o filme incapaz de gerar sentimentos autênticos ou de envolver emocionalmente.\"\n    },\n    {\n      \"tema\": \"Expectativa vs. realidade\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Várias reviews mencionam que a fama e as recomendações prévias criaram expectativas elevadas, que o filme não correspondeu, resultando em decepção.\"\n    },\n    {\n      \"tema\": \"Roteiro previsível e clichês\",\n      \"mencoes_aproximadas\": 7,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Algumas pessoas criticam a falta de originalidade, com roteiro que parece reutilizar tropos do cinema e que o desfecho poderia ter sido previsto desde o início.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews negativas destacam principalmente o ritmo arrastado e a falta de conexão emocional, além de críticas à representação da mensagem de liberdade e ao desenvolvimento dos personagens. Este grupo também ressalta a decepção com a fama do filme e a sensação de que a história não justifica seu status de cult.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado-q6k",
+   "finish_reason": "stop",
+   "latencia_s": 176.45,
+   "leitura_prompt_s": 10.931,
+   "geracao_s": 151.219,
+   "carga_s": 12.239,
+   "prompt_eval_count": 6298,
+   "eval_count": 692
+  }
+ ],
+ "n_chamadas": 1,
+ "memoria": {
+  "ram_usada_gb": 12.92,
+  "ram_livre_min_gb": 2.27,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.44
+ },
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

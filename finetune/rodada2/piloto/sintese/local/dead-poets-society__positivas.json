@@ -1,0 +1,142 @@
+{
+ "lado": "local",
+ "modelo": "espectro-qwen3-8b-treinado-q6k",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado-q6k",
+  "gguf_sha256": "c6aa89e21732d73f7ee7cc319147a82ab5054d48fcc2bde83de964887b0c44ab"
+ },
+ "slug": "dead-poets-society",
+ "bucket": "positivas",
+ "num_ctx": 9216,
+ "num_predict": 3000,
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "user_sha256": "05ee055b87e45eb1c36393c6ec8cb222728b4a902a6d660c684a0c7cb68abe43",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 9.64,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1708984375,
+  "limpa": true
+ },
+ "ts": "2026-12-31T17:11:32+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuação de Robin Williams",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "A performance de Robin Williams é amplamente elogiada como um dos pontos mais fortes da obra, carregando humor, delicadeza e melancolia de forma equilibrada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mensagem sobre liberdade e individualidade",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "O filme é visto como uma ode à liberdade e ao pensamento independente, incentivando a pessoa a viver de acordo com seus próprios valores.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Impacto emocional e duradouro",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "As reviews positivas destacam que o filme é capaz de provocar uma reação intensa e duradoura, deixando uma impressão forte mesmo após o término.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Educação e autoridade",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "A crítica aborda como a educação pode ser uma ferramenta de controle ou de liberdade, comparando a escola ao sistema educacional conservador da época.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e desenvolvimento da trama",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "Espectadores mencionam que o filme mantém um ritmo envolvente na primeira metade, embora espectadores considerem a terceira parte mais lenta.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Alguns espectadores mencionam que o filme mantém um ritmo envolvente na primeira metade, embora alguns considerem a terceira parte mais lenta.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e direção",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "A fotografia e a direção são elogiadas por criar uma atmosfera visual marcante e contribuir para a construção emocional da história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a atuação de Robin Williams, a mensagem sobre liberdade e individualidade, e o impacto emocional duradouro do filme. Muitos espectadores consideram o filme inspirador e capaz de provocar reflexões profundas sobre educação e autoridade.",
+  "n_validas": 27,
+  "n_analisadas": 27,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "parede_s": 125.1,
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "texto": "{\n  \"bucket\": \"positivas\",\n  \"temas\": [\n    {\n      \"tema\": \"Atuação de Robin Williams\",\n      \"mencoes_aproximadas\": 14,\n      \"n_reviews_analisadas\": 27,\n      \"exemplo_parafraseado\": \"A performance de Robin Williams é amplamente elogiada como um dos pontos mais fortes da obra, carregando humor, delicadeza e melancolia de forma equilibrada.\"\n    },\n    {\n      \"tema\": \"Mensagem sobre liberdade e individualidade\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 27,\n      \"exemplo_parafraseado\": \"O filme é visto como uma ode à liberdade e ao pensamento independente, incentivando a pessoa a viver de acordo com seus próprios valores.\"\n    },\n    {\n      \"tema\": \"Impacto emocional e duradouro\",\n      \"mencoes_aproximadas\": 11,\n      \"n_reviews_analisadas\": 27,\n      \"exemplo_parafraseado\": \"As reviews positivas destacam que o filme é capaz de provocar uma reação intensa e duradoura, deixando uma impressão forte mesmo após o término.\"\n    },\n    {\n      \"tema\": \"Educação e autoridade\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 27,\n      \"exemplo_parafraseado\": \"A crítica aborda como a educação pode ser uma ferramenta de controle ou de liberdade, comparando a escola ao sistema educacional conservador da época.\"\n    },\n    {\n      \"tema\": \"Ritmo e desenvolvimento da trama\",\n      \"mencoes_aproximadas\": 6,\n      \"n_reviews_analisadas\": 27,\n      \"exemplo_parafraseado\": \"Alguns espectadores mencionam que o filme mantém um ritmo envolvente na primeira metade, embora alguns considerem a terceira parte mais lenta.\"\n    },\n    {\n      \"tema\": \"Fotografia e direção\",\n      \"mencoes_aproximadas\": 5,\n      \"n_reviews_analisadas\": 27,\n      \"exemplo_parafraseado\": \"A fotografia e a direção são elogiadas por criar uma atmosfera visual marcante e contribuir para a construção emocional da história.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews positivas destacam a atuação de Robin Williams, a mensagem sobre liberdade e individualidade, e o impacto emocional duradouro do filme. Muitos espectadores consideram o filme inspirador e capaz de provocar reflexões profundas sobre educação e autoridade.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado-q6k",
+   "finish_reason": "stop",
+   "latencia_s": 125.12,
+   "leitura_prompt_s": 8.991,
+   "geracao_s": 103.298,
+   "carga_s": 10.75,
+   "prompt_eval_count": 5358,
+   "eval_count": 626
+  }
+ ],
+ "n_chamadas": 1,
+ "memoria": {
+  "ram_usada_gb": 10.9,
+  "ram_livre_min_gb": 4.29,
+  "ws_ollama_gb": 0.31,
+  "vram_gb": 2.41
+ },
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

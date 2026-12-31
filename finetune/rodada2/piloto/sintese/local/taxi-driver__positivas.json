@@ -1,0 +1,142 @@
+{
+ "lado": "local",
+ "modelo": "espectro-qwen3-8b-treinado-q6k",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado-q6k",
+  "gguf_sha256": "c6aa89e21732d73f7ee7cc319147a82ab5054d48fcc2bde83de964887b0c44ab"
+ },
+ "slug": "taxi-driver",
+ "bucket": "positivas",
+ "num_ctx": 11264,
+ "num_predict": 3000,
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "user_sha256": "9bd4a33b3cc2fe1a0c215a1d19ed0ca1a3d8d156e9fa5ef142f48f7cc544b697",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 9.64,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1708984375,
+  "limpa": true
+ },
+ "ts": "2026-12-31T17:43:45+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Isolamento e solidão",
+    "mencoes_aproximadas": 25,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews positivas destacam a solidão do protagonista como um tema central, retratando sua dificuldade de se conectar com outras pessoas e a sensação de estar sozinho mesmo em meio a uma cidade cheia.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Robert De Niro",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A atuação de Robert De Niro é amplamente elogiada como um dos pontos altos do filme, com reviews positivas considerando sua performance marcante e capaz de transmitir a complexidade do personagem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A atuação de Robert De Niro é amplamente elogiada como um dos pontos altos do filme, com muitas reviews positivas considerando sua performance marcante e capaz de transmitir a complexidade do personagem.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e atmosfera",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia e a atmosfera do filme são mencionadas como impressionantes, com destaque para a iluminação noturna de Nova York e a sensação de decadência e claustrofobia criadas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A fotografia e a atmosfera do filme são frequentemente mencionadas como impressionantes, com destaque para a iluminação noturna de Nova York e a sensação de decadência e claustrofobia criadas.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Música e trilha sonora",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A trilha sonora, especialmente a música jazz, é apontada como um elemento que contribui significativamente para o clima do filme, reforçando a atmosfera e a tensão emocional.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e desenvolvimento de personagem",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O roteiro e o desenvolvimento do personagem são elogiados, com reviews positivas destacando como a jornada de Travis é bem construída e como sua psicose é gradualmente revelada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O roteiro e o desenvolvimento do personagem são frequentemente elogiados, com muitas reviews positivas destacando como a jornada de Travis é bem construída e como sua psicose é gradualmente revelada.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Crítica social e violência",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews positivas apontam que o filme critica a sociedade e a violência, mostrando como a alienação e a falta de conexão humana levam à violência e à perda de sanidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas deste grupo destacam a solidão e o isolamento como temas centrais, além de elogios à atuação de Robert De Niro, à fotografia e à trilha sonora. Muitos espectadores consideram o filme uma obra-prima que aborda questões sociais de forma intensa e visualmente marcante.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "parede_s": 134.4,
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "texto": "{\n  \"bucket\": \"positivas\",\n  \"temas\": [\n    {\n      \"tema\": \"Isolamento e solidão\",\n      \"mencoes_aproximadas\": 25,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"As reviews positivas destacam a solidão do protagonista como um tema central, retratando sua dificuldade de se conectar com outras pessoas e a sensação de estar sozinho mesmo em meio a uma cidade cheia.\"\n    },\n    {\n      \"tema\": \"Atuação de Robert De Niro\",\n      \"mencoes_aproximadas\": 18,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A atuação de Robert De Niro é amplamente elogiada como um dos pontos altos do filme, com muitas reviews positivas considerando sua performance marcante e capaz de transmitir a complexidade do personagem.\"\n    },\n    {\n      \"tema\": \"Fotografia e atmosfera\",\n      \"mencoes_aproximadas\": 16,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A fotografia e a atmosfera do filme são frequentemente mencionadas como impressionantes, com destaque para a iluminação noturna de Nova York e a sensação de decadência e claustrofobia criadas.\"\n    },\n    {\n      \"tema\": \"Música e trilha sonora\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A trilha sonora, especialmente a música jazz, é apontada como um elemento que contribui significativamente para o clima do filme, reforçando a atmosfera e a tensão emocional.\"\n    },\n    {\n      \"tema\": \"Roteiro e desenvolvimento de personagem\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"O roteiro e o desenvolvimento do personagem são frequentemente elogiados, com muitas reviews positivas destacando como a jornada de Travis é bem construída e como sua psicose é gradualmente revelada.\"\n    },\n    {\n      \"tema\": \"Crítica social e violência\",\n      \"mencoes_aproximadas\": 9,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"As reviews positivas apontam que o filme critica a sociedade e a violência, mostrando como a alienação e a falta de conexão humana levam à violência e à perda de sanidade.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews positivas deste grupo destacam a solidão e o isolamento como temas centrais, além de elogios à atuação de Robert De Niro, à fotografia e à trilha sonora. Muitos espectadores consideram o filme uma obra-prima que aborda questões sociais de forma intensa e visualmente marcante.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado-q6k",
+   "finish_reason": "stop",
+   "latencia_s": 134.22,
+   "leitura_prompt_s": 11.864,
+   "geracao_s": 120.14,
+   "carga_s": 0.015,
+   "prompt_eval_count": 6942,
+   "eval_count": 714
+  }
+ ],
+ "n_chamadas": 1,
+ "memoria": {
+  "ram_usada_gb": 10.94,
+  "ram_livre_min_gb": 4.25,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.46
+ },
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

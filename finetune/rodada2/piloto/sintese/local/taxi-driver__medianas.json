@@ -1,0 +1,142 @@
+{
+ "lado": "local",
+ "modelo": "espectro-qwen3-8b-treinado-q6k",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado-q6k",
+  "gguf_sha256": "c6aa89e21732d73f7ee7cc319147a82ab5054d48fcc2bde83de964887b0c44ab"
+ },
+ "slug": "taxi-driver",
+ "bucket": "medianas",
+ "num_ctx": 11264,
+ "num_predict": 3000,
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "user_sha256": "157b420cf62fa416dbd6a02f6bc77b1ac7945ff7a5f62b725cae7175425e515f",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 9.64,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1708984375,
+  "limpa": true
+ },
+ "ts": "2026-12-31T17:41:29+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Excesso de violência e moralidade questionável",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas criticam a violência do protagonista e a moralidade ambígua da história, com espectadores encontrando a conduta do personagem repulsiva e sem sentido.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas criticam a violência do protagonista e a moralidade ambígua da história, com alguns espectadores encontrando a conduta do personagem repulsiva e sem sentido.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento e desenvolvimento da trama insuficiente",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo aponta que o filme se arrasta no meio do roteiro, com uma narrativa que não evolui de forma satisfatória e que poderia ter mais impacto.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e fotografia elogiadas",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As atuações e a fotografia são mencionadas como pontos fortes, com destaque para o trabalho de De Niro e a beleza visual do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As atuações e a fotografia são frequentemente mencionadas como pontos fortes, com destaque para o trabalho de De Niro e a beleza visual do filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de conexão emocional",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas não conseguiram se envolver emocionalmente com o protagonista, achando que sua jornada é vazia ou pouco convincente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas pessoas não conseguiram se envolver emocionalmente com o protagonista, achando que sua jornada é vazia ou pouco convincente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elogios à banda sonora",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A música é destacada como um dos aspectos mais marcantes, com espectadores considerando-a uma das melhores trilhas sonoras de todos os tempos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A música é destacada como um dos aspectos mais marcantes, com muitos considerando-a uma das melhores trilhas sonoras de todos os tempos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Percepção de superestimação",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca que o filme é superestimado, não justificando sua reputação de obra-prima e sendo considerado apenas bom, mas não excelente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam uma recepção mista, elogiando a fotografia, a banda sonora e a atuação de De Niro, mas criticando o ritmo lento, a violência excessiva e a falta de conexão emocional. Este grupo destaca que o filme não corresponde à sua fama e que a trama se desenvolve de forma insuficiente.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "parede_s": 135.9,
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "texto": "{\n  \"bucket\": \"medianas\",\n  \"temas\": [\n    {\n      \"tema\": \"Excesso de violência e moralidade questionável\",\n      \"mencoes_aproximadas\": 15,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Várias reviews medianas criticam a violência do protagonista e a moralidade ambígua da história, com alguns espectadores encontrando a conduta do personagem repulsiva e sem sentido.\"\n    },\n    {\n      \"tema\": \"Ritmo lento e desenvolvimento da trama insuficiente\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Este grupo aponta que o filme se arrasta no meio do roteiro, com uma narrativa que não evolui de forma satisfatória e que poderia ter mais impacto.\"\n    },\n    {\n      \"tema\": \"Atuações e fotografia elogiadas\",\n      \"mencoes_aproximadas\": 11,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"As atuações e a fotografia são frequentemente mencionadas como pontos fortes, com destaque para o trabalho de De Niro e a beleza visual do filme.\"\n    },\n    {\n      \"tema\": \"Falta de conexão emocional\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Muitas pessoas não conseguiram se envolver emocionalmente com o protagonista, achando que sua jornada é vazia ou pouco convincente.\"\n    },\n    {\n      \"tema\": \"Elogios à banda sonora\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A música é destacada como um dos aspectos mais marcantes, com muitos considerando-a uma das melhores trilhas sonoras de todos os tempos.\"\n    },\n    {\n      \"tema\": \"Percepção de superestimação\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Este grupo destaca que o filme é superestimado, não justificando sua reputação de obra-prima e sendo considerado apenas bom, mas não excelente.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews medianas apontam uma recepção mista, elogiando a fotografia, a banda sonora e a atuação de De Niro, mas criticando o ritmo lento, a violência excessiva e a falta de conexão emocional. Este grupo destaca que o filme não corresponde à sua fama e que a trama se desenvolve de forma insuficiente.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado-q6k",
+   "finish_reason": "stop",
+   "latencia_s": 135.91,
+   "leitura_prompt_s": 10.857,
+   "geracao_s": 112.223,
+   "carga_s": 10.74,
+   "prompt_eval_count": 6416,
+   "eval_count": 669
+  }
+ ],
+ "n_chamadas": 1,
+ "memoria": {
+  "ram_usada_gb": 12.0,
+  "ram_livre_min_gb": 3.19,
+  "ws_ollama_gb": 0.16,
+  "vram_gb": 2.45
+ },
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

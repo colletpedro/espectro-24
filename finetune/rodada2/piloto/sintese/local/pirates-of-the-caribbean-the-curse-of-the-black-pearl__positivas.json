@@ -1,0 +1,155 @@
+{
+ "lado": "local",
+ "modelo": "espectro-qwen3-8b-treinado-q6k",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado-q6k",
+  "gguf_sha256": "c6aa89e21732d73f7ee7cc319147a82ab5054d48fcc2bde83de964887b0c44ab"
+ },
+ "slug": "pirates-of-the-caribbean-the-curse-of-the-black-pearl",
+ "bucket": "positivas",
+ "num_ctx": 17408,
+ "num_predict": 3000,
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "user_sha256": "faacad28e9b010ebe307ab73c5716999a7bd8d26d61c7860f9d0c84551ae5a74",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 9.64,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1708984375,
+  "limpa": true
+ },
+ "ts": "2026-12-31T17:59:50+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Roteiro e trama simples e divertida",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "Reviews destacam que a trama é simples e envolvente, com uma estrutura linear que ainda consegue surpreender por meio de reviravoltas e personagens memoráveis.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews destacam que a trama é simples e envolvente, com uma estrutura linear que ainda consegue surpreender por meio de reviravoltas e personagens memoráveis.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Johnny Depp",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "Espectadores elogiam a atuação de Johnny Depp como o capitão Jack Sparrow, considerando-a um dos melhores momentos do filme e uma performance carismática e única.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos espectadores elogiam a atuação de Johnny Depp como o capitão Jack Sparrow, considerando-a um dos melhores momentos do filme e uma performance carismática e única.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor e charme do protagonista",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "O humor e o carisma de Jack Sparrow são mencionados como pontos fortes, capazes de tornar cada cena divertida e envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O humor e o carisma de Jack Sparrow são frequentemente mencionados como pontos fortes, capazes de tornar cada cena divertida e envolvente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Efeitos visuais e qualidade técnica",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "A qualidade dos efeitos visuais, a fotografia e o design de produção são elogiados, especialmente os efeitos de CGI que se mantêm impecáveis mesmo após décadas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e duração",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "Reviews apontam que o filme é longo e poderia ser mais conciso, com certos trechos que arrastam o ritmo, embora a maioria ainda o considere divertido.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews apontam que o filme é longo e poderia ser mais conciso, com alguns trechos que arrastam o ritmo, embora a maioria ainda o considere divertido.",
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Cultura de piratas e fantasia",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "O filme é visto como um clássico da ficção fantástica e da aventura pirata, com uma atmosfera única e uma abordagem criativa que mistura fantasia e ação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a combinação de humor, ação e qualidade técnica como os principais pontos fortes do filme. A atuação de Johnny Depp é amplamente elogiada, e muitos espectadores ainda o consideram um dos melhores filmes de ação e fantasia de todos os tempos.",
+  "n_validas": 27,
+  "n_analisadas": 27,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "recusado_sem_ganho",
+ "parede_s": 322.2,
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "texto": "{\n  \"bucket\": \"positivas\",\n  \"temas\": [\n    {\n      \"tema\": \"Roteiro e trama simples e divertida\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 27,\n      \"exemplo_parafraseado\": \"Várias reviews destacam que a trama é simples e envolvente, com uma estrutura linear que ainda consegue surpreender por meio de reviravoltas e personagens memoráveis.\"\n    },\n    {\n      \"tema\": \"Atuação de Johnny Depp\",\n      \"mencoes_aproximadas\": 9,\n      \"n_reviews_analisadas\": 27,\n      \"exemplo_parafraseado\": \"Muitos espectadores elogiam a atuação de Johnny Depp como o capitão Jack Sparrow, considerando-a um dos melhores momentos do filme e uma performance carismática e única.\"\n    },\n    {\n      \"tema\": \"Humor e charme do protagonista\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 27,\n      \"exemplo_parafraseado\": \"O humor e o carisma de Jack Sparrow são frequentemente mencionados como pontos fortes, capazes de tornar cada cena divertida e envolvente.\"\n    },\n    {\n      \"tema\": \"Efeitos visuais e qualidade técnica\",\n      \"mencoes_aproximadas\": 7,\n      \"n_reviews_analisadas\": 27,\n      \"exemplo_parafraseado\": \"A qualidade dos efeitos visuais, a fotografia e o design de produção são elogiados, especialmente os efeitos de CGI que se mantêm impecáveis mesmo após décadas.\"\n    },\n    {\n      \"tema\": \"Ritmo e duração\",\n      \"mencoes_aproximadas\": 6,\n      \"n_reviews_analisadas\": 27,\n      \"exemplo_parafraseado\": \"Algumas reviews apontam que o filme é longo e poderia ser mais conciso, com alguns trechos que arrastam o ritmo, embora a maioria ainda o considere divertido.\"\n    },\n    {\n      \"tema\": \"Cultura de piratas e fantasia\",\n      \"mencoes_aproximadas\": 5,\n      \"n_reviews_analisadas\": 27,\n      \"exemplo_parafraseado\": \"O filme é visto como um clássico da ficção fantástica e da aventura pirata, com uma atmosfera única e uma abordagem criativa que mistura fantasia e ação.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews positivas destacam a combinação de humor, ação e qualidade técnica como os principais pontos fortes do filme. A atuação de Johnny Depp é amplamente elogiada, e muitos espectadores ainda o consideram um dos melhores filmes de ação e fantasia de todos os tempos.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado-q6k",
+   "finish_reason": "stop",
+   "latencia_s": 166.01,
+   "leitura_prompt_s": 21.939,
+   "geracao_s": 131.148,
+   "carga_s": 10.802,
+   "prompt_eval_count": 12047,
+   "eval_count": 671
+  },
+  {
+   "reforco": true,
+   "system_sha256": "d40283e7715099f644346f16f332e2830f192ccd19f1ac7bbc3deb047026a20d",
+   "texto": "{\n  \"bucket\": \"positivas\",\n  \"temas\": [\n    {\n      \"tema\": \"Roteiro e trama simples e divertida\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 27,\n      \"exemplo_parafraseado\": \"Muitos espectadores descrevem a história como simples e linear, mas capaz de surpreender diversas vezes, com uma trama envolvente que mantém a atenção sem exigir complexidade excessiva.\"\n    },\n    {\n      \"tema\": \"Atuações, especialmente de Johnny Depp\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 27,\n      \"exemplo_parafraseado\": \"A performance de Johnny Depp como Jack Sparrow é amplamente elogiada, com destaque para seu carisma, expressividade e capacidade de tornar cada cena divertida e memorável.\"\n    },\n    {\n      \"tema\": \"Efeitos visuais e práticas de produção\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 27,\n      \"exemplo_parafraseado\": \"Os efeitos visuais, incluindo os de CGI, são frequentemente mencionados como impressionantes e bem executados, com alguns considerando que resistiram ao teste do tempo.\"\n    },\n    {\n      \"tema\": \"Humor e ritmo\",\n      \"mencoes_aproximadas\": 7,\n      \"n_reviews_analisadas\": 27,\n      \"exemplo_parafraseado\": \"O filme é descrito como uma mistura divertida de humor e ação, com uma trilha sonora que reforça o tom leve e o ritmo acelerado.\"\n    },\n    {\n      \"tema\": \"Duração e ritmo\",\n      \"mencoes_aproximadas\": 5,\n      \"n_reviews_analisadas\": 27,\n      \"exemplo_parafraseado\": \"Alguns espectadores apontam que o filme é longo e que certas sequências poderiam ser mais curtas, resultando em momentos de ritmo lento.\"\n    },\n    {\n      \"tema\": \"Romance e personagens secundários\",\n      \"mencoes_aproximadas\": 5,\n      \"n_reviews_analisadas\": 27,\n      \"exemplo_parafraseado\": \"A subtrama romântica é mencionada com mistos de opiniões, sendo algumas vezes criticada por ser pouco desenvolvida, enquanto outros elogiam o químico entre os personagens principais.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews positivas destacam o filme como um clássico da ação e fantasia, elogiando a atuação de Johnny Depp, os efeitos visuais e o humor. Apesar de alguns apontarem que a duração poderia ser ajustada, a maioria considera o filme divertido e envolvente.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado-q6k",
+   "finish_reason": "stop",
+   "latencia_s": 156.02,
+   "leitura_prompt_s": 20.538,
+   "geracao_s": 133.168,
+   "carga_s": 0.015,
+   "prompt_eval_count": 12175,
+   "eval_count": 680
+  }
+ ],
+ "n_chamadas": 2,
+ "memoria": {
+  "ram_usada_gb": 12.09,
+  "ram_livre_min_gb": 3.1,
+  "ws_ollama_gb": 0.24,
+  "vram_gb": 2.48
+ },
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

@@ -1,0 +1,155 @@
+{
+ "lado": "local",
+ "modelo": "espectro-qwen3-8b-treinado-q6k",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado-q6k",
+  "gguf_sha256": "c6aa89e21732d73f7ee7cc319147a82ab5054d48fcc2bde83de964887b0c44ab"
+ },
+ "slug": "tenet",
+ "bucket": "positivas",
+ "num_ctx": 12288,
+ "num_predict": 3000,
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "user_sha256": "2bbcfd824626e61b46847f7338e3b6146ab59ffad683f056a9fb3f79edfe0ba7",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 9.64,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1708984375,
+  "limpa": true
+ },
+ "ts": "2026-12-31T17:55:15+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Confusão e complexidade da trama",
+    "mencoes_aproximadas": 30,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores consideram o filme extremamente confuso, exigindo atenção e reprises para acompanhar a trama, embora reconheçam que a complexidade é parte do atrativo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos espectadores consideram o filme extremamente confuso, exigindo atenção e reprises para acompanhar a trama, embora reconheçam que a complexidade é parte do atrativo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Sequências de ação e efeitos práticos",
+    "mencoes_aproximadas": 25,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As ações são amplamente elogiadas, sendo descritas como impressionantes e bem filmadas, com destaque para os efeitos práticos que impressionam a todos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e elenco",
+    "mencoes_aproximadas": 20,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As atuações são mencionadas como um ponto positivo, com elogios ao desempenho de Robert Pattinson e John David Washington, embora espectadores apontem que o elenco não é o melhor de Nolan.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As atuações são frequentemente mencionadas como um ponto positivo, com elogios ao desempenho de Robert Pattinson e John David Washington, embora alguns apontem que o elenco não é o melhor de Nolan.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e exposição",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O roteiro é criticado por ser cheio de exposição e difícil de seguir, com espectadores sentindo que a trama não se aprofunda o suficiente para sustentar o conceito.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O roteiro é criticado por ser cheio de exposição e difícil de seguir, com alguns espectadores sentindo que a trama não se aprofunda o suficiente para sustentar o conceito.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e design de som",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A trilha sonora é elogiada, sendo considerada um dos pontos altos do filme, e o design de som é mencionado como imersivo e envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A trilha sonora é frequentemente elogiada, sendo considerada um dos pontos altos do filme, e o design de som é mencionado como imersivo e envolvente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Experiência no cinema e reprises",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas recomendam assistir ao filme em sessão de cinema para aproveitar a experiência visual e sonora, e espectadores dizem que a reprise aumenta a compreensão e o apreço.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias pessoas recomendam assistir ao filme em sessão de cinema para aproveitar a experiência visual e sonora, e muitos dizem que a reprise aumenta a compreensão e o apreço.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam o filme como um espetáculo visual e de ação impressionante, apesar da complexidade e confusão da trama. Muitos apreciam a originalidade do conceito e a ousadia de Nolan, mesmo reconhecendo que a trama exige atenção e reprises.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "parede_s": 274.8,
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "texto": "{\n  \"bucket\": \"positivas\",\n  \"temas\": [\n    {\n      \"tema\": \"Confusão e complexidade da trama\",\n      \"mencoes_aproximadas\": 30,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Muitos espectadores relatam que o filme é difícil de entender na primeira vista, com uma trama complexa e uma exposição excessiva que torna a experiência confusa, embora alguns achem que a compreensão melhora com reprises.\"\n    },\n    {\n      \"tema\": \"Sequências de ação impressionantes\",\n      \"mencoes_aproximadas\": 25,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"As cenas de ação são amplamente elogiadas, sendo consideradas algumas das melhores do diretor, com criatividade e execução prática que deixam impressionado.\"\n    },\n    {\n      \"tema\": \"Fotografia e efeitos práticos\",\n      \"mencoes_aproximadas\": 18,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A fotografia e os efeitos práticos são frequentemente destacados como pontos fortes, com uma direção visual que impressiona e uma execução técnica que se destaca.\"\n    },\n    {\n      \"tema\": \"Atuações do elenco\",\n      \"mencoes_aproximadas\": 15,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"As atuações são mencionadas positivamente, com elogios especialmente a Robert Pattinson e John David Washington, embora alguns apontem que os personagens principais não são suficientemente carismáticos.\"\n    },\n    {\n      \"tema\": \"Trilha sonora e design de som\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A trilha sonora e o design de som são destacados como elementos que elevam a experiência, sendo descritos como intensos e memoráveis.\"\n    },\n    {\n      \"tema\": \"Experiência de reexperiência e reprises\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Várias reviews mencionam que a experiência melhora com reprises, permitindo uma maior compreensão e apreciação dos detalhes complexos do filme.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews positivas destacam a confusão e a complexidade da trama como desafios, mas também a elogiam por ser original e ambiciosa. As sequências de ação são amplamente elogiadas, e a fotografia e os efeitos práticos são frequentemente mencionados como pontos altos. A trilha sonora e as atuações também recebem reconhecimento, embora alguns apontem que os personagens principais não são suficientemente carismáticos. A experiência é frequentemente recomendada para reprises, com muitos espectadores sentindo que a compreensão melhora com a repetição.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado-q6k",
+   "finish_reason": "stop",
+   "latencia_s": 142.31,
+   "leitura_prompt_s": 12.934,
+   "geracao_s": 127.138,
+   "carga_s": 0.005,
+   "prompt_eval_count": 7646,
+   "eval_count": 750
+  },
+  {
+   "reforco": true,
+   "system_sha256": "d40283e7715099f644346f16f332e2830f192ccd19f1ac7bbc3deb047026a20d",
+   "texto": "{\n  \"bucket\": \"positivas\",\n  \"temas\": [\n    {\n      \"tema\": \"Confusão e complexidade da trama\",\n      \"mencoes_aproximadas\": 30,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Muitos espectadores consideram o filme extremamente confuso, exigindo atenção e reprises para acompanhar a trama, embora reconheçam que a complexidade é parte do atrativo.\"\n    },\n    {\n      \"tema\": \"Sequências de ação e efeitos práticos\",\n      \"mencoes_aproximadas\": 25,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"As ações são amplamente elogiadas, sendo descritas como impressionantes e bem filmadas, com destaque para os efeitos práticos que impressionam a todos.\"\n    },\n    {\n      \"tema\": \"Atuações e elenco\",\n      \"mencoes_aproximadas\": 20,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"As atuações são frequentemente mencionadas como um ponto positivo, com elogios ao desempenho de Robert Pattinson e John David Washington, embora alguns apontem que o elenco não é o melhor de Nolan.\"\n    },\n    {\n      \"tema\": \"Roteiro e exposição\",\n      \"mencoes_aproximadas\": 18,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"O roteiro é criticado por ser cheio de exposição e difícil de seguir, com alguns espectadores sentindo que a trama não se aprofunda o suficiente para sustentar o conceito.\"\n    },\n    {\n      \"tema\": \"Trilha sonora e design de som\",\n      \"mencoes_aproximadas\": 15,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A trilha sonora é frequentemente elogiada, sendo considerada um dos pontos altos do filme, e o design de som é mencionado como imersivo e envolvente.\"\n    },\n    {\n      \"tema\": \"Experiência no cinema e reprises\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Várias pessoas recomendam assistir ao filme em sessão de cinema para aproveitar a experiência visual e sonora, e muitos dizem que a reprise aumenta a compreensão e o apreço.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews positivas destacam o filme como um espetáculo visual e de ação impressionante, apesar da complexidade e confusão da trama. Muitos apreciam a originalidade do conceito e a ousadia de Nolan, mesmo reconhecendo que a trama exige atenção e reprises.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado-q6k",
+   "finish_reason": "stop",
+   "latencia_s": 132.45,
+   "leitura_prompt_s": 11.984,
+   "geracao_s": 118.25,
+   "carga_s": 0.005,
+   "prompt_eval_count": 7774,
+   "eval_count": 695
+  }
+ ],
+ "n_chamadas": 2,
+ "memoria": {
+  "ram_usada_gb": 12.37,
+  "ram_livre_min_gb": 2.82,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.48
+ },
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

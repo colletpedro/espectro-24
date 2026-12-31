@@ -1,0 +1,142 @@
+{
+ "lado": "local",
+ "modelo": "espectro-qwen3-8b-treinado-q6k",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado-q6k",
+  "gguf_sha256": "c6aa89e21732d73f7ee7cc319147a82ab5054d48fcc2bde83de964887b0c44ab"
+ },
+ "slug": "elite-squad-the-enemy-within",
+ "bucket": "negativas",
+ "num_ctx": 12288,
+ "num_predict": 3000,
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "user_sha256": "ad7fea49da181480e599044ed94530fcb1d15d358aea3416236ccef75558ff87",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 9.64,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1708984375,
+  "limpa": true
+ },
+ "ts": "2026-12-31T17:53:04+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Falta de crítica e pensamento político",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que o filme não consegue articular uma crítica política consistente, recorrendo apenas a frases genéricas como o sistema é foda, sem desenvolver ideias profundas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": true,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que o filme não consegue articular uma crítica política consistente, recorrendo apenas a frases genéricas como o sistema é foda, sem desenvolver ideias profundas.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Retrato caricato e simplista do sistema",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticas reclamam que o filme apresenta uma visão caricata e simplificada do sistema político, que não consegue engajar de forma realista e apenas repete o discurso fácil.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas críticas reclamam que o filme apresenta uma visão caricata e simplificada do sistema político, que não consegue engajar de forma realista e apenas repete o discurso fácil.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Voz-off didático e irritante",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores consideram o voz-off excessivamente didático e irritante, parecendo uma tentativa de explicar o filme para um público considerado ignorante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos espectadores consideram o voz-off excessivamente didático e irritante, parecendo uma tentativa de explicar o filme para um público considerado ignorante.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Retrato do protagonista como anti-herói",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Há críticas que afirmam que o filme humaniza demais o protagonista, perdendo a complexidade e o tom ambíguo que caracterizavam a obra anterior.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro fraco e narrativa lenta",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que o roteiro é fraco, com uma narrativa lenta e sem propósito claro, e que a história se arrasta sem trazer algo novo ao gênero.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que o roteiro é fraco, com uma narrativa lenta e sem propósito claro, e que a história se arrasta sem trazer algo novo ao gênero.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação desfavorável com o primeiro filme",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticas destacam que este filme é considerado pior que o primeiro, com problemas semelhantes que não foram resolvidos e um resultado decepcionante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas críticas destacam que este filme é considerado pior que o primeiro, com problemas semelhantes que não foram resolvidos e um resultado decepcionante.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas destacam uma crítica generalizada à falta de profundidade política, ao retrato simplista do sistema e ao voz-off didático. Este grupo também compara desfavoravelmente o filme ao primeiro, considerando-o menos envolvente e com roteiro fraco.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "parede_s": 130.6,
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "texto": "{\n  \"bucket\": \"negativas\",\n  \"temas\": [\n    {\n      \"tema\": \"Falta de crítica e pensamento político\",\n      \"mencoes_aproximadas\": 15,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Várias reviews apontam que o filme não consegue articular uma crítica política consistente, recorrendo apenas a frases genéricas como 'o sistema é foda', sem desenvolver ideias profundas.\"\n    },\n    {\n      \"tema\": \"Retrato caricato e simplista do sistema\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Algumas críticas reclamam que o filme apresenta uma visão caricata e simplificada do sistema político, que não consegue engajar de forma realista e apenas repete o discurso fácil.\"\n    },\n    {\n      \"tema\": \"Voz-off didático e irritante\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Muitos espectadores consideram o voz-off excessivamente didático e irritante, parecendo uma tentativa de explicar o filme para um público considerado ignorante.\"\n    },\n    {\n      \"tema\": \"Retrato do protagonista como anti-herói\",\n      \"mencoes_aproximadas\": 9,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Há críticas que afirmam que o filme humaniza demais o protagonista, perdendo a complexidade e o tom ambíguo que caracterizavam a obra anterior.\"\n    },\n    {\n      \"tema\": \"Roteiro fraco e narrativa lenta\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Várias reviews apontam que o roteiro é fraco, com uma narrativa lenta e sem propósito claro, e que a história se arrasta sem trazer algo novo ao gênero.\"\n    },\n    {\n      \"tema\": \"Comparação desfavorável com o primeiro filme\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Muitas críticas destacam que este filme é considerado pior que o primeiro, com problemas semelhantes que não foram resolvidos e um resultado decepcionante.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews negativas destacam uma crítica generalizada à falta de profundidade política, ao retrato simplista do sistema e ao voz-off didático. Este grupo também compara desfavoravelmente o filme ao primeiro, considerando-o menos envolvente e com roteiro fraco.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado-q6k",
+   "finish_reason": "stop",
+   "latencia_s": 130.41,
+   "leitura_prompt_s": 12.955,
+   "geracao_s": 115.198,
+   "carga_s": 0.014,
+   "prompt_eval_count": 7648,
+   "eval_count": 678
+  }
+ ],
+ "n_chamadas": 1,
+ "memoria": {
+  "ram_usada_gb": 11.14,
+  "ram_livre_min_gb": 4.05,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.48
+ },
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

@@ -1,0 +1,142 @@
+{
+ "lado": "local",
+ "modelo": "espectro-qwen3-8b-treinado-q6k",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado-q6k",
+  "gguf_sha256": "c6aa89e21732d73f7ee7cc319147a82ab5054d48fcc2bde83de964887b0c44ab"
+ },
+ "slug": "pirates-of-the-caribbean-the-curse-of-the-black-pearl",
+ "bucket": "negativas",
+ "num_ctx": 8192,
+ "num_predict": 3000,
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "user_sha256": "67158a33afeb6fa74534c22fdbf1b89f1b8fca43df6aa671408555153f0254be",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 9.64,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1708984375,
+  "limpa": true
+ },
+ "ts": "2026-12-31T17:06:47+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e duração excessiva",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "Reviews negativas reclamam que o filme se arrasta demais, com longos períodos em que nada parece acontecer, tornando a experiência entediante e arrastada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews negativas reclamam que o filme se arrasta demais, com longos períodos em que nada parece acontecer, tornando a experiência entediante e arrastada.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Johnny Depp",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "A performance de Johnny Depp é criticada como irritante, caricata e sem nexo, com seu estilo exagerado e sem graça tornando a parte dele do filme difícil de assistir.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A performance de Johnny Depp é frequentemente criticada como irritante, caricata e sem nexo, com seu estilo exagerado e sem graça tornando a parte dele do filme difícil de assistir.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro fraco e falta de arcos",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "O roteiro é descrito como previsível, sem desenvolvimento de personagens ou arcos emocionantes, com uma trama que parece ser apenas uma sequência de eventos sem conexão real.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor e tom sem graça",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "O humor do filme é considerado forçado e sem piadas engraçadas, com momentos que soam deslocados e que não geram risadas, tornando a parte humorística tediosa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de profundidade e crítica",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "Reviews apontam que o filme carece de uma crítica social ou política significativa, sendo visto apenas como uma aventura sem reflexão ou mensagens importantes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews apontam que o filme carece de uma crítica social ou política significativa, sendo visto apenas como uma aventura sem reflexão ou mensagens importantes.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Efeitos práticos e CGI antiquados",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "Os efeitos visuais são criticados como datados e mal executados, com uma qualidade que soa inferior a filmes posteriores e que pode desgastar a experiência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas apontam para uma experiência arrastada, com ritmo lento e duração excessiva, além de uma atuação de Johnny Depp considerada irritante e um roteiro previsível e sem profundidade. Este grupo também critica o humor forçado e os efeitos práticos antiquados, contribuindo para uma recepção desfavorável.",
+  "n_validas": 22,
+  "n_analisadas": 22,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "parede_s": 152.8,
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "texto": "{\n  \"bucket\": \"negativas\",\n  \"temas\": [\n    {\n      \"tema\": \"Ritmo lento e duração excessiva\",\n      \"mencoes_aproximadas\": 11,\n      \"n_reviews_analisadas\": 22,\n      \"exemplo_parafraseado\": \"Várias reviews negativas reclamam que o filme se arrasta demais, com longos períodos em que nada parece acontecer, tornando a experiência entediante e arrastada.\"\n    },\n    {\n      \"tema\": \"Atuação de Johnny Depp\",\n      \"mencoes_aproximadas\": 9,\n      \"n_reviews_analisadas\": 22,\n      \"exemplo_parafraseado\": \"A performance de Johnny Depp é frequentemente criticada como irritante, caricata e sem nexo, com seu estilo exagerado e sem graça tornando a parte dele do filme difícil de assistir.\"\n    },\n    {\n      \"tema\": \"Roteiro fraco e falta de arcos\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 22,\n      \"exemplo_parafraseado\": \"O roteiro é descrito como previsível, sem desenvolvimento de personagens ou arcos emocionantes, com uma trama que parece ser apenas uma sequência de eventos sem conexão real.\"\n    },\n    {\n      \"tema\": \"Humor e tom sem graça\",\n      \"mencoes_aproximadas\": 6,\n      \"n_reviews_analisadas\": 22,\n      \"exemplo_parafraseado\": \"O humor do filme é considerado forçado e sem piadas engraçadas, com momentos que soam deslocados e que não geram risadas, tornando a parte humorística tediosa.\"\n    },\n    {\n      \"tema\": \"Falta de profundidade e crítica\",\n      \"mencoes_aproximadas\": 5,\n      \"n_reviews_analisadas\": 22,\n      \"exemplo_parafraseado\": \"Algumas reviews apontam que o filme carece de uma crítica social ou política significativa, sendo visto apenas como uma aventura sem reflexão ou mensagens importantes.\"\n    },\n    {\n      \"tema\": \"Efeitos práticos e CGI antiquados\",\n      \"mencoes_aproximadas\": 4,\n      \"n_reviews_analisadas\": 22,\n      \"exemplo_parafraseado\": \"Os efeitos visuais são criticados como datados e mal executados, com uma qualidade que soa inferior a filmes posteriores e que pode desgastar a experiência.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews negativas apontam para uma experiência arrastada, com ritmo lento e duração excessiva, além de uma atuação de Johnny Depp considerada irritante e um roteiro previsível e sem profundidade. Este grupo também critica o humor forçado e os efeitos práticos antiquados, contribuindo para uma recepção desfavorável.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado-q6k",
+   "finish_reason": "stop",
+   "latencia_s": 152.72,
+   "leitura_prompt_s": 6.495,
+   "geracao_s": 144.028,
+   "carga_s": 0.014,
+   "prompt_eval_count": 3838,
+   "eval_count": 686
+  }
+ ],
+ "n_chamadas": 1,
+ "memoria": {
+  "ram_usada_gb": 11.02,
+  "ram_livre_min_gb": 4.17,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.38
+ },
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

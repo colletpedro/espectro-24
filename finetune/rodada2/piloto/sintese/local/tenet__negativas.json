@@ -1,0 +1,155 @@
+{
+ "lado": "local",
+ "modelo": "espectro-qwen3-8b-treinado-q6k",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado-q6k",
+  "gguf_sha256": "c6aa89e21732d73f7ee7cc319147a82ab5054d48fcc2bde83de964887b0c44ab"
+ },
+ "slug": "tenet",
+ "bucket": "negativas",
+ "num_ctx": 9216,
+ "num_predict": 3000,
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "user_sha256": "8f698b9f9b96b9fde01aaf76fa1cab2734b23183120e8de08cfdc27bd32b9951",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 9.64,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1708984375,
+  "limpa": true
+ },
+ "ts": "2026-12-31T17:17:54+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Roteiro confuso e sem sentido",
+    "mencoes_aproximadas": 25,
+    "n_reviews_analisadas": 31,
+    "exemplo_parafraseado": "O roteiro é descrito como confuso, com diálogos sem propósito e cenas que parecem se arrastar sem uma narrativa clara, deixando o espectador sem entender o que está acontecendo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens sem profundidade e interesse",
+    "mencoes_aproximadas": 20,
+    "n_reviews_analisadas": 31,
+    "exemplo_parafraseado": "Os personagens são criticados por serem vazios, sem desenvolvimento emocional ou carisma, e parecem apenas serem usados para avançar a trama em vez de serem pessoas que o público possa se importar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Os personagens são frequentemente criticados por serem vazios, sem desenvolvimento emocional ou carisma, e parecem apenas serem usados para avançar a trama em vez de serem pessoas que o público possa se importar.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo acelerado e cansativo",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 31,
+    "exemplo_parafraseado": "O ritmo é considerado muito rápido e desgastante, com cenas que se sucedem sem dar tempo para o espectador acompanhar ou absorver a informação, resultando em uma experiência cansativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações fracassadas",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 31,
+    "exemplo_parafraseado": "A atuação de John David Washington é criticada como rígida e sem carisma, e a presença de Robert Pattinson, apesar de certos elogios, é vista como pouco desenvolvida e sem impacto.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A atuação de John David Washington é frequentemente criticada como rígida e sem carisma, e a presença de Robert Pattinson, apesar de alguns elogios, é vista como pouco desenvolvida e sem impacto.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e mixagem ruins",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 31,
+    "exemplo_parafraseado": "A trilha sonora e a mixagem são mencionadas como problemáticas, com a música de fundo muito alta e o diálogo inaudível em certos momentos, causando desconforto e dificultando a compreensão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A trilha sonora e a mixagem são mencionadas como problemáticas, com a música de fundo muito alta e o diálogo inaudível em muitos momentos, causando desconforto e dificultando a compreensão.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Uso excessivo do tempo invertido",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 31,
+    "exemplo_parafraseado": "O uso do tempo invertido é criticado como arrastado e pouco interessante, com cenas que parecem simplesmente serem reproduzidas em reverso sem uma motivação clara ou uma execução envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas destacam principalmente um roteiro confuso e sem sentido, personagens sem profundidade e um ritmo acelerado que torna a experiência cansativa. Além disso, muitos espectadores criticam as atuações, especialmente a de John David Washington, e a trilha sonora e a mixagem, que prejudicam a experiência.",
+  "n_validas": 31,
+  "n_analisadas": 31,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "parede_s": 263.8,
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "texto": "{\n  \"bucket\": \"negativas\",\n  \"temas\": [\n    {\n      \"tema\": \"Roteiro confuso e difícil de acompanhar\",\n      \"mencoes_aproximadas\": 25,\n      \"n_reviews_analisadas\": 31,\n      \"exemplo_parafraseado\": \"As reviews negativas apontam que a trama é tão confusa e desorganizada que, mesmo com a proposta de não entender, é difícil seguir o que acontece e quais são as conexões entre as cenas.\"\n    },\n    {\n      \"tema\": \"Personagens sem profundidade e interesse\",\n      \"mencoes_aproximadas\": 22,\n      \"n_reviews_analisadas\": 31,\n      \"exemplo_parafraseado\": \"Muitas críticas negativas reclamam que todos os personagens são vazios, sem personalidade ou motivações, servindo apenas para avançar a trama em vez de serem pessoas que o público possa se importar.\"\n    },\n    {\n      \"tema\": \"Ritmo acelerado e cansativo\",\n      \"mencoes_aproximadas\": 18,\n      \"n_reviews_analisadas\": 31,\n      \"exemplo_parafraseado\": \"Este grupo descreve o filme como um ritmo tão rápido que torna a experiência cansativa, com a sensação de que não há tempo para absorver o que está acontecendo, levando muitos a desistirem.\"\n    },\n    {\n      \"tema\": \"Atuações fracassadas, especialmente de John David Washington\",\n      \"mencoes_aproximadas\": 14,\n      \"n_reviews_analisadas\": 31,\n      \"exemplo_parafraseado\": \"As reviews negativas criticam a atuação do protagonista, chamando-a de sem vida e sem carisma, e também mencionam a falta de talento do ator como um problema maior para o filme.\"\n    },\n    {\n      \"tema\": \"Trilha sonora e mix de áudio ruins\",\n      \"mencoes_aproximadas\": 11,\n      \"n_reviews_analisadas\": 31,\n      \"exemplo_parafraseado\": \"Várias críticas negativas apontam que a música de fundo é excessivamente alta e que o diálogo fica quase inaudível, causando desconforto e dificultando a compreensão da história.\"\n    },\n    {\n      \"tema\": \"Roteiro cheio de exposição desnecessária e diálogos fracos\",\n      \"mencoes_aproximadas\": 9,\n      \"n_reviews_analisadas\": 31,\n      \"exemplo_parafraseado\": \"As reviews destacam que o roteiro gasta muito tempo explicando regras do mundo invertido, mas essas explicações não são eficazes e que os diálogos soam pretensiosos e sem inspiração.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews negativas destacam principalmente o roteiro confuso e sem sentido, personagens vazios, ritmo arrastado e atuações fracassadas, especialmente a de John David Washington. A trilha sonora e o mix também são criticados como prejudiciais à experiência.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado-q6k",
+   "finish_reason": "stop",
+   "latencia_s": 132.53,
+   "leitura_prompt_s": 8.973,
+   "geracao_s": 121.396,
+   "carga_s": 0.005,
+   "prompt_eval_count": 5227,
+   "eval_count": 733
+  },
+  {
+   "reforco": true,
+   "system_sha256": "56aedb439900876b3465347503ff1c63324c27e1bf21dff44092205f0930877f",
+   "texto": "{\n  \"bucket\": \"negativas\",\n  \"temas\": [\n    {\n      \"tema\": \"Roteiro confuso e sem sentido\",\n      \"mencoes_aproximadas\": 25,\n      \"n_reviews_analisadas\": 31,\n      \"exemplo_parafraseado\": \"O roteiro é descrito como confuso, com diálogos sem propósito e cenas que parecem se arrastar sem uma narrativa clara, deixando o espectador sem entender o que está acontecendo.\"\n    },\n    {\n      \"tema\": \"Personagens sem profundidade e interesse\",\n      \"mencoes_aproximadas\": 20,\n      \"n_reviews_analisadas\": 31,\n      \"exemplo_parafraseado\": \"Os personagens são frequentemente criticados por serem vazios, sem desenvolvimento emocional ou carisma, e parecem apenas serem usados para avançar a trama em vez de serem pessoas que o público possa se importar.\"\n    },\n    {\n      \"tema\": \"Ritmo acelerado e cansativo\",\n      \"mencoes_aproximadas\": 18,\n      \"n_reviews_analisadas\": 31,\n      \"exemplo_parafraseado\": \"O ritmo é considerado muito rápido e desgastante, com cenas que se sucedem sem dar tempo para o espectador acompanhar ou absorver a informação, resultando em uma experiência cansativa.\"\n    },\n    {\n      \"tema\": \"Atuações fracassadas\",\n      \"mencoes_aproximadas\": 15,\n      \"n_reviews_analisadas\": 31,\n      \"exemplo_parafraseado\": \"A atuação de John David Washington é frequentemente criticada como rígida e sem carisma, e a presença de Robert Pattinson, apesar de alguns elogios, é vista como pouco desenvolvida e sem impacto.\"\n    },\n    {\n      \"tema\": \"Trilha sonora e mixagem ruins\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 31,\n      \"exemplo_parafraseado\": \"A trilha sonora e a mixagem são mencionadas como problemáticas, com a música de fundo muito alta e o diálogo inaudível em muitos momentos, causando desconforto e dificultando a compreensão.\"\n    },\n    {\n      \"tema\": \"Uso excessivo do tempo invertido\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 31,\n      \"exemplo_parafraseado\": \"O uso do tempo invertido é criticado como arrastado e pouco interessante, com cenas que parecem simplesmente serem reproduzidas em reverso sem uma motivação clara ou uma execução envolvente.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews negativas destacam principalmente um roteiro confuso e sem sentido, personagens sem profundidade e um ritmo acelerado que torna a experiência cansativa. Além disso, muitos espectadores criticam as atuações, especialmente a de John David Washington, e a trilha sonora e a mixagem, que prejudicam a experiência.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado-q6k",
+   "finish_reason": "stop",
+   "latencia_s": 131.17,
+   "leitura_prompt_s": 7.58,
+   "geracao_s": 121.393,
+   "carga_s": 0.005,
+   "prompt_eval_count": 5355,
+   "eval_count": 730
+  }
+ ],
+ "n_chamadas": 2,
+ "memoria": {
+  "ram_usada_gb": 11.69,
+  "ram_livre_min_gb": 3.51,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.41
+ },
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

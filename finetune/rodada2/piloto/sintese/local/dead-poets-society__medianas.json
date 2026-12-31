@@ -1,0 +1,142 @@
+{
+ "lado": "local",
+ "modelo": "espectro-qwen3-8b-treinado-q6k",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado-q6k",
+  "gguf_sha256": "c6aa89e21732d73f7ee7cc319147a82ab5054d48fcc2bde83de964887b0c44ab"
+ },
+ "slug": "dead-poets-society",
+ "bucket": "medianas",
+ "num_ctx": 12288,
+ "num_predict": 3000,
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "user_sha256": "b285ed17c69fb21f2b77bdae1ba564ce76443f4189aa14c9e4d7f3b84fc07ee1",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 9.64,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1708984375,
+  "limpa": true
+ },
+ "ts": "2026-12-31T17:50:26+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo irregular e tédio",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas apontam que o filme se arrasta no meio do espectro, com longos trechos entediantes e um ritmo que não sustenta a atenção, tornando a experiência cansativa, especialmente para quem não se envolve emocionalmente com a história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas apontam que o filme se arrasta no meio do espectro, com longos trechos entediantes e um ritmo que não sustenta a atenção, tornando a experiência cansativa, especialmente para quem não se envolve emocionalmente com a história.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e direção elogiadas",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo reconhece a qualidade do elenco e da direção de Peter Weir, destacando a atuação marcante de Robin Williams e a habilidade do diretor em criar uma atmosfera envolvente, mesmo quando o roteiro não convence totalmente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Final emocionante e questionável",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas consideram o desfecho do filme como a parte mais marcante, capaz de gerar lágrimas e ressonância emocional, embora espectadores apontem que a tragédia se desenvolve de forma abrupta e pouco convincente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews medianas consideram o desfecho do filme como a parte mais marcante, capaz de gerar lágrimas e ressonância emocional, embora alguns apontem que a tragédia se desenvolve de forma abrupta e pouco convincente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro fraco e didática excessiva",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo critica a falta de profundidade no roteiro e a mensagem moralista que parece forçada, com personagens que não carregam as ideias de forma natural e uma abordagem que soa como um sermão em vez de uma narrativa envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens sem individualidade",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas reclamam que os personagens são todos parecidos e carecem de personalidade distintiva, tornando difícil se conectar com eles e seguir a história com interesse.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas reclamam que os personagens são todos parecidos e carecem de personalidade distintiva, tornando difícil se conectar com eles e seguir a história com interesse.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Expectativas frustradas e superestimação",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas expressam decepção com o filme, pois não correspondeu ao hype que o cercava, e consideram que a obra é superestimada, sendo boa mas simples demais para ser tratada como um clássico.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas expressam decepção com o filme, pois não correspondeu ao hype que o cercava, e consideram que a obra é superestimada, sendo boa mas simples demais para ser tratada como um clássico.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas destacam uma experiência desigual, com momentos de beleza e atuações marcantes, mas frequentemente marcadas por ritmo lento, roteiro pouco convincente e final que divide opiniões. Este grupo enxerga o filme como um bom entretenimento, porém distante da grandiosidade que muitos lhe atribuem.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "parede_s": 158.4,
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "texto": "{\n  \"bucket\": \"medianas\",\n  \"temas\": [\n    {\n      \"tema\": \"Ritmo irregular e tédio\",\n      \"mencoes_aproximadas\": 14,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Várias reviews medianas apontam que o filme se arrasta no meio do espectro, com longos trechos entediantes e um ritmo que não sustenta a atenção, tornando a experiência cansativa, especialmente para quem não se envolve emocionalmente com a história.\"\n    },\n    {\n      \"tema\": \"Atuações e direção elogiadas\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Este grupo reconhece a qualidade do elenco e da direção de Peter Weir, destacando a atuação marcante de Robin Williams e a habilidade do diretor em criar uma atmosfera envolvente, mesmo quando o roteiro não convence totalmente.\"\n    },\n    {\n      \"tema\": \"Final emocionante e questionável\",\n      \"mencoes_aproximadas\": 11,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Muitas reviews medianas consideram o desfecho do filme como a parte mais marcante, capaz de gerar lágrimas e ressonância emocional, embora alguns apontem que a tragédia se desenvolve de forma abrupta e pouco convincente.\"\n    },\n    {\n      \"tema\": \"Roteiro fraco e didática excessiva\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Este grupo critica a falta de profundidade no roteiro e a mensagem moralista que parece forçada, com personagens que não carregam as ideias de forma natural e uma abordagem que soa como um sermão em vez de uma narrativa envolvente.\"\n    },\n    {\n      \"tema\": \"Personagens sem individualidade\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Algumas reviews medianas reclamam que os personagens são todos parecidos e carecem de personalidade distintiva, tornando difícil se conectar com eles e seguir a história com interesse.\"\n    },\n    {\n      \"tema\": \"Expectativas frustradas e superestimação\",\n      \"mencoes_aproximadas\": 7,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Várias reviews medianas expressam decepção com o filme, pois não correspondeu ao hype que o cercava, e consideram que a obra é superestimada, sendo boa mas simples demais para ser tratada como um clássico.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews medianas destacam uma experiência desigual, com momentos de beleza e atuações marcantes, mas frequentemente marcadas por ritmo lento, roteiro pouco convincente e final que divide opiniões. Este grupo enxerga o filme como um bom entretenimento, porém distante da grandiosidade que muitos lhe atribuem.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado-q6k",
+   "finish_reason": "stop",
+   "latencia_s": 158.36,
+   "leitura_prompt_s": 13.789,
+   "geracao_s": 131.947,
+   "carga_s": 10.514,
+   "prompt_eval_count": 8093,
+   "eval_count": 772
+  }
+ ],
+ "n_chamadas": 1,
+ "memoria": {
+  "ram_usada_gb": 11.75,
+  "ram_livre_min_gb": 3.45,
+  "ws_ollama_gb": 0.32,
+  "vram_gb": 2.48
+ },
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

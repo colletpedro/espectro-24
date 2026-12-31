@@ -1,0 +1,142 @@
+{
+ "lado": "local",
+ "modelo": "espectro-qwen3-8b-treinado-q6k",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado-q6k",
+  "gguf_sha256": "c6aa89e21732d73f7ee7cc319147a82ab5054d48fcc2bde83de964887b0c44ab"
+ },
+ "slug": "the-social-network",
+ "bucket": "negativas",
+ "num_ctx": 11264,
+ "num_predict": 3000,
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "user_sha256": "4d35038586d72f244bc9b669d380ce17d205ef8396bf9230782ad34e20becf36",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 9.64,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1708984375,
+  "limpa": true
+ },
+ "ts": "2026-12-31T17:48:10+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuação de Jesse Eisenberg e personagem de Mark Zuckerberg",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 32,
+    "exemplo_parafraseado": "Reviews reclamam que Jesse Eisenberg encarna Mark Zuckerberg de forma irritante e repulsiva, transmitindo um comportamento incel e misógino que é difícil de suportar durante a todo o filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews reclamam que Jesse Eisenberg encarna Mark Zuckerberg de forma irritante e repulsiva, transmitindo um comportamento incel e misógino que é difícil de suportar durante a todo o filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Retrato misógino e estereotipado das mulheres",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 32,
+    "exemplo_parafraseado": "As mulheres são reduzidas a objetos de interesse sexual ou tratadas como coisas, o que gera uma sensação de misoginia constante, sem nenhuma nuance ou crítica ao estereótipo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As mulheres são frequentemente reduzidas a objetos de interesse sexual ou tratadas como coisas, o que gera uma sensação de misoginia constante, sem nenhuma nuance ou crítica ao estereótipo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e narrativa fracos",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 32,
+    "exemplo_parafraseado": "O roteiro é criticado por ser artificial, sem profundidade e com diálogos que não parecem naturais, tornando a história previsível e pouco envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Duração excessiva e ritmo lento",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 32,
+    "exemplo_parafraseado": "Espectadores consideram o filme longo demais e o ritmo lento, com episódios que se arrastam e não mantêm o interesse.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos espectadores consideram o filme longo demais e o ritmo lento, com episódios que se arrastam e não mantêm o interesse.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens secundários e falta de desenvolvimento",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 32,
+    "exemplo_parafraseado": "Os personagens secundários são descritos como pouco desenvolvidos e funcionais apenas para servir à história, sem profundidade emocional ou motivação clara.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Armie Hammer e Justin Timberlake",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 32,
+    "exemplo_parafraseado": "A atuação de Armie Hammer e Justin Timberlake é mencionada de forma negativa, com comentários sobre como eles são mal utilizados ou seu desempenho não convence.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas apontam principalmente para a atuação de Jesse Eisenberg e o retrato misógino e estereotipado das mulheres como os principais problemas do filme. Além disso, a narrativa é criticada por ser artificial e o ritmo lento, com muitos considerando o filme longo demais. A falta de profundidade dos personagens e a percepção de que o roteiro não desenvolve bem a história também são pontos frequentemente mencionados.",
+  "n_validas": 32,
+  "n_analisadas": 32,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "parede_s": 135.4,
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "texto": "{\n  \"bucket\": \"negativas\",\n  \"temas\": [\n    {\n      \"tema\": \"Atuação de Jesse Eisenberg e personagem de Mark Zuckerberg\",\n      \"mencoes_aproximadas\": 15,\n      \"n_reviews_analisadas\": 32,\n      \"exemplo_parafraseado\": \"Várias reviews reclamam que Jesse Eisenberg encarna Mark Zuckerberg de forma irritante e repulsiva, transmitindo um comportamento incel e misógino que é difícil de suportar durante a todo o filme.\"\n    },\n    {\n      \"tema\": \"Retrato misógino e estereotipado das mulheres\",\n      \"mencoes_aproximadas\": 14,\n      \"n_reviews_analisadas\": 32,\n      \"exemplo_parafraseado\": \"As mulheres são frequentemente reduzidas a objetos de interesse sexual ou tratadas como coisas, o que gera uma sensação de misoginia constante, sem nenhuma nuance ou crítica ao estereótipo.\"\n    },\n    {\n      \"tema\": \"Roteiro e narrativa fracos\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 32,\n      \"exemplo_parafraseado\": \"O roteiro é criticado por ser artificial, sem profundidade e com diálogos que não parecem naturais, tornando a história previsível e pouco envolvente.\"\n    },\n    {\n      \"tema\": \"Duração excessiva e ritmo lento\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 32,\n      \"exemplo_parafraseado\": \"Muitos espectadores consideram o filme longo demais e o ritmo lento, com episódios que se arrastam e não mantêm o interesse.\"\n    },\n    {\n      \"tema\": \"Personagens secundários e falta de desenvolvimento\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 32,\n      \"exemplo_parafraseado\": \"Os personagens secundários são descritos como pouco desenvolvidos e funcionais apenas para servir à história, sem profundidade emocional ou motivação clara.\"\n    },\n    {\n      \"tema\": \"Atuação de Armie Hammer e Justin Timberlake\",\n      \"mencoes_aproximadas\": 5,\n      \"n_reviews_analisadas\": 32,\n      \"exemplo_parafraseado\": \"A atuação de Armie Hammer e Justin Timberlake é mencionada de forma negativa, com comentários sobre como eles são mal utilizados ou seu desempenho não convence.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews negativas apontam principalmente para a atuação de Jesse Eisenberg e o retrato misógino e estereotipado das mulheres como os principais problemas do filme. Além disso, a narrativa é criticada por ser artificial e o ritmo lento, com muitos considerando o filme longo demais. A falta de profundidade dos personagens e a percepção de que o roteiro não desenvolve bem a história também são pontos frequentemente mencionados.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado-q6k",
+   "finish_reason": "stop",
+   "latencia_s": 135.34,
+   "leitura_prompt_s": 10.968,
+   "geracao_s": 122.152,
+   "carga_s": 0.006,
+   "prompt_eval_count": 6471,
+   "eval_count": 725
+  }
+ ],
+ "n_chamadas": 1,
+ "memoria": {
+  "ram_usada_gb": 11.77,
+  "ram_livre_min_gb": 3.42,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.46
+ },
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

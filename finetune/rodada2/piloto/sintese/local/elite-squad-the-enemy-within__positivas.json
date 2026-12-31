@@ -1,0 +1,142 @@
+{
+ "lado": "local",
+ "modelo": "espectro-qwen3-8b-treinado-q6k",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado-q6k",
+  "gguf_sha256": "c6aa89e21732d73f7ee7cc319147a82ab5054d48fcc2bde83de964887b0c44ab"
+ },
+ "slug": "elite-squad-the-enemy-within",
+ "bucket": "positivas",
+ "num_ctx": 10240,
+ "num_predict": 3000,
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "user_sha256": "e35d190920dd732bb26293500be5eb05a25b89bfc5ccd6736cda94f84b00d1e1",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 9.64,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1708984375,
+  "limpa": true
+ },
+ "ts": "2026-12-31T17:33:56+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Crítica ao sistema político e institucional",
+    "mencoes_aproximadas": 30,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews destacam que o filme critica a corrupção e a estrutura do sistema político e de segurança pública, mostrando como o crime organizado e a violência são sustentados por políticos e autoridades que se beneficiam do caos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Amadurecimento e evolução do personagem do capitão Nascimento",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews elogiam a jornada de crescimento e conscientização do capitão Nascimento, que se transforma de uma figura de ação direta para alguém que entende a complexidade do sistema e busca soluções mais profundas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews elogiam a jornada de crescimento e conscientização do capitão Nascimento, que se transforma de uma figura de ação direta para alguém que entende a complexidade do sistema e busca soluções mais profundas.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação com o primeiro filme",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores comparam o filme ao primeiro, apontando que ele é mais político e complexo, embora espectadores considerem o primeiro mais impactante por causa das cenas de ação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos espectadores comparam o filme ao primeiro, apontando que ele é mais político e complexo, embora alguns considerem o primeiro mais impactante por causa das cenas de ação.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Wagner Moura",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A atuação do Wagner Moura é destacada como um dos pontos fortes do filme, com espectadores elogiando sua presença e o impacto que sua voz tem na narrativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A atuação do Wagner Moura é frequentemente destacada como um dos pontos fortes do filme, com muitos elogiando sua presença e o impacto que sua voz tem na narrativa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Foco na violência e em operações do BOPE",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews mencionam a violência e as operações do BOPE como elementos que mantêm a tensão e o ritmo acelerado, embora outras apontem que o filme se concentra mais na crítica social do que na ação pura.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews mencionam a violência e as operações do BOPE como elementos que mantêm a tensão e o ritmo acelerado, embora outras apontem que o filme se concentra mais na crítica social do que na ação pura.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Relevância social e atualidade",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews comentam que o filme continua muito atual, retratando problemas sociais e políticos que persistem no Brasil, como corrupção, desigualdade e violência institucional.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews comentam que o filme continua muito atual, retratando problemas sociais e políticos que persistem no Brasil, como corrupção, desigualdade e violência institucional.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a crítica ao sistema político e institucional como o ponto mais forte do filme, além do desenvolvimento do personagem do capitão Nascimento. Muitas análises também comparam o filme ao primeiro, considerando-o mais político e complexo, e elogiam a atuação de Wagner Moura.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "parede_s": 163.2,
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "texto": "{\n  \"bucket\": \"positivas\",\n  \"temas\": [\n    {\n      \"tema\": \"Crítica ao sistema político e institucional\",\n      \"mencoes_aproximadas\": 30,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"As reviews destacam que o filme critica a corrupção e a estrutura do sistema político e de segurança pública, mostrando como o crime organizado e a violência são sustentados por políticos e autoridades que se beneficiam do caos.\"\n    },\n    {\n      \"tema\": \"Amadurecimento e evolução do personagem do capitão Nascimento\",\n      \"mencoes_aproximadas\": 18,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Várias reviews elogiam a jornada de crescimento e conscientização do capitão Nascimento, que se transforma de uma figura de ação direta para alguém que entende a complexidade do sistema e busca soluções mais profundas.\"\n    },\n    {\n      \"tema\": \"Comparação com o primeiro filme\",\n      \"mencoes_aproximadas\": 15,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Muitos espectadores comparam o filme ao primeiro, apontando que ele é mais político e complexo, embora alguns considerem o primeiro mais impactante por causa das cenas de ação.\"\n    },\n    {\n      \"tema\": \"Atuação de Wagner Moura\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A atuação do Wagner Moura é frequentemente destacada como um dos pontos fortes do filme, com muitos elogiando sua presença e o impacto que sua voz tem na narrativa.\"\n    },\n    {\n      \"tema\": \"Foco na violência e em operações do BOPE\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Algumas reviews mencionam a violência e as operações do BOPE como elementos que mantêm a tensão e o ritmo acelerado, embora outras apontem que o filme se concentra mais na crítica social do que na ação pura.\"\n    },\n    {\n      \"tema\": \"Relevância social e atualidade\",\n      \"mencoes_aproximadas\": 9,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Várias reviews comentam que o filme continua muito atual, retratando problemas sociais e políticos que persistem no Brasil, como corrupção, desigualdade e violência institucional.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews positivas destacam a crítica ao sistema político e institucional como o ponto mais forte do filme, além do desenvolvimento do personagem do capitão Nascimento. Muitas análises também comparam o filme ao primeiro, considerando-o mais político e complexo, e elogiam a atuação de Wagner Moura.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado-q6k",
+   "finish_reason": "stop",
+   "latencia_s": 163.23,
+   "leitura_prompt_s": 10.902,
+   "geracao_s": 150.13,
+   "carga_s": 0.005,
+   "prompt_eval_count": 6232,
+   "eval_count": 728
+  }
+ ],
+ "n_chamadas": 1,
+ "memoria": {
+  "ram_usada_gb": 11.48,
+  "ram_livre_min_gb": 3.71,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.44
+ },
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

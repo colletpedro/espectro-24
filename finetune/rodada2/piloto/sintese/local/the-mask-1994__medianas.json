@@ -1,0 +1,142 @@
+{
+ "lado": "local",
+ "modelo": "espectro-qwen3-8b-treinado-q6k",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado-q6k",
+  "gguf_sha256": "c6aa89e21732d73f7ee7cc319147a82ab5054d48fcc2bde83de964887b0c44ab"
+ },
+ "slug": "the-mask-1994",
+ "bucket": "medianas",
+ "num_ctx": 10240,
+ "num_predict": 3000,
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "user_sha256": "ddfc44b27b46adf2ac4c50ef4fc80b11668e0f326c18a40d79b72f498ae11c0b",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 9.64,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1708984375,
+  "limpa": true
+ },
+ "ts": "2026-12-31T17:39:21+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuação de Jim Carrey",
+    "mencoes_aproximadas": 24,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "A atuação de Jim Carrey é mencionada como o ponto forte do filme, com espectadores elogiando sua energia e habilidade em transformações físicas, embora espectadores considerem seu estilo cómico excessivo ou irritante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A atuação de Jim Carrey é frequentemente mencionada como o ponto forte do filme, com muitos elogiando sua energia e habilidade em transformações físicas, embora alguns considerem seu estilo cómico excessivo ou irritante.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor e zombaria",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "O humor do filme é descrito como zanzarróico e infantil, com piadas físicas e gags que geram risadas, mas também são criticados por serem previsíveis ou obstrusivos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O humor do filme é descrito como zanzarróico e infantil, com muitas piadas físicas e gags que geram risadas, mas também são criticados por serem previsíveis ou obstrusivos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e trama",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "O roteiro é apontado como fraco e sem originalidade, com uma trama que se torna repetitiva e pouco desenvolvida, especialmente a partir da metade do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Efeitos práticos e visual",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "Os efeitos práticos e a estética cartunística são elogiados como um dos aspectos mais visuais do filme, com reviews destacando as cenas de ação e as transformações de Carrey.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Os efeitos práticos e a estética cartunística são elogiados como um dos aspectos mais visuais do filme, com muitas reviews destacando as cenas de ação e as transformações de Carrey.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagem feminino e misoginia",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "A representação feminina é criticada por ser reducionista e objetificante, com personagens femininas tratadas como interesse amoroso do protagonista.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A representação feminina é criticada por ser reducionista e objetificante, com personagens femininas frequentemente tratadas como interesse amoroso do protagonista.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Retrato do vilão e final",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "A introdução do vilão e a tomada da máscara são vistos como um ponto fraco, que enfraquece a narrativa e leva a um desfecho que parece repetitivo e sem profundidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas destacam a atuação de Jim Carrey como o principal ponto positivo, mas criticam o humor como excessivo e previsível, além de apontarem problemas no roteiro e na trama. Este grupo também menciona a estética visual como um aspecto elogiável e o retrato feminino como problemático.",
+  "n_validas": 39,
+  "n_analisadas": 39,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "parede_s": 128.4,
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "texto": "{\n  \"bucket\": \"medianas\",\n  \"temas\": [\n    {\n      \"tema\": \"Atuação de Jim Carrey\",\n      \"mencoes_aproximadas\": 24,\n      \"n_reviews_analisadas\": 39,\n      \"exemplo_parafraseado\": \"A atuação de Jim Carrey é frequentemente mencionada como o ponto forte do filme, com muitos elogiando sua energia e habilidade em transformações físicas, embora alguns considerem seu estilo cómico excessivo ou irritante.\"\n    },\n    {\n      \"tema\": \"Humor e zombaria\",\n      \"mencoes_aproximadas\": 18,\n      \"n_reviews_analisadas\": 39,\n      \"exemplo_parafraseado\": \"O humor do filme é descrito como zanzarróico e infantil, com muitas piadas físicas e gags que geram risadas, mas também são criticados por serem previsíveis ou obstrusivos.\"\n    },\n    {\n      \"tema\": \"Roteiro e trama\",\n      \"mencoes_aproximadas\": 14,\n      \"n_reviews_analisadas\": 39,\n      \"exemplo_parafraseado\": \"O roteiro é apontado como fraco e sem originalidade, com uma trama que se torna repetitiva e pouco desenvolvida, especialmente a partir da metade do filme.\"\n    },\n    {\n      \"tema\": \"Efeitos práticos e visual\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 39,\n      \"exemplo_parafraseado\": \"Os efeitos práticos e a estética cartunística são elogiados como um dos aspectos mais visuais do filme, com muitas reviews destacando as cenas de ação e as transformações de Carrey.\"\n    },\n    {\n      \"tema\": \"Personagem feminino e misoginia\",\n      \"mencoes_aproximadas\": 9,\n      \"n_reviews_analisadas\": 39,\n      \"exemplo_parafraseado\": \"A representação feminina é criticada por ser reducionista e objetificante, com personagens femininas frequentemente tratadas como interesse amoroso do protagonista.\"\n    },\n    {\n      \"tema\": \"Retrato do vilão e final\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 39,\n      \"exemplo_parafraseado\": \"A introdução do vilão e a tomada da máscara são vistos como um ponto fraco, que enfraquece a narrativa e leva a um desfecho que parece repetitivo e sem profundidade.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews medianas destacam a atuação de Jim Carrey como o principal ponto positivo, mas criticam o humor como excessivo e previsível, além de apontarem problemas no roteiro e na trama. Este grupo também menciona a estética visual como um aspecto elogiável e o retrato feminino como problemático.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado-q6k",
+   "finish_reason": "stop",
+   "latencia_s": 128.28,
+   "leitura_prompt_s": 7.809,
+   "geracao_s": 118.241,
+   "carga_s": 0.005,
+   "prompt_eval_count": 5437,
+   "eval_count": 703
+  }
+ ],
+ "n_chamadas": 1,
+ "memoria": {
+  "ram_usada_gb": 12.11,
+  "ram_livre_min_gb": 3.09,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.44
+ },
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

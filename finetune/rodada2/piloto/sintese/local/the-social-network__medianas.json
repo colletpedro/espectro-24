@@ -1,0 +1,142 @@
+{
+ "lado": "local",
+ "modelo": "espectro-qwen3-8b-treinado-q6k",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado-q6k",
+  "gguf_sha256": "c6aa89e21732d73f7ee7cc319147a82ab5054d48fcc2bde83de964887b0c44ab"
+ },
+ "slug": "the-social-network",
+ "bucket": "medianas",
+ "num_ctx": 9216,
+ "num_predict": 3000,
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "user_sha256": "4785fbe12979fb82df053f5bf6a1a27522ebed41c77c3672ca51eadd1d191b0f",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 9.64,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1708984375,
+  "limpa": true
+ },
+ "ts": "2026-12-31T17:24:29+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Roteiro e construção narrativa",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas apontam que a estrutura da história é arrastada, com momentos de ritmo lento que quebram a tensão inicial, e que a narrativa poderia ter sido mais linear ou concentrada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas apontam que a estrutura da história é arrastada, com momentos de ritmo lento que quebram a tensão inicial, e que a narrativa poderia ter sido mais linear ou concentrada.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e elenco",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As atuações são elogiadas, com destaque para Jesse Eisenberg e Andrew Garfield, embora espectadores considerem a performance de Eisenberg monótona e a de Garfield quente e natural.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As atuações são frequentemente elogiadas, com destaque para Jesse Eisenberg e Andrew Garfield, embora alguns considerem a performance de Eisenberg monótona e a de Garfield quente e natural.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tom e estilo de direção",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O tom sombrio e a direção de David Fincher são bem recebidos, com espectadores comentando que o filme tem uma atmosfera envolvente e uma fotografia marcante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O tom sombrio e a direção de David Fincher são bem recebidos, com muitos comentando que o filme tem uma atmosfera envolvente e uma fotografia marcante.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e desenvolvimento",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Os personagens são criticados por serem antipáticos ou pouco desenvolvidos, e a falta de carisma gera dificuldade para torcer por alguém, tornando a experiência menos envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Expectativa versus realidade",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores medianos sentem que o filme não correspondeu ao hype, parecendo menos impactante ou mais genérico do que o esperado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos espectadores medianos sentem que o filme não correspondeu ao hype, parecendo menos impactante ou mais genérico do que o esperado.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Biografia e representação de Zuckerberg",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A abordagem de Zuckerberg como um vilão simplista e a falta de nuances geram críticas, com espectadores defendendo que o filme seria melhor se fosse considerado ficção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A abordagem de Zuckerberg como um vilão simplista e a falta de nuances geram críticas, com alguns defendendo que o filme seria melhor se fosse considerado ficção.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas destacam uma recepção mista, com elogios às atuações e à direção, mas ressalvam problemas de ritmo, personagens pouco carismáticos e um roteiro que não corresponde ao hype esperado.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "parede_s": 119.8,
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "texto": "{\n  \"bucket\": \"medianas\",\n  \"temas\": [\n    {\n      \"tema\": \"Roteiro e construção narrativa\",\n      \"mencoes_aproximadas\": 15,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Várias reviews medianas apontam que a estrutura da história é arrastada, com momentos de ritmo lento que quebram a tensão inicial, e que a narrativa poderia ter sido mais linear ou concentrada.\"\n    },\n    {\n      \"tema\": \"Atuações e elenco\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"As atuações são frequentemente elogiadas, com destaque para Jesse Eisenberg e Andrew Garfield, embora alguns considerem a performance de Eisenberg monótona e a de Garfield quente e natural.\"\n    },\n    {\n      \"tema\": \"Tom e estilo de direção\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"O tom sombrio e a direção de David Fincher são bem recebidos, com muitos comentando que o filme tem uma atmosfera envolvente e uma fotografia marcante.\"\n    },\n    {\n      \"tema\": \"Personagens e desenvolvimento\",\n      \"mencoes_aproximadas\": 9,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Os personagens são criticados por serem antipáticos ou pouco desenvolvidos, e a falta de carisma gera dificuldade para torcer por alguém, tornando a experiência menos envolvente.\"\n    },\n    {\n      \"tema\": \"Expectativa versus realidade\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Muitos espectadores medianos sentem que o filme não correspondeu ao hype, parecendo menos impactante ou mais genérico do que o esperado.\"\n    },\n    {\n      \"tema\": \"Biografia e representação de Zuckerberg\",\n      \"mencoes_aproximadas\": 7,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A abordagem de Zuckerberg como um vilão simplista e a falta de nuances geram críticas, com alguns defendendo que o filme seria melhor se fosse considerado ficção.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews medianas destacam uma recepção mista, com elogios às atuações e à direção, mas ressalvam problemas de ritmo, personagens pouco carismáticos e um roteiro que não corresponde ao hype esperado.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado-q6k",
+   "finish_reason": "stop",
+   "latencia_s": 119.75,
+   "leitura_prompt_s": 8.079,
+   "geracao_s": 109.492,
+   "carga_s": 0.005,
+   "prompt_eval_count": 4777,
+   "eval_count": 664
+  }
+ ],
+ "n_chamadas": 1,
+ "memoria": {
+  "ram_usada_gb": 12.45,
+  "ram_livre_min_gb": 2.75,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.41
+ },
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

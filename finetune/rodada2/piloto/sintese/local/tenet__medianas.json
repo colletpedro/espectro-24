@@ -1,0 +1,142 @@
+{
+ "lado": "local",
+ "modelo": "espectro-qwen3-8b-treinado-q6k",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado-q6k",
+  "gguf_sha256": "c6aa89e21732d73f7ee7cc319147a82ab5054d48fcc2bde83de964887b0c44ab"
+ },
+ "slug": "tenet",
+ "bucket": "medianas",
+ "num_ctx": 11264,
+ "num_predict": 3000,
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "user_sha256": "70f0b5ee31c2421c5fa30dcbff64e4051903bcd3f103cb7dbae017c620e666dc",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 9.64,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1708984375,
+  "limpa": true
+ },
+ "ts": "2026-12-31T17:46:00+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Roteiro confuso e complexo",
+    "mencoes_aproximadas": 25,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas apontam que o roteiro é extremamente confuso e difícil de seguir, com uma complexidade que exige explicações externas ou uma segunda visualização para entender a trama.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas apontam que o roteiro é extremamente confuso e difícil de seguir, com uma complexidade que exige explicações externas ou uma segunda visualização para entender a trama.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Excesso de exposição e falta de desenvolvimento",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca que o filme expõe informações de forma excessiva e que os personagens não são bem desenvolvidos, tornando a história pouco envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo destaca que o filme expõe muitas informações de forma excessiva e que os personagens não são bem desenvolvidos, tornando a história pouco envolvente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e personagens",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas mencionam que as atuações são um dos pontos altos, especialmente a de Robert Pattinson, mas criticam a falta de carisma e profundidade em outros personagens.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Efeitos visuais e trilha sonora",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas elogiam a fotografia e a trilha sonora, considerando-os fortes, embora espectadores apontem que os efeitos visuais não são suficientemente explicados.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As reviews medianas elogiam a fotografia e a trilha sonora, considerando-os fortes, embora alguns apontem que os efeitos visuais não são suficientemente explicados.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Duração e ritmo",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas consideram o filme longo e o ritmo irregular, com momentos que se tornam arrastados e outros que exigem muita concentração.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas consideram o filme longo e o ritmo irregular, com momentos que se tornam arrastados e outros que exigem muita concentração.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Expectativa gerada pelo diretor",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca que a expectativa por Christopher Nolan, sendo um diretor renomado, resultou em uma experiência decepcionante, considerando-o seu pior trabalho.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam para uma recepção mista, com elogios aos efeitos visuais e à trilha sonora, mas críticas severas ao roteiro confuso e à falta de desenvolvimento dos personagens. Este grupo destaca que o filme é complexo e exige explicações externas, tornando a experiência pouco envolvente para muitos espectadores.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "parede_s": 130.7,
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "texto": "{\n  \"bucket\": \"medianas\",\n  \"temas\": [\n    {\n      \"tema\": \"Roteiro confuso e complexo\",\n      \"mencoes_aproximadas\": 25,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Várias reviews medianas apontam que o roteiro é extremamente confuso e difícil de seguir, com uma complexidade que exige explicações externas ou uma segunda visualização para entender a trama.\"\n    },\n    {\n      \"tema\": \"Excesso de exposição e falta de desenvolvimento\",\n      \"mencoes_aproximadas\": 18,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Este grupo destaca que o filme expõe muitas informações de forma excessiva e que os personagens não são bem desenvolvidos, tornando a história pouco envolvente.\"\n    },\n    {\n      \"tema\": \"Atuações e personagens\",\n      \"mencoes_aproximadas\": 15,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"As reviews medianas mencionam que as atuações são um dos pontos altos, especialmente a de Robert Pattinson, mas criticam a falta de carisma e profundidade em outros personagens.\"\n    },\n    {\n      \"tema\": \"Efeitos visuais e trilha sonora\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"As reviews medianas elogiam a fotografia e a trilha sonora, considerando-os fortes, embora alguns apontem que os efeitos visuais não são suficientemente explicados.\"\n    },\n    {\n      \"tema\": \"Duração e ritmo\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Algumas reviews medianas consideram o filme longo e o ritmo irregular, com momentos que se tornam arrastados e outros que exigem muita concentração.\"\n    },\n    {\n      \"tema\": \"Expectativa gerada pelo diretor\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Este grupo destaca que a expectativa por Christopher Nolan, sendo um diretor renomado, resultou em uma experiência decepcionante, considerando-o seu pior trabalho.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews medianas apontam para uma recepção mista, com elogios aos efeitos visuais e à trilha sonora, mas críticas severas ao roteiro confuso e à falta de desenvolvimento dos personagens. Este grupo destaca que o filme é complexo e exige explicações externas, tornando a experiência pouco envolvente para muitos espectadores.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado-q6k",
+   "finish_reason": "stop",
+   "latencia_s": 130.72,
+   "leitura_prompt_s": 11.629,
+   "geracao_s": 116.845,
+   "carga_s": 0.005,
+   "prompt_eval_count": 6797,
+   "eval_count": 691
+  }
+ ],
+ "n_chamadas": 1,
+ "memoria": {
+  "ram_usada_gb": 11.23,
+  "ram_livre_min_gb": 3.96,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.46
+ },
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}

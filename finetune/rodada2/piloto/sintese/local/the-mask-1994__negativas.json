@@ -1,0 +1,142 @@
+{
+ "lado": "local",
+ "modelo": "espectro-qwen3-8b-treinado-q6k",
+ "origem": {
+  "nome_ollama": "espectro-qwen3-8b-treinado-q6k",
+  "gguf_sha256": "c6aa89e21732d73f7ee7cc319147a82ab5054d48fcc2bde83de964887b0c44ab"
+ },
+ "slug": "the-mask-1994",
+ "bucket": "negativas",
+ "num_ctx": 9216,
+ "num_predict": 3000,
+ "amostragem": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 20261019,
+ "user_sha256": "366b54e8911fb89093e3b08f309cb12f4b6bb1be83a4b7b8dcede007b26f7df3",
+ "partida": {
+  "ram_partida_min_gb": 6.0,
+  "ps_antes": [],
+  "ps_depois_do_stop": [],
+  "ps_vazio": true,
+  "ram_livre_partida_gb": 9.64,
+  "espera_ram_s": 0.0,
+  "ws_ollama_partida_gb": 0.0,
+  "vram_partida_gb": 0.1708984375,
+  "limpa": true
+ },
+ "ts": "2026-12-31T17:22:18+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Roteiro fraco e falta de humor",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews criticam a premissa como excessivamente infantil e sem graça, com diálogos clichê e gags que não despertam risadas, deixando a comédia sem substância.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews criticam a premissa como excessivamente infantil e sem graça, com diálogos clichê e gags que não despertam risadas, deixando a comédia sem substância.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Jim Carrey",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A performance física de Jim Carrey é amplamente criticada como excessiva e desconfortável, com sua expressão grotesca e o uso de maquiagem verde gerando repulsa em vez de diversão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Efeitos digitais e CGI",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Os efeitos especiais, embora impressionantes para a época, são considerados antiquados ou mal executados, com a CGI limitando a atuação e resultando em visual cansativo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trauma infantil e desconforto",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores relatam que o filme causou traumas da infância, como medo irracional da máscara verde e sonhos perturbadores, tornando a experiência negativa na idade adulta.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Alguns espectadores relatam que o filme causou traumas da infância, como medo irracional da máscara verde e sonhos perturbadores, tornando a experiência negativa na idade adulta.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro feminista problemático e male gaze",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A abordagem feminina é criticada por retratar personagens femininas de forma reducionista e objetificante, com uma visão de gênero antiquada que incomoda os espectadores atuais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Duração e ritmo arrastado",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A longa duração e o ritmo lento contribuem para a sensação de tédio, com cenas que poderiam ser encurtadas e roteiro que se perde em subtramas sem profundidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas destacam principalmente o roteiro fraco e a atuação exagerada de Jim Carrey, além de efeitos digitais que não convencem. Muitos espectadores também relatam desconforto ou trauma causado pelo filme, especialmente na infância, e criticam a falta de humor e o tratamento feminino problemático.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "parede_s": 130.9,
+ "tentativas": [
+  {
+   "reforco": false,
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "texto": "{\n  \"bucket\": \"negativas\",\n  \"temas\": [\n    {\n      \"tema\": \"Roteiro fraco e falta de humor\",\n      \"mencoes_aproximadas\": 22,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Várias reviews criticam a premissa como excessivamente infantil e sem graça, com diálogos clichê e gags que não despertam risadas, deixando a comédia sem substância.\"\n    },\n    {\n      \"tema\": \"Atuação de Jim Carrey\",\n      \"mencoes_aproximadas\": 15,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A performance física de Jim Carrey é amplamente criticada como excessiva e desconfortável, com sua expressão grotesca e o uso de maquiagem verde gerando repulsa em vez de diversão.\"\n    },\n    {\n      \"tema\": \"Efeitos digitais e CGI\",\n      \"mencoes_aproximadas\": 12,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Os efeitos especiais, embora impressionantes para a época, são considerados antiquados ou mal executados, com a CGI limitando a atuação e resultando em visual cansativo.\"\n    },\n    {\n      \"tema\": \"Trauma infantil e desconforto\",\n      \"mencoes_aproximadas\": 10,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"Alguns espectadores relatam que o filme causou traumas da infância, como medo irracional da máscara verde e sonhos perturbadores, tornando a experiência negativa na idade adulta.\"\n    },\n    {\n      \"tema\": \"Roteiro feminista problemático e male gaze\",\n      \"mencoes_aproximadas\": 8,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A abordagem feminina é criticada por retratar personagens femininas de forma reducionista e objetificante, com uma visão de gênero antiquada que incomoda os espectadores atuais.\"\n    },\n    {\n      \"tema\": \"Duração e ritmo arrastado\",\n      \"mencoes_aproximadas\": 7,\n      \"n_reviews_analisadas\": 40,\n      \"exemplo_parafraseado\": \"A longa duração e o ritmo lento contribuem para a sensação de tédio, com cenas que poderiam ser encurtadas e roteiro que se perde em subtramas sem profundidade.\"\n    }\n  ],\n  \"observacao_geral\": \"As reviews negativas destacam principalmente o roteiro fraco e a atuação exagerada de Jim Carrey, além de efeitos digitais que não convencem. Muitos espectadores também relatam desconforto ou trauma causado pelo filme, especialmente na infância, e criticam a falta de humor e o tratamento feminino problemático.\"\n}",
+   "modelo_efetivo": "espectro-qwen3-8b-treinado-q6k",
+   "finish_reason": "stop",
+   "latencia_s": 130.91,
+   "leitura_prompt_s": 11.372,
+   "geracao_s": 117.334,
+   "carga_s": 0.005,
+   "prompt_eval_count": 4578,
+   "eval_count": 708
+  }
+ ],
+ "n_chamadas": 1,
+ "memoria": {
+  "ram_usada_gb": 12.23,
+  "ram_livre_min_gb": 2.96,
+  "ws_ollama_gb": 0.05,
+  "vram_gb": 2.41
+ },
+ "abortos_memoria": 0,
+ "fora_por_memoria": false
+}
