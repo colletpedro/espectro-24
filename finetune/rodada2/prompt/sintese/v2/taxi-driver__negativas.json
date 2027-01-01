@@ -1,0 +1,107 @@
+{
+ "lado": "api",
+ "versao": "v2",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "slug": "taxi-driver",
+ "bucket": "negativas",
+ "user_sha256": "9b0d87cc472178b11696f1b36195cbd30686a5baffd9b810c45ef8d62f55586f",
+ "ts": "2027-01-01T00:30:53+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo arrastado e tédio",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "O ritmo é apontado por este grupo como extremamente lento, com relatos de sessões assistidas em velocidade acelerada e de sonolência constante; a percepção é de que quase nada acontece ao longo da projeção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Protagonista repulsivo e moralmente problemático",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "A caracterização do protagonista é vista com desprezo por este grupo, que o descreve como doente, desconectado da realidade e até perigoso; a preocupação manifestada é com quem trata esse tipo de figura como identificável ou favorita.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Representação racial estereotipada e mensagem reacionária",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "A abordagem racial do filme é criticada por este grupo como racista, por retratar pessoas negras apenas em papéis criminosos ou degradantes; a mensagem geral é lida como conservadora e excludente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e texto sem interesse",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "O roteiro é considerado por este grupo pouco envolvente e artificial, com diálogos monótonos e uma construção que não desperta envolvimento emocional em momento algum.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha repetitiva e saturação do jazz",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "A trilha de jazz é descrita por este grupo como insistente e esgotada, explorada até a exaustão e citada como um dos motivos de cansaço durante a exibição.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e visual como único ponto positivo",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "O visual é reconhecido por este grupo como atraente, com destaque para a fotografia, as cores e o uso do formato de imagem, ainda que esse mérito não baste para tornar a experiência agradável.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas descrevem a obra como tediosa, mal conduzida e protagonizada por uma figura que consideram repulsiva, com críticas recorrentes à mensagem racial e à trilha repetitiva. Este grupo reconhece mérito apenas no visual e na fotografia, sem que isso altere a avaliação geral desfavorável.",
+  "n_validas": 23,
+  "n_analisadas": 23,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "system_sha256": "ee01d084d47a5b9108782737ddd63a4d24debdc96a92648c3512dfd189fd226d",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Ritmo arrastado e tédio\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":23,\"exemplo_parafraseado\":\"O ritmo é apontado por este grupo como extremamente lento, com relatos de sessões assistidas em velocidade acelerada e de sonolência constante; a percepção é de que quase nada acontece ao longo da projeção.\"},{\"tema\":\"Protagonista repulsivo e moralmente problemático\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":23,\"exemplo_parafraseado\":\"A caracterização do protagonista é vista com desprezo por este grupo, que o descreve como doente, desconectado da realidade e até perigoso; a preocupação manifestada é com quem trata esse tipo de figura como identificável ou favorita.\"},{\"tema\":\"Representação racial estereotipada e mensagem reacionária\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":23,\"exemplo_parafraseado\":\"A abordagem racial do filme é criticada por este grupo como racista, por retratar pessoas negras apenas em papéis criminosos ou degradantes; a mensagem geral é lida como conservadora e excludente.\"},{\"tema\":\"Roteiro e texto sem interesse\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":23,\"exemplo_parafraseado\":\"O roteiro é considerado por este grupo pouco envolvente e artificial, com diálogos monótonos e uma construção que não desperta envolvimento emocional em momento algum.\"},{\"tema\":\"Trilha repetitiva e saturação do jazz\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":23,\"exemplo_parafraseado\":\"A trilha de jazz é descrita por este grupo como insistente e esgotada, explorada até a exaustão e citada como um dos motivos de cansaço durante a exibição.\"},{\"tema\":\"Fotografia e visual como único ponto positivo\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":23,\"exemplo_parafraseado\":\"O visual é reconhecido por este grupo como atraente, com destaque para a fotografia, as cores e o uso do formato de imagem, ainda que esse mérito não baste para tornar a experiência agradável.\"}],\"observacao_geral\":\"As reviews negativas descrevem a obra como tediosa, mal conduzida e protagonizada por uma figura que consideram repulsiva, com críticas recorrentes à mensagem racial e à trilha repetitiva. Este grupo reconhece mérito apenas no visual e na fotografia, sem que isso altere a avaliação geral desfavorável.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4640,
+    "completion_tokens": 642
+   }
+  }
+ ],
+ "n_chamadas": 1
+}

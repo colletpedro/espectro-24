@@ -1,0 +1,47 @@
+{
+ "lado": "api",
+ "versao": "v2",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "slug": "elite-squad-the-enemy-within",
+ "bucket": "negativas",
+ "user_sha256": "ad7fea49da181480e599044ed94530fcb1d15d358aea3416236ccef75558ff87",
+ "ts": "2027-01-01T00:30:45+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "False",
+    "mencoes_aproximadas": 0,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "False",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "False",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "system_sha256": "ee01d084d47a5b9108782737ddd63a4d24debdc96a92648c3512dfd189fd226d",
+   "texto": "{\"bucket\":false,\"temas\":[{\"tema\":false,\"mencoes_aproximadas\":0,\"n_reviews_analisadas\":0,\"exemplo_parafraseado\":false}],\"observacao_geral\":false}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7912,
+    "completion_tokens": 54
+   }
+  }
+ ],
+ "n_chamadas": 1
+}

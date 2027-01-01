@@ -1,5 +1,8 @@
 # Teste de prompt — resultado
 
+**Conclusão (2026-12-31): nenhuma das duas versões passou. Pela regra do teste, a rodada 2 fica com o prompt atual.** Não há
+leitura cega nem terceira versão. Custo total: US$ 0,1115 de 0,15 (MEDIDO).
+
 ## Versão 1 (2026-12-31): NÃO PASSOU
 
 Critério e definições em `CRITERIO_PROMPT.md`, commitados antes (`9bf874d`). Medidas em `medicoes_v1.json`. Texto aprovado pelo
@@ -30,7 +33,7 @@ afrouxado depois do resultado.
 - A chamada extra da guarda foi usada em 15 de 24 buckets, contra 6. O custo por bucket subiu de US$ 0,0022 para 0,0028.
 - A atribuição não caiu pela marca automática: 142 de 144, contra 139.
 
-## Versão 2 (PROPOSTA; aguarda o aval do dono)
+## Versão 2 — o texto proposto (aprovado pelo dono em 2026-12-31)
 
 É a última permitida. Mudam só a segunda e a terceira linhas: pede variação na atribuição e proíbe dizer quantos pensam.
 
@@ -47,3 +50,46 @@ afrouxado depois do resultado.
 - **Orçamento:** sobram US$ 0,0316 dos 0,10. A versão 2 custa ~US$ 0,055 a 0,07 (ESTIMADO): o teto do teste teria de ir a
   **US$ 0,15**. O da Fase 1 (US$ 3,00) não muda: gasto até agora, US$ 0,1207.
 - Se ela não passar: resultado negativo, e fica o prompt atual.
+
+## Versão 2 (2026-12-31): NÃO PASSOU
+
+Texto e teto commitados antes (`ad58f44`). Medidas em `medicoes_v2.json`. 27 chamadas, 3 em paralelo, **US$ 0,0431** (MEDIDO).
+
+| medida | antigo | versão 1 | versão 2 | passa se | versão 2 |
+|---|---|---|---|---|---|
+| aberturas com fórmula | 106 de 144 | 0 de 144 | 0 de 128 | ≤ 30% | passa |
+| temas duplicados | 1 | 0 | 0 | ≤ 1 | passa |
+| anglicismos | 21 | 2 | 4 | ≤ 21 | passa |
+| JSON válido no fim / 1ª tentativa | 24 / 24 | 24 / 24 | 24 / 24 | ≥ 24 / ≥ 24 | passa |
+| **número de temas** | 144 | 144 | **128** | ≥ 144 | **não passa** |
+| quantidade depois da guarda | 5 | 9 | 1 | ≤ 5 | passa |
+
+**Por que faltam temas (MEDIDO):** 4 dos 24 buckets saíram com o JSON certo e o conteúdo quebrado:
+
+| bucket | o que veio |
+|---|---|
+| elite-squad-the-enemy-within / negativas | 1 tema, com `false` no lugar dos textos |
+| tenet / positivas | 6 temas, com números no lugar dos textos |
+| gone-girl / medianas | nenhum tema |
+| gone-girl / positivas | 1 tema, com `20` no lugar dos textos |
+
+- **O critério subestima o problema.** "JSON válido" deu 24 de 24 porque a definição só confere a estrutura. Os 6 temas numéricos
+  também contam nos 128. A definição não foi mudada depois do resultado.
+- Os outros 20 buckets têm 6 temas cada.
+- "por este grupo" aparece em 45 exemplos (versão 1: 41). Pedir variação não resolveu.
+
+## Achado à parte: respostas quebradas que os validadores aceitam
+
+Resposta com campo de texto ausente ou que não é texto, ou com menos de 6 temas, contando todas as tentativas:
+
+| | respostas quebradas | chegaram ao texto final |
+|---|---|---|
+| prompt antigo | 0 de 30 | 0 |
+| versão 1 | 3 de 39 | 0 |
+| versão 2 | 5 de 27 | 4 |
+
+- **Causa NÃO estabelecida.** Pode ser a instrução 8, o modo JSON do Featherless ou a variação entre execuções. A versão 2
+  também foi a única com chamadas em paralelo. Separar isso exigiria novas chamadas pagas.
+- **O validador não barra:** `_estrutura_de_temas_valida` aceita lista vazia e não confere o tipo dos campos, e
+  `_construir_temas` transforma `331` e `false` em texto.
+- **Consequência para os alvos de treino:** sem uma conferência de tipo e de número de temas, um alvo assim entraria no SFT.

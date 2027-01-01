@@ -1,0 +1,20 @@
+{
+ "ts": "2027-01-01T00:31:17+00:00",
+ "por_estagio": {
+  "piloto_sintese_api": {
+   "chamadas": 33,
+   "custo_usd": 0.052285983,
+   "sem_custo": 3
+  },
+  "teste_prompt_v1": {
+   "chamadas": 39,
+   "custo_usd": 0.068399919,
+   "sem_custo": 0
+  },
+  "teste_prompt_v2": {
+   "chamadas": 27,
+   "custo_usd": 0.043073961,
+   "sem_custo": 0
+  }
+ }
+}

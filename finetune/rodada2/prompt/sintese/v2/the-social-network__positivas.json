@@ -1,0 +1,107 @@
+{
+ "lado": "api",
+ "versao": "v2",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "slug": "the-social-network",
+ "bucket": "positivas",
+ "user_sha256": "870448be730df897b0059441cb81610f84580a862248488eab6542893e3a714e",
+ "ts": "2027-01-01T00:30:40+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Roteiro e diálogos afiados",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "O roteiro é apontado por este grupo como preciso e inteligente, com diálogos velozes que sustentam o interesse mesmo quando o assunto em pauta é drama corporativo; a escrita de Sorkin é vista como uma das grandes forças do filme, embora uma ressalva mencione que o estilo verborrágico pode soar datado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações do elenco",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "As atuações são elogiadas com entusiasmo por este grupo, com destaque para a composição de Eisenberg à frente do protagonista e para o trabalho de Garfield no papel de Eduardo; a química e a entrega do elenco de apoio também recebem aprovação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Direção e assinatura de Fincher",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "A direção de Fincher é tratada como um dos pilares do resultado: o grupo valoriza o controle de ritmo, a montagem precisa e a capacidade de transformar uma premissa aparentemente burocrática em algo envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e som",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "A trilha de Reznor e Ross é lembrada como marcante e memorável, e o desenho de som recebe atenção elogiosa deste grupo, inclusive em passagens nas quais a música e a ambientação reforçam a caracterização do protagonista.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tensão e interesse narrativo",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "A narrativa é descrita como capaz de criar tensão contínua e prender a atenção do começo ao fim, com uma estrutura que mantém o espectador engajado mesmo em uma história centrada na criação de uma empresa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Retrato do universo das grandes empresas de tecnologia",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "A abordagem do crescimento de uma ideia simples até se tornar um império é considerada fascinante por este grupo, que também aprova o modo como o filme expõe a vaidade, a competição e as fissuras nas relações por trás do sucesso.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam o roteiro afiado, as atuações do elenco e a direção de Fincher como os principais motivos do entusiasmo, além de valorizarem a trilha sonora e a tensão construída na narrativa. Este grupo enxerga no filme um retrato envolvente das ambições e conflitos em torno do surgimento de uma grande empresa de tecnologia.",
+  "n_validas": 34,
+  "n_analisadas": 34,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "system_sha256": "92f032b9a4aa8138aefbe43318affdd079736835f8e6dd793faf1375139a7b91",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Roteiro e diálogos afiados\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"O roteiro é apontado por este grupo como preciso e inteligente, com diálogos velozes que sustentam o interesse mesmo quando o assunto em pauta é drama corporativo; a escrita de Sorkin é vista como uma das grandes forças do filme, embora uma ressalva mencione que o estilo verborrágico pode soar datado.\"},{\"tema\":\"Atuações do elenco\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"As atuações são elogiadas com entusiasmo por este grupo, com destaque para a composição de Eisenberg à frente do protagonista e para o trabalho de Garfield no papel de Eduardo; a química e a entrega do elenco de apoio também recebem aprovação.\"},{\"tema\":\"Direção e assinatura de Fincher\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"A direção de Fincher é tratada como um dos pilares do resultado: o grupo valoriza o controle de ritmo, a montagem precisa e a capacidade de transformar uma premissa aparentemente burocrática em algo envolvente.\"},{\"tema\":\"Trilha sonora e som\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"A trilha de Reznor e Ross é lembrada como marcante e memorável, e o desenho de som recebe atenção elogiosa deste grupo, inclusive em passagens nas quais a música e a ambientação reforçam a caracterização do protagonista.\"},{\"tema\":\"Tensão e interesse narrativo\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"A narrativa é descrita como capaz de criar tensão contínua e prender a atenção do começo ao fim, com uma estrutura que mantém o espectador engajado mesmo em uma história centrada na criação de uma empresa.\"},{\"tema\":\"Retrato do universo das grandes empresas de tecnologia\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"A abordagem do crescimento de uma ideia simples até se tornar um império é considerada fascinante por este grupo, que também aprova o modo como o filme expõe a vaidade, a competição e as fissuras nas relações por trás do sucesso.\"}],\"observacao_geral\":\"As reviews positivas destacam o roteiro afiado, as atuações do elenco e a direção de Fincher como os principais motivos do entusiasmo, além de valorizarem a trilha sonora e a tensão construída na narrativa. Este grupo enxerga no filme um retrato envolvente das ambições e conflitos em torno do surgimento de uma grande empresa de tecnologia.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4827,
+    "completion_tokens": 725
+   }
+  }
+ ],
+ "n_chamadas": 1
+}

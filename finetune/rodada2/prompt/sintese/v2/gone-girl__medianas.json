@@ -1,0 +1,34 @@
+{
+ "lado": "api",
+ "versao": "v2",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "slug": "gone-girl",
+ "bucket": "medianas",
+ "user_sha256": "b1d8f72ecadb11f4c299e7012ad9a7fcdb16498855cb7a5e69a284bac345cf52",
+ "ts": "2027-01-01T00:31:04+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [],
+  "observacao_geral": "None",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "system_sha256": "0223208efd6b3995ec1ff184f8dc5951ea2704ef1aaa73d0bddd56a4e1285d00",
+   "texto": "{\"bucket\":null,\"temas\":[],\"observacao_geral\":null}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6382,
+    "completion_tokens": 19
+   }
+  }
+ ],
+ "n_chamadas": 1
+}

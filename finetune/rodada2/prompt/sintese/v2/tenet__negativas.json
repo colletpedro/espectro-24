@@ -1,0 +1,107 @@
+{
+ "lado": "api",
+ "versao": "v2",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "slug": "tenet",
+ "bucket": "negativas",
+ "user_sha256": "8f698b9f9b96b9fde01aaf76fa1cab2734b23183120e8de08cfdc27bd32b9951",
+ "ts": "2027-01-01T00:30:49+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Roteiro confuso e difícil de acompanhar",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 31,
+    "exemplo_parafraseado": "A trama é vista por este grupo como confusa e cheia de idas e vindas sem sentido, exigindo um esforço constante para acompanhar o que está acontecendo, e a opinião é de que a experiência fica cansativa em vez de envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens sem profundidade e sem carisma",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 31,
+    "exemplo_parafraseado": "Os personagens são descritos como rasos e pouco interessantes, funcionando apenas como peças para empurrar a trama adiante, sem despertar empatia ou envolvimento emocional.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação do protagonista criticada",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 31,
+    "exemplo_parafraseado": "A atuação do ator principal é apontada como apagada e sem carisma, com uma entrega que este grupo considera artificial e incapaz de sustentar as cenas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mistura de áudio com diálogos inaudíveis",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 31,
+    "exemplo_parafraseado": "O som é alvo de queixas por deixar os diálogos abafados enquanto a trilha sonora estoura, o que, na avaliação deste grupo, prejudica a compreensão e chega a incomodar fisicamente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo acelerado e pouco tempo para absorver",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 31,
+    "exemplo_parafraseado": "O ritmo é considerado alucinante, pulando entre lugares e cenas sem pausa para respirar, de modo que este grupo sente que não há espaço para digerir o que acabou de ver.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Uso de explicações expositivas e didáticas",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 31,
+    "exemplo_parafraseado": "Os diálogos são vistos como manuais de instruções, com personagens recitando regras e expondo a trama em vez de agir naturalmente, o que, para este grupo, elimina qualquer tensão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas apontam uma experiência marcada pela confusão narrativa, por personagens sem profundidade e por uma mixagem de som que atrapalha a compreensão. Este grupo destaca ainda que o ritmo acelerado e as explicações didáticas tornam o filme cansativo e pouco envolvente emocionalmente.",
+  "n_validas": 31,
+  "n_analisadas": 31,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "system_sha256": "ee01d084d47a5b9108782737ddd63a4d24debdc96a92648c3512dfd189fd226d",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Roteiro confuso e difícil de acompanhar\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":31,\"exemplo_parafraseado\":\"A trama é vista por este grupo como confusa e cheia de idas e vindas sem sentido, exigindo um esforço constante para acompanhar o que está acontecendo, e a opinião é de que a experiência fica cansativa em vez de envolvente.\"},{\"tema\":\"Personagens sem profundidade e sem carisma\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":31,\"exemplo_parafraseado\":\"Os personagens são descritos como rasos e pouco interessantes, funcionando apenas como peças para empurrar a trama adiante, sem despertar empatia ou envolvimento emocional.\"},{\"tema\":\"Atuação do protagonista criticada\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":31,\"exemplo_parafraseado\":\"A atuação do ator principal é apontada como apagada e sem carisma, com uma entrega que este grupo considera artificial e incapaz de sustentar as cenas.\"},{\"tema\":\"Mistura de áudio com diálogos inaudíveis\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":31,\"exemplo_parafraseado\":\"O som é alvo de queixas por deixar os diálogos abafados enquanto a trilha sonora estoura, o que, na avaliação deste grupo, prejudica a compreensão e chega a incomodar fisicamente.\"},{\"tema\":\"Ritmo acelerado e pouco tempo para absorver\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":31,\"exemplo_parafraseado\":\"O ritmo é considerado alucinante, pulando entre lugares e cenas sem pausa para respirar, de modo que este grupo sente que não há espaço para digerir o que acabou de ver.\"},{\"tema\":\"Uso de explicações expositivas e didáticas\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":31,\"exemplo_parafraseado\":\"Os diálogos são vistos como manuais de instruções, com personagens recitando regras e expondo a trama em vez de agir naturalmente, o que, para este grupo, elimina qualquer tensão.\"}],\"observacao_geral\":\"As reviews negativas apontam uma experiência marcada pela confusão narrativa, por personagens sem profundidade e por uma mixagem de som que atrapalha a compreensão. Este grupo destaca ainda que o ritmo acelerado e as explicações didáticas tornam o filme cansativo e pouco envolvente emocionalmente.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5517,
+    "completion_tokens": 641
+   }
+  }
+ ],
+ "n_chamadas": 1
+}

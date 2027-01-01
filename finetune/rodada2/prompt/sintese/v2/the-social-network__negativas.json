@@ -1,0 +1,118 @@
+{
+ "lado": "api",
+ "versao": "v2",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "slug": "the-social-network",
+ "bucket": "negativas",
+ "user_sha256": "4d35038586d72f244bc9b669d380ce17d205ef8396bf9230782ad34e20becf36",
+ "ts": "2027-01-01T00:30:40+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Retrato misógino e estereotipado das mulheres",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 32,
+    "exemplo_parafraseado": "As figuras femininas são vistas por este grupo como reduzidas a objeto decorativo ou a interesse amoroso sem função própria, e o retrato de mulheres asiáticas é lido como estereotipado e sem qualquer comentário crítico, o que torna o filme, na avaliação dos espectadores, racista e sexista.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Protagonista detestável e figura de incel",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 32,
+    "exemplo_parafraseado": "O protagonista é descrito por este grupo como um sujeito arrogante, egoísta e cruel, percebido como um incel, e a estrutura do filme, para os espectadores, não problematiza essa conduta, apenas a confirma.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo arrastado e tédio",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 32,
+    "exemplo_parafraseado": "A duração e o ritmo do filme são apontados por este grupo como entediantes, com sequências que parecem alongar-se sem necessidade e uma sensação de que seria possível contar a mesma história em menos tempo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Desapontamento e hype excessivo",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 32,
+    "exemplo_parafraseado": "A expectativa criada em torno do filme é vista como exagerada por este grupo, que considera a obra entediante e superestimada diante da fama que a cerca.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro artificial e montagem fraca",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 32,
+    "exemplo_parafraseado": "Os diálogos são percebidos por este grupo como artificiais e os personagens masculinos como rasos, enquanto a montagem e a direção da história são avaliadas como pouco eficazes e mal construídas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Desconforto com a glorificação do bilionário",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 32,
+    "exemplo_parafraseado": "A excessiva simpatia da narrativa pelo protagonista irrita este grupo, que rejeita a ideia de uma jornada de ascensão heroica em torno de um bilionário da tecnologia e critica o desprezo da história pelos demais personagens.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas rejeitam o filme sobretudo pelo modo como a misoginia e o perfil do protagonista são retratados sem crítica, somando-se ao ritmo arrastado e à decepção em relação à expectativa criada. Este grupo destaca também o roteiro artificial e o desconforto com a glorificação do personagem central.",
+  "n_validas": 32,
+  "n_analisadas": 32,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "system_sha256": "ee01d084d47a5b9108782737ddd63a4d24debdc96a92648c3512dfd189fd226d",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"misoginia e tratamento das mulheres\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":32,\"exemplo_parafraseado\":\"A representação feminina é criticada por este grupo como reducionista, com personagens mulheres tratadas como objeto ou acessório para o desenvolvimento do protagonista, o que torna a obra, na leitura destas reviews, sexista.\"},{\"tema\":\"protagonista detestável\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":32,\"exemplo_parafraseado\":\"O protagonista é visto por estas reviews como alguém repelente e sem carisma, e a escolha de passar tanto tempo com uma figura desagradável é apontada como principal motivo para o desinteresse.\"},{\"tema\":\"ritmo arrastado e tédio\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":32,\"exemplo_parafraseado\":\"O ritmo é descrito como lento e cansativo por este grupo, que relata dificuldade em manter o interesse durante boa parte da projeção e considera a experiência entediante.\"},{\"tema\":\"roteiro e diálogos artificiais\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":32,\"exemplo_parafraseado\":\"A escrita é avaliada como fraca por estas reviews, com diálogos que soam falsos e uma sensação de que falar rápido e acumular referências não constrói profundidade dramática.\"},{\"tema\":\"história desinteressante e sem foco\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":32,\"exemplo_parafraseado\":\"A narrativa é considerada vazia por este grupo, que a descreve como uma sucessão de ideias mal aproveitadas e sem um eixo que sustente o interesse ao longo do filme.\"},{\"tema\":\"retrato imerecido e bajulação do bilionário\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":32,\"exemplo_parafraseado\":\"A abordagem é criticada por este grupo como uma tentativa de tornar simpático um bilionário detestável, soando como glorificação de um comportamento arrogante em vez de crítica.\"}],\"observacao_geral\":\"As reviews negativas rejeitam o filme sobretudo pela misoginia percebida, pelo protagonista detestável e pelo ritmo arrastado, além de criticarem o roteiro e a suposta bajulação do bilionário. Este grupo não vê na obra a profundidade ou o interesse que esperava.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6753,
+    "completion_tokens": 606
+   }
+  },
+  {
+   "system_sha256": "144f69d1e43a3451ab987f799d4f6597fcfeb604d8abc4c39c44f9ef1b7bc57b",
+   "texto": "{\"bucket\":null,\"temas\":[{\"tema\":\"Retrato misógino e estereotipado das mulheres\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":32,\"exemplo_parafraseado\":\"As figuras femininas são vistas por este grupo como reduzidas a objeto decorativo ou a interesse amoroso sem função própria, e o retrato de mulheres asiáticas é lido como estereotipado e sem qualquer comentário crítico, o que torna o filme, na avaliação dos espectadores, racista e sexista.\"},{\"tema\":\"Protagonista detestável e figura de incel\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":32,\"exemplo_parafraseado\":\"O protagonista é descrito por este grupo como um sujeito arrogante, egoísta e cruel, percebido como um incel, e a estrutura do filme, para os espectadores, não problematiza essa conduta, apenas a confirma.\"},{\"tema\":\"Ritmo arrastado e tédio\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":32,\"exemplo_parafraseado\":\"A duração e o ritmo do filme são apontados por este grupo como entediantes, com sequências que parecem alongar-se sem necessidade e uma sensação de que seria possível contar a mesma história em menos tempo.\"},{\"tema\":\"Desapontamento e hype excessivo\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":32,\"exemplo_parafraseado\":\"A expectativa criada em torno do filme é vista como exagerada por este grupo, que considera a obra entediante e superestimada diante da fama que a cerca.\"},{\"tema\":\"Roteiro artificial e montagem fraca\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":32,\"exemplo_parafraseado\":\"Os diálogos são percebidos por este grupo como artificiais e os personagens masculinos como rasos, enquanto a montagem e a direção da história são avaliadas como pouco eficazes e mal construídas.\"},{\"tema\":\"Desconforto com a glorificação do bilionário\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":32,\"exemplo_parafraseado\":\"A excessiva simpatia da narrativa pelo protagonista irrita este grupo, que rejeita a ideia de uma jornada de ascensão heroica em torno de um bilionário da tecnologia e critica o desprezo da história pelos demais personagens.\"}],\"observacao_geral\":\"As reviews negativas rejeitam o filme sobretudo pelo modo como a misoginia e o perfil do protagonista são retratados sem crítica, somando-se ao ritmo arrastado e à decepção em relação à expectativa criada. Este grupo destaca também o roteiro artificial e o desconforto com a glorificação do personagem central.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6880,
+    "completion_tokens": 679
+   }
+  }
+ ],
+ "n_chamadas": 2
+}

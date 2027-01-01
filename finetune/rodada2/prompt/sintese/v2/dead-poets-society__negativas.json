@@ -1,0 +1,107 @@
+{
+ "lado": "api",
+ "versao": "v2",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "slug": "dead-poets-society",
+ "bucket": "negativas",
+ "user_sha256": "2650301e8dd32a9afaadb6a2f2b1d77ede9bd9c56f9eafcbccdb13340191839e",
+ "ts": "2027-01-01T00:31:06+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e tédio",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O ritmo arrastado é apontado como o principal defeito, com a sensação de que a história se prolonga sem necessidade e cenas poderiam ser encurtadas ou cortadas sem prejuízo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O ritmo arrastado é apontado como o principal defeito, com a sensação de que a história se prolonga sem necessidade e várias cenas poderiam ser encurtadas ou cortadas sem prejuízo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Superestimado e aquém da expectativa",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fama de obra consagrada é vista como exagerada por este grupo, que esperava muito mais e saiu decepcionado com o resultado final.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e atuações pouco envolventes",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A construção dos personagens é criticada por falta de profundidade e evolução, e as atuações são consideradas mornas e pouco convincentes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mensagem vazia ou mal transmitida",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A proposta de exaltar a poesia e a liberdade é vista como mal desenvolvida, soando como moral rasa ou discurso banal em vez de reflexão genuína.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tom piegas e constrangedor",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O sentimentalismo exagerado é apontado como piegas, com cenas descritas como constrangedoras e difíceis de assistir.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O sentimentalismo exagerado é apontado como piegas, com várias cenas descritas como constrangedoras e difíceis de assistir.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elitismo e recorte social",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A obra é vista como retrato de um grupo privilegiado, tratando como drama universal questões que pertencem a um recorte social muito específico.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo o tédio, a sensação de que o filme é superestimado e a dificuldade de se envolver com os personagens. Este grupo também critica o tom piegas e questiona a mensagem da obra, vista como rasa ou restrita a um recorte privilegiado.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "system_sha256": "ee01d084d47a5b9108782737ddd63a4d24debdc96a92648c3512dfd189fd226d",
+   "texto": "{\"bucket\":\">=0.5 e <2.0\",\"temas\":[{\"tema\":\"Ritmo lento e tédio\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O ritmo arrastado é apontado como o principal defeito, com a sensação de que a história se prolonga sem necessidade e várias cenas poderiam ser encurtadas ou cortadas sem prejuízo.\"},{\"tema\":\"Superestimado e aquém da expectativa\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A fama de obra consagrada é vista como exagerada por este grupo, que esperava muito mais e saiu decepcionado com o resultado final.\"},{\"tema\":\"Personagens e atuações pouco envolventes\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A construção dos personagens é criticada por falta de profundidade e evolução, e as atuações são consideradas mornas e pouco convincentes.\"},{\"tema\":\"Mensagem vazia ou mal transmitida\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A proposta de exaltar a poesia e a liberdade é vista como mal desenvolvida, soando como moral rasa ou discurso banal em vez de reflexão genuína.\"},{\"tema\":\"Tom piegas e constrangedor\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O sentimentalismo exagerado é apontado como piegas, com várias cenas descritas como constrangedoras e difíceis de assistir.\"},{\"tema\":\"Elitismo e recorte social\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A obra é vista como retrato de um grupo privilegiado, tratando como drama universal questões que pertencem a um recorte social muito específico.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo o tédio, a sensação de que o filme é superestimado e a dificuldade de se envolver com os personagens. Este grupo também critica o tom piegas e questiona a mensagem da obra, vista como rasa ou restrita a um recorte privilegiado.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6584,
+    "completion_tokens": 573
+   }
+  }
+ ],
+ "n_chamadas": 1
+}

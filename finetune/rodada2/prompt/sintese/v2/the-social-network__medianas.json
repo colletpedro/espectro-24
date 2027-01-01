@@ -1,0 +1,107 @@
+{
+ "lado": "api",
+ "versao": "v2",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "slug": "the-social-network",
+ "bucket": "medianas",
+ "user_sha256": "4785fbe12979fb82df053f5bf6a1a27522ebed41c77c3672ca51eadd1d191b0f",
+ "ts": "2027-01-01T00:30:40+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "atuações",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As atuações são o ponto mais elogiado deste grupo, com destaque para o desempenho contido do protagonista e para a entrega do ator que interpreta o amigo traído; ainda assim, espectadores consideram a interpretação principal um tanto monocromática e repetitiva.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As atuações são o ponto mais elogiado deste grupo, com destaque para o desempenho contido do protagonista e para a entrega do ator que interpreta o amigo traído; ainda assim, há quem considere a interpretação principal um tanto monocromática e repetitiva.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "roteiro e veracidade",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O roteiro gera desconfiança neste grupo, que o considera simplificado e especulativo demais para uma história baseada em pessoas reais, com a ressalva de que a trama prende mesmo quando vista apenas como ficção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "ritmo",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O ritmo é visto como irregular, com uma abertura tensa que depois se arrasta e chega a um desfecho pouco empolgante; a duração longa também é apontada como motivo de cansaço.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "narração fragmentada",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A estrutura que alterna passado e presente divide opiniões: para espectadores deste grupo ela torna o processo judicial mais dinâmico, enquanto para outra os saltos soam dispersos e uma narrativa linear teria funcionado melhor.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A estrutura que alterna passado e presente divide opiniões: para parte deste grupo ela torna o processo judicial mais dinâmico, enquanto para outra os saltos soam dispersos e uma narrativa linear teria funcionado melhor.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "personagens difíceis de torcer",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Os personagens são descritos como antipáticos e movidos por interesse próprio, o que, na avaliação deste grupo, dificulta o envolvimento com a história mesmo quando as atuações são elogiadas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "expectativa frustrada",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A expectativa criada em torno do filme não se confirma para esta faixa, que o considera apenas razoável e não entende totalmente o prestígio que ele recebe.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam um filme tecnicamente competente e bem atuado, mas que deixa este grupo dividido entre o tédio, a desconfiança sobre a veracidade da história e a sensação de que o conjunto não sustenta a expectativa criada. Este grupo reconhece qualidades pontuais, porém não se envolve com os personagens nem com o ritmo da narrativa.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "system_sha256": "0223208efd6b3995ec1ff184f8dc5951ea2704ef1aaa73d0bddd56a4e1285d00",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"atuações\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As atuações são o ponto mais elogiado deste grupo, com destaque para o desempenho contido do protagonista e para a entrega do ator que interpreta o amigo traído; ainda assim, há quem considere a interpretação principal um tanto monocromática e repetitiva.\"},{\"tema\":\"roteiro e veracidade\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O roteiro gera desconfiança neste grupo, que o considera simplificado e especulativo demais para uma história baseada em pessoas reais, com a ressalva de que a trama prende mesmo quando vista apenas como ficção.\"},{\"tema\":\"ritmo\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O ritmo é visto como irregular, com uma abertura tensa que depois se arrasta e chega a um desfecho pouco empolgante; a duração longa também é apontada como motivo de cansaço.\"},{\"tema\":\"narração fragmentada\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A estrutura que alterna passado e presente divide opiniões: para parte deste grupo ela torna o processo judicial mais dinâmico, enquanto para outra os saltos soam dispersos e uma narrativa linear teria funcionado melhor.\"},{\"tema\":\"personagens difíceis de torcer\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Os personagens são descritos como antipáticos e movidos por interesse próprio, o que, na avaliação deste grupo, dificulta o envolvimento com a história mesmo quando as atuações são elogiadas.\"},{\"tema\":\"expectativa frustrada\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A expectativa criada em torno do filme não se confirma para esta faixa, que o considera apenas razoável e não entende totalmente o prestígio que ele recebe.\"}],\"observacao_geral\":\"As reviews medianas apontam um filme tecnicamente competente e bem atuado, mas que deixa este grupo dividido entre o tédio, a desconfiança sobre a veracidade da história e a sensação de que o conjunto não sustenta a expectativa criada. Este grupo reconhece qualidades pontuais, porém não se envolve com os personagens nem com o ritmo da narrativa.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4975,
+    "completion_tokens": 638
+   }
+  }
+ ],
+ "n_chamadas": 1
+}

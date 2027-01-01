@@ -1,6 +1,6 @@
 # FASE 1 — rodada 2 (proposta e decisões do dono)
 
-Data: 2026-12-30. Nada foi treinado. Gasto até agora: US$ 0,1207 (MEDIDO). Etiquetas: **MEDIDO** (contado nos arquivos),
+Data: 2026-12-30. Nada foi treinado. Gasto até agora: US$ 0,1638 (MEDIDO). Etiquetas: **MEDIDO** (contado nos arquivos),
 **ESTIMADO** (conta sobre números medidos), **PROPOSTO** (espera o aval do dono).
 Base das contagens: `origin/main` `71c023a` (225 publicados), reserva v2 e split da rodada 1.
 
@@ -239,7 +239,8 @@ compará-lo com o local cru favoreceria a API, e o dono já o leu. Via Featherle
 |---|---|---|
 | `piloto_sintese_api` | 30 | 0,0523 |
 | `teste_prompt_v1` | 39 | 0,0684 |
-| **total** | **69** | **0,1207 de 3,00** |
+| `teste_prompt_v2` | 27 | 0,0431 |
+| **total** | **96** | **0,1638 de 3,00** |
 
 A 1ª tentativa do piloto falhou antes de sair da máquina (uma trava de rede minha): 3 tentativas, US$ 0 no saldo. O
 livro-caixa mantém a reserva delas, ~US$ 0,19, contra o teto por segurança.
@@ -276,7 +277,8 @@ cego; tratamento de empate; critérios de sucesso; plano de análise. Uma execu�
 |---|---|
 | nome do plano do Featherless | **fechado (2026-12-31):** "Request Pricing" (Pay-As-You-Go) |
 | se o braço DPO existe e o mínimo de pares | **adiado pelo dono (2026-12-31)** para depois do SFT-r2; ver `piloto/RESULTADO_PILOTO.md` |
-| ajustar ou não o prompt contra fórmulas repetidas, tópicos duplicados e anglicismos | em teste: `prompt/CRITERIO_PROMPT.md`; antes de gerar os alvos de SFT |
+| ajustar ou não o prompt contra fórmulas repetidas, tópicos duplicados e anglicismos | **fechado (2026-12-31): fica o prompt atual.** As duas versões testadas não passaram (`prompt/RESULTADO_PROMPT.md`) |
+| conferir tipo dos campos e número de temas nas respostas da API (PROPOSTO) | antes de gerar os alvos de SFT |
 | critério de sucesso de final × API | antes de abrir os reservados |
 
 As outras decisões da proposta estão fechadas na tabela do início.

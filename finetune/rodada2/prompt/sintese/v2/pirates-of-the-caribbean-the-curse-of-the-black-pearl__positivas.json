@@ -1,0 +1,107 @@
+{
+ "lado": "api",
+ "versao": "v2",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "slug": "pirates-of-the-caribbean-the-curse-of-the-black-pearl",
+ "bucket": "positivas",
+ "user_sha256": "faacad28e9b010ebe307ab73c5716999a7bd8d26d61c7860f9d0c84551ae5a74",
+ "ts": "2027-01-01T00:31:12+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuação de Johnny Depp como Jack Sparrow",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "A performance de Johnny Depp é apontada como o grande atrativo: o carisma, as maneirismos e a imprevisibilidade do personagem tornam cada cena em que aparece mais divertida, e este grupo considera difícil imaginar outro ator no papel.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Diversão e tom leve de aventura",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "O equilíbrio entre ação, comédia e aventura é celebrado por este grupo, que descreve o filme como uma diversão descomplicada, energética e sem a pretensão de ser alta arte.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora marcante",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "A trilha sonora é lembrada como icônica e capaz de dar peso às cenas de ação, sendo considerada por este grupo um dos pontos altos da produção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Efeitos visuais e prática que envelheceram bem",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "Os efeitos digitais e os cenários práticos impressionam este grupo pela qualidade que se mantém convincente mesmo décadas após o lançamento, superando produções mais recentes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Nostalgia e valor de revisitação",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "A ligação afetiva com a infância e a facilidade de reassistir são destacadas por este grupo, que vê no filme um clássico divertido que continua funcionando em novas sessões.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elenco de apoio e vilão",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "O elenco de apoio é elogiado por este grupo, com menções à química do casal central e à presença ameaçadora e ao mesmo tempo divertida do antagonista.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam o carisma de Johnny Depp, o tom leve e aventureiro e a trilha sonora como principais motivos de entusiasmo. Este grupo reconhece limitações no roteiro e no ritmo, mas considera que elas não comprometem a diversão proporcionada pelo filme.",
+  "n_validas": 27,
+  "n_analisadas": 27,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "system_sha256": "92f032b9a4aa8138aefbe43318affdd079736835f8e6dd793faf1375139a7b91",
+   "texto": "{\"bucket\":\">=3.5\",\"temas\":[{\"tema\":\"Atuação de Johnny Depp como Jack Sparrow\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"A performance de Johnny Depp é apontada como o grande atrativo: o carisma, as maneirismos e a imprevisibilidade do personagem tornam cada cena em que aparece mais divertida, e este grupo considera difícil imaginar outro ator no papel.\"},{\"tema\":\"Diversão e tom leve de aventura\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"O equilíbrio entre ação, comédia e aventura é celebrado por este grupo, que descreve o filme como uma diversão descomplicada, energética e sem a pretensão de ser alta arte.\"},{\"tema\":\"Trilha sonora marcante\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"A trilha sonora é lembrada como icônica e capaz de dar peso às cenas de ação, sendo considerada por este grupo um dos pontos altos da produção.\"},{\"tema\":\"Efeitos visuais e prática que envelheceram bem\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"Os efeitos digitais e os cenários práticos impressionam este grupo pela qualidade que se mantém convincente mesmo décadas após o lançamento, superando produções mais recentes.\"},{\"tema\":\"Nostalgia e valor de revisitação\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"A ligação afetiva com a infância e a facilidade de reassistir são destacadas por este grupo, que vê no filme um clássico divertido que continua funcionando em novas sessões.\"},{\"tema\":\"Elenco de apoio e vilão\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"O elenco de apoio é elogiado por este grupo, com menções à química do casal central e à presença ameaçadora e ao mesmo tempo divertida do antagonista.\"}],\"observacao_geral\":\"As reviews positivas destacam o carisma de Johnny Depp, o tom leve e aventureiro e a trilha sonora como principais motivos de entusiasmo. Este grupo reconhece limitações no roteiro e no ritmo, mas considera que elas não comprometem a diversão proporcionada pelo filme.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 11940,
+    "completion_tokens": 621
+   }
+  }
+ ],
+ "n_chamadas": 1
+}

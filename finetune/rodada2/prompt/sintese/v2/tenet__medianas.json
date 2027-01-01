@@ -1,0 +1,107 @@
+{
+ "lado": "api",
+ "versao": "v2",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "slug": "tenet",
+ "bucket": "medianas",
+ "user_sha256": "70f0b5ee31c2421c5fa30dcbff64e4051903bcd3f103cb7dbae017c620e666dc",
+ "ts": "2027-01-01T00:30:49+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Complexidade e confusão do enredo",
+    "mencoes_aproximadas": 28,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A trama de viagem no tempo é apontada por este grupo como excessivamente complicada, com reviravoltas que dificultam o acompanhamento e exigem resumos ou vídeos explicativos para se entender o que realmente acontece.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Desenvolvimento de personagens",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Os personagens são vistos por este grupo como rasos e pouco cativantes, com figuras que existem apenas para empurrar a trama adiante e sem profundidade emocional suficiente para gerar conexão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Diálogos e exposição",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Os diálogos são descritos por esta faixa como artificiais e repletos de explicações excessivas, o que torna a compreensão ainda mais difícil em vez de esclarecer a história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e duração",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O ritmo é criticado por esta faixa de notas, que descreve trechos arrastados, especialmente no meio da projeção, e momentos em que a história parece se estender sem necessidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Aspectos técnicos e visuais",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia e os efeitos visuais são elogiados por este grupo, que os considera impressionantes, embora a montagem e a mixagem de som recebam ressalvas por atrapalhar o entendimento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Balanço entre ideia e execução",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A premissa é vista como original e instigante, mas a execução é considerada falha por esta faixa de notas, que sente que o potencial da ideia se perde em meio aos problemas de roteiro.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam para uma experiência dividida entre o fascínio pela premissa de inversão temporal e a frustração com a execução, marcada por confusão e distanciamento emocional. Este grupo destaca a complexidade excessiva e a falta de personagens envolventes como os principais entraves, ainda que reconheça qualidades visuais e sonoras.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "system_sha256": "0223208efd6b3995ec1ff184f8dc5951ea2704ef1aaa73d0bddd56a4e1285d00",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Complexidade e confusão do enredo\",\"mencoes_aproximadas\":28,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A trama de viagem no tempo é apontada por este grupo como excessivamente complicada, com reviravoltas que dificultam o acompanhamento e exigem resumos ou vídeos explicativos para se entender o que realmente acontece.\"},{\"tema\":\"Ritmo e duração\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O ritmo é criticado por esta faixa de notas, que descreve trechos arrastados, especialmente no meio da projeção, e momentos em que a história parece se estender sem necessidade.\"},{\"tema\":\"Desenvolvimento de personagens\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Os personagens são vistos por este grupo como rasos e pouco cativantes, com figuras que existem apenas para empurrar a trama adiante e sem profundidade emocional suficiente para gerar conexão.\"},{\"tema\":\"Diálogos e exposição\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Os diálogos são descritos por esta faixa como artificiais e repletos de explicações excessivas, o que torna a compreensão ainda mais difícil em vez de esclarecer a história.\"},{\"tema\":\"Aspectos técnicos e visuais\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A fotografia e os efeitos visuais são elogiados por este grupo, que os considera impressionantes, embora a montagem e a mixagem de som recebam ressalvas por atrapalhar o entendimento.\"},{\"tema\":\"Balanço entre ideia e execução\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A premissa é vista como original e instigante, mas a execução é considerada falha por esta faixa de notas, que sente que o potencial da ideia se perde em meio aos problemas de roteiro.\"}],\"observacao_geral\":\"As reviews medianas apontam para uma experiência dividida entre o fascínio pela premissa de inversão temporal e a frustração com a execução, marcada por confusão e distanciamento emocional. Este grupo destaca a complexidade excessiva e a falta de personagens envolventes como os principais entraves, ainda que reconheça qualidades visuais e sonoras.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7076,
+    "completion_tokens": 632
+   }
+  }
+ ],
+ "n_chamadas": 1
+}

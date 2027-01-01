@@ -1,0 +1,118 @@
+{
+ "lado": "api",
+ "versao": "v2",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "slug": "the-mask-1994",
+ "bucket": "negativas",
+ "user_sha256": "366b54e8911fb89093e3b08f309cb12f4b6bb1be83a4b7b8dcede007b26f7df3",
+ "ts": "2027-01-01T00:30:57+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Humor deficiente e piadas sem graça",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O humor do filme é apontado por este grupo como fraco, com piadas que não funcionam e um excesso de caretas e gritaria que soa mais barulhento do que engraçado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação exagerada de Jim Carrey",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A performance de Jim Carrey é vista por este grupo como exagerada demais, com energia física que cansa e não compensa o restante do filme, embora sua versatilidade seja reconhecida por parte do grupo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Roteiro fraco e história inconsistente",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O roteiro é criticado por este grupo como raso e previsível, com personagens sem substância e tramas secundárias que complicam sem acrescentar, deixando a história sem força.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Efeitos e estética cartunesca datados",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Os efeitos digitais e a estética inspirada em desenho animado são vistos por este grupo como datados e pouco convincentes, com um visual que hoje não impressiona e trava a atuação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Olhar masculino e tratamento das mulheres",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O olhar masculino sobre as personagens femininas é apontado por este grupo como incômodo e datado, com mulheres reduzidas à aparência e a relações com homens, além de cenas de abordagem forçada tratadas como piada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tom infantil e ameaçador que não convence",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A mistura de tom família e humor agressivo é vista por este grupo como desequilibrada, com a máscara soando assustadora ou estranha demais para sustentar a leveza proposta.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo descrevem o filme como uma comédia que falha no humor e no roteiro, apoiada em uma atuação exagerada e em efeitos datados. Este grupo também destaca incômodo com o olhar masculino e com o tom desequilibrado entre o infantil e o ameaçador.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "recusado_n_bullets",
+ "tentativas": [
+  {
+   "system_sha256": "ee01d084d47a5b9108782737ddd63a4d24debdc96a92648c3512dfd189fd226d",
+   "texto": "{\"bucket\":\": negativas\",\"temas\":[{\"tema\":\"Humor deficiente e piadas sem graça\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O humor do filme é apontado por este grupo como fraco, com piadas que não funcionam e um excesso de caretas e gritaria que soa mais barulhento do que engraçado.\"},{\"tema\":\"Atuação exagerada de Jim Carrey\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A performance de Jim Carrey é vista por este grupo como exagerada demais, com energia física que cansa e não compensa o restante do filme, embora sua versatilidade seja reconhecida por parte do grupo.\"},{\"tema\":\"Roteiro fraco e história inconsistente\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O roteiro é criticado por este grupo como raso e previsível, com personagens sem substância e tramas secundárias que complicam sem acrescentar, deixando a história sem força.\"},{\"tema\":\"Efeitos e estética cartunesca datados\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Os efeitos digitais e a estética inspirada em desenho animado são vistos por este grupo como datados e pouco convincentes, com um visual que hoje não impressiona e trava a atuação.\"},{\"tema\":\"Olhar masculino e tratamento das mulheres\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O olhar masculino sobre as personagens femininas é apontado por este grupo como incômodo e datado, com mulheres reduzidas à aparência e a relações com homens, além de cenas de abordagem forçada tratadas como piada.\"},{\"tema\":\"Tom infantil e ameaçador que não convence\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A mistura de tom família e humor agressivo é vista por este grupo como desequilibrada, com a máscara soando assustadora ou estranha demais para sustentar a leveza proposta.\"}],\"observacao_geral\":\"As reviews negativas deste grupo descrevem o filme como uma comédia que falha no humor e no roteiro, apoiada em uma atuação exagerada e em efeitos datados. Este grupo também destaca incômodo com o olhar masculino e com o tom desequilibrado entre o infantil e o ameaçador.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4841,
+    "completion_tokens": 648
+   }
+  },
+  {
+   "system_sha256": "144f69d1e43a3451ab987f799d4f6597fcfeb604d8abc4c39c44f9ef1b7bc57b",
+   "texto": "{\"bucket\":\",\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4968,
+    "completion_tokens": 6
+   }
+  }
+ ],
+ "n_chamadas": 2
+}

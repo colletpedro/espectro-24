@@ -1,0 +1,47 @@
+{
+ "lado": "api",
+ "versao": "v2",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "slug": "gone-girl",
+ "bucket": "positivas",
+ "user_sha256": "5510dd7e73dc81e92b725e15f8821f8bbcc9d82850b7b643a3a286fc1ee37311",
+ "ts": "2027-01-01T00:31:06+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "20",
+    "mencoes_aproximadas": 19,
+    "n_reviews_analisadas": 19,
+    "exemplo_parafraseado": "20",
+    "mencoes_clampadas": true,
+    "mencoes_valor_original": 20,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "20",
+  "n_validas": 19,
+  "n_analisadas": 19,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "system_sha256": "92f032b9a4aa8138aefbe43318affdd079736835f8e6dd793faf1375139a7b91",
+   "texto": "{\"bucket\":20,\"temas\":[{\"tema\":20,\"mencoes_aproximadas\":20,\"n_reviews_analisadas\":20,\"exemplo_parafraseado\":20}],\"observacao_geral\":20}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4702,
+    "completion_tokens": 54
+   }
+  }
+ ],
+ "n_chamadas": 1
+}

@@ -1,0 +1,107 @@
+{
+ "lado": "api",
+ "versao": "v2",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "slug": "the-mask-1994",
+ "bucket": "medianas",
+ "user_sha256": "ddfc44b27b46adf2ac4c50ef4fc80b11668e0f326c18a40d79b72f498ae11c0b",
+ "ts": "2027-01-01T00:30:58+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuação de Jim Carrey",
+    "mencoes_aproximadas": 21,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "A performance energética de Jim Carrey é vista por este grupo como o principal sustentáculo do filme, com sua entrega exagerada sendo apontada como o que faz a obra funcionar, ainda que o estilo de humor dele não agrade a todos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor e tom cartunesco",
+    "mencoes_aproximadas": 17,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "O humor pastelão e a lógica de desenho animado dividem este grupo: parte se diverte com as piadas visuais e o absurdo, enquanto outra parte considera a abordagem repetitiva, cansativa ou datada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Efeitos visuais e maquiagem",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "Os efeitos práticos e a caracterização são elogiados por este grupo como impressionantes para a época, embora haja quem note que certos recursos de computação gráfica envelheceram mal.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Os efeitos práticos e a caracterização são elogiados por este grupo como impressionantes para a época, embora haja quem note que alguns recursos de computação gráfica envelheceram mal.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e desenvolvimento da trama",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "O roteiro é criticado por este grupo por perder força e se tornar previsível à medida que avança, com a trama do vilão sendo considerada fraca e o desenvolvimento dos personagens soando forçado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Cameron Diaz e o romance",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "A presença de Cameron Diaz é destacada por este grupo como um dos pontos altos, embora a construção do interesse romântico seja vista como rasa e repleta de clichês.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tratamento das personagens femininas",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "O olhar sobre as personagens femininas é apontado por este grupo como problemático, com a figura feminina reduzida a objeto de desejo e o humor contendo momentos desconfortáveis nesse aspecto.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam um filme sustentado pela performance de Jim Carrey e pelo tom cartunesco, mas frequentemente criticado por roteiro fraco, humor datado e tratamento problemático das personagens femininas. Este grupo oscila entre o divertimento nostálgico e o incômodo com escolhas que envelheceram mal.",
+  "n_validas": 39,
+  "n_analisadas": 39,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "system_sha256": "0223208efd6b3995ec1ff184f8dc5951ea2704ef1aaa73d0bddd56a4e1285d00",
+   "texto": "{\"bucket\":\">medianas\",\"temas\":[{\"tema\":\"Atuação de Jim Carrey\",\"mencoes_aproximadas\":21,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"A performance energética de Jim Carrey é vista por este grupo como o principal sustentáculo do filme, com sua entrega exagerada sendo apontada como o que faz a obra funcionar, ainda que o estilo de humor dele não agrade a todos.\"},{\"tema\":\"Humor e tom cartunesco\",\"mencoes_aproximadas\":17,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"O humor pastelão e a lógica de desenho animado dividem este grupo: parte se diverte com as piadas visuais e o absurdo, enquanto outra parte considera a abordagem repetitiva, cansativa ou datada.\"},{\"tema\":\"Efeitos visuais e maquiagem\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"Os efeitos práticos e a caracterização são elogiados por este grupo como impressionantes para a época, embora haja quem note que alguns recursos de computação gráfica envelheceram mal.\"},{\"tema\":\"Roteiro e desenvolvimento da trama\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"O roteiro é criticado por este grupo por perder força e se tornar previsível à medida que avança, com a trama do vilão sendo considerada fraca e o desenvolvimento dos personagens soando forçado.\"},{\"tema\":\"Cameron Diaz e o romance\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"A presença de Cameron Diaz é destacada por este grupo como um dos pontos altos, embora a construção do interesse romântico seja vista como rasa e repleta de clichês.\"},{\"tema\":\"Tratamento das personagens femininas\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"O olhar sobre as personagens femininas é apontado por este grupo como problemático, com a figura feminina reduzida a objeto de desejo e o humor contendo momentos desconfortáveis nesse aspecto.\"}],\"observacao_geral\":\"As reviews medianas apontam um filme sustentado pela performance de Jim Carrey e pelo tom cartunesco, mas frequentemente criticado por roteiro fraco, humor datado e tratamento problemático das personagens femininas. Este grupo oscila entre o divertimento nostálgico e o incômodo com escolhas que envelheceram mal.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5688,
+    "completion_tokens": 630
+   }
+  }
+ ],
+ "n_chamadas": 1
+}

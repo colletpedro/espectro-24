@@ -1,0 +1,118 @@
+{
+ "lado": "api",
+ "versao": "v2",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "slug": "the-mask-1994",
+ "bucket": "positivas",
+ "user_sha256": "143c0558c1729d89a1bd748347b9e4c1876cf28d1d952c494b55f8864e23c79f",
+ "ts": "2027-01-01T00:30:59+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Jim Carrey e a atuação",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 16,
+    "exemplo_parafraseado": "A atuação de Jim Carrey é exaltada como o grande pilar do filme, com sua expressividade física e facial sendo descrita como algo que ninguém mais poderia replicar no papel",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor e diversão",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 16,
+    "exemplo_parafraseado": "O humor é apontado como o maior acerto da obra, com a comédia absurda e o timing das piadas garantindo risadas mesmo em revisões",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Cameron Diaz em destaque",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 16,
+    "exemplo_parafraseado": "A estreia de Cameron Diaz é lembrada com carinho, com seu carisma e presença em cena sendo vistos como um dos pontos altos do filme",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Estética cartunesca e efeitos visuais",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 16,
+    "exemplo_parafraseado": "A identidade visual e os efeitos que transformam o protagonista são elogiados por recriarem a atmosfera dos quadrinhos com criatividade e ousadia",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Nostalgia e memória afetiva",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 16,
+    "exemplo_parafraseado": "A ligação afetiva com a infância é destacada, com o filme sendo descrito como uma lembrança querida que acompanha a trajetória de quem o assistiu",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo energético e criatividade",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 16,
+    "exemplo_parafraseado": "A energia contagiante e a criatividade da produção são ressaltadas, com o filme sendo visto como uma experiência vibrante e original que não se leva a sério",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam sobretudo a atuação de Jim Carrey e o humor absurdo como razões para a diversão, além do carisma de Cameron Diaz e da estética cartunesca. Este grupo também associa o filme a memórias afetivas e à nostalgia, valorizando sua energia criativa e seu status cult.",
+  "n_validas": 16,
+  "n_analisadas": 16,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "system_sha256": "92f032b9a4aa8138aefbe43318affdd079736835f8e6dd793faf1375139a7b91",
+   "texto": "{\"bucket\":\":\",\"temas\":[{\"tema\":\"Atuação de Jim Carrey\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":16,\"exemplo_parafraseado\":\"A performance de Jim Carrey é o ponto mais celebrado: sua expressividade física e facial é vista como perfeita para o papel, com um domínio corporal que o grupo considera difícil de igualar.\"},{\"tema\":\"Humor e energia\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":16,\"exemplo_parafraseado\":\"O humor absurdo e a energia contagiante do filme são destacados como capazes de divertir e envolver, com piadas e situações que arrancam risadas repetidas vezes.\"},{\"tema\":\"Estreia de Cameron Diaz\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":16,\"exemplo_parafraseado\":\"A estreia de Cameron Diaz é lembrada com entusiasmo, com sua presença carismática sendo apontada como um dos grandes atrativos do elenco.\"},{\"tema\":\"Efeitos visuais e estilo cartunesco\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":16,\"exemplo_parafraseado\":\"Os efeitos visuais e a estética inspirada em desenhos animados são vistos como inovadores para a época e responsáveis por boa parte do charme visual da produção.\"},{\"tema\":\"Nostalgia e memória afetiva\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":16,\"exemplo_parafraseado\":\"A ligação afetiva com a infância é forte: o filme é lembrado como parte de memórias familiares e revisitado com carinho, mantendo o poder de transportar o público no tempo.\"},{\"tema\":\"Roteiro simples e tom despretensioso\",\"mencoes_aproximadas\":3,\"n_reviews_analisadas\":16,\"exemplo_parafraseado\":\"A trama simplória é encarada como parte da proposta: o grupo a considera um veículo para o talento cômico do protagonista, sem pretensão de profundidade, o que funciona a favor do filme.\"}],\"observacao_geral\":\"As reviews positivas destacam sobretudo a atuação de Jim Carrey, o humor energético e a estética cartunesca como os grandes trunfos do filme. Este grupo também valoriza a nostalgia e o carisma de Cameron Diaz, tratando a simplicidade da trama como parte do charme despretensioso da obra.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 3310,
+    "completion_tokens": 599
+   }
+  },
+  {
+   "system_sha256": "d2987c7398c99f78b2732bc382d867fde8a228a6e4b22c2ec6252dff38122ea9",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Jim Carrey e a atuação\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":16,\"exemplo_parafraseado\":\"A atuação de Jim Carrey é exaltada como o grande pilar do filme, com sua expressividade física e facial sendo descrita como algo que ninguém mais poderia replicar no papel\"},{\"tema\":\"Humor e diversão\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":16,\"exemplo_parafraseado\":\"O humor é apontado como o maior acerto da obra, com a comédia absurda e o timing das piadas garantindo risadas mesmo em revisões\"},{\"tema\":\"Cameron Diaz em destaque\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":16,\"exemplo_parafraseado\":\"A estreia de Cameron Diaz é lembrada com carinho, com seu carisma e presença em cena sendo vistos como um dos pontos altos do filme\"},{\"tema\":\"Estética cartunesca e efeitos visuais\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":16,\"exemplo_parafraseado\":\"A identidade visual e os efeitos que transformam o protagonista são elogiados por recriarem a atmosfera dos quadrinhos com criatividade e ousadia\"},{\"tema\":\"Nostalgia e memória afetiva\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":16,\"exemplo_parafraseado\":\"A ligação afetiva com a infância é destacada, com o filme sendo descrito como uma lembrança querida que acompanha a trajetória de quem o assistiu\"},{\"tema\":\"Ritmo energético e criatividade\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":16,\"exemplo_parafraseado\":\"A energia contagiante e a criatividade da produção são ressaltadas, com o filme sendo visto como uma experiência vibrante e original que não se leva a sério\"}],\"observacao_geral\":\"As reviews positivas destacam sobretudo a atuação de Jim Carrey e o humor absurdo como razões para a diversão, além do carisma de Cameron Diaz e da estética cartunesca. Este grupo também associa o filme a memórias afetivas e à nostalgia, valorizando sua energia criativa e seu status cult.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 3437,
+    "completion_tokens": 577
+   }
+  }
+ ],
+ "n_chamadas": 2
+}

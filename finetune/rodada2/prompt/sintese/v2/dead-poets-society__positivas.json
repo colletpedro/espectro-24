@@ -1,0 +1,107 @@
+{
+ "lado": "api",
+ "versao": "v2",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "slug": "dead-poets-society",
+ "bucket": "positivas",
+ "user_sha256": "05ee055b87e45eb1c36393c6ec8cb222728b4a902a6d660c684a0c7cb68abe43",
+ "ts": "2027-01-01T00:31:08+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "O despertar para viver e a mensagem inspiradora",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "A mensagem sobre aproveitar a vida e pensar por conta própria é o que mais marca este grupo, que descreve a obra como um convite a enxergar o mundo de outra forma e a não viver no automático.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Robin Williams",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "A interpretação de Robin Williams é apontada como um dos pontos altos, equilibrando humor e delicadeza e tornando o professor uma figura inspiradora para este grupo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Carga emocional e tom comovente",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "O tom emotivo do filme é descrito como profundamente tocante, com relatos de que a obra deixa um peso no peito e provoca choro em quem assiste.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Crítica à educação rígida e à pressão familiar",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "A oposição entre uma educação baseada na obediência e outra voltada à autonomia é vista como o eixo central, e a pressão das instituições e das famílias é encarada como tema forte.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Relação com o professor inspirador",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "A figura do educador que transforma a relação dos alunos com o conhecimento é lembrada com afeto, e este grupo associa o filme a professores que marcaram sua própria formação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e estética de época",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "A fotografia e a recriação do ambiente escolar de época são elogiadas pela composição cuidadosa, que reforça o contraste entre a rigidez do internato e os momentos de liberdade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a mensagem inspiradora sobre viver com autenticidade e a força da atuação de Robin Williams, além do tom emotivo e da crítica à educação rígida. Este grupo também elogia a fotografia e a ambientação de época, ainda que registre ressalvas pontuais sobre o rumo dramático da narrativa.",
+  "n_validas": 27,
+  "n_analisadas": 27,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "system_sha256": "92f032b9a4aa8138aefbe43318affdd079736835f8e6dd793faf1375139a7b91",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"O despertar para viver e a mensagem inspiradora\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"A mensagem sobre aproveitar a vida e pensar por conta própria é o que mais marca este grupo, que descreve a obra como um convite a enxergar o mundo de outra forma e a não viver no automático.\"},{\"tema\":\"Atuação de Robin Williams\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"A interpretação de Robin Williams é apontada como um dos pontos altos, equilibrando humor e delicadeza e tornando o professor uma figura inspiradora para este grupo.\"},{\"tema\":\"Carga emocional e tom comovente\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"O tom emotivo do filme é descrito como profundamente tocante, com relatos de que a obra deixa um peso no peito e provoca choro em quem assiste.\"},{\"tema\":\"Crítica à educação rígida e à pressão familiar\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"A oposição entre uma educação baseada na obediência e outra voltada à autonomia é vista como o eixo central, e a pressão das instituições e das famílias é encarada como tema forte.\"},{\"tema\":\"Relação com o professor inspirador\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"A figura do educador que transforma a relação dos alunos com o conhecimento é lembrada com afeto, e este grupo associa o filme a professores que marcaram sua própria formação.\"},{\"tema\":\"Fotografia e estética de época\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"A fotografia e a recriação do ambiente escolar de época são elogiadas pela composição cuidadosa, que reforça o contraste entre a rigidez do internato e os momentos de liberdade.\"}],\"observacao_geral\":\"As reviews positivas destacam a mensagem inspiradora sobre viver com autenticidade e a força da atuação de Robin Williams, além do tom emotivo e da crítica à educação rígida. Este grupo também elogia a fotografia e a ambientação de época, ainda que registre ressalvas pontuais sobre o rumo dramático da narrativa.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5592,
+    "completion_tokens": 618
+   }
+  }
+ ],
+ "n_chamadas": 1
+}

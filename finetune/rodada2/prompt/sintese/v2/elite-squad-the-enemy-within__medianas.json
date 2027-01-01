@@ -1,0 +1,107 @@
+{
+ "lado": "api",
+ "versao": "v2",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "slug": "elite-squad-the-enemy-within",
+ "bucket": "medianas",
+ "user_sha256": "7c5eceb9c1ae6e682db41c1fb5cab74be73c60119823fb16744b540f567c10a1",
+ "ts": "2027-01-01T00:30:45+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Comparação desfavorável com o primeiro filme",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A qualidade geral desta continuação fica aquém do primeiro filme, com menos cenas de ação e uma condução mais arrastada, o que torna a experiência inferior ao original.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Foco na corrupção política e nas instituições",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O mergulho na corrupção política e nos vínculos entre poder público e aparelho policial é visto como o eixo central da obra, deslocando a polícia para segundo plano.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Excesso de narração em voz alta",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O uso constante da narração do protagonista para explicar a tese do filme é apontado como recurso cansativo que substitui a encenação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mensagem e tese do roteiro",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O discurso de denúncia do sistema corrompido é considerado eficaz como alerta, embora a construção da tese soe rígida e sem ambiguidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Wagner Moura",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A performance do protagonista é elogiada como o principal sustentáculo do filme, com destaque para a intensidade que ele confere ao papel.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Estrutura repetitiva e ritmo",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A repetição do esquema narrativo do primeiro filme, com flashbacks encadeados pela narração, é percebida como pouco inspirada e enfraquece o ritmo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas tratam esta continuação como uma obra que amplia a discussão sobre corrupção e poder político, mas que perde em comparação com o primeiro filme, sobretudo no ritmo, na ação e na estrutura repetitiva. Este grupo reconhece méritos na atuação do protagonista e na mensagem, mas considera a execução irregular.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "system_sha256": "0223208efd6b3995ec1ff184f8dc5951ea2704ef1aaa73d0bddd56a4e1285d00",
+   "texto": "{\"bucket\":\">medianas\",\"temas\":[{\"tema\":\"Comparação desfavorável com o primeiro filme\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A qualidade geral desta continuação fica aquém do primeiro filme, com menos cenas de ação e uma condução mais arrastada, o que torna a experiência inferior ao original.\"},{\"tema\":\"Foco na corrupção política e nas instituições\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O mergulho na corrupção política e nos vínculos entre poder público e aparelho policial é visto como o eixo central da obra, deslocando a polícia para segundo plano.\"},{\"tema\":\"Excesso de narração em voz alta\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O uso constante da narração do protagonista para explicar a tese do filme é apontado como recurso cansativo que substitui a encenação.\"},{\"tema\":\"Mensagem e tese do roteiro\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O discurso de denúncia do sistema corrompido é considerado eficaz como alerta, embora a construção da tese soe rígida e sem ambiguidade.\"},{\"tema\":\"Atuação de Wagner Moura\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A performance do protagonista é elogiada como o principal sustentáculo do filme, com destaque para a intensidade que ele confere ao papel.\"},{\"tema\":\"Estrutura repetitiva e ritmo\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A repetição do esquema narrativo do primeiro filme, com flashbacks encadeados pela narração, é percebida como pouco inspirada e enfraquece o ritmo.\"}],\"observacao_geral\":\"As reviews medianas tratam esta continuação como uma obra que amplia a discussão sobre corrupção e poder político, mas que perde em comparação com o primeiro filme, sobretudo no ritmo, na ação e na estrutura repetitiva. Este grupo reconhece méritos na atuação do protagonista e na mensagem, mas considera a execução irregular.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6485,
+    "completion_tokens": 581
+   }
+  }
+ ],
+ "n_chamadas": 1
+}

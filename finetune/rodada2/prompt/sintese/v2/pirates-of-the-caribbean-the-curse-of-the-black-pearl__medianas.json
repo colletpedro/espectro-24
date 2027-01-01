@@ -1,0 +1,107 @@
+{
+ "lado": "api",
+ "versao": "v2",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "slug": "pirates-of-the-caribbean-the-curse-of-the-black-pearl",
+ "bucket": "medianas",
+ "user_sha256": "278f7e40be02fa540192923c31f25bbd0d068e08848bbdb8c8003d6fe012da83",
+ "ts": "2027-01-01T00:31:10+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Duração e ritmo",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "A extensão do filme é vista como excessiva por este grupo, que considera o desenvolvimento lento e repleto de atos e diálogos dispensáveis, esticando a paciência em certos momentos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A extensão do filme é vista como excessiva por este grupo, que considera o desenvolvimento lento e repleto de atos e diálogos dispensáveis, esticando a paciência em vários momentos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Johnny Depp",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "A presença de Johnny Depp é apontada como o grande atrativo, com o grupo destacando o carisma e o humor imprevisível que ele imprime ao capitão pirata.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Efeitos especiais e envelhecimento",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "Os efeitos especiais dividem opiniões neste grupo: parte os considera bem feitos para a época, enquanto outra parte os vê como datados e pouco convincentes hoje.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Nostalgia e reavaliação",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "A lembrança afetiva da infância pesa na avaliação deste grupo, que sente que o filme diverte menos na revisão adulta, embora reconheça o charme que ainda carrega.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e repetição",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "O roteiro é criticado por este grupo por excesso de reviravoltas e situações repetidas, com diálogos considerados fracos e uma narrativa que se arrasta sem grandes surpresas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor e tom infantojuvenil",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "O tom leve e pastelão do filme é recebido com reservas por este grupo, que o considera às vezes bobo ou previsível demais, ainda que reconheça o espírito de aventura familiar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam um filme divertido e visualmente caprichado, mas frequentemente arrastado e excessivamente longo. Este grupo destaca o carisma de Johnny Depp como principal atrativo, enquanto o roteiro repetitivo e os efeitos datados limitam o entusiasmo.",
+  "n_validas": 33,
+  "n_analisadas": 33,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "system_sha256": "0223208efd6b3995ec1ff184f8dc5951ea2704ef1aaa73d0bddd56a4e1285d00",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Duração e ritmo\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":33,\"exemplo_parafraseado\":\"A extensão do filme é vista como excessiva por este grupo, que considera o desenvolvimento lento e repleto de atos e diálogos dispensáveis, esticando a paciência em vários momentos.\"},{\"tema\":\"Atuação de Johnny Depp\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":33,\"exemplo_parafraseado\":\"A presença de Johnny Depp é apontada como o grande atrativo, com o grupo destacando o carisma e o humor imprevisível que ele imprime ao capitão pirata.\"},{\"tema\":\"Efeitos especiais e envelhecimento\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":33,\"exemplo_parafraseado\":\"Os efeitos especiais dividem opiniões neste grupo: parte os considera bem feitos para a época, enquanto outra parte os vê como datados e pouco convincentes hoje.\"},{\"tema\":\"Nostalgia e reavaliação\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":33,\"exemplo_parafraseado\":\"A lembrança afetiva da infância pesa na avaliação deste grupo, que sente que o filme diverte menos na revisão adulta, embora reconheça o charme que ainda carrega.\"},{\"tema\":\"Roteiro e repetição\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":33,\"exemplo_parafraseado\":\"O roteiro é criticado por este grupo por excesso de reviravoltas e situações repetidas, com diálogos considerados fracos e uma narrativa que se arrasta sem grandes surpresas.\"},{\"tema\":\"Humor e tom infantojuvenil\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":33,\"exemplo_parafraseado\":\"O tom leve e pastelão do filme é recebido com reservas por este grupo, que o considera às vezes bobo ou previsível demais, ainda que reconheça o espírito de aventura familiar.\"}],\"observacao_geral\":\"As reviews medianas apontam um filme divertido e visualmente caprichado, mas frequentemente arrastado e excessivamente longo. Este grupo destaca o carisma de Johnny Depp como principal atrativo, enquanto o roteiro repetitivo e os efeitos datados limitam o entusiasmo.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5018,
+    "completion_tokens": 602
+   }
+  }
+ ],
+ "n_chamadas": 1
+}

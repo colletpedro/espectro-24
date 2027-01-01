@@ -1,0 +1,107 @@
+{
+ "lado": "api",
+ "versao": "v2",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "slug": "gone-girl",
+ "bucket": "negativas",
+ "user_sha256": "d6cebdb0a78002c86fbfc470c58bb2b4489a92b6cb254eec1adb79fa479080b3",
+ "ts": "2027-01-01T00:31:02+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Duração excessiva e ritmo arrastado",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "A extensão de mais de duas horas e meia e o ritmo lento tornam a experiência cansativa, com a trama dando voltas que não justificam o tempo de tela, segundo este grupo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e diálogos artificiais",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "Os diálogos soam forçados e afetados para este grupo, com personagens falando como se estivessem em uma peça amadora, o que compromete o envolvimento com a história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Desfecho decepcionante",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "O desfecho é apontado como o ponto mais fraco: este grupo considera que a conclusão compromete tudo o que havia sido construído antes e deixa a sensação de oportunidade perdida.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e relações sem credibilidade",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "A construção dos personagens e da relação central soa inverossímil para este grupo, que vê a dinâmica do casal como exagerada e sem profundidade suficiente para sustentar o interesse.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Cenas sexuais e conteúdo perturbador",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "As cenas íntimas e o tom desconfortável do filme são vistos como gratuitos e desagradáveis por este grupo, que considera esse conteúdo dispensável para a narrativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tratamento das personagens femininas",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "O modo como as personagens femininas são retratadas é criticado por este grupo, que enxerga estereótipos rasos e uma visão problemática das mulheres ao longo do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo a duração arrastada, os diálogos artificiais e um desfecho considerado decepcionante, além de incômodo com o tom perturbador e com o tratamento dado às personagens femininas. Este recorte reflete apenas a faixa de notas mais baixas e não representa a recepção geral do filme.",
+  "n_validas": 34,
+  "n_analisadas": 34,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "system_sha256": "ee01d084d47a5b9108782737ddd63a4d24debdc96a92648c3512dfd189fd226d",
+   "texto": "{\"bucket\":null,\"temas\":[{\"tema\":\"Duração excessiva e ritmo arrastado\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"A extensão de mais de duas horas e meia e o ritmo lento tornam a experiência cansativa, com a trama dando voltas que não justificam o tempo de tela, segundo este grupo.\"},{\"tema\":\"Roteiro e diálogos artificiais\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"Os diálogos soam forçados e afetados para este grupo, com personagens falando como se estivessem em uma peça amadora, o que compromete o envolvimento com a história.\"},{\"tema\":\"Desfecho decepcionante\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"O desfecho é apontado como o ponto mais fraco: este grupo considera que a conclusão compromete tudo o que havia sido construído antes e deixa a sensação de oportunidade perdida.\"},{\"tema\":\"Personagens e relações sem credibilidade\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"A construção dos personagens e da relação central soa inverossímil para este grupo, que vê a dinâmica do casal como exagerada e sem profundidade suficiente para sustentar o interesse.\"},{\"tema\":\"Cenas sexuais e conteúdo perturbador\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"As cenas íntimas e o tom desconfortável do filme são vistos como gratuitos e desagradáveis por este grupo, que considera esse conteúdo dispensável para a narrativa.\"},{\"tema\":\"Tratamento das personagens femininas\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"O modo como as personagens femininas são retratadas é criticado por este grupo, que enxerga estereótipos rasos e uma visão problemática das mulheres ao longo do filme.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo a duração arrastada, os diálogos artificiais e um desfecho considerado decepcionante, além de incômodo com o tom perturbador e com o tratamento dado às personagens femininas. Este recorte reflete apenas a faixa de notas mais baixas e não representa a recepção geral do filme.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5358,
+    "completion_tokens": 614
+   }
+  }
+ ],
+ "n_chamadas": 1
+}

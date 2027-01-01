@@ -1,0 +1,107 @@
+{
+ "lado": "api",
+ "versao": "v2",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "slug": "taxi-driver",
+ "bucket": "positivas",
+ "user_sha256": "9bd4a33b3cc2fe1a0c215a1d19ed0ca1a3d8d156e9fa5ef142f48f7cc544b697",
+ "ts": "2027-01-01T00:30:55+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Solidão e alienação urbana",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A solidão em meio à multidão é o eixo que este grupo mais valoriza, com a cidade grande retratada como um lugar cheio de gente e, ao mesmo tempo, profundamente solitário; a leitura é de que o filme transforma esse vazio em experiência quase física.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Robert De Niro",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A construção do protagonista por Robert De Niro é apontada como magnética, com gestos, silêncios e olhares que tornam palpável o desequilíbrio do personagem, e essa composição é vista como um dos grandes trunfos do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e atmosfera noturna de Nova York",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia e a ambientação da Nova York noturna, suja e neon, são descritas como imersivas, com a cidade virando quase um personagem e o tratamento visual áspero sendo elogiado por reforçar o desconforto da história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Estudo de personagem e deterioração psicológica",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O mergulho na mente instável do protagonista é visto como o coração do filme, com a deterioração psicológica acompanhada de perto e a recusa em oferecer um diagnóstico fácil sendo tratada como acerto, e não como falha.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e jazz",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A trilha de jazz é elogiada por criar uma vibração que acompanha o protagonista do início ao fim e por casar com o estado interior dele, sendo citada como um dos pontos mais marcantes da experiência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento e exigente",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O ritmo arrastado é reconhecido como uma barreira para espectadores, e este grupo admite que a lentidão pode cansar, ainda que a considere coerente com a proposta e com o desconforto que o filme quer provocar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O ritmo arrastado é reconhecido como uma barreira para parte do público, e este grupo admite que a lentidão pode cansar, ainda que a considere coerente com a proposta e com o desconforto que o filme quer provocar.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a força da atuação de De Niro, a atmosfera opressiva da cidade e o retrato da solidão e da instabilidade psicológica do protagonista. Este grupo também reconhece o ritmo lento como um obstáculo, mas o trata como parte deliberada da experiência.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "system_sha256": "92f032b9a4aa8138aefbe43318affdd079736835f8e6dd793faf1375139a7b91",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Solidão e alienação urbana\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A solidão em meio à multidão é o eixo que este grupo mais valoriza, com a cidade grande retratada como um lugar cheio de gente e, ao mesmo tempo, profundamente solitário; a leitura é de que o filme transforma esse vazio em experiência quase física.\"},{\"tema\":\"Atuação de Robert De Niro\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A construção do protagonista por Robert De Niro é apontada como magnética, com gestos, silêncios e olhares que tornam palpável o desequilíbrio do personagem, e essa composição é vista como um dos grandes trunfos do filme.\"},{\"tema\":\"Fotografia e atmosfera noturna de Nova York\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A fotografia e a ambientação da Nova York noturna, suja e neon, são descritas como imersivas, com a cidade virando quase um personagem e o tratamento visual áspero sendo elogiado por reforçar o desconforto da história.\"},{\"tema\":\"Estudo de personagem e deterioração psicológica\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O mergulho na mente instável do protagonista é visto como o coração do filme, com a deterioração psicológica acompanhada de perto e a recusa em oferecer um diagnóstico fácil sendo tratada como acerto, e não como falha.\"},{\"tema\":\"Trilha sonora e jazz\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A trilha de jazz é elogiada por criar uma vibração que acompanha o protagonista do início ao fim e por casar com o estado interior dele, sendo citada como um dos pontos mais marcantes da experiência.\"},{\"tema\":\"Ritmo lento e exigente\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O ritmo arrastado é reconhecido como uma barreira para parte do público, e este grupo admite que a lentidão pode cansar, ainda que a considere coerente com a proposta e com o desconforto que o filme quer provocar.\"}],\"observacao_geral\":\"As reviews positivas destacam a força da atuação de De Niro, a atmosfera opressiva da cidade e o retrato da solidão e da instabilidade psicológica do protagonista. Este grupo também reconhece o ritmo lento como um obstáculo, mas o trata como parte deliberada da experiência.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7113,
+    "completion_tokens": 681
+   }
+  }
+ ],
+ "n_chamadas": 1
+}

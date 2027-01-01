@@ -1,0 +1,107 @@
+{
+ "lado": "api",
+ "versao": "v2",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "slug": "taxi-driver",
+ "bucket": "medianas",
+ "user_sha256": "157b420cf62fa416dbd6a02f6bc77b1ac7945ff7a5f62b725cae7175425e515f",
+ "ts": "2027-01-01T00:30:53+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e arrastado",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O ritmo é apontado como arrastado, com trechos do meio que parecem se estender sem necessidade e deixam a sensação de que a história demora a avançar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e trilha sonora elogiadas",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia e a trilha sonora são vistas como os pontos mais fortes, com imagens marcantes da cidade e uma música que contribui para a atmosfera.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de De Niro",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A atuação de De Niro é destacada como convincente, ainda que o próprio personagem tenha sido considerado pouco desenvolvido.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Retrato da solidão",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O retrato da solidão e do isolamento é considerado eficaz, transmitindo o desconforto e a desconexão do protagonista com o mundo ao redor.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Filme superestimado",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A reputação do filme é questionada, com a avaliação de que ele não corresponde ao prestígio que costuma receber.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagem e roteiro pouco desenvolvidos",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O roteiro e o desenvolvimento do protagonista são criticados por falta de profundidade, com a sensação de que o personagem central é mais exposto do que explorado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas reconhecem a força técnica do filme, sobretudo fotografia, trilha e atuação, mas apontam ritmo arrastado, roteiro pouco desenvolvido e uma reputação que consideram acima do que o filme entrega.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "system_sha256": "0223208efd6b3995ec1ff184f8dc5951ea2704ef1aaa73d0bddd56a4e1285d00",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Ritmo lento e arrastado\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O ritmo é apontado como arrastado, com trechos do meio que parecem se estender sem necessidade e deixam a sensação de que a história demora a avançar.\"},{\"tema\":\"Fotografia e trilha sonora elogiadas\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A fotografia e a trilha sonora são vistas como os pontos mais fortes, com imagens marcantes da cidade e uma música que contribui para a atmosfera.\"},{\"tema\":\"Atuação de De Niro\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A atuação de De Niro é destacada como convincente, ainda que o próprio personagem tenha sido considerado pouco desenvolvido.\"},{\"tema\":\"Retrato da solidão\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O retrato da solidão e do isolamento é considerado eficaz, transmitindo o desconforto e a desconexão do protagonista com o mundo ao redor.\"},{\"tema\":\"Filme superestimado\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A reputação do filme é questionada, com a avaliação de que ele não corresponde ao prestígio que costuma receber.\"},{\"tema\":\"Personagem e roteiro pouco desenvolvidos\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O roteiro e o desenvolvimento do protagonista são criticados por falta de profundidade, com a sensação de que o personagem central é mais exposto do que explorado.\"}],\"observacao_geral\":\"As reviews medianas reconhecem a força técnica do filme, sobretudo fotografia, trilha e atuação, mas apontam ritmo arrastado, roteiro pouco desenvolvido e uma reputação que consideram acima do que o filme entrega.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6740,
+    "completion_tokens": 530
+   }
+  }
+ ],
+ "n_chamadas": 1
+}

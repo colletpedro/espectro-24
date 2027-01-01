@@ -1,0 +1,107 @@
+{
+ "lado": "api",
+ "versao": "v2",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "slug": "pirates-of-the-caribbean-the-curse-of-the-black-pearl",
+ "bucket": "negativas",
+ "user_sha256": "67158a33afeb6fa74534c22fdbf1b89f1b8fca43df6aa671408555153f0254be",
+ "ts": "2027-01-01T00:31:10+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Duração e ritmo arrastado",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "A extensão do filme é vista como excessiva por este grupo, que descreve uma sensação de que a projeção não termina e de que o ritmo se estagna, com combates que se prolongam sem tensão real.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Johnny Depp",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "A performance de Johnny Depp é considerada exagerada e repetitiva por quem critica, com o humor caricatural do personagem sendo apontado como algo que se esgota rapidamente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro previsível e genérico",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "O roteiro é descrito como unidimensional e repleto de clichês de aventura pirata, com uma estrutura de cenas em sequência que, na avaliação deste grupo, carece de arcos narrativos consistentes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Direção e montagem das cenas de ação",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "A direção de Gore Verbinski é criticada por uma condução confusa das sequências de ação, com cortes de geografia incompreensível e uso excessivo de câmera tremida.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Reputação superestimada",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "A fama de clássico é questionada por este grupo, que considera o filme medíocre e superestimado diante da expectativa criada ao longo dos anos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Efeitos e humor datados",
+    "mencoes_aproximadas": 3,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "Os efeitos especiais e o tom cômico são vistos como envelhecidos, com piadas que não funcionam e um humor que soa forçado para críticas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Os efeitos especiais e o tom cômico são vistos como envelhecidos, com piadas que não funcionam e um humor que soa forçado para parte das críticas.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas apontam para um descompasso entre a fama do filme e a experiência percebida, destacando tédio, duração excessiva e uma atuação considerada caricata. Este grupo rejeita o tom de aventura familiar e questiona a qualidade da direção e do roteiro.",
+  "n_validas": 22,
+  "n_analisadas": 22,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "system_sha256": "ee01d084d47a5b9108782737ddd63a4d24debdc96a92648c3512dfd189fd226d",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Duração e ritmo arrastado\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"A extensão do filme é vista como excessiva por este grupo, que descreve uma sensação de que a projeção não termina e de que o ritmo se estagna, com combates que se prolongam sem tensão real.\"},{\"tema\":\"Atuação de Johnny Depp\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"A performance de Johnny Depp é considerada exagerada e repetitiva por quem critica, com o humor caricatural do personagem sendo apontado como algo que se esgota rapidamente.\"},{\"tema\":\"Roteiro previsível e genérico\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"O roteiro é descrito como unidimensional e repleto de clichês de aventura pirata, com uma estrutura de cenas em sequência que, na avaliação deste grupo, carece de arcos narrativos consistentes.\"},{\"tema\":\"Direção e montagem das cenas de ação\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"A direção de Gore Verbinski é criticada por uma condução confusa das sequências de ação, com cortes de geografia incompreensível e uso excessivo de câmera tremida.\"},{\"tema\":\"Reputação superestimada\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"A fama de clássico é questionada por este grupo, que considera o filme medíocre e superestimado diante da expectativa criada ao longo dos anos.\"},{\"tema\":\"Efeitos e humor datados\",\"mencoes_aproximadas\":3,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"Os efeitos especiais e o tom cômico são vistos como envelhecidos, com piadas que não funcionam e um humor que soa forçado para parte das críticas.\"}],\"observacao_geral\":\"As reviews negativas apontam para um descompasso entre a fama do filme e a experiência percebida, destacando tédio, duração excessiva e uma atuação considerada caricata. Este grupo rejeita o tom de aventura familiar e questiona a qualidade da direção e do roteiro.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4133,
+    "completion_tokens": 607
+   }
+  }
+ ],
+ "n_chamadas": 1
+}

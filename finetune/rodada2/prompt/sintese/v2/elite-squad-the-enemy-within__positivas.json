@@ -1,0 +1,107 @@
+{
+ "lado": "api",
+ "versao": "v2",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "slug": "elite-squad-the-enemy-within",
+ "bucket": "positivas",
+ "user_sha256": "e35d190920dd732bb26293500be5eb05a25b89bfc5ccd6736cda94f84b00d1e1",
+ "ts": "2027-01-01T00:30:48+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Crítica social e política",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A crítica social e política é vista por este grupo como o grande mérito da sequência, que amplia o alvo em relação ao primeiro filme ao mirar as estruturas de poder e a corrupção institucional em vez de se limitar ao confronto policial.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Evolução do Capitão Nascimento",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O arco de transformação do protagonista é apontado como um dos pontos mais interessantes, com o personagem revendo convicções e amadurecendo ao longo da trama na avaliação deste grupo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Wagner Moura e atuações",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As atuações, em especial a de Wagner Moura, são elogiadas com entusiasmo por este grupo, que considera o desempenho do elenco um dos grandes trunfos do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atualidade e relevância",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A atualidade do retrato é destacada por este grupo, que vê o filme continuar pertinente mesmo anos após o lançamento ao dialogar com problemas persistentes da realidade brasileira.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação com o primeiro filme",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A comparação com o antecessor aparece, e este grupo se divide entre quem considera a sequência superior pela maior complexidade e quem ainda prefere o impacto do primeiro.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A comparação com o antecessor aparece com frequência, e este grupo se divide entre quem considera a sequência superior pela maior complexidade e quem ainda prefere o impacto do primeiro.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Foco na política em detrimento da ação",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A mudança de foco, que troca parte da adrenalina policial por um olhar mais voltado à política e à corrupção, é recebida de formas distintas por este grupo, com elogios à ampliação temática e ressalvas sobre o ritmo mais contido.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam sobretudo a ambição crítica da sequência, sua atualidade e o arco do protagonista, tratando a maior ênfase política como ponto forte. Este grupo também compara o filme ao antecessor e elogia as atuações, sem esconder ressalvas pontuais sobre ritmo e exposição da mensagem.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "system_sha256": "92f032b9a4aa8138aefbe43318affdd079736835f8e6dd793faf1375139a7b91",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Crítica social e política\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A crítica social e política é vista por este grupo como o grande mérito da sequência, que amplia o alvo em relação ao primeiro filme ao mirar as estruturas de poder e a corrupção institucional em vez de se limitar ao confronto policial.\"},{\"tema\":\"Evolução do Capitão Nascimento\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O arco de transformação do protagonista é apontado como um dos pontos mais interessantes, com o personagem revendo convicções e amadurecendo ao longo da trama na avaliação deste grupo.\"},{\"tema\":\"Wagner Moura e atuações\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As atuações, em especial a de Wagner Moura, são elogiadas com entusiasmo por este grupo, que considera o desempenho do elenco um dos grandes trunfos do filme.\"},{\"tema\":\"Atualidade e relevância\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A atualidade do retrato é destacada por este grupo, que vê o filme continuar pertinente mesmo anos após o lançamento ao dialogar com problemas persistentes da realidade brasileira.\"},{\"tema\":\"Comparação com o primeiro filme\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A comparação com o antecessor aparece com frequência, e este grupo se divide entre quem considera a sequência superior pela maior complexidade e quem ainda prefere o impacto do primeiro.\"},{\"tema\":\"Foco na política em detrimento da ação\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A mudança de foco, que troca parte da adrenalina policial por um olhar mais voltado à política e à corrupção, é recebida de formas distintas por este grupo, com elogios à ampliação temática e ressalvas sobre o ritmo mais contido.\"}],\"observacao_geral\":\"As reviews positivas destacam sobretudo a ambição crítica da sequência, sua atualidade e o arco do protagonista, tratando a maior ênfase política como ponto forte. Este grupo também compara o filme ao antecessor e elogia as atuações, sem esconder ressalvas pontuais sobre ritmo e exposição da mensagem.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6463,
+    "completion_tokens": 637
+   }
+  }
+ ],
+ "n_chamadas": 1
+}

@@ -1,0 +1,107 @@
+{
+ "lado": "api",
+ "versao": "v2",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "slug": "dead-poets-society",
+ "bucket": "medianas",
+ "user_sha256": "b285ed17c69fb21f2b77bdae1ba564ce76443f4189aa14c9e4d7f3b84fc07ee1",
+ "ts": "2027-01-01T00:31:06+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Expectativa frustrada pela fama do filme",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fama de obra-prima que cerca o filme deixa a experiência devendo, na visão deste grupo, que esperava mais complexidade e profundidade do que encontrou.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento e momentos de tédio",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O ritmo arrastado e as passagens prolongadas tornam a sessão cansativa para quem avalia, com trechos que soam monótonos antes de chegar ao terceiro ato.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e elenco pouco distinguíveis",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A caracterização dos rapazes parece rasa a este grupo, que teve dificuldade de diferenciar os colegas e de se apegar a eles ao longo da história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro didático demais",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A mensagem sobre pensar por conta própria soa panfletária na leitura deste grupo, que considera o texto mais interessado em ensinar do que em sustentar a própria ideia.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Veneração exagerada ao professor",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A figura do professor inspirador é recebida com reserva por quem opina aqui, que a enxerga mais como um discursista motivacional do que como educador convincente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comportamentos questionáveis tratados como carpe diem",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As atitudes dos rapazes em nome do lema do filme incomodam este grupo, que vê a obra romantizar condutas que considera problemáticas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas tratam o filme como uma obra bem-feita, mas superestimada, com ritmo arrastado e uma mensagem que soa didática demais para o gosto deste grupo. A admiração por Robin Williams e por alguns momentos emotivos convive com a sensação de que falta profundidade ao roteiro e aos personagens.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "system_sha256": "0223208efd6b3995ec1ff184f8dc5951ea2704ef1aaa73d0bddd56a4e1285d00",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Expectativa frustrada pela fama do filme\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A fama de obra-prima que cerca o filme deixa a experiência devendo, na visão deste grupo, que esperava mais complexidade e profundidade do que encontrou.\"},{\"tema\":\"Ritmo lento e momentos de tédio\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O ritmo arrastado e as passagens prolongadas tornam a sessão cansativa para quem avalia, com trechos que soam monótonos antes de chegar ao terceiro ato.\"},{\"tema\":\"Personagens e elenco pouco distinguíveis\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A caracterização dos rapazes parece rasa a este grupo, que teve dificuldade de diferenciar os colegas e de se apegar a eles ao longo da história.\"},{\"tema\":\"Roteiro didático demais\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A mensagem sobre pensar por conta própria soa panfletária na leitura deste grupo, que considera o texto mais interessado em ensinar do que em sustentar a própria ideia.\"},{\"tema\":\"Veneração exagerada ao professor\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A figura do professor inspirador é recebida com reserva por quem opina aqui, que a enxerga mais como um discursista motivacional do que como educador convincente.\"},{\"tema\":\"Comportamentos questionáveis tratados como carpe diem\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As atitudes dos rapazes em nome do lema do filme incomodam este grupo, que vê a obra romantizar condutas que considera problemáticas.\"}],\"observacao_geral\":\"As reviews medianas tratam o filme como uma obra bem-feita, mas superestimada, com ritmo arrastado e uma mensagem que soa didática demais para o gosto deste grupo. A admiração por Robin Williams e por alguns momentos emotivos convive com a sensação de que falta profundidade ao roteiro e aos personagens.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 8326,
+    "completion_tokens": 586
+   }
+  }
+ ],
+ "n_chamadas": 1
+}
