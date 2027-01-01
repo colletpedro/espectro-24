@@ -48,6 +48,15 @@ DPO: adiado. Não iniciar.
 - **Consequência:** a tarefa de condições fica com ~5% do treino, e a perda de validação dela vem de 1 exemplo só: não serve
   para concluir nada sobre condições. A época é escolhida só pela síntese, como já estava definido.
 
+## Teste de fumaça do kernel de treino (MEDIDO em 2027-01-01)
+
+Dados da rodada 1 (10 + 4 exemplos), `preparar_fumaca_r2.py`, kernels `espectro24-fumaca-r2-*`. O modelo é descartável.
+
+- Treino inteiro: terminou `completo`, com as 3 épocas, a reavaliação conferida e o adaptador salvo.
+- Parada por prazo no passo 1 e continuação em outro kernel: terminou `completo`, com a mesma ordem dos 30 exemplos. A perda de
+  validação difere em no máximo 0,0002 (síntese) e 0,0007 (condições) da execução sem parada.
+- Única biblioteca diferente da rodada 1 entre as registradas: `bitsandbytes` 0.51.0 (era 0.50.2), da imagem do Kaggle.
+
 ## Como continuar
 
 - Worktree: `~/Downloads/espectro-24-finetune`, branch `finetune`. Não usar o checkout principal para escrever.

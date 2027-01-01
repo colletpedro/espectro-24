@@ -79,7 +79,8 @@ Igual à da rodada 1 (`finetune/TREINO_CONFIG.md`); um teste compara constantes 
 - **Continuar:** `preparar_push_r2.py treino --parte 2 --continuar-de <log.json>` gera outro kernel (`-p2`), com a saída da
   parte 1 em `kernel_sources`. Ele usa o maior passo inteiro, copia os checkpoints de época e a curva continua.
 - **Ordem dos dados:** o kernel registra o exemplo de cada micropasso (`ordem.jsonl`). Se a retomada no meio da época
-  repetir um exemplo, ele para e recomeça sozinho do último checkpoint de época. Esse caminho não foi testado no Kaggle.
+  repetir um exemplo, ele para e recomeça sozinho do último checkpoint de época. O recomeço não foi testado no Kaggle; a
+  retomada no meio da época foi, e manteve a ordem (teste de fumaça, `ESTADO.md`).
 
 ## Tempo (ESTIMADO)
 
