@@ -1,0 +1,4 @@
+# bytes identicos no Mac e no Windows: os sha256 destes arquivos sao conferidos nos dois
+alvos/** -text
+dev/** -text
+final/** -text

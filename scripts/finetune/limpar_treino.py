@@ -195,7 +195,12 @@ def cmd_medir_contexto(a) -> None:
     exigir_juiz()
     J._exigir_ambiente()
     sp, _ = conjuntos(a.split)
-    julgaveis = [p for p in _entrada(sp) if p["julgavel_estimado"]]
+    medir_contexto(_entrada(sp), ARQ_CONTEXTO)
+
+
+def medir_contexto(pares: list[dict], arq: Path, **extra) -> None:
+    """Os maiores prompts julgáveis, contados no servidor (rodada 2 reusa com outro `arq`)."""
+    julgaveis = [p for p in pares if p["julgavel_estimado"]]
     J._exigir_modelo()
     chamar = J._chamador(num_ctx=J.MEDICAO_NUM_CTX, num_predict=1, schema=J.schema(J.CONGELADA))
     medidos = []
@@ -206,8 +211,8 @@ def cmd_medir_contexto(a) -> None:
         print(f"  {p['id_par']}: {p['chars_prompt']} chars → {r['prompt_eval_count']} tokens",
               flush=True)
     jul = J.julgar_medicao(medidos, J.CONGELADA)
-    ARQ_CONTEXTO.write_text(json.dumps({"config_sha256": HASH_CONGELADO, "medidos": medidos,
-                                        **jul}, ensure_ascii=False, indent=1), encoding="utf-8")
+    arq.write_text(json.dumps({"config_sha256": HASH_CONGELADO, **extra, "medidos": medidos,
+                               **jul}, ensure_ascii=False, indent=1), encoding="utf-8")
     print(("CABE" if jul["cabe"] else "NÃO CABE") + f": {jul}")
     if not jul["cabe"]:
         raise SystemExit(1)
@@ -222,9 +227,9 @@ def _apoio(reg: dict, par: dict) -> bool | None:
     return J.motivo_da_versao(lida, par["texto"], J.CONGELADA) is None
 
 
-def _registros() -> dict[str, dict]:
+def _registros(saida: Path | None = None) -> dict[str, dict]:
     fora = {}
-    for r in C._ler_jsonl(ARQ_SAIDA):
+    for r in C._ler_jsonl(saida or ARQ_SAIDA):
         if r.get("ok") and r.get("config_sha256") == HASH_CONGELADO:
             fora[r["id_par"]] = r
     return fora
@@ -259,44 +264,61 @@ def estado_dos_bullets(pares: list[dict], regs: dict) -> dict[str, dict]:
 
 
 def cmd_julgar(a) -> None:
-    import viabilidade_ollama as V
-
     _fora_do_claude()
-    sha = exigir_juiz()
+    exigir_juiz()
     J._exigir_ambiente()
     sp, alvo = conjuntos(a.split)
     pares = _entrada(sp)
     m = K.ler_json(ARQ_CONTEXTO) if ARQ_CONTEXTO.exists() else {}
     if m.get("config_sha256") != HASH_CONGELADO or not m.get("cabe"):
         raise SystemExit(f"sem {ARQ_CONTEXTO} válido — rode `medir-contexto` antes")
+    filmes = [s for s in alvo if any(p["slug"] == s for p in pares)]
+    julgar_grupos([(s, [p for p in pares if p["slug"] == s]) for s in filmes], ARQ_SAIDA,
+                  fator=a.latencia_fator, janela=a.latencia_janela)
+    print("fim — rode `resumir`")
+
+
+def julgar_grupos(grupos: list[tuple[str, list[dict]]], saida: Path, *, fator: float, janela: int,
+                  ao_chamar=None, ao_rodar=None, pular=None) -> None:
+    """As rodadas por posto, grupo a grupo (na rodada 1, um grupo por filme). `ao_chamar()` roda antes de cada
+    chamada e `ao_rodar(resumo)` depois de cada rodada: a rodada 2 os usa para o prazo e para o servidor caído.
+    `pular(par)` tira da rodada o par que já falhou demais: o bullet dele fica pendente."""
+    import viabilidade_ollama as V
+
     J._exigir_modelo()
-    guarda = GuardaDeLatencia(janela=a.latencia_janela, fator=a.latencia_fator)
+    guarda = GuardaDeLatencia(janela=janela, fator=fator)
     guarda.ignorar_proxima()                    # a 1ª chamada paga a carga do modelo
-    chamar = guarda.envolver(J._chamador(num_ctx=J.num_ctx(J.CONGELADA),
+    medida = guarda.envolver(J._chamador(num_ctx=J.num_ctx(J.CONGELADA),
                                          num_predict=J.NUM_PREDICT,
                                          schema=J.schema(J.CONGELADA)))
-    filmes = [s for s in alvo if any(p["slug"] == s for p in pares)]
-    print(f"juiz {J.MODELO} think={J.THINK} · {sha[:8]}… · {len(filmes)} filmes · "
-          f"guarda de latência {a.latencia_fator:g}× a mediana das últimas "
-          f"{a.latencia_janela}", flush=True)
+
+    def chamar(sys_txt, user_txt):
+        if ao_chamar:
+            ao_chamar()
+        return medida(sys_txt, user_txt)
+    print(f"juiz {J.MODELO} think={J.THINK} · {HASH_CONGELADO[:8]}… · {len(grupos)} filmes · "
+          f"guarda de latência {fator:g}× a mediana das últimas "
+          f"{janela}", flush=True)
     base_ws, t0 = None, time.time()
-    for n, slug in enumerate(filmes, 1):
-        ps = [p for p in pares if p["slug"] == slug]
+    for n, (slug, ps) in enumerate(grupos, 1):
         for tentativa in range(2 * 5):          # até 5 postos; 2× para refazer falha de rede
-            est = estado_dos_bullets(ps, _registros())
-            lote = sorted((e["proximo"] for e in est.values() if e["estado"] == "pendente"),
+            est = estado_dos_bullets(ps, _registros(saida))
+            lote = sorted((e["proximo"] for e in est.values() if e["estado"] == "pendente"
+                           and not (pular and pular(e["proximo"]))),
                           key=lambda p: (p["bucket"], p["review_id"], p["i"]))
             if not lote:
                 break
             try:
-                J.rodar(lote, ARQ_SAIDA, chamar, versao=J.CONGELADA, progresso_a_cada=50)
+                r = J.rodar(lote, saida, chamar, versao=J.CONGELADA, progresso_a_cada=50)
             except LatenciaAnomala as e:
                 print(f"\nPAUSADO em {slug}: {e}. A chamada lenta foi gravada. Veja a RAM, o "
                       f"swap e o `ollama ps`; rode `julgar` de novo para retomar.", flush=True)
                 raise SystemExit(3)
-        est = estado_dos_bullets(ps, _registros())
+            if ao_rodar:
+                ao_rodar(r)
+        est = estado_dos_bullets(ps, _registros(saida))
         c = collections.Counter(e["estado"] for e in est.values())
-        print(f"[{n}/{len(filmes)}] {slug}: {dict(c)} · {(time.time() - t0) / 60:.0f} min",
+        print(f"[{n}/{len(grupos)}] {slug}: {dict(c)} · {(time.time() - t0) / 60:.0f} min",
               flush=True)
         ws = V.ws_ollama_gb()
         if n == 1:
@@ -307,7 +329,6 @@ def cmd_julgar(a) -> None:
             V.matar_ollama()
             V.subir_ollama()
             guarda.ignorar_proxima()            # recarga do modelo
-    print("fim — rode `resumir`")
 
 
 # ---------------------------------------------------------------------------
