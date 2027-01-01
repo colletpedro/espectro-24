@@ -5,19 +5,19 @@ Atualizado a cada etapa. Outra sessão deve conseguir continuar só por aqui. Au
 
 ## Agora
 
-**Etapa 1 de 10: pré-registro dos alvos.** Em andamento.
+**Etapa 3 de 10: limpeza com o juiz.** A entrada está sendo preparada no Mac; o julgamento é no Windows e depende do dono.
 
 ## Sequência
 
-1. [em andamento] pré-registro dos alvos (`PREREGISTRO_ALVOS.md`, `alvos/plano.json`)
-2. gerar alvos de síntese e condições (Featherless)
-3. limpeza com o juiz (Windows, ~17 h)
-4. congelar dataset e configuração
-5. treinar o SFT-r2 (Kaggle, ~10 h)
+1. [feito] pré-registro dos alvos (`PREREGISTRO_ALVOS.md`, adendo, `alvos/plano.json`; revisado e aprovado antes do gasto)
+2. [feito] alvos de síntese e condições (Featherless)
+3. [em andamento] limpeza com o juiz (Windows, ~17 h ESTIMADO): `COMANDOS_R2.md` §0
+4. congelar dataset e configuração (`montar_dataset_r2.py`; revisor antes)
+5. treinar o SFT-r2 (Kaggle)
 6. exportar Q4 + Q6 (Kaggle, ~0,6 h)
-7. dev: gerar, medir, escolher e commitar o candidato
-8. congelar entradas, modelos e plano dos reservados
-9. abrir os 40 reservados uma vez; gerar os lados
+7. dev: gerar e julgar (`COMANDOS_R2.md` §1 e §2), medir, escolher e commitar o candidato
+8. congelar entradas, modelos e plano dos reservados; revisão escrita em `final/REVISAO_ABERTURA.md`
+9. abrir os 40 reservados uma vez (`COMANDOS_R2.md` §3); gerar os lados
 10. montar o documento cego
 
 DPO: adiado. Não iniciar.
@@ -31,6 +31,22 @@ DPO: adiado. Não iniciar.
 | 01/01 | rotular eixos dos temas novos (~US$ 0,12, fora da tabela da Fase 1) | sem eixo não há como aplicar R13 e eixo livre, que o plano exige |
 | 01/01 | referência da recuperação = a da rodada 1 (`742cfe3c`) | mesma régua da rodada 1, sem reservado nem dev |
 | 01/01 | limpeza no Windows por bloco de comandos | sem SSH: portas 22, 445, 3389 e 11434 fechadas nas máquinas que responderam na rede |
+
+| 01/01 | as regras das condições ficam como estão, mesmo com só 19 filmes aprovados | pré-registradas; não se afrouxa depois de ver o resultado, e o critério final só usa síntese |
+| 01/01 | teste de fumaça do kernel de treino com dados da rodada 1 | o kernel r2 nunca rodou; a cota da semana venceria sem uso |
+
+## Resultados da etapa 2 (MEDIDO)
+
+- **Síntese:** 421 de 425 itens com alvo: 24 de validação e 397 de treino (323 originais, 27 reamostras novas, 47 sobrepostas).
+- 4 itens de treino ficaram sem alvo, por resposta quebrada duas vezes: `fight-club` positivas, `frozen-2013` positivas,
+  `parasite-2019` negativas, `the-hangover` positivas.
+- 48 de 603 respostas vieram quebradas (8%). No piloto tinham sido 0 de 30. Motivos: menos de 6 temas (37) e campo que não é
+  texto (11). Nenhuma foi cortada por tamanho.
+- **Condições: resultado ruim.** Só 19 de 117 filmes passaram (18 de treino e 1 de validação). Previsto: até 117.
+  Motivos, com sobreposição: condição descartada 66, tema sem resposta 64, eixo livre 58, validação do bloco 10, R13 5,
+  bucket sem alvo 4. Basta uma falha para o filme sair inteiro.
+- **Consequência:** a tarefa de condições fica com ~5% do treino, e a perda de validação dela vem de 1 exemplo só: não serve
+  para concluir nada sobre condições. A época é escolhida só pela síntese, como já estava definido.
 
 ## Como continuar
 
@@ -48,8 +64,9 @@ DPO: adiado. Não iniciar.
 
 ## Pendências do dono
 
-Nenhuma ainda. A próxima será o bloco do Windows.
+1. Colar no Windows o bloco §0 (LIMPEZA) de `COMANDOS_R2.md`, por duas noites. Nada depois da etapa 3 anda sem isso.
 
 ## Gasto
 
-US$ 0,1638 de 3,00 (MEDIDO até 2026-12-31).
+MEDIDO em 2027-01-01, depois da etapa 2: **US$ 1,30** de 3,00, mais US$ 0,185 preso em 3 chamadas incertas do piloto.
+Falta o lado da API dos 20 filmes finais (~US$ 0,13, ESTIMADO). Detalhe em `alvos/custo_api.json`.

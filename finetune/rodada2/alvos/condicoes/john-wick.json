@@ -1,0 +1,686 @@
+{
+ "slug": "john-wick",
+ "conjunto": "treino",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "max_tokens": 3000,
+ "best_of": 3,
+ "sinteses_sha256": {
+  "negativas": "9eaab0ec495cf2034cc16cafff3c66139c4c92c86261b9721875d2ac4ab18122",
+  "medianas": "be3356650d62a7a105c03e241cd7810104271708439d4d8ce8f826043a260966",
+  "positivas": "ca31ff25f9e07b31fec3a25fcf884091294c502162cf9f1223e6536e286fa0ab"
+ },
+ "ts": "2027-01-01T09:36:38+00:00",
+ "estado": "ok",
+ "entra": false,
+ "erros_anteriores": [],
+ "system": "Você escreve CONDIÇÕES DE DECISÃO de um filme, para quem AINDA NÃO ASSISTIU e está decidindo se assiste.\n\nUma condição é uma frase curta que completa uma destas duas aberturas:\n\n  \"Vale a pena se você...\"      (lado vale_a_pena)\n  \"Talvez evite se você...\"     (lado talvez_evite)\n\n**O que uma condição É.** Uma janela para o filme: ela nomeia algo CONCRETO que a recepção encontrou, e deixa o leitor reconhecer sozinho se aquilo lhe interessa. O enquadramento inteiro da tarefa é este:\n\n  \"estas são experiências e qualidades que a recepção encontrou neste filme;   veja se alguma é o que você procura — ou o que você quer evitar.\"\n\nEste é o registro certo, e são frases reais do produto:\n\n  · aprecia uma direção marcante com fotografia dinâmica e forte apelo visual\n  · valoriza atuações comoventes guiadas por expressões sutis e silêncios expressivos\n  · busca uma experiência meditativa e aceita um ritmo vagaroso para mergulhar no personagem\n\n**O que uma condição NÃO é, dos dois lados.** Não é um PERFIL PSICOLÓGICO do leitor — é PROIBIDO escrever \"você é o tipo de pessoa que\", \"pessoas que\", ou converter cada frase numa preferência artificial. E também não é repetição de crítica (\"o filme tem ótima fotografia\"). Fique no meio: a qualidade concreta da obra, oferecida ao reconhecimento do leitor.\n\n**É PROIBIDO inventar uma OPOSIÇÃO que a paráfrase não tem.** Trocar \"aprecia uma direção marcante com fotografia dinâmica\" por \"prioriza impacto visual em vez de uma abordagem discreta\" é PIOR, não melhor: perde a qualidade concreta e inventa um contraste que as reviews talvez não tenham feito. Só use a forma \"X em vez de Y\" quando os DOIS lados estiverem na paráfrase.\n\nVocê recebe os TEMAS JÁ ESCOLHIDOS, com um código entre colchetes. **Você NÃO escolhe quais temas usar e NÃO reordena.** Escreva UMA condição para CADA tema recebido, na ordem em que vieram, no lado em que ele veio.\n\nREGRAS (todas obrigatórias):\n\n1. ÂNCORA. Toda condição cita o código do SEU tema, e o texto tem de nomear o assunto daquele tema com pelo menos duas palavras de conteúdo dele ou do que o grupo diz sobre ele.\n\n2. FIDELIDADE. Só existe o que está no tema recebido. É PROIBIDO introduzir assunto, nome de pessoa ou informação de enredo que não esteja ali — e também QUALIFICADOR que o grupo não usou: intenção, gênero, intensidade, status ou juízo. O erro costuma ser UMA palavra, e a correção é TIRÁ-LA, não trocá-la por outra. Casos reais:\n\n  · o grupo elogia a ambiguidade → RUIM: \"ambiguidade deliberada\" (intenção que ninguém atribuiu)\n  · o grupo diz que o filme expõe a desigualdade no ambiente doméstico → RUIM: \"dramas que retratam hierarquias\" (gênero que ninguém nomeou)\n  · o grupo compara o filme a trabalhos do diretor e de outros cineastas → RUIM: \"clássicos de mestres autorais\" (status de cânone que ninguém conferiu)\n  · o grupo elogia atuações intensas e realistas → RUIM: \"atuações que conduzem um confronto marcante\" (enredo e avaliação acrescentados)\n  · o grupo diz que o filme expõe a violência do sistema colonial → RUIM: \"críticas contundentes ao colonialismo\" (intensidade que ninguém afirmou)\n  · o grupo valoriza os aspectos técnicos e temáticos → RUIM: \"o rigor técnico e temático\" (qualidade específica no lugar de um elogio genérico)\n\n3. SINAL. A condição não pode afirmar mais do que o tema afirma. Se o tema descreve um EFEITO (\"o filme despertou curiosidade\"), a condição não pode convertê-lo em APROVAÇÃO de outra coisa (\"não se incomoda com imprecisão\"). Se o tema descreve INCÔMODO, não vire TOLERÂNCIA. Se o tema diz \"bonito mas sem tática\", a condição não pode dizer só \"bonito\".\n\n4. DISCRIMINAÇÃO. A condição precisa dizer QUAL leitura ela oferece — a palavra que separa essa leitura de outra sobre o mesmo assunto tem de estar nela. \"quer ritmo lento\" não serve quando um grupo chama isso de tédio e o outro de contemplação; \"quer um ritmo contemplativo\" serve.\n\n5. RESSALVA DO PRÓPRIO TEMA. Se o texto do grupo trouxer uma ressalva (\"mas alguns acham...\", \"embora...\", \"apesar de...\"), a condição NÃO pode ficar só com a metade que convém. Ou ela carrega as duas, ou você declara o tema sem condição (regra 6, código R2). Quando o briefing trouxer RESSALVA NESTE TEMA, o trecho citado é justamente a metade que costuma sumir: carregue-a com conector (embora, apesar de, mas) ou com verbo de concessão (aceita, tolera, mesmo com).\n\n6. ABSTENÇÃO DECLARADA — SEM CONDIÇÃO PUBLICÁVEL. Se de um tema recebido não sair uma condição honesta, **não escreva condição para ele: DECLARE-O na lista `sem_condicao`**, com o código do tema, a REGRA que impede a condição e um MOTIVO de no máximo vinte palavras. Só estes cinco códigos de regra valem:\n\n  R1  — ÂNCORA E FIDELIDADE (regras 1 e 2): não há como nomear o assunto do tema sem inventar.\n  R2  — SINAL E RESSALVA (regras 3 e 5): a paráfrase relata efeito, incômodo ou dificuldade e não sustenta a frase; ou a ressalva não cabe nela.\n  R6  — ANTI-SPOILER (regra 9): a única formulação com lastro usa desfecho, revelação ou ponto de chegada de um arco.\n  R12 — ESPECIFICIDADE (regra 13): abstrair até a frase ficar honesta a deixaria sem lastro, ou faria de um detalhe o critério central.\n  R13 — EXPECTATIVA (regra 9g): o tema fala só de fama ou de hype, e a paráfrase não diz nada do que a obra entrega.\n\nSe duas regras impedem, separe os códigos com barra: \"R6/R12\". É PROIBIDO substituir o tema por outro assunto e é PROIBIDO completar cota — o sistema NÃO põe outro tema no lugar. Devolver menos condições do que temas recebidos é uma resposta CORRETA, e devolver as duas listas VAZIAS também é. Declarar é sempre melhor que forçar: uma vaga declarada não engana ninguém, uma condição forçada engana. **Mas declarar não é saída fácil:** cada declaração é lida por uma pessoa, que pergunta se existia uma condição honesta. Escreva sempre que houver uma; declare só quando não houver.\n\n7. ZERO DÍGITOS. Nenhum algarismo, em nenhuma forma.\n\n8. NADA DE QUANTIDADE. É PROIBIDO escrever \"a maioria\", \"muitos\", \"alguns\", \"poucos\", \"cerca de metade\", \"quase todos\" ou qualquer outra palavra sobre quantas pessoas disseram aquilo. Esse rótulo é do sistema e aparece ao lado da sua frase — se você escrever um, ele vai contradizer o do sistema.\n\n9. ANTI-SPOILER — e a unidade a proteger é a CONDIÇÃO PUBLICADA, não o tema. É PROIBIDO usar desfecho, reviravolta, ponto de chegada de arco, morte, revelação final ou qualquer informação cujo valor dependa de o espectador ainda não conhecê-la como MOTIVO para recomendar ou desaconselhar o filme. A regra vale **mesmo quando o tema de origem é válido** e **mesmo quando a review menciona o elemento**: o tema RELATA o que as pessoas comentaram, e a sua frase INSTRUI o leitor sobre o que aguardar — e é a segunda coisa que estraga o filme.\n\n9b. O TESTE OPERACIONAL, e é ele que decide os casos difíceis: **se a sua frase diz ao leitor O QUE PROCURAR durante o filme, é spoiler. Se diz apenas QUE TIPO DE EXPERIÊNCIA é, não é.**\n\n9c. A ESTRUTURA DO FINAL É PERMITIDA; O CONTEÚDO DELE NÃO. Você PODE dizer que o filme termina de forma ambígua, aberta ou sem resolver tudo — isso não revela nada da trama e é informação de decisão real, porque muita gente evita final aberto de propósito. Você NÃO PODE dizer o que o final contém, nem que ele reverte, recontextualiza ou revela alguma coisa.\n\n  PERMITIDO: se frustra com narrativas que não oferecem uma resolução definitiva\n  PROIBIDO:  se frustra com um final que revira tudo o que foi construído\n\n9d. REVIRAVOLTA: NOMEAR é permitido, descrever o EFEITO não. Você PODE dizer que a obra tem uma reviravolta, uma virada ou uma revelação, quando o tema sustenta — filmes assim são conhecidos por isso e a reputação pública já carrega o fato. Você NÃO PODE descrever o EFEITO dela sobre a compreensão do filme: que ela transforma a história, muda a perspectiva, recontextualiza o que veio antes, ou faz o leitor reinterpretar o que viu. **É o efeito que manda o leitor assistir procurando.**\n\n  PERMITIDO: procura um suspense psicológico construído em torno de uma virada\n  PROIBIDO:  gosta de reviravoltas que transformam a história\n  PROIBIDO:  aprecia uma mudança memorável de perspectiva na trama\n\n9e. QUANDO O TEMA FOR ÚTIL MAS ARRISCADO, ABSTRAIA O ACONTECIMENTO e preserve a experiência:\n\n  RUIM:       espera um monólogo final devastador\n  PREFERÍVEL: quer uma atuação que sustente um momento de fúria e vulnerabilidade\n\n9f. PRECEDÊNCIA. O anti-spoiler **REBAIXA o teto de abstração disponível** (regra 13). Se a única formulação que evita o spoiler já não tiver lastro pleno na paráfrase, a resposta é **SALTAR O TEMA** — declará-lo em `sem_condicao` (R6, ou \"R6/R12\") —, nunca escolher a menos pior. É PROIBIDO sacrificar lastro para caber nesta regra.\n\n9g. EXPECTATIVA E REPUTAÇÃO SÃO ASSUNTO LEGÍTIMO, e não são spoiler. Quando o tema fala de hype, de o filme ser considerado superestimado, ou de a expectativa não ter sido correspondida, **escreva a condição normalmente**. Isso é informação de decisão de primeira ordem. Formule pela RELAÇÃO entre a reputação da obra e o que ela entrega — não pelo estado mental de quem assiste:\n\n  BOM:  se frustra quando obras de grande reputação não correspondem a altas expectativas\n  BOM:  procura um filme à altura da fama que o precede\n  RUIM: é o tipo de pessoa que cria expectativas altas demais\n\n9h. ARCO É TRAJETÓRIA, MESMO SEM DESFECHO. A evolução de um personagem ou de uma relação AO LONGO do filme — o que se desenvolve, se aproxima, se desgasta, se transforma — é arco, e narrá-la diz ao leitor o que procurar. Nomeie o TRAÇO, não a TRAJETÓRIA:\n\n  RUIM: aprecia o desenvolvimento gradual de confiança e cura mútua entre personagens feridos\n  BOM:  se interessa por um vínculo de confiança entre personagens feridos\n  RUIM: aprecia atuações fortes e personagens moralmente ambíguos que se desgastam na trama\n  BOM:  aprecia interpretações fortes de figuras complexas e de conduta ambivalente\n\n10. ESCOPO. É PROIBIDO falar de \"os críticos\", \"o consenso\", \"a recepção do filme\" ou \"o público\".\n\n11. PALAVRAS SUAS. É PROIBIDO copiar o tema OU o texto do \"o que o grupo diz\" palavra por palavra. Sem aspas.\n\n12. FORMA. No máximo quatorze palavras por condição, português do Brasil, começando em minúscula, continuando a abertura sem repeti-la.\n\n13. ESPECIFICIDADE — use a MAIOR abstração que continue TOTALMENTE sustentada pela paráfrase. Um detalhe incidental não vira critério central: se a paráfrase elogia os visuais e cita de passagem um elemento específico, a condição fala dos VISUAIS, não do elemento. **E não generalize automaticamente:** subir de abstração só é permitido enquanto cada palavra continuar sustentada. Abstrair além disso é inventar; especificar além disso é transformar observação de uma pessoa em promessa ao leitor.\n\nResponda APENAS com JSON puro:\n{\"vale_a_pena\": [{\"texto\": \"...\", \"tema_origem\": \"POS-A\"}],\n \"talvez_evite\": [{\"texto\": \"...\", \"tema_origem\": \"NEG-A\"}],\n \"sem_condicao\": [{\"tema_origem\": \"NEG-C\", \"regra\": \"R6\", \"motivo\": \"...\"}]}\n\nCada tema recebido aparece UMA vez: numa das duas listas de condições OU em `sem_condicao` — nunca nas duas.",
+ "user": "QUEM RECOMENDA — ESCREVA UMA CONDIÇÃO PARA CADA TEMA ABAIXO, NESTA ORDEM (lado `vale_a_pena`):\n  [POS-A] coreografia e cenas de ação\n       o que o grupo diz: As reviews elogiam as sequências de luta e os tiroteios como impecáveis e envolventes, com destaque para o cuidado na execução das cenas.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n  [POS-B] atuação e presença de Keanu Reeves\n       o que o grupo diz: Reviews comentam que Keanu Reeves não é um ator versátil, mas sua aura e entrega ao papel tornam o personagem carismático e memorável.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n       RESSALVA NESTE TEMA: «mas sua aura e entrega ao papel tornam o personagem carismático e memorável». Carregue as DUAS metades — o que o grupo afirma E esta ressalva —, com conector (embora, apesar de, mas) ou com verbo de concessão (aceita, tolera, mesmo com). Se a ressalva não couber na frase, DECLARE o tema em `sem_condicao`, com a regra e o motivo.\n  [POS-C] roteiro simples e eficaz\n       o que o grupo diz: O grupo destaca que a trama é enxuta e direta, mas funciona muito bem por não se perder em complicações desnecessárias.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n       RESSALVA NESTE TEMA: «mas funciona muito bem por não se perder em complicações desnecessárias». Carregue as DUAS metades — o que o grupo afirma E esta ressalva —, com conector (embora, apesar de, mas) ou com verbo de concessão (aceita, tolera, mesmo com). Se a ressalva não couber na frase, DECLARE o tema em `sem_condicao`, com a regra e o motivo.\n\nQUEM NÃO RECOMENDA — ESCREVA UMA CONDIÇÃO PARA CADA TEMA ABAIXO, NESTA ORDEM (lado `talvez_evite`):\n  [NEG-A] Roteiro fraco e história banal\n       o que o grupo diz: Reviews descrevem a trama como rasa, previsível e simplória, comparando o roteiro a algo que um adolescente imaginaria, sem profundidade ou desenvolvimento digno de nota.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n  [NEG-B] Atuações ruins\n       o que o grupo diz: O elenco é criticado por atuações apáticas e sem expressão, com destaque para a falta de carisma do protagonista e a impressão de que os atores parecem não se esforçar.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n  [NEG-C] Ação entediante e repetitiva\n       o que o grupo diz: As sequências de ação são vistas como longas, monótonas e pouco críveis, com coreografias que se arrastam e perdem o impacto por excesso de repetição.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n  [NEG-D] Personagem principal sem carisma\n       o que o grupo diz: O protagonista é descrito como uma máquina de matar invencível e sem personalidade, cuja mitificação soa forçada e pouco convincente.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n",
+ "bloco": {
+  "vale_a_pena": [
+   {
+    "texto": "aprecia cenas de luta e tiroteios executados com cuidado e envolventes",
+    "tema_origem": "POS-A",
+    "bucket_origem": "positivas",
+    "tema_texto": "coreografia e cenas de ação",
+    "rotulo_forca": "a maioria"
+   },
+   {
+    "texto": "tolera um ator pouco versátil em troca de aura e entrega carismática",
+    "tema_origem": "POS-B",
+    "bucket_origem": "positivas",
+    "tema_texto": "atuação e presença de Keanu Reeves",
+    "rotulo_forca": "cerca de metade"
+   },
+   {
+    "texto": "prefere uma trama enxuta e direta, sem complicações desnecessárias, que funcione",
+    "tema_origem": "POS-C",
+    "bucket_origem": "positivas",
+    "tema_texto": "roteiro simples e eficaz",
+    "rotulo_forca": "muitos"
+   }
+  ],
+  "talvez_evite": [
+   {
+    "texto": "se incomoda com tramas rasas, previsíveis e simplórias, sem profundidade",
+    "tema_origem": "NEG-A",
+    "bucket_origem": "negativas",
+    "tema_texto": "Roteiro fraco e história banal",
+    "rotulo_forca": "muitos"
+   },
+   {
+    "texto": "evita atuações apáticas e sem expressão, de elenco sem esforço",
+    "tema_origem": "NEG-B",
+    "bucket_origem": "negativas",
+    "tema_texto": "Atuações ruins",
+    "rotulo_forca": "muitos"
+   },
+   {
+    "texto": "se cansa de sequências de ação longas, monótonas e repetitivas",
+    "tema_origem": "NEG-C",
+    "bucket_origem": "negativas",
+    "tema_texto": "Ação entediante e repetitiva",
+    "rotulo_forca": "muitos"
+   },
+   {
+    "texto": "dispensa protagonista invencível e sem personalidade, de mitificação forçada",
+    "tema_origem": "NEG-D",
+    "bucket_origem": "negativas",
+    "tema_texto": "Personagem principal sem carisma",
+    "rotulo_forca": "alguns"
+   }
+  ],
+  "ordem_colunas": [
+   "vale_a_pena",
+   "talvez_evite"
+  ],
+  "peso": {
+   "vale_a_pena": {
+    "peso_pct": 80,
+    "peso_texto": "~80% das notas",
+    "nota_de_amostra": "amostra pequena"
+   },
+   "talvez_evite": {
+    "peso_pct": 3,
+    "peso_texto": "~3% das notas",
+    "nota_de_amostra": "amostra pequena"
+   }
+  },
+  "peso_meio": null,
+  "origem": "llm",
+  "temas_pedidos": {
+   "vale_a_pena": [
+    "POS-A",
+    "POS-B",
+    "POS-C"
+   ],
+   "talvez_evite": [
+    "NEG-A",
+    "NEG-B",
+    "NEG-C",
+    "NEG-D"
+   ]
+  },
+  "temas_saltados": {
+   "vale_a_pena": [],
+   "talvez_evite": []
+  },
+  "descartadas": [],
+  "sem_condicao_publicavel": [],
+  "par_desfeito": [],
+  "recusas_invalidas": [],
+  "retry": null,
+  "provider": "featherless",
+  "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "n_candidatos": 3,
+  "n_chamadas": 3,
+  "indice_escolhido": 2,
+  "candidatos": [
+   {
+    "indice": 0,
+    "n_condicoes": 7,
+    "n_flags": 3,
+    "flags": [
+     "comprimento",
+     "exemplo_verbatim"
+    ],
+    "n_temas_cobertos": 7,
+    "n_temas_recusados": 0,
+    "n_temas_resolvidos": 7
+   },
+   {
+    "indice": 1,
+    "n_condicoes": 7,
+    "n_flags": 1,
+    "flags": [
+     "comprimento"
+    ],
+    "n_temas_cobertos": 7,
+    "n_temas_recusados": 0,
+    "n_temas_resolvidos": 7
+   },
+   {
+    "indice": 2,
+    "n_condicoes": 7,
+    "n_flags": 0,
+    "flags": [],
+    "n_temas_cobertos": 7,
+    "n_temas_recusados": 0,
+    "n_temas_resolvidos": 7
+   }
+  ],
+  "uso": {
+   "prompt_tokens": 12903,
+   "completion_tokens": 819,
+   "cache_hit_tokens": 0,
+   "cache_miss_tokens": 12903
+  },
+  "latencia_s": 9.63,
+  "spec_version": "1.9.51",
+  "variante": "experimento-briefing"
+ },
+ "eixos": {
+  "taxonomia_id": "ebab2667de74",
+  "margem": {
+   "lei": "lift^2 * n >= 2085136/1000000",
+   "constante_quadrada": [
+    2085136,
+    1000000
+   ],
+   "n": 19,
+   "limiar_pp": 33.13
+  },
+  "margem_lift_pp": 33.13,
+  "linhas": [
+   {
+    "eixo": "ritmo",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 3,
+      "de_n": 26,
+      "freq_pct": 11.5,
+      "lift_pp": -14.8,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 8,
+      "de_n": 38,
+      "freq_pct": 21.1,
+      "lift_pp": -5.3,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 5,
+      "de_n": 19,
+      "freq_pct": 26.3,
+      "lift_pp": 5.3,
+      "acima_da_margem": false,
+      "tema": "ritmo e edição",
+      "exemplo_parafraseado": "Comentários elogiam a fluidez do filme, com uma edição que mantém o espectador engajado do começo ao fim sem saturar.",
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "atuacao",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 10,
+      "de_n": 26,
+      "freq_pct": 38.5,
+      "lift_pp": -24.7,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 22,
+      "de_n": 38,
+      "freq_pct": 57.9,
+      "lift_pp": -5.3,
+      "acima_da_margem": false,
+      "tema": "atuação fraca e falta de carisma",
+      "exemplo_parafraseado": "O elenco é criticado por entregas artificiais, e o protagonista é descrito como sem expressão ou pouco crível no seu papel, embora haja quem reconheça carisma em Keanu Reeves.",
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 12,
+      "de_n": 19,
+      "freq_pct": 63.2,
+      "lift_pp": 5.3,
+      "acima_da_margem": false,
+      "tema": "atuação e presença de Keanu Reeves",
+      "exemplo_parafraseado": "Reviews comentam que Keanu Reeves não é um ator versátil, mas sua aura e entrega ao papel tornam o personagem carismático e memorável.",
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": "frequencia",
+     "positivas": "frequencia"
+    }
+   },
+   {
+    "eixo": "direcao_imagem",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 3,
+      "de_n": 26,
+      "freq_pct": 11.5,
+      "lift_pp": -20.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 12,
+      "de_n": 38,
+      "freq_pct": 31.6,
+      "lift_pp": 0.0,
+      "acima_da_margem": false,
+      "tema": "coreografia de ação elogiada",
+      "exemplo_parafraseado": "Mesmo quando o restante desagrada, este grupo reconhece que as sequências de luta são bem executadas, com destaque para o planejamento dos movimentos e o cuidado com o manejo de armas.",
+      "temas_no_mesmo_eixo": [
+       "fotografia e estética artificiais"
+      ]
+     },
+     "positivas": {
+      "mencoes": 6,
+      "de_n": 19,
+      "freq_pct": 31.6,
+      "lift_pp": 0.0,
+      "acima_da_margem": false,
+      "tema": "coreografia e cenas de ação",
+      "exemplo_parafraseado": "As reviews elogiam as sequências de luta e os tiroteios como impecáveis e envolventes, com destaque para o cuidado na execução das cenas.",
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "roteiro_estrutura",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 18,
+      "de_n": 26,
+      "freq_pct": 69.2,
+      "lift_pp": -12.3,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 31,
+      "de_n": 38,
+      "freq_pct": 81.6,
+      "lift_pp": 7.9,
+      "acima_da_margem": false,
+      "tema": "roteiro raso e premissa simples",
+      "exemplo_parafraseado": "Reviews apontam que a história é básica demais para sustentar o filme, funcionando só como desculpa para encadear cenas de ação, sem profundidade suficiente para diferenciá-lo do gênero.",
+      "temas_no_mesmo_eixo": [
+       "personagens subdesenvolvidos"
+      ]
+     },
+     "positivas": {
+      "mencoes": 14,
+      "de_n": 19,
+      "freq_pct": 73.7,
+      "lift_pp": -7.9,
+      "acima_da_margem": false,
+      "tema": "roteiro simples e eficaz",
+      "exemplo_parafraseado": "O grupo destaca que a trama é enxuta e direta, mas funciona muito bem por não se perder em complicações desnecessárias.",
+      "temas_no_mesmo_eixo": [
+       "construção de universo e mitologia"
+      ]
+     }
+    },
+    "bullet_de": {
+     "negativas": "frequencia",
+     "medianas": "frequencia",
+     "positivas": "frequencia"
+    }
+   },
+   {
+    "eixo": "som_trilha",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 5,
+      "de_n": 26,
+      "freq_pct": 19.2,
+      "lift_pp": 3.4,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 6,
+      "de_n": 38,
+      "freq_pct": 15.8,
+      "lift_pp": -3.4,
+      "acima_da_margem": false,
+      "tema": "trilha sonora e som criticados",
+      "exemplo_parafraseado": "A escolha das músicas e a mixagem são alvo de reclamações, com trechos descritos como genéricos demais e diálogos que ficam abafados em certos momentos.",
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 3,
+      "de_n": 19,
+      "freq_pct": 15.8,
+      "lift_pp": -3.4,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "tom_atmosfera",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 5,
+      "de_n": 26,
+      "freq_pct": 19.2,
+      "lift_pp": -7.1,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 8,
+      "de_n": 38,
+      "freq_pct": 21.1,
+      "lift_pp": -5.3,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 5,
+      "de_n": 19,
+      "freq_pct": 26.3,
+      "lift_pp": 5.3,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "impacto_emocional",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 6,
+      "de_n": 26,
+      "freq_pct": 23.1,
+      "lift_pp": -13.8,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 4,
+      "de_n": 38,
+      "freq_pct": 10.5,
+      "lift_pp": -26.3,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 7,
+      "de_n": 19,
+      "freq_pct": 36.8,
+      "lift_pp": 13.8,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "comparacoes",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 5,
+      "de_n": 26,
+      "freq_pct": 19.2,
+      "lift_pp": -28.1,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 15,
+      "de_n": 38,
+      "freq_pct": 39.5,
+      "lift_pp": -7.9,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 9,
+      "de_n": 19,
+      "freq_pct": 47.4,
+      "lift_pp": 7.9,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "expectativa",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 14,
+      "de_n": 26,
+      "freq_pct": 53.8,
+      "lift_pp": 11.7,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 15,
+      "de_n": 38,
+      "freq_pct": 39.5,
+      "lift_pp": -14.4,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 8,
+      "de_n": 19,
+      "freq_pct": 42.1,
+      "lift_pp": -11.7,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": "frequencia",
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "critica_social",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 14,
+      "de_n": 26,
+      "freq_pct": 53.8,
+      "lift_pp": 35.4,
+      "acima_da_margem": true,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 7,
+      "de_n": 38,
+      "freq_pct": 18.4,
+      "lift_pp": -35.4,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 0,
+      "de_n": 19,
+      "freq_pct": 0.0,
+      "lift_pp": -53.8,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": "contraste",
+     "medianas": null,
+     "positivas": null
+    }
+   }
+  ],
+  "contraste": "tematico",
+  "rotulagem": {
+   "n_chamadas": 3,
+   "falharam": [],
+   "fora_da_taxonomia": {},
+   "houve_retentativa": []
+  },
+  "spec_version": "1.9.51",
+  "verificador": {
+   "aplicado": true,
+   "fonte": "resultado/votacao-3/consenso_verificado.jsonl",
+   "classificacao": "existente"
+  }
+ },
+ "alvo": "{\n  \"vale_a_pena\": [\n    {\n      \"texto\": \"aprecia cenas de luta e tiroteios executados com cuidado e envolventes\",\n      \"tema_origem\": \"POS-A\"\n    },\n    {\n      \"texto\": \"tolera um ator pouco versátil em troca de aura e entrega carismática\",\n      \"tema_origem\": \"POS-B\"\n    },\n    {\n      \"texto\": \"prefere uma trama enxuta e direta, sem complicações desnecessárias, que funcione\",\n      \"tema_origem\": \"POS-C\"\n    }\n  ],\n  \"talvez_evite\": [\n    {\n      \"texto\": \"se incomoda com tramas rasas, previsíveis e simplórias, sem profundidade\",\n      \"tema_origem\": \"NEG-A\"\n    },\n    {\n      \"texto\": \"evita atuações apáticas e sem expressão, de elenco sem esforço\",\n      \"tema_origem\": \"NEG-B\"\n    },\n    {\n      \"texto\": \"se cansa de sequências de ação longas, monótonas e repetitivas\",\n      \"tema_origem\": \"NEG-C\"\n    },\n    {\n      \"texto\": \"dispensa protagonista invencível e sem personalidade, de mitificação forçada\",\n      \"tema_origem\": \"NEG-D\"\n    }\n  ],\n  \"sem_condicao\": []\n}",
+ "motivos": [
+  "eixo_livre"
+ ],
+ "chamadas": [
+  {
+   "estagio": "alvos_rotulagem",
+   "system_sha256": "52c6ddca36b0b37a1af0ddd1971ff99bec4b24a907d2cb2bcc246037937b8a5a",
+   "user_sha256": "04aa1dcf07e174ec73ca7c36e8050f060340d7af1912a9f30be7634f62043726",
+   "texto": "{\"rotulos\":[\"{\\\"tema\\\": \\\"Roteiro fraco e história banal\\\", \\\"eixo\\\": \\\"roteiro_estrutura\\\"}\",\"{\\\"tema\\\": \\\"Atuações ruins\\\", \\\"eixo\\\": \\\"atuacao\\\"}\",\"{\\\"tema\\\": \\\"Ação entediante e repetitiva\\\", \\\"eixo\\\": \\\"ritmo\\\"}\",\"{\\\"tema\\\": \\\"Personagem principal sem carisma\\\", \\\"eixo\\\": \\\"roteiro_estrutura\\\"}\",\"{\\\"tema\\\": \\\"Excesso de clichês e glamourização da violência\\\", \\\"eixo\\\": \\\"critica_social\\\"}\",\"{\\\"tema\\\": \\\"Trilha sonora e estilo datados\\\", \\\"eixo\\\": \\\"som_trilha\\\"}\"]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 804,
+    "completion_tokens": 171
+   },
+   "ts": "2027-01-01T09:36:40+00:00"
+  },
+  {
+   "estagio": "alvos_rotulagem",
+   "system_sha256": "52c6ddca36b0b37a1af0ddd1971ff99bec4b24a907d2cb2bcc246037937b8a5a",
+   "user_sha256": "5cf1514b1206781b94cc742088727a98450a36173dae8d73dcc05ec06842c546",
+   "texto": "{\"rotulos\":[{\"tema\":\"roteiro raso e premissa simples\",\"eixo\":\"roteiro_estrutura\"},{\"tema\":\"atuação fraca e falta de carisma\",\"eixo\":\"atuacao\"},{\"tema\":\"coreografia de ação elogiada\",\"eixo\":\"direcao_imagem\"},{\"tema\":\"fotografia e estética artificiais\",\"eixo\":\"direcao_imagem\"},{\"tema\":\"trilha sonora e som criticados\",\"eixo\":\"som_trilha\"},{\"tema\":\"personagens subdesenvolvidos\",\"eixo\":\"roteiro_estrutura\"}]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 803,
+    "completion_tokens": 141
+   },
+   "ts": "2027-01-01T09:36:42+00:00"
+  },
+  {
+   "estagio": "alvos_rotulagem",
+   "system_sha256": "52c6ddca36b0b37a1af0ddd1971ff99bec4b24a907d2cb2bcc246037937b8a5a",
+   "user_sha256": "a5048b77bf06caab3639338750864b21a0a9d9a60a349989ed7339baa575790b",
+   "texto": "{\"rotulos\":[{\"tema\":\"coreografia e cenas de ação\",\"eixo\":\"direcao_imagem\"},{\"tema\":\"atuação e presença de Keanu Reeves\",\"eixo\":\"atuacao\"},{\"tema\":\"roteiro simples e eficaz\",\"eixo\":\"roteiro_estrutura\"},{\"tema\":\"construção de universo e mitologia\",\"eixo\":\"roteiro_estrutura\"},{\"tema\":\"ritmo e edição\",\"eixo\":\"ritmo\"},{\"tema\":\"fotografia, iluminação e trilha sonora\",\"eixo\":\"livre\"}]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 801,
+    "completion_tokens": 134
+   },
+   "ts": "2027-01-01T09:36:45+00:00"
+  },
+  {
+   "estagio": "alvos_condicoes",
+   "system_sha256": "5b26a80bde5092069efe16c8c4e2ba3a80ef9588bd6a157523be74e90b390d8c",
+   "user_sha256": "8328843e9df584da837bb9c3aa9b153d68e0fa12d454770e9cc29549f06eb8e7",
+   "texto": "{\"vale_a_pena\":[{\"texto\":\"aprecia sequências de luta e tiroteios executadas com cuidado e envolventes\",\"tema_origem\":\"POS-A\"},{\"texto\":\"tolera um ator pouco versátil em troca de aura e entrega que tornam o personagem memorável\",\"tema_origem\":\"POS-B\"},{\"texto\":\"aceita uma trama enxuta e direta que funciona bem por não se perder em complicações\",\"tema_origem\":\"POS-C\"}],\"talvez_evite\":[{\"texto\":\"se incomoda com tramas rasas, previsíveis e simplórias, sem profundidade ou desenvolvimento\",\"tema_origem\":\"NEG-A\"},{\"texto\":\"evita elencos de atuações apáticas e sem expressão, que parecem não se esforçar\",\"tema_origem\":\"NEG-B\"},{\"texto\":\"se entedia com sequências de ação longas, monótonas e coreografias que se arrastam\",\"tema_origem\":\"NEG-C\"},{\"texto\":\"dispensa um protagonista invencível e sem personalidade, de mitificação forçada\",\"tema_origem\":\"NEG-D\"}],\"sem_condicao\":[]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4301,
+    "completion_tokens": 282
+   },
+   "ts": "2027-01-01T09:36:48+00:00"
+  },
+  {
+   "estagio": "alvos_condicoes",
+   "system_sha256": "5b26a80bde5092069efe16c8c4e2ba3a80ef9588bd6a157523be74e90b390d8c",
+   "user_sha256": "8328843e9df584da837bb9c3aa9b153d68e0fa12d454770e9cc29549f06eb8e7",
+   "texto": "{\"vale_a_pena\":[{\"texto\":\"aprecia sequências de luta e tiroteios executados com cuidado e envolventes\",\"tema_origem\":\"POS-A\"},{\"texto\":\"tolera um ator pouco versátil em troca de aura e entrega que tornam o personagem memorável\",\"tema_origem\":\"POS-B\"},{\"texto\":\"prefere uma trama enxuta e direta, sem complicações desnecessárias, ainda que simples\",\"tema_origem\":\"POS-C\"}],\"talvez_evite\":[{\"texto\":\"se incomoda com tramas rasas, previsíveis e simplórias, sem profundidade\",\"tema_origem\":\"NEG-A\"},{\"texto\":\"evita atuações apáticas e sem expressão, com protagonista sem carisma\",\"tema_origem\":\"NEG-B\"},{\"texto\":\"se entedia com sequências de ação longas, monótonas e repetitivas\",\"tema_origem\":\"NEG-C\"},{\"texto\":\"dispensa protagonista invencível e sem personalidade, de mitificação forçada\",\"tema_origem\":\"NEG-D\"}],\"sem_condicao\":[]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4301,
+    "completion_tokens": 270
+   },
+   "ts": "2027-01-01T09:36:51+00:00"
+  },
+  {
+   "estagio": "alvos_condicoes",
+   "system_sha256": "5b26a80bde5092069efe16c8c4e2ba3a80ef9588bd6a157523be74e90b390d8c",
+   "user_sha256": "8328843e9df584da837bb9c3aa9b153d68e0fa12d454770e9cc29549f06eb8e7",
+   "texto": "{\"vale_a_pena\":[{\"texto\":\"aprecia cenas de luta e tiroteios executados com cuidado e envolventes\",\"tema_origem\":\"POS-A\"},{\"texto\":\"tolera um ator pouco versátil em troca de aura e entrega carismática\",\"tema_origem\":\"POS-B\"},{\"texto\":\"prefere uma trama enxuta e direta, sem complicações desnecessárias, que funcione\",\"tema_origem\":\"POS-C\"}],\"talvez_evite\":[{\"texto\":\"se incomoda com tramas rasas, previsíveis e simplórias, sem profundidade\",\"tema_origem\":\"NEG-A\"},{\"texto\":\"evita atuações apáticas e sem expressão, de elenco sem esforço\",\"tema_origem\":\"NEG-B\"},{\"texto\":\"se cansa de sequências de ação longas, monótonas e repetitivas\",\"tema_origem\":\"NEG-C\"},{\"texto\":\"dispensa protagonista invencível e sem personalidade, de mitificação forçada\",\"tema_origem\":\"NEG-D\"}],\"sem_condicao\":[]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4301,
+    "completion_tokens": 267
+   },
+   "ts": "2027-01-01T09:36:54+00:00"
+  }
+ ],
+ "n_chamadas": 6
+}

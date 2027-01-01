@@ -1,0 +1,715 @@
+{
+ "slug": "the-hunger-games",
+ "conjunto": "treino",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "max_tokens": 3000,
+ "best_of": 3,
+ "sinteses_sha256": {
+  "negativas": "ecaac720df782811405dbd38185a31377b74b048675ea88cc829f49e391cd62b",
+  "medianas": "3ac2c753cccca94f98cd401f7dffbd396eec0b65f233b0f121b837c3a232ba7c",
+  "positivas": "59a77c93dfe331f1ae96d919474bd206c2518ec96d98af37de1037b9c6a7a437"
+ },
+ "ts": "2027-01-01T09:40:44+00:00",
+ "estado": "ok",
+ "entra": false,
+ "erros_anteriores": [],
+ "system": "Você escreve CONDIÇÕES DE DECISÃO de um filme, para quem AINDA NÃO ASSISTIU e está decidindo se assiste.\n\nUma condição é uma frase curta que completa uma destas duas aberturas:\n\n  \"Vale a pena se você...\"      (lado vale_a_pena)\n  \"Talvez evite se você...\"     (lado talvez_evite)\n\n**O que uma condição É.** Uma janela para o filme: ela nomeia algo CONCRETO que a recepção encontrou, e deixa o leitor reconhecer sozinho se aquilo lhe interessa. O enquadramento inteiro da tarefa é este:\n\n  \"estas são experiências e qualidades que a recepção encontrou neste filme;   veja se alguma é o que você procura — ou o que você quer evitar.\"\n\nEste é o registro certo, e são frases reais do produto:\n\n  · aprecia uma direção marcante com fotografia dinâmica e forte apelo visual\n  · valoriza atuações comoventes guiadas por expressões sutis e silêncios expressivos\n  · busca uma experiência meditativa e aceita um ritmo vagaroso para mergulhar no personagem\n\n**O que uma condição NÃO é, dos dois lados.** Não é um PERFIL PSICOLÓGICO do leitor — é PROIBIDO escrever \"você é o tipo de pessoa que\", \"pessoas que\", ou converter cada frase numa preferência artificial. E também não é repetição de crítica (\"o filme tem ótima fotografia\"). Fique no meio: a qualidade concreta da obra, oferecida ao reconhecimento do leitor.\n\n**É PROIBIDO inventar uma OPOSIÇÃO que a paráfrase não tem.** Trocar \"aprecia uma direção marcante com fotografia dinâmica\" por \"prioriza impacto visual em vez de uma abordagem discreta\" é PIOR, não melhor: perde a qualidade concreta e inventa um contraste que as reviews talvez não tenham feito. Só use a forma \"X em vez de Y\" quando os DOIS lados estiverem na paráfrase.\n\nVocê recebe os TEMAS JÁ ESCOLHIDOS, com um código entre colchetes. **Você NÃO escolhe quais temas usar e NÃO reordena.** Escreva UMA condição para CADA tema recebido, na ordem em que vieram, no lado em que ele veio.\n\nREGRAS (todas obrigatórias):\n\n1. ÂNCORA. Toda condição cita o código do SEU tema, e o texto tem de nomear o assunto daquele tema com pelo menos duas palavras de conteúdo dele ou do que o grupo diz sobre ele.\n\n2. FIDELIDADE. Só existe o que está no tema recebido. É PROIBIDO introduzir assunto, nome de pessoa ou informação de enredo que não esteja ali — e também QUALIFICADOR que o grupo não usou: intenção, gênero, intensidade, status ou juízo. O erro costuma ser UMA palavra, e a correção é TIRÁ-LA, não trocá-la por outra. Casos reais:\n\n  · o grupo elogia a ambiguidade → RUIM: \"ambiguidade deliberada\" (intenção que ninguém atribuiu)\n  · o grupo diz que o filme expõe a desigualdade no ambiente doméstico → RUIM: \"dramas que retratam hierarquias\" (gênero que ninguém nomeou)\n  · o grupo compara o filme a trabalhos do diretor e de outros cineastas → RUIM: \"clássicos de mestres autorais\" (status de cânone que ninguém conferiu)\n  · o grupo elogia atuações intensas e realistas → RUIM: \"atuações que conduzem um confronto marcante\" (enredo e avaliação acrescentados)\n  · o grupo diz que o filme expõe a violência do sistema colonial → RUIM: \"críticas contundentes ao colonialismo\" (intensidade que ninguém afirmou)\n  · o grupo valoriza os aspectos técnicos e temáticos → RUIM: \"o rigor técnico e temático\" (qualidade específica no lugar de um elogio genérico)\n\n3. SINAL. A condição não pode afirmar mais do que o tema afirma. Se o tema descreve um EFEITO (\"o filme despertou curiosidade\"), a condição não pode convertê-lo em APROVAÇÃO de outra coisa (\"não se incomoda com imprecisão\"). Se o tema descreve INCÔMODO, não vire TOLERÂNCIA. Se o tema diz \"bonito mas sem tática\", a condição não pode dizer só \"bonito\".\n\n4. DISCRIMINAÇÃO. A condição precisa dizer QUAL leitura ela oferece — a palavra que separa essa leitura de outra sobre o mesmo assunto tem de estar nela. \"quer ritmo lento\" não serve quando um grupo chama isso de tédio e o outro de contemplação; \"quer um ritmo contemplativo\" serve.\n\n5. RESSALVA DO PRÓPRIO TEMA. Se o texto do grupo trouxer uma ressalva (\"mas alguns acham...\", \"embora...\", \"apesar de...\"), a condição NÃO pode ficar só com a metade que convém. Ou ela carrega as duas, ou você declara o tema sem condição (regra 6, código R2). Quando o briefing trouxer RESSALVA NESTE TEMA, o trecho citado é justamente a metade que costuma sumir: carregue-a com conector (embora, apesar de, mas) ou com verbo de concessão (aceita, tolera, mesmo com).\n\n6. ABSTENÇÃO DECLARADA — SEM CONDIÇÃO PUBLICÁVEL. Se de um tema recebido não sair uma condição honesta, **não escreva condição para ele: DECLARE-O na lista `sem_condicao`**, com o código do tema, a REGRA que impede a condição e um MOTIVO de no máximo vinte palavras. Só estes cinco códigos de regra valem:\n\n  R1  — ÂNCORA E FIDELIDADE (regras 1 e 2): não há como nomear o assunto do tema sem inventar.\n  R2  — SINAL E RESSALVA (regras 3 e 5): a paráfrase relata efeito, incômodo ou dificuldade e não sustenta a frase; ou a ressalva não cabe nela.\n  R6  — ANTI-SPOILER (regra 9): a única formulação com lastro usa desfecho, revelação ou ponto de chegada de um arco.\n  R12 — ESPECIFICIDADE (regra 13): abstrair até a frase ficar honesta a deixaria sem lastro, ou faria de um detalhe o critério central.\n  R13 — EXPECTATIVA (regra 9g): o tema fala só de fama ou de hype, e a paráfrase não diz nada do que a obra entrega.\n\nSe duas regras impedem, separe os códigos com barra: \"R6/R12\". É PROIBIDO substituir o tema por outro assunto e é PROIBIDO completar cota — o sistema NÃO põe outro tema no lugar. Devolver menos condições do que temas recebidos é uma resposta CORRETA, e devolver as duas listas VAZIAS também é. Declarar é sempre melhor que forçar: uma vaga declarada não engana ninguém, uma condição forçada engana. **Mas declarar não é saída fácil:** cada declaração é lida por uma pessoa, que pergunta se existia uma condição honesta. Escreva sempre que houver uma; declare só quando não houver.\n\n7. ZERO DÍGITOS. Nenhum algarismo, em nenhuma forma.\n\n8. NADA DE QUANTIDADE. É PROIBIDO escrever \"a maioria\", \"muitos\", \"alguns\", \"poucos\", \"cerca de metade\", \"quase todos\" ou qualquer outra palavra sobre quantas pessoas disseram aquilo. Esse rótulo é do sistema e aparece ao lado da sua frase — se você escrever um, ele vai contradizer o do sistema.\n\n9. ANTI-SPOILER — e a unidade a proteger é a CONDIÇÃO PUBLICADA, não o tema. É PROIBIDO usar desfecho, reviravolta, ponto de chegada de arco, morte, revelação final ou qualquer informação cujo valor dependa de o espectador ainda não conhecê-la como MOTIVO para recomendar ou desaconselhar o filme. A regra vale **mesmo quando o tema de origem é válido** e **mesmo quando a review menciona o elemento**: o tema RELATA o que as pessoas comentaram, e a sua frase INSTRUI o leitor sobre o que aguardar — e é a segunda coisa que estraga o filme.\n\n9b. O TESTE OPERACIONAL, e é ele que decide os casos difíceis: **se a sua frase diz ao leitor O QUE PROCURAR durante o filme, é spoiler. Se diz apenas QUE TIPO DE EXPERIÊNCIA é, não é.**\n\n9c. A ESTRUTURA DO FINAL É PERMITIDA; O CONTEÚDO DELE NÃO. Você PODE dizer que o filme termina de forma ambígua, aberta ou sem resolver tudo — isso não revela nada da trama e é informação de decisão real, porque muita gente evita final aberto de propósito. Você NÃO PODE dizer o que o final contém, nem que ele reverte, recontextualiza ou revela alguma coisa.\n\n  PERMITIDO: se frustra com narrativas que não oferecem uma resolução definitiva\n  PROIBIDO:  se frustra com um final que revira tudo o que foi construído\n\n9d. REVIRAVOLTA: NOMEAR é permitido, descrever o EFEITO não. Você PODE dizer que a obra tem uma reviravolta, uma virada ou uma revelação, quando o tema sustenta — filmes assim são conhecidos por isso e a reputação pública já carrega o fato. Você NÃO PODE descrever o EFEITO dela sobre a compreensão do filme: que ela transforma a história, muda a perspectiva, recontextualiza o que veio antes, ou faz o leitor reinterpretar o que viu. **É o efeito que manda o leitor assistir procurando.**\n\n  PERMITIDO: procura um suspense psicológico construído em torno de uma virada\n  PROIBIDO:  gosta de reviravoltas que transformam a história\n  PROIBIDO:  aprecia uma mudança memorável de perspectiva na trama\n\n9e. QUANDO O TEMA FOR ÚTIL MAS ARRISCADO, ABSTRAIA O ACONTECIMENTO e preserve a experiência:\n\n  RUIM:       espera um monólogo final devastador\n  PREFERÍVEL: quer uma atuação que sustente um momento de fúria e vulnerabilidade\n\n9f. PRECEDÊNCIA. O anti-spoiler **REBAIXA o teto de abstração disponível** (regra 13). Se a única formulação que evita o spoiler já não tiver lastro pleno na paráfrase, a resposta é **SALTAR O TEMA** — declará-lo em `sem_condicao` (R6, ou \"R6/R12\") —, nunca escolher a menos pior. É PROIBIDO sacrificar lastro para caber nesta regra.\n\n9g. EXPECTATIVA E REPUTAÇÃO SÃO ASSUNTO LEGÍTIMO, e não são spoiler. Quando o tema fala de hype, de o filme ser considerado superestimado, ou de a expectativa não ter sido correspondida, **escreva a condição normalmente**. Isso é informação de decisão de primeira ordem. Formule pela RELAÇÃO entre a reputação da obra e o que ela entrega — não pelo estado mental de quem assiste:\n\n  BOM:  se frustra quando obras de grande reputação não correspondem a altas expectativas\n  BOM:  procura um filme à altura da fama que o precede\n  RUIM: é o tipo de pessoa que cria expectativas altas demais\n\n9h. ARCO É TRAJETÓRIA, MESMO SEM DESFECHO. A evolução de um personagem ou de uma relação AO LONGO do filme — o que se desenvolve, se aproxima, se desgasta, se transforma — é arco, e narrá-la diz ao leitor o que procurar. Nomeie o TRAÇO, não a TRAJETÓRIA:\n\n  RUIM: aprecia o desenvolvimento gradual de confiança e cura mútua entre personagens feridos\n  BOM:  se interessa por um vínculo de confiança entre personagens feridos\n  RUIM: aprecia atuações fortes e personagens moralmente ambíguos que se desgastam na trama\n  BOM:  aprecia interpretações fortes de figuras complexas e de conduta ambivalente\n\n10. ESCOPO. É PROIBIDO falar de \"os críticos\", \"o consenso\", \"a recepção do filme\" ou \"o público\".\n\n11. PALAVRAS SUAS. É PROIBIDO copiar o tema OU o texto do \"o que o grupo diz\" palavra por palavra. Sem aspas.\n\n12. FORMA. No máximo quatorze palavras por condição, português do Brasil, começando em minúscula, continuando a abertura sem repeti-la.\n\n13. ESPECIFICIDADE — use a MAIOR abstração que continue TOTALMENTE sustentada pela paráfrase. Um detalhe incidental não vira critério central: se a paráfrase elogia os visuais e cita de passagem um elemento específico, a condição fala dos VISUAIS, não do elemento. **E não generalize automaticamente:** subir de abstração só é permitido enquanto cada palavra continuar sustentada. Abstrair além disso é inventar; especificar além disso é transformar observação de uma pessoa em promessa ao leitor.\n\nResponda APENAS com JSON puro:\n{\"vale_a_pena\": [{\"texto\": \"...\", \"tema_origem\": \"POS-A\"}],\n \"talvez_evite\": [{\"texto\": \"...\", \"tema_origem\": \"NEG-A\"}],\n \"sem_condicao\": [{\"tema_origem\": \"NEG-C\", \"regra\": \"R6\", \"motivo\": \"...\"}]}\n\nCada tema recebido aparece UMA vez: numa das duas listas de condições OU em `sem_condicao` — nunca nas duas.",
+ "user": "QUEM RECOMENDA — ESCREVA UMA CONDIÇÃO PARA CADA TEMA ABAIXO, NESTA ORDEM (lado `vale_a_pena`):\n  [POS-A] Atuações e elenco\n       o que o grupo diz: Elogios à atuação da protagonista, vista como intensa e capaz de transmitir medo e tensão, e à química e ao carisma do restante do elenco.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n  [POS-B] Fotografia e direção\n       o que o grupo diz: A câmera na mão e o estilo documental são citados como escolhas eficazes, ainda que a instabilidade da imagem divida opiniões.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n       RESSALVA NESTE TEMA: «ainda que a instabilidade da imagem divida opiniões». Carregue as DUAS metades — o que o grupo afirma E esta ressalva —, com conector (embora, apesar de, mas) ou com verbo de concessão (aceita, tolera, mesmo com). Se a ressalva não couber na frase, DECLARE o tema em `sem_condicao`, com a regra e o motivo.\n  [POS-C] Construção de mundo e crítica social\n       o que o grupo diz: A representação do Capitão e dos distritos é vista como marcante e satírica, com temas de desigualdade e poder que ressoam com o mundo real.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n  [POS-F] Ritmo e desenvolvimento do roteiro\n       o que o grupo diz: O ritmo é criticado por apressar o terceiro ato e por não aprofundar certos personagens, embora a tensão geral seja elogiada.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n       RESSALVA NESTE TEMA: «embora a tensão geral seja elogiada». Carregue as DUAS metades — o que o grupo afirma E esta ressalva —, com conector (embora, apesar de, mas) ou com verbo de concessão (aceita, tolera, mesmo com). Se a ressalva não couber na frase, DECLARE o tema em `sem_condicao`, com a regra e o motivo.\n\nQUEM NÃO RECOMENDA — ESCREVA UMA CONDIÇÃO PARA CADA TEMA ABAIXO, NESTA ORDEM (lado `talvez_evite`):\n  [NEG-A] edição e câmera confusas\n       o que o grupo diz: Reviews reclamam que a montagem frenética e a câmera tremida tornam as cenas de ação ilegíveis e causam incômodo físico, dificultando entender o que está acontecendo em tela.\n  [NEG-B] roteiro previsível e raso\n       o que o grupo diz: Críticas apontam que a história é previsível desde o início, sem surpresas, e que o desenvolvimento do enredo soa raso e pouco envolvente.\n  [NEG-C] romance pouco convincente\n       o que o grupo diz: Este grupo considera o vínculo romântico entre os protagonistas artificial e sem química, julgando-o desnecessário ou difícil de acreditar.\n",
+ "bloco": {
+  "vale_a_pena": [
+   {
+    "texto": "busca uma protagonista intensa que transmita medo e tensão, com elenco carismático",
+    "tema_origem": "POS-A",
+    "bucket_origem": "positivas",
+    "tema_texto": "Atuações e elenco",
+    "rotulo_forca": "muitos"
+   },
+   {
+    "texto": "aprecia câmera na mão e estilo documental eficazes, mesmo com a imagem instável",
+    "tema_origem": "POS-B",
+    "bucket_origem": "positivas",
+    "tema_texto": "Fotografia e direção",
+    "rotulo_forca": "muitos"
+   },
+   {
+    "texto": "se interessa por um mundo satírico marcante que ecoa desigualdade e poder reais",
+    "tema_origem": "POS-C",
+    "bucket_origem": "positivas",
+    "tema_texto": "Construção de mundo e crítica social",
+    "rotulo_forca": "muitos"
+   },
+   {
+    "texto": "tolera um terceiro ato apressado e personagens rasos em troca de tensão constante",
+    "tema_origem": "POS-F",
+    "bucket_origem": "positivas",
+    "tema_texto": "Ritmo e desenvolvimento do roteiro",
+    "rotulo_forca": "alguns"
+   }
+  ],
+  "talvez_evite": [
+   {
+    "texto": "espera uma história com surpresas em vez de um enredo previsível e raso",
+    "tema_origem": "NEG-B",
+    "bucket_origem": "negativas",
+    "tema_texto": "roteiro previsível e raso",
+    "rotulo_forca": "muitos"
+   },
+   {
+    "texto": "se incomoda com um vínculo romântico artificial, sem química e difícil de acreditar",
+    "tema_origem": "NEG-C",
+    "bucket_origem": "negativas",
+    "tema_texto": "romance pouco convincente",
+    "rotulo_forca": "alguns"
+   }
+  ],
+  "ordem_colunas": [
+   "vale_a_pena",
+   "talvez_evite"
+  ],
+  "peso": {
+   "vale_a_pena": {
+    "peso_pct": 79,
+    "peso_texto": "~79% das notas",
+    "nota_de_amostra": "amostra pequena"
+   },
+   "talvez_evite": {
+    "peso_pct": 3,
+    "peso_texto": "~3% das notas",
+    "nota_de_amostra": null
+   }
+  },
+  "peso_meio": null,
+  "origem": "llm",
+  "temas_pedidos": {
+   "vale_a_pena": [
+    "POS-A",
+    "POS-B",
+    "POS-C",
+    "POS-F"
+   ],
+   "talvez_evite": [
+    "NEG-A",
+    "NEG-B",
+    "NEG-C"
+   ]
+  },
+  "temas_saltados": {
+   "vale_a_pena": [],
+   "talvez_evite": [
+    "NEG-A"
+   ]
+  },
+  "descartadas": [
+   {
+    "texto": "se incomoda com montagem frenética e câmera tremida que tornam a ação ilegível",
+    "tema_origem": "NEG-A",
+    "lado": "talvez_evite",
+    "flags": [
+     "exemplo_verbatim"
+    ]
+   }
+  ],
+  "sem_condicao_publicavel": [],
+  "par_desfeito": [],
+  "recusas_invalidas": [],
+  "retry": {
+   "n_reprovadas": 1,
+   "n_aplicadas": 0,
+   "n_saltadas_pelo_modelo": 0,
+   "n_descartadas": 1,
+   "n_recusadas_pelo_modelo": 0
+  },
+  "provider": "featherless",
+  "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "n_candidatos": 3,
+  "n_chamadas": 4,
+  "indice_escolhido": 0,
+  "candidatos": [
+   {
+    "indice": 0,
+    "n_condicoes": 7,
+    "n_flags": 1,
+    "flags": [
+     "exemplo_verbatim"
+    ],
+    "n_temas_cobertos": 7,
+    "n_temas_recusados": 0,
+    "n_temas_resolvidos": 7
+   },
+   {
+    "indice": 1,
+    "n_condicoes": 7,
+    "n_flags": 3,
+    "flags": [
+     "comprimento",
+     "exemplo_verbatim"
+    ],
+    "n_temas_cobertos": 7,
+    "n_temas_recusados": 0,
+    "n_temas_resolvidos": 7
+   },
+   {
+    "indice": 2,
+    "n_condicoes": 7,
+    "n_flags": 2,
+    "flags": [
+     "comprimento",
+     "exemplo_verbatim"
+    ],
+    "n_temas_cobertos": 7,
+    "n_temas_recusados": 0,
+    "n_temas_resolvidos": 7
+   }
+  ],
+  "uso": {
+   "prompt_tokens": 17173,
+   "completion_tokens": 899,
+   "cache_hit_tokens": 0,
+   "cache_miss_tokens": 17173
+  },
+  "latencia_s": 13.25,
+  "spec_version": "1.9.51",
+  "variante": "experimento-briefing"
+ },
+ "eixos": {
+  "taxonomia_id": "ebab2667de74",
+  "margem": {
+   "lei": "lift^2 * n >= 2085136/1000000",
+   "constante_quadrada": [
+    2085136,
+    1000000
+   ],
+   "n": 25,
+   "limiar_pp": 28.88
+  },
+  "margem_lift_pp": 28.88,
+  "linhas": [
+   {
+    "eixo": "ritmo",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 10,
+      "de_n": 40,
+      "freq_pct": 25.0,
+      "lift_pp": -7.5,
+      "acima_da_margem": false,
+      "tema": "edição e câmera confusas",
+      "exemplo_parafraseado": "Reviews reclamam que a montagem frenética e a câmera tremida tornam as cenas de ação ilegíveis e causam incômodo físico, dificultando entender o que está acontecendo em tela.",
+      "temas_no_mesmo_eixo": [
+       "ritmo lento e arrastado"
+      ]
+     },
+     "medianas": {
+      "mencoes": 13,
+      "de_n": 40,
+      "freq_pct": 32.5,
+      "lift_pp": 7.5,
+      "acima_da_margem": false,
+      "tema": "Ritmo apressado e adaptação do livro",
+      "exemplo_parafraseado": "O filme parece correr demais com a história, comprimindo o material do livro e deixando de fora explicações e aprofundamento do mundo e dos personagens.",
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 1,
+      "de_n": 25,
+      "freq_pct": 4.0,
+      "lift_pp": -28.5,
+      "acima_da_margem": false,
+      "tema": "Ritmo e desenvolvimento do roteiro",
+      "exemplo_parafraseado": "O ritmo é criticado por apressar o terceiro ato e por não aprofundar certos personagens, embora a tensão geral seja elogiada.",
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "atuacao",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 8,
+      "de_n": 40,
+      "freq_pct": 20.0,
+      "lift_pp": -20.0,
+      "acima_da_margem": false,
+      "tema": "direção e atuações fracas",
+      "exemplo_parafraseado": "Espectadores do grupo criticam a direção como desleixada e as atuações como medianas, com exceção de certos coadjuvantes que se destacam.",
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 14,
+      "de_n": 40,
+      "freq_pct": 35.0,
+      "lift_pp": -5.0,
+      "acima_da_margem": false,
+      "tema": "Química e relação entre os protagonistas",
+      "exemplo_parafraseado": "A relação central soa forçada ou superficial para espectadores do grupo, que às vezes não consegue distinguir o que é encenação dentro da história e o que é sentimento real.",
+      "temas_no_mesmo_eixo": [
+       "Elenco e atuações"
+      ]
+     },
+     "positivas": {
+      "mencoes": 10,
+      "de_n": 25,
+      "freq_pct": 40.0,
+      "lift_pp": 5.0,
+      "acima_da_margem": false,
+      "tema": "Atuações e elenco",
+      "exemplo_parafraseado": "Elogios à atuação da protagonista, vista como intensa e capaz de transmitir medo e tensão, e à química e ao carisma do restante do elenco.",
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "direcao_imagem",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 15,
+      "de_n": 40,
+      "freq_pct": 37.5,
+      "lift_pp": -2.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 16,
+      "de_n": 40,
+      "freq_pct": 40.0,
+      "lift_pp": 2.5,
+      "acima_da_margem": false,
+      "tema": "Montagem e câmera (shaky cam, cortes)",
+      "exemplo_parafraseado": "A direção e a montagem são criticadas pela câmera tremida e pelos cortes frenéticos, que deixam as cenas de ação confusas e dificultam enxergar o que está acontecendo.",
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 7,
+      "de_n": 25,
+      "freq_pct": 28.0,
+      "lift_pp": -12.0,
+      "acima_da_margem": false,
+      "tema": "Fotografia e direção",
+      "exemplo_parafraseado": "A câmera na mão e o estilo documental são citados como escolhas eficazes, ainda que a instabilidade da imagem divida opiniões.",
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "roteiro_estrutura",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 34,
+      "de_n": 40,
+      "freq_pct": 85.0,
+      "lift_pp": 5.0,
+      "acima_da_margem": false,
+      "tema": "roteiro previsível e raso",
+      "exemplo_parafraseado": "Críticas apontam que a história é previsível desde o início, sem surpresas, e que o desenvolvimento do enredo soa raso e pouco envolvente.",
+      "temas_no_mesmo_eixo": [
+       "romance pouco convincente",
+       "personagens sem desenvolvimento"
+      ]
+     },
+     "medianas": {
+      "mencoes": 32,
+      "de_n": 40,
+      "freq_pct": 80.0,
+      "lift_pp": -5.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 15,
+      "de_n": 25,
+      "freq_pct": 60.0,
+      "lift_pp": -25.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": "frequencia",
+     "medianas": "frequencia",
+     "positivas": "frequencia"
+    }
+   },
+   {
+    "eixo": "som_trilha",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 2,
+      "de_n": 40,
+      "freq_pct": 5.0,
+      "lift_pp": 0.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 2,
+      "de_n": 40,
+      "freq_pct": 5.0,
+      "lift_pp": 0.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 1,
+      "de_n": 25,
+      "freq_pct": 4.0,
+      "lift_pp": -1.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "tom_atmosfera",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 3,
+      "de_n": 40,
+      "freq_pct": 7.5,
+      "lift_pp": -8.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 5,
+      "de_n": 40,
+      "freq_pct": 12.5,
+      "lift_pp": -3.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 4,
+      "de_n": 25,
+      "freq_pct": 16.0,
+      "lift_pp": 3.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "impacto_emocional",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 11,
+      "de_n": 40,
+      "freq_pct": 27.5,
+      "lift_pp": -12.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 10,
+      "de_n": 40,
+      "freq_pct": 25.0,
+      "lift_pp": -15.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 10,
+      "de_n": 25,
+      "freq_pct": 40.0,
+      "lift_pp": 12.5,
+      "acima_da_margem": false,
+      "tema": "Nostalgia e valor afetivo",
+      "exemplo_parafraseado": "A experiência de rever o filme anos depois é descrita como gratificante, mantendo o impacto sentido na infância e adolescência.",
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "comparacoes",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 19,
+      "de_n": 40,
+      "freq_pct": 47.5,
+      "lift_pp": -16.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 22,
+      "de_n": 40,
+      "freq_pct": 55.0,
+      "lift_pp": -9.0,
+      "acima_da_margem": false,
+      "tema": "Falta de originalidade e comparações com outras obras",
+      "exemplo_parafraseado": "A trama é vista como previsível e semelhante a outras histórias de sobrevivência, o que reduz o impacto do conceito para esta faixa de notas.",
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 16,
+      "de_n": 25,
+      "freq_pct": 64.0,
+      "lift_pp": 9.0,
+      "acima_da_margem": false,
+      "tema": "Fidelidade à obra original",
+      "exemplo_parafraseado": "A adaptação é considerada sólida e próxima do livro, com pequenas mudanças avaliadas de forma positiva por reforçarem laços emocionais.",
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": "frequencia",
+     "positivas": "frequencia"
+    }
+   },
+   {
+    "eixo": "expectativa",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 20,
+      "de_n": 40,
+      "freq_pct": 50.0,
+      "lift_pp": -2.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 21,
+      "de_n": 40,
+      "freq_pct": 52.5,
+      "lift_pp": 2.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 11,
+      "de_n": 25,
+      "freq_pct": 44.0,
+      "lift_pp": -8.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": "frequencia",
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "critica_social",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 7,
+      "de_n": 40,
+      "freq_pct": 17.5,
+      "lift_pp": -14.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 6,
+      "de_n": 40,
+      "freq_pct": 15.0,
+      "lift_pp": -17.0,
+      "acima_da_margem": false,
+      "tema": "Construção do mundo distópico e crítica social",
+      "exemplo_parafraseado": "A premissa distópica e o contraste entre os distritos e a capital são reconhecidos como interessantes, embora o desenvolvimento do universo pareça raso em certos momentos.",
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 8,
+      "de_n": 25,
+      "freq_pct": 32.0,
+      "lift_pp": 14.5,
+      "acima_da_margem": false,
+      "tema": "Construção de mundo e crítica social",
+      "exemplo_parafraseado": "A representação do Capitão e dos distritos é vista como marcante e satírica, com temas de desigualdade e poder que ressoam com o mundo real.",
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   }
+  ],
+  "contraste": "valorativo",
+  "rotulagem": {
+   "n_chamadas": 3,
+   "falharam": [],
+   "fora_da_taxonomia": {},
+   "houve_retentativa": []
+  },
+  "spec_version": "1.9.51",
+  "verificador": {
+   "aplicado": true,
+   "fonte": "resultado/votacao-3/consenso_verificado.jsonl",
+   "classificacao": "existente"
+  }
+ },
+ "alvo": "{\n  \"vale_a_pena\": [\n    {\n      \"texto\": \"busca uma protagonista intensa que transmita medo e tensão, com elenco carismático\",\n      \"tema_origem\": \"POS-A\"\n    },\n    {\n      \"texto\": \"aprecia câmera na mão e estilo documental eficazes, mesmo com a imagem instável\",\n      \"tema_origem\": \"POS-B\"\n    },\n    {\n      \"texto\": \"se interessa por um mundo satírico marcante que ecoa desigualdade e poder reais\",\n      \"tema_origem\": \"POS-C\"\n    },\n    {\n      \"texto\": \"tolera um terceiro ato apressado e personagens rasos em troca de tensão constante\",\n      \"tema_origem\": \"POS-F\"\n    }\n  ],\n  \"talvez_evite\": [\n    {\n      \"texto\": \"espera uma história com surpresas em vez de um enredo previsível e raso\",\n      \"tema_origem\": \"NEG-B\"\n    },\n    {\n      \"texto\": \"se incomoda com um vínculo romântico artificial, sem química e difícil de acreditar\",\n      \"tema_origem\": \"NEG-C\"\n    }\n  ],\n  \"sem_condicao\": []\n}",
+ "motivos": [
+  "condicao_descartada",
+  "tema_sem_resposta"
+ ],
+ "chamadas": [
+  {
+   "estagio": "alvos_rotulagem",
+   "system_sha256": "52c6ddca36b0b37a1af0ddd1971ff99bec4b24a907d2cb2bcc246037937b8a5a",
+   "user_sha256": "4e22394a742ca17b4068e8a128fdc4b4d3e72f53c0303d2341773d0a8005d251",
+   "texto": "{\"rotulos\":[{\"tema\":\"edição e câmera confusas\",\"eixo\":\"ritmo\"},{\"tema\":\"roteiro previsível e raso\",\"eixo\":\"roteiro_estrutura\"},{\"tema\":\"romance pouco convincente\",\"eixo\":\"roteiro_estrutura\"},{\"tema\":\"personagens sem desenvolvimento\",\"eixo\":\"roteiro_estrutura\"},{\"tema\":\"ritmo lento e arrastado\",\"eixo\":\"ritmo\"},{\"tema\":\"direção e atuações fracas\",\"eixo\":\"atuacao\"}]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 798,
+    "completion_tokens": 129
+   },
+   "ts": "2027-01-01T09:40:48+00:00"
+  },
+  {
+   "estagio": "alvos_rotulagem",
+   "system_sha256": "52c6ddca36b0b37a1af0ddd1971ff99bec4b24a907d2cb2bcc246037937b8a5a",
+   "user_sha256": "edd7849899b92379f1ebe6d0887728c25d89fcdfbb237afe8ba9ac64e4df6515",
+   "texto": "{\"rotulos\":[{\"tema\":\"Montagem e câmera (shaky cam, cortes)\",\"eixo\":\"direcao_imagem\"},{\"tema\":\"Ritmo apressado e adaptação do livro\",\"eixo\":\"ritmo\"},{\"tema\":\"Química e relação entre os protagonistas\",\"eixo\":\"atuacao\"},{\"tema\":\"Elenco e atuações\",\"eixo\":\"atuacao\"},{\"tema\":\"Construção do mundo distópico e crítica social\",\"eixo\":\"critica_social\"},{\"tema\":\"Falta de originalidade e comparações com outras obras\",\"eixo\":\"comparacoes\"}]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 816,
+    "completion_tokens": 144
+   },
+   "ts": "2027-01-01T09:40:50+00:00"
+  },
+  {
+   "estagio": "alvos_rotulagem",
+   "system_sha256": "52c6ddca36b0b37a1af0ddd1971ff99bec4b24a907d2cb2bcc246037937b8a5a",
+   "user_sha256": "b958beb3a82745b7411f1bd7f7d313c20ee1b696f8dab540b2499c0701527fba",
+   "texto": "{\"rotulos\":[{\"tema\":\"Atuações e elenco\",\"eixo\":\"atuacao\"},{\"tema\":\"Fotografia e direção\",\"eixo\":\"direcao_imagem\"},{\"tema\":\"Construção de mundo e crítica social\",\"eixo\":\"critica_social\"},{\"tema\":\"Fidelidade à obra original\",\"eixo\":\"comparacoes\"},{\"tema\":\"Nostalgia e valor afetivo\",\"eixo\":\"impacto_emocional\"},{\"tema\":\"Ritmo e desenvolvimento do roteiro\",\"eixo\":\"ritmo\"}]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 797,
+    "completion_tokens": 129
+   },
+   "ts": "2027-01-01T09:40:52+00:00"
+  },
+  {
+   "estagio": "alvos_condicoes",
+   "system_sha256": "5b26a80bde5092069efe16c8c4e2ba3a80ef9588bd6a157523be74e90b390d8c",
+   "user_sha256": "4852a25c016c2e74695a967a945f06313c1e985ea36fee6082b17636ec11f791",
+   "texto": "{\"vale_a_pena\":[{\"texto\":\"busca uma protagonista intensa que transmita medo e tensão, com elenco carismático\",\"tema_origem\":\"POS-A\"},{\"texto\":\"aprecia câmera na mão e estilo documental eficazes, mesmo com a imagem instável\",\"tema_origem\":\"POS-B\"},{\"texto\":\"se interessa por um mundo satírico marcante que ecoa desigualdade e poder reais\",\"tema_origem\":\"POS-C\"},{\"texto\":\"tolera um terceiro ato apressado e personagens rasos em troca de tensão constante\",\"tema_origem\":\"POS-F\"}],\"talvez_evite\":[{\"texto\":\"se incomoda com montagem frenética e câmera tremida que tornam a ação ilegível\",\"tema_origem\":\"NEG-A\"},{\"texto\":\"espera uma história com surpresas em vez de um enredo previsível e raso\",\"tema_origem\":\"NEG-B\"},{\"texto\":\"se incomoda com um vínculo romântico artificial, sem química e difícil de acreditar\",\"tema_origem\":\"NEG-C\"}],\"sem_condicao\":[]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4237,
+    "completion_tokens": 280
+   },
+   "ts": "2027-01-01T09:40:56+00:00"
+  },
+  {
+   "estagio": "alvos_condicoes",
+   "system_sha256": "5b26a80bde5092069efe16c8c4e2ba3a80ef9588bd6a157523be74e90b390d8c",
+   "user_sha256": "4852a25c016c2e74695a967a945f06313c1e985ea36fee6082b17636ec11f791",
+   "texto": "{\"vale_a_pena\":[{\"texto\":\"busca uma protagonista intensa, que transmita medo e tensão, e um elenco carismático\",\"tema_origem\":\"POS-A\"},{\"texto\":\"tolera a imagem instável em troca de uma câmera na mão e estilo documental eficazes\",\"tema_origem\":\"POS-B\"},{\"texto\":\"se interessa por uma representação satírica do poder e da desigualdade ligada ao mundo real\",\"tema_origem\":\"POS-C\"},{\"texto\":\"aceita um terceiro ato apressado e personagens pouco aprofundados pela tensão geral\",\"tema_origem\":\"POS-F\"}],\"talvez_evite\":[{\"texto\":\"se incomoda com montagem frenética e câmera tremida que tornam a ação ilegível\",\"tema_origem\":\"NEG-A\"},{\"texto\":\"dispensa uma história previsível, sem surpresas, de enredo raso e pouco envolvente\",\"tema_origem\":\"NEG-B\"},{\"texto\":\"se incomoda com um vínculo romântico artificial, sem química e difícil de acreditar\",\"tema_origem\":\"NEG-C\"}],\"sem_condicao\":[]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4237,
+    "completion_tokens": 286
+   },
+   "ts": "2027-01-01T09:40:59+00:00"
+  },
+  {
+   "estagio": "alvos_condicoes",
+   "system_sha256": "5b26a80bde5092069efe16c8c4e2ba3a80ef9588bd6a157523be74e90b390d8c",
+   "user_sha256": "4852a25c016c2e74695a967a945f06313c1e985ea36fee6082b17636ec11f791",
+   "texto": "{\"vale_a_pena\":[{\"texto\":\"valoriza uma protagonista intensa que transmite medo e tensão, com elenco carismático\",\"tema_origem\":\"POS-A\"},{\"texto\":\"tolera a imagem instável em troca de uma câmera na mão e estilo documental eficazes\",\"tema_origem\":\"POS-B\"},{\"texto\":\"aprecia uma representação satírica do poder e da desigualdade que ecoa o mundo real\",\"tema_origem\":\"POS-C\"},{\"texto\":\"aceita um terceiro ato apressado e personagens rasos em troca de tensão constante\",\"tema_origem\":\"POS-F\"}],\"talvez_evite\":[{\"texto\":\"se incomoda com montagem frenética e câmera tremida que tornam a ação ilegível\",\"tema_origem\":\"NEG-A\"},{\"texto\":\"evita histórias previsíveis desde o início, sem surpresas, de enredo raso\",\"tema_origem\":\"NEG-B\"},{\"texto\":\"dispensa um vínculo romântico artificial, sem química e difícil de acreditar\",\"tema_origem\":\"NEG-C\"}],\"sem_condicao\":[]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4237,
+    "completion_tokens": 281
+   },
+   "ts": "2027-01-01T09:41:03+00:00"
+  },
+  {
+   "estagio": "alvos_condicoes",
+   "system_sha256": "5b26a80bde5092069efe16c8c4e2ba3a80ef9588bd6a157523be74e90b390d8c",
+   "user_sha256": "63b78fc721b4813af86357c6543fee0f974ca63f2fc3309393405d5a1d3f465f",
+   "texto": "{\"talvez_evite\":[{\"texto\":\"evita cortes acelerados e imagem instável que embaralham as cenas de ação\",\"tema_origem\":\"NEG-A\"}],\"sem_condicao\":[]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4462,
+    "completion_tokens": 52
+   },
+   "ts": "2027-01-01T09:41:06+00:00"
+  }
+ ],
+ "n_chamadas": 7
+}

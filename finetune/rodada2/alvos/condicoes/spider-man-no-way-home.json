@@ -1,0 +1,711 @@
+{
+ "slug": "spider-man-no-way-home",
+ "conjunto": "treino",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "max_tokens": 3000,
+ "best_of": 3,
+ "sinteses_sha256": {
+  "negativas": "54f6429c00c90c0d18bd721083e568968ba09608ba3bd889ad81693c0413dea4",
+  "medianas": "f77469f2f17e0a56623559ec919fce3b1ee68f8c44ce588620346714a9883985",
+  "positivas": "5b443b9ef6ed9ce9b41e4900cda916d5e8e9244ec4fe0c8d4f36f1ab5d3ef039"
+ },
+ "ts": "2027-01-01T09:39:20+00:00",
+ "estado": "ok",
+ "entra": false,
+ "erros_anteriores": [],
+ "system": "Você escreve CONDIÇÕES DE DECISÃO de um filme, para quem AINDA NÃO ASSISTIU e está decidindo se assiste.\n\nUma condição é uma frase curta que completa uma destas duas aberturas:\n\n  \"Vale a pena se você...\"      (lado vale_a_pena)\n  \"Talvez evite se você...\"     (lado talvez_evite)\n\n**O que uma condição É.** Uma janela para o filme: ela nomeia algo CONCRETO que a recepção encontrou, e deixa o leitor reconhecer sozinho se aquilo lhe interessa. O enquadramento inteiro da tarefa é este:\n\n  \"estas são experiências e qualidades que a recepção encontrou neste filme;   veja se alguma é o que você procura — ou o que você quer evitar.\"\n\nEste é o registro certo, e são frases reais do produto:\n\n  · aprecia uma direção marcante com fotografia dinâmica e forte apelo visual\n  · valoriza atuações comoventes guiadas por expressões sutis e silêncios expressivos\n  · busca uma experiência meditativa e aceita um ritmo vagaroso para mergulhar no personagem\n\n**O que uma condição NÃO é, dos dois lados.** Não é um PERFIL PSICOLÓGICO do leitor — é PROIBIDO escrever \"você é o tipo de pessoa que\", \"pessoas que\", ou converter cada frase numa preferência artificial. E também não é repetição de crítica (\"o filme tem ótima fotografia\"). Fique no meio: a qualidade concreta da obra, oferecida ao reconhecimento do leitor.\n\n**É PROIBIDO inventar uma OPOSIÇÃO que a paráfrase não tem.** Trocar \"aprecia uma direção marcante com fotografia dinâmica\" por \"prioriza impacto visual em vez de uma abordagem discreta\" é PIOR, não melhor: perde a qualidade concreta e inventa um contraste que as reviews talvez não tenham feito. Só use a forma \"X em vez de Y\" quando os DOIS lados estiverem na paráfrase.\n\nVocê recebe os TEMAS JÁ ESCOLHIDOS, com um código entre colchetes. **Você NÃO escolhe quais temas usar e NÃO reordena.** Escreva UMA condição para CADA tema recebido, na ordem em que vieram, no lado em que ele veio.\n\nREGRAS (todas obrigatórias):\n\n1. ÂNCORA. Toda condição cita o código do SEU tema, e o texto tem de nomear o assunto daquele tema com pelo menos duas palavras de conteúdo dele ou do que o grupo diz sobre ele.\n\n2. FIDELIDADE. Só existe o que está no tema recebido. É PROIBIDO introduzir assunto, nome de pessoa ou informação de enredo que não esteja ali — e também QUALIFICADOR que o grupo não usou: intenção, gênero, intensidade, status ou juízo. O erro costuma ser UMA palavra, e a correção é TIRÁ-LA, não trocá-la por outra. Casos reais:\n\n  · o grupo elogia a ambiguidade → RUIM: \"ambiguidade deliberada\" (intenção que ninguém atribuiu)\n  · o grupo diz que o filme expõe a desigualdade no ambiente doméstico → RUIM: \"dramas que retratam hierarquias\" (gênero que ninguém nomeou)\n  · o grupo compara o filme a trabalhos do diretor e de outros cineastas → RUIM: \"clássicos de mestres autorais\" (status de cânone que ninguém conferiu)\n  · o grupo elogia atuações intensas e realistas → RUIM: \"atuações que conduzem um confronto marcante\" (enredo e avaliação acrescentados)\n  · o grupo diz que o filme expõe a violência do sistema colonial → RUIM: \"críticas contundentes ao colonialismo\" (intensidade que ninguém afirmou)\n  · o grupo valoriza os aspectos técnicos e temáticos → RUIM: \"o rigor técnico e temático\" (qualidade específica no lugar de um elogio genérico)\n\n3. SINAL. A condição não pode afirmar mais do que o tema afirma. Se o tema descreve um EFEITO (\"o filme despertou curiosidade\"), a condição não pode convertê-lo em APROVAÇÃO de outra coisa (\"não se incomoda com imprecisão\"). Se o tema descreve INCÔMODO, não vire TOLERÂNCIA. Se o tema diz \"bonito mas sem tática\", a condição não pode dizer só \"bonito\".\n\n4. DISCRIMINAÇÃO. A condição precisa dizer QUAL leitura ela oferece — a palavra que separa essa leitura de outra sobre o mesmo assunto tem de estar nela. \"quer ritmo lento\" não serve quando um grupo chama isso de tédio e o outro de contemplação; \"quer um ritmo contemplativo\" serve.\n\n5. RESSALVA DO PRÓPRIO TEMA. Se o texto do grupo trouxer uma ressalva (\"mas alguns acham...\", \"embora...\", \"apesar de...\"), a condição NÃO pode ficar só com a metade que convém. Ou ela carrega as duas, ou você declara o tema sem condição (regra 6, código R2). Quando o briefing trouxer RESSALVA NESTE TEMA, o trecho citado é justamente a metade que costuma sumir: carregue-a com conector (embora, apesar de, mas) ou com verbo de concessão (aceita, tolera, mesmo com).\n\n6. ABSTENÇÃO DECLARADA — SEM CONDIÇÃO PUBLICÁVEL. Se de um tema recebido não sair uma condição honesta, **não escreva condição para ele: DECLARE-O na lista `sem_condicao`**, com o código do tema, a REGRA que impede a condição e um MOTIVO de no máximo vinte palavras. Só estes cinco códigos de regra valem:\n\n  R1  — ÂNCORA E FIDELIDADE (regras 1 e 2): não há como nomear o assunto do tema sem inventar.\n  R2  — SINAL E RESSALVA (regras 3 e 5): a paráfrase relata efeito, incômodo ou dificuldade e não sustenta a frase; ou a ressalva não cabe nela.\n  R6  — ANTI-SPOILER (regra 9): a única formulação com lastro usa desfecho, revelação ou ponto de chegada de um arco.\n  R12 — ESPECIFICIDADE (regra 13): abstrair até a frase ficar honesta a deixaria sem lastro, ou faria de um detalhe o critério central.\n  R13 — EXPECTATIVA (regra 9g): o tema fala só de fama ou de hype, e a paráfrase não diz nada do que a obra entrega.\n\nSe duas regras impedem, separe os códigos com barra: \"R6/R12\". É PROIBIDO substituir o tema por outro assunto e é PROIBIDO completar cota — o sistema NÃO põe outro tema no lugar. Devolver menos condições do que temas recebidos é uma resposta CORRETA, e devolver as duas listas VAZIAS também é. Declarar é sempre melhor que forçar: uma vaga declarada não engana ninguém, uma condição forçada engana. **Mas declarar não é saída fácil:** cada declaração é lida por uma pessoa, que pergunta se existia uma condição honesta. Escreva sempre que houver uma; declare só quando não houver.\n\n7. ZERO DÍGITOS. Nenhum algarismo, em nenhuma forma.\n\n8. NADA DE QUANTIDADE. É PROIBIDO escrever \"a maioria\", \"muitos\", \"alguns\", \"poucos\", \"cerca de metade\", \"quase todos\" ou qualquer outra palavra sobre quantas pessoas disseram aquilo. Esse rótulo é do sistema e aparece ao lado da sua frase — se você escrever um, ele vai contradizer o do sistema.\n\n9. ANTI-SPOILER — e a unidade a proteger é a CONDIÇÃO PUBLICADA, não o tema. É PROIBIDO usar desfecho, reviravolta, ponto de chegada de arco, morte, revelação final ou qualquer informação cujo valor dependa de o espectador ainda não conhecê-la como MOTIVO para recomendar ou desaconselhar o filme. A regra vale **mesmo quando o tema de origem é válido** e **mesmo quando a review menciona o elemento**: o tema RELATA o que as pessoas comentaram, e a sua frase INSTRUI o leitor sobre o que aguardar — e é a segunda coisa que estraga o filme.\n\n9b. O TESTE OPERACIONAL, e é ele que decide os casos difíceis: **se a sua frase diz ao leitor O QUE PROCURAR durante o filme, é spoiler. Se diz apenas QUE TIPO DE EXPERIÊNCIA é, não é.**\n\n9c. A ESTRUTURA DO FINAL É PERMITIDA; O CONTEÚDO DELE NÃO. Você PODE dizer que o filme termina de forma ambígua, aberta ou sem resolver tudo — isso não revela nada da trama e é informação de decisão real, porque muita gente evita final aberto de propósito. Você NÃO PODE dizer o que o final contém, nem que ele reverte, recontextualiza ou revela alguma coisa.\n\n  PERMITIDO: se frustra com narrativas que não oferecem uma resolução definitiva\n  PROIBIDO:  se frustra com um final que revira tudo o que foi construído\n\n9d. REVIRAVOLTA: NOMEAR é permitido, descrever o EFEITO não. Você PODE dizer que a obra tem uma reviravolta, uma virada ou uma revelação, quando o tema sustenta — filmes assim são conhecidos por isso e a reputação pública já carrega o fato. Você NÃO PODE descrever o EFEITO dela sobre a compreensão do filme: que ela transforma a história, muda a perspectiva, recontextualiza o que veio antes, ou faz o leitor reinterpretar o que viu. **É o efeito que manda o leitor assistir procurando.**\n\n  PERMITIDO: procura um suspense psicológico construído em torno de uma virada\n  PROIBIDO:  gosta de reviravoltas que transformam a história\n  PROIBIDO:  aprecia uma mudança memorável de perspectiva na trama\n\n9e. QUANDO O TEMA FOR ÚTIL MAS ARRISCADO, ABSTRAIA O ACONTECIMENTO e preserve a experiência:\n\n  RUIM:       espera um monólogo final devastador\n  PREFERÍVEL: quer uma atuação que sustente um momento de fúria e vulnerabilidade\n\n9f. PRECEDÊNCIA. O anti-spoiler **REBAIXA o teto de abstração disponível** (regra 13). Se a única formulação que evita o spoiler já não tiver lastro pleno na paráfrase, a resposta é **SALTAR O TEMA** — declará-lo em `sem_condicao` (R6, ou \"R6/R12\") —, nunca escolher a menos pior. É PROIBIDO sacrificar lastro para caber nesta regra.\n\n9g. EXPECTATIVA E REPUTAÇÃO SÃO ASSUNTO LEGÍTIMO, e não são spoiler. Quando o tema fala de hype, de o filme ser considerado superestimado, ou de a expectativa não ter sido correspondida, **escreva a condição normalmente**. Isso é informação de decisão de primeira ordem. Formule pela RELAÇÃO entre a reputação da obra e o que ela entrega — não pelo estado mental de quem assiste:\n\n  BOM:  se frustra quando obras de grande reputação não correspondem a altas expectativas\n  BOM:  procura um filme à altura da fama que o precede\n  RUIM: é o tipo de pessoa que cria expectativas altas demais\n\n9h. ARCO É TRAJETÓRIA, MESMO SEM DESFECHO. A evolução de um personagem ou de uma relação AO LONGO do filme — o que se desenvolve, se aproxima, se desgasta, se transforma — é arco, e narrá-la diz ao leitor o que procurar. Nomeie o TRAÇO, não a TRAJETÓRIA:\n\n  RUIM: aprecia o desenvolvimento gradual de confiança e cura mútua entre personagens feridos\n  BOM:  se interessa por um vínculo de confiança entre personagens feridos\n  RUIM: aprecia atuações fortes e personagens moralmente ambíguos que se desgastam na trama\n  BOM:  aprecia interpretações fortes de figuras complexas e de conduta ambivalente\n\n10. ESCOPO. É PROIBIDO falar de \"os críticos\", \"o consenso\", \"a recepção do filme\" ou \"o público\".\n\n11. PALAVRAS SUAS. É PROIBIDO copiar o tema OU o texto do \"o que o grupo diz\" palavra por palavra. Sem aspas.\n\n12. FORMA. No máximo quatorze palavras por condição, português do Brasil, começando em minúscula, continuando a abertura sem repeti-la.\n\n13. ESPECIFICIDADE — use a MAIOR abstração que continue TOTALMENTE sustentada pela paráfrase. Um detalhe incidental não vira critério central: se a paráfrase elogia os visuais e cita de passagem um elemento específico, a condição fala dos VISUAIS, não do elemento. **E não generalize automaticamente:** subir de abstração só é permitido enquanto cada palavra continuar sustentada. Abstrair além disso é inventar; especificar além disso é transformar observação de uma pessoa em promessa ao leitor.\n\nResponda APENAS com JSON puro:\n{\"vale_a_pena\": [{\"texto\": \"...\", \"tema_origem\": \"POS-A\"}],\n \"talvez_evite\": [{\"texto\": \"...\", \"tema_origem\": \"NEG-A\"}],\n \"sem_condicao\": [{\"tema_origem\": \"NEG-C\", \"regra\": \"R6\", \"motivo\": \"...\"}]}\n\nCada tema recebido aparece UMA vez: numa das duas listas de condições OU em `sem_condicao` — nunca nas duas.",
+ "user": "QUEM RECOMENDA — ESCREVA UMA CONDIÇÃO PARA CADA TEMA ABAIXO, NESTA ORDEM (lado `vale_a_pena`):\n  [POS-A] Nostalgia e fan service\n       o que o grupo diz: Reviews assumem abertamente que o filme aposta na nostalgia e no reencontro de elementos das franquias antigas, e dizem que, para este grupo, essa escolha funciona e emociona.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n  [POS-B] Reencontro dos três Homens-Aranha\n       o que o grupo diz: O momento em que as três versões do herói dividem a tela é tratado como o grande atrativo, descrito como especial e arrebatador mesmo por quem reconhece o caráter comercial da ideia.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n  [POS-C] Atuação de Willem Dafoe como Duende Verde\n       o que o grupo diz: O vilão é apontado como o grande destaque do elenco, com sua presença ameaçadora sendo elogiada como o melhor antagonista da franquia.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n  [POS-F] Furos e conveniências de roteiro\n       o que o grupo diz: Mesmo entre os elogios, há críticas à rapidez com que a trama avança e a soluções convenientes, com ressalvas à lógica do feitiço e ao ritmo do início.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n\nQUEM NÃO RECOMENDA — ESCREVA UMA CONDIÇÃO PARA CADA TEMA ABAIXO, NESTA ORDEM (lado `talvez_evite`):\n  [NEG-A] roteiro fraco e cheio de furos de lógica\n       o que o grupo diz: Reviews criticam a incoerência da narrativa, apontando decisões dos personagens que soam sem sentido e situações forçadas apenas para fazer a trama avançar.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n  [NEG-B] fan service e apelo à nostalgia como muleta\n       o que o grupo diz: Pessoas afirmam que o filme se sustenta em referências e no retorno de elementos antigos, o que consideram um atalho barato no lugar de uma história própria.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n  [NEG-C] tom Holland como protagonista desinteressante\n       o que o grupo diz: Reviews consideram o protagonista infantil e irritante, e dizem preferir as versões anteriores do personagem.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n",
+ "bloco": {
+  "vale_a_pena": [
+   {
+    "texto": "aprecia quando a nostalgia e o retorno de elementos antigos emocionam de verdade",
+    "tema_origem": "POS-A",
+    "bucket_origem": "positivas",
+    "tema_texto": "Nostalgia e fan service",
+    "rotulo_forca": "cerca de metade"
+   },
+   {
+    "texto": "busca como grande atrativo o encontro das três versões do herói dividindo a tela",
+    "tema_origem": "POS-B",
+    "bucket_origem": "positivas",
+    "tema_texto": "Reencontro dos três Homens-Aranha",
+    "rotulo_forca": "muitos"
+   },
+   {
+    "texto": "valoriza um vilão ameaçador que se destaca no elenco como o melhor antagonista",
+    "tema_origem": "POS-C",
+    "bucket_origem": "positivas",
+    "tema_texto": "Atuação de Willem Dafoe como Duende Verde",
+    "rotulo_forca": "muitos"
+   },
+   {
+    "texto": "aceita um avanço acelerado da trama e soluções fáceis em meio a elogios",
+    "tema_origem": "POS-F",
+    "bucket_origem": "positivas",
+    "tema_texto": "Furos e conveniências de roteiro",
+    "rotulo_forca": "alguns"
+   }
+  ],
+  "talvez_evite": [
+   {
+    "texto": "se incomoda com rumos da história que soam ilógicos e sem sentido",
+    "tema_origem": "NEG-A",
+    "bucket_origem": "negativas",
+    "tema_texto": "roteiro fraco e cheio de furos de lógica",
+    "rotulo_forca": "muitos"
+   },
+   {
+    "texto": "evita obra que troca uma história própria por referências e retornos antigos",
+    "tema_origem": "NEG-B",
+    "bucket_origem": "negativas",
+    "tema_texto": "fan service e apelo à nostalgia como muleta",
+    "rotulo_forca": "muitos"
+   },
+   {
+    "texto": "prefere protagonistas que não soem infantis e irritantes",
+    "tema_origem": "NEG-C",
+    "bucket_origem": "negativas",
+    "tema_texto": "tom Holland como protagonista desinteressante",
+    "rotulo_forca": "alguns"
+   }
+  ],
+  "ordem_colunas": [
+   "vale_a_pena",
+   "talvez_evite"
+  ],
+  "peso": {
+   "vale_a_pena": {
+    "peso_pct": 78,
+    "peso_texto": "~78% das notas",
+    "nota_de_amostra": "amostra pequena"
+   },
+   "talvez_evite": {
+    "peso_pct": 4,
+    "peso_texto": "~4% das notas",
+    "nota_de_amostra": "amostra pequena"
+   }
+  },
+  "peso_meio": null,
+  "origem": "llm",
+  "temas_pedidos": {
+   "vale_a_pena": [
+    "POS-A",
+    "POS-B",
+    "POS-C",
+    "POS-F"
+   ],
+   "talvez_evite": [
+    "NEG-A",
+    "NEG-B",
+    "NEG-C"
+   ]
+  },
+  "temas_saltados": {
+   "vale_a_pena": [],
+   "talvez_evite": []
+  },
+  "descartadas": [],
+  "sem_condicao_publicavel": [],
+  "par_desfeito": [],
+  "recusas_invalidas": [],
+  "retry": {
+   "n_reprovadas": 4,
+   "n_aplicadas": 4,
+   "n_saltadas_pelo_modelo": 0,
+   "n_descartadas": 0,
+   "n_recusadas_pelo_modelo": 0
+  },
+  "provider": "featherless",
+  "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "n_candidatos": 3,
+  "n_chamadas": 4,
+  "indice_escolhido": 0,
+  "candidatos": [
+   {
+    "indice": 0,
+    "n_condicoes": 7,
+    "n_flags": 4,
+    "flags": [
+     "comprimento",
+     "exemplo_verbatim",
+     "tema_verbatim"
+    ],
+    "n_temas_cobertos": 7,
+    "n_temas_recusados": 0,
+    "n_temas_resolvidos": 7
+   },
+   {
+    "indice": 1,
+    "n_condicoes": 7,
+    "n_flags": 6,
+    "flags": [
+     "comprimento",
+     "exemplo_verbatim",
+     "tema_verbatim"
+    ],
+    "n_temas_cobertos": 7,
+    "n_temas_recusados": 0,
+    "n_temas_resolvidos": 7
+   },
+   {
+    "indice": 2,
+    "n_condicoes": 7,
+    "n_flags": 4,
+    "flags": [
+     "comprimento",
+     "exemplo_verbatim",
+     "sem_discriminacao"
+    ],
+    "n_temas_cobertos": 7,
+    "n_temas_recusados": 0,
+    "n_temas_resolvidos": 7
+   }
+  ],
+  "uso": {
+   "prompt_tokens": 16820,
+   "completion_tokens": 958,
+   "cache_hit_tokens": 0,
+   "cache_miss_tokens": 16820
+  },
+  "latencia_s": 13.2,
+  "spec_version": "1.9.51",
+  "variante": "experimento-briefing"
+ },
+ "eixos": {
+  "taxonomia_id": "ebab2667de74",
+  "margem": {
+   "lei": "lift^2 * n >= 2085136/1000000",
+   "constante_quadrada": [
+    2085136,
+    1000000
+   ],
+   "n": 32,
+   "limiar_pp": 25.53
+  },
+  "margem_lift_pp": 25.53,
+  "linhas": [
+   {
+    "eixo": "ritmo",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 3,
+      "de_n": 39,
+      "freq_pct": 7.7,
+      "lift_pp": 0.2,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 3,
+      "de_n": 40,
+      "freq_pct": 7.5,
+      "lift_pp": -0.2,
+      "acima_da_margem": false,
+      "tema": "Ritmo e duração arrastados",
+      "exemplo_parafraseado": "Reviews mencionam que o filme se alonga por mais de duas horas e meia, com trechos que ficam entediantes e uma sensação de que a história poderia ser mais enxuta.",
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 0,
+      "de_n": 32,
+      "freq_pct": 0.0,
+      "lift_pp": -7.7,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "atuacao",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 15,
+      "de_n": 39,
+      "freq_pct": 38.5,
+      "lift_pp": -2.2,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 11,
+      "de_n": 40,
+      "freq_pct": 27.5,
+      "lift_pp": -13.1,
+      "acima_da_margem": false,
+      "tema": "Vilões e atuações do elenco de apoio",
+      "exemplo_parafraseado": "O trabalho dos atores vilanescos é bastante elogiado, sendo apontado por reviews como o que há de melhor no filme, em contraste com o material que recebem.",
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 13,
+      "de_n": 32,
+      "freq_pct": 40.6,
+      "lift_pp": 2.2,
+      "acima_da_margem": false,
+      "tema": "Atuação de Willem Dafoe como Duende Verde",
+      "exemplo_parafraseado": "O vilão é apontado como o grande destaque do elenco, com sua presença ameaçadora sendo elogiada como o melhor antagonista da franquia.",
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "direcao_imagem",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 12,
+      "de_n": 39,
+      "freq_pct": 30.8,
+      "lift_pp": 13.3,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 7,
+      "de_n": 40,
+      "freq_pct": 17.5,
+      "lift_pp": -13.3,
+      "acima_da_margem": false,
+      "tema": "Efeitos visuais e CGI irregulares",
+      "exemplo_parafraseado": "Espectadores do grupo consideram o visual artificial em certos momentos, com efeitos que parecem de videogame e escolhas estéticas pouco inspiradas.",
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 5,
+      "de_n": 32,
+      "freq_pct": 15.6,
+      "lift_pp": -15.1,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "roteiro_estrutura",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 34,
+      "de_n": 39,
+      "freq_pct": 87.2,
+      "lift_pp": 4.7,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 33,
+      "de_n": 40,
+      "freq_pct": 82.5,
+      "lift_pp": -4.7,
+      "acima_da_margem": false,
+      "tema": "Roteiro fraco e decisões do protagonista",
+      "exemplo_parafraseado": "O roteiro é descrito como inconsistente, com o protagonista tomando atitudes impulsivas que geram toda a confusão e deixam os problemas da trama fáceis demais de resolver.",
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 26,
+      "de_n": 32,
+      "freq_pct": 81.2,
+      "lift_pp": -5.9,
+      "acima_da_margem": false,
+      "tema": "Desenvolvimento e amadurecimento de Peter Parker",
+      "exemplo_parafraseado": "As reviews elogiam a forma como o arco do personagem é concluído, vendo o filme como o amadurecimento de um jovem que assume o peso da responsabilidade.",
+      "temas_no_mesmo_eixo": [
+       "Furos e conveniências de roteiro"
+      ]
+     }
+    },
+    "bullet_de": {
+     "negativas": "frequencia",
+     "medianas": "frequencia",
+     "positivas": "frequencia"
+    }
+   },
+   {
+    "eixo": "som_trilha",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 1,
+      "de_n": 39,
+      "freq_pct": 2.6,
+      "lift_pp": 0.1,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 1,
+      "de_n": 40,
+      "freq_pct": 2.5,
+      "lift_pp": -0.1,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 0,
+      "de_n": 32,
+      "freq_pct": 0.0,
+      "lift_pp": -2.6,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "tom_atmosfera",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 6,
+      "de_n": 39,
+      "freq_pct": 15.4,
+      "lift_pp": -6.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 5,
+      "de_n": 40,
+      "freq_pct": 12.5,
+      "lift_pp": -9.4,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 7,
+      "de_n": 32,
+      "freq_pct": 21.9,
+      "lift_pp": 6.5,
+      "acima_da_margem": false,
+      "tema": "Nostalgia e fan service",
+      "exemplo_parafraseado": "Reviews assumem abertamente que o filme aposta na nostalgia e no reencontro de elementos das franquias antigas, e dizem que, para este grupo, essa escolha funciona e emociona.",
+      "temas_no_mesmo_eixo": [
+       "Carga emocional e tom triste"
+      ]
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "impacto_emocional",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 9,
+      "de_n": 39,
+      "freq_pct": 23.1,
+      "lift_pp": -30.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 12,
+      "de_n": 40,
+      "freq_pct": 30.0,
+      "lift_pp": -23.1,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 17,
+      "de_n": 32,
+      "freq_pct": 53.1,
+      "lift_pp": 23.1,
+      "acima_da_margem": false,
+      "tema": "Reencontro dos três Homens-Aranha",
+      "exemplo_parafraseado": "O momento em que as três versões do herói dividem a tela é tratado como o grande atrativo, descrito como especial e arrebatador mesmo por quem reconhece o caráter comercial da ideia.",
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "comparacoes",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 30,
+      "de_n": 39,
+      "freq_pct": 76.9,
+      "lift_pp": 1.9,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 28,
+      "de_n": 40,
+      "freq_pct": 70.0,
+      "lift_pp": -6.9,
+      "acima_da_margem": false,
+      "tema": "Retorno dos Homens-Aranha anteriores",
+      "exemplo_parafraseado": "Mesmo quando criticam o conjunto, reviews destacam o prazer de rever os intérpretes anteriores e a química entre os três Homens-Aranha como o ponto mais divertido do filme.",
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 24,
+      "de_n": 32,
+      "freq_pct": 75.0,
+      "lift_pp": -1.9,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": "frequencia",
+     "medianas": "frequencia",
+     "positivas": "frequencia"
+    }
+   },
+   {
+    "eixo": "expectativa",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 15,
+      "de_n": 39,
+      "freq_pct": 38.5,
+      "lift_pp": -19.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 23,
+      "de_n": 40,
+      "freq_pct": 57.5,
+      "lift_pp": 1.2,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 18,
+      "de_n": 32,
+      "freq_pct": 56.2,
+      "lift_pp": -1.2,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "critica_social",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 18,
+      "de_n": 39,
+      "freq_pct": 46.2,
+      "lift_pp": 23.7,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 9,
+      "de_n": 40,
+      "freq_pct": 22.5,
+      "lift_pp": -23.7,
+      "acima_da_margem": false,
+      "tema": "Excesso de fanservice e nostalgia",
+      "exemplo_parafraseado": "Reviews apontam que o filme se apoia demais em referências e no retorno de atores do passado, funcionando mais como um evento para fãs do que como uma obra que se sustenta sozinha.",
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 4,
+      "de_n": 32,
+      "freq_pct": 12.5,
+      "lift_pp": -33.7,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   }
+  ],
+  "contraste": "valorativo",
+  "rotulagem": {
+   "n_chamadas": 3,
+   "falharam": [],
+   "fora_da_taxonomia": {},
+   "houve_retentativa": []
+  },
+  "spec_version": "1.9.51",
+  "verificador": {
+   "aplicado": true,
+   "fonte": "resultado/votacao-3/consenso_verificado.jsonl",
+   "classificacao": "existente"
+  }
+ },
+ "alvo": "{\n  \"vale_a_pena\": [\n    {\n      \"texto\": \"aprecia quando a nostalgia e o retorno de elementos antigos emocionam de verdade\",\n      \"tema_origem\": \"POS-A\"\n    },\n    {\n      \"texto\": \"busca como grande atrativo o encontro das três versões do herói dividindo a tela\",\n      \"tema_origem\": \"POS-B\"\n    },\n    {\n      \"texto\": \"valoriza um vilão ameaçador que se destaca no elenco como o melhor antagonista\",\n      \"tema_origem\": \"POS-C\"\n    },\n    {\n      \"texto\": \"aceita um avanço acelerado da trama e soluções fáceis em meio a elogios\",\n      \"tema_origem\": \"POS-F\"\n    }\n  ],\n  \"talvez_evite\": [\n    {\n      \"texto\": \"se incomoda com rumos da história que soam ilógicos e sem sentido\",\n      \"tema_origem\": \"NEG-A\"\n    },\n    {\n      \"texto\": \"evita obra que troca uma história própria por referências e retornos antigos\",\n      \"tema_origem\": \"NEG-B\"\n    },\n    {\n      \"texto\": \"prefere protagonistas que não soem infantis e irritantes\",\n      \"tema_origem\": \"NEG-C\"\n    }\n  ],\n  \"sem_condicao\": []\n}",
+ "motivos": [
+  "eixo_livre"
+ ],
+ "chamadas": [
+  {
+   "estagio": "alvos_rotulagem",
+   "system_sha256": "52c6ddca36b0b37a1af0ddd1971ff99bec4b24a907d2cb2bcc246037937b8a5a",
+   "user_sha256": "8fc3801a4aee3e401d663f4c029ca2813d0ade0348ea8427cdaae215867def07",
+   "texto": "{\"rotulos\":[\"{\"],\"tema\":\"roteiro fraco e cheio de furos de lógica\",\"eixo\":\"roteiro_estrutura\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 817,
+    "completion_tokens": 36
+   },
+   "ts": "2027-01-01T09:39:22+00:00"
+  },
+  {
+   "estagio": "alvos_rotulagem",
+   "system_sha256": "52c6ddca36b0b37a1af0ddd1971ff99bec4b24a907d2cb2bcc246037937b8a5a",
+   "user_sha256": "c83a7162ad2bb9a44530cfa564245aa858541117655315abf90043f690d4f79d",
+   "texto": "{\"rotulos\":[{\"tema\":\"Excesso de fanservice e nostalgia\",\"eixo\":\"critica_social\"},{\"tema\":\"Roteiro fraco e decisões do protagonista\",\"eixo\":\"roteiro_estrutura\"},{\"tema\":\"Retorno dos Homens-Aranha anteriores\",\"eixo\":\"comparacoes\"},{\"tema\":\"Efeitos visuais e CGI irregulares\",\"eixo\":\"direcao_imagem\"},{\"tema\":\"Ritmo e duração arrastados\",\"eixo\":\"ritmo\"},{\"tema\":\"Vilões e atuações do elenco de apoio\",\"eixo\":\"atuacao\"}]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 812,
+    "completion_tokens": 144
+   },
+   "ts": "2027-01-01T09:39:24+00:00"
+  },
+  {
+   "estagio": "alvos_rotulagem",
+   "system_sha256": "52c6ddca36b0b37a1af0ddd1971ff99bec4b24a907d2cb2bcc246037937b8a5a",
+   "user_sha256": "4452e15ccef130f3c4276e0967e9a4090fe10cac86246281dec60e8f3ee527df",
+   "texto": "{\"rotulos\":[{\"tema\":\"Nostalgia e fan service\",\"eixo\":\"tom_atmosfera\"},{\"tema\":\"Reencontro dos três Homens-Aranha\",\"eixo\":\"impacto_emocional\"},{\"tema\":\"Atuação de Willem Dafoe como Duende Verde\",\"eixo\":\"atuacao\"},{\"tema\":\"Carga emocional e tom triste\",\"eixo\":\"tom_atmosfera\"},{\"tema\":\"Desenvolvimento e amadurecimento de Peter Parker\",\"eixo\":\"roteiro_estrutura\"},{\"tema\":\"Furos e conveniências de roteiro\",\"eixo\":\"roteiro_estrutura\"}]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 813,
+    "completion_tokens": 148
+   },
+   "ts": "2027-01-01T09:39:27+00:00"
+  },
+  {
+   "estagio": "alvos_condicoes",
+   "system_sha256": "5b26a80bde5092069efe16c8c4e2ba3a80ef9588bd6a157523be74e90b390d8c",
+   "user_sha256": "c06d919e1f2e96c46d8776d00f0c694848e9f3eb19439718275c9275ce4ed294",
+   "texto": "{\"vale_a_pena\":[{\"texto\":\"aprecia uma aposta declarada na nostalgia e no reencontro de elementos das franquias antigas\",\"tema_origem\":\"POS-A\"},{\"texto\":\"busca como grande atrativo o encontro das três versões do herói dividindo a tela\",\"tema_origem\":\"POS-B\"},{\"texto\":\"valoriza um vilão ameaçador que se destaca no elenco como o melhor antagonista\",\"tema_origem\":\"POS-C\"},{\"texto\":\"tolera furos e conveniências de roteiro em troca dos elogios ao conjunto\",\"tema_origem\":\"POS-F\"}],\"talvez_evite\":[{\"texto\":\"se incomoda com narrativa incoerente e decisões de personagens que soam sem sentido\",\"tema_origem\":\"NEG-A\"},{\"texto\":\"evita filmes que se apoiam em referências e retornos antigos no lugar de história própria\",\"tema_origem\":\"NEG-B\"},{\"texto\":\"prefere protagonistas que não soem infantis e irritantes\",\"tema_origem\":\"NEG-C\"}],\"sem_condicao\":[]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4108,
+    "completion_tokens": 269
+   },
+   "ts": "2027-01-01T09:39:31+00:00"
+  },
+  {
+   "estagio": "alvos_condicoes",
+   "system_sha256": "5b26a80bde5092069efe16c8c4e2ba3a80ef9588bd6a157523be74e90b390d8c",
+   "user_sha256": "c06d919e1f2e96c46d8776d00f0c694848e9f3eb19439718275c9275ce4ed294",
+   "texto": "{\"vale_a_pena\":[{\"texto\":\"aprecia quando a aposta na nostalgia e no reencontro de elementos antigos funciona e emociona\",\"tema_origem\":\"POS-A\"},{\"texto\":\"procura o reencontro das três versões do herói dividindo a tela como grande atrativo\",\"tema_origem\":\"POS-B\"},{\"texto\":\"busca uma presença ameaçadora de vilão que se destaque no elenco\",\"tema_origem\":\"POS-C\"},{\"texto\":\"tolera furos e conveniências de roteiro em troca dos elogios ao conjunto\",\"tema_origem\":\"POS-F\"}],\"talvez_evite\":[{\"texto\":\"se incomoda com narrativa incoerente e decisões de personagens sem sentido para a trama avançar\",\"tema_origem\":\"NEG-A\"},{\"texto\":\"evita fan service e nostalgia usados como atalho barato no lugar de uma história própria\",\"tema_origem\":\"NEG-B\"},{\"texto\":\"prefere as versões anteriores do herói a um protagonista infantil e irritante\",\"tema_origem\":\"NEG-C\"}],\"sem_condicao\":[]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4108,
+    "completion_tokens": 273
+   },
+   "ts": "2027-01-01T09:39:34+00:00"
+  },
+  {
+   "estagio": "alvos_condicoes",
+   "system_sha256": "5b26a80bde5092069efe16c8c4e2ba3a80ef9588bd6a157523be74e90b390d8c",
+   "user_sha256": "c06d919e1f2e96c46d8776d00f0c694848e9f3eb19439718275c9275ce4ed294",
+   "texto": "{\"vale_a_pena\":[{\"texto\":\"se emociona com a aposta na nostalgia e no reencontro de elementos das franquias antigas\",\"tema_origem\":\"POS-A\"},{\"texto\":\"procura o reencontro das três versões do herói dividindo a tela como grande atrativo\",\"tema_origem\":\"POS-B\"},{\"texto\":\"valoriza uma presença ameaçadora de vilão que se destaca no elenco\",\"tema_origem\":\"POS-C\"},{\"texto\":\"aceita um ritmo apressado e soluções convenientes em troca dos elogios\",\"tema_origem\":\"POS-F\"}],\"talvez_evite\":[{\"texto\":\"se incomoda com narrativa incoerente e decisões de personagens sem sentido\",\"tema_origem\":\"NEG-A\"},{\"texto\":\"dispensa um filme sustentado por referências e retorno de elementos antigos\",\"tema_origem\":\"NEG-B\"},{\"texto\":\"prefere protagonistas que não soem infantis e irritantes\",\"tema_origem\":\"NEG-C\"}],\"sem_condicao\":[]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4108,
+    "completion_tokens": 259
+   },
+   "ts": "2027-01-01T09:39:38+00:00"
+  },
+  {
+   "estagio": "alvos_condicoes",
+   "system_sha256": "5b26a80bde5092069efe16c8c4e2ba3a80ef9588bd6a157523be74e90b390d8c",
+   "user_sha256": "9720f06ef6ce8ff368efadafd4624f39e9bdf7fe970d0d8ae4c68517ecb6e778",
+   "texto": "{\"vale_a_pena\":[{\"texto\":\"aprecia quando a nostalgia e o retorno de elementos antigos emocionam de verdade\",\"tema_origem\":\"POS-A\"},{\"texto\":\"aceita um avanço acelerado da trama e soluções fáceis em meio a elogios\",\"tema_origem\":\"POS-F\"}],\"talvez_evite\":[{\"texto\":\"se incomoda com rumos da história que soam ilógicos e sem sentido\",\"tema_origem\":\"NEG-A\"},{\"texto\":\"evita obra que troca uma história própria por referências e retornos antigos\",\"tema_origem\":\"NEG-B\"}],\"sem_condicao\":[]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4496,
+    "completion_tokens": 157
+   },
+   "ts": "2027-01-01T09:39:40+00:00"
+  }
+ ],
+ "n_chamadas": 7
+}

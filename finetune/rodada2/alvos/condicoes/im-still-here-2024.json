@@ -1,0 +1,717 @@
+{
+ "slug": "im-still-here-2024",
+ "conjunto": "treino",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "max_tokens": 3000,
+ "best_of": 3,
+ "sinteses_sha256": {
+  "negativas": "d2561535ab4f1584fdb34f8052f4ba44c2865ad2a134fb84dbff5299d5377110",
+  "medianas": "7296aec541d95c33d5642ddef92627b2514b5f311cea78812c027142fb699b72",
+  "positivas": "a810dcd4350587c422ceca140bb30cd4223d580f9615be9572a1147b667e8f06"
+ },
+ "ts": "2027-01-01T09:35:38+00:00",
+ "estado": "ok",
+ "entra": true,
+ "erros_anteriores": [],
+ "system": "Você escreve CONDIÇÕES DE DECISÃO de um filme, para quem AINDA NÃO ASSISTIU e está decidindo se assiste.\n\nUma condição é uma frase curta que completa uma destas duas aberturas:\n\n  \"Vale a pena se você...\"      (lado vale_a_pena)\n  \"Talvez evite se você...\"     (lado talvez_evite)\n\n**O que uma condição É.** Uma janela para o filme: ela nomeia algo CONCRETO que a recepção encontrou, e deixa o leitor reconhecer sozinho se aquilo lhe interessa. O enquadramento inteiro da tarefa é este:\n\n  \"estas são experiências e qualidades que a recepção encontrou neste filme;   veja se alguma é o que você procura — ou o que você quer evitar.\"\n\nEste é o registro certo, e são frases reais do produto:\n\n  · aprecia uma direção marcante com fotografia dinâmica e forte apelo visual\n  · valoriza atuações comoventes guiadas por expressões sutis e silêncios expressivos\n  · busca uma experiência meditativa e aceita um ritmo vagaroso para mergulhar no personagem\n\n**O que uma condição NÃO é, dos dois lados.** Não é um PERFIL PSICOLÓGICO do leitor — é PROIBIDO escrever \"você é o tipo de pessoa que\", \"pessoas que\", ou converter cada frase numa preferência artificial. E também não é repetição de crítica (\"o filme tem ótima fotografia\"). Fique no meio: a qualidade concreta da obra, oferecida ao reconhecimento do leitor.\n\n**É PROIBIDO inventar uma OPOSIÇÃO que a paráfrase não tem.** Trocar \"aprecia uma direção marcante com fotografia dinâmica\" por \"prioriza impacto visual em vez de uma abordagem discreta\" é PIOR, não melhor: perde a qualidade concreta e inventa um contraste que as reviews talvez não tenham feito. Só use a forma \"X em vez de Y\" quando os DOIS lados estiverem na paráfrase.\n\nVocê recebe os TEMAS JÁ ESCOLHIDOS, com um código entre colchetes. **Você NÃO escolhe quais temas usar e NÃO reordena.** Escreva UMA condição para CADA tema recebido, na ordem em que vieram, no lado em que ele veio.\n\nREGRAS (todas obrigatórias):\n\n1. ÂNCORA. Toda condição cita o código do SEU tema, e o texto tem de nomear o assunto daquele tema com pelo menos duas palavras de conteúdo dele ou do que o grupo diz sobre ele.\n\n2. FIDELIDADE. Só existe o que está no tema recebido. É PROIBIDO introduzir assunto, nome de pessoa ou informação de enredo que não esteja ali — e também QUALIFICADOR que o grupo não usou: intenção, gênero, intensidade, status ou juízo. O erro costuma ser UMA palavra, e a correção é TIRÁ-LA, não trocá-la por outra. Casos reais:\n\n  · o grupo elogia a ambiguidade → RUIM: \"ambiguidade deliberada\" (intenção que ninguém atribuiu)\n  · o grupo diz que o filme expõe a desigualdade no ambiente doméstico → RUIM: \"dramas que retratam hierarquias\" (gênero que ninguém nomeou)\n  · o grupo compara o filme a trabalhos do diretor e de outros cineastas → RUIM: \"clássicos de mestres autorais\" (status de cânone que ninguém conferiu)\n  · o grupo elogia atuações intensas e realistas → RUIM: \"atuações que conduzem um confronto marcante\" (enredo e avaliação acrescentados)\n  · o grupo diz que o filme expõe a violência do sistema colonial → RUIM: \"críticas contundentes ao colonialismo\" (intensidade que ninguém afirmou)\n  · o grupo valoriza os aspectos técnicos e temáticos → RUIM: \"o rigor técnico e temático\" (qualidade específica no lugar de um elogio genérico)\n\n3. SINAL. A condição não pode afirmar mais do que o tema afirma. Se o tema descreve um EFEITO (\"o filme despertou curiosidade\"), a condição não pode convertê-lo em APROVAÇÃO de outra coisa (\"não se incomoda com imprecisão\"). Se o tema descreve INCÔMODO, não vire TOLERÂNCIA. Se o tema diz \"bonito mas sem tática\", a condição não pode dizer só \"bonito\".\n\n4. DISCRIMINAÇÃO. A condição precisa dizer QUAL leitura ela oferece — a palavra que separa essa leitura de outra sobre o mesmo assunto tem de estar nela. \"quer ritmo lento\" não serve quando um grupo chama isso de tédio e o outro de contemplação; \"quer um ritmo contemplativo\" serve.\n\n5. RESSALVA DO PRÓPRIO TEMA. Se o texto do grupo trouxer uma ressalva (\"mas alguns acham...\", \"embora...\", \"apesar de...\"), a condição NÃO pode ficar só com a metade que convém. Ou ela carrega as duas, ou você declara o tema sem condição (regra 6, código R2). Quando o briefing trouxer RESSALVA NESTE TEMA, o trecho citado é justamente a metade que costuma sumir: carregue-a com conector (embora, apesar de, mas) ou com verbo de concessão (aceita, tolera, mesmo com).\n\n6. ABSTENÇÃO DECLARADA — SEM CONDIÇÃO PUBLICÁVEL. Se de um tema recebido não sair uma condição honesta, **não escreva condição para ele: DECLARE-O na lista `sem_condicao`**, com o código do tema, a REGRA que impede a condição e um MOTIVO de no máximo vinte palavras. Só estes cinco códigos de regra valem:\n\n  R1  — ÂNCORA E FIDELIDADE (regras 1 e 2): não há como nomear o assunto do tema sem inventar.\n  R2  — SINAL E RESSALVA (regras 3 e 5): a paráfrase relata efeito, incômodo ou dificuldade e não sustenta a frase; ou a ressalva não cabe nela.\n  R6  — ANTI-SPOILER (regra 9): a única formulação com lastro usa desfecho, revelação ou ponto de chegada de um arco.\n  R12 — ESPECIFICIDADE (regra 13): abstrair até a frase ficar honesta a deixaria sem lastro, ou faria de um detalhe o critério central.\n  R13 — EXPECTATIVA (regra 9g): o tema fala só de fama ou de hype, e a paráfrase não diz nada do que a obra entrega.\n\nSe duas regras impedem, separe os códigos com barra: \"R6/R12\". É PROIBIDO substituir o tema por outro assunto e é PROIBIDO completar cota — o sistema NÃO põe outro tema no lugar. Devolver menos condições do que temas recebidos é uma resposta CORRETA, e devolver as duas listas VAZIAS também é. Declarar é sempre melhor que forçar: uma vaga declarada não engana ninguém, uma condição forçada engana. **Mas declarar não é saída fácil:** cada declaração é lida por uma pessoa, que pergunta se existia uma condição honesta. Escreva sempre que houver uma; declare só quando não houver.\n\n7. ZERO DÍGITOS. Nenhum algarismo, em nenhuma forma.\n\n8. NADA DE QUANTIDADE. É PROIBIDO escrever \"a maioria\", \"muitos\", \"alguns\", \"poucos\", \"cerca de metade\", \"quase todos\" ou qualquer outra palavra sobre quantas pessoas disseram aquilo. Esse rótulo é do sistema e aparece ao lado da sua frase — se você escrever um, ele vai contradizer o do sistema.\n\n9. ANTI-SPOILER — e a unidade a proteger é a CONDIÇÃO PUBLICADA, não o tema. É PROIBIDO usar desfecho, reviravolta, ponto de chegada de arco, morte, revelação final ou qualquer informação cujo valor dependa de o espectador ainda não conhecê-la como MOTIVO para recomendar ou desaconselhar o filme. A regra vale **mesmo quando o tema de origem é válido** e **mesmo quando a review menciona o elemento**: o tema RELATA o que as pessoas comentaram, e a sua frase INSTRUI o leitor sobre o que aguardar — e é a segunda coisa que estraga o filme.\n\n9b. O TESTE OPERACIONAL, e é ele que decide os casos difíceis: **se a sua frase diz ao leitor O QUE PROCURAR durante o filme, é spoiler. Se diz apenas QUE TIPO DE EXPERIÊNCIA é, não é.**\n\n9c. A ESTRUTURA DO FINAL É PERMITIDA; O CONTEÚDO DELE NÃO. Você PODE dizer que o filme termina de forma ambígua, aberta ou sem resolver tudo — isso não revela nada da trama e é informação de decisão real, porque muita gente evita final aberto de propósito. Você NÃO PODE dizer o que o final contém, nem que ele reverte, recontextualiza ou revela alguma coisa.\n\n  PERMITIDO: se frustra com narrativas que não oferecem uma resolução definitiva\n  PROIBIDO:  se frustra com um final que revira tudo o que foi construído\n\n9d. REVIRAVOLTA: NOMEAR é permitido, descrever o EFEITO não. Você PODE dizer que a obra tem uma reviravolta, uma virada ou uma revelação, quando o tema sustenta — filmes assim são conhecidos por isso e a reputação pública já carrega o fato. Você NÃO PODE descrever o EFEITO dela sobre a compreensão do filme: que ela transforma a história, muda a perspectiva, recontextualiza o que veio antes, ou faz o leitor reinterpretar o que viu. **É o efeito que manda o leitor assistir procurando.**\n\n  PERMITIDO: procura um suspense psicológico construído em torno de uma virada\n  PROIBIDO:  gosta de reviravoltas que transformam a história\n  PROIBIDO:  aprecia uma mudança memorável de perspectiva na trama\n\n9e. QUANDO O TEMA FOR ÚTIL MAS ARRISCADO, ABSTRAIA O ACONTECIMENTO e preserve a experiência:\n\n  RUIM:       espera um monólogo final devastador\n  PREFERÍVEL: quer uma atuação que sustente um momento de fúria e vulnerabilidade\n\n9f. PRECEDÊNCIA. O anti-spoiler **REBAIXA o teto de abstração disponível** (regra 13). Se a única formulação que evita o spoiler já não tiver lastro pleno na paráfrase, a resposta é **SALTAR O TEMA** — declará-lo em `sem_condicao` (R6, ou \"R6/R12\") —, nunca escolher a menos pior. É PROIBIDO sacrificar lastro para caber nesta regra.\n\n9g. EXPECTATIVA E REPUTAÇÃO SÃO ASSUNTO LEGÍTIMO, e não são spoiler. Quando o tema fala de hype, de o filme ser considerado superestimado, ou de a expectativa não ter sido correspondida, **escreva a condição normalmente**. Isso é informação de decisão de primeira ordem. Formule pela RELAÇÃO entre a reputação da obra e o que ela entrega — não pelo estado mental de quem assiste:\n\n  BOM:  se frustra quando obras de grande reputação não correspondem a altas expectativas\n  BOM:  procura um filme à altura da fama que o precede\n  RUIM: é o tipo de pessoa que cria expectativas altas demais\n\n9h. ARCO É TRAJETÓRIA, MESMO SEM DESFECHO. A evolução de um personagem ou de uma relação AO LONGO do filme — o que se desenvolve, se aproxima, se desgasta, se transforma — é arco, e narrá-la diz ao leitor o que procurar. Nomeie o TRAÇO, não a TRAJETÓRIA:\n\n  RUIM: aprecia o desenvolvimento gradual de confiança e cura mútua entre personagens feridos\n  BOM:  se interessa por um vínculo de confiança entre personagens feridos\n  RUIM: aprecia atuações fortes e personagens moralmente ambíguos que se desgastam na trama\n  BOM:  aprecia interpretações fortes de figuras complexas e de conduta ambivalente\n\n10. ESCOPO. É PROIBIDO falar de \"os críticos\", \"o consenso\", \"a recepção do filme\" ou \"o público\".\n\n11. PALAVRAS SUAS. É PROIBIDO copiar o tema OU o texto do \"o que o grupo diz\" palavra por palavra. Sem aspas.\n\n12. FORMA. No máximo quatorze palavras por condição, português do Brasil, começando em minúscula, continuando a abertura sem repeti-la.\n\n13. ESPECIFICIDADE — use a MAIOR abstração que continue TOTALMENTE sustentada pela paráfrase. Um detalhe incidental não vira critério central: se a paráfrase elogia os visuais e cita de passagem um elemento específico, a condição fala dos VISUAIS, não do elemento. **E não generalize automaticamente:** subir de abstração só é permitido enquanto cada palavra continuar sustentada. Abstrair além disso é inventar; especificar além disso é transformar observação de uma pessoa em promessa ao leitor.\n\nResponda APENAS com JSON puro:\n{\"vale_a_pena\": [{\"texto\": \"...\", \"tema_origem\": \"POS-A\"}],\n \"talvez_evite\": [{\"texto\": \"...\", \"tema_origem\": \"NEG-A\"}],\n \"sem_condicao\": [{\"tema_origem\": \"NEG-C\", \"regra\": \"R6\", \"motivo\": \"...\"}]}\n\nCada tema recebido aparece UMA vez: numa das duas listas de condições OU em `sem_condicao` — nunca nas duas.",
+ "user": "QUEM RECOMENDA — ESCREVA UMA CONDIÇÃO PARA CADA TEMA ABAIXO, NESTA ORDEM (lado `vale_a_pena`):\n  [POS-A] Atuação de Fernanda Torres\n       o que o grupo diz: Reviews positivas destacam a performance da protagonista como o coração do filme, elogiando sua capacidade de transmitir angústia, dor e emoção mesmo em silêncio, e lamentando que não tenha levado o Oscar.\n  [POS-B] Carga emocional e impacto\n       o que o grupo diz: Este grupo descreve a obra como profundamente comovente e devastadora, com relatos de choro durante e após a sessão, e de uma sensação de luto que permanece depois dos créditos.\n  [POS-C] Contexto histórico da ditadura militar\n       o que o grupo diz: As reviews positivas valorizam o retrato sensível do período ditatorial brasileiro, elogiando a forma como o filme denuncia a violência e a censura da época e ressalta sua importância educativa e de preservação da memória.\n  [POS-E] Ritmo e estrutura narrativa\n       o que o grupo diz: Há comentários sobre o caráter lento e paciente da narrativa, com elogios ao crescimento do impacto ao longo do filme, mas também críticas pontuais à perda de ritmo e ao prolongamento de certas passagens.\n       RESSALVA NESTE TEMA: «mas também críticas pontuais à perda de ritmo e ao prolongamento de certas passagens». Carregue as DUAS metades — o que o grupo afirma E esta ressalva —, com conector (embora, apesar de, mas) ou com verbo de concessão (aceita, tolera, mesmo com). Se a ressalva não couber na frase, DECLARE o tema em `sem_condicao`, com a regra e o motivo.\n\nQUEM NÃO RECOMENDA — ESCREVA UMA CONDIÇÃO PARA CADA TEMA ABAIXO, NESTA ORDEM (lado `talvez_evite`):\n  [NEG-A] Ritmo lento e arrastado\n       o que o grupo diz: Reviews negativas apontam que o filme se arrasta, com cenas que duram demais e um ritmo que beira o letárgico, fazendo a experiência parecer entediante e repetitiva.\n  [NEG-B] Estética de novela televisiva\n       o que o grupo diz: Este grupo critica a abordagem que lembra dramaturgia de TV, com diálogos explicativos, emoções exageradas e uso de música para induzir sentimento, afastando-se de uma linguagem cinematográfica mais inventiva.\n  [NEG-C] Superfície política e despolitização\n       o que o grupo diz: As reviews negativas consideram que o filme trata o contexto político de forma vaga e maniqueísta, evitando um debate real sobre o regime e sobre outros recortes sociais.\n  [NEG-F] Cinema nacional e padrão internacional\n       o que o grupo diz: Há críticas que enxergam o filme como ajustado a um padrão internacional e mercadológico, abandonando a inventividade formal associada ao cinema brasileiro.\n",
+ "bloco": {
+  "vale_a_pena": [
+   {
+    "texto": "busca uma atuação que transmita angústia e dor mesmo em silêncio",
+    "tema_origem": "POS-A",
+    "bucket_origem": "positivas",
+    "tema_texto": "Atuação de Fernanda Torres",
+    "rotulo_forca": "cerca de metade"
+   },
+   {
+    "texto": "procura uma obra profundamente comovente, que deixa uma sensação de luto",
+    "tema_origem": "POS-B",
+    "bucket_origem": "positivas",
+    "tema_texto": "Carga emocional e impacto",
+    "rotulo_forca": "muitos"
+   },
+   {
+    "texto": "valoriza o retrato sensível da ditadura e a denúncia da censura e da violência",
+    "tema_origem": "POS-C",
+    "bucket_origem": "positivas",
+    "tema_texto": "Contexto histórico da ditadura militar",
+    "rotulo_forca": "muitos"
+   },
+   {
+    "texto": "aceita uma narrativa lenta e paciente, embora com perdas pontuais de ritmo",
+    "tema_origem": "POS-E",
+    "bucket_origem": "positivas",
+    "tema_texto": "Ritmo e estrutura narrativa",
+    "rotulo_forca": "alguns"
+   }
+  ],
+  "talvez_evite": [
+   {
+    "texto": "se impacienta com uma narrativa que se arrasta e parece entediante e repetitiva",
+    "tema_origem": "NEG-A",
+    "bucket_origem": "negativas",
+    "tema_texto": "Ritmo lento e arrastado",
+    "rotulo_forca": "muitos"
+   },
+   {
+    "texto": "rejeita uma abordagem que lembra dramaturgia de TV, com emoções sublinhadas pela música",
+    "tema_origem": "NEG-B",
+    "bucket_origem": "negativas",
+    "tema_texto": "Estética de novela televisiva",
+    "rotulo_forca": "alguns"
+   },
+   {
+    "texto": "espera um debate real sobre o regime, não um tratamento vago e maniqueísta",
+    "tema_origem": "NEG-C",
+    "bucket_origem": "negativas",
+    "tema_texto": "Superfície política e despolitização",
+    "rotulo_forca": "alguns"
+   },
+   {
+    "texto": "procura inventividade formal em vez de um ajuste a padrão internacional e mercadológico",
+    "tema_origem": "NEG-F",
+    "bucket_origem": "negativas",
+    "tema_texto": "Cinema nacional e padrão internacional",
+    "rotulo_forca": "alguns"
+   }
+  ],
+  "ordem_colunas": [
+   "vale_a_pena",
+   "talvez_evite"
+  ],
+  "peso": {
+   "vale_a_pena": {
+    "peso_pct": 96,
+    "peso_texto": "~96% das notas",
+    "nota_de_amostra": null
+   },
+   "talvez_evite": {
+    "peso_pct": 1,
+    "peso_texto": "~1% das notas",
+    "nota_de_amostra": null
+   }
+  },
+  "peso_meio": null,
+  "origem": "llm",
+  "temas_pedidos": {
+   "vale_a_pena": [
+    "POS-A",
+    "POS-B",
+    "POS-C",
+    "POS-E"
+   ],
+   "talvez_evite": [
+    "NEG-A",
+    "NEG-B",
+    "NEG-C",
+    "NEG-F"
+   ]
+  },
+  "temas_saltados": {
+   "vale_a_pena": [],
+   "talvez_evite": []
+  },
+  "descartadas": [],
+  "sem_condicao_publicavel": [],
+  "par_desfeito": [],
+  "recusas_invalidas": [],
+  "retry": {
+   "n_reprovadas": 2,
+   "n_aplicadas": 2,
+   "n_saltadas_pelo_modelo": 0,
+   "n_descartadas": 0,
+   "n_recusadas_pelo_modelo": 0
+  },
+  "provider": "featherless",
+  "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "n_candidatos": 3,
+  "n_chamadas": 4,
+  "indice_escolhido": 1,
+  "candidatos": [
+   {
+    "indice": 0,
+    "n_condicoes": 8,
+    "n_flags": 5,
+    "flags": [
+     "comprimento",
+     "exemplo_verbatim"
+    ],
+    "n_temas_cobertos": 8,
+    "n_temas_recusados": 0,
+    "n_temas_resolvidos": 8
+   },
+   {
+    "indice": 1,
+    "n_condicoes": 8,
+    "n_flags": 2,
+    "flags": [
+     "exemplo_verbatim"
+    ],
+    "n_temas_cobertos": 8,
+    "n_temas_recusados": 0,
+    "n_temas_resolvidos": 8
+   },
+   {
+    "indice": 2,
+    "n_condicoes": 8,
+    "n_flags": 2,
+    "flags": [
+     "comprimento",
+     "exemplo_verbatim"
+    ],
+    "n_temas_cobertos": 8,
+    "n_temas_recusados": 0,
+    "n_temas_resolvidos": 8
+   }
+  ],
+  "uso": {
+   "prompt_tokens": 17036,
+   "completion_tokens": 1017,
+   "cache_hit_tokens": 0,
+   "cache_miss_tokens": 17036
+  },
+  "latencia_s": 14.88,
+  "spec_version": "1.9.51",
+  "variante": "experimento-briefing"
+ },
+ "eixos": {
+  "taxonomia_id": "ebab2667de74",
+  "margem": {
+   "lei": "lift^2 * n >= 2085136/1000000",
+   "constante_quadrada": [
+    2085136,
+    1000000
+   ],
+   "n": 40,
+   "limiar_pp": 22.83
+  },
+  "margem_lift_pp": 22.83,
+  "linhas": [
+   {
+    "eixo": "ritmo",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 15,
+      "de_n": 40,
+      "freq_pct": 37.5,
+      "lift_pp": 2.5,
+      "acima_da_margem": false,
+      "tema": "Ritmo lento e arrastado",
+      "exemplo_parafraseado": "Reviews negativas apontam que o filme se arrasta, com cenas que duram demais e um ritmo que beira o letárgico, fazendo a experiência parecer entediante e repetitiva.",
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 14,
+      "de_n": 40,
+      "freq_pct": 35.0,
+      "lift_pp": -2.5,
+      "acima_da_margem": false,
+      "tema": "Ritmo lento e duração",
+      "exemplo_parafraseado": "As críticas medianas reclamam da lentidão e do tempo de tela prolongado, com trechos avaliados como arrastados ou monótonos.",
+      "temas_no_mesmo_eixo": [
+       "Montagem e edição"
+      ]
+     },
+     "positivas": {
+      "mencoes": 8,
+      "de_n": 40,
+      "freq_pct": 20.0,
+      "lift_pp": -17.5,
+      "acima_da_margem": false,
+      "tema": "Ritmo e estrutura narrativa",
+      "exemplo_parafraseado": "Há comentários sobre o caráter lento e paciente da narrativa, com elogios ao crescimento do impacto ao longo do filme, mas também críticas pontuais à perda de ritmo e ao prolongamento de certas passagens.",
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "atuacao",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 14,
+      "de_n": 40,
+      "freq_pct": 35.0,
+      "lift_pp": -12.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 16,
+      "de_n": 40,
+      "freq_pct": 40.0,
+      "lift_pp": -7.5,
+      "acima_da_margem": false,
+      "tema": "Atuação de Fernanda Torres",
+      "exemplo_parafraseado": "Reviews deste grupo elogiam a performance da protagonista como o ponto mais forte do filme, destacando a expressividade contida e a capacidade de transmitir angústia sem excessos.",
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 19,
+      "de_n": 40,
+      "freq_pct": 47.5,
+      "lift_pp": 7.5,
+      "acima_da_margem": false,
+      "tema": "Atuação de Fernanda Torres",
+      "exemplo_parafraseado": "Reviews positivas destacam a performance da protagonista como o coração do filme, elogiando sua capacidade de transmitir angústia, dor e emoção mesmo em silêncio, e lamentando que não tenha levado o Oscar.",
+      "temas_no_mesmo_eixo": [
+       "Elenco e atuações em geral"
+      ]
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": "frequencia",
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "direcao_imagem",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 11,
+      "de_n": 40,
+      "freq_pct": 27.5,
+      "lift_pp": 7.5,
+      "acima_da_margem": false,
+      "tema": "Estética de novela televisiva",
+      "exemplo_parafraseado": "Este grupo critica a abordagem que lembra dramaturgia de TV, com diálogos explicativos, emoções exageradas e uso de música para induzir sentimento, afastando-se de uma linguagem cinematográfica mais inventiva.",
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 7,
+      "de_n": 40,
+      "freq_pct": 17.5,
+      "lift_pp": -10.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 8,
+      "de_n": 40,
+      "freq_pct": 20.0,
+      "lift_pp": -7.5,
+      "acima_da_margem": false,
+      "tema": "Fotografia, trilha e reconstituição de época",
+      "exemplo_parafraseado": "As reviews positivas destacam a qualidade técnica da produção, como a fotografia nostálgica, o uso de imagens de arquivo e a recriação cuidadosa dos anos 70, elementos que reforçam a autenticidade e a emoção da obra.",
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "roteiro_estrutura",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 22,
+      "de_n": 40,
+      "freq_pct": 55.0,
+      "lift_pp": 15.0,
+      "acima_da_margem": false,
+      "tema": "Previsibilidade e falta de originalidade",
+      "exemplo_parafraseado": "Este grupo destaca que a narrativa segue uma linha reta e previsível, sem arriscar formalmente, parecendo mais do mesmo em relação a outros dramas sobre o tema.",
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 16,
+      "de_n": 40,
+      "freq_pct": 40.0,
+      "lift_pp": -15.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 12,
+      "de_n": 40,
+      "freq_pct": 30.0,
+      "lift_pp": -25.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": "frequencia",
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "som_trilha",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 5,
+      "de_n": 40,
+      "freq_pct": 12.5,
+      "lift_pp": 5.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 1,
+      "de_n": 40,
+      "freq_pct": 2.5,
+      "lift_pp": -10.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 3,
+      "de_n": 40,
+      "freq_pct": 7.5,
+      "lift_pp": -5.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "tom_atmosfera",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 2,
+      "de_n": 40,
+      "freq_pct": 5.0,
+      "lift_pp": -20.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 5,
+      "de_n": 40,
+      "freq_pct": 12.5,
+      "lift_pp": -12.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 10,
+      "de_n": 40,
+      "freq_pct": 25.0,
+      "lift_pp": 12.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "impacto_emocional",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 5,
+      "de_n": 40,
+      "freq_pct": 12.5,
+      "lift_pp": -45.0,
+      "acima_da_margem": false,
+      "tema": "Emoção forçada e cálculo afetivo",
+      "exemplo_parafraseado": "Reviews afirmam que o filme pisca para o espectador e força a comoção com momentos calculados, em vez de construir o sentimento de forma orgânica.",
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 16,
+      "de_n": 40,
+      "freq_pct": 40.0,
+      "lift_pp": -17.5,
+      "acima_da_margem": false,
+      "tema": "Impacto emocional contido",
+      "exemplo_parafraseado": "Reviews dizem que, apesar do tema pesado, o filme não conseguiu comover ou envolver emocionalmente como esperavam.",
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 23,
+      "de_n": 40,
+      "freq_pct": 57.5,
+      "lift_pp": 17.5,
+      "acima_da_margem": false,
+      "tema": "Carga emocional e impacto",
+      "exemplo_parafraseado": "Este grupo descreve a obra como profundamente comovente e devastadora, com relatos de choro durante e após a sessão, e de uma sensação de luto que permanece depois dos créditos.",
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": "frequencia"
+    }
+   },
+   {
+    "eixo": "comparacoes",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 13,
+      "de_n": 40,
+      "freq_pct": 32.5,
+      "lift_pp": 12.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 6,
+      "de_n": 40,
+      "freq_pct": 15.0,
+      "lift_pp": -17.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 8,
+      "de_n": 40,
+      "freq_pct": 20.0,
+      "lift_pp": -12.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "expectativa",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 6,
+      "de_n": 40,
+      "freq_pct": 15.0,
+      "lift_pp": -2.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 7,
+      "de_n": 40,
+      "freq_pct": 17.5,
+      "lift_pp": 2.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 1,
+      "de_n": 40,
+      "freq_pct": 2.5,
+      "lift_pp": -15.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "critica_social",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 22,
+      "de_n": 40,
+      "freq_pct": 55.0,
+      "lift_pp": -10.0,
+      "acima_da_margem": false,
+      "tema": "Superfície política e despolitização",
+      "exemplo_parafraseado": "As reviews negativas consideram que o filme trata o contexto político de forma vaga e maniqueísta, evitando um debate real sobre o regime e sobre outros recortes sociais.",
+      "temas_no_mesmo_eixo": [
+       "Cinema nacional e padrão internacional"
+      ]
+     },
+     "medianas": {
+      "mencoes": 19,
+      "de_n": 40,
+      "freq_pct": 47.5,
+      "lift_pp": -17.5,
+      "acima_da_margem": false,
+      "tema": "Retrato da ditadura militar",
+      "exemplo_parafraseado": "Reviews discutem como o filme aborda o regime militar e o desaparecimento forçado, considerando o recorte histórico importante porém limitado.",
+      "temas_no_mesmo_eixo": [
+       "Crítica à abordagem política"
+      ]
+     },
+     "positivas": {
+      "mencoes": 26,
+      "de_n": 40,
+      "freq_pct": 65.0,
+      "lift_pp": 10.0,
+      "acima_da_margem": false,
+      "tema": "Contexto histórico da ditadura militar",
+      "exemplo_parafraseado": "As reviews positivas valorizam o retrato sensível do período ditatorial brasileiro, elogiando a forma como o filme denuncia a violência e a censura da época e ressalta sua importância educativa e de preservação da memória.",
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": "frequencia",
+     "medianas": "frequencia",
+     "positivas": "frequencia"
+    }
+   }
+  ],
+  "contraste": "valorativo",
+  "rotulagem": {
+   "n_chamadas": 3,
+   "falharam": [],
+   "fora_da_taxonomia": {},
+   "houve_retentativa": []
+  },
+  "spec_version": "1.9.51",
+  "verificador": {
+   "aplicado": true,
+   "fonte": "resultado/votacao-3/consenso_verificado.jsonl",
+   "classificacao": "existente"
+  }
+ },
+ "alvo": "{\n  \"vale_a_pena\": [\n    {\n      \"texto\": \"busca uma atuação que transmita angústia e dor mesmo em silêncio\",\n      \"tema_origem\": \"POS-A\"\n    },\n    {\n      \"texto\": \"procura uma obra profundamente comovente, que deixa uma sensação de luto\",\n      \"tema_origem\": \"POS-B\"\n    },\n    {\n      \"texto\": \"valoriza o retrato sensível da ditadura e a denúncia da censura e da violência\",\n      \"tema_origem\": \"POS-C\"\n    },\n    {\n      \"texto\": \"aceita uma narrativa lenta e paciente, embora com perdas pontuais de ritmo\",\n      \"tema_origem\": \"POS-E\"\n    }\n  ],\n  \"talvez_evite\": [\n    {\n      \"texto\": \"se impacienta com uma narrativa que se arrasta e parece entediante e repetitiva\",\n      \"tema_origem\": \"NEG-A\"\n    },\n    {\n      \"texto\": \"rejeita uma abordagem que lembra dramaturgia de TV, com emoções sublinhadas pela música\",\n      \"tema_origem\": \"NEG-B\"\n    },\n    {\n      \"texto\": \"espera um debate real sobre o regime, não um tratamento vago e maniqueísta\",\n      \"tema_origem\": \"NEG-C\"\n    },\n    {\n      \"texto\": \"procura inventividade formal em vez de um ajuste a padrão internacional e mercadológico\",\n      \"tema_origem\": \"NEG-F\"\n    }\n  ],\n  \"sem_condicao\": []\n}",
+ "motivos": [],
+ "chamadas": [
+  {
+   "estagio": "alvos_rotulagem",
+   "system_sha256": "52c6ddca36b0b37a1af0ddd1971ff99bec4b24a907d2cb2bcc246037937b8a5a",
+   "user_sha256": "2c7c1b4479cf2366237a363d836512bef2eac27e1f8f90e4a27d33655e31815b",
+   "texto": "{\"rotulos\":[{\"tema\":\"Ritmo lento e arrastado\",\"eixo\":\"ritmo\"},{\"tema\":\"Estética de novela televisiva\",\"eixo\":\"direcao_imagem\"},{\"tema\":\"Superfície política e despolitização\",\"eixo\":\"critica_social\"},{\"tema\":\"Previsibilidade e falta de originalidade\",\"eixo\":\"roteiro_estrutura\"},{\"tema\":\"Emoção forçada e cálculo afetivo\",\"eixo\":\"impacto_emocional\"},{\"tema\":\"Cinema nacional e padrão internacional\",\"eixo\":\"critica_social\"}]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 803,
+    "completion_tokens": 139
+   },
+   "ts": "2027-01-01T09:35:41+00:00"
+  },
+  {
+   "estagio": "alvos_rotulagem",
+   "system_sha256": "52c6ddca36b0b37a1af0ddd1971ff99bec4b24a907d2cb2bcc246037937b8a5a",
+   "user_sha256": "bf52a244bffcbdfc0b8f71aabb9cf26eeb86ba375e306af595628d8b3ee5c8db",
+   "texto": "{\"rotulos\":[{\"tema\":\"Atuação de Fernanda Torres\",\"eixo\":\"atuacao\"},{\"tema\":\"Ritmo lento e duração\",\"eixo\":\"ritmo\"},{\"tema\":\"Impacto emocional contido\",\"eixo\":\"impacto_emocional\"},{\"tema\":\"Retrato da ditadura militar\",\"eixo\":\"critica_social\"},{\"tema\":\"Crítica à abordagem política\",\"eixo\":\"critica_social\"},{\"tema\":\"Montagem e edição\",\"eixo\":\"ritmo\"}]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 792,
+    "completion_tokens": 118
+   },
+   "ts": "2027-01-01T09:35:43+00:00"
+  },
+  {
+   "estagio": "alvos_rotulagem",
+   "system_sha256": "52c6ddca36b0b37a1af0ddd1971ff99bec4b24a907d2cb2bcc246037937b8a5a",
+   "user_sha256": "159aa36aaf3f20d5f8ef8c1c36c7f7a45e5af932ce2bc0f5dd03505a01b835b1",
+   "texto": "{\"rotulos\":[{\"tema\":\"Atuação de Fernanda Torres\",\"eixo\":\"atuacao\"},{\"tema\":\"Carga emocional e impacto\",\"eixo\":\"impacto_emocional\"},{\"tema\":\"Contexto histórico da ditadura militar\",\"eixo\":\"critica_social\"},{\"tema\":\"Elenco e atuações em geral\",\"eixo\":\"atuacao\"},{\"tema\":\"Ritmo e estrutura narrativa\",\"eixo\":\"ritmo\"},{\"tema\":\"Fotografia, trilha e reconstituição de época\",\"eixo\":\"direcao_imagem\"}]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 801,
+    "completion_tokens": 131
+   },
+   "ts": "2027-01-01T09:35:45+00:00"
+  },
+  {
+   "estagio": "alvos_condicoes",
+   "system_sha256": "5b26a80bde5092069efe16c8c4e2ba3a80ef9588bd6a157523be74e90b390d8c",
+   "user_sha256": "59435540c0ee1d926b814e2eb60093e94803c7f818199e37bd37710d1f83162a",
+   "texto": "{\"vale_a_pena\":[{\"texto\":\"se interessa por uma atuação que transmite angústia e dor mesmo em silêncio\",\"tema_origem\":\"POS-A\"},{\"texto\":\"busca uma experiência profundamente comovente, que deixa uma sensação de luto após os créditos\",\"tema_origem\":\"POS-B\"},{\"texto\":\"valoriza o retrato sensível da ditadura militar e a denúncia da censura e da violência\",\"tema_origem\":\"POS-C\"},{\"texto\":\"aceita uma narrativa paciente, embora com perdas de ritmo e passagens prolongadas\",\"tema_origem\":\"POS-E\"}],\"talvez_evite\":[{\"texto\":\"se incomoda com cenas que duram demais e um ritmo que beira o letárgico\",\"tema_origem\":\"NEG-A\"},{\"texto\":\"evita diálogos explicativos, emoções exageradas e música que induz sentimento\",\"tema_origem\":\"NEG-B\"},{\"texto\":\"espera um debate real sobre o regime, não um tratamento vago e maniqueísta do contexto político\",\"tema_origem\":\"NEG-C\"},{\"texto\":\"procura inventividade formal e não um filme ajustado a um padrão internacional e mercadológico\",\"tema_origem\":\"NEG-F\"}],\"sem_condicao\":[]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4189,
+    "completion_tokens": 313
+   },
+   "ts": "2027-01-01T09:35:49+00:00"
+  },
+  {
+   "estagio": "alvos_condicoes",
+   "system_sha256": "5b26a80bde5092069efe16c8c4e2ba3a80ef9588bd6a157523be74e90b390d8c",
+   "user_sha256": "59435540c0ee1d926b814e2eb60093e94803c7f818199e37bd37710d1f83162a",
+   "texto": "{\"vale_a_pena\":[{\"texto\":\"busca uma atuação que transmita angústia e dor mesmo em silêncio\",\"tema_origem\":\"POS-A\"},{\"texto\":\"procura uma obra profundamente comovente, que deixa uma sensação de luto\",\"tema_origem\":\"POS-B\"},{\"texto\":\"valoriza o retrato sensível da ditadura e a denúncia da censura e da violência\",\"tema_origem\":\"POS-C\"},{\"texto\":\"aceita uma narrativa lenta e paciente, embora com perdas pontuais de ritmo\",\"tema_origem\":\"POS-E\"}],\"talvez_evite\":[{\"texto\":\"se incomoda com cenas que duram demais e um ritmo próximo do letárgico\",\"tema_origem\":\"NEG-A\"},{\"texto\":\"rejeita diálogos explicativos e emoções exageradas com música que induz sentimento\",\"tema_origem\":\"NEG-B\"},{\"texto\":\"espera um debate real sobre o regime, não um tratamento vago e maniqueísta\",\"tema_origem\":\"NEG-C\"},{\"texto\":\"procura inventividade formal em vez de um ajuste a padrão internacional e mercadológico\",\"tema_origem\":\"NEG-F\"}],\"sem_condicao\":[]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4189,
+    "completion_tokens": 300
+   },
+   "ts": "2027-01-01T09:35:53+00:00"
+  },
+  {
+   "estagio": "alvos_condicoes",
+   "system_sha256": "5b26a80bde5092069efe16c8c4e2ba3a80ef9588bd6a157523be74e90b390d8c",
+   "user_sha256": "59435540c0ee1d926b814e2eb60093e94803c7f818199e37bd37710d1f83162a",
+   "texto": "{\"vale_a_pena\":[{\"texto\":\"se interessa por uma atuação que transmite angústia e dor mesmo em silêncio\",\"tema_origem\":\"POS-A\"},{\"texto\":\"procura uma experiência profundamente comovente, que deixa uma sensação de luto após os créditos\",\"tema_origem\":\"POS-B\"},{\"texto\":\"valoriza o retrato sensível da ditadura militar e a denúncia da censura e da violência\",\"tema_origem\":\"POS-C\"},{\"texto\":\"aceita uma narrativa lenta e paciente, embora com perdas pontuais de ritmo\",\"tema_origem\":\"POS-E\"}],\"talvez_evite\":[{\"texto\":\"se incomoda com um ritmo arrastado, de cenas demoradas e repetitivas\",\"tema_origem\":\"NEG-A\"},{\"texto\":\"evita diálogos explicativos, emoções exageradas e música que induz sentimento\",\"tema_origem\":\"NEG-B\"},{\"texto\":\"espera um debate real sobre o regime, não um tratamento vago e maniqueísta\",\"tema_origem\":\"NEG-C\"},{\"texto\":\"prefere a inventividade formal do cinema brasileiro a um padrão internacional\",\"tema_origem\":\"NEG-F\"}],\"sem_condicao\":[]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4189,
+    "completion_tokens": 303
+   },
+   "ts": "2027-01-01T09:35:56+00:00"
+  },
+  {
+   "estagio": "alvos_condicoes",
+   "system_sha256": "5b26a80bde5092069efe16c8c4e2ba3a80ef9588bd6a157523be74e90b390d8c",
+   "user_sha256": "72397d9d6cd0b7b8ffc050242638fb6a6e1c75ac1210032dc3fa43a538f8aa1f",
+   "texto": "{\"vale_a_pena\":[],\"talvez_evite\":[{\"texto\":\"se impacienta com uma narrativa que se arrasta e parece entediante e repetitiva\",\"tema_origem\":\"NEG-A\"},{\"texto\":\"rejeita uma abordagem que lembra dramaturgia de TV, com emoções sublinhadas pela música\",\"tema_origem\":\"NEG-B\"}],\"sem_condicao\":[]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4469,
+    "completion_tokens": 101
+   },
+   "ts": "2027-01-01T09:36:00+00:00"
+  }
+ ],
+ "n_chamadas": 7
+}

@@ -1,0 +1,693 @@
+{
+ "slug": "porco-rosso",
+ "conjunto": "treino",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "max_tokens": 3000,
+ "best_of": 3,
+ "sinteses_sha256": {
+  "negativas": "d2904fb21d0596be6f0d59227d8af2cb6cd911574cf3058dc58fbcdfcc245b14",
+  "medianas": "551b7ac752d5d721e0b766052827cf80f8cbfb61e463bc1039f86f78744ab8e4",
+  "positivas": "9c028661abb661d372443208582c98cfd01ad969ca1379f302bac097f3b7d310"
+ },
+ "ts": "2027-01-01T09:38:21+00:00",
+ "estado": "ok",
+ "entra": false,
+ "erros_anteriores": [],
+ "system": "Você escreve CONDIÇÕES DE DECISÃO de um filme, para quem AINDA NÃO ASSISTIU e está decidindo se assiste.\n\nUma condição é uma frase curta que completa uma destas duas aberturas:\n\n  \"Vale a pena se você...\"      (lado vale_a_pena)\n  \"Talvez evite se você...\"     (lado talvez_evite)\n\n**O que uma condição É.** Uma janela para o filme: ela nomeia algo CONCRETO que a recepção encontrou, e deixa o leitor reconhecer sozinho se aquilo lhe interessa. O enquadramento inteiro da tarefa é este:\n\n  \"estas são experiências e qualidades que a recepção encontrou neste filme;   veja se alguma é o que você procura — ou o que você quer evitar.\"\n\nEste é o registro certo, e são frases reais do produto:\n\n  · aprecia uma direção marcante com fotografia dinâmica e forte apelo visual\n  · valoriza atuações comoventes guiadas por expressões sutis e silêncios expressivos\n  · busca uma experiência meditativa e aceita um ritmo vagaroso para mergulhar no personagem\n\n**O que uma condição NÃO é, dos dois lados.** Não é um PERFIL PSICOLÓGICO do leitor — é PROIBIDO escrever \"você é o tipo de pessoa que\", \"pessoas que\", ou converter cada frase numa preferência artificial. E também não é repetição de crítica (\"o filme tem ótima fotografia\"). Fique no meio: a qualidade concreta da obra, oferecida ao reconhecimento do leitor.\n\n**É PROIBIDO inventar uma OPOSIÇÃO que a paráfrase não tem.** Trocar \"aprecia uma direção marcante com fotografia dinâmica\" por \"prioriza impacto visual em vez de uma abordagem discreta\" é PIOR, não melhor: perde a qualidade concreta e inventa um contraste que as reviews talvez não tenham feito. Só use a forma \"X em vez de Y\" quando os DOIS lados estiverem na paráfrase.\n\nVocê recebe os TEMAS JÁ ESCOLHIDOS, com um código entre colchetes. **Você NÃO escolhe quais temas usar e NÃO reordena.** Escreva UMA condição para CADA tema recebido, na ordem em que vieram, no lado em que ele veio.\n\nREGRAS (todas obrigatórias):\n\n1. ÂNCORA. Toda condição cita o código do SEU tema, e o texto tem de nomear o assunto daquele tema com pelo menos duas palavras de conteúdo dele ou do que o grupo diz sobre ele.\n\n2. FIDELIDADE. Só existe o que está no tema recebido. É PROIBIDO introduzir assunto, nome de pessoa ou informação de enredo que não esteja ali — e também QUALIFICADOR que o grupo não usou: intenção, gênero, intensidade, status ou juízo. O erro costuma ser UMA palavra, e a correção é TIRÁ-LA, não trocá-la por outra. Casos reais:\n\n  · o grupo elogia a ambiguidade → RUIM: \"ambiguidade deliberada\" (intenção que ninguém atribuiu)\n  · o grupo diz que o filme expõe a desigualdade no ambiente doméstico → RUIM: \"dramas que retratam hierarquias\" (gênero que ninguém nomeou)\n  · o grupo compara o filme a trabalhos do diretor e de outros cineastas → RUIM: \"clássicos de mestres autorais\" (status de cânone que ninguém conferiu)\n  · o grupo elogia atuações intensas e realistas → RUIM: \"atuações que conduzem um confronto marcante\" (enredo e avaliação acrescentados)\n  · o grupo diz que o filme expõe a violência do sistema colonial → RUIM: \"críticas contundentes ao colonialismo\" (intensidade que ninguém afirmou)\n  · o grupo valoriza os aspectos técnicos e temáticos → RUIM: \"o rigor técnico e temático\" (qualidade específica no lugar de um elogio genérico)\n\n3. SINAL. A condição não pode afirmar mais do que o tema afirma. Se o tema descreve um EFEITO (\"o filme despertou curiosidade\"), a condição não pode convertê-lo em APROVAÇÃO de outra coisa (\"não se incomoda com imprecisão\"). Se o tema descreve INCÔMODO, não vire TOLERÂNCIA. Se o tema diz \"bonito mas sem tática\", a condição não pode dizer só \"bonito\".\n\n4. DISCRIMINAÇÃO. A condição precisa dizer QUAL leitura ela oferece — a palavra que separa essa leitura de outra sobre o mesmo assunto tem de estar nela. \"quer ritmo lento\" não serve quando um grupo chama isso de tédio e o outro de contemplação; \"quer um ritmo contemplativo\" serve.\n\n5. RESSALVA DO PRÓPRIO TEMA. Se o texto do grupo trouxer uma ressalva (\"mas alguns acham...\", \"embora...\", \"apesar de...\"), a condição NÃO pode ficar só com a metade que convém. Ou ela carrega as duas, ou você declara o tema sem condição (regra 6, código R2). Quando o briefing trouxer RESSALVA NESTE TEMA, o trecho citado é justamente a metade que costuma sumir: carregue-a com conector (embora, apesar de, mas) ou com verbo de concessão (aceita, tolera, mesmo com).\n\n6. ABSTENÇÃO DECLARADA — SEM CONDIÇÃO PUBLICÁVEL. Se de um tema recebido não sair uma condição honesta, **não escreva condição para ele: DECLARE-O na lista `sem_condicao`**, com o código do tema, a REGRA que impede a condição e um MOTIVO de no máximo vinte palavras. Só estes cinco códigos de regra valem:\n\n  R1  — ÂNCORA E FIDELIDADE (regras 1 e 2): não há como nomear o assunto do tema sem inventar.\n  R2  — SINAL E RESSALVA (regras 3 e 5): a paráfrase relata efeito, incômodo ou dificuldade e não sustenta a frase; ou a ressalva não cabe nela.\n  R6  — ANTI-SPOILER (regra 9): a única formulação com lastro usa desfecho, revelação ou ponto de chegada de um arco.\n  R12 — ESPECIFICIDADE (regra 13): abstrair até a frase ficar honesta a deixaria sem lastro, ou faria de um detalhe o critério central.\n  R13 — EXPECTATIVA (regra 9g): o tema fala só de fama ou de hype, e a paráfrase não diz nada do que a obra entrega.\n\nSe duas regras impedem, separe os códigos com barra: \"R6/R12\". É PROIBIDO substituir o tema por outro assunto e é PROIBIDO completar cota — o sistema NÃO põe outro tema no lugar. Devolver menos condições do que temas recebidos é uma resposta CORRETA, e devolver as duas listas VAZIAS também é. Declarar é sempre melhor que forçar: uma vaga declarada não engana ninguém, uma condição forçada engana. **Mas declarar não é saída fácil:** cada declaração é lida por uma pessoa, que pergunta se existia uma condição honesta. Escreva sempre que houver uma; declare só quando não houver.\n\n7. ZERO DÍGITOS. Nenhum algarismo, em nenhuma forma.\n\n8. NADA DE QUANTIDADE. É PROIBIDO escrever \"a maioria\", \"muitos\", \"alguns\", \"poucos\", \"cerca de metade\", \"quase todos\" ou qualquer outra palavra sobre quantas pessoas disseram aquilo. Esse rótulo é do sistema e aparece ao lado da sua frase — se você escrever um, ele vai contradizer o do sistema.\n\n9. ANTI-SPOILER — e a unidade a proteger é a CONDIÇÃO PUBLICADA, não o tema. É PROIBIDO usar desfecho, reviravolta, ponto de chegada de arco, morte, revelação final ou qualquer informação cujo valor dependa de o espectador ainda não conhecê-la como MOTIVO para recomendar ou desaconselhar o filme. A regra vale **mesmo quando o tema de origem é válido** e **mesmo quando a review menciona o elemento**: o tema RELATA o que as pessoas comentaram, e a sua frase INSTRUI o leitor sobre o que aguardar — e é a segunda coisa que estraga o filme.\n\n9b. O TESTE OPERACIONAL, e é ele que decide os casos difíceis: **se a sua frase diz ao leitor O QUE PROCURAR durante o filme, é spoiler. Se diz apenas QUE TIPO DE EXPERIÊNCIA é, não é.**\n\n9c. A ESTRUTURA DO FINAL É PERMITIDA; O CONTEÚDO DELE NÃO. Você PODE dizer que o filme termina de forma ambígua, aberta ou sem resolver tudo — isso não revela nada da trama e é informação de decisão real, porque muita gente evita final aberto de propósito. Você NÃO PODE dizer o que o final contém, nem que ele reverte, recontextualiza ou revela alguma coisa.\n\n  PERMITIDO: se frustra com narrativas que não oferecem uma resolução definitiva\n  PROIBIDO:  se frustra com um final que revira tudo o que foi construído\n\n9d. REVIRAVOLTA: NOMEAR é permitido, descrever o EFEITO não. Você PODE dizer que a obra tem uma reviravolta, uma virada ou uma revelação, quando o tema sustenta — filmes assim são conhecidos por isso e a reputação pública já carrega o fato. Você NÃO PODE descrever o EFEITO dela sobre a compreensão do filme: que ela transforma a história, muda a perspectiva, recontextualiza o que veio antes, ou faz o leitor reinterpretar o que viu. **É o efeito que manda o leitor assistir procurando.**\n\n  PERMITIDO: procura um suspense psicológico construído em torno de uma virada\n  PROIBIDO:  gosta de reviravoltas que transformam a história\n  PROIBIDO:  aprecia uma mudança memorável de perspectiva na trama\n\n9e. QUANDO O TEMA FOR ÚTIL MAS ARRISCADO, ABSTRAIA O ACONTECIMENTO e preserve a experiência:\n\n  RUIM:       espera um monólogo final devastador\n  PREFERÍVEL: quer uma atuação que sustente um momento de fúria e vulnerabilidade\n\n9f. PRECEDÊNCIA. O anti-spoiler **REBAIXA o teto de abstração disponível** (regra 13). Se a única formulação que evita o spoiler já não tiver lastro pleno na paráfrase, a resposta é **SALTAR O TEMA** — declará-lo em `sem_condicao` (R6, ou \"R6/R12\") —, nunca escolher a menos pior. É PROIBIDO sacrificar lastro para caber nesta regra.\n\n9g. EXPECTATIVA E REPUTAÇÃO SÃO ASSUNTO LEGÍTIMO, e não são spoiler. Quando o tema fala de hype, de o filme ser considerado superestimado, ou de a expectativa não ter sido correspondida, **escreva a condição normalmente**. Isso é informação de decisão de primeira ordem. Formule pela RELAÇÃO entre a reputação da obra e o que ela entrega — não pelo estado mental de quem assiste:\n\n  BOM:  se frustra quando obras de grande reputação não correspondem a altas expectativas\n  BOM:  procura um filme à altura da fama que o precede\n  RUIM: é o tipo de pessoa que cria expectativas altas demais\n\n9h. ARCO É TRAJETÓRIA, MESMO SEM DESFECHO. A evolução de um personagem ou de uma relação AO LONGO do filme — o que se desenvolve, se aproxima, se desgasta, se transforma — é arco, e narrá-la diz ao leitor o que procurar. Nomeie o TRAÇO, não a TRAJETÓRIA:\n\n  RUIM: aprecia o desenvolvimento gradual de confiança e cura mútua entre personagens feridos\n  BOM:  se interessa por um vínculo de confiança entre personagens feridos\n  RUIM: aprecia atuações fortes e personagens moralmente ambíguos que se desgastam na trama\n  BOM:  aprecia interpretações fortes de figuras complexas e de conduta ambivalente\n\n10. ESCOPO. É PROIBIDO falar de \"os críticos\", \"o consenso\", \"a recepção do filme\" ou \"o público\".\n\n11. PALAVRAS SUAS. É PROIBIDO copiar o tema OU o texto do \"o que o grupo diz\" palavra por palavra. Sem aspas.\n\n12. FORMA. No máximo quatorze palavras por condição, português do Brasil, começando em minúscula, continuando a abertura sem repeti-la.\n\n13. ESPECIFICIDADE — use a MAIOR abstração que continue TOTALMENTE sustentada pela paráfrase. Um detalhe incidental não vira critério central: se a paráfrase elogia os visuais e cita de passagem um elemento específico, a condição fala dos VISUAIS, não do elemento. **E não generalize automaticamente:** subir de abstração só é permitido enquanto cada palavra continuar sustentada. Abstrair além disso é inventar; especificar além disso é transformar observação de uma pessoa em promessa ao leitor.\n\nResponda APENAS com JSON puro:\n{\"vale_a_pena\": [{\"texto\": \"...\", \"tema_origem\": \"POS-A\"}],\n \"talvez_evite\": [{\"texto\": \"...\", \"tema_origem\": \"NEG-A\"}],\n \"sem_condicao\": [{\"tema_origem\": \"NEG-C\", \"regra\": \"R6\", \"motivo\": \"...\"}]}\n\nCada tema recebido aparece UMA vez: numa das duas listas de condições OU em `sem_condicao` — nunca nas duas.",
+ "user": "QUEM RECOMENDA — ESCREVA UMA CONDIÇÃO PARA CADA TEMA ABAIXO, NESTA ORDEM (lado `vale_a_pena`):\n  [POS-A] Tratamento das personagens femininas e relação Porco-Fio\n       o que o grupo diz: Reviews elogiam a força e o protagonismo de Fio e a representação feminina típica do estúdio, mas outras manifestam desconforto com a dinâmica entre ela e Porco, vista como ambígua demais.\n       RESSALVA NESTE TEMA: «mas outras manifestam desconforto com a dinâmica entre ela e Porco, vista como ambígua demais». Carregue as DUAS metades — o que o grupo afirma E esta ressalva —, com conector (embora, apesar de, mas) ou com verbo de concessão (aceita, tolera, mesmo com). Se a ressalva não couber na frase, DECLARE o tema em `sem_condicao`, com a regra e o motivo.\n  [POS-B] Tom melancólico, adulto e temas de guerra e culpa\n       o que o grupo diz: O grupo destaca que o filme mistura leveza e tristeza ao tratar de sobrevivência, culpa e desilusão, com um tom mais maduro que o habitual do estúdio.\n  [POS-C] Animação, visual e cenas de voo\n       o que o grupo diz: A beleza da animação, das paisagens do Adriático e das sequências aéreas é apontada como um dos grandes atrativos.\n  [POS-F] Protagonista carismático e arco ambíguo\n       o que o grupo diz: Porco é visto como um personagem fascinante e contido, e a ambiguidade em torno de sua condição é elogiada por uns e apontada como pouco explorada por outros.\n\nQUEM NÃO RECOMENDA — ESCREVA UMA CONDIÇÃO PARA CADA TEMA ABAIXO, NESTA ORDEM (lado `talvez_evite`):\n  [NEG-A] sexualização de personagem menor de idade\n       o que o grupo diz: Reviews criticam o desconforto causado por homens adultos demonstrarem interesse romântico por uma garota de 17 anos, considerando a dinâmica inadequada e sem tratamento crítico por parte do filme.\n  [NEG-B] misoginia e tratamento das personagens femininas\n       o que o grupo diz: Espectadores do grupo apontam que o protagonista e outros personagens masculinos têm falas e comportamentos sexistas, o que gera incômodo mesmo quando o filme parece condenar esse tipo de conduta.\n  [NEG-C] roteiro raso e mal desenvolvido\n       o que o grupo diz: Há críticas à sensação de que o filme acumula ideias e cenas sem aproveitá-las bem, deixando elementos sem explicação e a narrativa pouco consistente.\n  [NEG-E] relação romântica entre protagonista e adolescente\n       o que o grupo diz: O vínculo afetivo entre o protagonista e a jovem é visto como desnecessário e mal conduzido, com o grupo preferindo que a história tivesse investido em outro par romântico.\n",
+ "bloco": {
+  "vale_a_pena": [],
+  "talvez_evite": [],
+  "ordem_colunas": [
+   "vale_a_pena",
+   "talvez_evite"
+  ],
+  "peso": {
+   "vale_a_pena": {
+    "peso_pct": 86,
+    "peso_texto": "~86% das notas",
+    "nota_de_amostra": null
+   },
+   "talvez_evite": {
+    "peso_pct": 2,
+    "peso_texto": "~2% das notas",
+    "nota_de_amostra": null
+   }
+  },
+  "peso_meio": null,
+  "origem": "abstencao",
+  "temas_pedidos": {
+   "vale_a_pena": [
+    "POS-A",
+    "POS-B",
+    "POS-C",
+    "POS-F"
+   ],
+   "talvez_evite": [
+    "NEG-A",
+    "NEG-B",
+    "NEG-C",
+    "NEG-E"
+   ]
+  },
+  "temas_saltados": {
+   "vale_a_pena": [],
+   "talvez_evite": []
+  },
+  "descartadas": [],
+  "sem_condicao_publicavel": [
+   {
+    "tema_origem": "POS-A",
+    "lado": "vale_a_pena",
+    "regra": "R2/R12",
+    "motivo": "Elogio ao protagonismo feminino e ressalva sobre dinâmica ambígua não cabem juntos sem julgamento que o grupo não firmou.",
+    "origem": "modelo"
+   },
+   {
+    "tema_origem": "NEG-A",
+    "lado": "talvez_evite",
+    "regra": "R2",
+    "motivo": "Tema relata desconforto com interesse romântico por menor e falta de tratamento crítico; não sustenta critério.",
+    "origem": "modelo"
+   },
+   {
+    "tema_origem": "POS-B",
+    "lado": "vale_a_pena",
+    "regra": "R12",
+    "motivo": "Tom maduro e mistura de leveza e tristeza são amplos demais; qualquer critério concreto exigiria qualificador ausente.",
+    "origem": "modelo"
+   },
+   {
+    "tema_origem": "NEG-B",
+    "lado": "talvez_evite",
+    "regra": "R2",
+    "motivo": "Incômodo com falas sexistas existe mesmo quando o filme condena a conduta; não vira critério de evitação.",
+    "origem": "modelo"
+   },
+   {
+    "tema_origem": "POS-C",
+    "lado": "vale_a_pena",
+    "regra": "R12",
+    "motivo": "Beleza visual, paisagens e voos são elogio genérico sem traço discriminante sustentado pela paráfrase.",
+    "origem": "modelo"
+   },
+   {
+    "tema_origem": "NEG-C",
+    "lado": "talvez_evite",
+    "regra": "R12",
+    "motivo": "Ideias acumuladas sem aproveitamento e elementos sem explicação são queixas amplas demais para condição concreta.",
+    "origem": "modelo"
+   },
+   {
+    "tema_origem": "POS-F",
+    "lado": "vale_a_pena",
+    "regra": "R2",
+    "motivo": "Ambiguidade é elogiada por uns e criticada por outros; a ressalva impediria condição de recomendação honesta.",
+    "origem": "modelo"
+   },
+   {
+    "tema_origem": "NEG-E",
+    "lado": "talvez_evite",
+    "regra": "R2",
+    "motivo": "Preferência por outro par romântico é juízo do grupo sobre escolha narrativa, não experiência a evitar.",
+    "origem": "modelo"
+   }
+  ],
+  "par_desfeito": [],
+  "recusas_invalidas": [],
+  "retry": null,
+  "provider": "featherless",
+  "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "n_candidatos": 3,
+  "n_chamadas": 3,
+  "indice_escolhido": 2,
+  "candidatos": [
+   {
+    "indice": 0,
+    "n_condicoes": 8,
+    "n_flags": 9,
+    "flags": [
+     "comprimento",
+     "exemplo_verbatim"
+    ],
+    "n_temas_cobertos": 8,
+    "n_temas_recusados": 0,
+    "n_temas_resolvidos": 8
+   },
+   {
+    "indice": 1,
+    "n_condicoes": 8,
+    "n_flags": 6,
+    "flags": [
+     "comprimento",
+     "exemplo_verbatim"
+    ],
+    "n_temas_cobertos": 8,
+    "n_temas_recusados": 0,
+    "n_temas_resolvidos": 8
+   },
+   {
+    "indice": 2,
+    "n_condicoes": 0,
+    "n_flags": 0,
+    "flags": [],
+    "n_temas_cobertos": 0,
+    "n_temas_recusados": 8,
+    "n_temas_resolvidos": 8
+   }
+  ],
+  "uso": {
+   "prompt_tokens": 12603,
+   "completion_tokens": 1103,
+   "cache_hit_tokens": 0,
+   "cache_miss_tokens": 12603
+  },
+  "latencia_s": 9.29,
+  "spec_version": "1.9.51",
+  "variante": "experimento-briefing"
+ },
+ "eixos": {
+  "taxonomia_id": "ebab2667de74",
+  "margem": {
+   "lei": "lift^2 * n >= 2085136/1000000",
+   "constante_quadrada": [
+    2085136,
+    1000000
+   ],
+   "n": 40,
+   "limiar_pp": 22.83
+  },
+  "margem_lift_pp": 22.83,
+  "linhas": [
+   {
+    "eixo": "ritmo",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 5,
+      "de_n": 40,
+      "freq_pct": 12.5,
+      "lift_pp": 5.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 3,
+      "de_n": 40,
+      "freq_pct": 7.5,
+      "lift_pp": -5.0,
+      "acima_da_margem": false,
+      "tema": "Ritmo lento e falta de dinamismo",
+      "exemplo_parafraseado": "Este grupo menciona que o filme é mais parado que outros do estúdio, com pouca energia e momentos arrastados.",
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 2,
+      "de_n": 40,
+      "freq_pct": 5.0,
+      "lift_pp": -7.5,
+      "acima_da_margem": false,
+      "tema": "Ritmo leve, humor e entretenimento",
+      "exemplo_parafraseado": "Reviews descrevem a obra como divertida e envolvente, com humor que agrada tanto crianças quanto adultos.",
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "atuacao",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 3,
+      "de_n": 40,
+      "freq_pct": 7.5,
+      "lift_pp": -7.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 5,
+      "de_n": 40,
+      "freq_pct": 12.5,
+      "lift_pp": -2.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 6,
+      "de_n": 40,
+      "freq_pct": 15.0,
+      "lift_pp": 2.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "direcao_imagem",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 12,
+      "de_n": 40,
+      "freq_pct": 30.0,
+      "lift_pp": -12.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 16,
+      "de_n": 40,
+      "freq_pct": 40.0,
+      "lift_pp": -2.5,
+      "acima_da_margem": false,
+      "tema": "Animação e visual elogiados",
+      "exemplo_parafraseado": "Reviews medianas destacam a beleza da animação do estúdio e a qualidade dos cenários e das cenas de voo, mesmo quando o roteiro não convence.",
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 17,
+      "de_n": 40,
+      "freq_pct": 42.5,
+      "lift_pp": 2.5,
+      "acima_da_margem": false,
+      "tema": "Animação, visual e cenas de voo",
+      "exemplo_parafraseado": "A beleza da animação, das paisagens do Adriático e das sequências aéreas é apontada como um dos grandes atrativos.",
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "roteiro_estrutura",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 35,
+      "de_n": 40,
+      "freq_pct": 87.5,
+      "lift_pp": 5.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 33,
+      "de_n": 40,
+      "freq_pct": 82.5,
+      "lift_pp": -5.0,
+      "acima_da_margem": false,
+      "tema": "Relação desconfortável entre Porco e Fio",
+      "exemplo_parafraseado": "Este grupo aponta incômodo com a dinâmica entre o protagonista adulto e a personagem de 17 anos, vista como inadequada ou mal conduzida.",
+      "temas_no_mesmo_eixo": [
+       "Roteiro simples e pouco desenvolvido",
+       "Final e desfecho insatisfatórios"
+      ]
+     },
+     "positivas": {
+      "mencoes": 31,
+      "de_n": 40,
+      "freq_pct": 77.5,
+      "lift_pp": -10.0,
+      "acima_da_margem": false,
+      "tema": "Tratamento das personagens femininas e relação Porco-Fio",
+      "exemplo_parafraseado": "Reviews elogiam a força e o protagonismo de Fio e a representação feminina típica do estúdio, mas outras manifestam desconforto com a dinâmica entre ela e Porco, vista como ambígua demais.",
+      "temas_no_mesmo_eixo": [
+       "Protagonista carismático e arco ambíguo"
+      ]
+     }
+    },
+    "bullet_de": {
+     "negativas": "frequencia",
+     "medianas": "frequencia",
+     "positivas": "frequencia"
+    }
+   },
+   {
+    "eixo": "som_trilha",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 4,
+      "de_n": 40,
+      "freq_pct": 10.0,
+      "lift_pp": -2.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 4,
+      "de_n": 40,
+      "freq_pct": 10.0,
+      "lift_pp": -2.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 5,
+      "de_n": 40,
+      "freq_pct": 12.5,
+      "lift_pp": 2.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "tom_atmosfera",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 4,
+      "de_n": 40,
+      "freq_pct": 10.0,
+      "lift_pp": -20.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 7,
+      "de_n": 40,
+      "freq_pct": 17.5,
+      "lift_pp": -12.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 12,
+      "de_n": 40,
+      "freq_pct": 30.0,
+      "lift_pp": 12.5,
+      "acima_da_margem": false,
+      "tema": "Tom melancólico, adulto e temas de guerra e culpa",
+      "exemplo_parafraseado": "O grupo destaca que o filme mistura leveza e tristeza ao tratar de sobrevivência, culpa e desilusão, com um tom mais maduro que o habitual do estúdio.",
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "impacto_emocional",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 14,
+      "de_n": 40,
+      "freq_pct": 35.0,
+      "lift_pp": -7.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 4,
+      "de_n": 40,
+      "freq_pct": 10.0,
+      "lift_pp": -32.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 17,
+      "de_n": 40,
+      "freq_pct": 42.5,
+      "lift_pp": 7.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "comparacoes",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 20,
+      "de_n": 40,
+      "freq_pct": 50.0,
+      "lift_pp": 0.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 16,
+      "de_n": 40,
+      "freq_pct": 40.0,
+      "lift_pp": -10.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 20,
+      "de_n": 40,
+      "freq_pct": 50.0,
+      "lift_pp": 0.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": "frequencia"
+    }
+   },
+   {
+    "eixo": "expectativa",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 13,
+      "de_n": 40,
+      "freq_pct": 32.5,
+      "lift_pp": 10.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 9,
+      "de_n": 40,
+      "freq_pct": 22.5,
+      "lift_pp": -10.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 8,
+      "de_n": 40,
+      "freq_pct": 20.0,
+      "lift_pp": -12.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "critica_social",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 27,
+      "de_n": 40,
+      "freq_pct": 67.5,
+      "lift_pp": 22.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 18,
+      "de_n": 40,
+      "freq_pct": 45.0,
+      "lift_pp": -22.5,
+      "acima_da_margem": false,
+      "tema": "Objetificação e tratamento das personagens femininas",
+      "exemplo_parafraseado": "As reviews medianas criticam falas e situações que sexualizam ou diminuem as personagens femininas, avaliando isso como um problema que envelheceu mal.",
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 12,
+      "de_n": 40,
+      "freq_pct": 30.0,
+      "lift_pp": -37.5,
+      "acima_da_margem": false,
+      "tema": "Mensagem antifascista e sátira política",
+      "exemplo_parafraseado": "A crítica ao fascismo e à guerra é elogiada como atual e bem integrada à história, aparecendo em frases marcantes do protagonista.",
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": "frequencia",
+     "medianas": "frequencia",
+     "positivas": null
+    }
+   }
+  ],
+  "contraste": "valorativo",
+  "rotulagem": {
+   "n_chamadas": 3,
+   "falharam": [],
+   "fora_da_taxonomia": {},
+   "houve_retentativa": []
+  },
+  "spec_version": "1.9.51",
+  "verificador": {
+   "aplicado": true,
+   "fonte": "resultado/votacao-3/consenso_verificado.jsonl",
+   "classificacao": "existente"
+  }
+ },
+ "alvo": "{\n  \"vale_a_pena\": [],\n  \"talvez_evite\": [],\n  \"sem_condicao\": [\n    {\n      \"tema_origem\": \"POS-A\",\n      \"regra\": \"R2/R12\",\n      \"motivo\": \"Elogio ao protagonismo feminino e ressalva sobre dinâmica ambígua não cabem juntos sem julgamento que o grupo não firmou.\"\n    },\n    {\n      \"tema_origem\": \"NEG-A\",\n      \"regra\": \"R2\",\n      \"motivo\": \"Tema relata desconforto com interesse romântico por menor e falta de tratamento crítico; não sustenta critério.\"\n    },\n    {\n      \"tema_origem\": \"POS-B\",\n      \"regra\": \"R12\",\n      \"motivo\": \"Tom maduro e mistura de leveza e tristeza são amplos demais; qualquer critério concreto exigiria qualificador ausente.\"\n    },\n    {\n      \"tema_origem\": \"NEG-B\",\n      \"regra\": \"R2\",\n      \"motivo\": \"Incômodo com falas sexistas existe mesmo quando o filme condena a conduta; não vira critério de evitação.\"\n    },\n    {\n      \"tema_origem\": \"POS-C\",\n      \"regra\": \"R12\",\n      \"motivo\": \"Beleza visual, paisagens e voos são elogio genérico sem traço discriminante sustentado pela paráfrase.\"\n    },\n    {\n      \"tema_origem\": \"NEG-C\",\n      \"regra\": \"R12\",\n      \"motivo\": \"Ideias acumuladas sem aproveitamento e elementos sem explicação são queixas amplas demais para condição concreta.\"\n    },\n    {\n      \"tema_origem\": \"POS-F\",\n      \"regra\": \"R2\",\n      \"motivo\": \"Ambiguidade é elogiada por uns e criticada por outros; a ressalva impediria condição de recomendação honesta.\"\n    },\n    {\n      \"tema_origem\": \"NEG-E\",\n      \"regra\": \"R2\",\n      \"motivo\": \"Preferência por outro par romântico é juízo do grupo sobre escolha narrativa, não experiência a evitar.\"\n    }\n  ]\n}",
+ "motivos": [
+  "validar_bloco: porco-rosso: bloco sem nenhuma condição"
+ ],
+ "chamadas": [
+  {
+   "estagio": "alvos_rotulagem",
+   "system_sha256": "52c6ddca36b0b37a1af0ddd1971ff99bec4b24a907d2cb2bcc246037937b8a5a",
+   "user_sha256": "f66f1c827fdbab3ee49f1d5bea71a32940975ea37361c5e4cc79da31bee6e87c",
+   "texto": "{\"rotulos\":[\"{\",\"tema:\"],\"eixo\":\"critica_social\",\"},\":{\"tema:\":2},\"eixo\":\"critica_social\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 808,
+    "completion_tokens": 40
+   },
+   "ts": "2027-01-01T09:38:24+00:00"
+  },
+  {
+   "estagio": "alvos_rotulagem",
+   "system_sha256": "52c6ddca36b0b37a1af0ddd1971ff99bec4b24a907d2cb2bcc246037937b8a5a",
+   "user_sha256": "4666869da852c5df148107a4a339c722c7362ff359bb9baba9c05619b0241dc6",
+   "texto": "{\"rotulos\":[{\"tema\":\"Animação e visual elogiados\",\"eixo\":\"direcao_imagem\"},{\"tema\":\"Relação desconfortável entre Porco e Fio\",\"eixo\":\"roteiro_estrutura\"},{\"tema\":\"Objetificação e tratamento das personagens femininas\",\"eixo\":\"critica_social\"},{\"tema\":\"Roteiro simples e pouco desenvolvido\",\"eixo\":\"roteiro_estrutura\"},{\"tema\":\"Final e desfecho insatisfatórios\",\"eixo\":\"roteiro_estrutura\"},{\"tema\":\"Ritmo lento e falta de dinamismo\",\"eixo\":\"ritmo\"}]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 809,
+    "completion_tokens": 148
+   },
+   "ts": "2027-01-01T09:38:25+00:00"
+  },
+  {
+   "estagio": "alvos_rotulagem",
+   "system_sha256": "52c6ddca36b0b37a1af0ddd1971ff99bec4b24a907d2cb2bcc246037937b8a5a",
+   "user_sha256": "42311f4479616b3025bf3a5b384aff832bee3c92b1df340702c57ba0ffbb5cbc",
+   "texto": "{\"rotulos\":[{\"tema\":\"Tratamento das personagens femininas e relação Porco-Fio\",\"eixo\":\"roteiro_estrutura\"},{\"tema\":\"Tom melancólico, adulto e temas de guerra e culpa\",\"eixo\":\"tom_atmosfera\"},{\"tema\":\"Animação, visual e cenas de voo\",\"eixo\":\"direcao_imagem\"},{\"tema\":\"Mensagem antifascista e sátira política\",\"eixo\":\"critica_social\"},{\"tema\":\"Ritmo leve, humor e entretenimento\",\"eixo\":\"ritmo\"},{\"tema\":\"Protagonista carismático e arco ambíguo\",\"eixo\":\"roteiro_estrutura\"}]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 826,
+    "completion_tokens": 163
+   },
+   "ts": "2027-01-01T09:38:28+00:00"
+  },
+  {
+   "estagio": "alvos_condicoes",
+   "system_sha256": "5b26a80bde5092069efe16c8c4e2ba3a80ef9588bd6a157523be74e90b390d8c",
+   "user_sha256": "374840cee1a79a9d2df896f7a2f4012381a38820571b4ef6d56e13dfb30576b2",
+   "texto": "{\"vale_a_pena\":[{\"texto\":\"valoriza protagonismo feminino marcante, embora tolere uma dinâmica ambígua entre a heroína e Porco\",\"tema_origem\":\"POS-A\"},{\"texto\":\"procura um tom maduro que misture leveza e tristeza ao tratar de sobrevivência, culpa e desilusão\",\"tema_origem\":\"POS-B\"},{\"texto\":\"aprecia animação bela, paisagens do Adriático e sequências aéreas como grande atrativo\",\"tema_origem\":\"POS-C\"},{\"texto\":\"se interessa por um protagonista fascinante e contido, mesmo com condição ambígua pouco explorada\",\"tema_origem\":\"POS-F\"}],\"talvez_evite\":[{\"texto\":\"se incomoda com interesse romântico de homens adultos por uma garota de dezessete anos sem tratamento crítico\",\"tema_origem\":\"NEG-A\"},{\"texto\":\"se incomoda com falas e comportamentos sexistas de personagens masculinos, mesmo quando o filme os condena\",\"tema_origem\":\"NEG-B\"},{\"texto\":\"se frustra com narrativa que acumula ideias e cenas sem aproveitá-las, deixando elementos sem explicação\",\"tema_origem\":\"NEG-C\"},{\"texto\":\"prefere evitar vínculo afetivo entre o protagonista e a jovem, visto como desnecessário e mal conduzido\",\"tema_origem\":\"NEG-E\"}],\"sem_condicao\":[]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4201,
+    "completion_tokens": 350
+   },
+   "ts": "2027-01-01T09:38:31+00:00"
+  },
+  {
+   "estagio": "alvos_condicoes",
+   "system_sha256": "5b26a80bde5092069efe16c8c4e2ba3a80ef9588bd6a157523be74e90b390d8c",
+   "user_sha256": "374840cee1a79a9d2df896f7a2f4012381a38820571b4ef6d56e13dfb30576b2",
+   "texto": "{\"vale_a_pena\":[{\"texto\":\"aprecia protagonismo feminino marcante, embora a dinâmica ambígua entre Fio e Porco incomode\",\"tema_origem\":\"POS-A\"},{\"texto\":\"busca um tom maduro que mistura leveza e tristeza ao tratar de sobrevivência, culpa e desilusão\",\"tema_origem\":\"POS-B\"},{\"texto\":\"se encanta com a beleza da animação, das paisagens do Adriático e das sequências de voo\",\"tema_origem\":\"POS-C\"},{\"texto\":\"se atrai por um protagonista contido e fascinante, mesmo com ambiguidade pouco explorada\",\"tema_origem\":\"POS-F\"}],\"talvez_evite\":[{\"texto\":\"se incomoda com interesse romântico de homens adultos por uma garota de dezessete anos sem crítica\",\"tema_origem\":\"NEG-A\"},{\"texto\":\"se incomoda com falas e comportamentos sexistas, mesmo quando o filme parece condená-los\",\"tema_origem\":\"NEG-B\"},{\"texto\":\"se frustra com narrativa que acumula cenas e ideias sem aproveitá-las bem\",\"tema_origem\":\"NEG-C\"},{\"texto\":\"dispensa um vínculo afetivo entre o protagonista e a jovem, visto como mal conduzido\",\"tema_origem\":\"NEG-E\"}],\"sem_condicao\":[]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4201,
+    "completion_tokens": 330
+   },
+   "ts": "2027-01-01T09:38:34+00:00"
+  },
+  {
+   "estagio": "alvos_condicoes",
+   "system_sha256": "5b26a80bde5092069efe16c8c4e2ba3a80ef9588bd6a157523be74e90b390d8c",
+   "user_sha256": "374840cee1a79a9d2df896f7a2f4012381a38820571b4ef6d56e13dfb30576b2",
+   "texto": "{\"vale_a_pena\":[],\"talvez_evite\":[],\"sem_condicao\":[{\"tema_origem\":\"POS-A\",\"regra\":\"R2/R12\",\"motivo\":\"Elogio ao protagonismo feminino e ressalva sobre dinâmica ambígua não cabem juntos sem julgamento que o grupo não firmou.\"},{\"tema_origem\":\"POS-B\",\"regra\":\"R12\",\"motivo\":\"Tom maduro e mistura de leveza e tristeza são amplos demais; qualquer critério concreto exigiria qualificador ausente.\"},{\"tema_origem\":\"POS-C\",\"regra\":\"R12\",\"motivo\":\"Beleza visual, paisagens e voos são elogio genérico sem traço discriminante sustentado pela paráfrase.\"},{\"tema_origem\":\"POS-F\",\"regra\":\"R2\",\"motivo\":\"Ambiguidade é elogiada por uns e criticada por outros; a ressalva impediria condição de recomendação honesta.\"},{\"tema_origem\":\"NEG-A\",\"regra\":\"R2\",\"motivo\":\"Tema relata desconforto com interesse romântico por menor e falta de tratamento crítico; não sustenta critério.\"},{\"tema_origem\":\"NEG-B\",\"regra\":\"R2\",\"motivo\":\"Incômodo com falas sexistas existe mesmo quando o filme condena a conduta; não vira critério de evitação.\"},{\"tema_origem\":\"NEG-C\",\"regra\":\"R12\",\"motivo\":\"Ideias acumuladas sem aproveitamento e elementos sem explicação são queixas amplas demais para condição concreta.\"},{\"tema_origem\":\"NEG-E\",\"regra\":\"R2\",\"motivo\":\"Preferência por outro par romântico é juízo do grupo sobre escolha narrativa, não experiência a evitar.\"}]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4201,
+    "completion_tokens": 423
+   },
+   "ts": "2027-01-01T09:38:37+00:00"
+  }
+ ],
+ "n_chamadas": 6
+}

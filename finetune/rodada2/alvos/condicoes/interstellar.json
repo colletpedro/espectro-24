@@ -1,0 +1,714 @@
+{
+ "slug": "interstellar",
+ "conjunto": "treino",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "max_tokens": 3000,
+ "best_of": 3,
+ "sinteses_sha256": {
+  "negativas": "6c8929286a11f33d396491c266ff2a232da02bdd4939f358bb3e0a1d34501a34",
+  "medianas": "0ba8ca2531c9e45b4e981e191e1eb78774604ed9ae531454ffda77232a2fb458",
+  "positivas": "4c4ccefdefc12e8d768129585038759807760714ed891185066e8e4364e2a3ff"
+ },
+ "ts": "2027-01-01T09:36:14+00:00",
+ "estado": "ok",
+ "entra": false,
+ "erros_anteriores": [],
+ "system": "Você escreve CONDIÇÕES DE DECISÃO de um filme, para quem AINDA NÃO ASSISTIU e está decidindo se assiste.\n\nUma condição é uma frase curta que completa uma destas duas aberturas:\n\n  \"Vale a pena se você...\"      (lado vale_a_pena)\n  \"Talvez evite se você...\"     (lado talvez_evite)\n\n**O que uma condição É.** Uma janela para o filme: ela nomeia algo CONCRETO que a recepção encontrou, e deixa o leitor reconhecer sozinho se aquilo lhe interessa. O enquadramento inteiro da tarefa é este:\n\n  \"estas são experiências e qualidades que a recepção encontrou neste filme;   veja se alguma é o que você procura — ou o que você quer evitar.\"\n\nEste é o registro certo, e são frases reais do produto:\n\n  · aprecia uma direção marcante com fotografia dinâmica e forte apelo visual\n  · valoriza atuações comoventes guiadas por expressões sutis e silêncios expressivos\n  · busca uma experiência meditativa e aceita um ritmo vagaroso para mergulhar no personagem\n\n**O que uma condição NÃO é, dos dois lados.** Não é um PERFIL PSICOLÓGICO do leitor — é PROIBIDO escrever \"você é o tipo de pessoa que\", \"pessoas que\", ou converter cada frase numa preferência artificial. E também não é repetição de crítica (\"o filme tem ótima fotografia\"). Fique no meio: a qualidade concreta da obra, oferecida ao reconhecimento do leitor.\n\n**É PROIBIDO inventar uma OPOSIÇÃO que a paráfrase não tem.** Trocar \"aprecia uma direção marcante com fotografia dinâmica\" por \"prioriza impacto visual em vez de uma abordagem discreta\" é PIOR, não melhor: perde a qualidade concreta e inventa um contraste que as reviews talvez não tenham feito. Só use a forma \"X em vez de Y\" quando os DOIS lados estiverem na paráfrase.\n\nVocê recebe os TEMAS JÁ ESCOLHIDOS, com um código entre colchetes. **Você NÃO escolhe quais temas usar e NÃO reordena.** Escreva UMA condição para CADA tema recebido, na ordem em que vieram, no lado em que ele veio.\n\nREGRAS (todas obrigatórias):\n\n1. ÂNCORA. Toda condição cita o código do SEU tema, e o texto tem de nomear o assunto daquele tema com pelo menos duas palavras de conteúdo dele ou do que o grupo diz sobre ele.\n\n2. FIDELIDADE. Só existe o que está no tema recebido. É PROIBIDO introduzir assunto, nome de pessoa ou informação de enredo que não esteja ali — e também QUALIFICADOR que o grupo não usou: intenção, gênero, intensidade, status ou juízo. O erro costuma ser UMA palavra, e a correção é TIRÁ-LA, não trocá-la por outra. Casos reais:\n\n  · o grupo elogia a ambiguidade → RUIM: \"ambiguidade deliberada\" (intenção que ninguém atribuiu)\n  · o grupo diz que o filme expõe a desigualdade no ambiente doméstico → RUIM: \"dramas que retratam hierarquias\" (gênero que ninguém nomeou)\n  · o grupo compara o filme a trabalhos do diretor e de outros cineastas → RUIM: \"clássicos de mestres autorais\" (status de cânone que ninguém conferiu)\n  · o grupo elogia atuações intensas e realistas → RUIM: \"atuações que conduzem um confronto marcante\" (enredo e avaliação acrescentados)\n  · o grupo diz que o filme expõe a violência do sistema colonial → RUIM: \"críticas contundentes ao colonialismo\" (intensidade que ninguém afirmou)\n  · o grupo valoriza os aspectos técnicos e temáticos → RUIM: \"o rigor técnico e temático\" (qualidade específica no lugar de um elogio genérico)\n\n3. SINAL. A condição não pode afirmar mais do que o tema afirma. Se o tema descreve um EFEITO (\"o filme despertou curiosidade\"), a condição não pode convertê-lo em APROVAÇÃO de outra coisa (\"não se incomoda com imprecisão\"). Se o tema descreve INCÔMODO, não vire TOLERÂNCIA. Se o tema diz \"bonito mas sem tática\", a condição não pode dizer só \"bonito\".\n\n4. DISCRIMINAÇÃO. A condição precisa dizer QUAL leitura ela oferece — a palavra que separa essa leitura de outra sobre o mesmo assunto tem de estar nela. \"quer ritmo lento\" não serve quando um grupo chama isso de tédio e o outro de contemplação; \"quer um ritmo contemplativo\" serve.\n\n5. RESSALVA DO PRÓPRIO TEMA. Se o texto do grupo trouxer uma ressalva (\"mas alguns acham...\", \"embora...\", \"apesar de...\"), a condição NÃO pode ficar só com a metade que convém. Ou ela carrega as duas, ou você declara o tema sem condição (regra 6, código R2). Quando o briefing trouxer RESSALVA NESTE TEMA, o trecho citado é justamente a metade que costuma sumir: carregue-a com conector (embora, apesar de, mas) ou com verbo de concessão (aceita, tolera, mesmo com).\n\n6. ABSTENÇÃO DECLARADA — SEM CONDIÇÃO PUBLICÁVEL. Se de um tema recebido não sair uma condição honesta, **não escreva condição para ele: DECLARE-O na lista `sem_condicao`**, com o código do tema, a REGRA que impede a condição e um MOTIVO de no máximo vinte palavras. Só estes cinco códigos de regra valem:\n\n  R1  — ÂNCORA E FIDELIDADE (regras 1 e 2): não há como nomear o assunto do tema sem inventar.\n  R2  — SINAL E RESSALVA (regras 3 e 5): a paráfrase relata efeito, incômodo ou dificuldade e não sustenta a frase; ou a ressalva não cabe nela.\n  R6  — ANTI-SPOILER (regra 9): a única formulação com lastro usa desfecho, revelação ou ponto de chegada de um arco.\n  R12 — ESPECIFICIDADE (regra 13): abstrair até a frase ficar honesta a deixaria sem lastro, ou faria de um detalhe o critério central.\n  R13 — EXPECTATIVA (regra 9g): o tema fala só de fama ou de hype, e a paráfrase não diz nada do que a obra entrega.\n\nSe duas regras impedem, separe os códigos com barra: \"R6/R12\". É PROIBIDO substituir o tema por outro assunto e é PROIBIDO completar cota — o sistema NÃO põe outro tema no lugar. Devolver menos condições do que temas recebidos é uma resposta CORRETA, e devolver as duas listas VAZIAS também é. Declarar é sempre melhor que forçar: uma vaga declarada não engana ninguém, uma condição forçada engana. **Mas declarar não é saída fácil:** cada declaração é lida por uma pessoa, que pergunta se existia uma condição honesta. Escreva sempre que houver uma; declare só quando não houver.\n\n7. ZERO DÍGITOS. Nenhum algarismo, em nenhuma forma.\n\n8. NADA DE QUANTIDADE. É PROIBIDO escrever \"a maioria\", \"muitos\", \"alguns\", \"poucos\", \"cerca de metade\", \"quase todos\" ou qualquer outra palavra sobre quantas pessoas disseram aquilo. Esse rótulo é do sistema e aparece ao lado da sua frase — se você escrever um, ele vai contradizer o do sistema.\n\n9. ANTI-SPOILER — e a unidade a proteger é a CONDIÇÃO PUBLICADA, não o tema. É PROIBIDO usar desfecho, reviravolta, ponto de chegada de arco, morte, revelação final ou qualquer informação cujo valor dependa de o espectador ainda não conhecê-la como MOTIVO para recomendar ou desaconselhar o filme. A regra vale **mesmo quando o tema de origem é válido** e **mesmo quando a review menciona o elemento**: o tema RELATA o que as pessoas comentaram, e a sua frase INSTRUI o leitor sobre o que aguardar — e é a segunda coisa que estraga o filme.\n\n9b. O TESTE OPERACIONAL, e é ele que decide os casos difíceis: **se a sua frase diz ao leitor O QUE PROCURAR durante o filme, é spoiler. Se diz apenas QUE TIPO DE EXPERIÊNCIA é, não é.**\n\n9c. A ESTRUTURA DO FINAL É PERMITIDA; O CONTEÚDO DELE NÃO. Você PODE dizer que o filme termina de forma ambígua, aberta ou sem resolver tudo — isso não revela nada da trama e é informação de decisão real, porque muita gente evita final aberto de propósito. Você NÃO PODE dizer o que o final contém, nem que ele reverte, recontextualiza ou revela alguma coisa.\n\n  PERMITIDO: se frustra com narrativas que não oferecem uma resolução definitiva\n  PROIBIDO:  se frustra com um final que revira tudo o que foi construído\n\n9d. REVIRAVOLTA: NOMEAR é permitido, descrever o EFEITO não. Você PODE dizer que a obra tem uma reviravolta, uma virada ou uma revelação, quando o tema sustenta — filmes assim são conhecidos por isso e a reputação pública já carrega o fato. Você NÃO PODE descrever o EFEITO dela sobre a compreensão do filme: que ela transforma a história, muda a perspectiva, recontextualiza o que veio antes, ou faz o leitor reinterpretar o que viu. **É o efeito que manda o leitor assistir procurando.**\n\n  PERMITIDO: procura um suspense psicológico construído em torno de uma virada\n  PROIBIDO:  gosta de reviravoltas que transformam a história\n  PROIBIDO:  aprecia uma mudança memorável de perspectiva na trama\n\n9e. QUANDO O TEMA FOR ÚTIL MAS ARRISCADO, ABSTRAIA O ACONTECIMENTO e preserve a experiência:\n\n  RUIM:       espera um monólogo final devastador\n  PREFERÍVEL: quer uma atuação que sustente um momento de fúria e vulnerabilidade\n\n9f. PRECEDÊNCIA. O anti-spoiler **REBAIXA o teto de abstração disponível** (regra 13). Se a única formulação que evita o spoiler já não tiver lastro pleno na paráfrase, a resposta é **SALTAR O TEMA** — declará-lo em `sem_condicao` (R6, ou \"R6/R12\") —, nunca escolher a menos pior. É PROIBIDO sacrificar lastro para caber nesta regra.\n\n9g. EXPECTATIVA E REPUTAÇÃO SÃO ASSUNTO LEGÍTIMO, e não são spoiler. Quando o tema fala de hype, de o filme ser considerado superestimado, ou de a expectativa não ter sido correspondida, **escreva a condição normalmente**. Isso é informação de decisão de primeira ordem. Formule pela RELAÇÃO entre a reputação da obra e o que ela entrega — não pelo estado mental de quem assiste:\n\n  BOM:  se frustra quando obras de grande reputação não correspondem a altas expectativas\n  BOM:  procura um filme à altura da fama que o precede\n  RUIM: é o tipo de pessoa que cria expectativas altas demais\n\n9h. ARCO É TRAJETÓRIA, MESMO SEM DESFECHO. A evolução de um personagem ou de uma relação AO LONGO do filme — o que se desenvolve, se aproxima, se desgasta, se transforma — é arco, e narrá-la diz ao leitor o que procurar. Nomeie o TRAÇO, não a TRAJETÓRIA:\n\n  RUIM: aprecia o desenvolvimento gradual de confiança e cura mútua entre personagens feridos\n  BOM:  se interessa por um vínculo de confiança entre personagens feridos\n  RUIM: aprecia atuações fortes e personagens moralmente ambíguos que se desgastam na trama\n  BOM:  aprecia interpretações fortes de figuras complexas e de conduta ambivalente\n\n10. ESCOPO. É PROIBIDO falar de \"os críticos\", \"o consenso\", \"a recepção do filme\" ou \"o público\".\n\n11. PALAVRAS SUAS. É PROIBIDO copiar o tema OU o texto do \"o que o grupo diz\" palavra por palavra. Sem aspas.\n\n12. FORMA. No máximo quatorze palavras por condição, português do Brasil, começando em minúscula, continuando a abertura sem repeti-la.\n\n13. ESPECIFICIDADE — use a MAIOR abstração que continue TOTALMENTE sustentada pela paráfrase. Um detalhe incidental não vira critério central: se a paráfrase elogia os visuais e cita de passagem um elemento específico, a condição fala dos VISUAIS, não do elemento. **E não generalize automaticamente:** subir de abstração só é permitido enquanto cada palavra continuar sustentada. Abstrair além disso é inventar; especificar além disso é transformar observação de uma pessoa em promessa ao leitor.\n\nResponda APENAS com JSON puro:\n{\"vale_a_pena\": [{\"texto\": \"...\", \"tema_origem\": \"POS-A\"}],\n \"talvez_evite\": [{\"texto\": \"...\", \"tema_origem\": \"NEG-A\"}],\n \"sem_condicao\": [{\"tema_origem\": \"NEG-C\", \"regra\": \"R6\", \"motivo\": \"...\"}]}\n\nCada tema recebido aparece UMA vez: numa das duas listas de condições OU em `sem_condicao` — nunca nas duas.",
+ "user": "QUEM RECOMENDA — ESCREVA UMA CONDIÇÃO PARA CADA TEMA ABAIXO, NESTA ORDEM (lado `vale_a_pena`):\n  [POS-A] Trilha sonora marcante\n       o que o grupo diz: Elogiam a música como elemento inesquecível, com destaque para o órgão e para a força emocional que ela imprime às cenas.\n  [POS-B] Fotografia e visual do espaço\n       o que o grupo diz: Descrevem as imagens como deslumbrantes e arrebatadoras, com cenas espaciais que impressionam pela beleza e pela escala.\n  [POS-C] Impacto emocional e choro\n       o que o grupo diz: Relatam que o filme comove profundamente e deixa o espectador pensativo e emocionado muito depois do término.\n\nQUEM NÃO RECOMENDA — ESCREVA UMA CONDIÇÃO PARA CADA TEMA ABAIXO, NESTA ORDEM (lado `talvez_evite`):\n  [NEG-A] roteiro e diálogos fracos\n       o que o grupo diz: Reviews criticam os diálogos como pretensiosos e tentativas forçadas de soar profundos, além de apontar furos e decisões ilógicas na narrativa.\n  [NEG-B] superestimado / expectativa frustrada\n       o que o grupo diz: Pessoas relatam que criaram expectativas altas por causa da fama de obra-prima e saíram decepcionadas, considerando o filme supervalorizado.\n  [NEG-C] ritmo lento e tédio\n       o que o grupo diz: O grupo descreve a experiência como entediante e arrastada, com sensação de que a longa duração pesa e o interesse se dissipa ao longo da projeção.\n  [NEG-F] elogio às imagens e à trilha, apesar das ressalvas\n       o que o grupo diz: Mesmo entre as críticas duras, pessoas reconhecem a fotografia bonita e a trilha marcante como os pontos mais fortes do filme.\n",
+ "bloco": {
+  "vale_a_pena": [
+   {
+    "texto": "valoriza uma trilha com força emocional que marca as cenas",
+    "tema_origem": "POS-A",
+    "bucket_origem": "positivas",
+    "tema_texto": "Trilha sonora marcante",
+    "rotulo_forca": "muitos"
+   },
+   {
+    "texto": "busca imagens deslumbrantes, que impressionam pela beleza e pela escala",
+    "tema_origem": "POS-B",
+    "bucket_origem": "positivas",
+    "tema_texto": "Fotografia e visual do espaço",
+    "rotulo_forca": "muitos"
+   },
+   {
+    "texto": "procura um filme que comove e deixa pensativo muito depois do término",
+    "tema_origem": "POS-C",
+    "bucket_origem": "positivas",
+    "tema_texto": "Impacto emocional e choro",
+    "rotulo_forca": "muitos"
+   }
+  ],
+  "talvez_evite": [
+   {
+    "texto": "se irrita com falas que soam afetadas ao tentar parecer profundas",
+    "tema_origem": "NEG-A",
+    "bucket_origem": "negativas",
+    "tema_texto": "roteiro e diálogos fracos",
+    "rotulo_forca": "muitos"
+   },
+   {
+    "texto": "se frustra quando obras de grande fama não correspondem a expectativas altas",
+    "tema_origem": "NEG-B",
+    "bucket_origem": "negativas",
+    "tema_texto": "superestimado / expectativa frustrada",
+    "rotulo_forca": "muitos"
+   },
+   {
+    "texto": "evita uma experiência entediante e arrastada, em que o interesse se dissipa",
+    "tema_origem": "NEG-C",
+    "bucket_origem": "negativas",
+    "tema_texto": "ritmo lento e tédio",
+    "rotulo_forca": "alguns"
+   }
+  ],
+  "ordem_colunas": [
+   "vale_a_pena",
+   "talvez_evite"
+  ],
+  "peso": {
+   "vale_a_pena": {
+    "peso_pct": 92,
+    "peso_texto": "~92% das notas",
+    "nota_de_amostra": null
+   },
+   "talvez_evite": {
+    "peso_pct": 2,
+    "peso_texto": "~2% das notas",
+    "nota_de_amostra": null
+   }
+  },
+  "peso_meio": null,
+  "origem": "llm",
+  "temas_pedidos": {
+   "vale_a_pena": [
+    "POS-A",
+    "POS-B",
+    "POS-C"
+   ],
+   "talvez_evite": [
+    "NEG-A",
+    "NEG-B",
+    "NEG-C",
+    "NEG-F"
+   ]
+  },
+  "temas_saltados": {
+   "vale_a_pena": [],
+   "talvez_evite": [
+    "NEG-F"
+   ]
+  },
+  "descartadas": [
+   {
+    "texto": "se frustra quando os pontos altos ficam só na imagem e na música, com ressalvas graves",
+    "tema_origem": "NEG-F",
+    "lado": "talvez_evite",
+    "flags": [
+     "comprimento"
+    ]
+   }
+  ],
+  "sem_condicao_publicavel": [],
+  "par_desfeito": [],
+  "recusas_invalidas": [],
+  "retry": {
+   "n_reprovadas": 2,
+   "n_aplicadas": 2,
+   "n_saltadas_pelo_modelo": 0,
+   "n_descartadas": 0,
+   "n_recusadas_pelo_modelo": 0
+  },
+  "provider": "featherless",
+  "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "n_candidatos": 3,
+  "n_chamadas": 4,
+  "indice_escolhido": 2,
+  "candidatos": [
+   {
+    "indice": 0,
+    "n_condicoes": 7,
+    "n_flags": 4,
+    "flags": [
+     "cliche",
+     "exemplo_verbatim"
+    ],
+    "n_temas_cobertos": 7,
+    "n_temas_recusados": 0,
+    "n_temas_resolvidos": 7
+   },
+   {
+    "indice": 1,
+    "n_condicoes": 7,
+    "n_flags": 4,
+    "flags": [
+     "condicao_invertida",
+     "exemplo_verbatim"
+    ],
+    "n_temas_cobertos": 7,
+    "n_temas_recusados": 0,
+    "n_temas_resolvidos": 7
+   },
+   {
+    "indice": 2,
+    "n_condicoes": 7,
+    "n_flags": 3,
+    "flags": [
+     "condicao_invertida",
+     "exemplo_verbatim"
+    ],
+    "n_temas_cobertos": 7,
+    "n_temas_recusados": 0,
+    "n_temas_resolvidos": 7
+   }
+  ],
+  "uso": {
+   "prompt_tokens": 16088,
+   "completion_tokens": 867,
+   "cache_hit_tokens": 0,
+   "cache_miss_tokens": 16088
+  },
+  "latencia_s": 11.19,
+  "spec_version": "1.9.51",
+  "variante": "experimento-briefing"
+ },
+ "eixos": {
+  "taxonomia_id": "ebab2667de74",
+  "margem": {
+   "lei": "lift^2 * n >= 2085136/1000000",
+   "constante_quadrada": [
+    2085136,
+    1000000
+   ],
+   "n": 40,
+   "limiar_pp": 22.83
+  },
+  "margem_lift_pp": 22.83,
+  "linhas": [
+   {
+    "eixo": "ritmo",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 9,
+      "de_n": 40,
+      "freq_pct": 22.5,
+      "lift_pp": -10.0,
+      "acima_da_margem": false,
+      "tema": "ritmo lento e tédio",
+      "exemplo_parafraseado": "O grupo descreve a experiência como entediante e arrastada, com sensação de que a longa duração pesa e o interesse se dissipa ao longo da projeção.",
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 13,
+      "de_n": 40,
+      "freq_pct": 32.5,
+      "lift_pp": 10.0,
+      "acima_da_margem": false,
+      "tema": "Ritmo arrastado e longa duração",
+      "exemplo_parafraseado": "Reviews apontam que o filme se torna lento e cansativo em boa parte da projeção, com trechos que testam a paciência antes de prender a atenção.",
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 7,
+      "de_n": 40,
+      "freq_pct": 17.5,
+      "lift_pp": -15.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "atuacao",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 14,
+      "de_n": 40,
+      "freq_pct": 35.0,
+      "lift_pp": 20.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 5,
+      "de_n": 40,
+      "freq_pct": 12.5,
+      "lift_pp": -22.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 6,
+      "de_n": 40,
+      "freq_pct": 15.0,
+      "lift_pp": -20.0,
+      "acima_da_margem": false,
+      "tema": "Atuação de Matthew McConaughey",
+      "exemplo_parafraseado": "Elogiam a performance do protagonista como potente e digna de reconhecimento, apontando-a entre os pontos altos do filme.",
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "direcao_imagem",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 9,
+      "de_n": 40,
+      "freq_pct": 22.5,
+      "lift_pp": -15.0,
+      "acima_da_margem": false,
+      "tema": "elogio às imagens e à trilha, apesar das ressalvas",
+      "exemplo_parafraseado": "Mesmo entre as críticas duras, pessoas reconhecem a fotografia bonita e a trilha marcante como os pontos mais fortes do filme.",
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 15,
+      "de_n": 40,
+      "freq_pct": 37.5,
+      "lift_pp": 2.5,
+      "acima_da_margem": false,
+      "tema": "Efeito visual e fotografia impressionantes",
+      "exemplo_parafraseado": "Este grupo reconhece a qualidade técnica e o espetáculo visual como o ponto mais forte, elogiando a fotografia e as cenas no espaço.",
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 14,
+      "de_n": 40,
+      "freq_pct": 35.0,
+      "lift_pp": -2.5,
+      "acima_da_margem": false,
+      "tema": "Fotografia e visual do espaço",
+      "exemplo_parafraseado": "Descrevem as imagens como deslumbrantes e arrebatadoras, com cenas espaciais que impressionam pela beleza e pela escala.",
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "roteiro_estrutura",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 25,
+      "de_n": 40,
+      "freq_pct": 62.5,
+      "lift_pp": -5.0,
+      "acima_da_margem": false,
+      "tema": "roteiro e diálogos fracos",
+      "exemplo_parafraseado": "Reviews criticam os diálogos como pretensiosos e tentativas forçadas de soar profundos, além de apontar furos e decisões ilógicas na narrativa.",
+      "temas_no_mesmo_eixo": [
+       "crítica ao terceiro ato e ao desfecho"
+      ]
+     },
+     "medianas": {
+      "mencoes": 25,
+      "de_n": 40,
+      "freq_pct": 62.5,
+      "lift_pp": -5.0,
+      "acima_da_margem": false,
+      "tema": "Roteiro e explicações científicas frágeis",
+      "exemplo_parafraseado": "Reviews medianas consideram o roteiro inconsistente, com explicações científicas confusas e soluções convenientes que comprometem a credibilidade.",
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 27,
+      "de_n": 40,
+      "freq_pct": 67.5,
+      "lift_pp": 5.0,
+      "acima_da_margem": false,
+      "tema": "Relação entre pai e filha",
+      "exemplo_parafraseado": "Destacam o vínculo familiar como o coração da história, capaz de gerar uma carga emocional maior do que os conceitos científicos.",
+      "temas_no_mesmo_eixo": [
+       "Complexidade do roteiro e do tempo"
+      ]
+     }
+    },
+    "bullet_de": {
+     "negativas": "frequencia",
+     "medianas": "frequencia",
+     "positivas": "frequencia"
+    }
+   },
+   {
+    "eixo": "som_trilha",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 8,
+      "de_n": 40,
+      "freq_pct": 20.0,
+      "lift_pp": -12.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 4,
+      "de_n": 40,
+      "freq_pct": 10.0,
+      "lift_pp": -22.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 13,
+      "de_n": 40,
+      "freq_pct": 32.5,
+      "lift_pp": 12.5,
+      "acima_da_margem": false,
+      "tema": "Trilha sonora marcante",
+      "exemplo_parafraseado": "Elogiam a música como elemento inesquecível, com destaque para o órgão e para a força emocional que ela imprime às cenas.",
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "tom_atmosfera",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 1,
+      "de_n": 40,
+      "freq_pct": 2.5,
+      "lift_pp": -7.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 3,
+      "de_n": 40,
+      "freq_pct": 7.5,
+      "lift_pp": -2.5,
+      "acima_da_margem": false,
+      "tema": "Excesso de sentimentalismo e poder do amor",
+      "exemplo_parafraseado": "O recurso ao amor como força que resolve a trama é visto como piegas e destoa da proposta científica, soando pouco convincente para espectadores do grupo.",
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 4,
+      "de_n": 40,
+      "freq_pct": 10.0,
+      "lift_pp": 2.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "impacto_emocional",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 7,
+      "de_n": 40,
+      "freq_pct": 17.5,
+      "lift_pp": -35.0,
+      "acima_da_margem": false,
+      "tema": "frieza emocional e falta de conexão com personagens",
+      "exemplo_parafraseado": "Reviews dizem não terem se sentido tocadas emocionalmente nem criado vínculo com os personagens, achando os momentos emotivos pouco convincentes.",
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 16,
+      "de_n": 40,
+      "freq_pct": 40.0,
+      "lift_pp": -12.5,
+      "acima_da_margem": false,
+      "tema": "Frieza emocional e dificuldade de conexão",
+      "exemplo_parafraseado": "Pessoas relatam não se envolver emocionalmente com a história, sentindo o filme mais como um espetáculo visual do que como uma experiência sensível.",
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 21,
+      "de_n": 40,
+      "freq_pct": 52.5,
+      "lift_pp": 12.5,
+      "acima_da_margem": false,
+      "tema": "Impacto emocional e choro",
+      "exemplo_parafraseado": "Relatam que o filme comove profundamente e deixa o espectador pensativo e emocionado muito depois do término.",
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": "frequencia",
+     "positivas": "frequencia"
+    }
+   },
+   {
+    "eixo": "comparacoes",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 15,
+      "de_n": 40,
+      "freq_pct": 37.5,
+      "lift_pp": 5.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 10,
+      "de_n": 40,
+      "freq_pct": 25.0,
+      "lift_pp": -12.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 13,
+      "de_n": 40,
+      "freq_pct": 32.5,
+      "lift_pp": -5.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": "frequencia",
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "expectativa",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 11,
+      "de_n": 40,
+      "freq_pct": 27.5,
+      "lift_pp": 5.0,
+      "acima_da_margem": false,
+      "tema": "superestimado / expectativa frustrada",
+      "exemplo_parafraseado": "Pessoas relatam que criaram expectativas altas por causa da fama de obra-prima e saíram decepcionadas, considerando o filme supervalorizado.",
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 9,
+      "de_n": 40,
+      "freq_pct": 22.5,
+      "lift_pp": -5.0,
+      "acima_da_margem": false,
+      "tema": "Expectativa frustrada e sensação de superestimado",
+      "exemplo_parafraseado": "Reviews destacam que a obra não corresponde ao hype acumulado, parecendo menos marcante do que o discurso em torno dela sugere.",
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 9,
+      "de_n": 40,
+      "freq_pct": 22.5,
+      "lift_pp": -5.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "critica_social",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 11,
+      "de_n": 40,
+      "freq_pct": 27.5,
+      "lift_pp": 12.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 4,
+      "de_n": 40,
+      "freq_pct": 10.0,
+      "lift_pp": -17.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 6,
+      "de_n": 40,
+      "freq_pct": 15.0,
+      "lift_pp": -12.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   }
+  ],
+  "contraste": "valorativo",
+  "rotulagem": {
+   "n_chamadas": 3,
+   "falharam": [],
+   "fora_da_taxonomia": {},
+   "houve_retentativa": []
+  },
+  "spec_version": "1.9.51",
+  "verificador": {
+   "aplicado": true,
+   "fonte": "resultado/votacao-3/consenso_verificado.jsonl",
+   "classificacao": "existente"
+  }
+ },
+ "alvo": "{\n  \"vale_a_pena\": [\n    {\n      \"texto\": \"valoriza uma trilha com força emocional que marca as cenas\",\n      \"tema_origem\": \"POS-A\"\n    },\n    {\n      \"texto\": \"busca imagens deslumbrantes, que impressionam pela beleza e pela escala\",\n      \"tema_origem\": \"POS-B\"\n    },\n    {\n      \"texto\": \"procura um filme que comove e deixa pensativo muito depois do término\",\n      \"tema_origem\": \"POS-C\"\n    }\n  ],\n  \"talvez_evite\": [\n    {\n      \"texto\": \"se irrita com falas que soam afetadas ao tentar parecer profundas\",\n      \"tema_origem\": \"NEG-A\"\n    },\n    {\n      \"texto\": \"se frustra quando obras de grande fama não correspondem a expectativas altas\",\n      \"tema_origem\": \"NEG-B\"\n    },\n    {\n      \"texto\": \"evita uma experiência entediante e arrastada, em que o interesse se dissipa\",\n      \"tema_origem\": \"NEG-C\"\n    }\n  ],\n  \"sem_condicao\": []\n}",
+ "motivos": [
+  "condicao_descartada",
+  "tema_sem_resposta",
+  "r13_expectativa"
+ ],
+ "chamadas": [
+  {
+   "estagio": "alvos_rotulagem",
+   "system_sha256": "52c6ddca36b0b37a1af0ddd1971ff99bec4b24a907d2cb2bcc246037937b8a5a",
+   "user_sha256": "4853db4669bee040d42a61581f28a2186f3ecdbced909ba468f6eea0bd1389ae",
+   "texto": "{\"rotulos\":[{\"tema\":\"roteiro e diálogos fracos\",\"eixo\":\"roteiro_estrutura\"},{\"tema\":\"superestimado / expectativa frustrada\",\"eixo\":\"expectativa\"},{\"tema\":\"ritmo lento e tédio\",\"eixo\":\"ritmo\"},{\"tema\":\"frieza emocional e falta de conexão com personagens\",\"eixo\":\"impacto_emocional\"},{\"tema\":\"crítica ao terceiro ato e ao desfecho\",\"eixo\":\"roteiro_estrutura\"},{\"tema\":\"elogio às imagens e à trilha, apesar das ressalvas\",\"eixo\":\"direcao_imagem\"}]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 821,
+    "completion_tokens": 155
+   },
+   "ts": "2027-01-01T09:36:16+00:00"
+  },
+  {
+   "estagio": "alvos_rotulagem",
+   "system_sha256": "52c6ddca36b0b37a1af0ddd1971ff99bec4b24a907d2cb2bcc246037937b8a5a",
+   "user_sha256": "95f3481d91a7d10393a7415428bf1756a8b36e58ebe5db90c27aea02f0c12b2b",
+   "texto": "{\"rotulos\":[{\"tema\":\"Ritmo arrastado e longa duração\",\"eixo\":\"ritmo\"},{\"tema\":\"Efeito visual e fotografia impressionantes\",\"eixo\":\"direcao_imagem\"},{\"tema\":\"Roteiro e explicações científicas frágeis\",\"eixo\":\"roteiro_estrutura\"},{\"tema\":\"Excesso de sentimentalismo e poder do amor\",\"eixo\":\"tom_atmosfera\"},{\"tema\":\"Frieza emocional e dificuldade de conexão\",\"eixo\":\"impacto_emocional\"},{\"tema\":\"Expectativa frustrada e sensação de superestimado\",\"eixo\":\"expectativa\"}]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 817,
+    "completion_tokens": 150
+   },
+   "ts": "2027-01-01T09:36:18+00:00"
+  },
+  {
+   "estagio": "alvos_rotulagem",
+   "system_sha256": "52c6ddca36b0b37a1af0ddd1971ff99bec4b24a907d2cb2bcc246037937b8a5a",
+   "user_sha256": "1e94ae467cf8009c7088e019780998d8ab26fbd509971dec4d9d8bce0b343df1",
+   "texto": "{\"rotulos\":[{\"tema\":\"Trilha sonora marcante\",\"eixo\":\"som_trilha\"},{\"tema\":\"Fotografia e visual do espaço\",\"eixo\":\"direcao_imagem\"},{\"tema\":\"Impacto emocional e choro\",\"eixo\":\"impacto_emocional\"},{\"tema\":\"Relação entre pai e filha\",\"eixo\":\"roteiro_estrutura\"},{\"tema\":\"Complexidade do roteiro e do tempo\",\"eixo\":\"roteiro_estrutura\"},{\"tema\":\"Atuação de Matthew McConaughey\",\"eixo\":\"atuacao\"}]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 799,
+    "completion_tokens": 138
+   },
+   "ts": "2027-01-01T09:36:20+00:00"
+  },
+  {
+   "estagio": "alvos_condicoes",
+   "system_sha256": "5b26a80bde5092069efe16c8c4e2ba3a80ef9588bd6a157523be74e90b390d8c",
+   "user_sha256": "60fb247467dc55b2456b67648ea9051a0ce8b586be796cf0c534d040c05de673",
+   "texto": "{\"vale_a_pena\":[{\"texto\":\"aprecia uma trilha que se torna inesquecível e imprime emoção às cenas\",\"tema_origem\":\"POS-A\"},{\"texto\":\"busca imagens deslumbrantes de cenas espaciais que impressionam pela escala\",\"tema_origem\":\"POS-B\"},{\"texto\":\"procura um filme que comove profundamente e deixa pensativo após o término\",\"tema_origem\":\"POS-C\"}],\"talvez_evite\":[{\"texto\":\"se incomoda com diálogos pretensiosos e tentativas forçadas de soar profundos\",\"tema_origem\":\"NEG-A\"},{\"texto\":\"se frustra quando a fama de obra-prima não corresponde às expectativas criadas\",\"tema_origem\":\"NEG-B\"},{\"texto\":\"evita uma experiência entediante e arrastada, em que o interesse se dissipa\",\"tema_origem\":\"NEG-C\"},{\"texto\":\"reconhece a fotografia bonita e a trilha marcante, apesar das ressalvas ao filme\",\"tema_origem\":\"NEG-F\"}],\"sem_condicao\":[]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 3930,
+    "completion_tokens": 269
+   },
+   "ts": "2027-01-01T09:36:23+00:00"
+  },
+  {
+   "estagio": "alvos_condicoes",
+   "system_sha256": "5b26a80bde5092069efe16c8c4e2ba3a80ef9588bd6a157523be74e90b390d8c",
+   "user_sha256": "60fb247467dc55b2456b67648ea9051a0ce8b586be796cf0c534d040c05de673",
+   "texto": "{\"vale_a_pena\":[{\"texto\":\"se deixa envolver por uma trilha marcante que imprime força emocional às cenas\",\"tema_origem\":\"POS-A\"},{\"texto\":\"busca imagens deslumbrantes de cenas espaciais que impressionam pela escala\",\"tema_origem\":\"POS-B\"},{\"texto\":\"procura um filme que comove profundamente e deixa pensativo muito depois\",\"tema_origem\":\"POS-C\"}],\"talvez_evite\":[{\"texto\":\"se incomoda com diálogos pretensiosos e tentativas forçadas de soar profundos\",\"tema_origem\":\"NEG-A\"},{\"texto\":\"se frustra quando obras de grande fama não correspondem a expectativas altas\",\"tema_origem\":\"NEG-B\"},{\"texto\":\"se desinteressa por uma experiência entediante e arrastada de longa duração\",\"tema_origem\":\"NEG-C\"},{\"texto\":\"tolera críticas duras apenas pela fotografia bonita e pela trilha marcante\",\"tema_origem\":\"NEG-F\"}]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 3930,
+    "completion_tokens": 250
+   },
+   "ts": "2027-01-01T09:36:26+00:00"
+  },
+  {
+   "estagio": "alvos_condicoes",
+   "system_sha256": "5b26a80bde5092069efe16c8c4e2ba3a80ef9588bd6a157523be74e90b390d8c",
+   "user_sha256": "60fb247467dc55b2456b67648ea9051a0ce8b586be796cf0c534d040c05de673",
+   "texto": "{\"vale_a_pena\":[{\"texto\":\"valoriza uma trilha com força emocional que marca as cenas\",\"tema_origem\":\"POS-A\"},{\"texto\":\"busca imagens deslumbrantes, que impressionam pela beleza e pela escala\",\"tema_origem\":\"POS-B\"},{\"texto\":\"procura um filme que comove e deixa pensativo muito depois do término\",\"tema_origem\":\"POS-C\"}],\"talvez_evite\":[{\"texto\":\"se incomoda com diálogos pretensiosos e tentativas forçadas de soar profundos\",\"tema_origem\":\"NEG-A\"},{\"texto\":\"se frustra quando obras de grande fama não correspondem a expectativas altas\",\"tema_origem\":\"NEG-B\"},{\"texto\":\"evita uma experiência entediante e arrastada, em que o interesse se dissipa\",\"tema_origem\":\"NEG-C\"},{\"texto\":\"aceita fotografia bonita e trilha marcante mesmo com críticas duras ao restante\",\"tema_origem\":\"NEG-F\"}],\"sem_condicao\":[]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 3930,
+    "completion_tokens": 252
+   },
+   "ts": "2027-01-01T09:36:28+00:00"
+  },
+  {
+   "estagio": "alvos_condicoes",
+   "system_sha256": "5b26a80bde5092069efe16c8c4e2ba3a80ef9588bd6a157523be74e90b390d8c",
+   "user_sha256": "658390a8b378c993dd64a8b7c52944f35d28fdbd1728978f775713eaa1211c4a",
+   "texto": "{\"vale_a_pena\":[],\"talvez_evite\":[{\"texto\":\"se irrita com falas que soam afetadas ao tentar parecer profundas\",\"tema_origem\":\"NEG-A\"},{\"texto\":\"se frustra quando os pontos altos ficam só na imagem e na música, com ressalvas graves\",\"tema_origem\":\"NEG-F\"}],\"sem_condicao\":[]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4298,
+    "completion_tokens": 96
+   },
+   "ts": "2027-01-01T09:36:31+00:00"
+  }
+ ],
+ "n_chamadas": 7
+}

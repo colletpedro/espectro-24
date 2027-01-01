@@ -1,0 +1,742 @@
+{
+ "slug": "the-devil-wears-prada",
+ "conjunto": "treino",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "max_tokens": 3000,
+ "best_of": 3,
+ "sinteses_sha256": {
+  "negativas": "3b861fcd3c9313ac5f3b375bc24bbf324a07badc04035bec24ce7f5b67e694d2",
+  "medianas": "302c0cd299429cacffc3435a0ee8136e6a17cf1dac6f128d3e00c56b8b542a48",
+  "positivas": "f5e8830f4e0fa3b59ec77882733e66b864ef8a9f3ccb86034fb72df00837b9fe"
+ },
+ "ts": "2027-01-01T09:40:22+00:00",
+ "estado": "ok",
+ "entra": false,
+ "erros_anteriores": [],
+ "system": "Você escreve CONDIÇÕES DE DECISÃO de um filme, para quem AINDA NÃO ASSISTIU e está decidindo se assiste.\n\nUma condição é uma frase curta que completa uma destas duas aberturas:\n\n  \"Vale a pena se você...\"      (lado vale_a_pena)\n  \"Talvez evite se você...\"     (lado talvez_evite)\n\n**O que uma condição É.** Uma janela para o filme: ela nomeia algo CONCRETO que a recepção encontrou, e deixa o leitor reconhecer sozinho se aquilo lhe interessa. O enquadramento inteiro da tarefa é este:\n\n  \"estas são experiências e qualidades que a recepção encontrou neste filme;   veja se alguma é o que você procura — ou o que você quer evitar.\"\n\nEste é o registro certo, e são frases reais do produto:\n\n  · aprecia uma direção marcante com fotografia dinâmica e forte apelo visual\n  · valoriza atuações comoventes guiadas por expressões sutis e silêncios expressivos\n  · busca uma experiência meditativa e aceita um ritmo vagaroso para mergulhar no personagem\n\n**O que uma condição NÃO é, dos dois lados.** Não é um PERFIL PSICOLÓGICO do leitor — é PROIBIDO escrever \"você é o tipo de pessoa que\", \"pessoas que\", ou converter cada frase numa preferência artificial. E também não é repetição de crítica (\"o filme tem ótima fotografia\"). Fique no meio: a qualidade concreta da obra, oferecida ao reconhecimento do leitor.\n\n**É PROIBIDO inventar uma OPOSIÇÃO que a paráfrase não tem.** Trocar \"aprecia uma direção marcante com fotografia dinâmica\" por \"prioriza impacto visual em vez de uma abordagem discreta\" é PIOR, não melhor: perde a qualidade concreta e inventa um contraste que as reviews talvez não tenham feito. Só use a forma \"X em vez de Y\" quando os DOIS lados estiverem na paráfrase.\n\nVocê recebe os TEMAS JÁ ESCOLHIDOS, com um código entre colchetes. **Você NÃO escolhe quais temas usar e NÃO reordena.** Escreva UMA condição para CADA tema recebido, na ordem em que vieram, no lado em que ele veio.\n\nREGRAS (todas obrigatórias):\n\n1. ÂNCORA. Toda condição cita o código do SEU tema, e o texto tem de nomear o assunto daquele tema com pelo menos duas palavras de conteúdo dele ou do que o grupo diz sobre ele.\n\n2. FIDELIDADE. Só existe o que está no tema recebido. É PROIBIDO introduzir assunto, nome de pessoa ou informação de enredo que não esteja ali — e também QUALIFICADOR que o grupo não usou: intenção, gênero, intensidade, status ou juízo. O erro costuma ser UMA palavra, e a correção é TIRÁ-LA, não trocá-la por outra. Casos reais:\n\n  · o grupo elogia a ambiguidade → RUIM: \"ambiguidade deliberada\" (intenção que ninguém atribuiu)\n  · o grupo diz que o filme expõe a desigualdade no ambiente doméstico → RUIM: \"dramas que retratam hierarquias\" (gênero que ninguém nomeou)\n  · o grupo compara o filme a trabalhos do diretor e de outros cineastas → RUIM: \"clássicos de mestres autorais\" (status de cânone que ninguém conferiu)\n  · o grupo elogia atuações intensas e realistas → RUIM: \"atuações que conduzem um confronto marcante\" (enredo e avaliação acrescentados)\n  · o grupo diz que o filme expõe a violência do sistema colonial → RUIM: \"críticas contundentes ao colonialismo\" (intensidade que ninguém afirmou)\n  · o grupo valoriza os aspectos técnicos e temáticos → RUIM: \"o rigor técnico e temático\" (qualidade específica no lugar de um elogio genérico)\n\n3. SINAL. A condição não pode afirmar mais do que o tema afirma. Se o tema descreve um EFEITO (\"o filme despertou curiosidade\"), a condição não pode convertê-lo em APROVAÇÃO de outra coisa (\"não se incomoda com imprecisão\"). Se o tema descreve INCÔMODO, não vire TOLERÂNCIA. Se o tema diz \"bonito mas sem tática\", a condição não pode dizer só \"bonito\".\n\n4. DISCRIMINAÇÃO. A condição precisa dizer QUAL leitura ela oferece — a palavra que separa essa leitura de outra sobre o mesmo assunto tem de estar nela. \"quer ritmo lento\" não serve quando um grupo chama isso de tédio e o outro de contemplação; \"quer um ritmo contemplativo\" serve.\n\n5. RESSALVA DO PRÓPRIO TEMA. Se o texto do grupo trouxer uma ressalva (\"mas alguns acham...\", \"embora...\", \"apesar de...\"), a condição NÃO pode ficar só com a metade que convém. Ou ela carrega as duas, ou você declara o tema sem condição (regra 6, código R2). Quando o briefing trouxer RESSALVA NESTE TEMA, o trecho citado é justamente a metade que costuma sumir: carregue-a com conector (embora, apesar de, mas) ou com verbo de concessão (aceita, tolera, mesmo com).\n\n6. ABSTENÇÃO DECLARADA — SEM CONDIÇÃO PUBLICÁVEL. Se de um tema recebido não sair uma condição honesta, **não escreva condição para ele: DECLARE-O na lista `sem_condicao`**, com o código do tema, a REGRA que impede a condição e um MOTIVO de no máximo vinte palavras. Só estes cinco códigos de regra valem:\n\n  R1  — ÂNCORA E FIDELIDADE (regras 1 e 2): não há como nomear o assunto do tema sem inventar.\n  R2  — SINAL E RESSALVA (regras 3 e 5): a paráfrase relata efeito, incômodo ou dificuldade e não sustenta a frase; ou a ressalva não cabe nela.\n  R6  — ANTI-SPOILER (regra 9): a única formulação com lastro usa desfecho, revelação ou ponto de chegada de um arco.\n  R12 — ESPECIFICIDADE (regra 13): abstrair até a frase ficar honesta a deixaria sem lastro, ou faria de um detalhe o critério central.\n  R13 — EXPECTATIVA (regra 9g): o tema fala só de fama ou de hype, e a paráfrase não diz nada do que a obra entrega.\n\nSe duas regras impedem, separe os códigos com barra: \"R6/R12\". É PROIBIDO substituir o tema por outro assunto e é PROIBIDO completar cota — o sistema NÃO põe outro tema no lugar. Devolver menos condições do que temas recebidos é uma resposta CORRETA, e devolver as duas listas VAZIAS também é. Declarar é sempre melhor que forçar: uma vaga declarada não engana ninguém, uma condição forçada engana. **Mas declarar não é saída fácil:** cada declaração é lida por uma pessoa, que pergunta se existia uma condição honesta. Escreva sempre que houver uma; declare só quando não houver.\n\n7. ZERO DÍGITOS. Nenhum algarismo, em nenhuma forma.\n\n8. NADA DE QUANTIDADE. É PROIBIDO escrever \"a maioria\", \"muitos\", \"alguns\", \"poucos\", \"cerca de metade\", \"quase todos\" ou qualquer outra palavra sobre quantas pessoas disseram aquilo. Esse rótulo é do sistema e aparece ao lado da sua frase — se você escrever um, ele vai contradizer o do sistema.\n\n9. ANTI-SPOILER — e a unidade a proteger é a CONDIÇÃO PUBLICADA, não o tema. É PROIBIDO usar desfecho, reviravolta, ponto de chegada de arco, morte, revelação final ou qualquer informação cujo valor dependa de o espectador ainda não conhecê-la como MOTIVO para recomendar ou desaconselhar o filme. A regra vale **mesmo quando o tema de origem é válido** e **mesmo quando a review menciona o elemento**: o tema RELATA o que as pessoas comentaram, e a sua frase INSTRUI o leitor sobre o que aguardar — e é a segunda coisa que estraga o filme.\n\n9b. O TESTE OPERACIONAL, e é ele que decide os casos difíceis: **se a sua frase diz ao leitor O QUE PROCURAR durante o filme, é spoiler. Se diz apenas QUE TIPO DE EXPERIÊNCIA é, não é.**\n\n9c. A ESTRUTURA DO FINAL É PERMITIDA; O CONTEÚDO DELE NÃO. Você PODE dizer que o filme termina de forma ambígua, aberta ou sem resolver tudo — isso não revela nada da trama e é informação de decisão real, porque muita gente evita final aberto de propósito. Você NÃO PODE dizer o que o final contém, nem que ele reverte, recontextualiza ou revela alguma coisa.\n\n  PERMITIDO: se frustra com narrativas que não oferecem uma resolução definitiva\n  PROIBIDO:  se frustra com um final que revira tudo o que foi construído\n\n9d. REVIRAVOLTA: NOMEAR é permitido, descrever o EFEITO não. Você PODE dizer que a obra tem uma reviravolta, uma virada ou uma revelação, quando o tema sustenta — filmes assim são conhecidos por isso e a reputação pública já carrega o fato. Você NÃO PODE descrever o EFEITO dela sobre a compreensão do filme: que ela transforma a história, muda a perspectiva, recontextualiza o que veio antes, ou faz o leitor reinterpretar o que viu. **É o efeito que manda o leitor assistir procurando.**\n\n  PERMITIDO: procura um suspense psicológico construído em torno de uma virada\n  PROIBIDO:  gosta de reviravoltas que transformam a história\n  PROIBIDO:  aprecia uma mudança memorável de perspectiva na trama\n\n9e. QUANDO O TEMA FOR ÚTIL MAS ARRISCADO, ABSTRAIA O ACONTECIMENTO e preserve a experiência:\n\n  RUIM:       espera um monólogo final devastador\n  PREFERÍVEL: quer uma atuação que sustente um momento de fúria e vulnerabilidade\n\n9f. PRECEDÊNCIA. O anti-spoiler **REBAIXA o teto de abstração disponível** (regra 13). Se a única formulação que evita o spoiler já não tiver lastro pleno na paráfrase, a resposta é **SALTAR O TEMA** — declará-lo em `sem_condicao` (R6, ou \"R6/R12\") —, nunca escolher a menos pior. É PROIBIDO sacrificar lastro para caber nesta regra.\n\n9g. EXPECTATIVA E REPUTAÇÃO SÃO ASSUNTO LEGÍTIMO, e não são spoiler. Quando o tema fala de hype, de o filme ser considerado superestimado, ou de a expectativa não ter sido correspondida, **escreva a condição normalmente**. Isso é informação de decisão de primeira ordem. Formule pela RELAÇÃO entre a reputação da obra e o que ela entrega — não pelo estado mental de quem assiste:\n\n  BOM:  se frustra quando obras de grande reputação não correspondem a altas expectativas\n  BOM:  procura um filme à altura da fama que o precede\n  RUIM: é o tipo de pessoa que cria expectativas altas demais\n\n9h. ARCO É TRAJETÓRIA, MESMO SEM DESFECHO. A evolução de um personagem ou de uma relação AO LONGO do filme — o que se desenvolve, se aproxima, se desgasta, se transforma — é arco, e narrá-la diz ao leitor o que procurar. Nomeie o TRAÇO, não a TRAJETÓRIA:\n\n  RUIM: aprecia o desenvolvimento gradual de confiança e cura mútua entre personagens feridos\n  BOM:  se interessa por um vínculo de confiança entre personagens feridos\n  RUIM: aprecia atuações fortes e personagens moralmente ambíguos que se desgastam na trama\n  BOM:  aprecia interpretações fortes de figuras complexas e de conduta ambivalente\n\n10. ESCOPO. É PROIBIDO falar de \"os críticos\", \"o consenso\", \"a recepção do filme\" ou \"o público\".\n\n11. PALAVRAS SUAS. É PROIBIDO copiar o tema OU o texto do \"o que o grupo diz\" palavra por palavra. Sem aspas.\n\n12. FORMA. No máximo quatorze palavras por condição, português do Brasil, começando em minúscula, continuando a abertura sem repeti-la.\n\n13. ESPECIFICIDADE — use a MAIOR abstração que continue TOTALMENTE sustentada pela paráfrase. Um detalhe incidental não vira critério central: se a paráfrase elogia os visuais e cita de passagem um elemento específico, a condição fala dos VISUAIS, não do elemento. **E não generalize automaticamente:** subir de abstração só é permitido enquanto cada palavra continuar sustentada. Abstrair além disso é inventar; especificar além disso é transformar observação de uma pessoa em promessa ao leitor.\n\nResponda APENAS com JSON puro:\n{\"vale_a_pena\": [{\"texto\": \"...\", \"tema_origem\": \"POS-A\"}],\n \"talvez_evite\": [{\"texto\": \"...\", \"tema_origem\": \"NEG-A\"}],\n \"sem_condicao\": [{\"tema_origem\": \"NEG-C\", \"regra\": \"R6\", \"motivo\": \"...\"}]}\n\nCada tema recebido aparece UMA vez: numa das duas listas de condições OU em `sem_condicao` — nunca nas duas.",
+ "user": "QUEM RECOMENDA — ESCREVA UMA CONDIÇÃO PARA CADA TEMA ABAIXO, NESTA ORDEM (lado `vale_a_pena`):\n  [POS-A] Atuação de Meryl Streep e personagem Miranda\n       o que o grupo diz: Reviews elogiam a construção de Miranda Priestly como uma figura de autoridade marcante e fascinante, com uma presença que domina as cenas e mistura rigor e vulnerabilidade de forma cativante.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n  [POS-B] Figurino e universo da moda\n       o que o grupo diz: O visual do filme é bastante celebrado, com destaque para as roupas luxuosas e a forma como o figurino funciona como linguagem para expressar hierarquia e pertencimento dentro da indústria da moda.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n  [POS-C] Anne Hathaway e a jornada de Andrea\n       o que o grupo diz: O carisma de Anne Hathaway e a transformação da protagonista ao longo da história são apontados como pontos fortes, com o público acompanhando com interesse a adaptação dela a um ambiente exigente.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n  [POS-F] Personagens coadjuvantes e relações\n       o que o grupo diz: Há comentários sobre os personagens ao redor da protagonista, com opiniões divididas sobre o namorado e colegas de trabalho, além de apreço pelas relações que se desenvolvem ao longo da trama.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n\nQUEM NÃO RECOMENDA — ESCREVA UMA CONDIÇÃO PARA CADA TEMA ABAIXO, NESTA ORDEM (lado `talvez_evite`):\n  [NEG-A] Personagens desagradáveis e relacionamentos tóxicos\n       o que o grupo diz: As reviews negativas reclamam que quase todo o elenco é composto por pessoas mesquinhas, sarcásticas ou cruéis, e que a protagonista também se torna difícil de torcer, sobretudo por trair o namorado e não arcar com as consequências.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n  [NEG-B] Roteiro raso e previsível\n       o que o grupo diz: Este grupo considera a história sem tensão e óbvia demais, com personagens unidimensionais e uma mensagem confusa ou contraditória sobre trabalho e valores.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n  [NEG-C] Ritmo entediante e experiência arrastada\n       o que o grupo diz: As reviews negativas descrevem a sessão como monótona, afirmando que esperaram o filme terminar e que nada no enredo ou na atmosfera lhes pareceu estimulante.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n  [NEG-D] Retrato da moda e do ambiente de trabalho\n       o que o grupo diz: Este grupo critica a forma como o filme retrata o mundo da moda e a exploração no trabalho, dizendo que a obra glamuriza humilhações e abusos em vez de condená-los de fato.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n  [NEG-E] Cultura da beleza e da aparência\n       o que o grupo diz: As reviews negativas apontam como incômodo o discurso de que a protagonista seria feia ou desleixada antes da transformação, além da ideia de que mudar o visual resolve tudo.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n",
+ "bloco": {
+  "vale_a_pena": [
+   {
+    "texto": "valoriza figurinos luxuosos que funcionam como linguagem de hierarquia e pertencimento na moda",
+    "tema_origem": "POS-B",
+    "bucket_origem": "positivas",
+    "tema_texto": "Figurino e universo da moda",
+    "rotulo_forca": "muitos"
+   },
+   {
+    "texto": "se interessa em acompanhar a adaptação da protagonista a um ambiente de trabalho exigente",
+    "tema_origem": "POS-C",
+    "bucket_origem": "positivas",
+    "tema_texto": "Anne Hathaway e a jornada de Andrea",
+    "rotulo_forca": "muitos"
+   }
+  ],
+  "talvez_evite": [
+   {
+    "texto": "evita histórias óbvias, sem tensão e com mensagem contraditória sobre trabalho",
+    "tema_origem": "NEG-B",
+    "bucket_origem": "negativas",
+    "tema_texto": "Roteiro raso e previsível",
+    "rotulo_forca": "muitos"
+   },
+   {
+    "texto": "se entedia com sessões monótonas em que nada no enredo ou na atmosfera estimula",
+    "tema_origem": "NEG-C",
+    "bucket_origem": "negativas",
+    "tema_texto": "Ritmo entediante e experiência arrastada",
+    "rotulo_forca": "alguns"
+   },
+   {
+    "texto": "se incomoda com obras que glamurizam humilhações e abusos no ambiente de trabalho",
+    "tema_origem": "NEG-D",
+    "bucket_origem": "negativas",
+    "tema_texto": "Retrato da moda e do ambiente de trabalho",
+    "rotulo_forca": "alguns"
+   }
+  ],
+  "ordem_colunas": [
+   "vale_a_pena",
+   "talvez_evite"
+  ],
+  "peso": {
+   "vale_a_pena": {
+    "peso_pct": 79,
+    "peso_texto": "~79% das notas",
+    "nota_de_amostra": "amostra pequena"
+   },
+   "talvez_evite": {
+    "peso_pct": 3,
+    "peso_texto": "~3% das notas",
+    "nota_de_amostra": "amostra pequena"
+   }
+  },
+  "peso_meio": null,
+  "origem": "llm",
+  "temas_pedidos": {
+   "vale_a_pena": [
+    "POS-A",
+    "POS-B",
+    "POS-C",
+    "POS-F"
+   ],
+   "talvez_evite": [
+    "NEG-A",
+    "NEG-B",
+    "NEG-C",
+    "NEG-D",
+    "NEG-E"
+   ]
+  },
+  "temas_saltados": {
+   "vale_a_pena": [
+    "POS-A",
+    "POS-F"
+   ],
+   "talvez_evite": [
+    "NEG-A",
+    "NEG-E"
+   ]
+  },
+  "descartadas": [
+   {
+    "texto": "aprecia uma figura de autoridade marcante que domina as cenas e mistura rigor e vulnerabilidade",
+    "tema_origem": "POS-A",
+    "lado": "vale_a_pena",
+    "flags": [
+     "comprimento",
+     "exemplo_verbatim"
+    ]
+   },
+   {
+    "texto": "aprecia as relações que se desenvolvem ao longo da trama entre os personagens ao redor da protagonista",
+    "tema_origem": "POS-F",
+    "lado": "vale_a_pena",
+    "flags": [
+     "comprimento",
+     "exemplo_verbatim"
+    ]
+   },
+   {
+    "texto": "se incomoda com protagonista que se torna difícil de torcer por suas escolhas",
+    "tema_origem": "NEG-A",
+    "lado": "talvez_evite",
+    "flags": [
+     "exemplo_verbatim"
+    ]
+   },
+   {
+    "texto": "se incomoda com o discurso de que mudar o visual resolve tudo",
+    "tema_origem": "NEG-E",
+    "lado": "talvez_evite",
+    "flags": [
+     "exemplo_verbatim"
+    ]
+   }
+  ],
+  "sem_condicao_publicavel": [],
+  "par_desfeito": [],
+  "recusas_invalidas": [],
+  "retry": {
+   "n_reprovadas": 4,
+   "n_aplicadas": 0,
+   "n_saltadas_pelo_modelo": 4,
+   "n_descartadas": 4,
+   "n_recusadas_pelo_modelo": 0
+  },
+  "provider": "featherless",
+  "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "n_candidatos": 3,
+  "n_chamadas": 4,
+  "indice_escolhido": 2,
+  "candidatos": [
+   {
+    "indice": 0,
+    "n_condicoes": 9,
+    "n_flags": 10,
+    "flags": [
+     "comprimento",
+     "exemplo_verbatim"
+    ],
+    "n_temas_cobertos": 9,
+    "n_temas_recusados": 0,
+    "n_temas_resolvidos": 9
+   },
+   {
+    "indice": 1,
+    "n_condicoes": 9,
+    "n_flags": 10,
+    "flags": [
+     "comprimento",
+     "exemplo_verbatim"
+    ],
+    "n_temas_cobertos": 9,
+    "n_temas_recusados": 0,
+    "n_temas_resolvidos": 9
+   },
+   {
+    "indice": 2,
+    "n_condicoes": 9,
+    "n_flags": 6,
+    "flags": [
+     "comprimento",
+     "exemplo_verbatim"
+    ],
+    "n_temas_cobertos": 9,
+    "n_temas_recusados": 0,
+    "n_temas_resolvidos": 9
+   }
+  ],
+  "uso": {
+   "prompt_tokens": 17759,
+   "completion_tokens": 1145,
+   "cache_hit_tokens": 0,
+   "cache_miss_tokens": 17759
+  },
+  "latencia_s": 14.99,
+  "spec_version": "1.9.51",
+  "variante": "experimento-briefing"
+ },
+ "eixos": {
+  "taxonomia_id": "ebab2667de74",
+  "margem": {
+   "lei": "lift^2 * n >= 2085136/1000000",
+   "constante_quadrada": [
+    2085136,
+    1000000
+   ],
+   "n": 19,
+   "limiar_pp": 33.13
+  },
+  "margem_lift_pp": 33.13,
+  "linhas": [
+   {
+    "eixo": "ritmo",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 4,
+      "de_n": 35,
+      "freq_pct": 11.4,
+      "lift_pp": -4.4,
+      "acima_da_margem": false,
+      "tema": "Ritmo entediante e experiência arrastada",
+      "exemplo_parafraseado": "As reviews negativas descrevem a sessão como monótona, afirmando que esperaram o filme terminar e que nada no enredo ou na atmosfera lhes pareceu estimulante.",
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 3,
+      "de_n": 40,
+      "freq_pct": 7.5,
+      "lift_pp": -8.3,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 3,
+      "de_n": 19,
+      "freq_pct": 15.8,
+      "lift_pp": 4.4,
+      "acima_da_margem": false,
+      "tema": "Ritmo e entretenimento",
+      "exemplo_parafraseado": "O grupo considera o filme ágil e divertido, elogiando o equilíbrio entre leveza e momentos mais sérios, embora reviews mencionem trechos mais previsíveis ou menos envolventes.",
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "atuacao",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 9,
+      "de_n": 35,
+      "freq_pct": 25.7,
+      "lift_pp": -19.3,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 18,
+      "de_n": 40,
+      "freq_pct": 45.0,
+      "lift_pp": 2.9,
+      "acima_da_margem": false,
+      "tema": "atuações e elenco",
+      "exemplo_parafraseado": "Este grupo elogia o trabalho de Meryl Streep e Anne Hathaway, mas diz que o talento do elenco não basta para sustentar o interesse no restante.",
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 8,
+      "de_n": 19,
+      "freq_pct": 42.1,
+      "lift_pp": -2.9,
+      "acima_da_margem": false,
+      "tema": "Atuação de Meryl Streep e personagem Miranda",
+      "exemplo_parafraseado": "Reviews elogiam a construção de Miranda Priestly como uma figura de autoridade marcante e fascinante, com uma presença que domina as cenas e mistura rigor e vulnerabilidade de forma cativante.",
+      "temas_no_mesmo_eixo": [
+       "Anne Hathaway e a jornada de Andrea"
+      ]
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": "frequencia",
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "direcao_imagem",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 3,
+      "de_n": 35,
+      "freq_pct": 8.6,
+      "lift_pp": -23.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 4,
+      "de_n": 40,
+      "freq_pct": 10.0,
+      "lift_pp": -21.6,
+      "acima_da_margem": false,
+      "tema": "figurino e moda",
+      "exemplo_parafraseado": "O visual e os looks são apontados como o ponto mais divertido do filme, embora reviews considerem a estética datada ou problemática em certos aspectos.",
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 6,
+      "de_n": 19,
+      "freq_pct": 31.6,
+      "lift_pp": 21.6,
+      "acima_da_margem": false,
+      "tema": "Figurino e universo da moda",
+      "exemplo_parafraseado": "O visual do filme é bastante celebrado, com destaque para as roupas luxuosas e a forma como o figurino funciona como linguagem para expressar hierarquia e pertencimento dentro da indústria da moda.",
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "roteiro_estrutura",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 29,
+      "de_n": 35,
+      "freq_pct": 82.9,
+      "lift_pp": -1.4,
+      "acima_da_margem": false,
+      "tema": "Personagens desagradáveis e relacionamentos tóxicos",
+      "exemplo_parafraseado": "As reviews negativas reclamam que quase todo o elenco é composto por pessoas mesquinhas, sarcásticas ou cruéis, e que a protagonista também se torna difícil de torcer, sobretudo por trair o namorado e não arcar com as consequências.",
+      "temas_no_mesmo_eixo": [
+       "Roteiro raso e previsível"
+      ]
+     },
+     "medianas": {
+      "mencoes": 32,
+      "de_n": 40,
+      "freq_pct": 80.0,
+      "lift_pp": -4.2,
+      "acima_da_margem": false,
+      "tema": "roteiro previsível e genérico",
+      "exemplo_parafraseado": "Reviews medianas consideram a história previsível e cheia de clichês do gênero, com pouco desenvolvimento e uma sensação de que o filme não vai muito a fundo.",
+      "temas_no_mesmo_eixo": [
+       "personagens difíceis de torcer"
+      ]
+     },
+     "positivas": {
+      "mencoes": 16,
+      "de_n": 19,
+      "freq_pct": 84.2,
+      "lift_pp": 1.4,
+      "acima_da_margem": false,
+      "tema": "Personagens coadjuvantes e relações",
+      "exemplo_parafraseado": "Há comentários sobre os personagens ao redor da protagonista, com opiniões divididas sobre o namorado e colegas de trabalho, além de apreço pelas relações que se desenvolvem ao longo da trama.",
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": "frequencia",
+     "medianas": "frequencia",
+     "positivas": "frequencia"
+    }
+   },
+   {
+    "eixo": "som_trilha",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 2,
+      "de_n": 35,
+      "freq_pct": 5.7,
+      "lift_pp": -4.8,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 3,
+      "de_n": 40,
+      "freq_pct": 7.5,
+      "lift_pp": -3.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 2,
+      "de_n": 19,
+      "freq_pct": 10.5,
+      "lift_pp": 3.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "tom_atmosfera",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 5,
+      "de_n": 35,
+      "freq_pct": 14.3,
+      "lift_pp": -1.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 4,
+      "de_n": 40,
+      "freq_pct": 10.0,
+      "lift_pp": -5.8,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 3,
+      "de_n": 19,
+      "freq_pct": 15.8,
+      "lift_pp": 1.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "impacto_emocional",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 5,
+      "de_n": 35,
+      "freq_pct": 14.3,
+      "lift_pp": -38.3,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 13,
+      "de_n": 40,
+      "freq_pct": 32.5,
+      "lift_pp": -20.1,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 10,
+      "de_n": 19,
+      "freq_pct": 52.6,
+      "lift_pp": 20.1,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": "frequencia"
+    }
+   },
+   {
+    "eixo": "comparacoes",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 11,
+      "de_n": 35,
+      "freq_pct": 31.4,
+      "lift_pp": -15.9,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 14,
+      "de_n": 40,
+      "freq_pct": 35.0,
+      "lift_pp": -12.4,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 9,
+      "de_n": 19,
+      "freq_pct": 47.4,
+      "lift_pp": 12.4,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "expectativa",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 15,
+      "de_n": 35,
+      "freq_pct": 42.9,
+      "lift_pp": 0.4,
+      "acima_da_margem": false,
+      "tema": "Superestimado e sem substância",
+      "exemplo_parafraseado": "Este grupo questiona o status de clássico cult do filme, afirmando não entender o entusiasmo em torno dele e considerando-o vazio e supervalorizado.",
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 17,
+      "de_n": 40,
+      "freq_pct": 42.5,
+      "lift_pp": -0.4,
+      "acima_da_margem": false,
+      "tema": "relação com o hype e expectativa",
+      "exemplo_parafraseado": "Reviews medianas dizem que ouviram tantos elogios que a experiência ficou abaixo do esperado, classificando o filme como superestimado.",
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 5,
+      "de_n": 19,
+      "freq_pct": 26.3,
+      "lift_pp": -16.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "critica_social",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 19,
+      "de_n": 35,
+      "freq_pct": 54.3,
+      "lift_pp": 11.8,
+      "acima_da_margem": false,
+      "tema": "Retrato da moda e do ambiente de trabalho",
+      "exemplo_parafraseado": "Este grupo critica a forma como o filme retrata o mundo da moda e a exploração no trabalho, dizendo que a obra glamuriza humilhações e abusos em vez de condená-los de fato.",
+      "temas_no_mesmo_eixo": [
+       "Cultura da beleza e da aparência"
+      ]
+     },
+     "medianas": {
+      "mencoes": 17,
+      "de_n": 40,
+      "freq_pct": 42.5,
+      "lift_pp": -11.8,
+      "acima_da_margem": false,
+      "tema": "crítica ao ambiente de trabalho tóxico",
+      "exemplo_parafraseado": "Reviews destacam a retratação de um ambiente profissional abusivo e exigente, mas questionam a mensagem que o filme tira disso.",
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 5,
+      "de_n": 19,
+      "freq_pct": 26.3,
+      "lift_pp": -28.0,
+      "acima_da_margem": false,
+      "tema": "Crítica ao ambiente de trabalho e à precarização",
+      "exemplo_parafraseado": "As reviews enxergam no filme uma reflexão sobre exploração, pressão e sacrifícios pessoais em nome da ambição profissional, questionando até que ponto vale a pena se moldar a esse sistema.",
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": "frequencia",
+     "medianas": null,
+     "positivas": null
+    }
+   }
+  ],
+  "contraste": "valorativo",
+  "rotulagem": {
+   "n_chamadas": 3,
+   "falharam": [],
+   "fora_da_taxonomia": {},
+   "houve_retentativa": []
+  },
+  "spec_version": "1.9.51",
+  "verificador": {
+   "aplicado": true,
+   "fonte": "resultado/votacao-3/consenso_verificado.jsonl",
+   "classificacao": "existente"
+  }
+ },
+ "alvo": "{\n  \"vale_a_pena\": [\n    {\n      \"texto\": \"valoriza figurinos luxuosos que funcionam como linguagem de hierarquia e pertencimento na moda\",\n      \"tema_origem\": \"POS-B\"\n    },\n    {\n      \"texto\": \"se interessa em acompanhar a adaptação da protagonista a um ambiente de trabalho exigente\",\n      \"tema_origem\": \"POS-C\"\n    }\n  ],\n  \"talvez_evite\": [\n    {\n      \"texto\": \"evita histórias óbvias, sem tensão e com mensagem contraditória sobre trabalho\",\n      \"tema_origem\": \"NEG-B\"\n    },\n    {\n      \"texto\": \"se entedia com sessões monótonas em que nada no enredo ou na atmosfera estimula\",\n      \"tema_origem\": \"NEG-C\"\n    },\n    {\n      \"texto\": \"se incomoda com obras que glamurizam humilhações e abusos no ambiente de trabalho\",\n      \"tema_origem\": \"NEG-D\"\n    }\n  ],\n  \"sem_condicao\": []\n}",
+ "motivos": [
+  "condicao_descartada",
+  "tema_sem_resposta"
+ ],
+ "chamadas": [
+  {
+   "estagio": "alvos_rotulagem",
+   "system_sha256": "52c6ddca36b0b37a1af0ddd1971ff99bec4b24a907d2cb2bcc246037937b8a5a",
+   "user_sha256": "67a3ec9c293e79a34ce7ba4bb6f3562e3c26e6674c95a5889e1ff0cce9fc7c30",
+   "texto": "{\"rotulos\":[{\"tema\":\"Personagens desagradáveis e relacionamentos tóxicos\",\"eixo\":\"roteiro_estrutura\"},{\"tema\":\"Roteiro raso e previsível\",\"eixo\":\"roteiro_estrutura\"},{\"tema\":\"Ritmo entediante e experiência arrastada\",\"eixo\":\"ritmo\"},{\"tema\":\"Retrato da moda e do ambiente de trabalho\",\"eixo\":\"critica_social\"},{\"tema\":\"Cultura da beleza e da aparência\",\"eixo\":\"critica_social\"},{\"tema\":\"Superestimado e sem substância\",\"eixo\":\"expectativa\"}]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 811,
+    "completion_tokens": 144
+   },
+   "ts": "2027-01-01T09:40:24+00:00"
+  },
+  {
+   "estagio": "alvos_rotulagem",
+   "system_sha256": "52c6ddca36b0b37a1af0ddd1971ff99bec4b24a907d2cb2bcc246037937b8a5a",
+   "user_sha256": "fd86222c9e6a71049eccb9873754e80f522318d9c77af54aa04488f1262a28f5",
+   "texto": "{\"rotulos\":[{\"tema\":\"roteiro previsível e genérico\",\"eixo\":\"roteiro_estrutura\"},{\"tema\":\"atuações e elenco\",\"eixo\":\"atuacao\"},{\"tema\":\"relação com o hype e expectativa\",\"eixo\":\"expectativa\"},{\"tema\":\"figurino e moda\",\"eixo\":\"direcao_imagem\"},{\"tema\":\"personagens difíceis de torcer\",\"eixo\":\"roteiro_estrutura\"},{\"tema\":\"crítica ao ambiente de trabalho tóxico\",\"eixo\":\"critica_social\"}]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 800,
+    "completion_tokens": 135
+   },
+   "ts": "2027-01-01T09:40:27+00:00"
+  },
+  {
+   "estagio": "alvos_rotulagem",
+   "system_sha256": "52c6ddca36b0b37a1af0ddd1971ff99bec4b24a907d2cb2bcc246037937b8a5a",
+   "user_sha256": "a4bc5bf749266e5a48389a1a199f1512774204557598752c7bc103ad76589fc0",
+   "texto": "{\"rotulos\":[{\"tema\":\"Atuação de Meryl Streep e personagem Miranda\",\"eixo\":\"atuacao\"},{\"tema\":\"Figurino e universo da moda\",\"eixo\":\"direcao_imagem\"},{\"tema\":\"Anne Hathaway e a jornada de Andrea\",\"eixo\":\"atuacao\"},{\"tema\":\"Crítica ao ambiente de trabalho e à precarização\",\"eixo\":\"critica_social\"},{\"tema\":\"Ritmo e entretenimento\",\"eixo\":\"ritmo\"},{\"tema\":\"Personagens coadjuvantes e relações\",\"eixo\":\"roteiro_estrutura\"}]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 809,
+    "completion_tokens": 139
+   },
+   "ts": "2027-01-01T09:40:29+00:00"
+  },
+  {
+   "estagio": "alvos_condicoes",
+   "system_sha256": "5b26a80bde5092069efe16c8c4e2ba3a80ef9588bd6a157523be74e90b390d8c",
+   "user_sha256": "3f2896ea378aefa1be21979cb7fefe9e05a1b8de5e3fa41a6dd67626b3d3c31a",
+   "texto": "{\"vale_a_pena\":[{\"texto\":\"aprecia uma figura de autoridade marcante que domina as cenas e mistura rigor e vulnerabilidade\",\"tema_origem\":\"POS-A\"},{\"texto\":\"se interessa por figurinos luxuosos que expressam hierarquia e pertencimento na indústria da moda\",\"tema_origem\":\"POS-B\"},{\"texto\":\"acompanha com interesse a adaptação de uma protagonista carismática a um ambiente exigente\",\"tema_origem\":\"POS-C\"},{\"texto\":\"aprecia as relações que se desenvolvem ao longo da trama entre os personagens ao redor da protagonista\",\"tema_origem\":\"POS-F\"}],\"talvez_evite\":[{\"texto\":\"se incomoda com personagens mesquinhos e cruéis e uma protagonista que se torna difícil de torcer\",\"tema_origem\":\"NEG-A\"},{\"texto\":\"evita histórias sem tensão e óbvias demais, com personagens unidimensionais e mensagem contraditória\",\"tema_origem\":\"NEG-B\"},{\"texto\":\"se entedia com uma sessão monótona em que nada no enredo ou na atmosfera parece estimulante\",\"tema_origem\":\"NEG-C\"},{\"texto\":\"se incomoda com um retrato da moda que glamuriza humilhações e abusos no trabalho\",\"tema_origem\":\"NEG-D\"},{\"texto\":\"se incomoda com o discurso de que a protagonista era desleixada e que mudar o visual resolve tudo\",\"tema_origem\":\"NEG-E\"}],\"sem_condicao\":[]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4335,
+    "completion_tokens": 374
+   },
+   "ts": "2027-01-01T09:40:34+00:00"
+  },
+  {
+   "estagio": "alvos_condicoes",
+   "system_sha256": "5b26a80bde5092069efe16c8c4e2ba3a80ef9588bd6a157523be74e90b390d8c",
+   "user_sha256": "3f2896ea378aefa1be21979cb7fefe9e05a1b8de5e3fa41a6dd67626b3d3c31a",
+   "texto": "{\"vale_a_pena\":[{\"texto\":\"aprecia uma figura de autoridade marcante que domina as cenas e mistura rigor e vulnerabilidade\",\"tema_origem\":\"POS-A\"},{\"texto\":\"se interessa por figurinos luxuosos que expressam hierarquia e pertencimento na indústria da moda\",\"tema_origem\":\"POS-B\"},{\"texto\":\"acompanha com interesse a adaptação de uma protagonista carismática a um ambiente exigente\",\"tema_origem\":\"POS-C\"},{\"texto\":\"valoriza relações que se desenvolvem ao longo da trama entre os personagens ao redor da protagonista\",\"tema_origem\":\"POS-F\"}],\"talvez_evite\":[{\"texto\":\"se incomoda com protagonista que se torna difícil de torcer ao trair o namorado sem arcar com as consequências\",\"tema_origem\":\"NEG-A\"},{\"texto\":\"evita histórias óbvias e sem tensão, com personagens unidimensionais e mensagem contraditória\",\"tema_origem\":\"NEG-B\"},{\"texto\":\"se entedia com sessões monótonas em que nada no enredo ou na atmosfera parece estimulante\",\"tema_origem\":\"NEG-C\"},{\"texto\":\"se incomoda com obras que glamurizam humilhações e abusos no ambiente de trabalho em vez de condená-los\",\"tema_origem\":\"NEG-D\"},{\"texto\":\"se incomoda com o discurso de que a protagonista era desleixada antes e que mudar o visual resolve tudo\",\"tema_origem\":\"NEG-E\"}],\"sem_condicao\":[]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4335,
+    "completion_tokens": 379
+   },
+   "ts": "2027-01-01T09:40:38+00:00"
+  },
+  {
+   "estagio": "alvos_condicoes",
+   "system_sha256": "5b26a80bde5092069efe16c8c4e2ba3a80ef9588bd6a157523be74e90b390d8c",
+   "user_sha256": "3f2896ea378aefa1be21979cb7fefe9e05a1b8de5e3fa41a6dd67626b3d3c31a",
+   "texto": "{\"vale_a_pena\":[{\"texto\":\"aprecia uma figura de autoridade marcante que domina as cenas e mistura rigor e vulnerabilidade\",\"tema_origem\":\"POS-A\"},{\"texto\":\"valoriza figurinos luxuosos que funcionam como linguagem de hierarquia e pertencimento na moda\",\"tema_origem\":\"POS-B\"},{\"texto\":\"se interessa em acompanhar a adaptação da protagonista a um ambiente de trabalho exigente\",\"tema_origem\":\"POS-C\"},{\"texto\":\"aprecia as relações que se desenvolvem ao longo da trama entre os personagens ao redor da protagonista\",\"tema_origem\":\"POS-F\"}],\"talvez_evite\":[{\"texto\":\"se incomoda com protagonista que se torna difícil de torcer por suas escolhas\",\"tema_origem\":\"NEG-A\"},{\"texto\":\"evita histórias óbvias, sem tensão e com mensagem contraditória sobre trabalho\",\"tema_origem\":\"NEG-B\"},{\"texto\":\"se entedia com sessões monótonas em que nada no enredo ou na atmosfera estimula\",\"tema_origem\":\"NEG-C\"},{\"texto\":\"se incomoda com obras que glamurizam humilhações e abusos no ambiente de trabalho\",\"tema_origem\":\"NEG-D\"},{\"texto\":\"se incomoda com o discurso de que mudar o visual resolve tudo\",\"tema_origem\":\"NEG-E\"}],\"sem_condicao\":[]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4335,
+    "completion_tokens": 342
+   },
+   "ts": "2027-01-01T09:40:41+00:00"
+  },
+  {
+   "estagio": "alvos_condicoes",
+   "system_sha256": "5b26a80bde5092069efe16c8c4e2ba3a80ef9588bd6a157523be74e90b390d8c",
+   "user_sha256": "7aa452f1e0fb16710cf12a06a406429d5049063f9edd8f014cc5b03ab1ec57b4",
+   "texto": "{\"vale_a_pena\":\":[{\",\"texto\":\"aprecia uma figura de autoridade marcante, de presença dominante e cativante entre rigor e fraqueza\",\"tema_origem\":\"POS-A\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4754,
+    "completion_tokens": 50
+   },
+   "ts": "2027-01-01T09:40:44+00:00"
+  }
+ ],
+ "n_chamadas": 7
+}

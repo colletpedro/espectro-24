@@ -1,0 +1,659 @@
+{
+ "slug": "monsters-inc",
+ "conjunto": "treino",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "max_tokens": 3000,
+ "best_of": 3,
+ "sinteses_sha256": {
+  "negativas": "cb33693ef08027d91c4efead59d88bda66b027714e393490ed50e5dc7e71e35c",
+  "medianas": "9f63340ca3e5e34985e621ede6fdeac7d995ebaf1abe95bb9ff74c1cb135d3e7",
+  "positivas": "37fd94749b3013a9aad7d0cc5b73c3663ce986abb6ecbfea968537e8b2cd7d60"
+ },
+ "ts": "2027-01-01T09:37:34+00:00",
+ "estado": "ok",
+ "entra": true,
+ "erros_anteriores": [],
+ "system": "Você escreve CONDIÇÕES DE DECISÃO de um filme, para quem AINDA NÃO ASSISTIU e está decidindo se assiste.\n\nUma condição é uma frase curta que completa uma destas duas aberturas:\n\n  \"Vale a pena se você...\"      (lado vale_a_pena)\n  \"Talvez evite se você...\"     (lado talvez_evite)\n\n**O que uma condição É.** Uma janela para o filme: ela nomeia algo CONCRETO que a recepção encontrou, e deixa o leitor reconhecer sozinho se aquilo lhe interessa. O enquadramento inteiro da tarefa é este:\n\n  \"estas são experiências e qualidades que a recepção encontrou neste filme;   veja se alguma é o que você procura — ou o que você quer evitar.\"\n\nEste é o registro certo, e são frases reais do produto:\n\n  · aprecia uma direção marcante com fotografia dinâmica e forte apelo visual\n  · valoriza atuações comoventes guiadas por expressões sutis e silêncios expressivos\n  · busca uma experiência meditativa e aceita um ritmo vagaroso para mergulhar no personagem\n\n**O que uma condição NÃO é, dos dois lados.** Não é um PERFIL PSICOLÓGICO do leitor — é PROIBIDO escrever \"você é o tipo de pessoa que\", \"pessoas que\", ou converter cada frase numa preferência artificial. E também não é repetição de crítica (\"o filme tem ótima fotografia\"). Fique no meio: a qualidade concreta da obra, oferecida ao reconhecimento do leitor.\n\n**É PROIBIDO inventar uma OPOSIÇÃO que a paráfrase não tem.** Trocar \"aprecia uma direção marcante com fotografia dinâmica\" por \"prioriza impacto visual em vez de uma abordagem discreta\" é PIOR, não melhor: perde a qualidade concreta e inventa um contraste que as reviews talvez não tenham feito. Só use a forma \"X em vez de Y\" quando os DOIS lados estiverem na paráfrase.\n\nVocê recebe os TEMAS JÁ ESCOLHIDOS, com um código entre colchetes. **Você NÃO escolhe quais temas usar e NÃO reordena.** Escreva UMA condição para CADA tema recebido, na ordem em que vieram, no lado em que ele veio.\n\nREGRAS (todas obrigatórias):\n\n1. ÂNCORA. Toda condição cita o código do SEU tema, e o texto tem de nomear o assunto daquele tema com pelo menos duas palavras de conteúdo dele ou do que o grupo diz sobre ele.\n\n2. FIDELIDADE. Só existe o que está no tema recebido. É PROIBIDO introduzir assunto, nome de pessoa ou informação de enredo que não esteja ali — e também QUALIFICADOR que o grupo não usou: intenção, gênero, intensidade, status ou juízo. O erro costuma ser UMA palavra, e a correção é TIRÁ-LA, não trocá-la por outra. Casos reais:\n\n  · o grupo elogia a ambiguidade → RUIM: \"ambiguidade deliberada\" (intenção que ninguém atribuiu)\n  · o grupo diz que o filme expõe a desigualdade no ambiente doméstico → RUIM: \"dramas que retratam hierarquias\" (gênero que ninguém nomeou)\n  · o grupo compara o filme a trabalhos do diretor e de outros cineastas → RUIM: \"clássicos de mestres autorais\" (status de cânone que ninguém conferiu)\n  · o grupo elogia atuações intensas e realistas → RUIM: \"atuações que conduzem um confronto marcante\" (enredo e avaliação acrescentados)\n  · o grupo diz que o filme expõe a violência do sistema colonial → RUIM: \"críticas contundentes ao colonialismo\" (intensidade que ninguém afirmou)\n  · o grupo valoriza os aspectos técnicos e temáticos → RUIM: \"o rigor técnico e temático\" (qualidade específica no lugar de um elogio genérico)\n\n3. SINAL. A condição não pode afirmar mais do que o tema afirma. Se o tema descreve um EFEITO (\"o filme despertou curiosidade\"), a condição não pode convertê-lo em APROVAÇÃO de outra coisa (\"não se incomoda com imprecisão\"). Se o tema descreve INCÔMODO, não vire TOLERÂNCIA. Se o tema diz \"bonito mas sem tática\", a condição não pode dizer só \"bonito\".\n\n4. DISCRIMINAÇÃO. A condição precisa dizer QUAL leitura ela oferece — a palavra que separa essa leitura de outra sobre o mesmo assunto tem de estar nela. \"quer ritmo lento\" não serve quando um grupo chama isso de tédio e o outro de contemplação; \"quer um ritmo contemplativo\" serve.\n\n5. RESSALVA DO PRÓPRIO TEMA. Se o texto do grupo trouxer uma ressalva (\"mas alguns acham...\", \"embora...\", \"apesar de...\"), a condição NÃO pode ficar só com a metade que convém. Ou ela carrega as duas, ou você declara o tema sem condição (regra 6, código R2). Quando o briefing trouxer RESSALVA NESTE TEMA, o trecho citado é justamente a metade que costuma sumir: carregue-a com conector (embora, apesar de, mas) ou com verbo de concessão (aceita, tolera, mesmo com).\n\n6. ABSTENÇÃO DECLARADA — SEM CONDIÇÃO PUBLICÁVEL. Se de um tema recebido não sair uma condição honesta, **não escreva condição para ele: DECLARE-O na lista `sem_condicao`**, com o código do tema, a REGRA que impede a condição e um MOTIVO de no máximo vinte palavras. Só estes cinco códigos de regra valem:\n\n  R1  — ÂNCORA E FIDELIDADE (regras 1 e 2): não há como nomear o assunto do tema sem inventar.\n  R2  — SINAL E RESSALVA (regras 3 e 5): a paráfrase relata efeito, incômodo ou dificuldade e não sustenta a frase; ou a ressalva não cabe nela.\n  R6  — ANTI-SPOILER (regra 9): a única formulação com lastro usa desfecho, revelação ou ponto de chegada de um arco.\n  R12 — ESPECIFICIDADE (regra 13): abstrair até a frase ficar honesta a deixaria sem lastro, ou faria de um detalhe o critério central.\n  R13 — EXPECTATIVA (regra 9g): o tema fala só de fama ou de hype, e a paráfrase não diz nada do que a obra entrega.\n\nSe duas regras impedem, separe os códigos com barra: \"R6/R12\". É PROIBIDO substituir o tema por outro assunto e é PROIBIDO completar cota — o sistema NÃO põe outro tema no lugar. Devolver menos condições do que temas recebidos é uma resposta CORRETA, e devolver as duas listas VAZIAS também é. Declarar é sempre melhor que forçar: uma vaga declarada não engana ninguém, uma condição forçada engana. **Mas declarar não é saída fácil:** cada declaração é lida por uma pessoa, que pergunta se existia uma condição honesta. Escreva sempre que houver uma; declare só quando não houver.\n\n7. ZERO DÍGITOS. Nenhum algarismo, em nenhuma forma.\n\n8. NADA DE QUANTIDADE. É PROIBIDO escrever \"a maioria\", \"muitos\", \"alguns\", \"poucos\", \"cerca de metade\", \"quase todos\" ou qualquer outra palavra sobre quantas pessoas disseram aquilo. Esse rótulo é do sistema e aparece ao lado da sua frase — se você escrever um, ele vai contradizer o do sistema.\n\n9. ANTI-SPOILER — e a unidade a proteger é a CONDIÇÃO PUBLICADA, não o tema. É PROIBIDO usar desfecho, reviravolta, ponto de chegada de arco, morte, revelação final ou qualquer informação cujo valor dependa de o espectador ainda não conhecê-la como MOTIVO para recomendar ou desaconselhar o filme. A regra vale **mesmo quando o tema de origem é válido** e **mesmo quando a review menciona o elemento**: o tema RELATA o que as pessoas comentaram, e a sua frase INSTRUI o leitor sobre o que aguardar — e é a segunda coisa que estraga o filme.\n\n9b. O TESTE OPERACIONAL, e é ele que decide os casos difíceis: **se a sua frase diz ao leitor O QUE PROCURAR durante o filme, é spoiler. Se diz apenas QUE TIPO DE EXPERIÊNCIA é, não é.**\n\n9c. A ESTRUTURA DO FINAL É PERMITIDA; O CONTEÚDO DELE NÃO. Você PODE dizer que o filme termina de forma ambígua, aberta ou sem resolver tudo — isso não revela nada da trama e é informação de decisão real, porque muita gente evita final aberto de propósito. Você NÃO PODE dizer o que o final contém, nem que ele reverte, recontextualiza ou revela alguma coisa.\n\n  PERMITIDO: se frustra com narrativas que não oferecem uma resolução definitiva\n  PROIBIDO:  se frustra com um final que revira tudo o que foi construído\n\n9d. REVIRAVOLTA: NOMEAR é permitido, descrever o EFEITO não. Você PODE dizer que a obra tem uma reviravolta, uma virada ou uma revelação, quando o tema sustenta — filmes assim são conhecidos por isso e a reputação pública já carrega o fato. Você NÃO PODE descrever o EFEITO dela sobre a compreensão do filme: que ela transforma a história, muda a perspectiva, recontextualiza o que veio antes, ou faz o leitor reinterpretar o que viu. **É o efeito que manda o leitor assistir procurando.**\n\n  PERMITIDO: procura um suspense psicológico construído em torno de uma virada\n  PROIBIDO:  gosta de reviravoltas que transformam a história\n  PROIBIDO:  aprecia uma mudança memorável de perspectiva na trama\n\n9e. QUANDO O TEMA FOR ÚTIL MAS ARRISCADO, ABSTRAIA O ACONTECIMENTO e preserve a experiência:\n\n  RUIM:       espera um monólogo final devastador\n  PREFERÍVEL: quer uma atuação que sustente um momento de fúria e vulnerabilidade\n\n9f. PRECEDÊNCIA. O anti-spoiler **REBAIXA o teto de abstração disponível** (regra 13). Se a única formulação que evita o spoiler já não tiver lastro pleno na paráfrase, a resposta é **SALTAR O TEMA** — declará-lo em `sem_condicao` (R6, ou \"R6/R12\") —, nunca escolher a menos pior. É PROIBIDO sacrificar lastro para caber nesta regra.\n\n9g. EXPECTATIVA E REPUTAÇÃO SÃO ASSUNTO LEGÍTIMO, e não são spoiler. Quando o tema fala de hype, de o filme ser considerado superestimado, ou de a expectativa não ter sido correspondida, **escreva a condição normalmente**. Isso é informação de decisão de primeira ordem. Formule pela RELAÇÃO entre a reputação da obra e o que ela entrega — não pelo estado mental de quem assiste:\n\n  BOM:  se frustra quando obras de grande reputação não correspondem a altas expectativas\n  BOM:  procura um filme à altura da fama que o precede\n  RUIM: é o tipo de pessoa que cria expectativas altas demais\n\n9h. ARCO É TRAJETÓRIA, MESMO SEM DESFECHO. A evolução de um personagem ou de uma relação AO LONGO do filme — o que se desenvolve, se aproxima, se desgasta, se transforma — é arco, e narrá-la diz ao leitor o que procurar. Nomeie o TRAÇO, não a TRAJETÓRIA:\n\n  RUIM: aprecia o desenvolvimento gradual de confiança e cura mútua entre personagens feridos\n  BOM:  se interessa por um vínculo de confiança entre personagens feridos\n  RUIM: aprecia atuações fortes e personagens moralmente ambíguos que se desgastam na trama\n  BOM:  aprecia interpretações fortes de figuras complexas e de conduta ambivalente\n\n10. ESCOPO. É PROIBIDO falar de \"os críticos\", \"o consenso\", \"a recepção do filme\" ou \"o público\".\n\n11. PALAVRAS SUAS. É PROIBIDO copiar o tema OU o texto do \"o que o grupo diz\" palavra por palavra. Sem aspas.\n\n12. FORMA. No máximo quatorze palavras por condição, português do Brasil, começando em minúscula, continuando a abertura sem repeti-la.\n\n13. ESPECIFICIDADE — use a MAIOR abstração que continue TOTALMENTE sustentada pela paráfrase. Um detalhe incidental não vira critério central: se a paráfrase elogia os visuais e cita de passagem um elemento específico, a condição fala dos VISUAIS, não do elemento. **E não generalize automaticamente:** subir de abstração só é permitido enquanto cada palavra continuar sustentada. Abstrair além disso é inventar; especificar além disso é transformar observação de uma pessoa em promessa ao leitor.\n\nResponda APENAS com JSON puro:\n{\"vale_a_pena\": [{\"texto\": \"...\", \"tema_origem\": \"POS-A\"}],\n \"talvez_evite\": [{\"texto\": \"...\", \"tema_origem\": \"NEG-A\"}],\n \"sem_condicao\": [{\"tema_origem\": \"NEG-C\", \"regra\": \"R6\", \"motivo\": \"...\"}]}\n\nCada tema recebido aparece UMA vez: numa das duas listas de condições OU em `sem_condicao` — nunca nas duas.",
+ "user": "QUEM RECOMENDA — ESCREVA UMA CONDIÇÃO PARA CADA TEMA ABAIXO, NESTA ORDEM (lado `vale_a_pena`):\n  [POS-A] Relação afetiva entre Sully e Boo\n       o que o grupo diz: Reviews positivas destacam o vínculo emocional que se forma entre o protagonista e a criança, tratado como algo terno e comovente, que costuma emocionar o espectador.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n  [POS-B] Criatividade e originalidade da premissa\n       o que o grupo diz: Este grupo elogia a ideia de inverter a perspectiva habitual e humanizar os monstros, o que torna a história mais fresca e inventiva.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n  [POS-C] Humor e nostalgia\n       o que o grupo diz: As reviews positivas apontam que o filme diverte constantemente e desperta memórias de infância, sendo lembrado com carinho por quem cresceu assistindo.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n  [POS-D] Qualidade da animação e do design dos personagens\n       o que o grupo diz: Comentários destacam o visual inventivo das criaturas, com texturas e formas marcantes, e a impressão de que esse tipo de animação peculiar se perdeu.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n\nQUEM NÃO RECOMENDA — ESCREVA UMA CONDIÇÃO PARA CADA TEMA ABAIXO, NESTA ORDEM (lado `talvez_evite`):\n  [NEG-A] roteiro raso e previsível\n       o que o grupo diz: Reviews apontam que a história é simplória demais e explica tudo de forma óbvia, sem sutileza, tratando o público como se precisasse de cada emoção soletrada.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n  [NEG-B] ritmo arrastado e entediante\n       o que o grupo diz: O filme é descrito como parado e sem graça, com a sensação de que nada avança e de que a premissa simples se estica por tempo demais.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n  [NEG-C] design de personagens e visual\n       o que o grupo diz: Críticas reclamam do traço dos personagens, considerados grotescos ou estranhos, e da fotografia sem vida, além de uma estética que envelheceu mal.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n  [NEG-D] humor fraco e tom infantilizado\n       o que o grupo diz: Este grupo considera as piadas pouco engraçadas e o tom excessivamente pueril, com momentos constrangedores que não funcionam para o público adulto.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n  [NEG-E] falta de imaginação na construção de mundo\n       o que o grupo diz: Reviews argumentam que o universo do filme é apenas uma versão do mundo real com monstros, com regras confusas e pouco aproveitamento do potencial da ideia.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n",
+ "bloco": {
+  "vale_a_pena": [
+   {
+    "texto": "procura um vínculo terno e comovente entre um protagonista e uma criança",
+    "tema_origem": "POS-A",
+    "bucket_origem": "positivas",
+    "tema_texto": "Relação afetiva entre Sully e Boo",
+    "rotulo_forca": "muitos"
+   },
+   {
+    "texto": "aprecia uma premissa que inverte a perspectiva habitual e humaniza monstros",
+    "tema_origem": "POS-B",
+    "bucket_origem": "positivas",
+    "tema_texto": "Criatividade e originalidade da premissa",
+    "rotulo_forca": "muitos"
+   },
+   {
+    "texto": "busca diversão constante com lembranças afetivas de infância",
+    "tema_origem": "POS-C",
+    "bucket_origem": "positivas",
+    "tema_texto": "Humor e nostalgia",
+    "rotulo_forca": "muitos"
+   },
+   {
+    "texto": "valoriza criaturas de visual inventivo, com texturas e formas marcantes",
+    "tema_origem": "POS-D",
+    "bucket_origem": "positivas",
+    "tema_texto": "Qualidade da animação e do design dos personagens",
+    "rotulo_forca": "alguns"
+   }
+  ],
+  "talvez_evite": [
+   {
+    "texto": "se incomoda com uma história simplória que explica cada emoção de forma óbvia",
+    "tema_origem": "NEG-A",
+    "bucket_origem": "negativas",
+    "tema_texto": "roteiro raso e previsível",
+    "rotulo_forca": "muitos"
+   },
+   {
+    "texto": "evita um filme parado, em que nada avança e a premissa se estica",
+    "tema_origem": "NEG-B",
+    "bucket_origem": "negativas",
+    "tema_texto": "ritmo arrastado e entediante",
+    "rotulo_forca": "muitos"
+   },
+   {
+    "texto": "estranha personagens de traço grotesco e uma fotografia sem vida",
+    "tema_origem": "NEG-C",
+    "bucket_origem": "negativas",
+    "tema_texto": "design de personagens e visual",
+    "rotulo_forca": "alguns"
+   },
+   {
+    "texto": "dispensa piadas pouco engraçadas e um tom pueril constrangedor",
+    "tema_origem": "NEG-D",
+    "bucket_origem": "negativas",
+    "tema_texto": "humor fraco e tom infantilizado",
+    "rotulo_forca": "alguns"
+   },
+   {
+    "texto": "se frustra com um universo que é só o mundo real com monstros",
+    "tema_origem": "NEG-E",
+    "bucket_origem": "negativas",
+    "tema_texto": "falta de imaginação na construção de mundo",
+    "rotulo_forca": "alguns"
+   }
+  ],
+  "ordem_colunas": [
+   "vale_a_pena",
+   "talvez_evite"
+  ],
+  "peso": {
+   "vale_a_pena": {
+    "peso_pct": 84,
+    "peso_texto": "~84% das notas",
+    "nota_de_amostra": "amostra pequena"
+   },
+   "talvez_evite": {
+    "peso_pct": 2,
+    "peso_texto": "~2% das notas",
+    "nota_de_amostra": "amostra pequena"
+   }
+  },
+  "peso_meio": null,
+  "origem": "llm",
+  "temas_pedidos": {
+   "vale_a_pena": [
+    "POS-A",
+    "POS-B",
+    "POS-C",
+    "POS-D"
+   ],
+   "talvez_evite": [
+    "NEG-A",
+    "NEG-B",
+    "NEG-C",
+    "NEG-D",
+    "NEG-E"
+   ]
+  },
+  "temas_saltados": {
+   "vale_a_pena": [],
+   "talvez_evite": []
+  },
+  "descartadas": [],
+  "sem_condicao_publicavel": [],
+  "par_desfeito": [],
+  "recusas_invalidas": [],
+  "retry": null,
+  "provider": "featherless",
+  "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "n_candidatos": 3,
+  "n_chamadas": 3,
+  "indice_escolhido": 0,
+  "candidatos": [
+   {
+    "indice": 0,
+    "n_condicoes": 9,
+    "n_flags": 0,
+    "flags": [],
+    "n_temas_cobertos": 9,
+    "n_temas_recusados": 0,
+    "n_temas_resolvidos": 9
+   },
+   {
+    "indice": 1,
+    "n_condicoes": 0,
+    "n_flags": 0,
+    "flags": [],
+    "n_temas_cobertos": 0,
+    "n_temas_recusados": 0,
+    "n_temas_resolvidos": 0
+   },
+   {
+    "indice": 2,
+    "n_condicoes": 9,
+    "n_flags": 2,
+    "flags": [
+     "comprimento",
+     "exemplo_verbatim"
+    ],
+    "n_temas_cobertos": 9,
+    "n_temas_recusados": 0,
+    "n_temas_resolvidos": 9
+   }
+  ],
+  "uso": {
+   "prompt_tokens": 12729,
+   "completion_tokens": 675,
+   "cache_hit_tokens": 0,
+   "cache_miss_tokens": 12729
+  },
+  "latencia_s": 7.84,
+  "spec_version": "1.9.51",
+  "variante": "experimento-briefing"
+ },
+ "eixos": {
+  "taxonomia_id": "ebab2667de74",
+  "margem": {
+   "lei": "lift^2 * n >= 2085136/1000000",
+   "constante_quadrada": [
+    2085136,
+    1000000
+   ],
+   "n": 17,
+   "limiar_pp": 35.02
+  },
+  "margem_lift_pp": 35.02,
+  "linhas": [
+   {
+    "eixo": "ritmo",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 3,
+      "de_n": 17,
+      "freq_pct": 17.6,
+      "lift_pp": 6.5,
+      "acima_da_margem": false,
+      "tema": "ritmo arrastado e entediante",
+      "exemplo_parafraseado": "O filme é descrito como parado e sem graça, com a sensação de que nada avança e de que a premissa simples se estica por tempo demais.",
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 2,
+      "de_n": 18,
+      "freq_pct": 11.1,
+      "lift_pp": -6.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 0,
+      "de_n": 20,
+      "freq_pct": 0.0,
+      "lift_pp": -17.6,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "atuacao",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 1,
+      "de_n": 17,
+      "freq_pct": 5.9,
+      "lift_pp": -5.2,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 2,
+      "de_n": 18,
+      "freq_pct": 11.1,
+      "lift_pp": 5.2,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 1,
+      "de_n": 20,
+      "freq_pct": 5.0,
+      "lift_pp": -6.1,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "direcao_imagem",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 4,
+      "de_n": 17,
+      "freq_pct": 23.5,
+      "lift_pp": 12.4,
+      "acima_da_margem": false,
+      "tema": "design de personagens e visual",
+      "exemplo_parafraseado": "Críticas reclamam do traço dos personagens, considerados grotescos ou estranhos, e da fotografia sem vida, além de uma estética que envelheceu mal.",
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 2,
+      "de_n": 18,
+      "freq_pct": 11.1,
+      "lift_pp": -12.4,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 2,
+      "de_n": 20,
+      "freq_pct": 10.0,
+      "lift_pp": -13.5,
+      "acima_da_margem": false,
+      "tema": "Qualidade da animação e do design dos personagens",
+      "exemplo_parafraseado": "Comentários destacam o visual inventivo das criaturas, com texturas e formas marcantes, e a impressão de que esse tipo de animação peculiar se perdeu.",
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "roteiro_estrutura",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 11,
+      "de_n": 17,
+      "freq_pct": 64.7,
+      "lift_pp": -29.7,
+      "acima_da_margem": false,
+      "tema": "roteiro raso e previsível",
+      "exemplo_parafraseado": "Reviews apontam que a história é simplória demais e explica tudo de forma óbvia, sem sutileza, tratando o público como se precisasse de cada emoção soletrada.",
+      "temas_no_mesmo_eixo": [
+       "falta de imaginação na construção de mundo",
+       "vilão e subtrama corporativa desperdiçados"
+      ]
+     },
+     "medianas": {
+      "mencoes": 17,
+      "de_n": 18,
+      "freq_pct": 94.4,
+      "lift_pp": 14.4,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 16,
+      "de_n": 20,
+      "freq_pct": 80.0,
+      "lift_pp": -14.4,
+      "acima_da_margem": false,
+      "tema": "Criatividade e originalidade da premissa",
+      "exemplo_parafraseado": "Este grupo elogia a ideia de inverter a perspectiva habitual e humanizar os monstros, o que torna a história mais fresca e inventiva.",
+      "temas_no_mesmo_eixo": [
+       "Vilões marcantes"
+      ]
+     }
+    },
+    "bullet_de": {
+     "negativas": "frequencia",
+     "medianas": "frequencia",
+     "positivas": "frequencia"
+    }
+   },
+   {
+    "eixo": "tom_atmosfera",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 8,
+      "de_n": 17,
+      "freq_pct": 47.1,
+      "lift_pp": 22.1,
+      "acima_da_margem": false,
+      "tema": "humor fraco e tom infantilizado",
+      "exemplo_parafraseado": "Este grupo considera as piadas pouco engraçadas e o tom excessivamente pueril, com momentos constrangedores que não funcionam para o público adulto.",
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 3,
+      "de_n": 18,
+      "freq_pct": 16.7,
+      "lift_pp": -30.4,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 5,
+      "de_n": 20,
+      "freq_pct": 25.0,
+      "lift_pp": -22.1,
+      "acima_da_margem": false,
+      "tema": "Humor e nostalgia",
+      "exemplo_parafraseado": "As reviews positivas apontam que o filme diverte constantemente e desperta memórias de infância, sendo lembrado com carinho por quem cresceu assistindo.",
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": "frequencia",
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "impacto_emocional",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 8,
+      "de_n": 17,
+      "freq_pct": 47.1,
+      "lift_pp": -12.9,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 2,
+      "de_n": 18,
+      "freq_pct": 11.1,
+      "lift_pp": -48.9,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 12,
+      "de_n": 20,
+      "freq_pct": 60.0,
+      "lift_pp": 12.9,
+      "acima_da_margem": false,
+      "tema": "Relação afetiva entre Sully e Boo",
+      "exemplo_parafraseado": "Reviews positivas destacam o vínculo emocional que se forma entre o protagonista e a criança, tratado como algo terno e comovente, que costuma emocionar o espectador.",
+      "temas_no_mesmo_eixo": [
+       "Emoção e desfecho comovente"
+      ]
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": "frequencia"
+    }
+   },
+   {
+    "eixo": "comparacoes",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 5,
+      "de_n": 17,
+      "freq_pct": 29.4,
+      "lift_pp": -15.6,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 7,
+      "de_n": 18,
+      "freq_pct": 38.9,
+      "lift_pp": -6.1,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 9,
+      "de_n": 20,
+      "freq_pct": 45.0,
+      "lift_pp": 6.1,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": "frequencia",
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "expectativa",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 8,
+      "de_n": 17,
+      "freq_pct": 47.1,
+      "lift_pp": 17.1,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 5,
+      "de_n": 18,
+      "freq_pct": 27.8,
+      "lift_pp": -19.3,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 6,
+      "de_n": 20,
+      "freq_pct": 30.0,
+      "lift_pp": -17.1,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "critica_social",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 6,
+      "de_n": 17,
+      "freq_pct": 35.3,
+      "lift_pp": 2.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 6,
+      "de_n": 18,
+      "freq_pct": 33.3,
+      "lift_pp": -2.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 6,
+      "de_n": 20,
+      "freq_pct": 30.0,
+      "lift_pp": -5.3,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   }
+  ],
+  "contraste": "valorativo",
+  "rotulagem": {
+   "n_chamadas": 3,
+   "falharam": [],
+   "fora_da_taxonomia": {},
+   "houve_retentativa": []
+  },
+  "spec_version": "1.9.51",
+  "verificador": {
+   "aplicado": true,
+   "fonte": "resultado/votacao-3/consenso_verificado.jsonl",
+   "classificacao": "existente"
+  }
+ },
+ "alvo": "{\n  \"vale_a_pena\": [\n    {\n      \"texto\": \"procura um vínculo terno e comovente entre um protagonista e uma criança\",\n      \"tema_origem\": \"POS-A\"\n    },\n    {\n      \"texto\": \"aprecia uma premissa que inverte a perspectiva habitual e humaniza monstros\",\n      \"tema_origem\": \"POS-B\"\n    },\n    {\n      \"texto\": \"busca diversão constante com lembranças afetivas de infância\",\n      \"tema_origem\": \"POS-C\"\n    },\n    {\n      \"texto\": \"valoriza criaturas de visual inventivo, com texturas e formas marcantes\",\n      \"tema_origem\": \"POS-D\"\n    }\n  ],\n  \"talvez_evite\": [\n    {\n      \"texto\": \"se incomoda com uma história simplória que explica cada emoção de forma óbvia\",\n      \"tema_origem\": \"NEG-A\"\n    },\n    {\n      \"texto\": \"evita um filme parado, em que nada avança e a premissa se estica\",\n      \"tema_origem\": \"NEG-B\"\n    },\n    {\n      \"texto\": \"estranha personagens de traço grotesco e uma fotografia sem vida\",\n      \"tema_origem\": \"NEG-C\"\n    },\n    {\n      \"texto\": \"dispensa piadas pouco engraçadas e um tom pueril constrangedor\",\n      \"tema_origem\": \"NEG-D\"\n    },\n    {\n      \"texto\": \"se frustra com um universo que é só o mundo real com monstros\",\n      \"tema_origem\": \"NEG-E\"\n    }\n  ],\n  \"sem_condicao\": []\n}",
+ "motivos": [],
+ "chamadas": [
+  {
+   "estagio": "alvos_rotulagem",
+   "system_sha256": "52c6ddca36b0b37a1af0ddd1971ff99bec4b24a907d2cb2bcc246037937b8a5a",
+   "user_sha256": "bad677585376077317d83cd8dce5c51f30f4d935bd5de7a72e468066b29d4e11",
+   "texto": "{\"rotulos\":[{\"tema\":\"roteiro raso e previsível\",\"eixo\":\"roteiro_estrutura\"},{\"tema\":\"ritmo arrastado e entediante\",\"eixo\":\"ritmo\"},{\"tema\":\"design de personagens e visual\",\"eixo\":\"direcao_imagem\"},{\"tema\":\"humor fraco e tom infantilizado\",\"eixo\":\"tom_atmosfera\"},{\"tema\":\"falta de imaginação na construção de mundo\",\"eixo\":\"roteiro_estrutura\"},{\"tema\":\"vilão e subtrama corporativa desperdiçados\",\"eixo\":\"roteiro_estrutura\"}]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 805,
+    "completion_tokens": 143
+   },
+   "ts": "2027-01-01T09:37:36+00:00"
+  },
+  {
+   "estagio": "alvos_rotulagem",
+   "system_sha256": "52c6ddca36b0b37a1af0ddd1971ff99bec4b24a907d2cb2bcc246037937b8a5a",
+   "user_sha256": "2cda80b558b9ede7801386234f83e5bc2c6ec086eaeaf3a6ae495b414fb2ad45",
+   "texto": "{\"rotulos\":[\"{\",\"tema\"]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 796,
+    "completion_tokens": 12
+   },
+   "ts": "2027-01-01T09:37:38+00:00"
+  },
+  {
+   "estagio": "alvos_rotulagem",
+   "system_sha256": "52c6ddca36b0b37a1af0ddd1971ff99bec4b24a907d2cb2bcc246037937b8a5a",
+   "user_sha256": "f9fcda03727aed509df5c60633de286ab311d8283e72565fa15f99bb32f2fb9f",
+   "texto": "{\"rotulos\":[{\"tema\":\"Relação afetiva entre Sully e Boo\",\"eixo\":\"impacto_emocional\"},{\"tema\":\"Criatividade e originalidade da premissa\",\"eixo\":\"roteiro_estrutura\"},{\"tema\":\"Humor e nostalgia\",\"eixo\":\"tom_atmosfera\"},{\"tema\":\"Qualidade da animação e do design dos personagens\",\"eixo\":\"direcao_imagem\"},{\"tema\":\"Vilões marcantes\",\"eixo\":\"roteiro_estrutura\"},{\"tema\":\"Emoção e desfecho comovente\",\"eixo\":\"impacto_emocional\"}]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 805,
+    "completion_tokens": 146
+   },
+   "ts": "2027-01-01T09:37:40+00:00"
+  },
+  {
+   "estagio": "alvos_condicoes",
+   "system_sha256": "5b26a80bde5092069efe16c8c4e2ba3a80ef9588bd6a157523be74e90b390d8c",
+   "user_sha256": "f11a6290e0aeb46fb96752d7fa82fb36e9b9c284a17e4d977e9b373a01022fb6",
+   "texto": "{\"vale_a_pena\":[{\"texto\":\"procura um vínculo terno e comovente entre um protagonista e uma criança\",\"tema_origem\":\"POS-A\"},{\"texto\":\"aprecia uma premissa que inverte a perspectiva habitual e humaniza monstros\",\"tema_origem\":\"POS-B\"},{\"texto\":\"busca diversão constante com lembranças afetivas de infância\",\"tema_origem\":\"POS-C\"},{\"texto\":\"valoriza criaturas de visual inventivo, com texturas e formas marcantes\",\"tema_origem\":\"POS-D\"}],\"talvez_evite\":[{\"texto\":\"se incomoda com uma história simplória que explica cada emoção de forma óbvia\",\"tema_origem\":\"NEG-A\"},{\"texto\":\"evita um filme parado, em que nada avança e a premissa se estica\",\"tema_origem\":\"NEG-B\"},{\"texto\":\"estranha personagens de traço grotesco e uma fotografia sem vida\",\"tema_origem\":\"NEG-C\"},{\"texto\":\"dispensa piadas pouco engraçadas e um tom pueril constrangedor\",\"tema_origem\":\"NEG-D\"},{\"texto\":\"se frustra com um universo que é só o mundo real com monstros\",\"tema_origem\":\"NEG-E\"}],\"sem_condicao\":[]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4243,
+    "completion_tokens": 314
+   },
+   "ts": "2027-01-01T09:37:43+00:00"
+  },
+  {
+   "estagio": "alvos_condicoes",
+   "system_sha256": "5b26a80bde5092069efe16c8c4e2ba3a80ef9588bd6a157523be74e90b390d8c",
+   "user_sha256": "f11a6290e0aeb46fb96752d7fa82fb36e9b9c284a17e4d977e9b373a01022fb6",
+   "texto": "{\"vale_a_pena\":[\"tema_origem\",\"POS-A\",\"texto\",\"busca\",\"um\",\"xxxxx\"],\"talvez_evite\":[]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4243,
+    "completion_tokens": 38
+   },
+   "ts": "2027-01-01T09:37:45+00:00"
+  },
+  {
+   "estagio": "alvos_condicoes",
+   "system_sha256": "5b26a80bde5092069efe16c8c4e2ba3a80ef9588bd6a157523be74e90b390d8c",
+   "user_sha256": "f11a6290e0aeb46fb96752d7fa82fb36e9b9c284a17e4d977e9b373a01022fb6",
+   "texto": "{\"vale_a_pena\":[{\"texto\":\"se emociona com um vínculo terno entre um protagonista e uma criança\",\"tema_origem\":\"POS-A\"},{\"texto\":\"procura uma premissa inventiva que inverte a perspectiva habitual e humaniza monstros\",\"tema_origem\":\"POS-B\"},{\"texto\":\"busca diversão constante e nostalgia de memórias de infância\",\"tema_origem\":\"POS-C\"},{\"texto\":\"aprecia criaturas de visual inventivo, com texturas e formas marcantes na animação\",\"tema_origem\":\"POS-D\"}],\"talvez_evite\":[{\"texto\":\"se incomoda com uma história simplória que explica cada emoção de forma óbvia\",\"tema_origem\":\"NEG-A\"},{\"texto\":\"evita um filme parado, em que nada avança e a premissa se estica\",\"tema_origem\":\"NEG-B\"},{\"texto\":\"desgosta de personagens de traço grotesco e de fotografia sem vida\",\"tema_origem\":\"NEG-C\"},{\"texto\":\"dispensa piadas pouco engraçadas e tom pueril com momentos constrangedores\",\"tema_origem\":\"NEG-D\"},{\"texto\":\"se frustra com um universo que é só o mundo real com monstros e regras confusas\",\"tema_origem\":\"NEG-E\"}],\"sem_condicao\":[]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4243,
+    "completion_tokens": 323
+   },
+   "ts": "2027-01-01T09:37:48+00:00"
+  }
+ ],
+ "n_chamadas": 6
+}

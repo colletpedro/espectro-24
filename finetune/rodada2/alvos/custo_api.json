@@ -1,0 +1,51 @@
+{
+ "ts": "2027-01-01T09:42:38+00:00",
+ "conferencia": {
+  "modelo": {
+   "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "created": 1792322457,
+   "model_class": "deepseek4-763b",
+   "preco_usd_por_token": {
+    "prompt": "0.000000225",
+    "completion": "0.0000009"
+   },
+   "concurrency_cost": 4
+  },
+  "plano_nome_na_api": "Request Pricing",
+  "saldo_usd": "14.474036499"
+ },
+ "teto_fase1_usd": "3.00",
+ "por_estagio": {
+  "piloto_sintese_api": {
+   "chamadas": 33,
+   "custo_usd": 0.052285983,
+   "sem_custo": 3
+  },
+  "teste_prompt_v1": {
+   "chamadas": 39,
+   "custo_usd": 0.068399919,
+   "sem_custo": 0
+  },
+  "teste_prompt_v2": {
+   "chamadas": 27,
+   "custo_usd": 0.043073961,
+   "sem_custo": 0
+  },
+  "alvos_sintese": {
+   "chamadas": 573,
+   "custo_usd": 0.953421771,
+   "sem_custo": 0
+  },
+  "alvos_rotulagem": {
+   "chamadas": 339,
+   "custo_usd": 0.0494517,
+   "sem_custo": 0
+  },
+  "alvos_condicoes": {
+   "chamadas": 430,
+   "custo_usd": 0.133856577,
+   "sem_custo": 0
+  }
+ },
+ "saldo_depois_usd": "14.295053613"
+}

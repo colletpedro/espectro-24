@@ -1,0 +1,5444 @@
+{
+ "gerado_por": "scripts/finetune/rodada2_alvos.py selecionar",
+ "ts": "2027-01-01T09:42:49+00:00",
+ "plano_sha256": "dbf9e33371e92683518f33ab0edd2a4394878296f337ebfaab797ed469e24f3e",
+ "itens_sha256": "ab928d43eddc3f961470b4292fc1ab9d52de3a5c4df6497cc3d4231df979a12d",
+ "contagem_entra": {
+  "validacao|original": 24,
+  "treino|original": 323,
+  "treino|reamostra_sobreposta": 47,
+  "treino|reamostra_nova": 27
+ },
+ "contagem_sai": {
+  "treino|original": 4
+ },
+ "motivos": {
+  "resposta_quebrada": 4
+ },
+ "medidas": {
+  "respostas": 603,
+  "quebradas": 48,
+  "itens_com_quebrada": 42,
+  "taxa_quebradas": 0.0796,
+  "sinteses": {
+   "por_estagio": {
+    "alvos_sintese": {
+     "respostas": 573,
+     "cortadas": 0
+    },
+    "piloto_sintese_api": {
+     "respostas": 30,
+     "cortadas": 0
+    }
+   },
+   "itens_com_queda": 0
+  },
+  "condicoes": {
+   "por_estagio": {
+    "alvos_rotulagem": {
+     "respostas": 339,
+     "cortadas": 0
+    },
+    "alvos_condicoes": {
+     "respostas": 430,
+     "cortadas": 0
+    }
+   },
+   "itens_com_queda": 0
+  },
+  "quantidade_residual": {
+   "itens": 58,
+   "temas": 67,
+   "temas_total": 2526,
+   "onde": [
+    {
+     "id": "longlegs__negativas__o",
+     "temas": 1
+    },
+    {
+     "id": "longlegs__positivas__o",
+     "temas": 1
+    },
+    {
+     "id": "the-godfather__positivas__o",
+     "temas": 1
+    },
+    {
+     "id": "12-angry-men__negativas__o",
+     "temas": 1
+    },
+    {
+     "id": "aliens__medianas__o",
+     "temas": 1
+    },
+    {
+     "id": "avengers-endgame__medianas__o",
+     "temas": 1
+    },
+    {
+     "id": "catch-me-if-you-can-2002__medianas__o",
+     "temas": 1
+    },
+    {
+     "id": "cats-2019__positivas__o",
+     "temas": 1
+    },
+    {
+     "id": "cidade-de-deus__medianas__o",
+     "temas": 1
+    },
+    {
+     "id": "cidade-de-deus__positivas__o",
+     "temas": 1
+    },
+    {
+     "id": "cinema-paradiso__medianas__o",
+     "temas": 2
+    },
+    {
+     "id": "cujo__negativas__o",
+     "temas": 2
+    },
+    {
+     "id": "cure__positivas__o",
+     "temas": 2
+    },
+    {
+     "id": "drive-my-car__medianas__o",
+     "temas": 1
+    },
+    {
+     "id": "elite-squad-the-enemy-within__positivas__o",
+     "temas": 1
+    },
+    {
+     "id": "fight-club__medianas__o",
+     "temas": 1
+    },
+    {
+     "id": "frozen-2013__medianas__o",
+     "temas": 2
+    },
+    {
+     "id": "good-will-hunting__positivas__o",
+     "temas": 1
+    },
+    {
+     "id": "inception__medianas__o",
+     "temas": 2
+    },
+    {
+     "id": "inglourious-basterds__medianas__o",
+     "temas": 1
+    },
+    {
+     "id": "inside-out-2-2024__negativas__o",
+     "temas": 1
+    },
+    {
+     "id": "inside-out-2-2024__medianas__o",
+     "temas": 1
+    },
+    {
+     "id": "inside-out-2-2024__positivas__o",
+     "temas": 1
+    },
+    {
+     "id": "interstellar__medianas__o",
+     "temas": 1
+    },
+    {
+     "id": "kung-fu-panda__medianas__o",
+     "temas": 1
+    },
+    {
+     "id": "la-haine__negativas__o",
+     "temas": 1
+    },
+    {
+     "id": "malcolm-x-1992__medianas__o",
+     "temas": 1
+    },
+    {
+     "id": "neighboring-sounds__positivas__o",
+     "temas": 1
+    },
+    {
+     "id": "oppenheimer-2023__negativas__o",
+     "temas": 1
+    },
+    {
+     "id": "parasite-2019__positivas__o",
+     "temas": 1
+    },
+    {
+     "id": "pearl-2022__negativas__o",
+     "temas": 1
+    },
+    {
+     "id": "porco-rosso__medianas__o",
+     "temas": 1
+    },
+    {
+     "id": "psycho__medianas__o",
+     "temas": 1
+    },
+    {
+     "id": "ratatouille__negativas__o",
+     "temas": 2
+    },
+    {
+     "id": "se7en__positivas__o",
+     "temas": 1
+    },
+    {
+     "id": "talk-to-me-2022__medianas__o",
+     "temas": 1
+    },
+    {
+     "id": "taxi-driver__medianas__o",
+     "temas": 1
+    },
+    {
+     "id": "taxi-driver__positivas__o",
+     "temas": 1
+    },
+    {
+     "id": "the-brutalist__positivas__o",
+     "temas": 1
+    },
+    {
+     "id": "the-godfather-part-ii__medianas__o",
+     "temas": 1
+    },
+    {
+     "id": "the-mask-1994__negativas__o",
+     "temas": 1
+    },
+    {
+     "id": "the-social-network__medianas__o",
+     "temas": 1
+    },
+    {
+     "id": "the-spongebob-movie-search-for-squarepants__medianas__o",
+     "temas": 1
+    },
+    {
+     "id": "the-spongebob-movie-search-for-squarepants__positivas__o",
+     "temas": 1
+    },
+    {
+     "id": "the-swimming-pool__negativas__o",
+     "temas": 1
+    },
+    {
+     "id": "the-turin-horse__negativas__o",
+     "temas": 1
+    },
+    {
+     "id": "the-wailing__negativas__o",
+     "temas": 1
+    },
+    {
+     "id": "the-wailing__medianas__o",
+     "temas": 1
+    },
+    {
+     "id": "toy-story__medianas__o",
+     "temas": 1
+    },
+    {
+     "id": "wonka__positivas__o",
+     "temas": 1
+    },
+    {
+     "id": "aliens__medianas__s",
+     "temas": 1
+    },
+    {
+     "id": "cure__medianas__s",
+     "temas": 1
+    },
+    {
+     "id": "do-the-right-thing__medianas__s",
+     "temas": 1
+    },
+    {
+     "id": "hereditary__medianas__n",
+     "temas": 3
+    },
+    {
+     "id": "im-still-here-2024__medianas__s",
+     "temas": 1
+    },
+    {
+     "id": "joker-folie-a-deux__positivas__n",
+     "temas": 1
+    },
+    {
+     "id": "malcolm-x-1992__positivas__s",
+     "temas": 2
+    },
+    {
+     "id": "the-hateful-eight__medianas__s",
+     "temas": 1
+    }
+   ]
+  }
+ },
+ "condicoes": {
+  "pendentes": [],
+  "entram": {
+   "treino": [
+    "12-angry-men",
+    "amelie",
+    "avengers-endgame",
+    "bruce-almighty",
+    "cure",
+    "despicable-me",
+    "eighth-grade",
+    "gravity-2013",
+    "im-still-here-2024",
+    "monsters-inc",
+    "spider-man-2",
+    "the-brutalist",
+    "the-hateful-eight",
+    "the-spongebob-movie-search-for-squarepants",
+    "the-wolf-of-wall-street",
+    "uncut-gems",
+    "wonka",
+    "zootopia"
+   ],
+   "validacao": [
+    "perfect-days-2023"
+   ]
+  },
+  "saem": {
+   "chinatown": [
+    "condicao_descartada",
+    "tema_sem_resposta"
+   ],
+   "goodfellas": [
+    "condicao_descartada",
+    "tema_sem_resposta",
+    "eixo_livre"
+   ],
+   "longlegs": [
+    "validar_bloco: longlegs: bloco sem nenhuma condição"
+   ],
+   "sinners-2025": [
+    "eixo_livre",
+    "r13_expectativa"
+   ],
+   "the-gentlemen": [
+    "condicao_descartada",
+    "tema_sem_resposta",
+    "eixo_livre"
+   ],
+   "the-godfather": [
+    "eixo_livre"
+   ],
+   "zama": [
+    "condicao_descartada",
+    "tema_sem_resposta",
+    "eixo_livre"
+   ],
+   "a-dogs-will": [
+    "condicao_descartada",
+    "tema_sem_resposta"
+   ],
+   "about-time": [
+    "condicao_descartada",
+    "tema_sem_resposta",
+    "eixo_livre"
+   ],
+   "aliens": [
+    "condicao_descartada",
+    "tema_sem_resposta",
+    "eixo_livre"
+   ],
+   "all-quiet-on-the-western-front-2022": [
+    "condicao_descartada",
+    "tema_sem_resposta"
+   ],
+   "arrival-2016": [
+    "condicao_descartada",
+    "tema_sem_resposta"
+   ],
+   "barbie": [
+    "condicao_descartada",
+    "tema_sem_resposta"
+   ],
+   "black-panther": [
+    "condicao_descartada",
+    "tema_sem_resposta"
+   ],
+   "black-swan": [
+    "condicao_descartada",
+    "tema_sem_resposta",
+    "eixo_livre"
+   ],
+   "bones-and-all": [
+    "condicao_descartada",
+    "tema_sem_resposta"
+   ],
+   "cars": [
+    "eixo_livre"
+   ],
+   "casablanca": [
+    "eixo_livre"
+   ],
+   "catch-me-if-you-can-2002": [
+    "condicao_descartada",
+    "tema_sem_resposta"
+   ],
+   "cats-2019": [
+    "condicao_descartada",
+    "par_desfeito",
+    "validar_bloco: cats-2019: coluna `vale_a_pena` VAZIA — bloqueio do filme, decisão humana (o código não completa a coluna com outro tema)"
+   ],
+   "cidade-de-deus": [
+    "eixo_livre"
+   ],
+   "cinema-paradiso": [
+    "eixo_livre"
+   ],
+   "coco-2017": [
+    "condicao_descartada",
+    "tema_sem_resposta"
+   ],
+   "cujo": [
+    "condicao_descartada",
+    "tema_sem_resposta"
+   ],
+   "dead-poets-society": [
+    "eixo_livre"
+   ],
+   "district-9": [
+    "condicao_descartada",
+    "tema_sem_resposta",
+    "eixo_livre"
+   ],
+   "do-the-right-thing": [
+    "condicao_descartada",
+    "tema_sem_resposta",
+    "eixo_livre"
+   ],
+   "drive-my-car": [
+    "condicao_descartada",
+    "tema_sem_resposta",
+    "eixo_livre"
+   ],
+   "dune-part-two": [
+    "condicao_descartada",
+    "tema_sem_resposta"
+   ],
+   "elite-squad-the-enemy-within": [
+    "condicao_descartada",
+    "tema_sem_resposta",
+    "eixo_livre"
+   ],
+   "everything-everywhere-all-at-once": [
+    "condicao_descartada",
+    "tema_sem_resposta",
+    "eixo_livre"
+   ],
+   "fight-club": [
+    "bucket_sem_alvo:positivas:resposta_quebrada"
+   ],
+   "finding-nemo": [
+    "condicao_descartada",
+    "tema_sem_resposta",
+    "eixo_livre"
+   ],
+   "frozen-2013": [
+    "bucket_sem_alvo:positivas:resposta_quebrada"
+   ],
+   "get-out-2017": [
+    "condicao_descartada",
+    "tema_sem_resposta",
+    "r13_expectativa"
+   ],
+   "gone-girl": [
+    "eixo_livre"
+   ],
+   "good-will-hunting": [
+    "condicao_descartada",
+    "tema_sem_resposta",
+    "eixo_livre"
+   ],
+   "happy-hour-2015-1": [
+    "eixo_livre"
+   ],
+   "hard-to-be-a-god": [
+    "eixo_livre"
+   ],
+   "hereditary": [
+    "eixo_livre"
+   ],
+   "inception": [
+    "eixo_livre"
+   ],
+   "inglourious-basterds": [
+    "condicao_descartada",
+    "tema_sem_resposta",
+    "eixo_livre"
+   ],
+   "inside-out-2-2024": [
+    "condicao_descartada",
+    "tema_sem_resposta",
+    "eixo_livre"
+   ],
+   "inside-out-2015": [
+    "eixo_livre",
+    "r13_expectativa"
+   ],
+   "interstellar": [
+    "condicao_descartada",
+    "tema_sem_resposta",
+    "r13_expectativa"
+   ],
+   "iron-man-2008": [
+    "condicao_descartada",
+    "tema_sem_resposta",
+    "eixo_livre"
+   ],
+   "it-2017": [
+    "condicao_descartada",
+    "tema_sem_resposta"
+   ],
+   "jaws": [
+    "condicao_descartada",
+    "tema_sem_resposta",
+    "eixo_livre"
+   ],
+   "john-wick": [
+    "eixo_livre"
+   ],
+   "joker-folie-a-deux": [
+    "validar_bloco: joker-folie-a-deux: bloco sem nenhuma condição"
+   ],
+   "kung-fu-panda": [
+    "condicao_descartada",
+    "tema_sem_resposta"
+   ],
+   "la-haine": [
+    "condicao_descartada",
+    "tema_sem_resposta"
+   ],
+   "mad-max-fury-road": [
+    "eixo_livre"
+   ],
+   "malcolm-x-1992": [
+    "condicao_descartada",
+    "tema_sem_resposta",
+    "eixo_livre"
+   ],
+   "marty-supreme": [
+    "condicao_descartada",
+    "tema_sem_resposta"
+   ],
+   "mean-girls": [
+    "condicao_descartada",
+    "tema_sem_resposta"
+   ],
+   "memories-of-murder": [
+    "validar_bloco: memories-of-murder: bloco sem nenhuma condição"
+   ],
+   "minority-report": [
+    "condicao_descartada",
+    "tema_sem_resposta",
+    "eixo_livre"
+   ],
+   "my-neighbor-totoro": [
+    "condicao_descartada",
+    "tema_sem_resposta",
+    "eixo_livre"
+   ],
+   "neighboring-sounds": [
+    "condicao_descartada",
+    "tema_sem_resposta",
+    "eixo_livre"
+   ],
+   "oppenheimer-2023": [
+    "condicao_descartada",
+    "tema_sem_resposta",
+    "eixo_livre"
+   ],
+   "parasite-2019": [
+    "bucket_sem_alvo:negativas:resposta_quebrada"
+   ],
+   "pearl-2022": [
+    "condicao_descartada",
+    "tema_sem_resposta",
+    "eixo_livre"
+   ],
+   "pinocchio-2022": [
+    "eixo_livre"
+   ],
+   "pirates-of-the-caribbean-the-curse-of-the-black-pearl": [
+    "condicao_descartada",
+    "tema_sem_resposta"
+   ],
+   "porco-rosso": [
+    "validar_bloco: porco-rosso: bloco sem nenhuma condição"
+   ],
+   "pride-prejudice": [
+    "condicao_descartada",
+    "tema_sem_resposta",
+    "eixo_livre"
+   ],
+   "princess-mononoke": [
+    "condicao_descartada",
+    "tema_sem_resposta",
+    "eixo_livre"
+   ],
+   "prisoners": [
+    "condicao_descartada",
+    "tema_sem_resposta"
+   ],
+   "psycho": [
+    "r13_expectativa"
+   ],
+   "ratatouille": [
+    "condicao_descartada",
+    "recusa_invalida",
+    "tema_sem_resposta",
+    "eixo_livre"
+   ],
+   "satantango": [
+    "condicao_descartada",
+    "tema_sem_resposta"
+   ],
+   "se7en": [
+    "validar_bloco: se7en: bloco sem nenhuma condição"
+   ],
+   "soul-2020": [
+    "condicao_descartada",
+    "eixo_livre"
+   ],
+   "speak-no-evil-2022": [
+    "validar_bloco: speak-no-evil-2022: bloco sem nenhuma condição"
+   ],
+   "spider-man-no-way-home": [
+    "eixo_livre"
+   ],
+   "talk-to-me-2022": [
+    "condicao_descartada",
+    "tema_sem_resposta"
+   ],
+   "taxi-driver": [
+    "validar_bloco: taxi-driver: bloco sem nenhuma condição"
+   ],
+   "tenet": [
+    "condicao_descartada",
+    "tema_sem_resposta",
+    "eixo_livre"
+   ],
+   "the-avengers-2012": [
+    "condicao_descartada",
+    "tema_sem_resposta"
+   ],
+   "the-cloud-capped-star": [
+    "eixo_livre"
+   ],
+   "the-conjuring": [
+    "condicao_descartada",
+    "tema_sem_resposta",
+    "eixo_livre"
+   ],
+   "the-departed": [
+    "condicao_descartada",
+    "tema_sem_resposta",
+    "eixo_livre"
+   ],
+   "the-devil-wears-prada": [
+    "condicao_descartada",
+    "tema_sem_resposta"
+   ],
+   "the-godfather-part-ii": [
+    "condicao_descartada",
+    "tema_sem_resposta",
+    "eixo_livre"
+   ],
+   "the-hangover": [
+    "bucket_sem_alvo:positivas:resposta_quebrada"
+   ],
+   "the-hunger-games": [
+    "condicao_descartada",
+    "tema_sem_resposta"
+   ],
+   "the-mask-1994": [
+    "condicao_descartada",
+    "tema_sem_resposta",
+    "eixo_livre"
+   ],
+   "the-northman": [
+    "condicao_descartada",
+    "tema_sem_resposta",
+    "eixo_livre"
+   ],
+   "the-shawshank-redemption": [
+    "condicao_descartada",
+    "tema_sem_resposta",
+    "eixo_livre",
+    "validar_bloco: the-shawshank-redemption: coluna `talvez_evite` VAZIA — bloqueio do filme, decisão humana (o código não completa a coluna com outro tema)"
+   ],
+   "the-social-network": [
+    "condicao_descartada",
+    "tema_sem_resposta",
+    "eixo_livre"
+   ],
+   "the-swimming-pool": [
+    "condicao_descartada",
+    "tema_sem_resposta",
+    "eixo_livre"
+   ],
+   "the-truman-show": [
+    "condicao_descartada",
+    "tema_sem_resposta",
+    "eixo_livre"
+   ],
+   "the-turin-horse": [
+    "condicao_descartada",
+    "tema_sem_resposta"
+   ],
+   "the-wailing": [
+    "validar_bloco: the-wailing: bloco sem nenhuma condição"
+   ],
+   "top-gun-maverick": [
+    "condicao_descartada",
+    "tema_sem_resposta",
+    "eixo_livre"
+   ],
+   "toy-story": [
+    "eixo_livre"
+   ],
+   "whiplash-2014": [
+    "condicao_descartada",
+    "tema_sem_resposta",
+    "eixo_livre"
+   ]
+  },
+  "motivos": {
+   "condicao_descartada": 66,
+   "tema_sem_resposta": 64,
+   "eixo_livre": 58,
+   "validar_bloco": 10,
+   "r13_expectativa": 5,
+   "par_desfeito": 1,
+   "bucket_sem_alvo": 4,
+   "recusa_invalida": 1
+  }
+ },
+ "entram": [
+  {
+   "id": "chinatown__negativas__o",
+   "slug": "chinatown",
+   "bucket": "negativas",
+   "conjunto": "validacao",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "19bef37cf9c31698543678c046ebbd8c41ef8b0471a0913f7a3d06711d14d5eb",
+   "alvo_sha256": "28008fd7cb99f8f258d68992b584cde04f31820c2206d7c9c4fcf29ff141b20b",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "chinatown__medianas__o",
+   "slug": "chinatown",
+   "bucket": "medianas",
+   "conjunto": "validacao",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "3204f906d1ef4a02b6b8453522726e74a1708d206c8008dcc5f71caa386bc097",
+   "alvo_sha256": "da7637bd7f5665d59b2d31dfb0ec685d79418de5440daf252c638500308ba714",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "chinatown__positivas__o",
+   "slug": "chinatown",
+   "bucket": "positivas",
+   "conjunto": "validacao",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "1495870291eb290be890bff6eb7029444cbbf3f1fe70cded8e0a9f8ba1dfad5c",
+   "alvo_sha256": "58e9c5dbce07dbeb09fd58f895232f54fa0d925a506d690bae7e6ae6f3807c75",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "goodfellas__negativas__o",
+   "slug": "goodfellas",
+   "bucket": "negativas",
+   "conjunto": "validacao",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "3f0da4c8ccca46a678f5cf21ba248fc4aebbef08039bee8cb95a6f0b260df9c3",
+   "alvo_sha256": "473e634b80230b2d4d44c1817b7ee4d52ff20c95737a7bbf4b91da5d5357376c",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "goodfellas__medianas__o",
+   "slug": "goodfellas",
+   "bucket": "medianas",
+   "conjunto": "validacao",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "e125223b5e6a1e3fa99a23f2e801bd3aba1f13d7e14fa237d77938f9f14c0cbe",
+   "alvo_sha256": "9a52d1cc3e21cf5460be6a624b4d1d9804ed1ae0a54605f0bd4ca95e9c4e471c",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "goodfellas__positivas__o",
+   "slug": "goodfellas",
+   "bucket": "positivas",
+   "conjunto": "validacao",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "ee6be57019ca47febe1e7fe8ab679f4454cd622d98886d05f89881857eada34e",
+   "alvo_sha256": "98e49099da57d73a6f2fe44f4071d20036b56d0c005fd98b818eb8130fb7ff74",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "longlegs__negativas__o",
+   "slug": "longlegs",
+   "bucket": "negativas",
+   "conjunto": "validacao",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "13ec121292ba014316bbe6b459258dc11200ee8056a91c234c1c28bef31b6efd",
+   "alvo_sha256": "8cd2ae80fe58f0e46a55338ae9693c007ff891ee6f7b10aacca240602d800b8b",
+   "quantidade_fallback": "recusado_sem_ganho"
+  },
+  {
+   "id": "longlegs__medianas__o",
+   "slug": "longlegs",
+   "bucket": "medianas",
+   "conjunto": "validacao",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "a776a8fa0c1f56fa6b4b88d7909a8f2333a3376af4374dc1215b7a9aa8c73bfa",
+   "alvo_sha256": "44dc6dffd5e999209e6d56010ff46d4dcaf4e1412d61f6778dbc85240cb4fcdd",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "longlegs__positivas__o",
+   "slug": "longlegs",
+   "bucket": "positivas",
+   "conjunto": "validacao",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "0c0da09adeb00b3086b2bd778f14b22b88278f91207be39f3feb217dd56fced8",
+   "alvo_sha256": "aac6cb0f6099fab5e1e6b571994267fdf34eaf77759c41c977a0dae4bd116f41",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "perfect-days-2023__negativas__o",
+   "slug": "perfect-days-2023",
+   "bucket": "negativas",
+   "conjunto": "validacao",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "7320d5c4e503eb51316939a2b7959a8f45a004ae854f120b32d467a71a2b6baa",
+   "alvo_sha256": "8642956647f22815bfb0ae7cd8cf852afbf27324eb9e06f4895c1b257a99a6d9",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "perfect-days-2023__medianas__o",
+   "slug": "perfect-days-2023",
+   "bucket": "medianas",
+   "conjunto": "validacao",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "38c1d734d49eabb733887f0494bacc34d49fad1571534e098066a770d142a835",
+   "alvo_sha256": "91be5e7e500966a9592f86ba2dec20a21061c9afe50283cc78e327f107b8fbab",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "perfect-days-2023__positivas__o",
+   "slug": "perfect-days-2023",
+   "bucket": "positivas",
+   "conjunto": "validacao",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "3a3df23b951d72de61380a2cb9cbf4ab45e08b778f62acfc02ecc9f11f51207e",
+   "alvo_sha256": "75fb20a039d2defed411c472627878bf908450e3b2fb9391693f1bf59a31c4d3",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "sinners-2025__negativas__o",
+   "slug": "sinners-2025",
+   "bucket": "negativas",
+   "conjunto": "validacao",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "fa39e70798139c70e74e0722f202a39030ed0a368552224f86a2a8b84376e035",
+   "alvo_sha256": "13fe78ae9cdae8cc289433ae33228fb7d6cb4484d0d192d114ab4938790bf1ee",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "sinners-2025__medianas__o",
+   "slug": "sinners-2025",
+   "bucket": "medianas",
+   "conjunto": "validacao",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "d8295f206a04b2e524e96c5e394333b9241d3d652559399331dd059d1753454c",
+   "alvo_sha256": "b1965095208e59c9f8ede6ff96b1d4726fa00e34e4ea374d82780acf7eb90ab9",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "sinners-2025__positivas__o",
+   "slug": "sinners-2025",
+   "bucket": "positivas",
+   "conjunto": "validacao",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "2eb00a6cc742e1ad26a4c6f3ac58ac270fedfb733dfffdf6be7441c1f6bad016",
+   "alvo_sha256": "5fccdaa0bc25cb1995c70a3b8f74a9aa8d78daa3c0b59d9f4694c920b3b5fe24",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "the-gentlemen__negativas__o",
+   "slug": "the-gentlemen",
+   "bucket": "negativas",
+   "conjunto": "validacao",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "33c4534ec6069fe42588a60458cc5e2b8963d262271f8ab46f6be875e62b90b5",
+   "alvo_sha256": "60f37d27229731aab77330eb491f8ce30d1bf0de32afb411af7509bbcd240732",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "the-gentlemen__medianas__o",
+   "slug": "the-gentlemen",
+   "bucket": "medianas",
+   "conjunto": "validacao",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "64bcaad14ac4f0c8a2f5298f8594452ca595cf19d0da9093f5d5de18b66ae4c0",
+   "alvo_sha256": "e8ab11206cdf1042fccf677b6edb79bb3732a897bb9f0f3556a81c7820f25952",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "the-gentlemen__positivas__o",
+   "slug": "the-gentlemen",
+   "bucket": "positivas",
+   "conjunto": "validacao",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "e8d0e30c93cbc85ee13b9b939fc3ebdac5ab647467d145695820156c1e1e7599",
+   "alvo_sha256": "8a6737f410fcade7c3e93a70dcb924a6aca975ce33cafd6a03234a786826414d",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "the-godfather__negativas__o",
+   "slug": "the-godfather",
+   "bucket": "negativas",
+   "conjunto": "validacao",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "0b0a606bb073e08b6f3a9c892b353e510c4fd9970891a9d0978ecb2b2f5dd683",
+   "alvo_sha256": "329ec8580c6748a40ead6f3afa7928347547edec72cee0330a6205ad24260dcf",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "the-godfather__medianas__o",
+   "slug": "the-godfather",
+   "bucket": "medianas",
+   "conjunto": "validacao",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "f9cbd8f79be2d56a91d1e65bb3140affc6f533600f16507f3a3b6bd885f20133",
+   "alvo_sha256": "8932bd2b21db1359e202818ec5dd1e15614be25a13e5e13513e2262597a6aee5",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "the-godfather__positivas__o",
+   "slug": "the-godfather",
+   "bucket": "positivas",
+   "conjunto": "validacao",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "3e131dd77a9cb42967a4786912f8ac7d9f77b624759a3609acaafc38c92ce1d1",
+   "alvo_sha256": "263d1450ad5be801a715c1b729f6d1931fe2186dbfd2aad55933491f7ca00d94",
+   "quantidade_fallback": "recusado_sem_ganho"
+  },
+  {
+   "id": "zama__negativas__o",
+   "slug": "zama",
+   "bucket": "negativas",
+   "conjunto": "validacao",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "4832713494056ec3aa76cbafda417da449222e5e0c5b4ff6729fa5964251f47f",
+   "alvo_sha256": "2141d44cf1679fba3d6338f50af81433cf258659fcf56dd8bb09bca59f8f4ada",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "zama__medianas__o",
+   "slug": "zama",
+   "bucket": "medianas",
+   "conjunto": "validacao",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "ff6a3ca065e174d92fe30dea8b831d3a65e17e563824bbc4010e5a84aca28368",
+   "alvo_sha256": "d1700e68d56e68ae6d715c80a73056516d976a6523ac59fc2eb17ef8d43cdcbe",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "zama__positivas__o",
+   "slug": "zama",
+   "bucket": "positivas",
+   "conjunto": "validacao",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "4d89c0e345fc62436f2257c5299f8f21e06aff257c79568bea387869ed6183f3",
+   "alvo_sha256": "d02055d9bc754755e495c3eb3b040eb9e48992c3d181125814df123a19f7bcb8",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "12-angry-men__negativas__o",
+   "slug": "12-angry-men",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "82233ece0857f8655b91af46d4d140b74d7c808511b5e01d071d5b5c797f545b",
+   "alvo_sha256": "8c538572a0d2abe84646fbbc1ba1061c8d07185789976b2a28c1c6a74bae8e4d",
+   "quantidade_fallback": "recusado_erro_chamada"
+  },
+  {
+   "id": "12-angry-men__medianas__o",
+   "slug": "12-angry-men",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "8d618e7ef1f528c2f9c1a5cd85933e93aeac1c476aa1ea5ba3aed92c8d457ed0",
+   "alvo_sha256": "d3397b23245efa1bcccf0cbc1ed10e379161dd5ea55b9108cfe4d57410d57403",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "12-angry-men__positivas__o",
+   "slug": "12-angry-men",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "7c1fb454981b3ff0c081e3f63d677e8245399cbea1d8bb47cda9d3cff9b10e53",
+   "alvo_sha256": "2b03d3b7a66ecc59e793c345cadce26a529a855ee6730495a628656b6e57b0c4",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "a-dogs-will__negativas__o",
+   "slug": "a-dogs-will",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "3eeae1f83b7af896de8af7c10f611214448a8d6969865422f1f4d55d9b9741f5",
+   "alvo_sha256": "db6150ab29ec934ffe83ca303c2a07806f057861622e10eed9ef1e2c0f080733",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "a-dogs-will__medianas__o",
+   "slug": "a-dogs-will",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "547207fbe2e84470452487d833df1142572012232a6e2866b5a754e0fb553eae",
+   "alvo_sha256": "e8e812ccb2fdef3bebc525907ccc7ebb5b207369b46d85de612df652f95c47f4",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "a-dogs-will__positivas__o",
+   "slug": "a-dogs-will",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "16848bee4b0d3621033331cc2f8eaec926922ca415cd4fcbd1109ba9eed5f0ef",
+   "alvo_sha256": "8809ea006696c1a83c471a42a4fef01e2f8dc8a339550ea765d5f5cdb1b6ea3c",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "about-time__negativas__o",
+   "slug": "about-time",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "3a3d28c09df6c5b508ee249b09d7609523c9f3156156733f4dcb6ddfee955d7c",
+   "alvo_sha256": "b04dbba6aa1ade8325a4c74848acd7dd9ac3bc99c47b3d0143a67cc534711f34",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "about-time__medianas__o",
+   "slug": "about-time",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "5b4d86cf259f99a31943b05907c4fd4888807944d4ccae72dfc6d5534517cac7",
+   "alvo_sha256": "9ea5ff13030937f6d31eff5745e6537fe4d8d39f1b79c4352a45ebc886ea92fd",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "about-time__positivas__o",
+   "slug": "about-time",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "dd3abbc5ff64ce47264169c813547842625981a2ae1b2d723e3bdb094cc6a10c",
+   "alvo_sha256": "1f520fe0ac6d4a37312f701db9bc4ebce5542a0c19c00348b2e644ceed37e5c4",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "aliens__negativas__o",
+   "slug": "aliens",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "22ca5e493322b627832167f1343f5f16699531136a194bd139c1714e7926cbe8",
+   "alvo_sha256": "dbd13ce5bd3e11f599852612cf1c01b1f961825b27ca78cd883d778078fcb671",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "aliens__medianas__o",
+   "slug": "aliens",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "04521c3b812caa4d86f4971ec1a5081cb173eccfcc602d1b28582cad6d862f4d",
+   "alvo_sha256": "848c3583d9ca45d5d42a1c5bd4295e5b49f6b181e4ca6e0fc9bb513ae30e4a1b",
+   "quantidade_fallback": "recusado_sem_ganho"
+  },
+  {
+   "id": "aliens__positivas__o",
+   "slug": "aliens",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "97cd6ff0fad94c2f17269d724abc6a248d2a1314dec621e987ab62426deb5076",
+   "alvo_sha256": "74bac571e4a8826cd43525e011247248ea2b863ab26201b4bde13999ea6391a8",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "all-quiet-on-the-western-front-2022__negativas__o",
+   "slug": "all-quiet-on-the-western-front-2022",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "603de63781516a352c57d756f837a852985bc0920302f730f7a8798cf2b0aeca",
+   "alvo_sha256": "cdcb4143e7985cf31f5775e78cf0885f2e90cf37a036e5152c52aa3fa2668194",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "all-quiet-on-the-western-front-2022__medianas__o",
+   "slug": "all-quiet-on-the-western-front-2022",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "be556175dac740bc342fccde7937b4500513ab676a5b40d12573a9cb1e4ca726",
+   "alvo_sha256": "11ba7270986bcf05c9b4bd7fc5970e8ab5d9996d0ddf4fac471eb44438556515",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "all-quiet-on-the-western-front-2022__positivas__o",
+   "slug": "all-quiet-on-the-western-front-2022",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "11ea101d9fec5ea05079c1dea623676ccee2065a7d05202d19bf0c0d33ec8fa0",
+   "alvo_sha256": "8578052950011239663f1bd4af3037fcc0e41a66ddfdd7ceee604016f6ceaac5",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "amelie__negativas__o",
+   "slug": "amelie",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "212544eb904b07ba9b983c11f9346d3986b2e9ab99d14bb4038ab165f1b43782",
+   "alvo_sha256": "31146e395821a49d1eb7ed56fd9717bd92e93d82a5a88580173c556cbab24088",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "amelie__medianas__o",
+   "slug": "amelie",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "750abdadd89ec939588764d46bc892eec52377910fed69a2c64f18b95ca2be99",
+   "alvo_sha256": "6c35c6db885171bf341e0f20f0cce3c8cd0ce9808c4abb087839db05cbac9874",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "amelie__positivas__o",
+   "slug": "amelie",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "ecd40fd3d9add79f7291be25010852597ab2d2a58befe165e15d9088675c4734",
+   "alvo_sha256": "68a0d5f1a5f70c4b68166c3e65144a91c21dc137e661528769902844d9815b6c",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "arrival-2016__negativas__o",
+   "slug": "arrival-2016",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "fb04892ad3d682ba529005b044be4c7395eaf8ff582a4f2d50a2101c1feb8147",
+   "alvo_sha256": "a0571614a6cfd11ebbb661f9ed4d82efff74925466b2072ec6f0b4bb73b84f6b",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "arrival-2016__medianas__o",
+   "slug": "arrival-2016",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "226bacf138d9a8f1445689ce91726d8e46a9fefe7d1572aab911780b836a410e",
+   "alvo_sha256": "fde32f70b82ee8256c060b46133e141c034c168797e41e726749b861561a56b0",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "arrival-2016__positivas__o",
+   "slug": "arrival-2016",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "e74ec17699203194ee08f3da27a29caeec86d9a55806fd3c3e99cfe0f9fb1512",
+   "alvo_sha256": "cf318ffeaed5f7e291002eeb1e168bbaea3d07b2cf3f531674a46ffda27beebe",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "avengers-endgame__negativas__o",
+   "slug": "avengers-endgame",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "bdae0c58084bb95f5809ef830ec19db033da0417f44ab2419e5f359cfabf8d34",
+   "alvo_sha256": "4e1c0fda60802d58a3d52c2d5dca076418e52c3fb765cec6e58a40d59162df05",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "avengers-endgame__medianas__o",
+   "slug": "avengers-endgame",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "0b137872d5301211e41dd6f0294b19f0965c7dd2b8144ff19db6519d8b6d0b37",
+   "alvo_sha256": "74a78458f26fdcf8bbf5167d733ee3ac81ffd65843f55928435c034f34f85df1",
+   "quantidade_fallback": "recusado_sem_ganho"
+  },
+  {
+   "id": "avengers-endgame__positivas__o",
+   "slug": "avengers-endgame",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "8c0cb336e87555ccc53707e3214d3e66400758a3b97255fc8b603a63554ec6e8",
+   "alvo_sha256": "edabaa4a3a3e3237279e7e19c12723010dcc201f39254ee48213023746dfe36c",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "barbie__negativas__o",
+   "slug": "barbie",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "80c6896568c067b02bc3bca55e329898db5c013db937e1383bbf76b27e18f163",
+   "alvo_sha256": "5962b589a578afbbfff8c8a453c9490c04c5782dedd069e8aba742157577c294",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "barbie__medianas__o",
+   "slug": "barbie",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "8510fad4f418e68a1861fe019db72775df28da6ff26341086643010df8d869da",
+   "alvo_sha256": "ad9292fe9b2ba8ef750fe795b573c86defc38a3110c6261ee166c26bfd0ea60a",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "barbie__positivas__o",
+   "slug": "barbie",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "dedeca8d27065b53062a2c28fef5c232095592046a6d72b6b5dc72d7c027f6b9",
+   "alvo_sha256": "d8fa1590575672f74279120d18a6dfadf82a29fb62622334066150d1ce271704",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "black-panther__negativas__o",
+   "slug": "black-panther",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "d46385c8039ef88fe8867cb04a96cbb6646b83771c77ebb73f9d9ad5b765fee0",
+   "alvo_sha256": "d22c1fe737afbb40d8d78c030d78b2582b58e3fe510f395b096e01b9f2e47d6f",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "black-panther__medianas__o",
+   "slug": "black-panther",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "6d45429af075017c0bd58b97bf62d5da359f34989af2a3f26bff340d639f8731",
+   "alvo_sha256": "7d485acfea9d7003788aebc6fc3b474c7ade86444b3096b013cc349f1e7921eb",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "black-panther__positivas__o",
+   "slug": "black-panther",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "d747d301e769cb2336b4e75233f7b9530da53f1edd67bb2a4b4ca6226cc24289",
+   "alvo_sha256": "a3ab3312b05487cae023878748204784ffe526bb5a77b5cc0260ca45f22ad360",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "black-swan__negativas__o",
+   "slug": "black-swan",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "7bc98cfbc785333a61b3161e4bd0fa84087aa8acdb94aeb31e06bb1dd0f831bf",
+   "alvo_sha256": "582b7be252785a5870b828f83ec85778da41a16625032db8847d66b756f51334",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "black-swan__medianas__o",
+   "slug": "black-swan",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "1f67c827b9218c9ef56fd8cdcae2cc6098072a33b5e5bb8e8d36e9fa93dd304a",
+   "alvo_sha256": "5c58dcb0cc63bc15bc2e33aeb3724de066f33ee06aa438f99adcec99a0e6c9c7",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "black-swan__positivas__o",
+   "slug": "black-swan",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "bb9277316bf37c3c005de14c7a7f6361e5a01dc7da13ba14824e8988bab44804",
+   "alvo_sha256": "a98a9b8c38ace01455884c79e2e1704209e6acc9b4b6d5f30fac57a1e452b004",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "bones-and-all__negativas__o",
+   "slug": "bones-and-all",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "4cd8f01b416025fbd7a42259aaac5d0f8296a501fb6f534c32837596de6b24b2",
+   "alvo_sha256": "60e8571bbcdfcb000dc8b72acb409ebc1d9dc692553432064020dbcd369c6b6f",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "bones-and-all__medianas__o",
+   "slug": "bones-and-all",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "5a35caeb47ab56a22e4b7fca2274c642b2cb17eb45c8b2a3f09bc83321f1b62d",
+   "alvo_sha256": "d4c0baa7653b392fe205fd77498e7ce228c1208b9e99ca7e7179b99920cf872c",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "bones-and-all__positivas__o",
+   "slug": "bones-and-all",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "2fac17267f23607654aec63b10adf1cf2c2e36af44374a0337745c5b02a06e60",
+   "alvo_sha256": "9e2687064576294ace771e069882f0937fe13060b1f76a04f80536ce62c44c8a",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "bruce-almighty__negativas__o",
+   "slug": "bruce-almighty",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "f2e4ad24fa83b359b4fb5b70d1b53c1a6db23ee7720374ee82746faa99195d6e",
+   "alvo_sha256": "f1f4b656c9d5414d1b4ffefe4b20daab32ceb23470e96002172f88f5db2d8657",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "bruce-almighty__medianas__o",
+   "slug": "bruce-almighty",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "d879da8b74aac52aaed5eadf648ff696fd3ae4e4a7d7921123bdc00b29da831b",
+   "alvo_sha256": "026382e1d13ce211344ded14182b10125191039502e25f74738415c8338b6de6",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "bruce-almighty__positivas__o",
+   "slug": "bruce-almighty",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "378d78f47a4ea5396ed2adc42f7ad45f87428ac9eafb31363b8c91ea0fbecfd0",
+   "alvo_sha256": "966c039aadc9b6cebec41dfccaa6f2fe48d5f3c6047b2b9f40fdae720e57479a",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "cars__negativas__o",
+   "slug": "cars",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "958ed2734b8daf5da82bb8e67b2210640434e70a11cea954822c150afe3d3d78",
+   "alvo_sha256": "26645fb1a88394a47c78c2dcdfdcdfd1ac926591c77d553bf8959eaa78767a16",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "cars__medianas__o",
+   "slug": "cars",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "bd43ccfe2f41dd34c4bb0dda162aa2b766889b6fe5e530035ea4e387227283ca",
+   "alvo_sha256": "04ed609054afebb6798f86ac004851ed0e1534991132edba0460982146af8186",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "cars__positivas__o",
+   "slug": "cars",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "ba68ca7ed31ebc6ee19809cca6421c434effd70862fd41033b7b0e620669ed2e",
+   "alvo_sha256": "8a3500e230971ee320e9ddc6f07fc3e98a1763181a721fffdbfbbdb896a7cfdf",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "casablanca__negativas__o",
+   "slug": "casablanca",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "83b16500164f68a9d2ebd40e831d7c34150e54b0a732c1d94b193e5d2469ba04",
+   "alvo_sha256": "0d1f35d61cbecac9912a046a3c8ccec47e2adc88bdc117b62f973250e69a16fd",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "casablanca__medianas__o",
+   "slug": "casablanca",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "d9957d212be89d7964b03fadca0d507be68bab42ec46ab33bae3cd9dc24b9d17",
+   "alvo_sha256": "1c2e2967861e3de652200a40769aadae6331ac09e4191d1a9241be1f1509f778",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "casablanca__positivas__o",
+   "slug": "casablanca",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "b907b475fe2670a05a8b94a81d33a57835bbbde3261ce6218a199da2c3a2a1f6",
+   "alvo_sha256": "59a4f2f74783f96c07ef12cab25493fcfd4aceda631126ab7fdd7b3aa012fb0c",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "catch-me-if-you-can-2002__negativas__o",
+   "slug": "catch-me-if-you-can-2002",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "6466e4d7e713885df367b7aaac87f7a1f24bb92c63d0636216d0bd9cdd0d22d0",
+   "alvo_sha256": "9d9a4361c61e70781ea68decfb2d8f37225f9dd80f9f2d66b644f62fcdc63a2e",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "catch-me-if-you-can-2002__medianas__o",
+   "slug": "catch-me-if-you-can-2002",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "a137f4e321a726851eb40fdfae5389b198ea9780800d46d1daf12f8b8576cac5",
+   "alvo_sha256": "f639393f849f675f81f248d19bb962e426b825e173b93816085e6eb7f78bc75f",
+   "quantidade_fallback": "recusado_sem_ganho"
+  },
+  {
+   "id": "catch-me-if-you-can-2002__positivas__o",
+   "slug": "catch-me-if-you-can-2002",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "40f96c4a11b4af3b0d3ec724c26668b90a34d9411631aedd56ffbc1e12cb51ad",
+   "alvo_sha256": "718dcba4189718d4eb3e442558ea5a471eca6a4f6cd477ddb59e370deaadc2d2",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "cats-2019__negativas__o",
+   "slug": "cats-2019",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "e6f994dd06da8708ab57e69e49698676245a6a30ffd2361fcc367115652007e4",
+   "alvo_sha256": "e20c56174200929c71367513c265d6a9263c4dd92b99438ac7c33ee64d799120",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "cats-2019__medianas__o",
+   "slug": "cats-2019",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "0228b7e8daf46deba4ee8022d7cb2cd368d3b9cc49aff9a39c46cdfb60b23ff1",
+   "alvo_sha256": "ed338b200235999ca0deed3091e802a0d93412bfbb57abc2fd1768769eb069f2",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "cats-2019__positivas__o",
+   "slug": "cats-2019",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "572a6ec0e20609428ee9109f85534a368a9350363c059414dabedb943fbac777",
+   "alvo_sha256": "fdbc9936d3c72d79417709e15b4f0a9a1892449d65afb5f48452b12b74ce9820",
+   "quantidade_fallback": "recusado_sem_ganho"
+  },
+  {
+   "id": "cidade-de-deus__negativas__o",
+   "slug": "cidade-de-deus",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "5fc679059e522d067c40f6d392ad334b246cfa666a77203f551844cb7421c631",
+   "alvo_sha256": "604988ae35442c2436c3e495c22e559bac3b1db741fd0bf511399f8848e0c376",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "cidade-de-deus__medianas__o",
+   "slug": "cidade-de-deus",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "bdc54b6262659b50124796caf656a6db549be1e3846f84d77e3af57a522e02b1",
+   "alvo_sha256": "caf44f377d7ee39e5211a66749ccfaeadbd08b7674e69636b8a4d5906ab7bc0f",
+   "quantidade_fallback": "recusado_sem_ganho"
+  },
+  {
+   "id": "cidade-de-deus__positivas__o",
+   "slug": "cidade-de-deus",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "7cf95c7d171cc6237d8cc02979e7a90384e8eece763cfaaf0433a196bb32286a",
+   "alvo_sha256": "562597815b29d0d46be7e933e005a69069287d5a9c572efb767a8eb9fe5e50d4",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "cinema-paradiso__negativas__o",
+   "slug": "cinema-paradiso",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "541e40a5a3c04c57118bcd7a27f198fd32fa0733bd7cb30adbca29e1d2f68a6a",
+   "alvo_sha256": "7e3a42a5cbecb0518eb3129a678a73b4ce1f7f8365aaf370cdd167c1a98fe33f",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "cinema-paradiso__medianas__o",
+   "slug": "cinema-paradiso",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "b0a0284a0514bfe5a5a139925b34f56a4a2efecac589ce607e33b0cb04d3d560",
+   "alvo_sha256": "a571bcadf4d5264933300149de8670949bcb55a6c944a7951444d37528bc577b",
+   "quantidade_fallback": "recusado_sem_ganho"
+  },
+  {
+   "id": "cinema-paradiso__positivas__o",
+   "slug": "cinema-paradiso",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "bb1f170df2255da4425d4c0ca7b5e83820725ad9d9748bcb82fff49e063c959d",
+   "alvo_sha256": "40bd76b9d857c96f5e853e2c3e5d104608308c3203fe515672a603cc6d3a2e29",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "coco-2017__negativas__o",
+   "slug": "coco-2017",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "91c46c9a46b3583d9d0bb77ac86607545eddefc1a0c56774dc43a6962ebfa9de",
+   "alvo_sha256": "84aaf8ec28d8bf9f51286f797fb90c02ec7b217758c02b0465a292fa283d1076",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "coco-2017__medianas__o",
+   "slug": "coco-2017",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "4b188c0084c7d4e5c28f1d4f4244fce780bcb09522dfec63ff386540aea75ba6",
+   "alvo_sha256": "a7be1c2799cc5a7ea9254dbf6d3d5816224e8a8a85a1e15e7f98d8fd84023caf",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "coco-2017__positivas__o",
+   "slug": "coco-2017",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "99f8b5460a9cd20e5f788ba953ed18d0195ef31551129537ae8cf9e492d27f7f",
+   "alvo_sha256": "3494690531b8317c004b494da129b5f7e011c3725accd62f2ff8db49800a492f",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "cujo__negativas__o",
+   "slug": "cujo",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "5c4b5f70f2d91ad95b1d5bbc616b7e4455c7db44dd6581f728991b1f22f7767f",
+   "alvo_sha256": "7e3e73b4fc51bcf9c6bc218ffcd5087dd2e708eb6a5a87f77a341abeb35a9368",
+   "quantidade_fallback": "recusado_sem_ganho"
+  },
+  {
+   "id": "cujo__medianas__o",
+   "slug": "cujo",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "ad7f142e036b5abca8a4c61e4258849b856d381d7ef74ff6f1deaf4d47cb5fd3",
+   "alvo_sha256": "e11e0d78635084982467a272f39fede71e477512d732c4b69bd96d2e7b6ce43d",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "cujo__positivas__o",
+   "slug": "cujo",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "d4b7287b3fd313cdec41f3df05c0e12bad02bdf64e51b4da2374f2b0735d541d",
+   "alvo_sha256": "d7e6a24d0188546e71632b1e3e1a89b101b1cbf559783c77429dc9b5fe3295a8",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "cure__negativas__o",
+   "slug": "cure",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "9ee66a26fc50005a6406958818a74db5a4a55a35f2ef41464a5359e9344dcb1c",
+   "alvo_sha256": "3055874b501296b37d540ada1f37b0b20252fc441f2371eda7ba5a6f4951bf87",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "cure__medianas__o",
+   "slug": "cure",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "165d72c42d3feba9443060bd16c0aca318d3dd58a405943041801f241812a4ce",
+   "alvo_sha256": "88b30e875458c718561b7f8518e996e6cb21f95f057ee680b5e1ccc810c35554",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "cure__positivas__o",
+   "slug": "cure",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "616d2aebc55b847ae7cce90c50d59e544d347e51f207ac8006a9714c5ae758d9",
+   "alvo_sha256": "e6362d556ddf99e737a1143b3f002f3c2e4917d804fbf71ab86106188022cc0b",
+   "quantidade_fallback": "recusado_sem_ganho"
+  },
+  {
+   "id": "dead-poets-society__negativas__o",
+   "slug": "dead-poets-society",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "piloto",
+   "sintese_sha256": "4391cd46b8e77f59b1a2d5c93f011d9ae852d27b7e11433159bea15c17c490c7",
+   "alvo_sha256": "ededfd6d1389844dc9ba24267abde1ff688ee4df1fc0dd463a16674858f99484",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "dead-poets-society__medianas__o",
+   "slug": "dead-poets-society",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "piloto",
+   "sintese_sha256": "f595f16775ef0a81a88a26a3af47595d301e6a594ceb6af53a284ca2f1843f01",
+   "alvo_sha256": "a9822456d39045e5a747af4f676341f0e356c1c73aabf3fdd763dbadab51cb70",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "dead-poets-society__positivas__o",
+   "slug": "dead-poets-society",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "piloto",
+   "sintese_sha256": "ca78dfeb0a0dfbc71d2da303953d2f46ac488127c61b7a2753b7979070da9998",
+   "alvo_sha256": "e695af3cc88ca6bc8c4bc15df5da14a2b0b6446cd1ce4060655041f602487467",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "despicable-me__negativas__o",
+   "slug": "despicable-me",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "91c26d85016eb654a62fd6126915cc09250bf7f308f7335fac90a279d3d70454",
+   "alvo_sha256": "567a1a1c20bf4e5c46774eb07cf1303d135ed2d0765535fc37e7679b30cf9914",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "despicable-me__medianas__o",
+   "slug": "despicable-me",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "6028c2f84491ee866b10530ca173dd45d9cb2c9955a9faea1297e64126e912fe",
+   "alvo_sha256": "8f6c5e857d66d0551e1665141df5790d1a5544982e016a21e913f08e6169c718",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "despicable-me__positivas__o",
+   "slug": "despicable-me",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "5e974beadfc671a4108d1be80260fa30f2d9534d6ebfa2d0a68615ca6c056f24",
+   "alvo_sha256": "0bda20e17f75318e178a702b143f59c75d8d04ee62a1318d726170eac44d4d34",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "district-9__negativas__o",
+   "slug": "district-9",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "1bb2b5241a1eb3fc196939a45f7d04836dc5973f2ae8b37524ae9624fd582d5f",
+   "alvo_sha256": "c875bf2bc7c27e147c0b293de52a091a14d3ee4f47c9c0ae646ae5cd2b2377ad",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "district-9__medianas__o",
+   "slug": "district-9",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "47ac34ef4384beb5f2019a424eadca916f71a674756dcf46596a6b86b9751793",
+   "alvo_sha256": "280ddcf4d7e7b278baa6e608ec6d8eb90721a2a79d2cef7e9347744eff4730c3",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "district-9__positivas__o",
+   "slug": "district-9",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "a7484dcaef4108f94fbc81939ebbcb021c10cfb24db4dd4f032368222798b304",
+   "alvo_sha256": "b2ec2913be12f19aef4cd2c62d11fe41de25b2f378f60dca8c657ce8c8c66fd5",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "do-the-right-thing__negativas__o",
+   "slug": "do-the-right-thing",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "05b84332cb6bab0736a9f8781a3ef440a0ad5b1fb9b62c94b8d6b5a0ca3d20e7",
+   "alvo_sha256": "bed2666a19c5454cdd98a6aa648f095fd9fc66822dcfc2e1a6a966e661ead080",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "do-the-right-thing__medianas__o",
+   "slug": "do-the-right-thing",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "da953da4ae59728fe99b643daf18a6195b7ec04568917a71e8c4b40a10ff05e2",
+   "alvo_sha256": "6b1d5d41a03a20f3b6dbbdd4bc554ff89c180a4beb5dc8a656de8a67f3294b40",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "do-the-right-thing__positivas__o",
+   "slug": "do-the-right-thing",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "9fc81f90ab9200aba147b49bce9afaabadcd70bf94bf17c6438345e518b7c19f",
+   "alvo_sha256": "82adb577fbf38fe17a8da25ea55bca9ccbaf4ef481c0953469f0761a7ea89f90",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "drive-my-car__negativas__o",
+   "slug": "drive-my-car",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "ffb0ed7f30d06c6446084a73c5c5f4165270c387005e207e3aa76ceb2c65db55",
+   "alvo_sha256": "dca7042a85e398eff7d234fb7db17621d5f96a89285ea9bce00044981eb74daa",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "drive-my-car__medianas__o",
+   "slug": "drive-my-car",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "d40358c498890bd7a5bd31887aa26ea92735522ae1c07a037290cb88684f8f35",
+   "alvo_sha256": "0aca68829be4af3fae3096ac679ca5477278ece2e06c253a0d20bf2c9e8a0a20",
+   "quantidade_fallback": "recusado_sem_ganho"
+  },
+  {
+   "id": "drive-my-car__positivas__o",
+   "slug": "drive-my-car",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "c3a661173effcf327a64058e498cb652a629da15d70cf56550c9eaf65c357b89",
+   "alvo_sha256": "ea5c97a1a1fab7cfc656ec76cee2228c0137b5831441c1ee218ea3091db7beeb",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "dune-part-two__negativas__o",
+   "slug": "dune-part-two",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "ecb711f52004a8b40ac403d04932893d5902e86ac10ddd88a0172bde365cc030",
+   "alvo_sha256": "1ef8cb32728ac6126a80f86675d30cf778dd865301b0b94586c263f119e46605",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "dune-part-two__medianas__o",
+   "slug": "dune-part-two",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "03ecfb255b985a35e600da65bcfe02837329b4424767f71ce1c36b9f170a1c4b",
+   "alvo_sha256": "ffbaf666824ca241090dff640fb23a8daaf149ae2ad15643833ebf0e5b5b7cf7",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "dune-part-two__positivas__o",
+   "slug": "dune-part-two",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "1e05635049f101b3d5f2e14cca310b933ff03f63c17c11334db911381d913669",
+   "alvo_sha256": "5195a56f91550c5c338fdafcda93ea89dfada727ce2a01c4a8027be4849b4c6a",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "eighth-grade__negativas__o",
+   "slug": "eighth-grade",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "f99384de3c1867c8adb7a9eec90315b62ba376277dade12a4b85a29457756b14",
+   "alvo_sha256": "00ea0e2fa9920e76a3cca393f4bda0623e0c97775b597e01dfb10b3c89e8f069",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "eighth-grade__medianas__o",
+   "slug": "eighth-grade",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "31469665a5847957ffe107617c84b4a37efa1c946676efe9d9254c7692fa01a5",
+   "alvo_sha256": "c9187ad0c3fe7e49a56ccfaa06a2cbb1bd48a2745463c0897a556f170decfb95",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "eighth-grade__positivas__o",
+   "slug": "eighth-grade",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "babeb36965352af323c73f02659534ff7ccf85eea2d935e7502f8cd57f89a6d0",
+   "alvo_sha256": "b6df3cd7d9deb7d06cc6ba495b94d2e55149b6699f56d20854dbbb80e6de8e93",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "elite-squad-the-enemy-within__negativas__o",
+   "slug": "elite-squad-the-enemy-within",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "piloto",
+   "sintese_sha256": "02b22ce35bc74108c42dd878542a25567f6f38f60c4926678296eaf0942a05ac",
+   "alvo_sha256": "b332e79f763535d28508571ca2a680ca02d09325fc41e5e03292e618cc47dc2c",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "elite-squad-the-enemy-within__medianas__o",
+   "slug": "elite-squad-the-enemy-within",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "piloto",
+   "sintese_sha256": "499bac1a2a06b9e7110dcc62463793dcc240b2bafb4adc8d9cbbbe1509d9b69d",
+   "alvo_sha256": "3c76e75248ab770d1ee09fda7f0704fed7c65819ec96ec5fe5ced37d71aeed5e",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "elite-squad-the-enemy-within__positivas__o",
+   "slug": "elite-squad-the-enemy-within",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "piloto",
+   "sintese_sha256": "d23348e3d89b553537a42211db453307bb2a599b91989589a1cf877e4980aca2",
+   "alvo_sha256": "bd01b87835d3147cf26041fbf2e288577c4860cf529a0b8e8c9fac1b0e80d0b5",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "everything-everywhere-all-at-once__negativas__o",
+   "slug": "everything-everywhere-all-at-once",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "381c2ad82765a9fdd4d6ce5fc3a6dc3e1eafd5a95db154d6c671e4ae55e037f8",
+   "alvo_sha256": "43b10d5f5e38fa4e23c69565a898a677d81c5175924aafb38511b4d14907316e",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "everything-everywhere-all-at-once__medianas__o",
+   "slug": "everything-everywhere-all-at-once",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "b5cf7558d5968db5759dcb37b14f33ac0851f5f07cafc57340e61be3a4860c4b",
+   "alvo_sha256": "345b3cb43ea1977deb9e103df4babf44c2075ee4c5de89b95fcea6c5c4cbb6ec",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "everything-everywhere-all-at-once__positivas__o",
+   "slug": "everything-everywhere-all-at-once",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "3afd1bad735213a2f9d261b1c8161971efcf1bd5626c5f9c1480de696c2741d6",
+   "alvo_sha256": "1c56e16be5461e490ce815f5d8cc82ceb2d548b585cf8ce3b93e84540405cd03",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "fight-club__negativas__o",
+   "slug": "fight-club",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "8ba58b8f1eda96f731ba2db513853af1662d68a5f285c716d9e6b471d34dc6d0",
+   "alvo_sha256": "db225201c55f06e5a2168eded3aecc242b004532cb1d6979b43372e4588fc1dc",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "fight-club__medianas__o",
+   "slug": "fight-club",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "03fe6c4e9add8fcaf47dbde42f6ebad9818aec8905e11af6ac820b973db436cb",
+   "alvo_sha256": "1bef45c038b7601a0977c634fd8aafd48bd8567543876e7518e0805888760d07",
+   "quantidade_fallback": "recusado_sem_ganho"
+  },
+  {
+   "id": "finding-nemo__negativas__o",
+   "slug": "finding-nemo",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "cf20605d7167c985fcab66c62a5125c542b7ce40ae1a7d93d1138262ff72725e",
+   "alvo_sha256": "cfe3c26bfbff1e3380d219cb8ce36a0fcfc5da9981cdab147c0cee2f719233b3",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "finding-nemo__medianas__o",
+   "slug": "finding-nemo",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "e84f3ec474d4eb1e19c71b326d5fb65feedd4fec25c77fe52888ebf65d316a99",
+   "alvo_sha256": "5a8eb2e0f9428766a4c86c6c6e4f38b1d107266dd02ba26570d9d038355b0ea1",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "finding-nemo__positivas__o",
+   "slug": "finding-nemo",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "c42ad2423ee9a21c1b1168fa022b35d02459b2633fe015259c9a9894be63064f",
+   "alvo_sha256": "eee9ff951f89ccb6370ac13e7a6f7b4605a3880d72613210cb06752ef3b5d6a0",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "frozen-2013__negativas__o",
+   "slug": "frozen-2013",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "08279070c4dc5b27116bbc5551cf2a948178b841217879d1e641c6b6a30a07e2",
+   "alvo_sha256": "2eb85ab650462cea20753f63efbe5e6afad63678bf5e594bd11d0a07d0adbecf",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "frozen-2013__medianas__o",
+   "slug": "frozen-2013",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "114684ff0c75922a49699d06c369ed38c4c7debe7876be544306810bcf9ab258",
+   "alvo_sha256": "099f0900ac03960ddd77b5bbb141fb001befb948336b3f1318b499d23ed132bb",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "get-out-2017__negativas__o",
+   "slug": "get-out-2017",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "4e327a73180f80f4a629f1d62f48784c934f6fc2b07f1701e91fb97fd7150bda",
+   "alvo_sha256": "12bb40e005dbc1f2c3d6c0ab6ed9bca15cfb4751922d8bf79dc472c4aeb92bd9",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "get-out-2017__medianas__o",
+   "slug": "get-out-2017",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "3c3455740394f8fbf74e1752be540e67a6105efd3a3c999ba16be93ad355a167",
+   "alvo_sha256": "e722c421905c273d136ce7fbd2352dacef37000e1f2e362704408a0d7e0d915c",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "get-out-2017__positivas__o",
+   "slug": "get-out-2017",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "26b5cfcfdd96984ad29150728e94532a2cd66af6d8984976a2b3f6df365bd63e",
+   "alvo_sha256": "15e76cf21ad1fcff2bb9b55137a6abb857f40ed3f6b22da611ec5be7bd3f2a61",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "gone-girl__negativas__o",
+   "slug": "gone-girl",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "piloto",
+   "sintese_sha256": "1e1e1efca79f87d4f2c24e6fe4393fe1906566e4316d767d7b437ab2455d885f",
+   "alvo_sha256": "8c48b9f1b2686657f1a5c10526862f6fd48ecc6f863b08d0f142f79e3442c7f1",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "gone-girl__medianas__o",
+   "slug": "gone-girl",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "piloto",
+   "sintese_sha256": "dd074312159194d79e117a72c66bf307416202ebbd119b2ce59ffbfac476a7d0",
+   "alvo_sha256": "aa57f45837617ed3862187cfe1822fc350a167494aa7863467d2ef8f3713c5cf",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "gone-girl__positivas__o",
+   "slug": "gone-girl",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "piloto",
+   "sintese_sha256": "cd5e3d7cafd49542c8d0aaf77f2216d768b70cb5351c5d13d46e30cdc339a6e6",
+   "alvo_sha256": "3518687e0c19e62da3eaa966894ea6614bbe7413a36c260525a66b0001a00aba",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "good-will-hunting__negativas__o",
+   "slug": "good-will-hunting",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "31fa06f704cd5c83c687ac0bc0974614b95cba995ec1b232d647d9b9f2dd90fb",
+   "alvo_sha256": "5d7b8b1b6d99ba39b99e8233235d5469c07684b98916d40d114c7f4d110f5840",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "good-will-hunting__medianas__o",
+   "slug": "good-will-hunting",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "b2af33a725082a19d00f85a72bcc1238bce95bb40642c7205f5a8335ca05cd1e",
+   "alvo_sha256": "1e6a90b8a5ef7ed522f21796e216fb993b926b1c640190b256b7e913b0497abe",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "good-will-hunting__positivas__o",
+   "slug": "good-will-hunting",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "c412988b1d36e806eb1203975a9daa691d2b974751b097658e7dcf1152b6155b",
+   "alvo_sha256": "3277e9d42ad1e4406041490e9254081926b46dad51a0b8c99b5369a3c329b8b8",
+   "quantidade_fallback": "recusado_sem_ganho"
+  },
+  {
+   "id": "gravity-2013__negativas__o",
+   "slug": "gravity-2013",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "2996ad8a6f3d97cfca0cf98343469df705e592f170f0e2c7a2773dee9af5f5f8",
+   "alvo_sha256": "b146c582837b223efd01a72f04e81dcda50a531ac9d786f36387a469761851e5",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "gravity-2013__medianas__o",
+   "slug": "gravity-2013",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "2f01c4782a43c50c6ec351cefc081b11f2436fffe2b1589f8c0e0e5f8a9b76ed",
+   "alvo_sha256": "c6cd49fb8e4d9e5ee5fbffdc49c4a76c41052a9c2f3b824567418d7383e49ab1",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "gravity-2013__positivas__o",
+   "slug": "gravity-2013",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "d63751175d439558205ba0de35a320f30df22d7e501719b8eac94c3fe6a47ed0",
+   "alvo_sha256": "ed35fa88363402d9abad588aaa54881ae6bac1c546e391ef20007161fc0ab7d2",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "happy-hour-2015-1__negativas__o",
+   "slug": "happy-hour-2015-1",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "324e7140d631b5112c997c5bfad33f9e0138ca6e0c840a85ab0a1d5dacf4a0c7",
+   "alvo_sha256": "d0280026e10a54ad20290262e40c8b3dd842a901cedcb3e82437dc194d93b7aa",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "happy-hour-2015-1__medianas__o",
+   "slug": "happy-hour-2015-1",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "4c45203d29ba0f6fdf05c7505053c98ef97cce63717187bff6a4e5ca61a566cd",
+   "alvo_sha256": "7ccf3f79a0b41c68ffac719915ab56f925b31f77f8af0a6bd875dfeccb6d2e8e",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "happy-hour-2015-1__positivas__o",
+   "slug": "happy-hour-2015-1",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "a3b4728ef0976c6dedf25839e52e7b0e0fd0e01407946bf0a7787f1356ef066d",
+   "alvo_sha256": "3b4ce49f322e6580ed236a4e2e72f13ef350e04f1e4ca6a126ee4604e7692055",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "hard-to-be-a-god__negativas__o",
+   "slug": "hard-to-be-a-god",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "7c74aeb9bb130fad834a9a6b5158c621d1ab0fedcc9bf9dbd08e7f3c5883fbc9",
+   "alvo_sha256": "21952e2f75dc82c4acd0c93743d5bd2e6f224b08cd22296516acf953ef4a722f",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "hard-to-be-a-god__medianas__o",
+   "slug": "hard-to-be-a-god",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "fc22d53d2000a9df8c40aea6e7d2de771fdf45f86a9245d4b92136680c5c592c",
+   "alvo_sha256": "86bfa3ed0ba19684ceba8796ac8ce0ca4c2794575d35d6a2362d798fd10cf17c",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "hard-to-be-a-god__positivas__o",
+   "slug": "hard-to-be-a-god",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "e807fd88fe02d3aa5ebcd506a27c64b39a151ac5eb37b0e32611bd77072414b7",
+   "alvo_sha256": "099908120795aff84847b529865fd63f59f8b9f96e86d274c91e031679f4108c",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "hereditary__negativas__o",
+   "slug": "hereditary",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "59d42a75624fa24ca927e84f6bc3e1bbb859fde38f8bf8ff1189ad65353e61ee",
+   "alvo_sha256": "f567105690d3b7239289ff39c49874653f1746b16dde5764f9702d020ebfe041",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "hereditary__medianas__o",
+   "slug": "hereditary",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "386a928c10daa374521d2eb9fbf6ef4f84bb2ace24967af224705db32020c4b9",
+   "alvo_sha256": "51e86674e5a3b82289223791e62cca859bd77b38723d2764a3ec39126f944741",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "hereditary__positivas__o",
+   "slug": "hereditary",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "d27626547e8840b717df56c4f95e813a5f787bdb9071a7e4adc7f02d44612216",
+   "alvo_sha256": "52a6032550cd66ec2694b0702cd452d95eddd98aa2839dee08626906aa2da917",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "im-still-here-2024__negativas__o",
+   "slug": "im-still-here-2024",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "d2561535ab4f1584fdb34f8052f4ba44c2865ad2a134fb84dbff5299d5377110",
+   "alvo_sha256": "facb7691224df6f737630fec5bd65221b5d3cda3de9baa073a0b9a79636f2c4e",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "im-still-here-2024__medianas__o",
+   "slug": "im-still-here-2024",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "7296aec541d95c33d5642ddef92627b2514b5f311cea78812c027142fb699b72",
+   "alvo_sha256": "5e38ca3ac58e1995b873781082aa369d3b44ceb9aca9aae0e8bac62471fc15eb",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "im-still-here-2024__positivas__o",
+   "slug": "im-still-here-2024",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "a810dcd4350587c422ceca140bb30cd4223d580f9615be9572a1147b667e8f06",
+   "alvo_sha256": "455aaa8d4e8bc02b2c3047e6f81bbff5bd4da645997ef9b2cd8de0dbb49e5f04",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "inception__negativas__o",
+   "slug": "inception",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "bcd6c2c3715b4566fe1b1df34fc1d67af3807168d8d4a767fd7b4e51d407439c",
+   "alvo_sha256": "788e9b574e947adc8677721fdb16bce3f5f1d70c9f64ab8edc5b7afe1c185b26",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "inception__medianas__o",
+   "slug": "inception",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "920c88615d5e754adeccabf1d85b7b0a3093de57b88ca2decc13fbd96435b490",
+   "alvo_sha256": "9d1b5af4d72f2751466492f27ab23925d34418df11f10a39fdd1a5a2c15f352f",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "inception__positivas__o",
+   "slug": "inception",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "698c9950589e92b452c29ecce18f34c22a401e6623e3b56c445923e77b3ca3e1",
+   "alvo_sha256": "2450452b38d87a072aef7bbc121b043a7fe6a0308fc1f1a96af687ac1dc568bb",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "inglourious-basterds__negativas__o",
+   "slug": "inglourious-basterds",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "a5307ab57fc839ca7aebf22e25b76d037eda83df7f9770617cf2c740426b68da",
+   "alvo_sha256": "aa5579731c08e4e72ef012008429602c1a25d2582bdc7717fe58c26ebf860908",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "inglourious-basterds__medianas__o",
+   "slug": "inglourious-basterds",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "1d5d57056669c075f41e8607db77e2658ca13a44ed744b882640504c74b4e9f2",
+   "alvo_sha256": "2cb62b51017c31250f81cd7f0726da29e56eaf736c5275d303785c13a78c24a1",
+   "quantidade_fallback": "recusado_sem_ganho"
+  },
+  {
+   "id": "inglourious-basterds__positivas__o",
+   "slug": "inglourious-basterds",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "e29a321d43e21d1988908e386a95ecab83c0b72e45d5017cef3c3a08740f9922",
+   "alvo_sha256": "cf93a127986762c3161ccac06c388cac84e6f7e50d5d7d9fda890e4535f0bd55",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "inside-out-2-2024__negativas__o",
+   "slug": "inside-out-2-2024",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "d00fc4904f6a36e4fb9fc24e539547e768697a284c3b0d88c06ce5cb10b05136",
+   "alvo_sha256": "8f7fb0e2871e1858f3202db5ba581edfd78042fd873addbfa05363d9fb5205d7",
+   "quantidade_fallback": "recusado_sem_ganho"
+  },
+  {
+   "id": "inside-out-2-2024__medianas__o",
+   "slug": "inside-out-2-2024",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "ba22df8ec182721c91b861ee4680e7273ee4631cdc5f9ee1f74d622a14402b7b",
+   "alvo_sha256": "68d4786baef24d14b2e278bb02e37e6735f7e722d7d52c5429828b4813123b3b",
+   "quantidade_fallback": "recusado_sem_ganho"
+  },
+  {
+   "id": "inside-out-2-2024__positivas__o",
+   "slug": "inside-out-2-2024",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "5b171a80db2a727452883f705138e5a9e4278b9d84587d832c039df218e26bfa",
+   "alvo_sha256": "bb313f195f93107b541fa4ed2295ee1930b03ced63e15803d3697dbe7b62b640",
+   "quantidade_fallback": "recusado_sem_ganho"
+  },
+  {
+   "id": "inside-out-2015__negativas__o",
+   "slug": "inside-out-2015",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "577db6d4dea6bb421b69f6124eb67d5f9f7046abce4fabfd9a88358dc5dab2a4",
+   "alvo_sha256": "ebf86fbf6a94be27a2b7cd5cbe671e75258ffbf650a54dcc6601e45a85bb5f65",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "inside-out-2015__medianas__o",
+   "slug": "inside-out-2015",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "6de272f3cf3aa2ccbdc6813fca2dff7a85ce8db344957599c485fb1d584f7298",
+   "alvo_sha256": "4af1039df81f95b20b1da2aa4e93a9e281417638ea81ef895fe0d5b866564793",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "inside-out-2015__positivas__o",
+   "slug": "inside-out-2015",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "d19c434688b95c0a72147e15f9c63b03d6597e049c034b00b31e25997f6426f9",
+   "alvo_sha256": "5f09927cdc3911dae48461cea84858259c0af0dc70cd1c91e38b0dc75ca17a9e",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "interstellar__negativas__o",
+   "slug": "interstellar",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "6c8929286a11f33d396491c266ff2a232da02bdd4939f358bb3e0a1d34501a34",
+   "alvo_sha256": "c79b8f229d8d711aace780a1c0ae6b7549a78e580e4c86933eba59d9785cd284",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "interstellar__medianas__o",
+   "slug": "interstellar",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "0ba8ca2531c9e45b4e981e191e1eb78774604ed9ae531454ffda77232a2fb458",
+   "alvo_sha256": "c306df99ccfb4041a59e1fe61a94c7a50d1e2ffd6c9e78ffba4a0f4a15a1c4b3",
+   "quantidade_fallback": "recusado_sem_ganho"
+  },
+  {
+   "id": "interstellar__positivas__o",
+   "slug": "interstellar",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "4c4ccefdefc12e8d768129585038759807760714ed891185066e8e4364e2a3ff",
+   "alvo_sha256": "2c8885b27e6d015f98cd4c62d69766926f78e95ebdee3038129d3252650cd362",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "iron-man-2008__negativas__o",
+   "slug": "iron-man-2008",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "b13565d5d372e5492fe4e1f1f3876d0e90615062cbfbb90f8d58878b60047e36",
+   "alvo_sha256": "bce855e619e1411832b1ad02ed536e20c5edfb834cc63a74c1594b63e2aaaba5",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "iron-man-2008__medianas__o",
+   "slug": "iron-man-2008",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "cf1a35c0d1268e82b747eaf7894f4157c34ed540ca8762db82c91bdc500ba0d3",
+   "alvo_sha256": "2c2675f1b224bcd28140e7f6f1d0bc481e3efee33e522a8dcc48f29df5ce6ce9",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "iron-man-2008__positivas__o",
+   "slug": "iron-man-2008",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "2e50eeb6b003974a910a7456e326104abe7e66b382ac5f6770a1bf76a7a4b2e5",
+   "alvo_sha256": "7d7b49aa65152a58695dd0742fe2ad8a60b738e8fce6cdbbec1d8e08f0e358fe",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "it-2017__negativas__o",
+   "slug": "it-2017",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "e21111f9c55189d44f5564a8b8917256c4a96357e25eee3b8a73cc14d2156fe8",
+   "alvo_sha256": "3aa207f2f5888a2b79a6f073681bc850398466fa5940a03997c4488c64e258f1",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "it-2017__medianas__o",
+   "slug": "it-2017",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "df00ec1d606048872c44e0f2aa6e940899b323467beeed0afd28d507e9a6e5e8",
+   "alvo_sha256": "758251b8252f793740add3b22677b702c73b0f0b94a629bb434fedb9d89e4c71",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "it-2017__positivas__o",
+   "slug": "it-2017",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "5e13c4ea76492ef9cdfa79a4edba2e978c6545df2e94fd0d0d71ea6ed53c1088",
+   "alvo_sha256": "0a0b9027ff4f7c369c639664ec89cefd57b88f93c5e49512e5b6d0ffe7d17b8c",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "jaws__negativas__o",
+   "slug": "jaws",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "2e37567b589970ef902cf21cd2891061374a77be4f4d3b0e91709437b9abcb56",
+   "alvo_sha256": "f679c4318fc031dd82fa310a577dff44540b5f33a3d23d259be774e538ed4b0c",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "jaws__medianas__o",
+   "slug": "jaws",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "cf971de408cbccc0d783ba183e225d8d7eeb73ad4254058557894744feb69bee",
+   "alvo_sha256": "fce6b5323c7713993d0948eaf79e954e5db8d3b56bd4229ffbc0af998ced970c",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "jaws__positivas__o",
+   "slug": "jaws",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "25c2f99e94ba06b5767e0f0d304fa7d86d944a6a90f7acef5956f14050cb94aa",
+   "alvo_sha256": "182b0bcafdca0812ca46307cec65de8f28a3185b3230c58c8355495fc7fc04e7",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "john-wick__negativas__o",
+   "slug": "john-wick",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "9eaab0ec495cf2034cc16cafff3c66139c4c92c86261b9721875d2ac4ab18122",
+   "alvo_sha256": "f39d57e2ab1d6207e31837ccc9244a60d0dd6f59701e78f8efb2377362434bc6",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "john-wick__medianas__o",
+   "slug": "john-wick",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "be3356650d62a7a105c03e241cd7810104271708439d4d8ce8f826043a260966",
+   "alvo_sha256": "bf2abc63bce7cc57845ddd0a4961aa633ade46c1cd9ba3539c1b0865e0fe78ec",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "john-wick__positivas__o",
+   "slug": "john-wick",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "ca31ff25f9e07b31fec3a25fcf884091294c502162cf9f1223e6536e286fa0ab",
+   "alvo_sha256": "17ba37f76be0ff640f106781c47f94c6f265665d4b53fc6c421b08d920f2755d",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "joker-folie-a-deux__negativas__o",
+   "slug": "joker-folie-a-deux",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "51e220aceefe15e6614847255759df6b69f8e2cf9e519177dcef599e2102fa44",
+   "alvo_sha256": "a3a17cabcf0fce206c561e203bd0fed6ccc4305c576dc8bc2db6136f11562f94",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "joker-folie-a-deux__medianas__o",
+   "slug": "joker-folie-a-deux",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "aea5e53cf692cffea210a67c4ab96092de588cf69a28cbb311955e3e49daa6b7",
+   "alvo_sha256": "377bbfa7c5a5b7b35ec8af50d7c8e2bdee590bb5b775b1981480fd95ba558307",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "joker-folie-a-deux__positivas__o",
+   "slug": "joker-folie-a-deux",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "e3c72e857959a667c7da4111252b3e356b07fb35b23d1a7b15a2e94b8c49016d",
+   "alvo_sha256": "29d23eb4f0e2321b6136726eea865b79d77a24ff13e9f8357a9d0a295b72e214",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "kung-fu-panda__negativas__o",
+   "slug": "kung-fu-panda",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "e691bc2a07dd268dcb4ee749ff906a0230f84752bc93067aafee5a899a996344",
+   "alvo_sha256": "efcea50e252302580a575c44fc12f80a123aa2a6a2ca78f675c51c513050474d",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "kung-fu-panda__medianas__o",
+   "slug": "kung-fu-panda",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "33c7d0f29b9246a87c66a237d95481b5f280c67c28adf6995551acf9924997cf",
+   "alvo_sha256": "5222e394f645f87e05807905abcdef28c030e56ec9c566be335b4cf0cdcd8da5",
+   "quantidade_fallback": "recusado_sem_ganho"
+  },
+  {
+   "id": "kung-fu-panda__positivas__o",
+   "slug": "kung-fu-panda",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "f3844dbe0b705fa973130999a0921cfdd78173473fe1d9e61e734aefdb12c232",
+   "alvo_sha256": "b629161b2f05dd73ae17dab1094f2583f8c07d83180fd99824a8f6715814ea03",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "la-haine__negativas__o",
+   "slug": "la-haine",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "407e2bc5bcd830453eabc45c2cedc61e68b94d0ce594be4886d16061c0c31c78",
+   "alvo_sha256": "3ac85963c82497b2b7fbb85c6ec0b6fd94bdf229f610adfeb45aaab67b12b252",
+   "quantidade_fallback": "recusado_sem_ganho"
+  },
+  {
+   "id": "la-haine__medianas__o",
+   "slug": "la-haine",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "d733eec8a022cdc13a4c5b6232d85e03172379d9eecfd1c4b4552c1c984eab9d",
+   "alvo_sha256": "9ff8f5c52d3358f6cff919677270ab56f64f048ded208b99e2d69bab5c468eee",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "la-haine__positivas__o",
+   "slug": "la-haine",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "e7b372e92c42567a6a7d61320acd448e445f0b1a9f3b7967bd6e6bccf187908c",
+   "alvo_sha256": "6adaa2181195ffbf32fb9c2cfb12c0dbbcf010ea07e1eac9476a7543ff7a68c1",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "mad-max-fury-road__negativas__o",
+   "slug": "mad-max-fury-road",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "7a799536030b6376c64cfbdcf29159e5c4bb02ba5211054d62c400cf11e12770",
+   "alvo_sha256": "529d276f1e9a95132b5b86931871be259dd7969cfb3a5b20bde53150a363fdc8",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "mad-max-fury-road__medianas__o",
+   "slug": "mad-max-fury-road",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "a9620f79409c1567480414d781c5cd131de7eb936850e5f5b84b77ce32caabbf",
+   "alvo_sha256": "818c86ade52ba88302899f24f4add40e01ed2ef57700ff717582cd29914db62a",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "mad-max-fury-road__positivas__o",
+   "slug": "mad-max-fury-road",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "c58450b2ce161c3f28460d7eca6b168c7f33740e88b362d3437e7adbb37e5225",
+   "alvo_sha256": "0b52fd09b9dd0ca4b40a3b8d84a55c1707a78a2b0efd0ffe1ea208b752345f27",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "malcolm-x-1992__negativas__o",
+   "slug": "malcolm-x-1992",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "14a90c98af5e829298bf0b0e02d0680b54a3ee0394d133273457f3765437c552",
+   "alvo_sha256": "8d81e3c68dfb0a17fb2a22f3af1097423f82be27c396a21a33d13284f27aeeb8",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "malcolm-x-1992__medianas__o",
+   "slug": "malcolm-x-1992",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "2460140dd1980e53099037c9cd9ff3ed94185f63b83010b8c38d9a7c88256b02",
+   "alvo_sha256": "e7c7a01708c5963b2173e16def758c739fd7b79720642f1bc95f676dcaefb4d8",
+   "quantidade_fallback": "recusado_sem_ganho"
+  },
+  {
+   "id": "malcolm-x-1992__positivas__o",
+   "slug": "malcolm-x-1992",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "7acefa3e11fcb9b2b00125f57e00e55af0e32a7dd65456811379739255437c0d",
+   "alvo_sha256": "cae497895ac43d5543810fd8d1e7baf7d93188063869b15ee5ee18d98c6b8be4",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "marty-supreme__negativas__o",
+   "slug": "marty-supreme",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "80fce69ac2a9347e63a9a61950c4336f70e883deedd2b3b141be63e6c7f20490",
+   "alvo_sha256": "85b88ee23c0c3860d558892dcb4714791408f331a418aeeb8f0cc6c394404fc1",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "marty-supreme__medianas__o",
+   "slug": "marty-supreme",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "df9fc6661a459a1e4a7b2cf2a56f996ce8e6aa5e0b216be507ff3317401c07b2",
+   "alvo_sha256": "dcea0279549c1be9e3815d07ead67318ee728d052a81010e42448bf88b3f8584",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "marty-supreme__positivas__o",
+   "slug": "marty-supreme",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "daa12c2a75b60f9cd6cffb4596dc05ab87ba08d22a7a2e72e91164d35f1b77f0",
+   "alvo_sha256": "c257a39e58dfd7786ddf0eb7b2589b32d12cf952fbfebd1b21b6699e311f2f8f",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "mean-girls__negativas__o",
+   "slug": "mean-girls",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "239c97ed5b8d05d855b5984e99d10f1696a589dd63705e513c490b3645c7fc2c",
+   "alvo_sha256": "32f691fa16b3132faeef9d43d425d5b165f644b29438b104e03c49533654e504",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "mean-girls__medianas__o",
+   "slug": "mean-girls",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "e297036729f7138544ac20b269a1a2168f504011f42d92f102d73207010f5b16",
+   "alvo_sha256": "529c253b767317e87d9246fe1fe09fe632ea3ae102bd39235acd4ccd2b681d28",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "mean-girls__positivas__o",
+   "slug": "mean-girls",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "336ad735d676590c5496fe6a3d3cc553b415666f333b0c5dcfa3b7efb3723259",
+   "alvo_sha256": "b05c74eabe841f80667f98eae317b661b55d464f6453b4315fd68afb79212047",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "memories-of-murder__negativas__o",
+   "slug": "memories-of-murder",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "e5c761c23dd4de9d338dfb2420d721504f7cfe1544c5421334231488a39a7ce7",
+   "alvo_sha256": "4dfb6013a5015b5eca6ce87e600439c5e26a6ebf91852a05f9256f6ec3071f4c",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "memories-of-murder__medianas__o",
+   "slug": "memories-of-murder",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "287d90707ae73dd4500dbdf0877b98a228f51c19f5470b368ce32732546d74de",
+   "alvo_sha256": "2969ad22e682547b886d410589761aeabee6f2cde455fae8184fc7bf8220e274",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "memories-of-murder__positivas__o",
+   "slug": "memories-of-murder",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "10ac2b01ed41f62e5abdc534f495c7f6a1575e300b8b9fce502955f7ca480f2e",
+   "alvo_sha256": "a81a4548b554931b9f2afa34dae5dd2fd9a2c1aabd3b786a7ba4f4df742afdf2",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "minority-report__negativas__o",
+   "slug": "minority-report",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "b4217a3ceeafe30ddfa6d3f874cc60c0dc850d878795b64fc683f992dc2351c7",
+   "alvo_sha256": "409baf9baed640469f2db566ef46c17db3c16578753894e578f1062c7ca6e576",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "minority-report__medianas__o",
+   "slug": "minority-report",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "d1582626f1f28bc5eee5375c5bb8e21f2b9464fb66045516d63f518cb90b18c3",
+   "alvo_sha256": "8058728d4744f2d4ddb86a5e408fe71e727ea092cbde9408a7cb7fc547db9850",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "minority-report__positivas__o",
+   "slug": "minority-report",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "5462f9c8ba378aa9b0706375aca904733edf9358dc20e76d9581b40bb9215bcb",
+   "alvo_sha256": "f8913a066046a4c7a85dfd06b3db110c2812e4ae6dc0cab1bfa51f1237eb1f87",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "monsters-inc__negativas__o",
+   "slug": "monsters-inc",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "cb33693ef08027d91c4efead59d88bda66b027714e393490ed50e5dc7e71e35c",
+   "alvo_sha256": "a991cf366c87c4375068f9692cdafbcd7cfbb8acff1c78f886c6753743b8d2dc",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "monsters-inc__medianas__o",
+   "slug": "monsters-inc",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "9f63340ca3e5e34985e621ede6fdeac7d995ebaf1abe95bb9ff74c1cb135d3e7",
+   "alvo_sha256": "4d8a60c178968ae5ea71b3177adf3839408b959066e1cc37474743ef4e4db61a",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "monsters-inc__positivas__o",
+   "slug": "monsters-inc",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "37fd94749b3013a9aad7d0cc5b73c3663ce986abb6ecbfea968537e8b2cd7d60",
+   "alvo_sha256": "69b0361a43daecd979cdc881459e569f1af999b1d83e518b801ceb18cc989430",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "my-neighbor-totoro__negativas__o",
+   "slug": "my-neighbor-totoro",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "bea2b77a8b68a925d4dadc1739bb0bbe2e0c649319f7dd4a25c9cc1e14b837f0",
+   "alvo_sha256": "7f0270ec336edcc607d5ae2afc716771f8b1e6056c93ec541357d1beedb0c511",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "my-neighbor-totoro__medianas__o",
+   "slug": "my-neighbor-totoro",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "7334b75fe85e0d707db6d31f640f0cf9db2129d2a7c1417ea7b2636cfae8cd54",
+   "alvo_sha256": "15eea85fd741f4e6b7aebee5d18ba878ea4303740d17c3a74596da836b4de8fd",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "my-neighbor-totoro__positivas__o",
+   "slug": "my-neighbor-totoro",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "adee91ff974ad951c60993bb99435f435f4c1a8786b0e0bb29117259dba8caaf",
+   "alvo_sha256": "573700266dd772fe68c03b13505d2710f80c7832e60d2351e726d8311edfb33c",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "neighboring-sounds__negativas__o",
+   "slug": "neighboring-sounds",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "dce7cc9314538027b08fb953b249e22a0ec997bcbef776acbc2c76c7bd921a28",
+   "alvo_sha256": "5ddaf4200926357d74b5ce57a0512acf552aa823baa9a449f53b668b1f515818",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "neighboring-sounds__medianas__o",
+   "slug": "neighboring-sounds",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "8354d8d7ab3d1f914b0e235c4bd87ca7e43a03e126e50f98c598bee55ed34ad5",
+   "alvo_sha256": "a8c67707d42ccf62ec7a3af3c064313cdd261195f804fd2f9e4c5e170d308920",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "neighboring-sounds__positivas__o",
+   "slug": "neighboring-sounds",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "df92e13290bb3d67d58d2bd4437057b109f6efc220244f55f51e71cf0fab4dbf",
+   "alvo_sha256": "514280296117df91bd30cd108498a9725a1fc7fed2ba1e13e62ef39f997558c9",
+   "quantidade_fallback": "recusado_sem_ganho"
+  },
+  {
+   "id": "oppenheimer-2023__negativas__o",
+   "slug": "oppenheimer-2023",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "b467f8d300ba141a4fe93f175455e303f6d70fec743e7a44e2bd86db11b022ac",
+   "alvo_sha256": "57600785e47826dbfab6e4d602443cbafd73d66a467bd7005420c89df5436e15",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "oppenheimer-2023__medianas__o",
+   "slug": "oppenheimer-2023",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "2ec8cfd128d8fa52f0605f1810520a566c1a579c719ee0d5b813f536fa0e41b2",
+   "alvo_sha256": "f7054f50647b052dd44285e4fd1a7df8a1d8d53571598e6da23cc8ca16e51a86",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "oppenheimer-2023__positivas__o",
+   "slug": "oppenheimer-2023",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "2802db4ab61ecf89505f28a004725222eadca3406c00588ca27c886cef49ffb5",
+   "alvo_sha256": "d26f462616f2c5ec164709a436a77c464535eb2248b430f4d71f27a9252d74ac",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "parasite-2019__medianas__o",
+   "slug": "parasite-2019",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "e2d70bc6f2dd831a7ac388609f63e929629a1b78348e4643190d5cd9cf905e38",
+   "alvo_sha256": "e1a93405262cfd2fffb120290f960b9d87d24fc8f1081c49605fb467f02e2b9b",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "parasite-2019__positivas__o",
+   "slug": "parasite-2019",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "1f61b829c5ce5c87d51429a022632c48d737f170283b942bbb84cd2ea4c3bc21",
+   "alvo_sha256": "fc2bd52faa382e5f6d22ee1bd29e3ad07e4995afbacc37cd5d2b450e75b52e61",
+   "quantidade_fallback": "recusado_sem_ganho"
+  },
+  {
+   "id": "pearl-2022__negativas__o",
+   "slug": "pearl-2022",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "3e18e2b3dad9d6f6c3371b7d3332d4417054e03cf0b3d5953a7c1ed712a26eb7",
+   "alvo_sha256": "193d68c931cb7917b16a18f8b1069415f32f81cce5339957e54847e1e5b1360b",
+   "quantidade_fallback": "recusado_sem_ganho"
+  },
+  {
+   "id": "pearl-2022__medianas__o",
+   "slug": "pearl-2022",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "94b978234c5c7030478036597073be5e21903da30706adf90f4011f690809804",
+   "alvo_sha256": "fc76079dfe3a317646b46b7bf9515ee26730e4a4614e2e2632f1d6ae82d3511b",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "pearl-2022__positivas__o",
+   "slug": "pearl-2022",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "17fc64d53ac125a153ffeefb91e1866d35122f7ca9caeba65df208e2f6e21956",
+   "alvo_sha256": "c674ec582ef213689325ca7a6be8a00138085bace2b58d43faad192e6e45fed1",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "pinocchio-2022__negativas__o",
+   "slug": "pinocchio-2022",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "97f7f8b539c6f34646c826842504d13c525e6cc92e733bdcb75eaee4861de256",
+   "alvo_sha256": "479dc0b22aee3587e002ed40505fbb248602d81ccd86c454f20fccd8fdbb7220",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "pinocchio-2022__medianas__o",
+   "slug": "pinocchio-2022",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "1fa03c7d358ee2d7f7e3ddbf0927166f8ea973ed44933e0c33b98bdb97d76ce5",
+   "alvo_sha256": "9a77aa979904487289b6c617d031620269aff22798802a7ba4d6845289ca3d82",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "pinocchio-2022__positivas__o",
+   "slug": "pinocchio-2022",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "7b0c8b9c1c6d2720df73c13dde9b499d21dc0a9508813446bf5322894b35c4b8",
+   "alvo_sha256": "c0d0a47c55574b19819e267f555abd8ef23918bce0a0a27e40a1c50920dba71b",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "pirates-of-the-caribbean-the-curse-of-the-black-pearl__negativas__o",
+   "slug": "pirates-of-the-caribbean-the-curse-of-the-black-pearl",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "piloto",
+   "sintese_sha256": "4242011b1240261acfd5e0d98839d4745811d2ed75c83631bbb751fd3fe27ee2",
+   "alvo_sha256": "4131db3e32c205648c68f86f160aac2f213043431dc58c903aff5da7e1a2fe9e",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "pirates-of-the-caribbean-the-curse-of-the-black-pearl__medianas__o",
+   "slug": "pirates-of-the-caribbean-the-curse-of-the-black-pearl",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "piloto",
+   "sintese_sha256": "a9f015f5ffc8fafacbc23af36ad99ab4d6a6a786b53da1068050cfc6949e8424",
+   "alvo_sha256": "9ef1e7e368ade059ae7d05ffb4ba7761a249208daccebf32d0df1b37f3bee19e",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "pirates-of-the-caribbean-the-curse-of-the-black-pearl__positivas__o",
+   "slug": "pirates-of-the-caribbean-the-curse-of-the-black-pearl",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "piloto",
+   "sintese_sha256": "279a506364cdaf0acde90f0c242119198c3f8c87ec92d1a9434e72e0fd67e641",
+   "alvo_sha256": "202c0dd4b29e5c43c83d7ba2f8ec9f67f38a68223ececc6bd69215a4ff0e84e9",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "porco-rosso__negativas__o",
+   "slug": "porco-rosso",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "d2904fb21d0596be6f0d59227d8af2cb6cd911574cf3058dc58fbcdfcc245b14",
+   "alvo_sha256": "5c1b2f296478313704421e2bc9cb9241de727f9700c7dac4265910cdc59ff11a",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "porco-rosso__medianas__o",
+   "slug": "porco-rosso",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "551b7ac752d5d721e0b766052827cf80f8cbfb61e463bc1039f86f78744ab8e4",
+   "alvo_sha256": "2fba9eab56fd75ebc1d6ce25d1e200f17cbbee602499e3deb034ddb61aabef48",
+   "quantidade_fallback": "recusado_sem_ganho"
+  },
+  {
+   "id": "porco-rosso__positivas__o",
+   "slug": "porco-rosso",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "9c028661abb661d372443208582c98cfd01ad969ca1379f302bac097f3b7d310",
+   "alvo_sha256": "228ee2300b5eab0d6ad565c3886f0cdda26ac54446cfbaa1884610814ddce500",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "pride-prejudice__negativas__o",
+   "slug": "pride-prejudice",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "9013cc3dca79c3caf4f788059e145934c4bbe33e37139cab84c97e7de73b82f5",
+   "alvo_sha256": "fe1ea8b987325ba731bde1c4f5cda0236fb064fe6d1b182bee4e02bceac8cdd3",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "pride-prejudice__medianas__o",
+   "slug": "pride-prejudice",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "5b522eccbf06e7046f643ecf57a668d264018acea60cf777bf1a9c5d5e7d65da",
+   "alvo_sha256": "74825ba14a034b2d2d787941c9cb265b43ab4d401e84dce54cd2dfd18c0eba18",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "pride-prejudice__positivas__o",
+   "slug": "pride-prejudice",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "8b56e95f4a67ed24fd1d1ea8a1b88a085478e1b1682205aeff064de10470178e",
+   "alvo_sha256": "f98337221f539600d59dc6f68e4e4f5d3811c12026a78ac2cbd834e41befb05e",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "princess-mononoke__negativas__o",
+   "slug": "princess-mononoke",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "ec02226c56af7d7690ab7261200e8d978a5567fe4ba818bfa18ffba392e0c98c",
+   "alvo_sha256": "485ed54fea9e07f0899a40af28eb3bc1938a066797d6d42c53994f7878bd3901",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "princess-mononoke__medianas__o",
+   "slug": "princess-mononoke",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "a4f77474ba0a24a5336888cc297fbef8c721216a17a75667ae3e3b9d7ff6b1e4",
+   "alvo_sha256": "fef7585c954307bf992b9b671dcdc5ac16342d0c4b83daa1eda8b4c8aa20217c",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "princess-mononoke__positivas__o",
+   "slug": "princess-mononoke",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "d2bf112bf105db3883ab56f35bd6bd97fc26860932b4679e2b89254ca71b7e7e",
+   "alvo_sha256": "55caef4ab54d13b844e65cc515eef6e4927104d7f05d26333c3bae5d2ca15e0e",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "prisoners__negativas__o",
+   "slug": "prisoners",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "55272810ab7908f1f31fa890c85be260205774aec4f593921347372438b8200d",
+   "alvo_sha256": "43e408e1c1cb0b0a2c9b2fc9a652d04adedaa9c7d939b93c72d1d963995e8d1c",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "prisoners__medianas__o",
+   "slug": "prisoners",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "039d4af9168e6313dcc1de8a7e723439cbaa440f5c63a3d5647c98615fd3a8e2",
+   "alvo_sha256": "14fba69b6dd4f19bec1358d332b2ec5f9200eb59aee40d2ea67068a8f2db7fc2",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "prisoners__positivas__o",
+   "slug": "prisoners",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "3744a595db21dbab7759a9fbd95aa05fc6d576ad4bcd3ef272a84c1e0e5f4689",
+   "alvo_sha256": "2f74f7fbafe51a90956cfd292c0da370d4fc528f48c3db4dc2aa567c7e47415a",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "psycho__negativas__o",
+   "slug": "psycho",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "30a0c43a3daa44e42dcaee1c2fc92777a4c0cb052e4d68ef373c373d27ae69a4",
+   "alvo_sha256": "f67a1105e439022aa041e9e73a914be5f5338685e53635eb22b862c8c94ca8ae",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "psycho__medianas__o",
+   "slug": "psycho",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "2fbc506d7edcf4d59207ac845486a4c4035ae80cd7a12688e595e29d14588f73",
+   "alvo_sha256": "af530a7d6ea206a52e46416ea0948d37544541b89feca61afe5d0c4b93783422",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "psycho__positivas__o",
+   "slug": "psycho",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "8a6d42fa0aa437c154e6e841bf2b8dcaee117f4f59493f0a217102535a0a76aa",
+   "alvo_sha256": "ebb68633454982ec477c03c551c4ed158ac1a3b2fa53d33288261578db34ded1",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "ratatouille__negativas__o",
+   "slug": "ratatouille",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "cba55ff05934188dee9a44604435aef6c9b4812469607967cb29122d4667cb03",
+   "alvo_sha256": "c452ce51710d2e02fef4208a6e9fea51bdacb15da0010fbae29bf03757b9860c",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "ratatouille__medianas__o",
+   "slug": "ratatouille",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "c60cca527e5ee3fb2f209f5a6d007db7c051712c7cd0576494031da57d8827b1",
+   "alvo_sha256": "e310f4e0fa265c26867148243a8a19ccc3f39778088283f65e738d72ca1cd6e6",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "ratatouille__positivas__o",
+   "slug": "ratatouille",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "5e508d231783211a8f818f5cae6f15bc9061741837b5c42e8182ad5f26911afa",
+   "alvo_sha256": "0e0307d05b30234da6e186119847cce320760dd807c1f15b2a8264ecc036f4d6",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "satantango__negativas__o",
+   "slug": "satantango",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "1fc3098fce6eaa25d3f744de8fb05521f2895a2d832377668d737f26d6f08cdf",
+   "alvo_sha256": "1bc50147c95300e532083f3d6aef82564c99827a764568e2acf16bc8cf5e1390",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "satantango__medianas__o",
+   "slug": "satantango",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "a447ff6b84f681f38b9b1468963c0c45bb97c2d5ded2c631c549c44f91028ee5",
+   "alvo_sha256": "012c033af0030730aff8c307c613e3e66b553b5d3e2d3d2146973d7b407c5826",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "satantango__positivas__o",
+   "slug": "satantango",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "5356ec8f112ce6b61295a779832ba33a6663c9b92870a7c84cd6d5967add1e4b",
+   "alvo_sha256": "11abc5ff523fca2012b374043a84e6d8c195ddc68563feb0e545992bd870f11b",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "se7en__negativas__o",
+   "slug": "se7en",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "6101d938b3aafa6c655374f7f5f907ac3d0194559583638eccb9a3aa3d7414ce",
+   "alvo_sha256": "4c9001cb9052f57b8d245027f175dd39cd09941d8851a23bdb32046fcb95fecd",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "se7en__medianas__o",
+   "slug": "se7en",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "ca9d1faf39eda3a493f47461bc8b8225893c484f405435be13ff7b287bbf5015",
+   "alvo_sha256": "f33f64aabc9bd56025b8d8d60360b21db1fec8d880fa4816dfd7925ad309d73a",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "se7en__positivas__o",
+   "slug": "se7en",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "6dcc2a24ac546b9166927e4d67fe3e8534e3358e3f67c1168d56574358daf9cf",
+   "alvo_sha256": "ba47ae5b85a32003ce2a77d4b5976e9937f55ecb0e3f2f075a03a243680e6872",
+   "quantidade_fallback": "recusado_sem_ganho"
+  },
+  {
+   "id": "soul-2020__negativas__o",
+   "slug": "soul-2020",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "65e1fb78ae08095c60c80ac5746bd1d711fe534ccca5fd4facc936abcad02816",
+   "alvo_sha256": "94448fe6f483477248adb8b0bf8ed86b1d4b90fb979d18e95a3d6420345e7139",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "soul-2020__medianas__o",
+   "slug": "soul-2020",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "80a03214a3b5d6c46d554d83ecc2c4442aa7a263f51d0a7c5f3fede605b1275e",
+   "alvo_sha256": "a507cff6953b5fee68bd2684239192b18996b1606cd96f7280de91b7ecfb1169",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "soul-2020__positivas__o",
+   "slug": "soul-2020",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "612cc90f2853ec95026608f599ba5f3c6475175c9133e95f1c16ce73907df026",
+   "alvo_sha256": "a654f160640c0bd2cccd9ecd3c5e3e4cc684f41f2bee15ad0e64fe1c08b72048",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "speak-no-evil-2022__negativas__o",
+   "slug": "speak-no-evil-2022",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "7d01f0ed45084acdb492d013fe753b1cfc0830d266f74b2bb3ee5c617d74d71e",
+   "alvo_sha256": "8d8fea8d7fa6f9979d744dd31270d6a5815010d05a3ce0350e65e01136b07d91",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "speak-no-evil-2022__medianas__o",
+   "slug": "speak-no-evil-2022",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "8a4f411f99e0c6043beafe3425647611a43d431c82a16d01ce0ab389b5d79888",
+   "alvo_sha256": "325cf44bffee0769be85aa6e470d5a8619eeea7131e26a241d5ff39dec4f6e8f",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "speak-no-evil-2022__positivas__o",
+   "slug": "speak-no-evil-2022",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "1bd9c1c723ab7c6c44401c50dca50e49e1b5edcf40f0c9fd7d79110c27a85156",
+   "alvo_sha256": "6929ad515252c53401f47336724b64d1384dd22cd05a0601540f1ddc4541634e",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "spider-man-2__negativas__o",
+   "slug": "spider-man-2",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "8629622dc011f16a474eecc4d42a4a225e961b51688c6c531e3ec8441c1e4e2a",
+   "alvo_sha256": "44eb6299bf41079118b433e40e290249a85e2c97867fc26191340c00c48f67e5",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "spider-man-2__medianas__o",
+   "slug": "spider-man-2",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "d15d3c797236d79b326cb69801ea2c7831183a8188aa81f8f77f12e2400ba319",
+   "alvo_sha256": "37cc2fc3ffdbb69bc57cd6af8a22cc8228c87c122f04f7031dfc35dff0dda4d4",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "spider-man-2__positivas__o",
+   "slug": "spider-man-2",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "824bf6ba92a682166230629db8e5a724cf4787f757f69920e1c6014417b0d4d9",
+   "alvo_sha256": "a1e8f3afce117575402055efb4431b94ea626411dea1c37f776e42d8140846b9",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "spider-man-no-way-home__negativas__o",
+   "slug": "spider-man-no-way-home",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "54f6429c00c90c0d18bd721083e568968ba09608ba3bd889ad81693c0413dea4",
+   "alvo_sha256": "b4800047c8fdff6f1a4ab6484e2b0c1c3bbfef64b790b229310a18266ca6ae96",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "spider-man-no-way-home__medianas__o",
+   "slug": "spider-man-no-way-home",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "f77469f2f17e0a56623559ec919fce3b1ee68f8c44ce588620346714a9883985",
+   "alvo_sha256": "efd19e4e1f4e9415cbba2a9fef748ad5ccacfaa8c136656a91056df83860b3fb",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "spider-man-no-way-home__positivas__o",
+   "slug": "spider-man-no-way-home",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "5b443b9ef6ed9ce9b41e4900cda916d5e8e9244ec4fe0c8d4f36f1ab5d3ef039",
+   "alvo_sha256": "50da365e1754fd15a3337000fd3b7579d13ef61bbba797f08b8a72add3313c60",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "talk-to-me-2022__negativas__o",
+   "slug": "talk-to-me-2022",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "f7a997d75b91fc4d8e4ad0cf6a44a768a99a4e823addd81341a4429793609dfe",
+   "alvo_sha256": "a7c6b462c7da216c83e7335b9a8d447ce8f7167810dbf59b2db604ca7cdc1b01",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "talk-to-me-2022__medianas__o",
+   "slug": "talk-to-me-2022",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "f8909fed634aba3bc528249f3e79031496b85c89d02962fc921f84f064c0becf",
+   "alvo_sha256": "741eada551ee3a5695aa6b5436f02b6c7fa3af70e8473338deb0705fb67193a5",
+   "quantidade_fallback": "recusado_sem_ganho"
+  },
+  {
+   "id": "talk-to-me-2022__positivas__o",
+   "slug": "talk-to-me-2022",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "f67e3dc5a1a98292f6b3554b1ac17e2511ed82d887ba04ea475479efcc464970",
+   "alvo_sha256": "b8bbf4f0d91810e8268ac57d5abd513f6322f4090544273154f5e8b8c0ab9c51",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "taxi-driver__negativas__o",
+   "slug": "taxi-driver",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "piloto",
+   "sintese_sha256": "a9b4d8b55588ef7ec178fdd3a1c5a0925702909d6808e8dc3093088caa06f0ff",
+   "alvo_sha256": "379d71540e10a5b1560222d59addc82c719dcafc9c06ef74b6e9e166d38fbfaf",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "taxi-driver__medianas__o",
+   "slug": "taxi-driver",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "piloto",
+   "sintese_sha256": "38de983d910e9ca11fcab5c24792e74b91c81ca8ef141ce8d53659798142dd78",
+   "alvo_sha256": "64ae34826aa0fd9fe3069f1bb112f9f39ae7f885f4b41d88554f7e2537c62e7d",
+   "quantidade_fallback": "recusado_sem_ganho"
+  },
+  {
+   "id": "taxi-driver__positivas__o",
+   "slug": "taxi-driver",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "piloto",
+   "sintese_sha256": "5abe711efd1aaa7618173faba30136ceb8c5a32a668a670bee2a6585de5a1054",
+   "alvo_sha256": "2fbd151de9970c8bcc1a82fb74f0b9bbff1e8ce9ac6cd9f2b4f7ca53a54096ae",
+   "quantidade_fallback": "recusado_sem_ganho"
+  },
+  {
+   "id": "tenet__negativas__o",
+   "slug": "tenet",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "piloto",
+   "sintese_sha256": "84dbde817a313cde226db66652e78f7668d178ad49eb25dc76f432fcdf339495",
+   "alvo_sha256": "253e23f885fafaf8d0c37ed8f71ff75921032daf8b240c3f418c0ea9cea690bd",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "tenet__medianas__o",
+   "slug": "tenet",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "piloto",
+   "sintese_sha256": "31a4901d4af2f46c60fe25c61778d898c4de8224093baacd77b0aadd1b3b332f",
+   "alvo_sha256": "8710753f0ece05330ecce7c420cca7fbc845ef6163d7decd9388390e10db169e",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "tenet__positivas__o",
+   "slug": "tenet",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "piloto",
+   "sintese_sha256": "3420e20ef84184d55ef6cf406b0541dbc8c1827233148e220cfd1e9febf3e705",
+   "alvo_sha256": "81503db68cfbf43fc951299f337189e667dd1800ab85131dd2b80b4a0082b461",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "the-avengers-2012__negativas__o",
+   "slug": "the-avengers-2012",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "322dc1cdeafbf060480af7caf917b58de25b88dc321c9a32f3aeb64ca244289e",
+   "alvo_sha256": "9a4c959b648ea69c520d50f0e1fc1e0d39706fe38dbc10fe457e85645eb8ada1",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "the-avengers-2012__medianas__o",
+   "slug": "the-avengers-2012",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "e5ca3d3373c65577439f0f5fe207266afb220757ff355d9c19f1b831fd2a12d5",
+   "alvo_sha256": "1b3a32765ead2eaa58f3f14a61f1adb621d825485d0cafe12b130b809bb36b3e",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "the-avengers-2012__positivas__o",
+   "slug": "the-avengers-2012",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "2a3f896efd8451bf6585cba7f257fa5a3306f45c1bb66a1b73180c34ee87e515",
+   "alvo_sha256": "6952d6b5f6f254badb7890a2e94f6c9ae6b9e7ee7f6e7a37c7319ee3d91160cf",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "the-brutalist__negativas__o",
+   "slug": "the-brutalist",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "a1101b4d92a6d81806d3d79bd03a8b1334bb2c2e33520c14dd6e67ab84024a00",
+   "alvo_sha256": "a620ff35efa7ce34f441a8a625d1fefe8e72f15e5c6ed843e3cc89178097f839",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "the-brutalist__medianas__o",
+   "slug": "the-brutalist",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "dfedd2c8f2da51473e4cd11d6fdd2789654c6233f1ee49a1b4f8d705a9952090",
+   "alvo_sha256": "5b00669d1dd049793c3ed483504cc5cd24b9eb8a59744199ea381d7d1d262471",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "the-brutalist__positivas__o",
+   "slug": "the-brutalist",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "18da073610618ab7033318c051f96ace0dad71cd9069dc637c7f8be8e5484d07",
+   "alvo_sha256": "d66fba04691c8d7d297c1ae1559de83ca548f85dda16eb6600122303dd869b1e",
+   "quantidade_fallback": "recusado_sem_ganho"
+  },
+  {
+   "id": "the-cloud-capped-star__negativas__o",
+   "slug": "the-cloud-capped-star",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "71b23046e89dbf60002be48b577b097141aef605e9a2b9b1b55a29b741b1b085",
+   "alvo_sha256": "6b41b9dcb40aa7e8a2d86c1110846890acb517b3da04c1e2abe26ff3e99b89cd",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "the-cloud-capped-star__medianas__o",
+   "slug": "the-cloud-capped-star",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "d79767c493fec861f6397c674c7d4779e1e11d8dee2752d38dcb3c17bed32dea",
+   "alvo_sha256": "90d6d33ce2b522e07175e96922d3f0260ea11a562eb7c2ccf0d5fc8410c6133a",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "the-cloud-capped-star__positivas__o",
+   "slug": "the-cloud-capped-star",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "a25a8e3ba00412980af1e93ee3525eb7b600559e9465a19df05502a4798b3b70",
+   "alvo_sha256": "8c479c6cac0b6629ee2309390f4762f9707a37de2e0d91eb41b1f86340303633",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "the-conjuring__negativas__o",
+   "slug": "the-conjuring",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "0b6e959fc2ed8d3d1e86dd0a102bd755a09ebbfe7bacc566ea4fa6b2fc8c3ff3",
+   "alvo_sha256": "5786f81465f98c35dcf564dcfbde27f2174346c7194874fde18a326e91425206",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "the-conjuring__medianas__o",
+   "slug": "the-conjuring",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "934b50785e137ab1f3b417c863d5d8ad3ef38f6127b8cf1b1d81d89c25427902",
+   "alvo_sha256": "01a2eb70f966dddb72954be5555263c4b05cf1605edce9ff64f46ff20a62887f",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "the-conjuring__positivas__o",
+   "slug": "the-conjuring",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "ca0d77748c41e4633b83d75708443ff8f250bd464b44f3b838f7fb05fb62ba8f",
+   "alvo_sha256": "e90fbf899970a09740246b0acbe9ca8607b6b4fb18b845fe0b396d007d617c4e",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "the-departed__negativas__o",
+   "slug": "the-departed",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "610e191de5fed024318eb16e3951dee3de843a61b801f26bcfdaa02c4b8d8cdf",
+   "alvo_sha256": "0885cdb937a8135806dcb2dea3ca9419bb6713b688e03232c5b0871e19c3fcf0",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "the-departed__medianas__o",
+   "slug": "the-departed",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "9cb5f822da7b1135f2fcfb09d631366eb97ce04c44b750678b997302af672347",
+   "alvo_sha256": "83f8f9791bf96abbd62a935ede53c27665e06d3dcf65066e9063bdff9b2c7ffe",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "the-departed__positivas__o",
+   "slug": "the-departed",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "98c3dae5f77e9c74f70af3a7235654b272ce30166f0ff17b9a3e6ae88bf6ea42",
+   "alvo_sha256": "3ec9634867763b268bece18efa7a3f95b20593528ff31815d1b6aa4a392256ce",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "the-devil-wears-prada__negativas__o",
+   "slug": "the-devil-wears-prada",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "3b861fcd3c9313ac5f3b375bc24bbf324a07badc04035bec24ce7f5b67e694d2",
+   "alvo_sha256": "f4b9c9f023571b066012d1c1fb72a1ac1c743343bf74489565f8418bb72b8ac1",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "the-devil-wears-prada__medianas__o",
+   "slug": "the-devil-wears-prada",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "302c0cd299429cacffc3435a0ee8136e6a17cf1dac6f128d3e00c56b8b542a48",
+   "alvo_sha256": "dab16225a8549dd360a85cbd64f77ffac3c7ac954e311fef7e92f7a1e9288875",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "the-devil-wears-prada__positivas__o",
+   "slug": "the-devil-wears-prada",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "f5e8830f4e0fa3b59ec77882733e66b864ef8a9f3ccb86034fb72df00837b9fe",
+   "alvo_sha256": "53b694f5c5c8e0d2a09ea4140df31305ae909fd950c463d1667a54983f712255",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "the-godfather-part-ii__negativas__o",
+   "slug": "the-godfather-part-ii",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "7f6f256d249685bb293f5ea88d899c5bed7cef26a7f7f8132544c0266b872f57",
+   "alvo_sha256": "5ff20e3de857a43dd750d212adf0d3ef45ca5e1bcd24449852c0f4c7f661af24",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "the-godfather-part-ii__medianas__o",
+   "slug": "the-godfather-part-ii",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "33dcd2e5f7cc7f0ecee882846d2f619f6d5ea4d325cbac28d045cecbd6872c0e",
+   "alvo_sha256": "1362332cc901d227a5ea50f90805fb75b9463e75744a82c91ed26010ff71e66e",
+   "quantidade_fallback": "recusado_sem_ganho"
+  },
+  {
+   "id": "the-godfather-part-ii__positivas__o",
+   "slug": "the-godfather-part-ii",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "e14b92a429a4eeac028b0e0ecdf72be5102aa9c9bcf8262d2e3299aef06df918",
+   "alvo_sha256": "5869b84a8dfcc2ef88c425042aa221c915584848c71c5f3774a327470f2e4788",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "the-hangover__negativas__o",
+   "slug": "the-hangover",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "b0fd482279f894475267c2421d96e8b8f2acbe8ebde33194122121189457b0ea",
+   "alvo_sha256": "23925f212ae8bfa9b2fd9fa4529745f768c88acaf3be48984d84edaa212833a8",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "the-hangover__medianas__o",
+   "slug": "the-hangover",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "b9ab8348b867e2017d51952110a3bcf874443d69be79082ebd345bdcdb56d516",
+   "alvo_sha256": "ba428f4bd0aee43b21327ae3a26905ad4b2a7e86f1130fe36a5446e3dcbfe87d",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "the-hateful-eight__negativas__o",
+   "slug": "the-hateful-eight",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "737357cc913126e6b264526bfedf2c71f219ee3961ce3fb55afd51cff1ea1ecc",
+   "alvo_sha256": "5d406b78bf21d00815f9b7affe0176efceaa76b76a3eb8ade056d7cc9dc11102",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "the-hateful-eight__medianas__o",
+   "slug": "the-hateful-eight",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "c07df3cd4f600a855a4409d161d69330a7f3134b3ecef2e784baa15b26342069",
+   "alvo_sha256": "a665f0fb97c9c18670f231ceb748e08b19d9e191e61eca6e0cecb2f7ef9ba38c",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "the-hateful-eight__positivas__o",
+   "slug": "the-hateful-eight",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "7890fe297538ddb0172344ef5da463cee6358fe7036618559c75cd37730b81fa",
+   "alvo_sha256": "a1d29f6f3fd668299cd44684679c1d13985ad543ab092d8da5498e223832fde0",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "the-hunger-games__negativas__o",
+   "slug": "the-hunger-games",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "ecaac720df782811405dbd38185a31377b74b048675ea88cc829f49e391cd62b",
+   "alvo_sha256": "ffe31d91240ce9be650f3db6a767fb1e649ab6c9c7fa383fb0da7f5258e27aa6",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "the-hunger-games__medianas__o",
+   "slug": "the-hunger-games",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "3ac2c753cccca94f98cd401f7dffbd396eec0b65f233b0f121b837c3a232ba7c",
+   "alvo_sha256": "96075d313507458abf5fb900115d01c757af468ee9176b6664220a2afd48e6ac",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "the-hunger-games__positivas__o",
+   "slug": "the-hunger-games",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "59a77c93dfe331f1ae96d919474bd206c2518ec96d98af37de1037b9c6a7a437",
+   "alvo_sha256": "d37894ba9b7fe25dc7f3d3e80761f774cbe724724ff5d348a784fc5f6d42b635",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "the-mask-1994__negativas__o",
+   "slug": "the-mask-1994",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "piloto",
+   "sintese_sha256": "bb385614919e45a52010e5003711f9609a2916a2f2556fa13f4006d1bf03a886",
+   "alvo_sha256": "075534f09cb85aa73e80bb1757e549f35a07a10c754220c4631b0e4d87147159",
+   "quantidade_fallback": "recusado_sem_ganho"
+  },
+  {
+   "id": "the-mask-1994__medianas__o",
+   "slug": "the-mask-1994",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "piloto",
+   "sintese_sha256": "911f6b9cf1ffdcca96da2de7aafda5f861696ff44829cbaed2ce58b01cab7c9d",
+   "alvo_sha256": "0b0bea5b2c56725a4381241885a628dda00cff581c24de35cda5755b9da0717e",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "the-mask-1994__positivas__o",
+   "slug": "the-mask-1994",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "piloto",
+   "sintese_sha256": "6acc75031378d8f4b498ddf806639d2cfad166fcfbb8b97b8e6a3457593cf019",
+   "alvo_sha256": "7231cdf8f99fb85204760913472928b02fe0f73ca7a536e9dcd80e7ff1dd25ff",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "the-northman__negativas__o",
+   "slug": "the-northman",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "ba44d6514f78029cd10e3fc8be9441a7fa9a881580315d1a3c8c85b638887259",
+   "alvo_sha256": "f5edd1f335d050abce63a55035ed8c3203094938f5726745ea7bbc8b46068644",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "the-northman__medianas__o",
+   "slug": "the-northman",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "f0eaf02b30280f9dd5b9886ebe3e17fb64af6cc9d25f411f9a495fd651db1b23",
+   "alvo_sha256": "62660f9cd9bac4e22b1293e257f5b87539a05bd9035494aba0d185760b68443b",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "the-northman__positivas__o",
+   "slug": "the-northman",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "ade3fea17b184482ca8f559904505f3938a1dc82038f11133a1639748da0f0dc",
+   "alvo_sha256": "84b9ff891800bfaf476eff46291eda419575d140fec7a4d9700735798573a218",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "the-shawshank-redemption__negativas__o",
+   "slug": "the-shawshank-redemption",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "f912561560403ea58236fd8a472e9fa45452308c265d27328e4f5576eb2516d0",
+   "alvo_sha256": "21718164d7cbf7be5776cc1e4a5ff4262c21edbc846b6d603f9078aa21f9103b",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "the-shawshank-redemption__medianas__o",
+   "slug": "the-shawshank-redemption",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "7ef0d1c0abe8ff076540a083c6e5997d8689d2579843747d1fbd94c3167df0b7",
+   "alvo_sha256": "d21f99bb241568369836b6042cd97a1d217a5e8be4c17b599434c84a3af0ea39",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "the-shawshank-redemption__positivas__o",
+   "slug": "the-shawshank-redemption",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "168605dba3a1de2fc859c053f602d10684c4b4625446583e83d34c747bb93106",
+   "alvo_sha256": "e64efac5cbc5d53a84ed14a0dc1644d1082ba2c442aa8ad05673cc2d66b588d3",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "the-social-network__negativas__o",
+   "slug": "the-social-network",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "piloto",
+   "sintese_sha256": "0f53ba5b811032949fb6cc206f9034438cde00dc3fea6b0f4e9aff599bd45354",
+   "alvo_sha256": "9f414d5fce2f4965ea6e83457095a0ce37a55666c781ff5c3cbeffef8441dd96",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "the-social-network__medianas__o",
+   "slug": "the-social-network",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "piloto",
+   "sintese_sha256": "84065e7782a15b4a06e0343198355e48d5bd57afcc6e10ddb404f0f4d7f79c61",
+   "alvo_sha256": "13b0cb04d60b4d19ae490eee310f7031714b1677ebd86d2ddf7f8e217a708b45",
+   "quantidade_fallback": "recusado_sem_ganho"
+  },
+  {
+   "id": "the-social-network__positivas__o",
+   "slug": "the-social-network",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "piloto",
+   "sintese_sha256": "22b6b7391339d0a44d4547e370ea5ac8e894db27d3c515f13073a53a870e829b",
+   "alvo_sha256": "f4d3f50bb1e436c149e4252d152430605ec1fab4bbc0f1d00135d612f9164409",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "the-spongebob-movie-search-for-squarepants__negativas__o",
+   "slug": "the-spongebob-movie-search-for-squarepants",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "0db996c7b8fed2743ebd61ac271bf17284d27ea11e3e1202787faa0c4e185617",
+   "alvo_sha256": "d9f6bc9f2e17cbe71b0026fd7779a3fbc67d4fe68f1d67bca685e724677a2a17",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "the-spongebob-movie-search-for-squarepants__medianas__o",
+   "slug": "the-spongebob-movie-search-for-squarepants",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "0379dfcdb289129d1066fb3de3d4ceea92c819e3acaaa529ef5222baf3eae015",
+   "alvo_sha256": "473ab194a98d3c38e667735019d95afcf01af7d7712b267db8c2f44edb48cfd4",
+   "quantidade_fallback": "recusado_sem_ganho"
+  },
+  {
+   "id": "the-spongebob-movie-search-for-squarepants__positivas__o",
+   "slug": "the-spongebob-movie-search-for-squarepants",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "18d43102f4ce5586b73bf0cfe4d58b17ea9ffe9d1d02363046c5aced8264d426",
+   "alvo_sha256": "ae0e67146e160b9483a7c4767e4ac5a272a8fafea17102cab51832e2e60f6820",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "the-swimming-pool__negativas__o",
+   "slug": "the-swimming-pool",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "74c73884cf122c1e619b7d361873beca6b2e9102bb1fad3b6029a409d952dfce",
+   "alvo_sha256": "5ee09687109fc50b3f49bfeaa76ec57c04999e2b08cd6b6c74a7a5cd4ed54849",
+   "quantidade_fallback": "recusado_sem_ganho"
+  },
+  {
+   "id": "the-swimming-pool__medianas__o",
+   "slug": "the-swimming-pool",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "9cbaaa8d0a59fbf1f7f7f5e5022b79d765184dc471f6d98bea57038f421f3f40",
+   "alvo_sha256": "d9f32cca52b06a0adffc8a706f26aada19c6cf486c306aa9241370e446e83498",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "the-swimming-pool__positivas__o",
+   "slug": "the-swimming-pool",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "4e559736d7c8b0b2e4021055cd8c9f22b54ee4e375f6d658ce77e5cb1e49a04b",
+   "alvo_sha256": "1fd080f6ac93299912db26f23abf3d873343f6fa77e0e48f9e21347bf9a31013",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "the-truman-show__negativas__o",
+   "slug": "the-truman-show",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "6c1b89785a9020d54fad0bd962f788ed417727f3e0dfaf74e538e61504df79d7",
+   "alvo_sha256": "2cec40859d874bcc96957995418c76055438020139e20372ef8c2f73167f6adf",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "the-truman-show__medianas__o",
+   "slug": "the-truman-show",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "33daa1b06a2f6ff71c16a6b7c11c5d0ba7db253e564c3dbeda9c03201744ce89",
+   "alvo_sha256": "4b22fc5b9be8a42c7e623059dc299dc7d4b50a63387191afa63b6e856bcd417e",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "the-truman-show__positivas__o",
+   "slug": "the-truman-show",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "d8b707d2bc15a0c9572666f0003515fa5655558f5c9ad4cb110719d7b728f885",
+   "alvo_sha256": "c91470d3186519200db1a3fbe9160c53fef9486e3e897569732a6487b00315ac",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "the-turin-horse__negativas__o",
+   "slug": "the-turin-horse",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "bb61538cc394518028fd99a8323c497e7596a336faac31b69a679d199f296877",
+   "alvo_sha256": "130526786080859b16c4c7e7ae4c096bc472d31b673e6a49a63989bf919fd876",
+   "quantidade_fallback": "recusado_erro_chamada"
+  },
+  {
+   "id": "the-turin-horse__medianas__o",
+   "slug": "the-turin-horse",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "7d9de308efb70c754b5ad3ef4c3ed942c73a7461043afa6adf70c96800618aef",
+   "alvo_sha256": "f5ea80b99dfed771a051aedab153e40a94e1b5b53e401b68b2fe24cf7b80aead",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "the-turin-horse__positivas__o",
+   "slug": "the-turin-horse",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "6a6058a6ea38ff53e24c5b67bf3f226ebb84d678cbda07f15d63b1adf3fba4cb",
+   "alvo_sha256": "88b3be7bba021dbc1434f00867f31c26268076b33561f32ac804b94e97be8075",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "the-wailing__negativas__o",
+   "slug": "the-wailing",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "385b3ee0d1de4f1d4016181c01aa63b9f7226f30ec0ae084c5911a41c481bc05",
+   "alvo_sha256": "bbf4bbc6ffa6ce5e4d82e17901ed720fa54ca8e901739f7d3749c91d5f2c2b64",
+   "quantidade_fallback": "recusado_sem_ganho"
+  },
+  {
+   "id": "the-wailing__medianas__o",
+   "slug": "the-wailing",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "5d144f206f4d6341a0e1092336b18165c01703959dd542723fc51e3a3c9cf084",
+   "alvo_sha256": "6a03aead22d33a09a597ae2a38bd94152e2bdd652d83797a04eae2f5a6150b2f",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "the-wailing__positivas__o",
+   "slug": "the-wailing",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "0a9bac7a8f43d15c25424b672e73bcadfa8fda0b44dac56f319d2a17c08c9185",
+   "alvo_sha256": "1c502cf7acec653344423fca58e617bde1c3f4ee026feff5808166ea8ee4ce78",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "the-wolf-of-wall-street__negativas__o",
+   "slug": "the-wolf-of-wall-street",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "403b66202b3cf3211d0ea693eeabd3133af0bff882dc61fee4f730aef3f4316c",
+   "alvo_sha256": "58dd77a1adf9f1c57f0fcca9f417b42035ec7ffe055081633cac54803749e4ba",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "the-wolf-of-wall-street__medianas__o",
+   "slug": "the-wolf-of-wall-street",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "d4969271950d1657c009fbf32d981b52364d9fe6a77a3d9cb5fac166ed43fc92",
+   "alvo_sha256": "8d644ffe0d343b0d3924f789fac00259d2985c019052606349347db3cbcb5937",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "the-wolf-of-wall-street__positivas__o",
+   "slug": "the-wolf-of-wall-street",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "d12a1526755b5e4d74a7acb1eb1221da846523562122e1e7af366743f362a250",
+   "alvo_sha256": "ee7bf139a7b853d7ae7892ac9e0957a98f5603119dce25c4ba3b4149a7473870",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "top-gun-maverick__negativas__o",
+   "slug": "top-gun-maverick",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "a734508995097a063f2a42d9c4bd214fc65c65abd838e42f5ac59bb075d99088",
+   "alvo_sha256": "7ed06393be4bf3d107fe1d196d9cfc4302d6c231d1dcc405b1331ef1a03974e3",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "top-gun-maverick__medianas__o",
+   "slug": "top-gun-maverick",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "53241bc5631a422fc337acac49b0eee8bd716dc23cefc539ef06c663fcc0bdfd",
+   "alvo_sha256": "e83474b471a8545b1c943bb6410f74413f14691a56962023f8dc1c54a38b763c",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "top-gun-maverick__positivas__o",
+   "slug": "top-gun-maverick",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "3f412e6dae345a78fe1c4211ecb0554f984b6b9444752551eba6d01909f84715",
+   "alvo_sha256": "68cd65e200bf37273381601f0407e651d34bcc865f21c5f64e97313fabb49632",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "toy-story__negativas__o",
+   "slug": "toy-story",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "80fc15795557c8693e41eded4ea45769f2539f06c4012cfb0c7a484518bd6a59",
+   "alvo_sha256": "a2419f37f21d49363a3b1473c63d1e1b65bfe8314c605e2a14ee6243932f0ff7",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "toy-story__medianas__o",
+   "slug": "toy-story",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "77b4ce3616c45c2943c34c08e49a4f3ad9595ecc65d4063e9c173f964225f197",
+   "alvo_sha256": "d0fa7b0e1bfba5a02a9c43b4ad7c619bf0385fae1bc410da291e3453b37a068c",
+   "quantidade_fallback": "recusado_sem_ganho"
+  },
+  {
+   "id": "toy-story__positivas__o",
+   "slug": "toy-story",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "da41bce6e725cbb0a857f4a31cdbff10cdd9f3fa536444719d93652f8846c3ea",
+   "alvo_sha256": "e323d81f722c156ae19da1eef95a34282f9dd4d1d0e9cfe44a2312935fa9407d",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "uncut-gems__negativas__o",
+   "slug": "uncut-gems",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "ba9fa62a3fa2b5d96d1208510c307f2e7b487e80f31dc143d63c9c02f6f91929",
+   "alvo_sha256": "35f4c65eacc144b740902184279b2ae542bd5d040a72f9c3247cc6a24afd2cc3",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "uncut-gems__medianas__o",
+   "slug": "uncut-gems",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "686ad7e16df1361118e0c853a763417a03322a3a9e96c8d3c2d6422f3a84500e",
+   "alvo_sha256": "52ae3c4f7de64dc74548db5f4a7aca4f5288c0fc62757de9321eb65d5bfb73fe",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "uncut-gems__positivas__o",
+   "slug": "uncut-gems",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "82b92bcde782d683f21bc1dfd4858e98ba6e3dcadcfe4281112d679d0226391a",
+   "alvo_sha256": "0cd96459e77576f9ef6d2cd17cf84593d9f8604e25ccc5d180e1f345754a42b4",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "whiplash-2014__negativas__o",
+   "slug": "whiplash-2014",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "9fabeb173e1bfa69155a063eca12467533ad3f5faeaefc643ca01f0a4cd89c57",
+   "alvo_sha256": "698d0b4a1f53455d7769eddeeb454f05afbf77a1cbbe65224135cd656f63163e",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "whiplash-2014__medianas__o",
+   "slug": "whiplash-2014",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "2df8713527ff662ce770b6cb668de159b2c76e486d46d11c076b6932b39b2a2c",
+   "alvo_sha256": "e4a03a6aaf2beb07bda0eba6be123cce0fcfb751fa2b13320f26dee72ae5860c",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "whiplash-2014__positivas__o",
+   "slug": "whiplash-2014",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "6ba093190f3899fa0f105e70291ebd434d6da9f17386994f9076f307341eab37",
+   "alvo_sha256": "7bf5028d7515f0a5193c5ec09c9f9ac680359ce999b58b2bbc5cc436f597371b",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "wonka__negativas__o",
+   "slug": "wonka",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "cc64d743d7cf03935c3e75e2b4e6f9355bf985604e844b9b8e9202dc9fc3de1a",
+   "alvo_sha256": "2d1226318baba7f22c45169f40bd7dd5071512d8582ae0621c624c40632cfe97",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "wonka__medianas__o",
+   "slug": "wonka",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "29baa1542f0619931542ec19b470afe10ea96a01aeec3ba0b6d722c15f5b7d70",
+   "alvo_sha256": "9f9fe1feb3b94d0170533dc13498040f056ee94a82b5bb3315f25594139fa555",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "wonka__positivas__o",
+   "slug": "wonka",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "e8ea54a1672fa6ec1389b8f94eec644f7ea887ed67e482ba06ac39aa76afd542",
+   "alvo_sha256": "f1ddbcff01ff1c722d0f751acc9c39007449cd8b65f72f34a7cad15a32768fa7",
+   "quantidade_fallback": "recusado_sem_ganho"
+  },
+  {
+   "id": "zootopia__negativas__o",
+   "slug": "zootopia",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "5c5c37f6954953e38d9ce384664400b779b99034295152373be9c57d90e3a141",
+   "alvo_sha256": "a927382db4b736e617255b46e879893a292eb9b4cf1e026553e6208029c4f877",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "zootopia__medianas__o",
+   "slug": "zootopia",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "ea212e9cf7c513270a73d82ced8535ce3293812bc5709526d5ff2e2716046db4",
+   "alvo_sha256": "ab8fd71696210c9ca96c44a83cad0cef3636b2fc6bf6d0d4291f8db81790f8e4",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "zootopia__positivas__o",
+   "slug": "zootopia",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "origem": "featherless",
+   "sintese_sha256": "de8916a56fe5dfff534be41d9d9155518e957c408c0f46d6b985a675523342e9",
+   "alvo_sha256": "2db8ae7b192bdf759a5e46310e632773fbb93e9a7b8ba8a98e81b3569b1dd5e0",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "a-dogs-will__medianas__s",
+   "slug": "a-dogs-will",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "origem": "featherless",
+   "sintese_sha256": "e84cc9ccbf7d691ef45f0597a5f45db2ebe1d7ceac7b19e396f60f3a15b7f8f8",
+   "alvo_sha256": "60f5f4133b16d17279cd9f27af6e62b5e18859a538b4e4915ddf819425498b5d",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "about-time__medianas__s",
+   "slug": "about-time",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "origem": "featherless",
+   "sintese_sha256": "a46c5d24f083824f7a8c624e203243e25bdd67b3916ec11898ccc62f950c3f3e",
+   "alvo_sha256": "7403510e4a1a08b13b659a561073913ca9c5c8e0e53ac18da23234ba07379f57",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "aliens__medianas__s",
+   "slug": "aliens",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "origem": "featherless",
+   "sintese_sha256": "40a14a244e2fc7b7d7b93e4a7ef57ac91f5d601b4ed06a7e320759f65501a430",
+   "alvo_sha256": "54bfc2b2e706b707097179cee2bcbcb1f399a753f477c1bba4ddfaa1e1b1f04e",
+   "quantidade_fallback": "recusado_sem_ganho"
+  },
+  {
+   "id": "all-quiet-on-the-western-front-2022__medianas__s",
+   "slug": "all-quiet-on-the-western-front-2022",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "origem": "featherless",
+   "sintese_sha256": "7164345c1b925df6c7784fc005e5ef54ec182265f1597c28de29d051594bce58",
+   "alvo_sha256": "70021404113207a0903dce6e06fec63b5c5a176b6a3ef843537f9f86c4fed210",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "arrival-2016__positivas__s",
+   "slug": "arrival-2016",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "origem": "featherless",
+   "sintese_sha256": "5d65b2f435579ae1e1d6beeb5b9a6ff02b27a1722caea6ee2244ae3cb47b41c1",
+   "alvo_sha256": "6e920675074e3ce92b76903eb1550f9056024ab0b69ffde50fba3f724cf752ca",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "avengers-endgame__negativas__s",
+   "slug": "avengers-endgame",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "origem": "featherless",
+   "sintese_sha256": "738bbd79f6e6fd448ba306ed5164937a3d793c74e59027d2c89fe7dc4de6e988",
+   "alvo_sha256": "7b48fbb272b91380a915ca26f7ac3c5ec533808c8a4f19b662de1b5ffbfe08f4",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "avengers-endgame__medianas__n",
+   "slug": "avengers-endgame",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_nova",
+   "origem": "featherless",
+   "sintese_sha256": "a04c7ffed6530d27a6188677f6f34bfbbe839f39484727c83904bf43bb8418c4",
+   "alvo_sha256": "ef7e59773f59f108900b49141cfc1a80b7dfc807e21a36cfe66f94ddff0536fa",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "avengers-endgame__positivas__n",
+   "slug": "avengers-endgame",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_nova",
+   "origem": "featherless",
+   "sintese_sha256": "769f93e8edee2ec512d0b946957ee0c7b6d3480a9cb5677ef03b72fbb8a8eb9b",
+   "alvo_sha256": "62ccd7f626b047da0cb3f2768a4515525fd319f946a835234f06958374d5c084",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "barbie__negativas__s",
+   "slug": "barbie",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "origem": "featherless",
+   "sintese_sha256": "42f6f07d16ccf4af2865e563ae6fdae4c421c47febaff9ae8991224e06d0e07f",
+   "alvo_sha256": "0b14073b9465eac99569281ba800d55fe3030ee7dcd718d07641e1d580aee05d",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "barbie__medianas__s",
+   "slug": "barbie",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "origem": "featherless",
+   "sintese_sha256": "cffc1ec60bc90b0e985733b242538882a994f334b5f630ffbc50b3462cbceb53",
+   "alvo_sha256": "06cfcdf7bbd2b09dd60e53d3e19bb5cb2e3a67044407d0c2b6ff14608f679af0",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "barbie__positivas__s",
+   "slug": "barbie",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "origem": "featherless",
+   "sintese_sha256": "735b121c90fe2209110f9e4172607c9873952d2c6741553483a680a470e0031f",
+   "alvo_sha256": "500ec3c7a8a25fe9403ca9e98c3df540f6443ff9f083f721786c6058626bd219",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "bones-and-all__negativas__s",
+   "slug": "bones-and-all",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "origem": "featherless",
+   "sintese_sha256": "0e89ed4678eb088b1986f69e1b2dffdd9beb8b6d4cf929e22aa5b6931e3b2ad3",
+   "alvo_sha256": "bacfe30e1cb32153e8dcc547cc0858b70a34d684b595a3f7a86880dbf83282f6",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "bones-and-all__medianas__s",
+   "slug": "bones-and-all",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "origem": "featherless",
+   "sintese_sha256": "beda22b4aebe103acbd614bf53c34bdf7ab51ad859aa5893cca13cbd886bf5a0",
+   "alvo_sha256": "7e70c4a60184cc068eeb9ad43159cdc9de28a21eb720acd3c60263e477b94537",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "bones-and-all__positivas__s",
+   "slug": "bones-and-all",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "origem": "featherless",
+   "sintese_sha256": "0b251c1d68e02c9151aa2b5fe327cd6c139926f59626b89088cb32059cb961d3",
+   "alvo_sha256": "99b4aac3568f171f67098d3f53e7c8cf3a0d2bf81f8d9f58dc737424903f0f01",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "cats-2019__medianas__n",
+   "slug": "cats-2019",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_nova",
+   "origem": "featherless",
+   "sintese_sha256": "55ab500bd838dc9b3d9d7ea9b47449a4727e2cf833b3adebdd49c412bc6383fb",
+   "alvo_sha256": "9dcecadfd6ba48a185db54d296871680fb225031f195d20198a57b5a9e029284",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "cats-2019__positivas__s",
+   "slug": "cats-2019",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "origem": "featherless",
+   "sintese_sha256": "0db2f0f49707ecc4c3762a2862d4c5f4e949ae963c37eef181e84ef27c2b09ca",
+   "alvo_sha256": "6db55991251375fc4ae7e440fa423fb84f409a1beccc98176b5b9c8f6cc7d93a",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "cidade-de-deus__negativas__n",
+   "slug": "cidade-de-deus",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "reamostra_nova",
+   "origem": "featherless",
+   "sintese_sha256": "6222e1d8e85da9c3cf73b0496654f9a04cffd4cbf8d08c60d54bfdb781388b0f",
+   "alvo_sha256": "0306149434b22f4704048be5735ea259e9737b0fbdf55b02d77f6f307dcbb5e3",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "cidade-de-deus__medianas__n",
+   "slug": "cidade-de-deus",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_nova",
+   "origem": "featherless",
+   "sintese_sha256": "c749ea31207d91cb59fd1f0f98e5212845555d646c7b1fe5ac6f9efa2b09481b",
+   "alvo_sha256": "b8fcf757473838edc220d08a808c024b0ed884148ba2064840d79e216a6054f7",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "cidade-de-deus__positivas__n",
+   "slug": "cidade-de-deus",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_nova",
+   "origem": "featherless",
+   "sintese_sha256": "d956adb8a33db89a4eb0616d1582a4867964a1b33b411c80e5967ad17481c995",
+   "alvo_sha256": "818c8f1080e4454b4e38fc864bb476d607e64408e7f349abf8928e2dbf329323",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "cujo__medianas__s",
+   "slug": "cujo",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "origem": "featherless",
+   "sintese_sha256": "c39e176d0da4a65ae920dd76d27eec06cd3a7a7cf053b8ba25d2a70d2d0a723a",
+   "alvo_sha256": "bdc253e3a49ad9483863de0a663cd363e2ea0c86ab85ff973df2e51261ae20eb",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "cujo__positivas__s",
+   "slug": "cujo",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "origem": "featherless",
+   "sintese_sha256": "81055263a3d01238710b3500b62273967d3f5ba22c985db66bdafbf5850617bd",
+   "alvo_sha256": "bb0f4d529e6db4f3147bf8732f17b92ae38e86785727fb69259c2d402518b49a",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "cure__negativas__s",
+   "slug": "cure",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "origem": "featherless",
+   "sintese_sha256": "d288c03cc028d697aeb8bf0d286eec3464f36694ec7bbcb9c880538e601ebc1b",
+   "alvo_sha256": "85749930a090c23c3bb46c2ada5eafe2292eefb7c1256f81fe1f3f432ddafb80",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "cure__medianas__s",
+   "slug": "cure",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "origem": "featherless",
+   "sintese_sha256": "aa65132bff23f1a7a434e6065f1d4a27b8091018d7bb51fb79619c8ea4108bd9",
+   "alvo_sha256": "115720046e75acbeae8e818ae57a87e4543ae9599a0c658a409f0e5096385c79",
+   "quantidade_fallback": "recusado_sem_ganho"
+  },
+  {
+   "id": "cure__positivas__s",
+   "slug": "cure",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "origem": "featherless",
+   "sintese_sha256": "9d328d2fc04bae278945770ecdadc8b637bf0b18c2bdc4e9186c8c9791887f90",
+   "alvo_sha256": "a6bf8a28ba247504af089218cf7656ec1c3596c5cddf9429d2dd9e11962cfdad",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "district-9__negativas__s",
+   "slug": "district-9",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "origem": "featherless",
+   "sintese_sha256": "a282bf440c9e7807205ffb9dc88ba2846fe1f6d74fb076c471036d27594a903d",
+   "alvo_sha256": "e2f365d41740606238254ebd7a3c844b60c03c107225aebd150de8e2dd17fe6b",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "do-the-right-thing__medianas__s",
+   "slug": "do-the-right-thing",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "origem": "featherless",
+   "sintese_sha256": "e743f5640571e0c42d0b57a09273b813cdfef6282c70e06ae00b68394d61f019",
+   "alvo_sha256": "a46bff4e8d672fcb0be1e97680be2c69e9ea9673009d2bf90255f0908460bfba",
+   "quantidade_fallback": "recusado_sem_ganho"
+  },
+  {
+   "id": "do-the-right-thing__positivas__s",
+   "slug": "do-the-right-thing",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "origem": "featherless",
+   "sintese_sha256": "ef2b06e975527a5aa143511437546c297ce8842bce88e46f8ee300e0c859e897",
+   "alvo_sha256": "d64676ecf06adf59ca9cc23fd09327b3a1c712303c8ce16db01647645b79ba92",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "drive-my-car__negativas__s",
+   "slug": "drive-my-car",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "origem": "featherless",
+   "sintese_sha256": "677c0731c8d122638637e0ebfdcf42e17bf6a2519f6d3c85e4399423ef40f69c",
+   "alvo_sha256": "f1f23af648d5fa4f6f4c57081350217a59cae9199776cb86acdc0d68e399f3d2",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "drive-my-car__medianas__s",
+   "slug": "drive-my-car",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "origem": "featherless",
+   "sintese_sha256": "69290a48c0173603a6998f28f1e3e4f2d3dce34e941d1e29fbd417aa30f6d90f",
+   "alvo_sha256": "cac2e601ef4cbfbb3139db77e28b712a6a2bedd2dc9fbdbff96b4e1c40a6a0b1",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "drive-my-car__positivas__s",
+   "slug": "drive-my-car",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "origem": "featherless",
+   "sintese_sha256": "bde7f4c9715b1d68bf64c3b24a996f6fb82735096dab0776b8a6820edbeb1009",
+   "alvo_sha256": "4c7e33917d0b15b087130f0e9029cce14b93729a9c1412d4b0c4f11dc0682e6e",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "eighth-grade__positivas__s",
+   "slug": "eighth-grade",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "origem": "featherless",
+   "sintese_sha256": "f8d1e7b66d964a64ef305e7d261eb5e359231f2497b2e020b313b3b457a9f2ca",
+   "alvo_sha256": "771f6d9d152a052c77e4ca1abbd2e01d2a233c4826aab72812173d150eb7adc6",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "everything-everywhere-all-at-once__negativas__n",
+   "slug": "everything-everywhere-all-at-once",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "reamostra_nova",
+   "origem": "featherless",
+   "sintese_sha256": "078c480094ddb5bbe70eea1824813beb4b86d0c0ab65ad93c7811b376ca5feeb",
+   "alvo_sha256": "ea4ea15eb1f5c2305edad42cf5da400bfd69d649e72559a0a72589e7cbde0d8a",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "everything-everywhere-all-at-once__medianas__n",
+   "slug": "everything-everywhere-all-at-once",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_nova",
+   "origem": "featherless",
+   "sintese_sha256": "03cf7b659cf10da87993145812421d605336b9efb2fa17f0c79b8fd189fcd2d3",
+   "alvo_sha256": "9c1b672b2ddb1cacfa882a4a8e96916579b70b07917db73acb966a4e1d6ba446",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "everything-everywhere-all-at-once__positivas__n",
+   "slug": "everything-everywhere-all-at-once",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_nova",
+   "origem": "featherless",
+   "sintese_sha256": "e935614b72260e06a13de9eca76051fc9ee801e4570674bd8894b8424d2d7bd6",
+   "alvo_sha256": "c99a843271b5346166ea6c92685cce2ed51561486c240774d0ebc348c85c6265",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "gravity-2013__medianas__s",
+   "slug": "gravity-2013",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "origem": "featherless",
+   "sintese_sha256": "7104796e900e74ba9017e0ae466fe56c44a031fce2c0b71eb5055e3c084522dd",
+   "alvo_sha256": "a7af9fc1df42777c718d3db112d43ebda3fe55b5ece9c23bdd89f1bd8cb73a01",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "happy-hour-2015-1__medianas__n",
+   "slug": "happy-hour-2015-1",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_nova",
+   "origem": "featherless",
+   "sintese_sha256": "39b77a0cc1cbdd81c7ccccea9d5c910f4466ddba66255eece1e905f1f5e36090",
+   "alvo_sha256": "a11d945ed183cc882458c2e472b7b78e4f61f9e566e7e92bf1686c0226c7d750",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "happy-hour-2015-1__positivas__n",
+   "slug": "happy-hour-2015-1",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_nova",
+   "origem": "featherless",
+   "sintese_sha256": "61e02ee78326c9dd4e3a29526bca2b61761285f0fcddc9c45b3177cb82b85f26",
+   "alvo_sha256": "df36c146fee18af3d72607eda3856d4cc8c913810b417937b8a669c1b4745f6f",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "hard-to-be-a-god__negativas__n",
+   "slug": "hard-to-be-a-god",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "reamostra_nova",
+   "origem": "featherless",
+   "sintese_sha256": "f5b7dbe76d618d0ec37888b6036bad06bdbc15d62cd5bab47684018294144901",
+   "alvo_sha256": "78979124385fb83bcb89f5ff77cf3b3b742beb23186cbe168fbf9f37446daf4f",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "hard-to-be-a-god__medianas__n",
+   "slug": "hard-to-be-a-god",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_nova",
+   "origem": "featherless",
+   "sintese_sha256": "20c92b4bf3299b44cecbf8a245112b5709db7506381961e268d33f6f6ff51ce4",
+   "alvo_sha256": "e31a3746bbd244683663403bf161e79cc9fa65230845558da4bed254916c74c4",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "hard-to-be-a-god__positivas__n",
+   "slug": "hard-to-be-a-god",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_nova",
+   "origem": "featherless",
+   "sintese_sha256": "6c226a437045de20161b817d65a5617b3e4861c2fb7678553ad0052b4b130288",
+   "alvo_sha256": "a56dcf202d7f48522d6af49f2241b244b34c7a0f45ac45c70bf2206c8ebb5071",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "hereditary__negativas__s",
+   "slug": "hereditary",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "origem": "featherless",
+   "sintese_sha256": "7583fffdf7e41b05dd47ac4951db5c166239fb356f645543b7405cee68fbc315",
+   "alvo_sha256": "b3824c748501a465c26c4095dd9b9a44316c19f1abc5690a60f0c080d59ef122",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "hereditary__medianas__n",
+   "slug": "hereditary",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_nova",
+   "origem": "featherless",
+   "sintese_sha256": "23c8ffa8a7ec4d660e930d2f3ebf795a056cd57c977ce7392ad1e96e180719c8",
+   "alvo_sha256": "1e222a551f6eb7ab6295aa08d8e9c76090fb4b52a2f33c70aec0661c548de755",
+   "quantidade_fallback": "recusado_sem_ganho"
+  },
+  {
+   "id": "hereditary__positivas__n",
+   "slug": "hereditary",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_nova",
+   "origem": "featherless",
+   "sintese_sha256": "2f9b1e62f2f718ca2035f91b957db4de311970f798f1fdbf468117b8e6c7927c",
+   "alvo_sha256": "acb0a10307121d25c4a231cc4f3c1032027e93afece5e94df9ed5f970f5cb12d",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "im-still-here-2024__medianas__s",
+   "slug": "im-still-here-2024",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "origem": "featherless",
+   "sintese_sha256": "e62904051209ecbcd973ec43e3a8ea87571cd1ad4903396603cd09d21c11104d",
+   "alvo_sha256": "eef110312e1b71722f4983814679fc524cce7eef658c9a96935cee6a484ff64d",
+   "quantidade_fallback": "recusado_sem_ganho"
+  },
+  {
+   "id": "im-still-here-2024__positivas__n",
+   "slug": "im-still-here-2024",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_nova",
+   "origem": "featherless",
+   "sintese_sha256": "5fa6301f7324c58234cf924e68e8ac009688a3fb8c9a31ed7a58e6b21315527f",
+   "alvo_sha256": "5e4d2a0b31894ca0d71686745f16b0285e66eaea32d7ef8c173bb748c25e9b46",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "joker-folie-a-deux__negativas__s",
+   "slug": "joker-folie-a-deux",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "origem": "featherless",
+   "sintese_sha256": "463cda2f93a75a80809b2c82136151c8b54a55990e8704498868df6c9cdc08d8",
+   "alvo_sha256": "2d3399c20d40e8f92b349e6445cc02b5f39cba719694436a750fb7ee4a6c7a61",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "joker-folie-a-deux__medianas__s",
+   "slug": "joker-folie-a-deux",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "origem": "featherless",
+   "sintese_sha256": "669bef0905d52b2f03abd9c0579a7cece2b11e4cd084ccd4d884ce4d885a56f9",
+   "alvo_sha256": "98c82f4b96ea8946087fc022b60afcc8cbf17af3f251e427dc6b33cce6666313",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "joker-folie-a-deux__positivas__n",
+   "slug": "joker-folie-a-deux",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_nova",
+   "origem": "featherless",
+   "sintese_sha256": "b78b348a0b7614fe40f7b25cbf27b753dd4ec59d96aa2be811b79a844867a2b1",
+   "alvo_sha256": "9a229d89f1088b690dab6392b25ce060b6ffc849263e168024f7293ab2d35126",
+   "quantidade_fallback": "recusado_sem_ganho"
+  },
+  {
+   "id": "malcolm-x-1992__negativas__s",
+   "slug": "malcolm-x-1992",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "origem": "featherless",
+   "sintese_sha256": "a48576d16233ab00a06c78cb75ad28abdf3d2d670f2e990111331f49b7d483eb",
+   "alvo_sha256": "d72d7ed8913cf1ac7d1983a179886dfb029a969f1346dc4cbafcd319808fd61a",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "malcolm-x-1992__medianas__n",
+   "slug": "malcolm-x-1992",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_nova",
+   "origem": "featherless",
+   "sintese_sha256": "5b19fd38104d9d850e780cf8e4d7316bcce4de5f66d7746c9eec1f4b782f1391",
+   "alvo_sha256": "4428c541aca07af51e6c2cf3c4b3f3d29250e000ee3512a5c1560e0e00ff0dbc",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "malcolm-x-1992__positivas__s",
+   "slug": "malcolm-x-1992",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "origem": "featherless",
+   "sintese_sha256": "2ba6fd18016b42a71336b049d989196fb963a364e73568c1bd77faf861fd22f5",
+   "alvo_sha256": "768fdaf52616ae530bcda6d02f72d274b431466dec1364a569372d3de76b2793",
+   "quantidade_fallback": "recusado_sem_ganho"
+  },
+  {
+   "id": "minority-report__medianas__s",
+   "slug": "minority-report",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "origem": "featherless",
+   "sintese_sha256": "7fb169667d145c7dd47308fa99d9ac3c03217521f32bf4b153c2b094543e7435",
+   "alvo_sha256": "1bd14149c83edd31fadd89a933cdc004ae51f4cbb06593f13833fd1dc0c275cc",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "neighboring-sounds__negativas__s",
+   "slug": "neighboring-sounds",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "origem": "featherless",
+   "sintese_sha256": "2f8a2d342842d266643ec7fbc4ae4b8a6cfcf6faa23713f4934951adf9f2101f",
+   "alvo_sha256": "3b1ba7b2417d8890988498e5c4d6f059785100853ee98b70f2cbf3c7c9fb11e3",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "neighboring-sounds__medianas__n",
+   "slug": "neighboring-sounds",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_nova",
+   "origem": "featherless",
+   "sintese_sha256": "3de60d07466d51960cf7f93cac85fe15dd9fe06e4e6931c6bcfa18291462a267",
+   "alvo_sha256": "c3e752783beb2da06f0e3f670f004160ec96f395222aafbd07deb308b9e8c90a",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "neighboring-sounds__positivas__n",
+   "slug": "neighboring-sounds",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_nova",
+   "origem": "featherless",
+   "sintese_sha256": "6f2f37f2e60a0150488afb04781c1b078fba8c1886d7c0f0bc4587a9ac703473",
+   "alvo_sha256": "1aebe9d3187837a4e6fd5d098071dd91469e4cd1ef56f974f9e28cce9150f53d",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "oppenheimer-2023__positivas__s",
+   "slug": "oppenheimer-2023",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "origem": "featherless",
+   "sintese_sha256": "ecef6d5f92ffb00949661c9c74a6304945818261d9b876b696c59288ffce2c49",
+   "alvo_sha256": "dad0c6a5c6e102145cb990d81e15a690d2e0253b29716f9d417b9e13ba14bf4e",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "parasite-2019__positivas__s",
+   "slug": "parasite-2019",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "origem": "featherless",
+   "sintese_sha256": "9e612b5c89268f34ce6f6cf90966beeadd6f1386bbf52222f1b7a71367a83e6b",
+   "alvo_sha256": "3ad94244f294678238fc733a248bdb6743ae113292b62ec2f6c93d87975fe2cd",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "pinocchio-2022__medianas__s",
+   "slug": "pinocchio-2022",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "origem": "featherless",
+   "sintese_sha256": "a57ff37a66ff6e0d35cd77a2b0d7e2ca16aca307d3e9f8ff1108068c650b6f48",
+   "alvo_sha256": "9bd2002d16b4b93da2d2a7e0e3b29055368f1f265f42eba5d78b1d49cb2f9a6e",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "satantango__negativas__n",
+   "slug": "satantango",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "reamostra_nova",
+   "origem": "featherless",
+   "sintese_sha256": "4d22a22df58e0ed73f922b300dfe4da3a923fec19aa4e7963e3f467b2be50a2e",
+   "alvo_sha256": "c4c4f4879b9f5764afa3d7b4c3d5271fd090d25cd991a3afd11795b6e6bbed26",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "satantango__medianas__n",
+   "slug": "satantango",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_nova",
+   "origem": "featherless",
+   "sintese_sha256": "556af05e4ae387d0d3a696aa65d804c0312c9993d3e5b1e44464f0931934476c",
+   "alvo_sha256": "5073d54449bb5c18fbd2c9b649e26c6bf1311616a42e3392735a3be6ac686ae3",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "satantango__positivas__n",
+   "slug": "satantango",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_nova",
+   "origem": "featherless",
+   "sintese_sha256": "bfb757b07fdb98a4d88e97c41c555286fc03890b12cf3d546b8fbbbf5b111934",
+   "alvo_sha256": "1d5bbab05517cb9600b3fa9ce112a7105e9ee8def1fc8d290b1dd9b32d2aed4f",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "spider-man-no-way-home__medianas__s",
+   "slug": "spider-man-no-way-home",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "origem": "featherless",
+   "sintese_sha256": "1c43b149d80e876229557bf70447537d018c6b618f14bbbe4d04df338e1cdfcc",
+   "alvo_sha256": "dd9f43e52e2d485311dc071b880e4e15be62a05db8f70c4bb5fcc119da337e31",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "the-brutalist__medianas__s",
+   "slug": "the-brutalist",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "origem": "featherless",
+   "sintese_sha256": "35d36a0d65a7b2bb9ffd65c97fd62fac82af9241b9bc6936c16e1e0d71c07f30",
+   "alvo_sha256": "897d745bbcca420b7df6e3f76f92424ad45f3e1770bca27a0ecb5d1c7b72aa4b",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "the-brutalist__positivas__s",
+   "slug": "the-brutalist",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "origem": "featherless",
+   "sintese_sha256": "1c6d4c0e26fac880b703cc661844308508ed7a2c227bae85f6284271e9a81a38",
+   "alvo_sha256": "5fe5123f8ad8ee4a913cafc0659b4dd28bef79a105e2db1cde62ca99d27d7677",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "the-cloud-capped-star__positivas__n",
+   "slug": "the-cloud-capped-star",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_nova",
+   "origem": "featherless",
+   "sintese_sha256": "b557382f43b1bd69632e001f0154141e5c0cf3c93146edb56208c27b0bc49108",
+   "alvo_sha256": "3ba5db7f282173d34ff83ff2e7317ad3926634ae97a05ecd17848b5a2f5458c4",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "the-hateful-eight__negativas__s",
+   "slug": "the-hateful-eight",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "origem": "featherless",
+   "sintese_sha256": "fea40ffb8daaa8aa942c906072ed49013f3edab2562b59ac22a78b1b9be232a8",
+   "alvo_sha256": "8cfa091c84811044432b56d25ce827bcf965933797b6243216c34649bc7da1de",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "the-hateful-eight__medianas__s",
+   "slug": "the-hateful-eight",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "origem": "featherless",
+   "sintese_sha256": "45622ad7337761a212af2e2cc2873b0b13b18ed001c64d6a92a56d50cd22d680",
+   "alvo_sha256": "0ab00e08f79be8e0308b5088737ac4029f89ac6136baed31605c498a9966615c",
+   "quantidade_fallback": "recusado_sem_ganho"
+  },
+  {
+   "id": "the-hateful-eight__positivas__s",
+   "slug": "the-hateful-eight",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "origem": "featherless",
+   "sintese_sha256": "5a345d566796717ae61a1c4631706d077b901f28b1097ac63aae2d2241180425",
+   "alvo_sha256": "b022ad1f2bbb246981397385f5efe5a9054e439ce61f68b4a81279b1a9b3a313",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "the-northman__positivas__s",
+   "slug": "the-northman",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "origem": "featherless",
+   "sintese_sha256": "a60404c08dc691ff4686018edcde93752d6063efe8a76e3eb1fa7dd6ea248c75",
+   "alvo_sha256": "70327e2b1cd80656d709871ffa4ccff899c0caf468dabf2644ae15fca288a2fd",
+   "quantidade_fallback": "aceito"
+  },
+  {
+   "id": "the-turin-horse__negativas__n",
+   "slug": "the-turin-horse",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "reamostra_nova",
+   "origem": "featherless",
+   "sintese_sha256": "7155af4187392d541c9707c5a8076fac020444effc6181dd571c8feabd1546c1",
+   "alvo_sha256": "67f840afa74694073de31dd2f1042acf83854738b9b6b4b1983753e746c04d39",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "the-turin-horse__medianas__s",
+   "slug": "the-turin-horse",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "origem": "featherless",
+   "sintese_sha256": "f563b01fd7e444859742615e1eedeee057f4f6fbe594b07bf57f62fbe0850e06",
+   "alvo_sha256": "0d4dfde7ff54af978a41cb82e0a712db3f6bafdf06a8d397289af87db1b6b93a",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "the-turin-horse__positivas__n",
+   "slug": "the-turin-horse",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_nova",
+   "origem": "featherless",
+   "sintese_sha256": "ff16972bc40f6e4dfe6f462d6459bd4e19d50fe7b3bf62ed92a0c9047317a092",
+   "alvo_sha256": "45696461802820a550ada27c2d63444886dc5d56985a9426e750313384f2df68",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "the-wailing__negativas__s",
+   "slug": "the-wailing",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "origem": "featherless",
+   "sintese_sha256": "3c1010d064136f1d3c842a0e9e5a9d26acddcd9392c01cd6ab807fde2562e4af",
+   "alvo_sha256": "3d3eb00b48420a21ddb5ef89e2da8a7bdcf1712a585e9277c6d732e69e278d22",
+   "quantidade_fallback": null
+  },
+  {
+   "id": "the-wailing__positivas__s",
+   "slug": "the-wailing",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "origem": "featherless",
+   "sintese_sha256": "d2b96b51cd9563653b4e53bc3c35b53428a7207588399f8ebe771bbff4761445",
+   "alvo_sha256": "e843ad0297e896f97963caa735d8c77b26f8395168ce58475a367bdd4f241aac",
+   "quantidade_fallback": null
+  }
+ ],
+ "saem": [
+  {
+   "id": "fight-club__positivas__o",
+   "slug": "fight-club",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "motivos": [
+    "resposta_quebrada"
+   ]
+  },
+  {
+   "id": "frozen-2013__positivas__o",
+   "slug": "frozen-2013",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "motivos": [
+    "resposta_quebrada"
+   ]
+  },
+  {
+   "id": "parasite-2019__negativas__o",
+   "slug": "parasite-2019",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "motivos": [
+    "resposta_quebrada"
+   ]
+  },
+  {
+   "id": "the-hangover__positivas__o",
+   "slug": "the-hangover",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "motivos": [
+    "resposta_quebrada"
+   ]
+  }
+ ],
+ "custo_por_estagio": {
+  "piloto_sintese_api": {
+   "chamadas": 33,
+   "custo_usd": 0.052285983,
+   "sem_custo": 3
+  },
+  "teste_prompt_v1": {
+   "chamadas": 39,
+   "custo_usd": 0.068399919,
+   "sem_custo": 0
+  },
+  "teste_prompt_v2": {
+   "chamadas": 27,
+   "custo_usd": 0.043073961,
+   "sem_custo": 0
+  },
+  "alvos_sintese": {
+   "chamadas": 573,
+   "custo_usd": 0.953421771,
+   "sem_custo": 0
+  },
+  "alvos_rotulagem": {
+   "chamadas": 339,
+   "custo_usd": 0.0494517,
+   "sem_custo": 0
+  },
+  "alvos_condicoes": {
+   "chamadas": 430,
+   "custo_usd": 0.133856577,
+   "sem_custo": 0
+  }
+ },
+ "quedas_por_estagio": {
+  "piloto_sintese_api": 3
+ }
+}

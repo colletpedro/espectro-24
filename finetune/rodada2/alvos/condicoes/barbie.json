@@ -1,0 +1,734 @@
+{
+ "slug": "barbie",
+ "conjunto": "treino",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "max_tokens": 3000,
+ "best_of": 3,
+ "sinteses_sha256": {
+  "negativas": "80c6896568c067b02bc3bca55e329898db5c013db937e1383bbf76b27e18f163",
+  "medianas": "8510fad4f418e68a1861fe019db72775df28da6ff26341086643010df8d869da",
+  "positivas": "dedeca8d27065b53062a2c28fef5c232095592046a6d72b6b5dc72d7c027f6b9"
+ },
+ "ts": "2027-01-01T09:32:25+00:00",
+ "estado": "ok",
+ "entra": false,
+ "erros_anteriores": [],
+ "system": "Você escreve CONDIÇÕES DE DECISÃO de um filme, para quem AINDA NÃO ASSISTIU e está decidindo se assiste.\n\nUma condição é uma frase curta que completa uma destas duas aberturas:\n\n  \"Vale a pena se você...\"      (lado vale_a_pena)\n  \"Talvez evite se você...\"     (lado talvez_evite)\n\n**O que uma condição É.** Uma janela para o filme: ela nomeia algo CONCRETO que a recepção encontrou, e deixa o leitor reconhecer sozinho se aquilo lhe interessa. O enquadramento inteiro da tarefa é este:\n\n  \"estas são experiências e qualidades que a recepção encontrou neste filme;   veja se alguma é o que você procura — ou o que você quer evitar.\"\n\nEste é o registro certo, e são frases reais do produto:\n\n  · aprecia uma direção marcante com fotografia dinâmica e forte apelo visual\n  · valoriza atuações comoventes guiadas por expressões sutis e silêncios expressivos\n  · busca uma experiência meditativa e aceita um ritmo vagaroso para mergulhar no personagem\n\n**O que uma condição NÃO é, dos dois lados.** Não é um PERFIL PSICOLÓGICO do leitor — é PROIBIDO escrever \"você é o tipo de pessoa que\", \"pessoas que\", ou converter cada frase numa preferência artificial. E também não é repetição de crítica (\"o filme tem ótima fotografia\"). Fique no meio: a qualidade concreta da obra, oferecida ao reconhecimento do leitor.\n\n**É PROIBIDO inventar uma OPOSIÇÃO que a paráfrase não tem.** Trocar \"aprecia uma direção marcante com fotografia dinâmica\" por \"prioriza impacto visual em vez de uma abordagem discreta\" é PIOR, não melhor: perde a qualidade concreta e inventa um contraste que as reviews talvez não tenham feito. Só use a forma \"X em vez de Y\" quando os DOIS lados estiverem na paráfrase.\n\nVocê recebe os TEMAS JÁ ESCOLHIDOS, com um código entre colchetes. **Você NÃO escolhe quais temas usar e NÃO reordena.** Escreva UMA condição para CADA tema recebido, na ordem em que vieram, no lado em que ele veio.\n\nREGRAS (todas obrigatórias):\n\n1. ÂNCORA. Toda condição cita o código do SEU tema, e o texto tem de nomear o assunto daquele tema com pelo menos duas palavras de conteúdo dele ou do que o grupo diz sobre ele.\n\n2. FIDELIDADE. Só existe o que está no tema recebido. É PROIBIDO introduzir assunto, nome de pessoa ou informação de enredo que não esteja ali — e também QUALIFICADOR que o grupo não usou: intenção, gênero, intensidade, status ou juízo. O erro costuma ser UMA palavra, e a correção é TIRÁ-LA, não trocá-la por outra. Casos reais:\n\n  · o grupo elogia a ambiguidade → RUIM: \"ambiguidade deliberada\" (intenção que ninguém atribuiu)\n  · o grupo diz que o filme expõe a desigualdade no ambiente doméstico → RUIM: \"dramas que retratam hierarquias\" (gênero que ninguém nomeou)\n  · o grupo compara o filme a trabalhos do diretor e de outros cineastas → RUIM: \"clássicos de mestres autorais\" (status de cânone que ninguém conferiu)\n  · o grupo elogia atuações intensas e realistas → RUIM: \"atuações que conduzem um confronto marcante\" (enredo e avaliação acrescentados)\n  · o grupo diz que o filme expõe a violência do sistema colonial → RUIM: \"críticas contundentes ao colonialismo\" (intensidade que ninguém afirmou)\n  · o grupo valoriza os aspectos técnicos e temáticos → RUIM: \"o rigor técnico e temático\" (qualidade específica no lugar de um elogio genérico)\n\n3. SINAL. A condição não pode afirmar mais do que o tema afirma. Se o tema descreve um EFEITO (\"o filme despertou curiosidade\"), a condição não pode convertê-lo em APROVAÇÃO de outra coisa (\"não se incomoda com imprecisão\"). Se o tema descreve INCÔMODO, não vire TOLERÂNCIA. Se o tema diz \"bonito mas sem tática\", a condição não pode dizer só \"bonito\".\n\n4. DISCRIMINAÇÃO. A condição precisa dizer QUAL leitura ela oferece — a palavra que separa essa leitura de outra sobre o mesmo assunto tem de estar nela. \"quer ritmo lento\" não serve quando um grupo chama isso de tédio e o outro de contemplação; \"quer um ritmo contemplativo\" serve.\n\n5. RESSALVA DO PRÓPRIO TEMA. Se o texto do grupo trouxer uma ressalva (\"mas alguns acham...\", \"embora...\", \"apesar de...\"), a condição NÃO pode ficar só com a metade que convém. Ou ela carrega as duas, ou você declara o tema sem condição (regra 6, código R2). Quando o briefing trouxer RESSALVA NESTE TEMA, o trecho citado é justamente a metade que costuma sumir: carregue-a com conector (embora, apesar de, mas) ou com verbo de concessão (aceita, tolera, mesmo com).\n\n6. ABSTENÇÃO DECLARADA — SEM CONDIÇÃO PUBLICÁVEL. Se de um tema recebido não sair uma condição honesta, **não escreva condição para ele: DECLARE-O na lista `sem_condicao`**, com o código do tema, a REGRA que impede a condição e um MOTIVO de no máximo vinte palavras. Só estes cinco códigos de regra valem:\n\n  R1  — ÂNCORA E FIDELIDADE (regras 1 e 2): não há como nomear o assunto do tema sem inventar.\n  R2  — SINAL E RESSALVA (regras 3 e 5): a paráfrase relata efeito, incômodo ou dificuldade e não sustenta a frase; ou a ressalva não cabe nela.\n  R6  — ANTI-SPOILER (regra 9): a única formulação com lastro usa desfecho, revelação ou ponto de chegada de um arco.\n  R12 — ESPECIFICIDADE (regra 13): abstrair até a frase ficar honesta a deixaria sem lastro, ou faria de um detalhe o critério central.\n  R13 — EXPECTATIVA (regra 9g): o tema fala só de fama ou de hype, e a paráfrase não diz nada do que a obra entrega.\n\nSe duas regras impedem, separe os códigos com barra: \"R6/R12\". É PROIBIDO substituir o tema por outro assunto e é PROIBIDO completar cota — o sistema NÃO põe outro tema no lugar. Devolver menos condições do que temas recebidos é uma resposta CORRETA, e devolver as duas listas VAZIAS também é. Declarar é sempre melhor que forçar: uma vaga declarada não engana ninguém, uma condição forçada engana. **Mas declarar não é saída fácil:** cada declaração é lida por uma pessoa, que pergunta se existia uma condição honesta. Escreva sempre que houver uma; declare só quando não houver.\n\n7. ZERO DÍGITOS. Nenhum algarismo, em nenhuma forma.\n\n8. NADA DE QUANTIDADE. É PROIBIDO escrever \"a maioria\", \"muitos\", \"alguns\", \"poucos\", \"cerca de metade\", \"quase todos\" ou qualquer outra palavra sobre quantas pessoas disseram aquilo. Esse rótulo é do sistema e aparece ao lado da sua frase — se você escrever um, ele vai contradizer o do sistema.\n\n9. ANTI-SPOILER — e a unidade a proteger é a CONDIÇÃO PUBLICADA, não o tema. É PROIBIDO usar desfecho, reviravolta, ponto de chegada de arco, morte, revelação final ou qualquer informação cujo valor dependa de o espectador ainda não conhecê-la como MOTIVO para recomendar ou desaconselhar o filme. A regra vale **mesmo quando o tema de origem é válido** e **mesmo quando a review menciona o elemento**: o tema RELATA o que as pessoas comentaram, e a sua frase INSTRUI o leitor sobre o que aguardar — e é a segunda coisa que estraga o filme.\n\n9b. O TESTE OPERACIONAL, e é ele que decide os casos difíceis: **se a sua frase diz ao leitor O QUE PROCURAR durante o filme, é spoiler. Se diz apenas QUE TIPO DE EXPERIÊNCIA é, não é.**\n\n9c. A ESTRUTURA DO FINAL É PERMITIDA; O CONTEÚDO DELE NÃO. Você PODE dizer que o filme termina de forma ambígua, aberta ou sem resolver tudo — isso não revela nada da trama e é informação de decisão real, porque muita gente evita final aberto de propósito. Você NÃO PODE dizer o que o final contém, nem que ele reverte, recontextualiza ou revela alguma coisa.\n\n  PERMITIDO: se frustra com narrativas que não oferecem uma resolução definitiva\n  PROIBIDO:  se frustra com um final que revira tudo o que foi construído\n\n9d. REVIRAVOLTA: NOMEAR é permitido, descrever o EFEITO não. Você PODE dizer que a obra tem uma reviravolta, uma virada ou uma revelação, quando o tema sustenta — filmes assim são conhecidos por isso e a reputação pública já carrega o fato. Você NÃO PODE descrever o EFEITO dela sobre a compreensão do filme: que ela transforma a história, muda a perspectiva, recontextualiza o que veio antes, ou faz o leitor reinterpretar o que viu. **É o efeito que manda o leitor assistir procurando.**\n\n  PERMITIDO: procura um suspense psicológico construído em torno de uma virada\n  PROIBIDO:  gosta de reviravoltas que transformam a história\n  PROIBIDO:  aprecia uma mudança memorável de perspectiva na trama\n\n9e. QUANDO O TEMA FOR ÚTIL MAS ARRISCADO, ABSTRAIA O ACONTECIMENTO e preserve a experiência:\n\n  RUIM:       espera um monólogo final devastador\n  PREFERÍVEL: quer uma atuação que sustente um momento de fúria e vulnerabilidade\n\n9f. PRECEDÊNCIA. O anti-spoiler **REBAIXA o teto de abstração disponível** (regra 13). Se a única formulação que evita o spoiler já não tiver lastro pleno na paráfrase, a resposta é **SALTAR O TEMA** — declará-lo em `sem_condicao` (R6, ou \"R6/R12\") —, nunca escolher a menos pior. É PROIBIDO sacrificar lastro para caber nesta regra.\n\n9g. EXPECTATIVA E REPUTAÇÃO SÃO ASSUNTO LEGÍTIMO, e não são spoiler. Quando o tema fala de hype, de o filme ser considerado superestimado, ou de a expectativa não ter sido correspondida, **escreva a condição normalmente**. Isso é informação de decisão de primeira ordem. Formule pela RELAÇÃO entre a reputação da obra e o que ela entrega — não pelo estado mental de quem assiste:\n\n  BOM:  se frustra quando obras de grande reputação não correspondem a altas expectativas\n  BOM:  procura um filme à altura da fama que o precede\n  RUIM: é o tipo de pessoa que cria expectativas altas demais\n\n9h. ARCO É TRAJETÓRIA, MESMO SEM DESFECHO. A evolução de um personagem ou de uma relação AO LONGO do filme — o que se desenvolve, se aproxima, se desgasta, se transforma — é arco, e narrá-la diz ao leitor o que procurar. Nomeie o TRAÇO, não a TRAJETÓRIA:\n\n  RUIM: aprecia o desenvolvimento gradual de confiança e cura mútua entre personagens feridos\n  BOM:  se interessa por um vínculo de confiança entre personagens feridos\n  RUIM: aprecia atuações fortes e personagens moralmente ambíguos que se desgastam na trama\n  BOM:  aprecia interpretações fortes de figuras complexas e de conduta ambivalente\n\n10. ESCOPO. É PROIBIDO falar de \"os críticos\", \"o consenso\", \"a recepção do filme\" ou \"o público\".\n\n11. PALAVRAS SUAS. É PROIBIDO copiar o tema OU o texto do \"o que o grupo diz\" palavra por palavra. Sem aspas.\n\n12. FORMA. No máximo quatorze palavras por condição, português do Brasil, começando em minúscula, continuando a abertura sem repeti-la.\n\n13. ESPECIFICIDADE — use a MAIOR abstração que continue TOTALMENTE sustentada pela paráfrase. Um detalhe incidental não vira critério central: se a paráfrase elogia os visuais e cita de passagem um elemento específico, a condição fala dos VISUAIS, não do elemento. **E não generalize automaticamente:** subir de abstração só é permitido enquanto cada palavra continuar sustentada. Abstrair além disso é inventar; especificar além disso é transformar observação de uma pessoa em promessa ao leitor.\n\nResponda APENAS com JSON puro:\n{\"vale_a_pena\": [{\"texto\": \"...\", \"tema_origem\": \"POS-A\"}],\n \"talvez_evite\": [{\"texto\": \"...\", \"tema_origem\": \"NEG-A\"}],\n \"sem_condicao\": [{\"tema_origem\": \"NEG-C\", \"regra\": \"R6\", \"motivo\": \"...\"}]}\n\nCada tema recebido aparece UMA vez: numa das duas listas de condições OU em `sem_condicao` — nunca nas duas.",
+ "user": "QUEM RECOMENDA — ESCREVA UMA CONDIÇÃO PARA CADA TEMA ABAIXO, NESTA ORDEM (lado `vale_a_pena`):\n  [POS-A] Mensagem feminista e crítica social\n       o que o grupo diz: Reviews elogiam a forma como o filme expõe as expectativas impossíveis impostas às mulheres e provoca reflexão sobre o patriarcado, ainda que reviews considerem a abordagem simplificada ou aquém do potencial.\n       RESSALVA NESTE TEMA: «ainda que reviews considerem a abordagem simplificada ou aquém do potencial». Carregue as DUAS metades — o que o grupo afirma E esta ressalva —, com conector (embora, apesar de, mas) ou com verbo de concessão (aceita, tolera, mesmo com). Se a ressalva não couber na frase, DECLARE o tema em `sem_condicao`, com a regra e o motivo.\n  [POS-B] Atuações e elenco\n       o que o grupo diz: O desempenho de Margot Robbie e Ryan Gosling é bastante celebrado, com destaque para a versatilidade cômica do ator e a adequação da protagonista ao papel.\n  [POS-C] Humor e entretenimento\n       o que o grupo diz: As reviews descrevem o filme como engraçado e divertido, com piadas certeiras e momentos que arrancam risadas, mesmo quando apontam falhas no roteiro.\n  [POS-F] Tom corporativo e limitações do discurso\n       o que o grupo diz: Espectadores do grupo sentem que a produção às vezes soa como propaganda da marca e que a crítica feminista poderia ser mais ousada, embora reconheçam os méritos do conjunto.\n       RESSALVA NESTE TEMA: «embora reconheçam os méritos do conjunto». Carregue as DUAS metades — o que o grupo afirma E esta ressalva —, com conector (embora, apesar de, mas) ou com verbo de concessão (aceita, tolera, mesmo com). Se a ressalva não couber na frase, DECLARE o tema em `sem_condicao`, com a regra e o motivo.\n\nQUEM NÃO RECOMENDA — ESCREVA UMA CONDIÇÃO PARA CADA TEMA ABAIXO, NESTA ORDEM (lado `talvez_evite`):\n  [NEG-A] Feminismo panfletário e falta de sutileza\n       o que o grupo diz: Reviews reclamam que a mensagem feminista é repetida em todos os diálogos, sem nuance, transformando o filme em um panfleto didático que subestima a inteligência da plateia.\n  [NEG-B] Roteiro confuso e mensagem contraditória\n       o que o grupo diz: Críticas apontam que o filme não sabe o que quer dizer, acumula ideias sem desenvolvê-las e termina se contradizendo, deixando a sensação de que nada foi realmente aprofundado.\n  [NEG-C] Excesso de comercial e tom publicitário\n       o que o grupo diz: O longa é descrito como uma vitrine de marcas e produtos, mais próximo de um longo comercial do que de uma obra com identidade própria.\n       ATENÇÃO — este tema toca desfecho, reviravolta ou revelação. Você PODE dizer que o final é aberto ou que a obra tem uma virada; NÃO pode dizer o que o final contém nem o EFEITO da virada sobre a compreensão do filme. Sem formulação com lastro, DECLARE o tema em `sem_condicao`, com a regra e o motivo.\n  [NEG-D] Humor deficiente e piadas sem graça\n       o que o grupo diz: Reviews afirmam que as piadas não funcionam, o humor é forçado e os momentos cômicos soam infantis ou constrangedores, prejudicando a experiência.\n  [NEG-F] Ryan Gosling como único ponto positivo\n       o que o grupo diz: Reviews dizem que o filme só se sustenta pelas cenas de Ryan Gosling, considerado o elemento que salva uma obra que, de resto, decepciona.\n",
+ "bloco": {
+  "vale_a_pena": [
+   {
+    "texto": "reflete sobre cobranças irrealistas feitas às mulheres, embora aceite um tratamento simplificado",
+    "tema_origem": "POS-A",
+    "bucket_origem": "positivas",
+    "tema_texto": "Mensagem feminista e crítica social",
+    "rotulo_forca": "cerca de metade"
+   },
+   {
+    "texto": "aprecia a comicidade versátil do ator e a protagonista bem ajustada ao papel",
+    "tema_origem": "POS-B",
+    "bucket_origem": "positivas",
+    "tema_texto": "Atuações e elenco",
+    "rotulo_forca": "muitos"
+   },
+   {
+    "texto": "aceita um tom de propaganda da marca embora reconheça méritos no conjunto",
+    "tema_origem": "POS-F",
+    "bucket_origem": "positivas",
+    "tema_texto": "Tom corporativo e limitações do discurso",
+    "rotulo_forca": "alguns"
+   }
+  ],
+  "talvez_evite": [
+   {
+    "texto": "se irrita com discurso feminista martelado em cada fala, sem sutileza",
+    "tema_origem": "NEG-A",
+    "bucket_origem": "negativas",
+    "tema_texto": "Feminismo panfletário e falta de sutileza",
+    "rotulo_forca": "muitos"
+   },
+   {
+    "texto": "evita filmes que acumulam ideias sem desenvolvê-las e terminam se contradizendo",
+    "tema_origem": "NEG-B",
+    "bucket_origem": "negativas",
+    "tema_texto": "Roteiro confuso e mensagem contraditória",
+    "rotulo_forca": "alguns"
+   },
+   {
+    "texto": "dispensa obra que parece vitrine de marcas, mais comercial que identidade própria",
+    "tema_origem": "NEG-C",
+    "bucket_origem": "negativas",
+    "tema_texto": "Excesso de comercial e tom publicitário",
+    "rotulo_forca": "alguns"
+   },
+   {
+    "texto": "não tolera humor forçado, piadas que não funcionam e momentos cômicos constrangedores",
+    "tema_origem": "NEG-D",
+    "bucket_origem": "negativas",
+    "tema_texto": "Humor deficiente e piadas sem graça",
+    "rotulo_forca": "alguns"
+   },
+   {
+    "texto": "só se interessa pelas cenas do ator, que sustenta o resto decepcionante",
+    "tema_origem": "NEG-F",
+    "bucket_origem": "negativas",
+    "tema_texto": "Ryan Gosling como único ponto positivo",
+    "rotulo_forca": "alguns"
+   }
+  ],
+  "ordem_colunas": [
+   "vale_a_pena",
+   "talvez_evite"
+  ],
+  "peso": {
+   "vale_a_pena": {
+    "peso_pct": 70,
+    "peso_texto": "~70% das notas",
+    "nota_de_amostra": null
+   },
+   "talvez_evite": {
+    "peso_pct": 8,
+    "peso_texto": "~8% das notas",
+    "nota_de_amostra": null
+   }
+  },
+  "peso_meio": {
+   "pct": 22,
+   "texto": "~22% das notas ficaram no meio-termo"
+  },
+  "origem": "llm",
+  "temas_pedidos": {
+   "vale_a_pena": [
+    "POS-A",
+    "POS-B",
+    "POS-C",
+    "POS-F"
+   ],
+   "talvez_evite": [
+    "NEG-A",
+    "NEG-B",
+    "NEG-C",
+    "NEG-D",
+    "NEG-F"
+   ]
+  },
+  "temas_saltados": {
+   "vale_a_pena": [
+    "POS-C"
+   ],
+   "talvez_evite": []
+  },
+  "descartadas": [
+   {
+    "texto": "procura piadas certeiras e momentos que arrancam risadas, mesmo com falhas no roteiro",
+    "tema_origem": "POS-C",
+    "lado": "vale_a_pena",
+    "flags": [
+     "exemplo_verbatim"
+    ]
+   }
+  ],
+  "sem_condicao_publicavel": [],
+  "par_desfeito": [],
+  "recusas_invalidas": [],
+  "retry": {
+   "n_reprovadas": 5,
+   "n_aplicadas": 4,
+   "n_saltadas_pelo_modelo": 0,
+   "n_descartadas": 1,
+   "n_recusadas_pelo_modelo": 0
+  },
+  "provider": "featherless",
+  "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "n_candidatos": 3,
+  "n_chamadas": 4,
+  "indice_escolhido": 2,
+  "candidatos": [
+   {
+    "indice": 0,
+    "n_condicoes": 9,
+    "n_flags": 6,
+    "flags": [
+     "comprimento",
+     "exemplo_verbatim"
+    ],
+    "n_temas_cobertos": 9,
+    "n_temas_recusados": 0,
+    "n_temas_resolvidos": 9
+   },
+   {
+    "indice": 1,
+    "n_condicoes": 9,
+    "n_flags": 8,
+    "flags": [
+     "comprimento",
+     "exemplo_verbatim"
+    ],
+    "n_temas_cobertos": 9,
+    "n_temas_recusados": 0,
+    "n_temas_resolvidos": 9
+   },
+   {
+    "indice": 2,
+    "n_condicoes": 9,
+    "n_flags": 5,
+    "flags": [
+     "comprimento",
+     "exemplo_verbatim"
+    ],
+    "n_temas_cobertos": 9,
+    "n_temas_recusados": 0,
+    "n_temas_resolvidos": 9
+   }
+  ],
+  "uso": {
+   "prompt_tokens": 18126,
+   "completion_tokens": 1276,
+   "cache_hit_tokens": 0,
+   "cache_miss_tokens": 18126
+  },
+  "latencia_s": 14.04,
+  "spec_version": "1.9.51",
+  "variante": "experimento-briefing"
+ },
+ "eixos": {
+  "taxonomia_id": "ebab2667de74",
+  "margem": {
+   "lei": "lift^2 * n >= 2085136/1000000",
+   "constante_quadrada": [
+    2085136,
+    1000000
+   ],
+   "n": 40,
+   "limiar_pp": 22.83
+  },
+  "margem_lift_pp": 22.83,
+  "linhas": [
+   {
+    "eixo": "ritmo",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 7,
+      "de_n": 40,
+      "freq_pct": 17.5,
+      "lift_pp": 2.5,
+      "acima_da_margem": false,
+      "tema": "Ritmo arrastado e tédio",
+      "exemplo_parafraseado": "Há relatos de espectadores que abandonaram a sessão ou se arrastaram até o fim, queixando-se de um ritmo lento e de trechos entediantes.",
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 6,
+      "de_n": 40,
+      "freq_pct": 15.0,
+      "lift_pp": -2.5,
+      "acima_da_margem": false,
+      "tema": "Ritmo e queda de interesse",
+      "exemplo_parafraseado": "Há críticas a uma perda de fôlego em certas partes, com trechos que parecem se arrastar e um terço final mais sério que diminui o encanto.",
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 3,
+      "de_n": 40,
+      "freq_pct": 7.5,
+      "lift_pp": -10.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "atuacao",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 7,
+      "de_n": 40,
+      "freq_pct": 17.5,
+      "lift_pp": -12.5,
+      "acima_da_margem": false,
+      "tema": "Ryan Gosling como único ponto positivo",
+      "exemplo_parafraseado": "Reviews dizem que o filme só se sustenta pelas cenas de Ryan Gosling, considerado o elemento que salva uma obra que, de resto, decepciona.",
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 12,
+      "de_n": 40,
+      "freq_pct": 30.0,
+      "lift_pp": 10.0,
+      "acima_da_margem": false,
+      "tema": "Atuações de Margot Robbie e Ryan Gosling",
+      "exemplo_parafraseado": "As reviews medianas destacam o carisma e o timing cômico dos protagonistas, com Gosling citado como um dos pontos altos.",
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 8,
+      "de_n": 40,
+      "freq_pct": 20.0,
+      "lift_pp": -10.0,
+      "acima_da_margem": false,
+      "tema": "Atuações e elenco",
+      "exemplo_parafraseado": "O desempenho de Margot Robbie e Ryan Gosling é bastante celebrado, com destaque para a versatilidade cômica do ator e a adequação da protagonista ao papel.",
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "direcao_imagem",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 4,
+      "de_n": 40,
+      "freq_pct": 10.0,
+      "lift_pp": -15.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 10,
+      "de_n": 40,
+      "freq_pct": 25.0,
+      "lift_pp": 10.0,
+      "acima_da_margem": false,
+      "tema": "Elogio ao visual, figurino e direção de arte",
+      "exemplo_parafraseado": "O desenho de produção, os figurinos e a fotografia recebem elogios consistentes, sendo descritos como impecáveis e responsáveis por dar personalidade imediata ao filme.",
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 6,
+      "de_n": 40,
+      "freq_pct": 15.0,
+      "lift_pp": -10.0,
+      "acima_da_margem": false,
+      "tema": "Visual, figurino e direção de arte",
+      "exemplo_parafraseado": "O grupo enaltece a identidade visual, os cenários coloridos, o figurino e as transições criativas, tratando o espetáculo estético como um dos grandes trunfos.",
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "roteiro_estrutura",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 24,
+      "de_n": 40,
+      "freq_pct": 60.0,
+      "lift_pp": 27.5,
+      "acima_da_margem": true,
+      "tema": "Roteiro confuso e mensagem contraditória",
+      "exemplo_parafraseado": "Críticas apontam que o filme não sabe o que quer dizer, acumula ideias sem desenvolvê-las e termina se contradizendo, deixando a sensação de que nada foi realmente aprofundado.",
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 13,
+      "de_n": 40,
+      "freq_pct": 32.5,
+      "lift_pp": -27.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 10,
+      "de_n": 40,
+      "freq_pct": 25.0,
+      "lift_pp": -35.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": "frequencia_e_contraste",
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "som_trilha",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 6,
+      "de_n": 40,
+      "freq_pct": 15.0,
+      "lift_pp": 7.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 2,
+      "de_n": 40,
+      "freq_pct": 5.0,
+      "lift_pp": -10.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 3,
+      "de_n": 40,
+      "freq_pct": 7.5,
+      "lift_pp": -7.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "tom_atmosfera",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 8,
+      "de_n": 40,
+      "freq_pct": 20.0,
+      "lift_pp": -17.5,
+      "acima_da_margem": false,
+      "tema": "Humor deficiente e piadas sem graça",
+      "exemplo_parafraseado": "Reviews afirmam que as piadas não funcionam, o humor é forçado e os momentos cômicos soam infantis ou constrangedores, prejudicando a experiência.",
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 15,
+      "de_n": 40,
+      "freq_pct": 37.5,
+      "lift_pp": 7.5,
+      "acima_da_margem": false,
+      "tema": "Humor eficaz em parte, irregular em outra",
+      "exemplo_parafraseado": "O grupo considera o filme engraçado em certos momentos, mas nota que certas piadas e esquetes não funcionam e soam constrangedores.",
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 12,
+      "de_n": 40,
+      "freq_pct": 30.0,
+      "lift_pp": -7.5,
+      "acima_da_margem": false,
+      "tema": "Humor e entretenimento",
+      "exemplo_parafraseado": "As reviews descrevem o filme como engraçado e divertido, com piadas certeiras e momentos que arrancam risadas, mesmo quando apontam falhas no roteiro.",
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": "frequencia",
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "impacto_emocional",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 6,
+      "de_n": 40,
+      "freq_pct": 15.0,
+      "lift_pp": -30.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 11,
+      "de_n": 40,
+      "freq_pct": 27.5,
+      "lift_pp": -17.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 18,
+      "de_n": 40,
+      "freq_pct": 45.0,
+      "lift_pp": 17.5,
+      "acima_da_margem": false,
+      "tema": "Carga emocional e reflexões existenciais",
+      "exemplo_parafraseado": "Reviews relatam terem se emocionado e chorado, destacando como o filme aborda propósito, identidade e o amadurecimento de forma sensível.",
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": "frequencia"
+    }
+   },
+   {
+    "eixo": "comparacoes",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 16,
+      "de_n": 40,
+      "freq_pct": 40.0,
+      "lift_pp": 15.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 10,
+      "de_n": 40,
+      "freq_pct": 25.0,
+      "lift_pp": -15.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 7,
+      "de_n": 40,
+      "freq_pct": 17.5,
+      "lift_pp": -22.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "expectativa",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 11,
+      "de_n": 40,
+      "freq_pct": 27.5,
+      "lift_pp": 0.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 11,
+      "de_n": 40,
+      "freq_pct": 27.5,
+      "lift_pp": 0.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 3,
+      "de_n": 40,
+      "freq_pct": 7.5,
+      "lift_pp": -20.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "critica_social",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 30,
+      "de_n": 40,
+      "freq_pct": 75.0,
+      "lift_pp": 7.5,
+      "acima_da_margem": false,
+      "tema": "Feminismo panfletário e falta de sutileza",
+      "exemplo_parafraseado": "Reviews reclamam que a mensagem feminista é repetida em todos os diálogos, sem nuance, transformando o filme em um panfleto didático que subestima a inteligência da plateia.",
+      "temas_no_mesmo_eixo": [
+       "Excesso de comercial e tom publicitário"
+      ]
+     },
+     "medianas": {
+      "mencoes": 27,
+      "de_n": 40,
+      "freq_pct": 67.5,
+      "lift_pp": -7.5,
+      "acima_da_margem": false,
+      "tema": "Mensagem feminista simplista ou panfletária",
+      "exemplo_parafraseado": "Reviews apontam que o discurso feminista do filme soa raso, óbvio e por vezes forçado, mais próximo de uma lição mastigada do que de uma reflexão profunda.",
+      "temas_no_mesmo_eixo": [
+       "Tom comercial e caráter publicitário da Mattel"
+      ]
+     },
+     "positivas": {
+      "mencoes": 27,
+      "de_n": 40,
+      "freq_pct": 67.5,
+      "lift_pp": -7.5,
+      "acima_da_margem": false,
+      "tema": "Mensagem feminista e crítica social",
+      "exemplo_parafraseado": "Reviews elogiam a forma como o filme expõe as expectativas impossíveis impostas às mulheres e provoca reflexão sobre o patriarcado, ainda que reviews considerem a abordagem simplificada ou aquém do potencial.",
+      "temas_no_mesmo_eixo": [
+       "Tom corporativo e limitações do discurso"
+      ]
+     }
+    },
+    "bullet_de": {
+     "negativas": "frequencia",
+     "medianas": "frequencia",
+     "positivas": "frequencia"
+    }
+   }
+  ],
+  "contraste": "tematico",
+  "rotulagem": {
+   "n_chamadas": 3,
+   "falharam": [],
+   "fora_da_taxonomia": {},
+   "houve_retentativa": []
+  },
+  "spec_version": "1.9.51",
+  "verificador": {
+   "aplicado": true,
+   "fonte": "resultado/votacao-3/consenso_verificado.jsonl",
+   "classificacao": "existente"
+  }
+ },
+ "alvo": "{\n  \"vale_a_pena\": [\n    {\n      \"texto\": \"reflete sobre cobranças irrealistas feitas às mulheres, embora aceite um tratamento simplificado\",\n      \"tema_origem\": \"POS-A\"\n    },\n    {\n      \"texto\": \"aprecia a comicidade versátil do ator e a protagonista bem ajustada ao papel\",\n      \"tema_origem\": \"POS-B\"\n    },\n    {\n      \"texto\": \"aceita um tom de propaganda da marca embora reconheça méritos no conjunto\",\n      \"tema_origem\": \"POS-F\"\n    }\n  ],\n  \"talvez_evite\": [\n    {\n      \"texto\": \"se irrita com discurso feminista martelado em cada fala, sem sutileza\",\n      \"tema_origem\": \"NEG-A\"\n    },\n    {\n      \"texto\": \"evita filmes que acumulam ideias sem desenvolvê-las e terminam se contradizendo\",\n      \"tema_origem\": \"NEG-B\"\n    },\n    {\n      \"texto\": \"dispensa obra que parece vitrine de marcas, mais comercial que identidade própria\",\n      \"tema_origem\": \"NEG-C\"\n    },\n    {\n      \"texto\": \"não tolera humor forçado, piadas que não funcionam e momentos cômicos constrangedores\",\n      \"tema_origem\": \"NEG-D\"\n    },\n    {\n      \"texto\": \"só se interessa pelas cenas do ator, que sustenta o resto decepcionante\",\n      \"tema_origem\": \"NEG-F\"\n    }\n  ],\n  \"sem_condicao\": []\n}",
+ "motivos": [
+  "condicao_descartada",
+  "tema_sem_resposta"
+ ],
+ "chamadas": [
+  {
+   "estagio": "alvos_rotulagem",
+   "system_sha256": "52c6ddca36b0b37a1af0ddd1971ff99bec4b24a907d2cb2bcc246037937b8a5a",
+   "user_sha256": "53360825379af357d5135e853b482ac9ad558315a58d691596c90fea9cd22e55",
+   "texto": "{\"rotulos\":[{\"tema\":\"Feminismo panfletário e falta de sutileza\",\"eixo\":\"critica_social\"},{\"tema\":\"Roteiro confuso e mensagem contraditória\",\"eixo\":\"roteiro_estrutura\"},{\"tema\":\"Excesso de comercial e tom publicitário\",\"eixo\":\"critica_social\"},{\"tema\":\"Humor deficiente e piadas sem graça\",\"eixo\":\"tom_atmosfera\"},{\"tema\":\"Ritmo arrastado e tédio\",\"eixo\":\"ritmo\"},{\"tema\":\"Ryan Gosling como único ponto positivo\",\"eixo\":\"atuacao\"}]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 813,
+    "completion_tokens": 144
+   },
+   "ts": "2027-01-01T09:32:27+00:00"
+  },
+  {
+   "estagio": "alvos_rotulagem",
+   "system_sha256": "52c6ddca36b0b37a1af0ddd1971ff99bec4b24a907d2cb2bcc246037937b8a5a",
+   "user_sha256": "19617b40a7f1d7e3341b9de240d6e600b53b0367d0d82b038e6c9a341a57f6ae",
+   "texto": "{\"rotulos\":[{\"tema\":\"Mensagem feminista simplista ou panfletária\",\"eixo\":\"critica_social\"},{\"tema\":\"Elogio ao visual, figurino e direção de arte\",\"eixo\":\"direcao_imagem\"},{\"tema\":\"Atuações de Margot Robbie e Ryan Gosling\",\"eixo\":\"atuacao\"},{\"tema\":\"Humor eficaz em parte, irregular em outra\",\"eixo\":\"tom_atmosfera\"},{\"tema\":\"Ritmo e queda de interesse\",\"eixo\":\"ritmo\"},{\"tema\":\"Tom comercial e caráter publicitário da Mattel\",\"eixo\":\"critica_social\"}]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 818,
+    "completion_tokens": 149
+   },
+   "ts": "2027-01-01T09:32:29+00:00"
+  },
+  {
+   "estagio": "alvos_rotulagem",
+   "system_sha256": "52c6ddca36b0b37a1af0ddd1971ff99bec4b24a907d2cb2bcc246037937b8a5a",
+   "user_sha256": "8f917c61cec3d7a1daa37c1693fbbe972f8fe4d3fe71cb62ce5f697dec10a398",
+   "texto": "{\"rotulos\":[{\"tema\":\"Mensagem feminista e crítica social\",\"eixo\":\"critica_social\"},{\"tema\":\"Atuações e elenco\",\"eixo\":\"atuacao\"},{\"tema\":\"Humor e entretenimento\",\"eixo\":\"tom_atmosfera\"},{\"tema\":\"Visual, figurino e direção de arte\",\"eixo\":\"direcao_imagem\"},{\"tema\":\"Carga emocional e reflexões existenciais\",\"eixo\":\"impacto_emocional\"},{\"tema\":\"Tom corporativo e limitações do discurso\",\"eixo\":\"critica_social\"}]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 803,
+    "completion_tokens": 136
+   },
+   "ts": "2027-01-01T09:32:31+00:00"
+  },
+  {
+   "estagio": "alvos_condicoes",
+   "system_sha256": "5b26a80bde5092069efe16c8c4e2ba3a80ef9588bd6a157523be74e90b390d8c",
+   "user_sha256": "c7363608a8e74f698a3ccfd0a4ae79dbe241233920ca8b1fb8f10e95137edcb3",
+   "texto": "{\"vale_a_pena\":[{\"texto\":\"procura uma provocação sobre expectativas impossíveis impostas às mulheres, mesmo com abordagem simplificada\",\"tema_origem\":\"POS-A\"},{\"texto\":\"se interessa pela versatilidade cômica de Ryan Gosling e pela adequação de Margot Robbie ao papel\",\"tema_origem\":\"POS-B\"},{\"texto\":\"busca piadas certeiras e momentos que arrancam risadas, mesmo com falhas de roteiro\",\"tema_origem\":\"POS-C\"},{\"texto\":\"tolera um tom de propaganda da marca em troca dos méritos do conjunto\",\"tema_origem\":\"POS-F\"}],\"talvez_evite\":[{\"texto\":\"se incomoda com mensagem feminista repetida em todos os diálogos, sem nuance e didática\",\"tema_origem\":\"NEG-A\"},{\"texto\":\"evita filmes que acumulam ideias sem desenvolvê-las e terminam se contradizendo\",\"tema_origem\":\"NEG-B\"},{\"texto\":\"dispensa obra que soa como vitrine de marcas, mais próxima de um comercial\",\"tema_origem\":\"NEG-C\"},{\"texto\":\"se irrita com humor forçado e piadas infantis ou constrangedoras\",\"tema_origem\":\"NEG-D\"},{\"texto\":\"não se contenta com um filme que só se sustenta pelas cenas de Ryan Gosling\",\"tema_origem\":\"NEG-F\"}],\"sem_condicao\":[]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4420,
+    "completion_tokens": 342
+   },
+   "ts": "2027-01-01T09:32:35+00:00"
+  },
+  {
+   "estagio": "alvos_condicoes",
+   "system_sha256": "5b26a80bde5092069efe16c8c4e2ba3a80ef9588bd6a157523be74e90b390d8c",
+   "user_sha256": "c7363608a8e74f698a3ccfd0a4ae79dbe241233920ca8b1fb8f10e95137edcb3",
+   "texto": "{\"vale_a_pena\":[{\"texto\":\"busca uma crítica social sobre expectativas impossíveis impostas às mulheres, mesmo com abordagem simplificada [POS-A]\",\"tema_origem\":\"POS-A\"},{\"texto\":\"aprecia a versatilidade cômica de Ryan Gosling e uma protagonista adequada ao papel [POS-B]\",\"tema_origem\":\"POS-B\"},{\"texto\":\"procura humor engraçado e divertido, com piadas certeiras e boas risadas [POS-C]\",\"tema_origem\":\"POS-C\"},{\"texto\":\"tolera um tom de propaganda da marca embora reconheça méritos no conjunto da crítica feminista [POS-F]\",\"tema_origem\":\"POS-F\"}],\"talvez_evite\":[{\"texto\":\"se incomoda com mensagem feminista repetida em todos os diálogos, sem nuance e didática [NEG-A]\",\"tema_origem\":\"NEG-A\"},{\"texto\":\"evita roteiros que acumulam ideias sem desenvolvê-las e terminam se contradizendo [NEG-B]\",\"tema_origem\":\"NEG-B\"},{\"texto\":\"dispensa obra que parece vitrine de marcas, mais próxima de um comercial longo [NEG-C]\",\"tema_origem\":\"NEG-C\"},{\"texto\":\"não tolera piadas que não funcionam, humor forçado e momentos cômicos constrangedores [NEG-D]\",\"tema_origem\":\"NEG-D\"},{\"texto\":\"se decepciona com filme que só se sustenta pelas cenas de Ryan Gosling [NEG-F]\",\"tema_origem\":\"NEG-F\"}],\"sem_condicao\":[]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4420,
+    "completion_tokens": 387
+   },
+   "ts": "2027-01-01T09:32:39+00:00"
+  },
+  {
+   "estagio": "alvos_condicoes",
+   "system_sha256": "5b26a80bde5092069efe16c8c4e2ba3a80ef9588bd6a157523be74e90b390d8c",
+   "user_sha256": "c7363608a8e74f698a3ccfd0a4ae79dbe241233920ca8b1fb8f10e95137edcb3",
+   "texto": "{\"vale_a_pena\":[{\"texto\":\"busca uma provocação sobre expectativas impossíveis impostas às mulheres, mesmo com abordagem simplificada\",\"tema_origem\":\"POS-A\"},{\"texto\":\"valoriza a versatilidade cômica do ator e a adequação da protagonista ao papel\",\"tema_origem\":\"POS-B\"},{\"texto\":\"procura piadas certeiras e momentos que arrancam risadas, mesmo com falhas no roteiro\",\"tema_origem\":\"POS-C\"},{\"texto\":\"aceita um tom de propaganda da marca embora reconheça méritos no conjunto\",\"tema_origem\":\"POS-F\"}],\"talvez_evite\":[{\"texto\":\"se incomoda com mensagem feminista repetida em todos os diálogos, sem nuance\",\"tema_origem\":\"NEG-A\"},{\"texto\":\"evita filmes que acumulam ideias sem desenvolvê-las e terminam se contradizendo\",\"tema_origem\":\"NEG-B\"},{\"texto\":\"dispensa obra que parece vitrine de marcas, mais comercial que identidade própria\",\"tema_origem\":\"NEG-C\"},{\"texto\":\"não tolera humor forçado, piadas que não funcionam e momentos cômicos constrangedores\",\"tema_origem\":\"NEG-D\"},{\"texto\":\"só se interessa por cenas de Ryan Gosling, que salvam uma obra decepcionante no resto\",\"tema_origem\":\"NEG-F\"}],\"sem_condicao\":[]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4420,
+    "completion_tokens": 344
+   },
+   "ts": "2027-01-01T09:32:42+00:00"
+  },
+  {
+   "estagio": "alvos_condicoes",
+   "system_sha256": "5b26a80bde5092069efe16c8c4e2ba3a80ef9588bd6a157523be74e90b390d8c",
+   "user_sha256": "cc9ae73d722f2b60487667aaff0e6d4bcd63e08bc04cc6e8fcefa9f32247eadf",
+   "texto": "{\"vale_a_pena\":[{\"texto\":\"reflete sobre cobranças irrealistas feitas às mulheres, embora aceite um tratamento simplificado\",\"tema_origem\":\"POS-A\"},{\"texto\":\"aprecia a comicidade versátil do ator e a protagonista bem ajustada ao papel\",\"tema_origem\":\"POS-B\"},{\"texto\":\"busca gargalhadas com tiradas afiadas, tolerando tropeços no roteiro\",\"tema_origem\":\"POS-C\"}],\"talvez_evite\":[{\"texto\":\"se irrita com discurso feminista martelado em cada fala, sem sutileza\",\"tema_origem\":\"NEG-A\"},{\"texto\":\"só se interessa pelas cenas do ator, que sustenta o resto decepcionante\",\"tema_origem\":\"NEG-F\"}],\"sem_condicao\":[]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4866,
+    "completion_tokens": 203
+   },
+   "ts": "2027-01-01T09:32:45+00:00"
+  }
+ ],
+ "n_chamadas": 7
+}

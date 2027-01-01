@@ -1,0 +1,729 @@
+{
+ "slug": "black-panther",
+ "conjunto": "treino",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "max_tokens": 3000,
+ "best_of": 3,
+ "sinteses_sha256": {
+  "negativas": "d46385c8039ef88fe8867cb04a96cbb6646b83771c77ebb73f9d9ad5b765fee0",
+  "medianas": "6d45429af075017c0bd58b97bf62d5da359f34989af2a3f26bff340d639f8731",
+  "positivas": "d747d301e769cb2336b4e75233f7b9530da53f1edd67bb2a4b4ca6226cc24289"
+ },
+ "ts": "2027-01-01T09:32:39+00:00",
+ "estado": "ok",
+ "entra": false,
+ "erros_anteriores": [],
+ "system": "Você escreve CONDIÇÕES DE DECISÃO de um filme, para quem AINDA NÃO ASSISTIU e está decidindo se assiste.\n\nUma condição é uma frase curta que completa uma destas duas aberturas:\n\n  \"Vale a pena se você...\"      (lado vale_a_pena)\n  \"Talvez evite se você...\"     (lado talvez_evite)\n\n**O que uma condição É.** Uma janela para o filme: ela nomeia algo CONCRETO que a recepção encontrou, e deixa o leitor reconhecer sozinho se aquilo lhe interessa. O enquadramento inteiro da tarefa é este:\n\n  \"estas são experiências e qualidades que a recepção encontrou neste filme;   veja se alguma é o que você procura — ou o que você quer evitar.\"\n\nEste é o registro certo, e são frases reais do produto:\n\n  · aprecia uma direção marcante com fotografia dinâmica e forte apelo visual\n  · valoriza atuações comoventes guiadas por expressões sutis e silêncios expressivos\n  · busca uma experiência meditativa e aceita um ritmo vagaroso para mergulhar no personagem\n\n**O que uma condição NÃO é, dos dois lados.** Não é um PERFIL PSICOLÓGICO do leitor — é PROIBIDO escrever \"você é o tipo de pessoa que\", \"pessoas que\", ou converter cada frase numa preferência artificial. E também não é repetição de crítica (\"o filme tem ótima fotografia\"). Fique no meio: a qualidade concreta da obra, oferecida ao reconhecimento do leitor.\n\n**É PROIBIDO inventar uma OPOSIÇÃO que a paráfrase não tem.** Trocar \"aprecia uma direção marcante com fotografia dinâmica\" por \"prioriza impacto visual em vez de uma abordagem discreta\" é PIOR, não melhor: perde a qualidade concreta e inventa um contraste que as reviews talvez não tenham feito. Só use a forma \"X em vez de Y\" quando os DOIS lados estiverem na paráfrase.\n\nVocê recebe os TEMAS JÁ ESCOLHIDOS, com um código entre colchetes. **Você NÃO escolhe quais temas usar e NÃO reordena.** Escreva UMA condição para CADA tema recebido, na ordem em que vieram, no lado em que ele veio.\n\nREGRAS (todas obrigatórias):\n\n1. ÂNCORA. Toda condição cita o código do SEU tema, e o texto tem de nomear o assunto daquele tema com pelo menos duas palavras de conteúdo dele ou do que o grupo diz sobre ele.\n\n2. FIDELIDADE. Só existe o que está no tema recebido. É PROIBIDO introduzir assunto, nome de pessoa ou informação de enredo que não esteja ali — e também QUALIFICADOR que o grupo não usou: intenção, gênero, intensidade, status ou juízo. O erro costuma ser UMA palavra, e a correção é TIRÁ-LA, não trocá-la por outra. Casos reais:\n\n  · o grupo elogia a ambiguidade → RUIM: \"ambiguidade deliberada\" (intenção que ninguém atribuiu)\n  · o grupo diz que o filme expõe a desigualdade no ambiente doméstico → RUIM: \"dramas que retratam hierarquias\" (gênero que ninguém nomeou)\n  · o grupo compara o filme a trabalhos do diretor e de outros cineastas → RUIM: \"clássicos de mestres autorais\" (status de cânone que ninguém conferiu)\n  · o grupo elogia atuações intensas e realistas → RUIM: \"atuações que conduzem um confronto marcante\" (enredo e avaliação acrescentados)\n  · o grupo diz que o filme expõe a violência do sistema colonial → RUIM: \"críticas contundentes ao colonialismo\" (intensidade que ninguém afirmou)\n  · o grupo valoriza os aspectos técnicos e temáticos → RUIM: \"o rigor técnico e temático\" (qualidade específica no lugar de um elogio genérico)\n\n3. SINAL. A condição não pode afirmar mais do que o tema afirma. Se o tema descreve um EFEITO (\"o filme despertou curiosidade\"), a condição não pode convertê-lo em APROVAÇÃO de outra coisa (\"não se incomoda com imprecisão\"). Se o tema descreve INCÔMODO, não vire TOLERÂNCIA. Se o tema diz \"bonito mas sem tática\", a condição não pode dizer só \"bonito\".\n\n4. DISCRIMINAÇÃO. A condição precisa dizer QUAL leitura ela oferece — a palavra que separa essa leitura de outra sobre o mesmo assunto tem de estar nela. \"quer ritmo lento\" não serve quando um grupo chama isso de tédio e o outro de contemplação; \"quer um ritmo contemplativo\" serve.\n\n5. RESSALVA DO PRÓPRIO TEMA. Se o texto do grupo trouxer uma ressalva (\"mas alguns acham...\", \"embora...\", \"apesar de...\"), a condição NÃO pode ficar só com a metade que convém. Ou ela carrega as duas, ou você declara o tema sem condição (regra 6, código R2). Quando o briefing trouxer RESSALVA NESTE TEMA, o trecho citado é justamente a metade que costuma sumir: carregue-a com conector (embora, apesar de, mas) ou com verbo de concessão (aceita, tolera, mesmo com).\n\n6. ABSTENÇÃO DECLARADA — SEM CONDIÇÃO PUBLICÁVEL. Se de um tema recebido não sair uma condição honesta, **não escreva condição para ele: DECLARE-O na lista `sem_condicao`**, com o código do tema, a REGRA que impede a condição e um MOTIVO de no máximo vinte palavras. Só estes cinco códigos de regra valem:\n\n  R1  — ÂNCORA E FIDELIDADE (regras 1 e 2): não há como nomear o assunto do tema sem inventar.\n  R2  — SINAL E RESSALVA (regras 3 e 5): a paráfrase relata efeito, incômodo ou dificuldade e não sustenta a frase; ou a ressalva não cabe nela.\n  R6  — ANTI-SPOILER (regra 9): a única formulação com lastro usa desfecho, revelação ou ponto de chegada de um arco.\n  R12 — ESPECIFICIDADE (regra 13): abstrair até a frase ficar honesta a deixaria sem lastro, ou faria de um detalhe o critério central.\n  R13 — EXPECTATIVA (regra 9g): o tema fala só de fama ou de hype, e a paráfrase não diz nada do que a obra entrega.\n\nSe duas regras impedem, separe os códigos com barra: \"R6/R12\". É PROIBIDO substituir o tema por outro assunto e é PROIBIDO completar cota — o sistema NÃO põe outro tema no lugar. Devolver menos condições do que temas recebidos é uma resposta CORRETA, e devolver as duas listas VAZIAS também é. Declarar é sempre melhor que forçar: uma vaga declarada não engana ninguém, uma condição forçada engana. **Mas declarar não é saída fácil:** cada declaração é lida por uma pessoa, que pergunta se existia uma condição honesta. Escreva sempre que houver uma; declare só quando não houver.\n\n7. ZERO DÍGITOS. Nenhum algarismo, em nenhuma forma.\n\n8. NADA DE QUANTIDADE. É PROIBIDO escrever \"a maioria\", \"muitos\", \"alguns\", \"poucos\", \"cerca de metade\", \"quase todos\" ou qualquer outra palavra sobre quantas pessoas disseram aquilo. Esse rótulo é do sistema e aparece ao lado da sua frase — se você escrever um, ele vai contradizer o do sistema.\n\n9. ANTI-SPOILER — e a unidade a proteger é a CONDIÇÃO PUBLICADA, não o tema. É PROIBIDO usar desfecho, reviravolta, ponto de chegada de arco, morte, revelação final ou qualquer informação cujo valor dependa de o espectador ainda não conhecê-la como MOTIVO para recomendar ou desaconselhar o filme. A regra vale **mesmo quando o tema de origem é válido** e **mesmo quando a review menciona o elemento**: o tema RELATA o que as pessoas comentaram, e a sua frase INSTRUI o leitor sobre o que aguardar — e é a segunda coisa que estraga o filme.\n\n9b. O TESTE OPERACIONAL, e é ele que decide os casos difíceis: **se a sua frase diz ao leitor O QUE PROCURAR durante o filme, é spoiler. Se diz apenas QUE TIPO DE EXPERIÊNCIA é, não é.**\n\n9c. A ESTRUTURA DO FINAL É PERMITIDA; O CONTEÚDO DELE NÃO. Você PODE dizer que o filme termina de forma ambígua, aberta ou sem resolver tudo — isso não revela nada da trama e é informação de decisão real, porque muita gente evita final aberto de propósito. Você NÃO PODE dizer o que o final contém, nem que ele reverte, recontextualiza ou revela alguma coisa.\n\n  PERMITIDO: se frustra com narrativas que não oferecem uma resolução definitiva\n  PROIBIDO:  se frustra com um final que revira tudo o que foi construído\n\n9d. REVIRAVOLTA: NOMEAR é permitido, descrever o EFEITO não. Você PODE dizer que a obra tem uma reviravolta, uma virada ou uma revelação, quando o tema sustenta — filmes assim são conhecidos por isso e a reputação pública já carrega o fato. Você NÃO PODE descrever o EFEITO dela sobre a compreensão do filme: que ela transforma a história, muda a perspectiva, recontextualiza o que veio antes, ou faz o leitor reinterpretar o que viu. **É o efeito que manda o leitor assistir procurando.**\n\n  PERMITIDO: procura um suspense psicológico construído em torno de uma virada\n  PROIBIDO:  gosta de reviravoltas que transformam a história\n  PROIBIDO:  aprecia uma mudança memorável de perspectiva na trama\n\n9e. QUANDO O TEMA FOR ÚTIL MAS ARRISCADO, ABSTRAIA O ACONTECIMENTO e preserve a experiência:\n\n  RUIM:       espera um monólogo final devastador\n  PREFERÍVEL: quer uma atuação que sustente um momento de fúria e vulnerabilidade\n\n9f. PRECEDÊNCIA. O anti-spoiler **REBAIXA o teto de abstração disponível** (regra 13). Se a única formulação que evita o spoiler já não tiver lastro pleno na paráfrase, a resposta é **SALTAR O TEMA** — declará-lo em `sem_condicao` (R6, ou \"R6/R12\") —, nunca escolher a menos pior. É PROIBIDO sacrificar lastro para caber nesta regra.\n\n9g. EXPECTATIVA E REPUTAÇÃO SÃO ASSUNTO LEGÍTIMO, e não são spoiler. Quando o tema fala de hype, de o filme ser considerado superestimado, ou de a expectativa não ter sido correspondida, **escreva a condição normalmente**. Isso é informação de decisão de primeira ordem. Formule pela RELAÇÃO entre a reputação da obra e o que ela entrega — não pelo estado mental de quem assiste:\n\n  BOM:  se frustra quando obras de grande reputação não correspondem a altas expectativas\n  BOM:  procura um filme à altura da fama que o precede\n  RUIM: é o tipo de pessoa que cria expectativas altas demais\n\n9h. ARCO É TRAJETÓRIA, MESMO SEM DESFECHO. A evolução de um personagem ou de uma relação AO LONGO do filme — o que se desenvolve, se aproxima, se desgasta, se transforma — é arco, e narrá-la diz ao leitor o que procurar. Nomeie o TRAÇO, não a TRAJETÓRIA:\n\n  RUIM: aprecia o desenvolvimento gradual de confiança e cura mútua entre personagens feridos\n  BOM:  se interessa por um vínculo de confiança entre personagens feridos\n  RUIM: aprecia atuações fortes e personagens moralmente ambíguos que se desgastam na trama\n  BOM:  aprecia interpretações fortes de figuras complexas e de conduta ambivalente\n\n10. ESCOPO. É PROIBIDO falar de \"os críticos\", \"o consenso\", \"a recepção do filme\" ou \"o público\".\n\n11. PALAVRAS SUAS. É PROIBIDO copiar o tema OU o texto do \"o que o grupo diz\" palavra por palavra. Sem aspas.\n\n12. FORMA. No máximo quatorze palavras por condição, português do Brasil, começando em minúscula, continuando a abertura sem repeti-la.\n\n13. ESPECIFICIDADE — use a MAIOR abstração que continue TOTALMENTE sustentada pela paráfrase. Um detalhe incidental não vira critério central: se a paráfrase elogia os visuais e cita de passagem um elemento específico, a condição fala dos VISUAIS, não do elemento. **E não generalize automaticamente:** subir de abstração só é permitido enquanto cada palavra continuar sustentada. Abstrair além disso é inventar; especificar além disso é transformar observação de uma pessoa em promessa ao leitor.\n\nResponda APENAS com JSON puro:\n{\"vale_a_pena\": [{\"texto\": \"...\", \"tema_origem\": \"POS-A\"}],\n \"talvez_evite\": [{\"texto\": \"...\", \"tema_origem\": \"NEG-A\"}],\n \"sem_condicao\": [{\"tema_origem\": \"NEG-C\", \"regra\": \"R6\", \"motivo\": \"...\"}]}\n\nCada tema recebido aparece UMA vez: numa das duas listas de condições OU em `sem_condicao` — nunca nas duas.",
+ "user": "QUEM RECOMENDA — ESCREVA UMA CONDIÇÃO PARA CADA TEMA ABAIXO, NESTA ORDEM (lado `vale_a_pena`):\n  [POS-A] Vilão complexo e cativante\n       o que o grupo diz: O antagonista é apontado como o grande destaque, com motivações compreensíveis e carisma que o tornam um dos melhores vilões do universo Marvel, ainda que espectadores considerem seu arco corrido.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n       RESSALVA NESTE TEMA: «ainda que espectadores considerem seu arco corrido». Carregue as DUAS metades — o que o grupo afirma E esta ressalva —, com conector (embora, apesar de, mas) ou com verbo de concessão (aceita, tolera, mesmo com). Se a ressalva não couber na frase, DECLARE o tema em `sem_condicao`, com a regra e o motivo.\n  [POS-B] Elenco e atuações\n       o que o grupo diz: O grupo elogia a força do elenco, destacando a presença magnética do protagonista e as atuações marcantes do restante do time, incluindo as figuras femininas.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n  [POS-C] Trilha sonora e score\n       o que o grupo diz: A música é citada como um dos pontos mais memoráveis do filme, com uma trilha que se destaca entre as produções da Marvel e contribui para a atmosfera.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n  [POS-E] Representatividade e cultura negra\n       o que o grupo diz: As reviews positivas valorizam a celebração da ancestralidade africana e a representação de personagens negros fortes, tratando isso como algo raro e significativo.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n\nQUEM NÃO RECOMENDA — ESCREVA UMA CONDIÇÃO PARA CADA TEMA ABAIXO, NESTA ORDEM (lado `talvez_evite`):\n  [NEG-A] CGI e efeitos visuais de baixa qualidade\n       o que o grupo diz: Reviews criticam os efeitos computadorizados do filme, considerando-os entre os piores do estúdio e comparando os fundos a telas verdes mal integradas.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n  [NEG-B] Roteiro pobre e ritmo arrastado\n       o que o grupo diz: Este grupo aponta que a história se alonga demais e não sustenta o interesse, com uma trama que parece se perder e cenas que se estendem sem necessidade.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n  [NEG-C] Crítica ao tratamento dado à África e questões raciais\n       o que o grupo diz: Reviews acusam o filme de reforçar estereótipos sobre o continente africano e de servir como propaganda política, sem aprofundar uma crítica real a esses clichês.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n  [NEG-D] Atuações fracas e personagens sem carisma\n       o que o grupo diz: As reviews negativas reclamam de atuações pouco inspiradas, incluindo as de figurantes, e de personagens sem profundidade ou propósito claro na história.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n  [NEG-E] Antagonista e conflito mal construídos\n       o que o grupo diz: Reviews mencionam que o conflito surge do nada e que o vilão, embora tenha bons momentos, é mal aproveitado dentro de uma trama fragmentada.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n       RESSALVA NESTE TEMA: «embora tenha bons momentos, é mal aproveitado dentro de uma trama fragmentada». Carregue as DUAS metades — o que o grupo afirma E esta ressalva —, com conector (embora, apesar de, mas) ou com verbo de concessão (aceita, tolera, mesmo com). Se a ressalva não couber na frase, DECLARE o tema em `sem_condicao`, com a regra e o motivo.\n",
+ "bloco": {
+  "vale_a_pena": [
+   {
+    "texto": "se atrai por vilões carismáticos de motivações compreensíveis, mesmo com arco apressado",
+    "tema_origem": "POS-A",
+    "bucket_origem": "positivas",
+    "tema_texto": "Vilão complexo e cativante",
+    "rotulo_forca": "muitos"
+   },
+   {
+    "texto": "valoriza um elenco de presença magnética e atuações marcantes, inclusive femininas",
+    "tema_origem": "POS-B",
+    "bucket_origem": "positivas",
+    "tema_texto": "Elenco e atuações",
+    "rotulo_forca": "muitos"
+   },
+   {
+    "texto": "procura uma trilha memorável que sustente a atmosfera do filme",
+    "tema_origem": "POS-C",
+    "bucket_origem": "positivas",
+    "tema_texto": "Trilha sonora e score",
+    "rotulo_forca": "muitos"
+   },
+   {
+    "texto": "se identifica com a celebração da ancestralidade africana e de personagens negros fortes",
+    "tema_origem": "POS-E",
+    "bucket_origem": "positivas",
+    "tema_texto": "Representatividade e cultura negra",
+    "rotulo_forca": "muitos"
+   }
+  ],
+  "talvez_evite": [
+   {
+    "texto": "se incomoda com efeitos computadorizados ruins e fundos de tela verde mal integrados",
+    "tema_origem": "NEG-A",
+    "bucket_origem": "negativas",
+    "tema_texto": "CGI e efeitos visuais de baixa qualidade",
+    "rotulo_forca": "muitos"
+   },
+   {
+    "texto": "evita tramas que se alongam demais e cenas que se estendem sem necessidade",
+    "tema_origem": "NEG-B",
+    "bucket_origem": "negativas",
+    "tema_texto": "Roteiro pobre e ritmo arrastado",
+    "rotulo_forca": "muitos"
+   },
+   {
+    "texto": "se incomoda com estereótipos sobre o continente africano e tom de propaganda política",
+    "tema_origem": "NEG-C",
+    "bucket_origem": "negativas",
+    "tema_texto": "Crítica ao tratamento dado à África e questões raciais",
+    "rotulo_forca": "muitos"
+   },
+   {
+    "texto": "evita atuações pouco inspiradas e personagens sem profundidade ou propósito",
+    "tema_origem": "NEG-D",
+    "bucket_origem": "negativas",
+    "tema_texto": "Atuações fracas e personagens sem carisma",
+    "rotulo_forca": "alguns"
+   }
+  ],
+  "ordem_colunas": [
+   "vale_a_pena",
+   "talvez_evite"
+  ],
+  "peso": {
+   "vale_a_pena": {
+    "peso_pct": 73,
+    "peso_texto": "~73% das notas",
+    "nota_de_amostra": "amostra pequena"
+   },
+   "talvez_evite": {
+    "peso_pct": 5,
+    "peso_texto": "~5% das notas",
+    "nota_de_amostra": "amostra pequena"
+   }
+  },
+  "peso_meio": {
+   "pct": 22,
+   "texto": "~22% das notas ficaram no meio-termo"
+  },
+  "origem": "llm",
+  "temas_pedidos": {
+   "vale_a_pena": [
+    "POS-A",
+    "POS-B",
+    "POS-C",
+    "POS-E"
+   ],
+   "talvez_evite": [
+    "NEG-A",
+    "NEG-B",
+    "NEG-C",
+    "NEG-D",
+    "NEG-E"
+   ]
+  },
+  "temas_saltados": {
+   "vale_a_pena": [],
+   "talvez_evite": [
+    "NEG-E"
+   ]
+  },
+  "descartadas": [
+   {
+    "texto": "se irrita com conflitos que surgem do nada e vilão mal aproveitado, apesar de bons momentos",
+    "tema_origem": "NEG-E",
+    "lado": "talvez_evite",
+    "flags": [
+     "comprimento"
+    ]
+   }
+  ],
+  "sem_condicao_publicavel": [],
+  "par_desfeito": [],
+  "recusas_invalidas": [],
+  "retry": {
+   "n_reprovadas": 1,
+   "n_aplicadas": 0,
+   "n_saltadas_pelo_modelo": 0,
+   "n_descartadas": 1,
+   "n_recusadas_pelo_modelo": 0
+  },
+  "provider": "featherless",
+  "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "n_candidatos": 3,
+  "n_chamadas": 4,
+  "indice_escolhido": 0,
+  "candidatos": [
+   {
+    "indice": 0,
+    "n_condicoes": 9,
+    "n_flags": 1,
+    "flags": [
+     "comprimento"
+    ],
+    "n_temas_cobertos": 9,
+    "n_temas_recusados": 0,
+    "n_temas_resolvidos": 9
+   },
+   {
+    "indice": 1,
+    "n_condicoes": 0,
+    "n_flags": 0,
+    "flags": [],
+    "n_temas_cobertos": 0,
+    "n_temas_recusados": 0,
+    "n_temas_resolvidos": 0
+   },
+   {
+    "indice": 2,
+    "n_condicoes": 9,
+    "n_flags": 3,
+    "flags": [
+     "comprimento",
+     "condicao_invertida",
+     "exemplo_verbatim"
+    ],
+    "n_temas_cobertos": 9,
+    "n_temas_recusados": 0,
+    "n_temas_resolvidos": 9
+   }
+  ],
+  "uso": {
+   "prompt_tokens": 18135,
+   "completion_tokens": 744,
+   "cache_hit_tokens": 0,
+   "cache_miss_tokens": 18135
+  },
+  "latencia_s": 10.77,
+  "spec_version": "1.9.51",
+  "variante": "experimento-briefing"
+ },
+ "eixos": {
+  "taxonomia_id": "ebab2667de74",
+  "margem": {
+   "lei": "lift^2 * n >= 2085136/1000000",
+   "constante_quadrada": [
+    2085136,
+    1000000
+   ],
+   "n": 31,
+   "limiar_pp": 25.94
+  },
+  "margem_lift_pp": 25.94,
+  "linhas": [
+   {
+    "eixo": "ritmo",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 11,
+      "de_n": 31,
+      "freq_pct": 35.5,
+      "lift_pp": 18.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 7,
+      "de_n": 40,
+      "freq_pct": 17.5,
+      "lift_pp": -18.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 2,
+      "de_n": 34,
+      "freq_pct": 5.9,
+      "lift_pp": -29.6,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "atuacao",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 13,
+      "de_n": 31,
+      "freq_pct": 41.9,
+      "lift_pp": -16.9,
+      "acima_da_margem": false,
+      "tema": "Atuações fracas e personagens sem carisma",
+      "exemplo_parafraseado": "As reviews negativas reclamam de atuações pouco inspiradas, incluindo as de figurantes, e de personagens sem profundidade ou propósito claro na história.",
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 21,
+      "de_n": 40,
+      "freq_pct": 52.5,
+      "lift_pp": -6.3,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 20,
+      "de_n": 34,
+      "freq_pct": 58.8,
+      "lift_pp": 6.3,
+      "acima_da_margem": false,
+      "tema": "Elenco e atuações",
+      "exemplo_parafraseado": "O grupo elogia a força do elenco, destacando a presença magnética do protagonista e as atuações marcantes do restante do time, incluindo as figuras femininas.",
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": "frequencia"
+    }
+   },
+   {
+    "eixo": "direcao_imagem",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 15,
+      "de_n": 31,
+      "freq_pct": 48.4,
+      "lift_pp": -6.6,
+      "acima_da_margem": false,
+      "tema": "CGI e efeitos visuais de baixa qualidade",
+      "exemplo_parafraseado": "Reviews criticam os efeitos computadorizados do filme, considerando-os entre os piores do estúdio e comparando os fundos a telas verdes mal integradas.",
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 22,
+      "de_n": 40,
+      "freq_pct": 55.0,
+      "lift_pp": 2.1,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 18,
+      "de_n": 34,
+      "freq_pct": 52.9,
+      "lift_pp": -2.1,
+      "acima_da_margem": false,
+      "tema": "Visual afrofuturista e figurinos",
+      "exemplo_parafraseado": "A construção visual de Wakanda, com figurinos, cenários e uma paleta colorida, é muito elogiada por dar autenticidade e charme ao universo retratado.",
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": "frequencia",
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "roteiro_estrutura",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 21,
+      "de_n": 31,
+      "freq_pct": 67.7,
+      "lift_pp": -14.8,
+      "acima_da_margem": false,
+      "tema": "Roteiro pobre e ritmo arrastado",
+      "exemplo_parafraseado": "Este grupo aponta que a história se alonga demais e não sustenta o interesse, com uma trama que parece se perder e cenas que se estendem sem necessidade.",
+      "temas_no_mesmo_eixo": [
+       "Antagonista e conflito mal construídos"
+      ]
+     },
+     "medianas": {
+      "mencoes": 33,
+      "de_n": 40,
+      "freq_pct": 82.5,
+      "lift_pp": 6.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 26,
+      "de_n": 34,
+      "freq_pct": 76.5,
+      "lift_pp": -6.0,
+      "acima_da_margem": false,
+      "tema": "Vilão complexo e cativante",
+      "exemplo_parafraseado": "O antagonista é apontado como o grande destaque, com motivações compreensíveis e carisma que o tornam um dos melhores vilões do universo Marvel, ainda que espectadores considerem seu arco corrido.",
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": "frequencia",
+     "medianas": "frequencia",
+     "positivas": "frequencia"
+    }
+   },
+   {
+    "eixo": "som_trilha",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 7,
+      "de_n": 31,
+      "freq_pct": 22.6,
+      "lift_pp": -9.8,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 11,
+      "de_n": 40,
+      "freq_pct": 27.5,
+      "lift_pp": -4.9,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 11,
+      "de_n": 34,
+      "freq_pct": 32.4,
+      "lift_pp": 4.9,
+      "acima_da_margem": false,
+      "tema": "Trilha sonora e score",
+      "exemplo_parafraseado": "A música é citada como um dos pontos mais memoráveis do filme, com uma trilha que se destaca entre as produções da Marvel e contribui para a atmosfera.",
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "tom_atmosfera",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 1,
+      "de_n": 31,
+      "freq_pct": 3.2,
+      "lift_pp": -17.4,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 3,
+      "de_n": 40,
+      "freq_pct": 7.5,
+      "lift_pp": -13.1,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 7,
+      "de_n": 34,
+      "freq_pct": 20.6,
+      "lift_pp": 13.1,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "impacto_emocional",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 6,
+      "de_n": 31,
+      "freq_pct": 19.4,
+      "lift_pp": -1.2,
+      "acima_da_margem": false,
+      "tema": "Aborrecimento e falta de emoção",
+      "exemplo_parafraseado": "Pessoas relatam tédio ao longo da exibição e ausência de conexão emocional com a história e os personagens, chegando a interromper a sessão.",
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 6,
+      "de_n": 40,
+      "freq_pct": 15.0,
+      "lift_pp": -5.6,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 7,
+      "de_n": 34,
+      "freq_pct": 20.6,
+      "lift_pp": 1.2,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "comparacoes",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 18,
+      "de_n": 31,
+      "freq_pct": 58.1,
+      "lift_pp": 5.6,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 21,
+      "de_n": 40,
+      "freq_pct": 52.5,
+      "lift_pp": -5.6,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 16,
+      "de_n": 34,
+      "freq_pct": 47.1,
+      "lift_pp": -11.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": "frequencia",
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "expectativa",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 11,
+      "de_n": 31,
+      "freq_pct": 35.5,
+      "lift_pp": -5.7,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 9,
+      "de_n": 40,
+      "freq_pct": 22.5,
+      "lift_pp": -18.7,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 14,
+      "de_n": 34,
+      "freq_pct": 41.2,
+      "lift_pp": 5.7,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "critica_social",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 17,
+      "de_n": 31,
+      "freq_pct": 54.8,
+      "lift_pp": 4.8,
+      "acima_da_margem": false,
+      "tema": "Crítica ao tratamento dado à África e questões raciais",
+      "exemplo_parafraseado": "Reviews acusam o filme de reforçar estereótipos sobre o continente africano e de servir como propaganda política, sem aprofundar uma crítica real a esses clichês.",
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 19,
+      "de_n": 40,
+      "freq_pct": 47.5,
+      "lift_pp": -7.3,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 17,
+      "de_n": 34,
+      "freq_pct": 50.0,
+      "lift_pp": -4.8,
+      "acima_da_margem": false,
+      "tema": "Representatividade e cultura negra",
+      "exemplo_parafraseado": "As reviews positivas valorizam a celebração da ancestralidade africana e a representação de personagens negros fortes, tratando isso como algo raro e significativo.",
+      "temas_no_mesmo_eixo": [
+       "Temas políticos e ideológicos"
+      ]
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   }
+  ],
+  "contraste": "valorativo",
+  "rotulagem": {
+   "n_chamadas": 3,
+   "falharam": [],
+   "fora_da_taxonomia": {},
+   "houve_retentativa": []
+  },
+  "spec_version": "1.9.51",
+  "verificador": {
+   "aplicado": true,
+   "fonte": "resultado/votacao-3/consenso_verificado.jsonl",
+   "classificacao": "existente"
+  }
+ },
+ "alvo": "{\n  \"vale_a_pena\": [\n    {\n      \"texto\": \"se atrai por vilões carismáticos de motivações compreensíveis, mesmo com arco apressado\",\n      \"tema_origem\": \"POS-A\"\n    },\n    {\n      \"texto\": \"valoriza um elenco de presença magnética e atuações marcantes, inclusive femininas\",\n      \"tema_origem\": \"POS-B\"\n    },\n    {\n      \"texto\": \"procura uma trilha memorável que sustente a atmosfera do filme\",\n      \"tema_origem\": \"POS-C\"\n    },\n    {\n      \"texto\": \"se identifica com a celebração da ancestralidade africana e de personagens negros fortes\",\n      \"tema_origem\": \"POS-E\"\n    }\n  ],\n  \"talvez_evite\": [\n    {\n      \"texto\": \"se incomoda com efeitos computadorizados ruins e fundos de tela verde mal integrados\",\n      \"tema_origem\": \"NEG-A\"\n    },\n    {\n      \"texto\": \"evita tramas que se alongam demais e cenas que se estendem sem necessidade\",\n      \"tema_origem\": \"NEG-B\"\n    },\n    {\n      \"texto\": \"se incomoda com estereótipos sobre o continente africano e tom de propaganda política\",\n      \"tema_origem\": \"NEG-C\"\n    },\n    {\n      \"texto\": \"evita atuações pouco inspiradas e personagens sem profundidade ou propósito\",\n      \"tema_origem\": \"NEG-D\"\n    }\n  ],\n  \"sem_condicao\": []\n}",
+ "motivos": [
+  "condicao_descartada",
+  "tema_sem_resposta"
+ ],
+ "chamadas": [
+  {
+   "estagio": "alvos_rotulagem",
+   "system_sha256": "52c6ddca36b0b37a1af0ddd1971ff99bec4b24a907d2cb2bcc246037937b8a5a",
+   "user_sha256": "7b9dabfcb88bf74e60ad12c8b0140f1c97ac5233ec38a35a8cff11748e21b6c5",
+   "texto": "{\"rotulos\":[{\"tema\":\"CGI e efeitos visuais de baixa qualidade\",\"eixo\":\"direcao_imagem\"},{\"tema\":\"Roteiro pobre e ritmo arrastado\",\"eixo\":\"roteiro_estrutura\"},{\"tema\":\"Crítica ao tratamento dado à África e questões raciais\",\"eixo\":\"critica_social\"},{\"tema\":\"Atuações fracas e personagens sem carisma\",\"eixo\":\"atuacao\"},{\"tema\":\"Antagonista e conflito mal construídos\",\"eixo\":\"roteiro_estrutura\"},{\"tema\":\"Aborrecimento e falta de emoção\",\"eixo\":\"impacto_emocional\"}]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 817,
+    "completion_tokens": 154
+   },
+   "ts": "2027-01-01T09:32:41+00:00"
+  },
+  {
+   "estagio": "alvos_rotulagem",
+   "system_sha256": "52c6ddca36b0b37a1af0ddd1971ff99bec4b24a907d2cb2bcc246037937b8a5a",
+   "user_sha256": "b3e2d54abd0bfc298ce98766a53cb43f9045b550137e8e2470fdcae1d04d369e",
+   "texto": "{\"rotulos\":[\"efeitos visuais e CGI irregulares\",\"Killmonger e o vilão como destaque\",\"Trilha sonora e identidade cultural de Wakanda\",\"Ritmo arrastado e duração excessiva\",\"T'Challa apagado como protagonista\",\"Roteiro genérico e resoluções preguiçosas\"]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 820,
+    "completion_tokens": 80
+   },
+   "ts": "2027-01-01T09:32:44+00:00"
+  },
+  {
+   "estagio": "alvos_rotulagem",
+   "system_sha256": "52c6ddca36b0b37a1af0ddd1971ff99bec4b24a907d2cb2bcc246037937b8a5a",
+   "user_sha256": "f92396099aed119035fc4a280470f705ae76844dfa9c744eebebcbe3aae5bd57",
+   "texto": "{\"rotulos\":[{\"tema\":\"Vilão complexo e cativante\",\"eixo\":\"roteiro_estrutura\"},{\"tema\":\"Elenco e atuações\",\"eixo\":\"atuacao\"},{\"tema\":\"Trilha sonora e score\",\"eixo\":\"som_trilha\"},{\"tema\":\"Visual afrofuturista e figurinos\",\"eixo\":\"direcao_imagem\"},{\"tema\":\"Representatividade e cultura negra\",\"eixo\":\"critica_social\"},{\"tema\":\"Temas políticos e ideológicos\",\"eixo\":\"critica_social\"}]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 798,
+    "completion_tokens": 133
+   },
+   "ts": "2027-01-01T09:32:46+00:00"
+  },
+  {
+   "estagio": "alvos_condicoes",
+   "system_sha256": "5b26a80bde5092069efe16c8c4e2ba3a80ef9588bd6a157523be74e90b390d8c",
+   "user_sha256": "3d59128f7c58ccfc54ea34948c6e6d6569c77498a002c298e97a39cba741ff18",
+   "texto": "{\"vale_a_pena\":[{\"texto\":\"se atrai por vilões carismáticos de motivações compreensíveis, mesmo com arco apressado\",\"tema_origem\":\"POS-A\"},{\"texto\":\"valoriza um elenco de presença magnética e atuações marcantes, inclusive femininas\",\"tema_origem\":\"POS-B\"},{\"texto\":\"procura uma trilha memorável que sustente a atmosfera do filme\",\"tema_origem\":\"POS-C\"},{\"texto\":\"se identifica com a celebração da ancestralidade africana e de personagens negros fortes\",\"tema_origem\":\"POS-E\"}],\"talvez_evite\":[{\"texto\":\"se incomoda com efeitos computadorizados ruins e fundos de tela verde mal integrados\",\"tema_origem\":\"NEG-A\"},{\"texto\":\"evita tramas que se alongam demais e cenas que se estendem sem necessidade\",\"tema_origem\":\"NEG-B\"},{\"texto\":\"se incomoda com estereótipos sobre o continente africano e tom de propaganda política\",\"tema_origem\":\"NEG-C\"},{\"texto\":\"evita atuações pouco inspiradas e personagens sem profundidade ou propósito\",\"tema_origem\":\"NEG-D\"},{\"texto\":\"se irrita com conflitos que surgem do nada e vilão mal aproveitado, apesar de bons momentos\",\"tema_origem\":\"NEG-E\"}],\"sem_condicao\":[]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4479,
+    "completion_tokens": 338
+   },
+   "ts": "2027-01-01T09:32:49+00:00"
+  },
+  {
+   "estagio": "alvos_condicoes",
+   "system_sha256": "5b26a80bde5092069efe16c8c4e2ba3a80ef9588bd6a157523be74e90b390d8c",
+   "user_sha256": "3d59128f7c58ccfc54ea34948c6e6d6569c77498a002c298e97a39cba741ff18",
+   "texto": "{\"vale_a_pena\":[\"texto\",\"tema_origem\"]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4479,
+    "completion_tokens": 19
+   },
+   "ts": "2027-01-01T09:32:51+00:00"
+  },
+  {
+   "estagio": "alvos_condicoes",
+   "system_sha256": "5b26a80bde5092069efe16c8c4e2ba3a80ef9588bd6a157523be74e90b390d8c",
+   "user_sha256": "3d59128f7c58ccfc54ea34948c6e6d6569c77498a002c298e97a39cba741ff18",
+   "texto": "{\"vale_a_pena\":[{\"texto\":\"se atrai por vilões carismáticos de motivações compreensíveis, mesmo com arco apressado\",\"tema_origem\":\"POS-A\"},{\"texto\":\"valoriza um elenco de presença magnética e atuações marcantes, inclusive femininas\",\"tema_origem\":\"POS-B\"},{\"texto\":\"busca uma trilha memorável que se destaque e sustente a atmosfera\",\"tema_origem\":\"POS-C\"},{\"texto\":\"se identifica com a celebração da ancestralidade africana e personagens negros fortes\",\"tema_origem\":\"POS-E\"}],\"talvez_evite\":[{\"texto\":\"se incomoda com efeitos computadorizados ruins e fundos de tela verde mal integrados\",\"tema_origem\":\"NEG-A\"},{\"texto\":\"evita tramas que se alongam demais e cenas estendidas sem necessidade\",\"tema_origem\":\"NEG-B\"},{\"texto\":\"se incomoda com estereótipos sobre o continente africano e tom de propaganda política\",\"tema_origem\":\"NEG-C\"},{\"texto\":\"dispensa atuações pouco inspiradas e personagens sem profundidade ou propósito\",\"tema_origem\":\"NEG-D\"},{\"texto\":\"tolera pouco conflito que surge do nada e vilão mal aproveitado, apesar de bons momentos\",\"tema_origem\":\"NEG-E\"}],\"sem_condicao\":[]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4479,
+    "completion_tokens": 334
+   },
+   "ts": "2027-01-01T09:32:54+00:00"
+  },
+  {
+   "estagio": "alvos_condicoes",
+   "system_sha256": "5b26a80bde5092069efe16c8c4e2ba3a80ef9588bd6a157523be74e90b390d8c",
+   "user_sha256": "4a304cbcf682af1fa976918aad8665a78b861d02e3de69a54532641805a69427",
+   "texto": "{\"talvez_evite\":[{\"texto\":\"aceita um vilão com bons momentos, mas se incomoda com conflito que surge do nada\",\"tema_origem\":\"NEG-E\"}],\"sem_condicao\":[]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4698,
+    "completion_tokens": 53
+   },
+   "ts": "2027-01-01T09:32:57+00:00"
+  }
+ ],
+ "n_chamadas": 7
+}

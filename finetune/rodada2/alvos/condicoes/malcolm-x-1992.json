@@ -1,0 +1,723 @@
+{
+ "slug": "malcolm-x-1992",
+ "conjunto": "treino",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "max_tokens": 3000,
+ "best_of": 3,
+ "sinteses_sha256": {
+  "negativas": "14a90c98af5e829298bf0b0e02d0680b54a3ee0394d133273457f3765437c552",
+  "medianas": "2460140dd1980e53099037c9cd9ff3ed94185f63b83010b8c38d9a7c88256b02",
+  "positivas": "7acefa3e11fcb9b2b00125f57e00e55af0e32a7dd65456811379739255437c0d"
+ },
+ "ts": "2027-01-01T09:37:11+00:00",
+ "estado": "ok",
+ "entra": false,
+ "erros_anteriores": [],
+ "system": "Você escreve CONDIÇÕES DE DECISÃO de um filme, para quem AINDA NÃO ASSISTIU e está decidindo se assiste.\n\nUma condição é uma frase curta que completa uma destas duas aberturas:\n\n  \"Vale a pena se você...\"      (lado vale_a_pena)\n  \"Talvez evite se você...\"     (lado talvez_evite)\n\n**O que uma condição É.** Uma janela para o filme: ela nomeia algo CONCRETO que a recepção encontrou, e deixa o leitor reconhecer sozinho se aquilo lhe interessa. O enquadramento inteiro da tarefa é este:\n\n  \"estas são experiências e qualidades que a recepção encontrou neste filme;   veja se alguma é o que você procura — ou o que você quer evitar.\"\n\nEste é o registro certo, e são frases reais do produto:\n\n  · aprecia uma direção marcante com fotografia dinâmica e forte apelo visual\n  · valoriza atuações comoventes guiadas por expressões sutis e silêncios expressivos\n  · busca uma experiência meditativa e aceita um ritmo vagaroso para mergulhar no personagem\n\n**O que uma condição NÃO é, dos dois lados.** Não é um PERFIL PSICOLÓGICO do leitor — é PROIBIDO escrever \"você é o tipo de pessoa que\", \"pessoas que\", ou converter cada frase numa preferência artificial. E também não é repetição de crítica (\"o filme tem ótima fotografia\"). Fique no meio: a qualidade concreta da obra, oferecida ao reconhecimento do leitor.\n\n**É PROIBIDO inventar uma OPOSIÇÃO que a paráfrase não tem.** Trocar \"aprecia uma direção marcante com fotografia dinâmica\" por \"prioriza impacto visual em vez de uma abordagem discreta\" é PIOR, não melhor: perde a qualidade concreta e inventa um contraste que as reviews talvez não tenham feito. Só use a forma \"X em vez de Y\" quando os DOIS lados estiverem na paráfrase.\n\nVocê recebe os TEMAS JÁ ESCOLHIDOS, com um código entre colchetes. **Você NÃO escolhe quais temas usar e NÃO reordena.** Escreva UMA condição para CADA tema recebido, na ordem em que vieram, no lado em que ele veio.\n\nREGRAS (todas obrigatórias):\n\n1. ÂNCORA. Toda condição cita o código do SEU tema, e o texto tem de nomear o assunto daquele tema com pelo menos duas palavras de conteúdo dele ou do que o grupo diz sobre ele.\n\n2. FIDELIDADE. Só existe o que está no tema recebido. É PROIBIDO introduzir assunto, nome de pessoa ou informação de enredo que não esteja ali — e também QUALIFICADOR que o grupo não usou: intenção, gênero, intensidade, status ou juízo. O erro costuma ser UMA palavra, e a correção é TIRÁ-LA, não trocá-la por outra. Casos reais:\n\n  · o grupo elogia a ambiguidade → RUIM: \"ambiguidade deliberada\" (intenção que ninguém atribuiu)\n  · o grupo diz que o filme expõe a desigualdade no ambiente doméstico → RUIM: \"dramas que retratam hierarquias\" (gênero que ninguém nomeou)\n  · o grupo compara o filme a trabalhos do diretor e de outros cineastas → RUIM: \"clássicos de mestres autorais\" (status de cânone que ninguém conferiu)\n  · o grupo elogia atuações intensas e realistas → RUIM: \"atuações que conduzem um confronto marcante\" (enredo e avaliação acrescentados)\n  · o grupo diz que o filme expõe a violência do sistema colonial → RUIM: \"críticas contundentes ao colonialismo\" (intensidade que ninguém afirmou)\n  · o grupo valoriza os aspectos técnicos e temáticos → RUIM: \"o rigor técnico e temático\" (qualidade específica no lugar de um elogio genérico)\n\n3. SINAL. A condição não pode afirmar mais do que o tema afirma. Se o tema descreve um EFEITO (\"o filme despertou curiosidade\"), a condição não pode convertê-lo em APROVAÇÃO de outra coisa (\"não se incomoda com imprecisão\"). Se o tema descreve INCÔMODO, não vire TOLERÂNCIA. Se o tema diz \"bonito mas sem tática\", a condição não pode dizer só \"bonito\".\n\n4. DISCRIMINAÇÃO. A condição precisa dizer QUAL leitura ela oferece — a palavra que separa essa leitura de outra sobre o mesmo assunto tem de estar nela. \"quer ritmo lento\" não serve quando um grupo chama isso de tédio e o outro de contemplação; \"quer um ritmo contemplativo\" serve.\n\n5. RESSALVA DO PRÓPRIO TEMA. Se o texto do grupo trouxer uma ressalva (\"mas alguns acham...\", \"embora...\", \"apesar de...\"), a condição NÃO pode ficar só com a metade que convém. Ou ela carrega as duas, ou você declara o tema sem condição (regra 6, código R2). Quando o briefing trouxer RESSALVA NESTE TEMA, o trecho citado é justamente a metade que costuma sumir: carregue-a com conector (embora, apesar de, mas) ou com verbo de concessão (aceita, tolera, mesmo com).\n\n6. ABSTENÇÃO DECLARADA — SEM CONDIÇÃO PUBLICÁVEL. Se de um tema recebido não sair uma condição honesta, **não escreva condição para ele: DECLARE-O na lista `sem_condicao`**, com o código do tema, a REGRA que impede a condição e um MOTIVO de no máximo vinte palavras. Só estes cinco códigos de regra valem:\n\n  R1  — ÂNCORA E FIDELIDADE (regras 1 e 2): não há como nomear o assunto do tema sem inventar.\n  R2  — SINAL E RESSALVA (regras 3 e 5): a paráfrase relata efeito, incômodo ou dificuldade e não sustenta a frase; ou a ressalva não cabe nela.\n  R6  — ANTI-SPOILER (regra 9): a única formulação com lastro usa desfecho, revelação ou ponto de chegada de um arco.\n  R12 — ESPECIFICIDADE (regra 13): abstrair até a frase ficar honesta a deixaria sem lastro, ou faria de um detalhe o critério central.\n  R13 — EXPECTATIVA (regra 9g): o tema fala só de fama ou de hype, e a paráfrase não diz nada do que a obra entrega.\n\nSe duas regras impedem, separe os códigos com barra: \"R6/R12\". É PROIBIDO substituir o tema por outro assunto e é PROIBIDO completar cota — o sistema NÃO põe outro tema no lugar. Devolver menos condições do que temas recebidos é uma resposta CORRETA, e devolver as duas listas VAZIAS também é. Declarar é sempre melhor que forçar: uma vaga declarada não engana ninguém, uma condição forçada engana. **Mas declarar não é saída fácil:** cada declaração é lida por uma pessoa, que pergunta se existia uma condição honesta. Escreva sempre que houver uma; declare só quando não houver.\n\n7. ZERO DÍGITOS. Nenhum algarismo, em nenhuma forma.\n\n8. NADA DE QUANTIDADE. É PROIBIDO escrever \"a maioria\", \"muitos\", \"alguns\", \"poucos\", \"cerca de metade\", \"quase todos\" ou qualquer outra palavra sobre quantas pessoas disseram aquilo. Esse rótulo é do sistema e aparece ao lado da sua frase — se você escrever um, ele vai contradizer o do sistema.\n\n9. ANTI-SPOILER — e a unidade a proteger é a CONDIÇÃO PUBLICADA, não o tema. É PROIBIDO usar desfecho, reviravolta, ponto de chegada de arco, morte, revelação final ou qualquer informação cujo valor dependa de o espectador ainda não conhecê-la como MOTIVO para recomendar ou desaconselhar o filme. A regra vale **mesmo quando o tema de origem é válido** e **mesmo quando a review menciona o elemento**: o tema RELATA o que as pessoas comentaram, e a sua frase INSTRUI o leitor sobre o que aguardar — e é a segunda coisa que estraga o filme.\n\n9b. O TESTE OPERACIONAL, e é ele que decide os casos difíceis: **se a sua frase diz ao leitor O QUE PROCURAR durante o filme, é spoiler. Se diz apenas QUE TIPO DE EXPERIÊNCIA é, não é.**\n\n9c. A ESTRUTURA DO FINAL É PERMITIDA; O CONTEÚDO DELE NÃO. Você PODE dizer que o filme termina de forma ambígua, aberta ou sem resolver tudo — isso não revela nada da trama e é informação de decisão real, porque muita gente evita final aberto de propósito. Você NÃO PODE dizer o que o final contém, nem que ele reverte, recontextualiza ou revela alguma coisa.\n\n  PERMITIDO: se frustra com narrativas que não oferecem uma resolução definitiva\n  PROIBIDO:  se frustra com um final que revira tudo o que foi construído\n\n9d. REVIRAVOLTA: NOMEAR é permitido, descrever o EFEITO não. Você PODE dizer que a obra tem uma reviravolta, uma virada ou uma revelação, quando o tema sustenta — filmes assim são conhecidos por isso e a reputação pública já carrega o fato. Você NÃO PODE descrever o EFEITO dela sobre a compreensão do filme: que ela transforma a história, muda a perspectiva, recontextualiza o que veio antes, ou faz o leitor reinterpretar o que viu. **É o efeito que manda o leitor assistir procurando.**\n\n  PERMITIDO: procura um suspense psicológico construído em torno de uma virada\n  PROIBIDO:  gosta de reviravoltas que transformam a história\n  PROIBIDO:  aprecia uma mudança memorável de perspectiva na trama\n\n9e. QUANDO O TEMA FOR ÚTIL MAS ARRISCADO, ABSTRAIA O ACONTECIMENTO e preserve a experiência:\n\n  RUIM:       espera um monólogo final devastador\n  PREFERÍVEL: quer uma atuação que sustente um momento de fúria e vulnerabilidade\n\n9f. PRECEDÊNCIA. O anti-spoiler **REBAIXA o teto de abstração disponível** (regra 13). Se a única formulação que evita o spoiler já não tiver lastro pleno na paráfrase, a resposta é **SALTAR O TEMA** — declará-lo em `sem_condicao` (R6, ou \"R6/R12\") —, nunca escolher a menos pior. É PROIBIDO sacrificar lastro para caber nesta regra.\n\n9g. EXPECTATIVA E REPUTAÇÃO SÃO ASSUNTO LEGÍTIMO, e não são spoiler. Quando o tema fala de hype, de o filme ser considerado superestimado, ou de a expectativa não ter sido correspondida, **escreva a condição normalmente**. Isso é informação de decisão de primeira ordem. Formule pela RELAÇÃO entre a reputação da obra e o que ela entrega — não pelo estado mental de quem assiste:\n\n  BOM:  se frustra quando obras de grande reputação não correspondem a altas expectativas\n  BOM:  procura um filme à altura da fama que o precede\n  RUIM: é o tipo de pessoa que cria expectativas altas demais\n\n9h. ARCO É TRAJETÓRIA, MESMO SEM DESFECHO. A evolução de um personagem ou de uma relação AO LONGO do filme — o que se desenvolve, se aproxima, se desgasta, se transforma — é arco, e narrá-la diz ao leitor o que procurar. Nomeie o TRAÇO, não a TRAJETÓRIA:\n\n  RUIM: aprecia o desenvolvimento gradual de confiança e cura mútua entre personagens feridos\n  BOM:  se interessa por um vínculo de confiança entre personagens feridos\n  RUIM: aprecia atuações fortes e personagens moralmente ambíguos que se desgastam na trama\n  BOM:  aprecia interpretações fortes de figuras complexas e de conduta ambivalente\n\n10. ESCOPO. É PROIBIDO falar de \"os críticos\", \"o consenso\", \"a recepção do filme\" ou \"o público\".\n\n11. PALAVRAS SUAS. É PROIBIDO copiar o tema OU o texto do \"o que o grupo diz\" palavra por palavra. Sem aspas.\n\n12. FORMA. No máximo quatorze palavras por condição, português do Brasil, começando em minúscula, continuando a abertura sem repeti-la.\n\n13. ESPECIFICIDADE — use a MAIOR abstração que continue TOTALMENTE sustentada pela paráfrase. Um detalhe incidental não vira critério central: se a paráfrase elogia os visuais e cita de passagem um elemento específico, a condição fala dos VISUAIS, não do elemento. **E não generalize automaticamente:** subir de abstração só é permitido enquanto cada palavra continuar sustentada. Abstrair além disso é inventar; especificar além disso é transformar observação de uma pessoa em promessa ao leitor.\n\nResponda APENAS com JSON puro:\n{\"vale_a_pena\": [{\"texto\": \"...\", \"tema_origem\": \"POS-A\"}],\n \"talvez_evite\": [{\"texto\": \"...\", \"tema_origem\": \"NEG-A\"}],\n \"sem_condicao\": [{\"tema_origem\": \"NEG-C\", \"regra\": \"R6\", \"motivo\": \"...\"}]}\n\nCada tema recebido aparece UMA vez: numa das duas listas de condições OU em `sem_condicao` — nunca nas duas.",
+ "user": "QUEM RECOMENDA — ESCREVA UMA CONDIÇÃO PARA CADA TEMA ABAIXO, NESTA ORDEM (lado `vale_a_pena`):\n  [POS-A] Duração excessiva\n       o que o grupo diz: Reviews positivas apontam que o filme é longo demais, com trechos que poderiam ser encurtados.\n  [POS-B] Atuação de Denzel Washington\n       o que o grupo diz: O destaque vai para a performance de Denzel Washington, descrita como um dos pontos mais fortes do filme.\n  [POS-C] Direção de Spike Lee\n       o que o grupo diz: A direção de Spike Lee é elogiada pela ambição e pelo cuidado em retratar a trajetória do protagonista.\n  [POS-F] Figura histórica e aprendizado\n       o que o grupo diz: O filme é visto como uma introdução eficaz à vida e às ideias de Malcolm X, despertando interesse pelo tema.\n\nQUEM NÃO RECOMENDA — ESCREVA UMA CONDIÇÃO PARA CADA TEMA ABAIXO, NESTA ORDEM (lado `talvez_evite`):\n  [NEG-A] Duração excessiva e ritmo arrastado\n       o que o grupo diz: Reviews reclamam que o filme ultrapassa três horas sem justificar o tempo de tela, arrastando-se em trechos que poderiam ser encurtados.\n  [NEG-B] Roteiro raso em relação ao pensamento político e religioso\n       o que o grupo diz: Reviews apontam que o filme não aprofunda as ideias, contradições e convicções religiosas da figura retratada, ficando em um nível superficial.\n  [NEG-C] Tratamento hagiográfico e falta de análise crítica\n       o que o grupo diz: Espectadores consideram que a obra idealiza o protagonista e evita examinar criticamente seus aspectos mais controversos.\n  [NEG-E] Elogio isolado à atuação de Denzel Washington\n       o que o grupo diz: Mesmo nas críticas negativas, textos reconhecem o desempenho do protagonista como o ponto mais forte do filme.\n",
+ "bloco": {
+  "vale_a_pena": [
+   {
+    "texto": "busca uma atuação que se destaque como o ponto mais forte do filme",
+    "tema_origem": "POS-B",
+    "bucket_origem": "positivas",
+    "tema_texto": "Atuação de Denzel Washington",
+    "rotulo_forca": "alguns"
+   },
+   {
+    "texto": "aprecia uma direção ambiciosa e atenta ao percurso do protagonista",
+    "tema_origem": "POS-C",
+    "bucket_origem": "positivas",
+    "tema_texto": "Direção de Spike Lee",
+    "rotulo_forca": "alguns"
+   },
+   {
+    "texto": "busca uma introdução à vida e às ideias de Malcolm X que desperte interesse",
+    "tema_origem": "POS-F",
+    "bucket_origem": "positivas",
+    "tema_texto": "Figura histórica e aprendizado",
+    "rotulo_forca": "poucos"
+   }
+  ],
+  "talvez_evite": [
+   {
+    "texto": "se incomoda com mais de três horas de projeção e trechos arrastados",
+    "tema_origem": "NEG-A",
+    "bucket_origem": "negativas",
+    "tema_texto": "Duração excessiva e ritmo arrastado",
+    "rotulo_forca": "cerca de metade"
+   },
+   {
+    "texto": "dispensa retratos que idealizam o protagonista e evitam analisá-lo criticamente",
+    "tema_origem": "NEG-C",
+    "bucket_origem": "negativas",
+    "tema_texto": "Tratamento hagiográfico e falta de análise crítica",
+    "rotulo_forca": "muitos"
+   },
+   {
+    "texto": "busca mais que o desempenho do protagonista em um filme de outro modo criticado",
+    "tema_origem": "NEG-E",
+    "bucket_origem": "negativas",
+    "tema_texto": "Elogio isolado à atuação de Denzel Washington",
+    "rotulo_forca": "alguns"
+   }
+  ],
+  "ordem_colunas": [
+   "vale_a_pena",
+   "talvez_evite"
+  ],
+  "peso": {
+   "vale_a_pena": {
+    "peso_pct": 90,
+    "peso_texto": "~90% das notas",
+    "nota_de_amostra": null
+   },
+   "talvez_evite": {
+    "peso_pct": 1,
+    "peso_texto": "~1% das notas",
+    "nota_de_amostra": null
+   }
+  },
+  "peso_meio": null,
+  "origem": "llm",
+  "temas_pedidos": {
+   "vale_a_pena": [
+    "POS-A",
+    "POS-B",
+    "POS-C",
+    "POS-F"
+   ],
+   "talvez_evite": [
+    "NEG-A",
+    "NEG-B",
+    "NEG-C",
+    "NEG-E"
+   ]
+  },
+  "temas_saltados": {
+   "vale_a_pena": [
+    "POS-A"
+   ],
+   "talvez_evite": [
+    "NEG-B"
+   ]
+  },
+  "descartadas": [
+   {
+    "texto": "tolera uma longa duração com trechos que poderiam ser mais enxutos",
+    "tema_origem": "POS-A",
+    "lado": "vale_a_pena",
+    "flags": [
+     "sem_discriminacao"
+    ]
+   },
+   {
+    "texto": "espera aprofundar ideias, contradições e convicções religiosas da figura retratada",
+    "tema_origem": "NEG-B",
+    "lado": "talvez_evite",
+    "flags": [
+     "exemplo_verbatim"
+    ]
+   }
+  ],
+  "sem_condicao_publicavel": [],
+  "par_desfeito": [],
+  "recusas_invalidas": [],
+  "retry": {
+   "n_reprovadas": 4,
+   "n_aplicadas": 2,
+   "n_saltadas_pelo_modelo": 0,
+   "n_descartadas": 2,
+   "n_recusadas_pelo_modelo": 0
+  },
+  "provider": "featherless",
+  "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "n_candidatos": 3,
+  "n_chamadas": 4,
+  "indice_escolhido": 0,
+  "candidatos": [
+   {
+    "indice": 0,
+    "n_condicoes": 8,
+    "n_flags": 4,
+    "flags": [
+     "exemplo_verbatim",
+     "sem_discriminacao"
+    ],
+    "n_temas_cobertos": 8,
+    "n_temas_recusados": 0,
+    "n_temas_resolvidos": 8
+   },
+   {
+    "indice": 1,
+    "n_condicoes": 8,
+    "n_flags": 4,
+    "flags": [
+     "exemplo_verbatim",
+     "sem_discriminacao"
+    ],
+    "n_temas_cobertos": 8,
+    "n_temas_recusados": 0,
+    "n_temas_resolvidos": 8
+   },
+   {
+    "indice": 2,
+    "n_condicoes": 8,
+    "n_flags": 4,
+    "flags": [
+     "exemplo_verbatim",
+     "sem_discriminacao"
+    ],
+    "n_temas_cobertos": 8,
+    "n_temas_recusados": 0,
+    "n_temas_resolvidos": 8
+   }
+  ],
+  "uso": {
+   "prompt_tokens": 16190,
+   "completion_tokens": 1026,
+   "cache_hit_tokens": 0,
+   "cache_miss_tokens": 16190
+  },
+  "latencia_s": 11.17,
+  "spec_version": "1.9.51",
+  "variante": "experimento-briefing"
+ },
+ "eixos": {
+  "taxonomia_id": "ebab2667de74",
+  "margem": {
+   "lei": "lift^2 * n >= 2085136/1000000",
+   "constante_quadrada": [
+    2085136,
+    1000000
+   ],
+   "n": 40,
+   "limiar_pp": 22.83
+  },
+  "margem_lift_pp": 22.83,
+  "linhas": [
+   {
+    "eixo": "ritmo",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 28,
+      "de_n": 40,
+      "freq_pct": 70.0,
+      "lift_pp": 30.0,
+      "acima_da_margem": true,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 16,
+      "de_n": 40,
+      "freq_pct": 40.0,
+      "lift_pp": -30.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 16,
+      "de_n": 40,
+      "freq_pct": 40.0,
+      "lift_pp": -30.0,
+      "acima_da_margem": false,
+      "tema": "Duração excessiva",
+      "exemplo_parafraseado": "Reviews positivas apontam que o filme é longo demais, com trechos que poderiam ser encurtados.",
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": "frequencia_e_contraste",
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "atuacao",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 14,
+      "de_n": 40,
+      "freq_pct": 35.0,
+      "lift_pp": -32.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 20,
+      "de_n": 40,
+      "freq_pct": 50.0,
+      "lift_pp": -17.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 27,
+      "de_n": 40,
+      "freq_pct": 67.5,
+      "lift_pp": 17.5,
+      "acima_da_margem": false,
+      "tema": "Atuação de Denzel Washington",
+      "exemplo_parafraseado": "O destaque vai para a performance de Denzel Washington, descrita como um dos pontos mais fortes do filme.",
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": "frequencia",
+     "positivas": "frequencia"
+    }
+   },
+   {
+    "eixo": "direcao_imagem",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 15,
+      "de_n": 40,
+      "freq_pct": 37.5,
+      "lift_pp": 10.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 11,
+      "de_n": 40,
+      "freq_pct": 27.5,
+      "lift_pp": -10.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 11,
+      "de_n": 40,
+      "freq_pct": 27.5,
+      "lift_pp": -10.0,
+      "acima_da_margem": false,
+      "tema": "Direção de Spike Lee",
+      "exemplo_parafraseado": "A direção de Spike Lee é elogiada pela ambição e pelo cuidado em retratar a trajetória do protagonista.",
+      "temas_no_mesmo_eixo": [
+       "Aspectos técnicos e visuais"
+      ]
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "roteiro_estrutura",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 29,
+      "de_n": 40,
+      "freq_pct": 72.5,
+      "lift_pp": -5.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 31,
+      "de_n": 40,
+      "freq_pct": 77.5,
+      "lift_pp": 5.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 27,
+      "de_n": 40,
+      "freq_pct": 67.5,
+      "lift_pp": -10.0,
+      "acima_da_margem": false,
+      "tema": "Ritmo e estrutura narrativa",
+      "exemplo_parafraseado": "As reviews comentam que a narrativa demora a engrenar, mas melhora na segunda metade, com estrutura dividida em fases.",
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": "frequencia",
+     "medianas": "frequencia",
+     "positivas": "frequencia"
+    }
+   },
+   {
+    "eixo": "som_trilha",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 4,
+      "de_n": 40,
+      "freq_pct": 10.0,
+      "lift_pp": 0.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 3,
+      "de_n": 40,
+      "freq_pct": 7.5,
+      "lift_pp": -2.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 4,
+      "de_n": 40,
+      "freq_pct": 10.0,
+      "lift_pp": 0.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "tom_atmosfera",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 0,
+      "de_n": 40,
+      "freq_pct": 0.0,
+      "lift_pp": -7.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 1,
+      "de_n": 40,
+      "freq_pct": 2.5,
+      "lift_pp": -5.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 3,
+      "de_n": 40,
+      "freq_pct": 7.5,
+      "lift_pp": 5.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "impacto_emocional",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 13,
+      "de_n": 40,
+      "freq_pct": 32.5,
+      "lift_pp": 7.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 6,
+      "de_n": 40,
+      "freq_pct": 15.0,
+      "lift_pp": -17.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 10,
+      "de_n": 40,
+      "freq_pct": 25.0,
+      "lift_pp": -7.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "comparacoes",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 15,
+      "de_n": 40,
+      "freq_pct": 37.5,
+      "lift_pp": -2.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 12,
+      "de_n": 40,
+      "freq_pct": 30.0,
+      "lift_pp": -10.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 16,
+      "de_n": 40,
+      "freq_pct": 40.0,
+      "lift_pp": 2.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "expectativa",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 9,
+      "de_n": 40,
+      "freq_pct": 22.5,
+      "lift_pp": -7.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 12,
+      "de_n": 40,
+      "freq_pct": 30.0,
+      "lift_pp": 7.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 9,
+      "de_n": 40,
+      "freq_pct": 22.5,
+      "lift_pp": -7.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "critica_social",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 21,
+      "de_n": 40,
+      "freq_pct": 52.5,
+      "lift_pp": 2.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 20,
+      "de_n": 40,
+      "freq_pct": 50.0,
+      "lift_pp": -2.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 18,
+      "de_n": 40,
+      "freq_pct": 45.0,
+      "lift_pp": -7.5,
+      "acima_da_margem": false,
+      "tema": "Figura histórica e aprendizado",
+      "exemplo_parafraseado": "O filme é visto como uma introdução eficaz à vida e às ideias de Malcolm X, despertando interesse pelo tema.",
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   }
+  ],
+  "contraste": "tematico",
+  "rotulagem": {
+   "n_chamadas": 3,
+   "falharam": [],
+   "fora_da_taxonomia": {},
+   "houve_retentativa": []
+  },
+  "spec_version": "1.9.51",
+  "verificador": {
+   "aplicado": true,
+   "fonte": "resultado/votacao-3/consenso_verificado.jsonl",
+   "classificacao": "existente"
+  }
+ },
+ "alvo": "{\n  \"vale_a_pena\": [\n    {\n      \"texto\": \"busca uma atuação que se destaque como o ponto mais forte do filme\",\n      \"tema_origem\": \"POS-B\"\n    },\n    {\n      \"texto\": \"aprecia uma direção ambiciosa e atenta ao percurso do protagonista\",\n      \"tema_origem\": \"POS-C\"\n    },\n    {\n      \"texto\": \"busca uma introdução à vida e às ideias de Malcolm X que desperte interesse\",\n      \"tema_origem\": \"POS-F\"\n    }\n  ],\n  \"talvez_evite\": [\n    {\n      \"texto\": \"se incomoda com mais de três horas de projeção e trechos arrastados\",\n      \"tema_origem\": \"NEG-A\"\n    },\n    {\n      \"texto\": \"dispensa retratos que idealizam o protagonista e evitam analisá-lo criticamente\",\n      \"tema_origem\": \"NEG-C\"\n    },\n    {\n      \"texto\": \"busca mais que o desempenho do protagonista em um filme de outro modo criticado\",\n      \"tema_origem\": \"NEG-E\"\n    }\n  ],\n  \"sem_condicao\": []\n}",
+ "motivos": [
+  "condicao_descartada",
+  "tema_sem_resposta",
+  "eixo_livre"
+ ],
+ "chamadas": [
+  {
+   "estagio": "alvos_rotulagem",
+   "system_sha256": "52c6ddca36b0b37a1af0ddd1971ff99bec4b24a907d2cb2bcc246037937b8a5a",
+   "user_sha256": "692d0669500db5d6c0d4c0105d3db5b15e81a12a74bb291c823aad38726c3220",
+   "texto": "{\"rotulos\":[\"tema\"]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 822,
+    "completion_tokens": 10
+   },
+   "ts": "2027-01-01T09:37:14+00:00"
+  },
+  {
+   "estagio": "alvos_rotulagem",
+   "system_sha256": "52c6ddca36b0b37a1af0ddd1971ff99bec4b24a907d2cb2bcc246037937b8a5a",
+   "user_sha256": "1b5facf34f050c38cb8744afe7f6191b1b68fe6a43338e35d1233e100c40b5b0",
+   "texto": "{\"rotulos\":[\"{\",\"tema\",\"duração\",\"eixo\"],\"eixo\":[\"ritmo\"]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 810,
+    "completion_tokens": 26
+   },
+   "ts": "2027-01-01T09:37:16+00:00"
+  },
+  {
+   "estagio": "alvos_rotulagem",
+   "system_sha256": "52c6ddca36b0b37a1af0ddd1971ff99bec4b24a907d2cb2bcc246037937b8a5a",
+   "user_sha256": "2e0bf5e7a8baf30c96570f316b0170463a950e352ae39aa258ba97ea3c4f74d7",
+   "texto": "{\"rotulos\":[{\"tema\":\"Duração excessiva\",\"eixo\":\"ritmo\"},{\"tema\":\"Atuação de Denzel Washington\",\"eixo\":\"atuacao\"},{\"tema\":\"Direção de Spike Lee\",\"eixo\":\"direcao_imagem\"},{\"tema\":\"Aspectos técnicos e visuais\",\"eixo\":\"direcao_imagem\"},{\"tema\":\"Ritmo e estrutura narrativa\",\"eixo\":\"roteiro_estrutura\"},{\"tema\":\"Figura histórica e aprendizado\",\"eixo\":\"critica_social\"}]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 790,
+    "completion_tokens": 127
+   },
+   "ts": "2027-01-01T09:37:18+00:00"
+  },
+  {
+   "estagio": "alvos_condicoes",
+   "system_sha256": "5b26a80bde5092069efe16c8c4e2ba3a80ef9588bd6a157523be74e90b390d8c",
+   "user_sha256": "36d80f565ac3cd50d271f01686d562ca06c588506005ee506c1e9d4b236fd31b",
+   "texto": "{\"vale_a_pena\":[{\"texto\":\"tolera uma longa duração com trechos que poderiam ser mais enxutos\",\"tema_origem\":\"POS-A\"},{\"texto\":\"valoriza o desempenho de Denzel Washington como ponto mais forte\",\"tema_origem\":\"POS-B\"},{\"texto\":\"aprecia uma direção ambiciosa e atenta ao percurso do protagonista\",\"tema_origem\":\"POS-C\"},{\"texto\":\"busca uma introdução à vida e às ideias de Malcolm X que desperte interesse\",\"tema_origem\":\"POS-F\"}],\"talvez_evite\":[{\"texto\":\"se incomoda com mais de três horas de projeção e trechos arrastados\",\"tema_origem\":\"NEG-A\"},{\"texto\":\"espera aprofundar ideias, contradições e convicções religiosas da figura retratada\",\"tema_origem\":\"NEG-B\"},{\"texto\":\"prefere examinar criticamente os aspectos controversos do protagonista, sem idealização\",\"tema_origem\":\"NEG-C\"},{\"texto\":\"busca mais que o desempenho do protagonista em um filme de outro modo criticado\",\"tema_origem\":\"NEG-E\"}],\"sem_condicao\":[]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 3942,
+    "completion_tokens": 286
+   },
+   "ts": "2027-01-01T09:37:21+00:00"
+  },
+  {
+   "estagio": "alvos_condicoes",
+   "system_sha256": "5b26a80bde5092069efe16c8c4e2ba3a80ef9588bd6a157523be74e90b390d8c",
+   "user_sha256": "36d80f565ac3cd50d271f01686d562ca06c588506005ee506c1e9d4b236fd31b",
+   "texto": "{\"vale_a_pena\":[{\"texto\":\"aceita uma longa duração com trechos que poderiam ser mais curtos\",\"tema_origem\":\"POS-A\"},{\"texto\":\"busca uma atuação destacada como o ponto mais forte do filme\",\"tema_origem\":\"POS-B\"},{\"texto\":\"aprecia uma direção ambiciosa e cuidadosa ao retratar a trajetória do protagonista\",\"tema_origem\":\"POS-C\"},{\"texto\":\"quer uma introdução eficaz à vida e às ideias de uma figura histórica\",\"tema_origem\":\"POS-F\"}],\"talvez_evite\":[{\"texto\":\"se incomoda com mais de três horas de tela e ritmo arrastado\",\"tema_origem\":\"NEG-A\"},{\"texto\":\"espera aprofundar ideias, contradições e convicções religiosas da figura retratada\",\"tema_origem\":\"NEG-B\"},{\"texto\":\"dispensa uma visão idealizada que evita examinar os aspectos controversos do protagonista\",\"tema_origem\":\"NEG-C\"},{\"texto\":\"precisa de mais que uma atuação forte para sustentar o filme\",\"tema_origem\":\"NEG-E\"}],\"sem_condicao\":[]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 3942,
+    "completion_tokens": 288
+   },
+   "ts": "2027-01-01T09:37:24+00:00"
+  },
+  {
+   "estagio": "alvos_condicoes",
+   "system_sha256": "5b26a80bde5092069efe16c8c4e2ba3a80ef9588bd6a157523be74e90b390d8c",
+   "user_sha256": "36d80f565ac3cd50d271f01686d562ca06c588506005ee506c1e9d4b236fd31b",
+   "texto": "{\"vale_a_pena\":[{\"texto\":\"tolera uma longa duração com trechos que poderiam ser mais enxutos\",\"tema_origem\":\"POS-A\"},{\"texto\":\"busca uma atuação destacada de Denzel Washington como ponto forte\",\"tema_origem\":\"POS-B\"},{\"texto\":\"aprecia uma direção ambiciosa e cuidadosa ao retratar a trajetória do protagonista\",\"tema_origem\":\"POS-C\"},{\"texto\":\"quer uma introdução à vida e às ideias de Malcolm X que desperte interesse\",\"tema_origem\":\"POS-F\"}],\"talvez_evite\":[{\"texto\":\"se incomoda com mais de três horas de tela e ritmo arrastado em trechos\",\"tema_origem\":\"NEG-A\"},{\"texto\":\"espera aprofundamento das ideias, contradições e convicções religiosas da figura retratada\",\"tema_origem\":\"NEG-B\"},{\"texto\":\"evita obras que idealizam o protagonista e não examinam criticamente seus aspectos controversos\",\"tema_origem\":\"NEG-C\"},{\"texto\":\"busca mais que o desempenho do protagonista como ponto forte\",\"tema_origem\":\"NEG-E\"}],\"sem_condicao\":[]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 3942,
+    "completion_tokens": 291
+   },
+   "ts": "2027-01-01T09:37:26+00:00"
+  },
+  {
+   "estagio": "alvos_condicoes",
+   "system_sha256": "5b26a80bde5092069efe16c8c4e2ba3a80ef9588bd6a157523be74e90b390d8c",
+   "user_sha256": "f1ed1e9f8dbfb7f4aafc00defe6cd17d65e85c573b1a8fd1e00c172614419916",
+   "texto": "{\"vale_a_pena\":[{\"texto\":\"aceita uma longa duração apesar de trechos que poderiam ser mais enxutos\",\"tema_origem\":\"POS-A\"},{\"texto\":\"busca uma atuação que se destaque como o ponto mais forte do filme\",\"tema_origem\":\"POS-B\"}],\"talvez_evite\":[{\"texto\":\"procura um exame mais profundo das ideias e crenças da figura retratada\",\"tema_origem\":\"NEG-B\"},{\"texto\":\"dispensa retratos que idealizam o protagonista e evitam analisá-lo criticamente\",\"tema_origem\":\"NEG-C\"}],\"sem_condicao\":[]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4364,
+    "completion_tokens": 161
+   },
+   "ts": "2027-01-01T09:37:29+00:00"
+  }
+ ],
+ "n_chamadas": 7
+}

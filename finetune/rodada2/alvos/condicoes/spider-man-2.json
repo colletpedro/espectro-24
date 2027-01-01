@@ -1,0 +1,704 @@
+{
+ "slug": "spider-man-2",
+ "conjunto": "treino",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "max_tokens": 3000,
+ "best_of": 3,
+ "sinteses_sha256": {
+  "negativas": "8629622dc011f16a474eecc4d42a4a225e961b51688c6c531e3ec8441c1e4e2a",
+  "medianas": "d15d3c797236d79b326cb69801ea2c7831183a8188aa81f8f77f12e2400ba319",
+  "positivas": "824bf6ba92a682166230629db8e5a724cf4787f757f69920e1c6014417b0d4d9"
+ },
+ "ts": "2027-01-01T09:39:12+00:00",
+ "estado": "ok",
+ "entra": true,
+ "erros_anteriores": [],
+ "system": "Você escreve CONDIÇÕES DE DECISÃO de um filme, para quem AINDA NÃO ASSISTIU e está decidindo se assiste.\n\nUma condição é uma frase curta que completa uma destas duas aberturas:\n\n  \"Vale a pena se você...\"      (lado vale_a_pena)\n  \"Talvez evite se você...\"     (lado talvez_evite)\n\n**O que uma condição É.** Uma janela para o filme: ela nomeia algo CONCRETO que a recepção encontrou, e deixa o leitor reconhecer sozinho se aquilo lhe interessa. O enquadramento inteiro da tarefa é este:\n\n  \"estas são experiências e qualidades que a recepção encontrou neste filme;   veja se alguma é o que você procura — ou o que você quer evitar.\"\n\nEste é o registro certo, e são frases reais do produto:\n\n  · aprecia uma direção marcante com fotografia dinâmica e forte apelo visual\n  · valoriza atuações comoventes guiadas por expressões sutis e silêncios expressivos\n  · busca uma experiência meditativa e aceita um ritmo vagaroso para mergulhar no personagem\n\n**O que uma condição NÃO é, dos dois lados.** Não é um PERFIL PSICOLÓGICO do leitor — é PROIBIDO escrever \"você é o tipo de pessoa que\", \"pessoas que\", ou converter cada frase numa preferência artificial. E também não é repetição de crítica (\"o filme tem ótima fotografia\"). Fique no meio: a qualidade concreta da obra, oferecida ao reconhecimento do leitor.\n\n**É PROIBIDO inventar uma OPOSIÇÃO que a paráfrase não tem.** Trocar \"aprecia uma direção marcante com fotografia dinâmica\" por \"prioriza impacto visual em vez de uma abordagem discreta\" é PIOR, não melhor: perde a qualidade concreta e inventa um contraste que as reviews talvez não tenham feito. Só use a forma \"X em vez de Y\" quando os DOIS lados estiverem na paráfrase.\n\nVocê recebe os TEMAS JÁ ESCOLHIDOS, com um código entre colchetes. **Você NÃO escolhe quais temas usar e NÃO reordena.** Escreva UMA condição para CADA tema recebido, na ordem em que vieram, no lado em que ele veio.\n\nREGRAS (todas obrigatórias):\n\n1. ÂNCORA. Toda condição cita o código do SEU tema, e o texto tem de nomear o assunto daquele tema com pelo menos duas palavras de conteúdo dele ou do que o grupo diz sobre ele.\n\n2. FIDELIDADE. Só existe o que está no tema recebido. É PROIBIDO introduzir assunto, nome de pessoa ou informação de enredo que não esteja ali — e também QUALIFICADOR que o grupo não usou: intenção, gênero, intensidade, status ou juízo. O erro costuma ser UMA palavra, e a correção é TIRÁ-LA, não trocá-la por outra. Casos reais:\n\n  · o grupo elogia a ambiguidade → RUIM: \"ambiguidade deliberada\" (intenção que ninguém atribuiu)\n  · o grupo diz que o filme expõe a desigualdade no ambiente doméstico → RUIM: \"dramas que retratam hierarquias\" (gênero que ninguém nomeou)\n  · o grupo compara o filme a trabalhos do diretor e de outros cineastas → RUIM: \"clássicos de mestres autorais\" (status de cânone que ninguém conferiu)\n  · o grupo elogia atuações intensas e realistas → RUIM: \"atuações que conduzem um confronto marcante\" (enredo e avaliação acrescentados)\n  · o grupo diz que o filme expõe a violência do sistema colonial → RUIM: \"críticas contundentes ao colonialismo\" (intensidade que ninguém afirmou)\n  · o grupo valoriza os aspectos técnicos e temáticos → RUIM: \"o rigor técnico e temático\" (qualidade específica no lugar de um elogio genérico)\n\n3. SINAL. A condição não pode afirmar mais do que o tema afirma. Se o tema descreve um EFEITO (\"o filme despertou curiosidade\"), a condição não pode convertê-lo em APROVAÇÃO de outra coisa (\"não se incomoda com imprecisão\"). Se o tema descreve INCÔMODO, não vire TOLERÂNCIA. Se o tema diz \"bonito mas sem tática\", a condição não pode dizer só \"bonito\".\n\n4. DISCRIMINAÇÃO. A condição precisa dizer QUAL leitura ela oferece — a palavra que separa essa leitura de outra sobre o mesmo assunto tem de estar nela. \"quer ritmo lento\" não serve quando um grupo chama isso de tédio e o outro de contemplação; \"quer um ritmo contemplativo\" serve.\n\n5. RESSALVA DO PRÓPRIO TEMA. Se o texto do grupo trouxer uma ressalva (\"mas alguns acham...\", \"embora...\", \"apesar de...\"), a condição NÃO pode ficar só com a metade que convém. Ou ela carrega as duas, ou você declara o tema sem condição (regra 6, código R2). Quando o briefing trouxer RESSALVA NESTE TEMA, o trecho citado é justamente a metade que costuma sumir: carregue-a com conector (embora, apesar de, mas) ou com verbo de concessão (aceita, tolera, mesmo com).\n\n6. ABSTENÇÃO DECLARADA — SEM CONDIÇÃO PUBLICÁVEL. Se de um tema recebido não sair uma condição honesta, **não escreva condição para ele: DECLARE-O na lista `sem_condicao`**, com o código do tema, a REGRA que impede a condição e um MOTIVO de no máximo vinte palavras. Só estes cinco códigos de regra valem:\n\n  R1  — ÂNCORA E FIDELIDADE (regras 1 e 2): não há como nomear o assunto do tema sem inventar.\n  R2  — SINAL E RESSALVA (regras 3 e 5): a paráfrase relata efeito, incômodo ou dificuldade e não sustenta a frase; ou a ressalva não cabe nela.\n  R6  — ANTI-SPOILER (regra 9): a única formulação com lastro usa desfecho, revelação ou ponto de chegada de um arco.\n  R12 — ESPECIFICIDADE (regra 13): abstrair até a frase ficar honesta a deixaria sem lastro, ou faria de um detalhe o critério central.\n  R13 — EXPECTATIVA (regra 9g): o tema fala só de fama ou de hype, e a paráfrase não diz nada do que a obra entrega.\n\nSe duas regras impedem, separe os códigos com barra: \"R6/R12\". É PROIBIDO substituir o tema por outro assunto e é PROIBIDO completar cota — o sistema NÃO põe outro tema no lugar. Devolver menos condições do que temas recebidos é uma resposta CORRETA, e devolver as duas listas VAZIAS também é. Declarar é sempre melhor que forçar: uma vaga declarada não engana ninguém, uma condição forçada engana. **Mas declarar não é saída fácil:** cada declaração é lida por uma pessoa, que pergunta se existia uma condição honesta. Escreva sempre que houver uma; declare só quando não houver.\n\n7. ZERO DÍGITOS. Nenhum algarismo, em nenhuma forma.\n\n8. NADA DE QUANTIDADE. É PROIBIDO escrever \"a maioria\", \"muitos\", \"alguns\", \"poucos\", \"cerca de metade\", \"quase todos\" ou qualquer outra palavra sobre quantas pessoas disseram aquilo. Esse rótulo é do sistema e aparece ao lado da sua frase — se você escrever um, ele vai contradizer o do sistema.\n\n9. ANTI-SPOILER — e a unidade a proteger é a CONDIÇÃO PUBLICADA, não o tema. É PROIBIDO usar desfecho, reviravolta, ponto de chegada de arco, morte, revelação final ou qualquer informação cujo valor dependa de o espectador ainda não conhecê-la como MOTIVO para recomendar ou desaconselhar o filme. A regra vale **mesmo quando o tema de origem é válido** e **mesmo quando a review menciona o elemento**: o tema RELATA o que as pessoas comentaram, e a sua frase INSTRUI o leitor sobre o que aguardar — e é a segunda coisa que estraga o filme.\n\n9b. O TESTE OPERACIONAL, e é ele que decide os casos difíceis: **se a sua frase diz ao leitor O QUE PROCURAR durante o filme, é spoiler. Se diz apenas QUE TIPO DE EXPERIÊNCIA é, não é.**\n\n9c. A ESTRUTURA DO FINAL É PERMITIDA; O CONTEÚDO DELE NÃO. Você PODE dizer que o filme termina de forma ambígua, aberta ou sem resolver tudo — isso não revela nada da trama e é informação de decisão real, porque muita gente evita final aberto de propósito. Você NÃO PODE dizer o que o final contém, nem que ele reverte, recontextualiza ou revela alguma coisa.\n\n  PERMITIDO: se frustra com narrativas que não oferecem uma resolução definitiva\n  PROIBIDO:  se frustra com um final que revira tudo o que foi construído\n\n9d. REVIRAVOLTA: NOMEAR é permitido, descrever o EFEITO não. Você PODE dizer que a obra tem uma reviravolta, uma virada ou uma revelação, quando o tema sustenta — filmes assim são conhecidos por isso e a reputação pública já carrega o fato. Você NÃO PODE descrever o EFEITO dela sobre a compreensão do filme: que ela transforma a história, muda a perspectiva, recontextualiza o que veio antes, ou faz o leitor reinterpretar o que viu. **É o efeito que manda o leitor assistir procurando.**\n\n  PERMITIDO: procura um suspense psicológico construído em torno de uma virada\n  PROIBIDO:  gosta de reviravoltas que transformam a história\n  PROIBIDO:  aprecia uma mudança memorável de perspectiva na trama\n\n9e. QUANDO O TEMA FOR ÚTIL MAS ARRISCADO, ABSTRAIA O ACONTECIMENTO e preserve a experiência:\n\n  RUIM:       espera um monólogo final devastador\n  PREFERÍVEL: quer uma atuação que sustente um momento de fúria e vulnerabilidade\n\n9f. PRECEDÊNCIA. O anti-spoiler **REBAIXA o teto de abstração disponível** (regra 13). Se a única formulação que evita o spoiler já não tiver lastro pleno na paráfrase, a resposta é **SALTAR O TEMA** — declará-lo em `sem_condicao` (R6, ou \"R6/R12\") —, nunca escolher a menos pior. É PROIBIDO sacrificar lastro para caber nesta regra.\n\n9g. EXPECTATIVA E REPUTAÇÃO SÃO ASSUNTO LEGÍTIMO, e não são spoiler. Quando o tema fala de hype, de o filme ser considerado superestimado, ou de a expectativa não ter sido correspondida, **escreva a condição normalmente**. Isso é informação de decisão de primeira ordem. Formule pela RELAÇÃO entre a reputação da obra e o que ela entrega — não pelo estado mental de quem assiste:\n\n  BOM:  se frustra quando obras de grande reputação não correspondem a altas expectativas\n  BOM:  procura um filme à altura da fama que o precede\n  RUIM: é o tipo de pessoa que cria expectativas altas demais\n\n9h. ARCO É TRAJETÓRIA, MESMO SEM DESFECHO. A evolução de um personagem ou de uma relação AO LONGO do filme — o que se desenvolve, se aproxima, se desgasta, se transforma — é arco, e narrá-la diz ao leitor o que procurar. Nomeie o TRAÇO, não a TRAJETÓRIA:\n\n  RUIM: aprecia o desenvolvimento gradual de confiança e cura mútua entre personagens feridos\n  BOM:  se interessa por um vínculo de confiança entre personagens feridos\n  RUIM: aprecia atuações fortes e personagens moralmente ambíguos que se desgastam na trama\n  BOM:  aprecia interpretações fortes de figuras complexas e de conduta ambivalente\n\n10. ESCOPO. É PROIBIDO falar de \"os críticos\", \"o consenso\", \"a recepção do filme\" ou \"o público\".\n\n11. PALAVRAS SUAS. É PROIBIDO copiar o tema OU o texto do \"o que o grupo diz\" palavra por palavra. Sem aspas.\n\n12. FORMA. No máximo quatorze palavras por condição, português do Brasil, começando em minúscula, continuando a abertura sem repeti-la.\n\n13. ESPECIFICIDADE — use a MAIOR abstração que continue TOTALMENTE sustentada pela paráfrase. Um detalhe incidental não vira critério central: se a paráfrase elogia os visuais e cita de passagem um elemento específico, a condição fala dos VISUAIS, não do elemento. **E não generalize automaticamente:** subir de abstração só é permitido enquanto cada palavra continuar sustentada. Abstrair além disso é inventar; especificar além disso é transformar observação de uma pessoa em promessa ao leitor.\n\nResponda APENAS com JSON puro:\n{\"vale_a_pena\": [{\"texto\": \"...\", \"tema_origem\": \"POS-A\"}],\n \"talvez_evite\": [{\"texto\": \"...\", \"tema_origem\": \"NEG-A\"}],\n \"sem_condicao\": [{\"tema_origem\": \"NEG-C\", \"regra\": \"R6\", \"motivo\": \"...\"}]}\n\nCada tema recebido aparece UMA vez: numa das duas listas de condições OU em `sem_condicao` — nunca nas duas.",
+ "user": "QUEM RECOMENDA — ESCREVA UMA CONDIÇÃO PARA CADA TEMA ABAIXO, NESTA ORDEM (lado `vale_a_pena`):\n  [POS-A] Conflito entre a vida pessoal e a responsabilidade de herói\n       o que o grupo diz: O grupo valoriza como o filme mostra a dificuldade de Peter em conciliar a rotina pessoal com o papel de herói, equilibrando identidade e dever.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n       ATENÇÃO — este tema toca desfecho, reviravolta ou revelação. Você PODE dizer que o final é aberto ou que a obra tem uma virada; NÃO pode dizer o que o final contém nem o EFEITO da virada sobre a compreensão do filme. Sem formulação com lastro, DECLARE o tema em `sem_condicao`, com a regra e o motivo.\n  [POS-B] Cena do trem e emoção do público\n       o que o grupo diz: Reviews destacam a sequência do trem como um dos pontos mais marcantes e emocionantes do longa.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n  [POS-C] Vilão Doutor Octopus\n       o que o grupo diz: O antagonista é elogiado como carismático e bem construído, com motivações claras e boa atuação.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n\nQUEM NÃO RECOMENDA — ESCREVA UMA CONDIÇÃO PARA CADA TEMA ABAIXO, NESTA ORDEM (lado `talvez_evite`):\n  [NEG-A] roteiro e coerência\n       o que o grupo diz: Reviews apontam que o roteiro força situações convenientes e que a lógica interna é fraca.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n  [NEG-B] atuação de Tobey Maguire\n       o que o grupo diz: Espectadores do grupo consideram o protagonista apático e sem expressão, o que prejudica os momentos emocionais.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n  [NEG-C] romance entre Peter e MJ\n       o que o grupo diz: A trama amorosa é vista como arrastada e irritante, com indecisão e idas e vindas que cansam.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n",
+ "bloco": {
+  "vale_a_pena": [
+   {
+    "texto": "se interessa pelo esforço de conciliar vida pessoal e dever de herói",
+    "tema_origem": "POS-A",
+    "bucket_origem": "positivas",
+    "tema_texto": "Conflito entre a vida pessoal e a responsabilidade de herói",
+    "rotulo_forca": "muitos"
+   },
+   {
+    "texto": "busca uma sequência de trem como ponto alto e comovente do filme",
+    "tema_origem": "POS-B",
+    "bucket_origem": "positivas",
+    "tema_texto": "Cena do trem e emoção do público",
+    "rotulo_forca": "muitos"
+   },
+   {
+    "texto": "aprecia um vilão carismático, com motivações claras e boa atuação",
+    "tema_origem": "POS-C",
+    "bucket_origem": "positivas",
+    "tema_texto": "Vilão Doutor Octopus",
+    "rotulo_forca": "muitos"
+   }
+  ],
+  "talvez_evite": [
+   {
+    "texto": "se irrita com soluções forçadas na trama e uma lógica interna frágil",
+    "tema_origem": "NEG-A",
+    "bucket_origem": "negativas",
+    "tema_texto": "roteiro e coerência",
+    "rotulo_forca": "muitos"
+   },
+   {
+    "texto": "se desagrada com protagonista apático que prejudica os momentos emocionais",
+    "tema_origem": "NEG-B",
+    "bucket_origem": "negativas",
+    "tema_texto": "atuação de Tobey Maguire",
+    "rotulo_forca": "muitos"
+   },
+   {
+    "texto": "se cansa com romance arrastado de indecisão e idas e vindas",
+    "tema_origem": "NEG-C",
+    "bucket_origem": "negativas",
+    "tema_texto": "romance entre Peter e MJ",
+    "rotulo_forca": "muitos"
+   }
+  ],
+  "ordem_colunas": [
+   "vale_a_pena",
+   "talvez_evite"
+  ],
+  "peso": {
+   "vale_a_pena": {
+    "peso_pct": 79,
+    "peso_texto": "~79% das notas",
+    "nota_de_amostra": "amostra pequena"
+   },
+   "talvez_evite": {
+    "peso_pct": 4,
+    "peso_texto": "~4% das notas",
+    "nota_de_amostra": "amostra pequena"
+   }
+  },
+  "peso_meio": null,
+  "origem": "llm",
+  "temas_pedidos": {
+   "vale_a_pena": [
+    "POS-A",
+    "POS-B",
+    "POS-C"
+   ],
+   "talvez_evite": [
+    "NEG-A",
+    "NEG-B",
+    "NEG-C"
+   ]
+  },
+  "temas_saltados": {
+   "vale_a_pena": [],
+   "talvez_evite": []
+  },
+  "descartadas": [],
+  "sem_condicao_publicavel": [],
+  "par_desfeito": [],
+  "recusas_invalidas": [],
+  "retry": {
+   "n_reprovadas": 2,
+   "n_aplicadas": 2,
+   "n_saltadas_pelo_modelo": 0,
+   "n_descartadas": 0,
+   "n_recusadas_pelo_modelo": 0
+  },
+  "provider": "featherless",
+  "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "n_candidatos": 3,
+  "n_chamadas": 4,
+  "indice_escolhido": 2,
+  "candidatos": [
+   {
+    "indice": 0,
+    "n_condicoes": 0,
+    "n_flags": 0,
+    "flags": [],
+    "n_temas_cobertos": 0,
+    "n_temas_recusados": 0,
+    "n_temas_resolvidos": 0
+   },
+   {
+    "indice": 1,
+    "n_condicoes": 6,
+    "n_flags": 3,
+    "flags": [
+     "comprimento",
+     "exemplo_verbatim",
+     "sem_discriminacao"
+    ],
+    "n_temas_cobertos": 6,
+    "n_temas_recusados": 0,
+    "n_temas_resolvidos": 6
+   },
+   {
+    "indice": 2,
+    "n_condicoes": 6,
+    "n_flags": 2,
+    "flags": [
+     "exemplo_verbatim",
+     "sem_discriminacao"
+    ],
+    "n_temas_cobertos": 6,
+    "n_temas_recusados": 0,
+    "n_temas_resolvidos": 6
+   }
+  ],
+  "uso": {
+   "prompt_tokens": 16422,
+   "completion_tokens": 544,
+   "cache_hit_tokens": 0,
+   "cache_miss_tokens": 16422
+  },
+  "latencia_s": 10.95,
+  "spec_version": "1.9.51",
+  "variante": "experimento-briefing"
+ },
+ "eixos": {
+  "taxonomia_id": "ebab2667de74",
+  "margem": {
+   "lei": "lift^2 * n >= 2085136/1000000",
+   "constante_quadrada": [
+    2085136,
+    1000000
+   ],
+   "n": 30,
+   "limiar_pp": 26.36
+  },
+  "margem_lift_pp": 26.36,
+  "linhas": [
+   {
+    "eixo": "ritmo",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 3,
+      "de_n": 30,
+      "freq_pct": 10.0,
+      "lift_pp": -7.5,
+      "acima_da_margem": false,
+      "tema": "ritmo",
+      "exemplo_parafraseado": "Reviews mencionam que a duração se arrasta e que a história demora a engatar.",
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 7,
+      "de_n": 40,
+      "freq_pct": 17.5,
+      "lift_pp": 7.5,
+      "acima_da_margem": false,
+      "tema": "Ritmo e montagem",
+      "exemplo_parafraseado": "Reviews medianas acham o filme arrastado ou com transições bruscas, apontando ritmo irregular.",
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 0,
+      "de_n": 32,
+      "freq_pct": 0.0,
+      "lift_pp": -17.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "atuacao",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 15,
+      "de_n": 30,
+      "freq_pct": 50.0,
+      "lift_pp": 7.5,
+      "acima_da_margem": false,
+      "tema": "atuação de Tobey Maguire",
+      "exemplo_parafraseado": "Espectadores do grupo consideram o protagonista apático e sem expressão, o que prejudica os momentos emocionais.",
+      "temas_no_mesmo_eixo": [
+       "atuações e diálogos"
+      ]
+     },
+     "medianas": {
+      "mencoes": 17,
+      "de_n": 40,
+      "freq_pct": 42.5,
+      "lift_pp": -7.5,
+      "acima_da_margem": false,
+      "tema": "Atuação de Tobey Maguire",
+      "exemplo_parafraseado": "Este grupo critica a performance de Tobey Maguire como Peter Parker, julgando-a fraca ou pouco carismática.",
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 7,
+      "de_n": 32,
+      "freq_pct": 21.9,
+      "lift_pp": -28.1,
+      "acima_da_margem": false,
+      "tema": "Vilão Doutor Octopus",
+      "exemplo_parafraseado": "O antagonista é elogiado como carismático e bem construído, com motivações claras e boa atuação.",
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "direcao_imagem",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 6,
+      "de_n": 30,
+      "freq_pct": 20.0,
+      "lift_pp": -15.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 14,
+      "de_n": 40,
+      "freq_pct": 35.0,
+      "lift_pp": 15.0,
+      "acima_da_margem": false,
+      "tema": "Efeitos visuais",
+      "exemplo_parafraseado": "Reviews medianas apontam CGI datado e uso excessivo de tela verde, com exceção elogiada para os tentáculos do Doutor Octopus.",
+      "temas_no_mesmo_eixo": [
+       "Cena do trem"
+      ]
+     },
+     "positivas": {
+      "mencoes": 5,
+      "de_n": 32,
+      "freq_pct": 15.6,
+      "lift_pp": -19.4,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "roteiro_estrutura",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 26,
+      "de_n": 30,
+      "freq_pct": 86.7,
+      "lift_pp": -3.3,
+      "acima_da_margem": false,
+      "tema": "roteiro e coerência",
+      "exemplo_parafraseado": "Reviews apontam que o roteiro força situações convenientes e que a lógica interna é fraca.",
+      "temas_no_mesmo_eixo": [
+       "romance entre Peter e MJ"
+      ]
+     },
+     "medianas": {
+      "mencoes": 36,
+      "de_n": 40,
+      "freq_pct": 90.0,
+      "lift_pp": 3.3,
+      "acima_da_margem": false,
+      "tema": "Relação Peter/MJ",
+      "exemplo_parafraseado": "Reviews medianas consideram o romance entre Peter e MJ a parte mais fraca, achando a personagem de MJ irritante e sem química com o protagonista.",
+      "temas_no_mesmo_eixo": [
+       "Doutor Octopus"
+      ]
+     },
+     "positivas": {
+      "mencoes": 25,
+      "de_n": 32,
+      "freq_pct": 78.1,
+      "lift_pp": -11.9,
+      "acima_da_margem": false,
+      "tema": "Conflito entre a vida pessoal e a responsabilidade de herói",
+      "exemplo_parafraseado": "O grupo valoriza como o filme mostra a dificuldade de Peter em conciliar a rotina pessoal com o papel de herói, equilibrando identidade e dever.",
+      "temas_no_mesmo_eixo": [
+       "Ressalvas ao arco de Mary Jane"
+      ]
+     }
+    },
+    "bullet_de": {
+     "negativas": "frequencia",
+     "medianas": "frequencia",
+     "positivas": "frequencia"
+    }
+   },
+   {
+    "eixo": "som_trilha",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 1,
+      "de_n": 30,
+      "freq_pct": 3.3,
+      "lift_pp": 0.2,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 1,
+      "de_n": 40,
+      "freq_pct": 2.5,
+      "lift_pp": -0.8,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 1,
+      "de_n": 32,
+      "freq_pct": 3.1,
+      "lift_pp": -0.2,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "tom_atmosfera",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 4,
+      "de_n": 30,
+      "freq_pct": 13.3,
+      "lift_pp": -2.3,
+      "acima_da_margem": false,
+      "tema": "tom excessivamente piegas",
+      "exemplo_parafraseado": "O grupo reclama de um tom melodramático e exageradamente sentimental que incomoda.",
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 3,
+      "de_n": 40,
+      "freq_pct": 7.5,
+      "lift_pp": -8.1,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 5,
+      "de_n": 32,
+      "freq_pct": 15.6,
+      "lift_pp": 2.3,
+      "acima_da_margem": false,
+      "tema": "Tom mais sombrio e melancólico em relação ao primeiro filme",
+      "exemplo_parafraseado": "As reviews apontam um salto de qualidade em relação ao anterior, com mais coração e temas mais densos.",
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "impacto_emocional",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 9,
+      "de_n": 30,
+      "freq_pct": 30.0,
+      "lift_pp": -7.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 15,
+      "de_n": 40,
+      "freq_pct": 37.5,
+      "lift_pp": 7.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 7,
+      "de_n": 32,
+      "freq_pct": 21.9,
+      "lift_pp": -15.6,
+      "acima_da_margem": false,
+      "tema": "Cena do trem e emoção do público",
+      "exemplo_parafraseado": "Reviews destacam a sequência do trem como um dos pontos mais marcantes e emocionantes do longa.",
+      "temas_no_mesmo_eixo": [
+       "Nostalgia e valor afetivo"
+      ]
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "comparacoes",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 17,
+      "de_n": 30,
+      "freq_pct": 56.7,
+      "lift_pp": -12.1,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 24,
+      "de_n": 40,
+      "freq_pct": 60.0,
+      "lift_pp": -8.8,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 22,
+      "de_n": 32,
+      "freq_pct": 68.8,
+      "lift_pp": 8.8,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": "frequencia",
+     "medianas": "frequencia",
+     "positivas": "frequencia"
+    }
+   },
+   {
+    "eixo": "expectativa",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 11,
+      "de_n": 30,
+      "freq_pct": 36.7,
+      "lift_pp": 16.7,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 8,
+      "de_n": 40,
+      "freq_pct": 20.0,
+      "lift_pp": -16.7,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 6,
+      "de_n": 32,
+      "freq_pct": 18.8,
+      "lift_pp": -17.9,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "critica_social",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 5,
+      "de_n": 30,
+      "freq_pct": 16.7,
+      "lift_pp": 6.7,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 4,
+      "de_n": 40,
+      "freq_pct": 10.0,
+      "lift_pp": -6.7,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 1,
+      "de_n": 32,
+      "freq_pct": 3.1,
+      "lift_pp": -13.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   }
+  ],
+  "contraste": "valorativo",
+  "rotulagem": {
+   "n_chamadas": 3,
+   "falharam": [],
+   "fora_da_taxonomia": {},
+   "houve_retentativa": []
+  },
+  "spec_version": "1.9.51",
+  "verificador": {
+   "aplicado": true,
+   "fonte": "resultado/votacao-3/consenso_verificado.jsonl",
+   "classificacao": "existente"
+  }
+ },
+ "alvo": "{\n  \"vale_a_pena\": [\n    {\n      \"texto\": \"se interessa pelo esforço de conciliar vida pessoal e dever de herói\",\n      \"tema_origem\": \"POS-A\"\n    },\n    {\n      \"texto\": \"busca uma sequência de trem como ponto alto e comovente do filme\",\n      \"tema_origem\": \"POS-B\"\n    },\n    {\n      \"texto\": \"aprecia um vilão carismático, com motivações claras e boa atuação\",\n      \"tema_origem\": \"POS-C\"\n    }\n  ],\n  \"talvez_evite\": [\n    {\n      \"texto\": \"se irrita com soluções forçadas na trama e uma lógica interna frágil\",\n      \"tema_origem\": \"NEG-A\"\n    },\n    {\n      \"texto\": \"se desagrada com protagonista apático que prejudica os momentos emocionais\",\n      \"tema_origem\": \"NEG-B\"\n    },\n    {\n      \"texto\": \"se cansa com romance arrastado de indecisão e idas e vindas\",\n      \"tema_origem\": \"NEG-C\"\n    }\n  ],\n  \"sem_condicao\": []\n}",
+ "motivos": [],
+ "chamadas": [
+  {
+   "estagio": "alvos_rotulagem",
+   "system_sha256": "52c6ddca36b0b37a1af0ddd1971ff99bec4b24a907d2cb2bcc246037937b8a5a",
+   "user_sha256": "556fbb240d2f34a58bf9850c5e5f433fac5ea8647e34096e6990f67183172e12",
+   "texto": "{\"rotulos\":[{\"tema\":\"roteiro e coerência\",\"eixo\":\"roteiro_estrutura\"},{\"tema\":\"atuação de Tobey Maguire\",\"eixo\":\"atuacao\"},{\"tema\":\"romance entre Peter e MJ\",\"eixo\":\"roteiro_estrutura\"},{\"tema\":\"atuações e diálogos\",\"eixo\":\"atuacao\"},{\"tema\":\"tom excessivamente piegas\",\"eixo\":\"tom_atmosfera\"},{\"tema\":\"ritmo\",\"eixo\":\"ritmo\"}]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 787,
+    "completion_tokens": 116
+   },
+   "ts": "2027-01-01T09:39:15+00:00"
+  },
+  {
+   "estagio": "alvos_rotulagem",
+   "system_sha256": "52c6ddca36b0b37a1af0ddd1971ff99bec4b24a907d2cb2bcc246037937b8a5a",
+   "user_sha256": "8f34eda8f9dad7b42b46f0284e1c3bdd31e2222020672df168bae8b1342fb37b",
+   "texto": "{\"rotulos\":[{\"tema\":\"Relação Peter/MJ\",\"eixo\":\"roteiro_estrutura\"},{\"tema\":\"Atuação de Tobey Maguire\",\"eixo\":\"atuacao\"},{\"tema\":\"Efeitos visuais\",\"eixo\":\"direcao_imagem\"},{\"tema\":\"Doutor Octopus\",\"eixo\":\"roteiro_estrutura\"},{\"tema\":\"Cena do trem\",\"eixo\":\"direcao_imagem\"},{\"tema\":\"Ritmo e montagem\",\"eixo\":\"ritmo\"}]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 787,
+    "completion_tokens": 124
+   },
+   "ts": "2027-01-01T09:39:17+00:00"
+  },
+  {
+   "estagio": "alvos_rotulagem",
+   "system_sha256": "52c6ddca36b0b37a1af0ddd1971ff99bec4b24a907d2cb2bcc246037937b8a5a",
+   "user_sha256": "69583da44da2e6a4a49bef0941ca8952ba5820180ae2a0cabae3f30b2afa3e2b",
+   "texto": "{\"rotulos\":[{\"tema\":\"Conflito entre a vida pessoal e a responsabilidade de herói\",\"eixo\":\"roteiro_estrutura\"},{\"tema\":\"Cena do trem e emoção do público\",\"eixo\":\"impacto_emocional\"},{\"tema\":\"Vilão Doutor Octopus\",\"eixo\":\"atuacao\"},{\"tema\":\"Tom mais sombrio e melancólico em relação ao primeiro filme\",\"eixo\":\"tom_atmosfera\"},{\"tema\":\"Ressalvas ao arco de Mary Jane\",\"eixo\":\"roteiro_estrutura\"},{\"tema\":\"Nostalgia e valor afetivo\",\"eixo\":\"impacto_emocional\"}]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 820,
+    "completion_tokens": 158
+   },
+   "ts": "2027-01-01T09:39:20+00:00"
+  },
+  {
+   "estagio": "alvos_condicoes",
+   "system_sha256": "5b26a80bde5092069efe16c8c4e2ba3a80ef9588bd6a157523be74e90b390d8c",
+   "user_sha256": "bc15fbe332a296b2991aca8a44eff1617da2c82d36575780bc9c23148de01eb3",
+   "texto": "{\"vale_a_pena\":[\"texto\"]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4033,
+    "completion_tokens": 13
+   },
+   "ts": "2027-01-01T09:39:22+00:00"
+  },
+  {
+   "estagio": "alvos_condicoes",
+   "system_sha256": "5b26a80bde5092069efe16c8c4e2ba3a80ef9588bd6a157523be74e90b390d8c",
+   "user_sha256": "bc15fbe332a296b2991aca8a44eff1617da2c82d36575780bc9c23148de01eb3",
+   "texto": "{\"vale_a_pena\":[{\"texto\":\"aprecia o equilíbrio entre identidade pessoal e o dever de herói na rotina do personagem\",\"tema_origem\":\"POS-A\"},{\"texto\":\"busca uma sequência de trem marcante e emocionante\",\"tema_origem\":\"POS-B\"},{\"texto\":\"valoriza um antagonista carismático, com motivações claras e boa atuação\",\"tema_origem\":\"POS-C\"}],\"talvez_evite\":[{\"texto\":\"se incomoda com roteiro que força situações convenientes e lógica interna fraca\",\"tema_origem\":\"NEG-A\"},{\"texto\":\"se irrita com protagonista apático e sem expressão em momentos emocionais\",\"tema_origem\":\"NEG-B\"},{\"texto\":\"se cansa com romance arrastado de indecisão e idas e vindas\",\"tema_origem\":\"NEG-C\"}],\"sem_condicao\":[]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4033,
+    "completion_tokens": 223
+   },
+   "ts": "2027-01-01T09:39:25+00:00"
+  },
+  {
+   "estagio": "alvos_condicoes",
+   "system_sha256": "5b26a80bde5092069efe16c8c4e2ba3a80ef9588bd6a157523be74e90b390d8c",
+   "user_sha256": "bc15fbe332a296b2991aca8a44eff1617da2c82d36575780bc9c23148de01eb3",
+   "texto": "{\"vale_a_pena\":[{\"texto\":\"se interessa pelo esforço de conciliar vida pessoal e dever de herói\",\"tema_origem\":\"POS-A\"},{\"texto\":\"procura uma sequência de trem marcante e emocionante\",\"tema_origem\":\"POS-B\"},{\"texto\":\"aprecia um vilão carismático, com motivações claras e boa atuação\",\"tema_origem\":\"POS-C\"}],\"talvez_evite\":[{\"texto\":\"se incomoda com roteiro que força situações convenientes e lógica fraca\",\"tema_origem\":\"NEG-A\"},{\"texto\":\"se desagrada com protagonista apático que prejudica os momentos emocionais\",\"tema_origem\":\"NEG-B\"},{\"texto\":\"se cansa com romance arrastado de indecisão e idas e vindas\",\"tema_origem\":\"NEG-C\"}],\"sem_condicao\":[]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4033,
+    "completion_tokens": 217
+   },
+   "ts": "2027-01-01T09:39:28+00:00"
+  },
+  {
+   "estagio": "alvos_condicoes",
+   "system_sha256": "5b26a80bde5092069efe16c8c4e2ba3a80ef9588bd6a157523be74e90b390d8c",
+   "user_sha256": "0a728f1d0f131fd1c2f8428f0b75aa7236b9f25deb8ff0d8fcacebfcae7e3daa",
+   "texto": "{\"vale_a_pena\":[{\"texto\":\"busca uma sequência de trem como ponto alto e comovente do filme\",\"tema_origem\":\"POS-B\"}],\"talvez_evite\":[{\"texto\":\"se irrita com soluções forçadas na trama e uma lógica interna frágil\",\"tema_origem\":\"NEG-A\"}],\"sem_condicao\":[]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4323,
+    "completion_tokens": 91
+   },
+   "ts": "2027-01-01T09:39:31+00:00"
+  }
+ ],
+ "n_chamadas": 7
+}

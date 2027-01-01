@@ -1,0 +1,670 @@
+{
+ "slug": "toy-story",
+ "conjunto": "treino",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "max_tokens": 3000,
+ "best_of": 3,
+ "sinteses_sha256": {
+  "negativas": "80fc15795557c8693e41eded4ea45769f2539f06c4012cfb0c7a484518bd6a59",
+  "medianas": "77b4ce3616c45c2943c34c08e49a4f3ad9595ecc65d4063e9c173f964225f197",
+  "positivas": "da41bce6e725cbb0a857f4a31cdbff10cdd9f3fa536444719d93652f8846c3ea"
+ },
+ "ts": "2027-01-01T09:41:58+00:00",
+ "estado": "ok",
+ "entra": false,
+ "erros_anteriores": [],
+ "system": "Você escreve CONDIÇÕES DE DECISÃO de um filme, para quem AINDA NÃO ASSISTIU e está decidindo se assiste.\n\nUma condição é uma frase curta que completa uma destas duas aberturas:\n\n  \"Vale a pena se você...\"      (lado vale_a_pena)\n  \"Talvez evite se você...\"     (lado talvez_evite)\n\n**O que uma condição É.** Uma janela para o filme: ela nomeia algo CONCRETO que a recepção encontrou, e deixa o leitor reconhecer sozinho se aquilo lhe interessa. O enquadramento inteiro da tarefa é este:\n\n  \"estas são experiências e qualidades que a recepção encontrou neste filme;   veja se alguma é o que você procura — ou o que você quer evitar.\"\n\nEste é o registro certo, e são frases reais do produto:\n\n  · aprecia uma direção marcante com fotografia dinâmica e forte apelo visual\n  · valoriza atuações comoventes guiadas por expressões sutis e silêncios expressivos\n  · busca uma experiência meditativa e aceita um ritmo vagaroso para mergulhar no personagem\n\n**O que uma condição NÃO é, dos dois lados.** Não é um PERFIL PSICOLÓGICO do leitor — é PROIBIDO escrever \"você é o tipo de pessoa que\", \"pessoas que\", ou converter cada frase numa preferência artificial. E também não é repetição de crítica (\"o filme tem ótima fotografia\"). Fique no meio: a qualidade concreta da obra, oferecida ao reconhecimento do leitor.\n\n**É PROIBIDO inventar uma OPOSIÇÃO que a paráfrase não tem.** Trocar \"aprecia uma direção marcante com fotografia dinâmica\" por \"prioriza impacto visual em vez de uma abordagem discreta\" é PIOR, não melhor: perde a qualidade concreta e inventa um contraste que as reviews talvez não tenham feito. Só use a forma \"X em vez de Y\" quando os DOIS lados estiverem na paráfrase.\n\nVocê recebe os TEMAS JÁ ESCOLHIDOS, com um código entre colchetes. **Você NÃO escolhe quais temas usar e NÃO reordena.** Escreva UMA condição para CADA tema recebido, na ordem em que vieram, no lado em que ele veio.\n\nREGRAS (todas obrigatórias):\n\n1. ÂNCORA. Toda condição cita o código do SEU tema, e o texto tem de nomear o assunto daquele tema com pelo menos duas palavras de conteúdo dele ou do que o grupo diz sobre ele.\n\n2. FIDELIDADE. Só existe o que está no tema recebido. É PROIBIDO introduzir assunto, nome de pessoa ou informação de enredo que não esteja ali — e também QUALIFICADOR que o grupo não usou: intenção, gênero, intensidade, status ou juízo. O erro costuma ser UMA palavra, e a correção é TIRÁ-LA, não trocá-la por outra. Casos reais:\n\n  · o grupo elogia a ambiguidade → RUIM: \"ambiguidade deliberada\" (intenção que ninguém atribuiu)\n  · o grupo diz que o filme expõe a desigualdade no ambiente doméstico → RUIM: \"dramas que retratam hierarquias\" (gênero que ninguém nomeou)\n  · o grupo compara o filme a trabalhos do diretor e de outros cineastas → RUIM: \"clássicos de mestres autorais\" (status de cânone que ninguém conferiu)\n  · o grupo elogia atuações intensas e realistas → RUIM: \"atuações que conduzem um confronto marcante\" (enredo e avaliação acrescentados)\n  · o grupo diz que o filme expõe a violência do sistema colonial → RUIM: \"críticas contundentes ao colonialismo\" (intensidade que ninguém afirmou)\n  · o grupo valoriza os aspectos técnicos e temáticos → RUIM: \"o rigor técnico e temático\" (qualidade específica no lugar de um elogio genérico)\n\n3. SINAL. A condição não pode afirmar mais do que o tema afirma. Se o tema descreve um EFEITO (\"o filme despertou curiosidade\"), a condição não pode convertê-lo em APROVAÇÃO de outra coisa (\"não se incomoda com imprecisão\"). Se o tema descreve INCÔMODO, não vire TOLERÂNCIA. Se o tema diz \"bonito mas sem tática\", a condição não pode dizer só \"bonito\".\n\n4. DISCRIMINAÇÃO. A condição precisa dizer QUAL leitura ela oferece — a palavra que separa essa leitura de outra sobre o mesmo assunto tem de estar nela. \"quer ritmo lento\" não serve quando um grupo chama isso de tédio e o outro de contemplação; \"quer um ritmo contemplativo\" serve.\n\n5. RESSALVA DO PRÓPRIO TEMA. Se o texto do grupo trouxer uma ressalva (\"mas alguns acham...\", \"embora...\", \"apesar de...\"), a condição NÃO pode ficar só com a metade que convém. Ou ela carrega as duas, ou você declara o tema sem condição (regra 6, código R2). Quando o briefing trouxer RESSALVA NESTE TEMA, o trecho citado é justamente a metade que costuma sumir: carregue-a com conector (embora, apesar de, mas) ou com verbo de concessão (aceita, tolera, mesmo com).\n\n6. ABSTENÇÃO DECLARADA — SEM CONDIÇÃO PUBLICÁVEL. Se de um tema recebido não sair uma condição honesta, **não escreva condição para ele: DECLARE-O na lista `sem_condicao`**, com o código do tema, a REGRA que impede a condição e um MOTIVO de no máximo vinte palavras. Só estes cinco códigos de regra valem:\n\n  R1  — ÂNCORA E FIDELIDADE (regras 1 e 2): não há como nomear o assunto do tema sem inventar.\n  R2  — SINAL E RESSALVA (regras 3 e 5): a paráfrase relata efeito, incômodo ou dificuldade e não sustenta a frase; ou a ressalva não cabe nela.\n  R6  — ANTI-SPOILER (regra 9): a única formulação com lastro usa desfecho, revelação ou ponto de chegada de um arco.\n  R12 — ESPECIFICIDADE (regra 13): abstrair até a frase ficar honesta a deixaria sem lastro, ou faria de um detalhe o critério central.\n  R13 — EXPECTATIVA (regra 9g): o tema fala só de fama ou de hype, e a paráfrase não diz nada do que a obra entrega.\n\nSe duas regras impedem, separe os códigos com barra: \"R6/R12\". É PROIBIDO substituir o tema por outro assunto e é PROIBIDO completar cota — o sistema NÃO põe outro tema no lugar. Devolver menos condições do que temas recebidos é uma resposta CORRETA, e devolver as duas listas VAZIAS também é. Declarar é sempre melhor que forçar: uma vaga declarada não engana ninguém, uma condição forçada engana. **Mas declarar não é saída fácil:** cada declaração é lida por uma pessoa, que pergunta se existia uma condição honesta. Escreva sempre que houver uma; declare só quando não houver.\n\n7. ZERO DÍGITOS. Nenhum algarismo, em nenhuma forma.\n\n8. NADA DE QUANTIDADE. É PROIBIDO escrever \"a maioria\", \"muitos\", \"alguns\", \"poucos\", \"cerca de metade\", \"quase todos\" ou qualquer outra palavra sobre quantas pessoas disseram aquilo. Esse rótulo é do sistema e aparece ao lado da sua frase — se você escrever um, ele vai contradizer o do sistema.\n\n9. ANTI-SPOILER — e a unidade a proteger é a CONDIÇÃO PUBLICADA, não o tema. É PROIBIDO usar desfecho, reviravolta, ponto de chegada de arco, morte, revelação final ou qualquer informação cujo valor dependa de o espectador ainda não conhecê-la como MOTIVO para recomendar ou desaconselhar o filme. A regra vale **mesmo quando o tema de origem é válido** e **mesmo quando a review menciona o elemento**: o tema RELATA o que as pessoas comentaram, e a sua frase INSTRUI o leitor sobre o que aguardar — e é a segunda coisa que estraga o filme.\n\n9b. O TESTE OPERACIONAL, e é ele que decide os casos difíceis: **se a sua frase diz ao leitor O QUE PROCURAR durante o filme, é spoiler. Se diz apenas QUE TIPO DE EXPERIÊNCIA é, não é.**\n\n9c. A ESTRUTURA DO FINAL É PERMITIDA; O CONTEÚDO DELE NÃO. Você PODE dizer que o filme termina de forma ambígua, aberta ou sem resolver tudo — isso não revela nada da trama e é informação de decisão real, porque muita gente evita final aberto de propósito. Você NÃO PODE dizer o que o final contém, nem que ele reverte, recontextualiza ou revela alguma coisa.\n\n  PERMITIDO: se frustra com narrativas que não oferecem uma resolução definitiva\n  PROIBIDO:  se frustra com um final que revira tudo o que foi construído\n\n9d. REVIRAVOLTA: NOMEAR é permitido, descrever o EFEITO não. Você PODE dizer que a obra tem uma reviravolta, uma virada ou uma revelação, quando o tema sustenta — filmes assim são conhecidos por isso e a reputação pública já carrega o fato. Você NÃO PODE descrever o EFEITO dela sobre a compreensão do filme: que ela transforma a história, muda a perspectiva, recontextualiza o que veio antes, ou faz o leitor reinterpretar o que viu. **É o efeito que manda o leitor assistir procurando.**\n\n  PERMITIDO: procura um suspense psicológico construído em torno de uma virada\n  PROIBIDO:  gosta de reviravoltas que transformam a história\n  PROIBIDO:  aprecia uma mudança memorável de perspectiva na trama\n\n9e. QUANDO O TEMA FOR ÚTIL MAS ARRISCADO, ABSTRAIA O ACONTECIMENTO e preserve a experiência:\n\n  RUIM:       espera um monólogo final devastador\n  PREFERÍVEL: quer uma atuação que sustente um momento de fúria e vulnerabilidade\n\n9f. PRECEDÊNCIA. O anti-spoiler **REBAIXA o teto de abstração disponível** (regra 13). Se a única formulação que evita o spoiler já não tiver lastro pleno na paráfrase, a resposta é **SALTAR O TEMA** — declará-lo em `sem_condicao` (R6, ou \"R6/R12\") —, nunca escolher a menos pior. É PROIBIDO sacrificar lastro para caber nesta regra.\n\n9g. EXPECTATIVA E REPUTAÇÃO SÃO ASSUNTO LEGÍTIMO, e não são spoiler. Quando o tema fala de hype, de o filme ser considerado superestimado, ou de a expectativa não ter sido correspondida, **escreva a condição normalmente**. Isso é informação de decisão de primeira ordem. Formule pela RELAÇÃO entre a reputação da obra e o que ela entrega — não pelo estado mental de quem assiste:\n\n  BOM:  se frustra quando obras de grande reputação não correspondem a altas expectativas\n  BOM:  procura um filme à altura da fama que o precede\n  RUIM: é o tipo de pessoa que cria expectativas altas demais\n\n9h. ARCO É TRAJETÓRIA, MESMO SEM DESFECHO. A evolução de um personagem ou de uma relação AO LONGO do filme — o que se desenvolve, se aproxima, se desgasta, se transforma — é arco, e narrá-la diz ao leitor o que procurar. Nomeie o TRAÇO, não a TRAJETÓRIA:\n\n  RUIM: aprecia o desenvolvimento gradual de confiança e cura mútua entre personagens feridos\n  BOM:  se interessa por um vínculo de confiança entre personagens feridos\n  RUIM: aprecia atuações fortes e personagens moralmente ambíguos que se desgastam na trama\n  BOM:  aprecia interpretações fortes de figuras complexas e de conduta ambivalente\n\n10. ESCOPO. É PROIBIDO falar de \"os críticos\", \"o consenso\", \"a recepção do filme\" ou \"o público\".\n\n11. PALAVRAS SUAS. É PROIBIDO copiar o tema OU o texto do \"o que o grupo diz\" palavra por palavra. Sem aspas.\n\n12. FORMA. No máximo quatorze palavras por condição, português do Brasil, começando em minúscula, continuando a abertura sem repeti-la.\n\n13. ESPECIFICIDADE — use a MAIOR abstração que continue TOTALMENTE sustentada pela paráfrase. Um detalhe incidental não vira critério central: se a paráfrase elogia os visuais e cita de passagem um elemento específico, a condição fala dos VISUAIS, não do elemento. **E não generalize automaticamente:** subir de abstração só é permitido enquanto cada palavra continuar sustentada. Abstrair além disso é inventar; especificar além disso é transformar observação de uma pessoa em promessa ao leitor.\n\nResponda APENAS com JSON puro:\n{\"vale_a_pena\": [{\"texto\": \"...\", \"tema_origem\": \"POS-A\"}],\n \"talvez_evite\": [{\"texto\": \"...\", \"tema_origem\": \"NEG-A\"}],\n \"sem_condicao\": [{\"tema_origem\": \"NEG-C\", \"regra\": \"R6\", \"motivo\": \"...\"}]}\n\nCada tema recebido aparece UMA vez: numa das duas listas de condições OU em `sem_condicao` — nunca nas duas.",
+ "user": "QUEM RECOMENDA — ESCREVA UMA CONDIÇÃO PARA CADA TEMA ABAIXO, NESTA ORDEM (lado `vale_a_pena`):\n  [POS-A] Nostalgia e valor afetivo\n       o que o grupo diz: Reviews falam do prazer de revisitar o filme e reencontrar a infância, descrevendo a experiência como reconfortante e emocionante.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n  [POS-B] Humor e roteiro\n       o que o grupo diz: O grupo elogia a densidade de piadas e os diálogos com dupla leitura, que funcionam tanto para crianças quanto para adultos.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n  [POS-C] Personagens e atuações de voz\n       o que o grupo diz: As reviews destacam a dupla central como icônica e elogiam a escalação de voz, considerada perfeita para cada personagem.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n\nQUEM NÃO RECOMENDA — ESCREVA UMA CONDIÇÃO PARA CADA TEMA ABAIXO, NESTA ORDEM (lado `talvez_evite`):\n  [NEG-A] Animação datada e visual desagradável\n       o que o grupo diz: Reviews consideram a animação feia e envelhecida, com aparência esquisita que chega a causar incômodo em quem assiste.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n  [NEG-B] Toy Story 3/5, franquia e Oscar\n       o que o grupo diz: Reviews criticam a existência de continuações e premiações da franquia, questionando decisões de premiações de animação.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n  [NEG-C] Personagem principal narcisista e irritante\n       o que o grupo diz: O protagonista é descrito como egocêntrico, inseguro e mimado, o que torna a experiência desagradável para espectadores.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n",
+ "bloco": {
+  "vale_a_pena": [
+   {
+    "texto": "busca o conforto de revisitar a própria infância ao reassistir a um filme querido",
+    "tema_origem": "POS-A",
+    "bucket_origem": "positivas",
+    "tema_texto": "Nostalgia e valor afetivo",
+    "rotulo_forca": "muitos"
+   },
+   {
+    "texto": "gosta de piadas em quantidade e diálogos que funcionam em duas leituras",
+    "tema_origem": "POS-B",
+    "bucket_origem": "positivas",
+    "tema_texto": "Humor e roteiro",
+    "rotulo_forca": "muitos"
+   },
+   {
+    "texto": "se encanta com uma dupla central icônica e vozes perfeitamente escaladas para cada personagem",
+    "tema_origem": "POS-C",
+    "bucket_origem": "positivas",
+    "tema_texto": "Personagens e atuações de voz",
+    "rotulo_forca": "muitos"
+   }
+  ],
+  "talvez_evite": [
+   {
+    "texto": "se incomoda com animação de aparência envelhecida e visual que causa estranheza",
+    "tema_origem": "NEG-A",
+    "bucket_origem": "negativas",
+    "tema_texto": "Animação datada e visual desagradável",
+    "rotulo_forca": "muitos"
+   },
+   {
+    "texto": "questiona continuações de franquia e decisões de premiação em animação",
+    "tema_origem": "NEG-B",
+    "bucket_origem": "negativas",
+    "tema_texto": "Toy Story 3/5, franquia e Oscar",
+    "rotulo_forca": "alguns"
+   },
+   {
+    "texto": "se irrita com protagonista egocêntrico, inseguro e mimado",
+    "tema_origem": "NEG-C",
+    "bucket_origem": "negativas",
+    "tema_texto": "Personagem principal narcisista e irritante",
+    "rotulo_forca": "alguns"
+   }
+  ],
+  "ordem_colunas": [
+   "vale_a_pena",
+   "talvez_evite"
+  ],
+  "peso": {
+   "vale_a_pena": {
+    "peso_pct": 85,
+    "peso_texto": "~85% das notas",
+    "nota_de_amostra": "amostra pequena"
+   },
+   "talvez_evite": {
+    "peso_pct": 2,
+    "peso_texto": "~2% das notas",
+    "nota_de_amostra": "amostra pequena"
+   }
+  },
+  "peso_meio": null,
+  "origem": "llm",
+  "temas_pedidos": {
+   "vale_a_pena": [
+    "POS-A",
+    "POS-B",
+    "POS-C"
+   ],
+   "talvez_evite": [
+    "NEG-A",
+    "NEG-B",
+    "NEG-C"
+   ]
+  },
+  "temas_saltados": {
+   "vale_a_pena": [],
+   "talvez_evite": []
+  },
+  "descartadas": [],
+  "sem_condicao_publicavel": [],
+  "par_desfeito": [],
+  "recusas_invalidas": [],
+  "retry": null,
+  "provider": "featherless",
+  "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "n_candidatos": 3,
+  "n_chamadas": 3,
+  "indice_escolhido": 0,
+  "candidatos": [
+   {
+    "indice": 0,
+    "n_condicoes": 6,
+    "n_flags": 0,
+    "flags": [],
+    "n_temas_cobertos": 6,
+    "n_temas_recusados": 0,
+    "n_temas_resolvidos": 6
+   },
+   {
+    "indice": 1,
+    "n_condicoes": 6,
+    "n_flags": 2,
+    "flags": [
+     "comprimento",
+     "exemplo_verbatim"
+    ],
+    "n_temas_cobertos": 6,
+    "n_temas_recusados": 0,
+    "n_temas_resolvidos": 6
+   },
+   {
+    "indice": 2,
+    "n_condicoes": 0,
+    "n_flags": 0,
+    "flags": [],
+    "n_temas_cobertos": 0,
+    "n_temas_recusados": 0,
+    "n_temas_resolvidos": 0
+   }
+  ],
+  "uso": {
+   "prompt_tokens": 11910,
+   "completion_tokens": 579,
+   "cache_hit_tokens": 0,
+   "cache_miss_tokens": 11910
+  },
+  "latencia_s": 7.54,
+  "spec_version": "1.9.51",
+  "variante": "experimento-briefing"
+ },
+ "eixos": {
+  "taxonomia_id": "ebab2667de74",
+  "margem": {
+   "lei": "lift^2 * n >= 2085136/1000000",
+   "constante_quadrada": [
+    2085136,
+    1000000
+   ],
+   "n": 21,
+   "limiar_pp": 31.51
+  },
+  "margem_lift_pp": 31.51,
+  "linhas": [
+   {
+    "eixo": "ritmo",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 3,
+      "de_n": 23,
+      "freq_pct": 13.0,
+      "lift_pp": 13.0,
+      "acima_da_margem": false,
+      "tema": "Tédio e ritmo lento",
+      "exemplo_parafraseado": "Espectadores do grupo consideram o filme entediante, com desenvolvimento morno e dificuldade em prender a atenção.",
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 0,
+      "de_n": 35,
+      "freq_pct": 0.0,
+      "lift_pp": -13.0,
+      "acima_da_margem": false,
+      "tema": "Ritmo e desenvolvimento da trama",
+      "exemplo_parafraseado": "Espectadores do grupo acham a história simples, previsível ou repetitiva, e sente que acontece pouca coisa ao longo do filme.",
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 0,
+      "de_n": 21,
+      "freq_pct": 0.0,
+      "lift_pp": -13.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "atuacao",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 0,
+      "de_n": 23,
+      "freq_pct": 0.0,
+      "lift_pp": -23.8,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 3,
+      "de_n": 35,
+      "freq_pct": 8.6,
+      "lift_pp": -15.2,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 5,
+      "de_n": 21,
+      "freq_pct": 23.8,
+      "lift_pp": 15.2,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "direcao_imagem",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 6,
+      "de_n": 23,
+      "freq_pct": 26.1,
+      "lift_pp": -8.2,
+      "acima_da_margem": false,
+      "tema": "Animação datada e visual desagradável",
+      "exemplo_parafraseado": "Reviews consideram a animação feia e envelhecida, com aparência esquisita que chega a causar incômodo em quem assiste.",
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 12,
+      "de_n": 35,
+      "freq_pct": 34.3,
+      "lift_pp": 8.2,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 5,
+      "de_n": 21,
+      "freq_pct": 23.8,
+      "lift_pp": -10.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "roteiro_estrutura",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 18,
+      "de_n": 23,
+      "freq_pct": 78.3,
+      "lift_pp": 4.0,
+      "acima_da_margem": false,
+      "tema": "Personagem principal narcisista e irritante",
+      "exemplo_parafraseado": "O protagonista é descrito como egocêntrico, inseguro e mimado, o que torna a experiência desagradável para espectadores.",
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 26,
+      "de_n": 35,
+      "freq_pct": 74.3,
+      "lift_pp": -4.0,
+      "acima_da_margem": false,
+      "tema": "Dinâmica entre os protagonistas",
+      "exemplo_parafraseado": "O grupo destaca o ciúme e a insegurança de um protagonista e a crise de identidade do outro como pontos interessantes, ainda que nem sempre convincentes.",
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 14,
+      "de_n": 21,
+      "freq_pct": 66.7,
+      "lift_pp": -11.6,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": "frequencia",
+     "medianas": "frequencia",
+     "positivas": "frequencia"
+    }
+   },
+   {
+    "eixo": "som_trilha",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 0,
+      "de_n": 23,
+      "freq_pct": 0.0,
+      "lift_pp": -17.1,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 6,
+      "de_n": 35,
+      "freq_pct": 17.1,
+      "lift_pp": 12.4,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 1,
+      "de_n": 21,
+      "freq_pct": 4.8,
+      "lift_pp": -12.4,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "tom_atmosfera",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 4,
+      "de_n": 23,
+      "freq_pct": 17.4,
+      "lift_pp": -15.9,
+      "acima_da_margem": false,
+      "tema": "Tom assustador, inadequado para crianças",
+      "exemplo_parafraseado": "O filme é visto como assustador e até perturbador para o público infantil, com elementos que remetem a terror.",
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 9,
+      "de_n": 35,
+      "freq_pct": 25.7,
+      "lift_pp": -7.6,
+      "acima_da_margem": false,
+      "tema": "Tom infantil e humor",
+      "exemplo_parafraseado": "Reviews medianas classificam o filme como infantil demais ou com piadas que não funcionam tão bem, embora outras o considerem divertido e engraçado.",
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 7,
+      "de_n": 21,
+      "freq_pct": 33.3,
+      "lift_pp": 7.6,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "impacto_emocional",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 14,
+      "de_n": 23,
+      "freq_pct": 60.9,
+      "lift_pp": 18.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 15,
+      "de_n": 35,
+      "freq_pct": 42.9,
+      "lift_pp": -18.0,
+      "acima_da_margem": false,
+      "tema": "Peso da nostalgia",
+      "exemplo_parafraseado": "Este grupo sugere que boa parte do entusiasmo pelo filme vem da memória afetiva de quem cresceu com ele, e que quem assiste sem esse filtro sente menos impacto.",
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 9,
+      "de_n": 21,
+      "freq_pct": 42.9,
+      "lift_pp": -18.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": "frequencia",
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "comparacoes",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 8,
+      "de_n": 23,
+      "freq_pct": 34.8,
+      "lift_pp": -46.2,
+      "acima_da_margem": false,
+      "tema": "Toy Story 3/5, franquia e Oscar",
+      "exemplo_parafraseado": "Reviews criticam a existência de continuações e premiações da franquia, questionando decisões de premiações de animação.",
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 23,
+      "de_n": 35,
+      "freq_pct": 65.7,
+      "lift_pp": -15.2,
+      "acima_da_margem": false,
+      "tema": "Envelhecimento da animação",
+      "exemplo_parafraseado": "Reviews medianas consideram que a computação gráfica de 1995 não envelheceu bem e que certos personagens humanos e brinquedos têm um aspecto assustador ou esquisito visto hoje.",
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 17,
+      "de_n": 21,
+      "freq_pct": 81.0,
+      "lift_pp": 15.2,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": "frequencia",
+     "positivas": "frequencia"
+    }
+   },
+   {
+    "eixo": "expectativa",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 11,
+      "de_n": 23,
+      "freq_pct": 47.8,
+      "lift_pp": -17.9,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 23,
+      "de_n": 35,
+      "freq_pct": 65.7,
+      "lift_pp": 17.9,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 6,
+      "de_n": 21,
+      "freq_pct": 28.6,
+      "lift_pp": -37.1,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "critica_social",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 8,
+      "de_n": 23,
+      "freq_pct": 34.8,
+      "lift_pp": 23.4,
+      "acima_da_margem": false,
+      "tema": "Mensagem e valores problemáticos",
+      "exemplo_parafraseado": "As reviews questionam a moral da história, apontando normalização de comportamentos egoístas e falta de representatividade feminina.",
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 4,
+      "de_n": 35,
+      "freq_pct": 11.4,
+      "lift_pp": -23.4,
+      "acima_da_margem": false,
+      "tema": "Marco histórico da animação",
+      "exemplo_parafraseado": "As reviews medianas reconhecem o valor do filme como primeiro longa inteiramente em 3D e sua importância para a história do cinema, mesmo quando não gostam dele.",
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 2,
+      "de_n": 21,
+      "freq_pct": 9.5,
+      "lift_pp": -25.3,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   }
+  ],
+  "contraste": "valorativo",
+  "rotulagem": {
+   "n_chamadas": 3,
+   "falharam": [],
+   "fora_da_taxonomia": {},
+   "houve_retentativa": []
+  },
+  "spec_version": "1.9.51",
+  "verificador": {
+   "aplicado": true,
+   "fonte": "resultado/votacao-3/consenso_verificado.jsonl",
+   "classificacao": "existente"
+  }
+ },
+ "alvo": "{\n  \"vale_a_pena\": [\n    {\n      \"texto\": \"busca o conforto de revisitar a própria infância ao reassistir a um filme querido\",\n      \"tema_origem\": \"POS-A\"\n    },\n    {\n      \"texto\": \"gosta de piadas em quantidade e diálogos que funcionam em duas leituras\",\n      \"tema_origem\": \"POS-B\"\n    },\n    {\n      \"texto\": \"se encanta com uma dupla central icônica e vozes perfeitamente escaladas para cada personagem\",\n      \"tema_origem\": \"POS-C\"\n    }\n  ],\n  \"talvez_evite\": [\n    {\n      \"texto\": \"se incomoda com animação de aparência envelhecida e visual que causa estranheza\",\n      \"tema_origem\": \"NEG-A\"\n    },\n    {\n      \"texto\": \"questiona continuações de franquia e decisões de premiação em animação\",\n      \"tema_origem\": \"NEG-B\"\n    },\n    {\n      \"texto\": \"se irrita com protagonista egocêntrico, inseguro e mimado\",\n      \"tema_origem\": \"NEG-C\"\n    }\n  ],\n  \"sem_condicao\": []\n}",
+ "motivos": [
+  "eixo_livre"
+ ],
+ "chamadas": [
+  {
+   "estagio": "alvos_rotulagem",
+   "system_sha256": "52c6ddca36b0b37a1af0ddd1971ff99bec4b24a907d2cb2bcc246037937b8a5a",
+   "user_sha256": "84d860f684e77fc08bfba3864aebc6c068fc16ce79a9b94fea411f9df0ed39ff",
+   "texto": "{\"rotulos\":[{\"tema\":\"Animação datada e visual desagradável\",\"eixo\":\"direcao_imagem\"},{\"tema\":\"Toy Story 3/5, franquia e Oscar\",\"eixo\":\"comparacoes\"},{\"tema\":\"Personagem principal narcisista e irritante\",\"eixo\":\"roteiro_estrutura\"},{\"tema\":\"Tom assustador, inadequado para crianças\",\"eixo\":\"tom_atmosfera\"},{\"tema\":\"Mensagem e valores problemáticos\",\"eixo\":\"critica_social\"},{\"tema\":\"Tédio e ritmo lento\",\"eixo\":\"ritmo\"}]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 809,
+    "completion_tokens": 142
+   },
+   "ts": "2027-01-01T09:42:01+00:00"
+  },
+  {
+   "estagio": "alvos_rotulagem",
+   "system_sha256": "52c6ddca36b0b37a1af0ddd1971ff99bec4b24a907d2cb2bcc246037937b8a5a",
+   "user_sha256": "0a44b1988670e1e685fd92e7ed25f06ccaba6c26f3ecd9c3dde73225eedf79f9",
+   "texto": "{\"rotulos\":[{\"tema\":\"Envelhecimento da animação\",\"eixo\":\"comparacoes\"},{\"tema\":\"Peso da nostalgia\",\"eixo\":\"impacto_emocional\"},{\"tema\":\"Marco histórico da animação\",\"eixo\":\"critica_social\"},{\"tema\":\"Ritmo e desenvolvimento da trama\",\"eixo\":\"ritmo\"},{\"tema\":\"Tom infantil e humor\",\"eixo\":\"tom_atmosfera\"},{\"tema\":\"Dinâmica entre os protagonistas\",\"eixo\":\"roteiro_estrutura\"}]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 789,
+    "completion_tokens": 122
+   },
+   "ts": "2027-01-01T09:42:03+00:00"
+  },
+  {
+   "estagio": "alvos_rotulagem",
+   "system_sha256": "52c6ddca36b0b37a1af0ddd1971ff99bec4b24a907d2cb2bcc246037937b8a5a",
+   "user_sha256": "f9644ee7971a7c6295021f8e9f72b6a5cf0de53fd7a364589436776f06962f2b",
+   "texto": "{\"rotulos\":[\"{\\\"tema\\\": \\\"Nostalgia e valor afetivo\\\", \\\"eixo\\\": \\\"impacto_emocional\\\"}\",\"{\\\"tema\\\": \\\"Humor e roteiro\\\", \\\"eixo\\\": \\\"roteiro_estrutura\\\"}\",\"{\\\"tema\\\": \\\"Personagens e atuações de voz\\\", \\\"eixo\\\": \\\"atuacao\\\"}\",\"{\\\"tema\\\": \\\"Animação e pioneirismo técnico\\\", \\\"eixo\\\": \\\"direcao_imagem\\\"}\",\"{\\\"tema\\\": \\\"Amizade, ciúme e identidade\\\", \\\"eixo\\\": \\\"roteiro_estrutura\\\"}\",\"{\\\"tema\\\": \\\"Personagens marcantes e divertidos\\\", \\\"eixo\\\": \\\"roteiro_estrutura\\\"}\"]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 802,
+    "completion_tokens": 176
+   },
+   "ts": "2027-01-01T09:42:06+00:00"
+  },
+  {
+   "estagio": "alvos_condicoes",
+   "system_sha256": "5b26a80bde5092069efe16c8c4e2ba3a80ef9588bd6a157523be74e90b390d8c",
+   "user_sha256": "82cf1c1808bb8222ecdd59cfa8df5209fd1b18f29b207e20959ed2221b7034b6",
+   "texto": "{\"vale_a_pena\":[{\"texto\":\"busca o conforto de revisitar a própria infância ao reassistir a um filme querido\",\"tema_origem\":\"POS-A\"},{\"texto\":\"gosta de piadas em quantidade e diálogos que funcionam em duas leituras\",\"tema_origem\":\"POS-B\"},{\"texto\":\"se encanta com uma dupla central icônica e vozes perfeitamente escaladas para cada personagem\",\"tema_origem\":\"POS-C\"}],\"talvez_evite\":[{\"texto\":\"se incomoda com animação de aparência envelhecida e visual que causa estranheza\",\"tema_origem\":\"NEG-A\"},{\"texto\":\"questiona continuações de franquia e decisões de premiação em animação\",\"tema_origem\":\"NEG-B\"},{\"texto\":\"se irrita com protagonista egocêntrico, inseguro e mimado\",\"tema_origem\":\"NEG-C\"}],\"sem_condicao\":[]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 3970,
+    "completion_tokens": 231
+   },
+   "ts": "2027-01-01T09:42:08+00:00"
+  },
+  {
+   "estagio": "alvos_condicoes",
+   "system_sha256": "5b26a80bde5092069efe16c8c4e2ba3a80ef9588bd6a157523be74e90b390d8c",
+   "user_sha256": "82cf1c1808bb8222ecdd59cfa8df5209fd1b18f29b207e20959ed2221b7034b6",
+   "texto": "{\"vale_a_pena\":[{\"texto\":\"busca o reconfortante prazer de revisitar a própria infância ao rever o filme\",\"tema_origem\":\"POS-A\"},{\"texto\":\"aprecia diálogos com dupla leitura e piadas que funcionam para crianças e adultos\",\"tema_origem\":\"POS-B\"},{\"texto\":\"se interessa por uma dupla central icônica com escalação de voz certeira para cada personagem\",\"tema_origem\":\"POS-C\"}],\"talvez_evite\":[{\"texto\":\"se incomoda com animação envelhecida e de aparência esquisita\",\"tema_origem\":\"NEG-A\"},{\"texto\":\"se irrita com continuações e com decisões de premiações de animação\",\"tema_origem\":\"NEG-B\"},{\"texto\":\"se desagrada com protagonista egocêntrico, inseguro e mimado\",\"tema_origem\":\"NEG-C\"}],\"sem_condicao\":[]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 3970,
+    "completion_tokens": 227
+   },
+   "ts": "2027-01-01T09:42:11+00:00"
+  },
+  {
+   "estagio": "alvos_condicoes",
+   "system_sha256": "5b26a80bde5092069efe16c8c4e2ba3a80ef9588bd6a157523be74e90b390d8c",
+   "user_sha256": "82cf1c1808bb8222ecdd59cfa8df5209fd1b18f29b207e20959ed2221b7034b6",
+   "texto": "{\"vale_a_pena\":[\"tema_origem:POS-A\",\"texto:procura o reconforto de revisitar a própria infância ao rever o filme\",\"tema_origem:POS-B\",\"texto:aprecia piadas em sequência e diálogos que funcionam para crianças e adultos\",\"tema_origem:POS-C\",\"texto:valoriza uma dupla central icônica com escalação de voz certeira para cada personagem\"],\"talvez_evite\":[],\"sem_condicao\":[]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 3970,
+    "completion_tokens": 121
+   },
+   "ts": "2027-01-01T09:42:13+00:00"
+  }
+ ],
+ "n_chamadas": 6
+}

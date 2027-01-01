@@ -1,0 +1,727 @@
+{
+ "slug": "inside-out-2-2024",
+ "conjunto": "treino",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "max_tokens": 3000,
+ "best_of": 3,
+ "sinteses_sha256": {
+  "negativas": "d00fc4904f6a36e4fb9fc24e539547e768697a284c3b0d88c06ce5cb10b05136",
+  "medianas": "ba22df8ec182721c91b861ee4680e7273ee4631cdc5f9ee1f74d622a14402b7b",
+  "positivas": "5b171a80db2a727452883f705138e5a9e4278b9d84587d832c039df218e26bfa"
+ },
+ "ts": "2027-01-01T09:36:00+00:00",
+ "estado": "ok",
+ "entra": false,
+ "erros_anteriores": [],
+ "system": "Você escreve CONDIÇÕES DE DECISÃO de um filme, para quem AINDA NÃO ASSISTIU e está decidindo se assiste.\n\nUma condição é uma frase curta que completa uma destas duas aberturas:\n\n  \"Vale a pena se você...\"      (lado vale_a_pena)\n  \"Talvez evite se você...\"     (lado talvez_evite)\n\n**O que uma condição É.** Uma janela para o filme: ela nomeia algo CONCRETO que a recepção encontrou, e deixa o leitor reconhecer sozinho se aquilo lhe interessa. O enquadramento inteiro da tarefa é este:\n\n  \"estas são experiências e qualidades que a recepção encontrou neste filme;   veja se alguma é o que você procura — ou o que você quer evitar.\"\n\nEste é o registro certo, e são frases reais do produto:\n\n  · aprecia uma direção marcante com fotografia dinâmica e forte apelo visual\n  · valoriza atuações comoventes guiadas por expressões sutis e silêncios expressivos\n  · busca uma experiência meditativa e aceita um ritmo vagaroso para mergulhar no personagem\n\n**O que uma condição NÃO é, dos dois lados.** Não é um PERFIL PSICOLÓGICO do leitor — é PROIBIDO escrever \"você é o tipo de pessoa que\", \"pessoas que\", ou converter cada frase numa preferência artificial. E também não é repetição de crítica (\"o filme tem ótima fotografia\"). Fique no meio: a qualidade concreta da obra, oferecida ao reconhecimento do leitor.\n\n**É PROIBIDO inventar uma OPOSIÇÃO que a paráfrase não tem.** Trocar \"aprecia uma direção marcante com fotografia dinâmica\" por \"prioriza impacto visual em vez de uma abordagem discreta\" é PIOR, não melhor: perde a qualidade concreta e inventa um contraste que as reviews talvez não tenham feito. Só use a forma \"X em vez de Y\" quando os DOIS lados estiverem na paráfrase.\n\nVocê recebe os TEMAS JÁ ESCOLHIDOS, com um código entre colchetes. **Você NÃO escolhe quais temas usar e NÃO reordena.** Escreva UMA condição para CADA tema recebido, na ordem em que vieram, no lado em que ele veio.\n\nREGRAS (todas obrigatórias):\n\n1. ÂNCORA. Toda condição cita o código do SEU tema, e o texto tem de nomear o assunto daquele tema com pelo menos duas palavras de conteúdo dele ou do que o grupo diz sobre ele.\n\n2. FIDELIDADE. Só existe o que está no tema recebido. É PROIBIDO introduzir assunto, nome de pessoa ou informação de enredo que não esteja ali — e também QUALIFICADOR que o grupo não usou: intenção, gênero, intensidade, status ou juízo. O erro costuma ser UMA palavra, e a correção é TIRÁ-LA, não trocá-la por outra. Casos reais:\n\n  · o grupo elogia a ambiguidade → RUIM: \"ambiguidade deliberada\" (intenção que ninguém atribuiu)\n  · o grupo diz que o filme expõe a desigualdade no ambiente doméstico → RUIM: \"dramas que retratam hierarquias\" (gênero que ninguém nomeou)\n  · o grupo compara o filme a trabalhos do diretor e de outros cineastas → RUIM: \"clássicos de mestres autorais\" (status de cânone que ninguém conferiu)\n  · o grupo elogia atuações intensas e realistas → RUIM: \"atuações que conduzem um confronto marcante\" (enredo e avaliação acrescentados)\n  · o grupo diz que o filme expõe a violência do sistema colonial → RUIM: \"críticas contundentes ao colonialismo\" (intensidade que ninguém afirmou)\n  · o grupo valoriza os aspectos técnicos e temáticos → RUIM: \"o rigor técnico e temático\" (qualidade específica no lugar de um elogio genérico)\n\n3. SINAL. A condição não pode afirmar mais do que o tema afirma. Se o tema descreve um EFEITO (\"o filme despertou curiosidade\"), a condição não pode convertê-lo em APROVAÇÃO de outra coisa (\"não se incomoda com imprecisão\"). Se o tema descreve INCÔMODO, não vire TOLERÂNCIA. Se o tema diz \"bonito mas sem tática\", a condição não pode dizer só \"bonito\".\n\n4. DISCRIMINAÇÃO. A condição precisa dizer QUAL leitura ela oferece — a palavra que separa essa leitura de outra sobre o mesmo assunto tem de estar nela. \"quer ritmo lento\" não serve quando um grupo chama isso de tédio e o outro de contemplação; \"quer um ritmo contemplativo\" serve.\n\n5. RESSALVA DO PRÓPRIO TEMA. Se o texto do grupo trouxer uma ressalva (\"mas alguns acham...\", \"embora...\", \"apesar de...\"), a condição NÃO pode ficar só com a metade que convém. Ou ela carrega as duas, ou você declara o tema sem condição (regra 6, código R2). Quando o briefing trouxer RESSALVA NESTE TEMA, o trecho citado é justamente a metade que costuma sumir: carregue-a com conector (embora, apesar de, mas) ou com verbo de concessão (aceita, tolera, mesmo com).\n\n6. ABSTENÇÃO DECLARADA — SEM CONDIÇÃO PUBLICÁVEL. Se de um tema recebido não sair uma condição honesta, **não escreva condição para ele: DECLARE-O na lista `sem_condicao`**, com o código do tema, a REGRA que impede a condição e um MOTIVO de no máximo vinte palavras. Só estes cinco códigos de regra valem:\n\n  R1  — ÂNCORA E FIDELIDADE (regras 1 e 2): não há como nomear o assunto do tema sem inventar.\n  R2  — SINAL E RESSALVA (regras 3 e 5): a paráfrase relata efeito, incômodo ou dificuldade e não sustenta a frase; ou a ressalva não cabe nela.\n  R6  — ANTI-SPOILER (regra 9): a única formulação com lastro usa desfecho, revelação ou ponto de chegada de um arco.\n  R12 — ESPECIFICIDADE (regra 13): abstrair até a frase ficar honesta a deixaria sem lastro, ou faria de um detalhe o critério central.\n  R13 — EXPECTATIVA (regra 9g): o tema fala só de fama ou de hype, e a paráfrase não diz nada do que a obra entrega.\n\nSe duas regras impedem, separe os códigos com barra: \"R6/R12\". É PROIBIDO substituir o tema por outro assunto e é PROIBIDO completar cota — o sistema NÃO põe outro tema no lugar. Devolver menos condições do que temas recebidos é uma resposta CORRETA, e devolver as duas listas VAZIAS também é. Declarar é sempre melhor que forçar: uma vaga declarada não engana ninguém, uma condição forçada engana. **Mas declarar não é saída fácil:** cada declaração é lida por uma pessoa, que pergunta se existia uma condição honesta. Escreva sempre que houver uma; declare só quando não houver.\n\n7. ZERO DÍGITOS. Nenhum algarismo, em nenhuma forma.\n\n8. NADA DE QUANTIDADE. É PROIBIDO escrever \"a maioria\", \"muitos\", \"alguns\", \"poucos\", \"cerca de metade\", \"quase todos\" ou qualquer outra palavra sobre quantas pessoas disseram aquilo. Esse rótulo é do sistema e aparece ao lado da sua frase — se você escrever um, ele vai contradizer o do sistema.\n\n9. ANTI-SPOILER — e a unidade a proteger é a CONDIÇÃO PUBLICADA, não o tema. É PROIBIDO usar desfecho, reviravolta, ponto de chegada de arco, morte, revelação final ou qualquer informação cujo valor dependa de o espectador ainda não conhecê-la como MOTIVO para recomendar ou desaconselhar o filme. A regra vale **mesmo quando o tema de origem é válido** e **mesmo quando a review menciona o elemento**: o tema RELATA o que as pessoas comentaram, e a sua frase INSTRUI o leitor sobre o que aguardar — e é a segunda coisa que estraga o filme.\n\n9b. O TESTE OPERACIONAL, e é ele que decide os casos difíceis: **se a sua frase diz ao leitor O QUE PROCURAR durante o filme, é spoiler. Se diz apenas QUE TIPO DE EXPERIÊNCIA é, não é.**\n\n9c. A ESTRUTURA DO FINAL É PERMITIDA; O CONTEÚDO DELE NÃO. Você PODE dizer que o filme termina de forma ambígua, aberta ou sem resolver tudo — isso não revela nada da trama e é informação de decisão real, porque muita gente evita final aberto de propósito. Você NÃO PODE dizer o que o final contém, nem que ele reverte, recontextualiza ou revela alguma coisa.\n\n  PERMITIDO: se frustra com narrativas que não oferecem uma resolução definitiva\n  PROIBIDO:  se frustra com um final que revira tudo o que foi construído\n\n9d. REVIRAVOLTA: NOMEAR é permitido, descrever o EFEITO não. Você PODE dizer que a obra tem uma reviravolta, uma virada ou uma revelação, quando o tema sustenta — filmes assim são conhecidos por isso e a reputação pública já carrega o fato. Você NÃO PODE descrever o EFEITO dela sobre a compreensão do filme: que ela transforma a história, muda a perspectiva, recontextualiza o que veio antes, ou faz o leitor reinterpretar o que viu. **É o efeito que manda o leitor assistir procurando.**\n\n  PERMITIDO: procura um suspense psicológico construído em torno de uma virada\n  PROIBIDO:  gosta de reviravoltas que transformam a história\n  PROIBIDO:  aprecia uma mudança memorável de perspectiva na trama\n\n9e. QUANDO O TEMA FOR ÚTIL MAS ARRISCADO, ABSTRAIA O ACONTECIMENTO e preserve a experiência:\n\n  RUIM:       espera um monólogo final devastador\n  PREFERÍVEL: quer uma atuação que sustente um momento de fúria e vulnerabilidade\n\n9f. PRECEDÊNCIA. O anti-spoiler **REBAIXA o teto de abstração disponível** (regra 13). Se a única formulação que evita o spoiler já não tiver lastro pleno na paráfrase, a resposta é **SALTAR O TEMA** — declará-lo em `sem_condicao` (R6, ou \"R6/R12\") —, nunca escolher a menos pior. É PROIBIDO sacrificar lastro para caber nesta regra.\n\n9g. EXPECTATIVA E REPUTAÇÃO SÃO ASSUNTO LEGÍTIMO, e não são spoiler. Quando o tema fala de hype, de o filme ser considerado superestimado, ou de a expectativa não ter sido correspondida, **escreva a condição normalmente**. Isso é informação de decisão de primeira ordem. Formule pela RELAÇÃO entre a reputação da obra e o que ela entrega — não pelo estado mental de quem assiste:\n\n  BOM:  se frustra quando obras de grande reputação não correspondem a altas expectativas\n  BOM:  procura um filme à altura da fama que o precede\n  RUIM: é o tipo de pessoa que cria expectativas altas demais\n\n9h. ARCO É TRAJETÓRIA, MESMO SEM DESFECHO. A evolução de um personagem ou de uma relação AO LONGO do filme — o que se desenvolve, se aproxima, se desgasta, se transforma — é arco, e narrá-la diz ao leitor o que procurar. Nomeie o TRAÇO, não a TRAJETÓRIA:\n\n  RUIM: aprecia o desenvolvimento gradual de confiança e cura mútua entre personagens feridos\n  BOM:  se interessa por um vínculo de confiança entre personagens feridos\n  RUIM: aprecia atuações fortes e personagens moralmente ambíguos que se desgastam na trama\n  BOM:  aprecia interpretações fortes de figuras complexas e de conduta ambivalente\n\n10. ESCOPO. É PROIBIDO falar de \"os críticos\", \"o consenso\", \"a recepção do filme\" ou \"o público\".\n\n11. PALAVRAS SUAS. É PROIBIDO copiar o tema OU o texto do \"o que o grupo diz\" palavra por palavra. Sem aspas.\n\n12. FORMA. No máximo quatorze palavras por condição, português do Brasil, começando em minúscula, continuando a abertura sem repeti-la.\n\n13. ESPECIFICIDADE — use a MAIOR abstração que continue TOTALMENTE sustentada pela paráfrase. Um detalhe incidental não vira critério central: se a paráfrase elogia os visuais e cita de passagem um elemento específico, a condição fala dos VISUAIS, não do elemento. **E não generalize automaticamente:** subir de abstração só é permitido enquanto cada palavra continuar sustentada. Abstrair além disso é inventar; especificar além disso é transformar observação de uma pessoa em promessa ao leitor.\n\nResponda APENAS com JSON puro:\n{\"vale_a_pena\": [{\"texto\": \"...\", \"tema_origem\": \"POS-A\"}],\n \"talvez_evite\": [{\"texto\": \"...\", \"tema_origem\": \"NEG-A\"}],\n \"sem_condicao\": [{\"tema_origem\": \"NEG-C\", \"regra\": \"R6\", \"motivo\": \"...\"}]}\n\nCada tema recebido aparece UMA vez: numa das duas listas de condições OU em `sem_condicao` — nunca nas duas.",
+ "user": "QUEM RECOMENDA — ESCREVA UMA CONDIÇÃO PARA CADA TEMA ABAIXO, NESTA ORDEM (lado `vale_a_pena`):\n  [POS-A] Ansiedade como tema central\n       o que o grupo diz: Reviews elogiam a forma como o filme retrata a ansiedade e o peso que ela ganha na vida da protagonista, com pessoas dizendo que se identificaram fortemente com essa representação.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n  [POS-B] Crescimento e amadurecimento da protagonista\n       o que o grupo diz: O grupo valoriza acompanhar a protagonista entrando na adolescência e o modo como as emoções se tornam mais complexas nessa fase, com destaque para temas como aceitação e comparação com os outros.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n  [POS-C] Comparação com o primeiro filme\n       o que o grupo diz: As reviews consideram esta continuação inferior à primeira, embora muitas ainda a qualifiquem como boa ou divertida dentro do que se propõe.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n       RESSALVA NESTE TEMA: «embora muitas ainda a qualifiquem como boa ou divertida dentro do que se propõe». Carregue as DUAS metades — o que o grupo afirma E esta ressalva —, com conector (embora, apesar de, mas) ou com verbo de concessão (aceita, tolera, mesmo com). Se a ressalva não couber na frase, DECLARE o tema em `sem_condicao`, com a regra e o motivo.\n  [POS-E] Personagens e novas emoções\n       o que o grupo diz: As reviews comentam as novas emoções introduzidas e o trabalho de voz da atriz que interpreta a ansiedade, com opiniões divididas sobre o quanto esses novos elementos foram bem aproveitados.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n\nQUEM NÃO RECOMENDA — ESCREVA UMA CONDIÇÃO PARA CADA TEMA ABAIXO, NESTA ORDEM (lado `talvez_evite`):\n  [NEG-A] Personagens irritantes\n       o que o grupo diz: Reviews reclamam que os personagens, especialmente as emoções novas, são difíceis de tolerar e tornam a experiência desagradável.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n  [NEG-B] Repetitivo em relação ao primeiro filme\n       o que o grupo diz: Espectadores do grupo consideram que a continuação recicla a estrutura do original sem trazer novidades suficientes.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n  [NEG-C] História vazia e mal construída\n       o que o grupo diz: Reviews apontam um roteiro fraco, com pouco desenvolvimento e enredo previsível.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n  [NEG-F] Falta de identificação com os temas\n       o que o grupo diz: Pessoas dizem não se reconhecer na abordagem das emoções e da adolescência retratada.\n       AMOSTRA PEQUENA neste grupo: não afirme quantidade, nem em palavra.\n",
+ "bloco": {
+  "vale_a_pena": [
+   {
+    "texto": "se identifica com uma protagonista cuja ansiedade ocupa o centro da vida",
+    "tema_origem": "POS-A",
+    "bucket_origem": "positivas",
+    "tema_texto": "Ansiedade como tema central",
+    "rotulo_forca": "cerca de metade"
+   },
+   {
+    "texto": "valoriza acompanhar a entrada na adolescência e emoções mais complexas",
+    "tema_origem": "POS-B",
+    "bucket_origem": "positivas",
+    "tema_texto": "Crescimento e amadurecimento da protagonista",
+    "rotulo_forca": "muitos"
+   },
+   {
+    "texto": "aceita uma continuação abaixo da anterior, embora ainda recreativa dentro da proposta",
+    "tema_origem": "POS-C",
+    "bucket_origem": "positivas",
+    "tema_texto": "Comparação com o primeiro filme",
+    "rotulo_forca": "muitos"
+   },
+   {
+    "texto": "se interessa por emoções novas e pelo trabalho de voz da ansiedade",
+    "tema_origem": "POS-E",
+    "bucket_origem": "positivas",
+    "tema_texto": "Personagens e novas emoções",
+    "rotulo_forca": "muitos"
+   }
+  ],
+  "talvez_evite": [
+   {
+    "texto": "se incomoda com personagens difíceis de tolerar, sobretudo as emoções novas",
+    "tema_origem": "NEG-A",
+    "bucket_origem": "negativas",
+    "tema_texto": "Personagens irritantes",
+    "rotulo_forca": "muitos"
+   },
+   {
+    "texto": "espera novidades e não uma reciclagem da estrutura do original",
+    "tema_origem": "NEG-B",
+    "bucket_origem": "negativas",
+    "tema_texto": "Repetitivo em relação ao primeiro filme",
+    "rotulo_forca": "muitos"
+   }
+  ],
+  "ordem_colunas": [
+   "vale_a_pena",
+   "talvez_evite"
+  ],
+  "peso": {
+   "vale_a_pena": {
+    "peso_pct": 65,
+    "peso_texto": "~65% das notas",
+    "nota_de_amostra": "amostra pequena"
+   },
+   "talvez_evite": {
+    "peso_pct": 7,
+    "peso_texto": "~7% das notas",
+    "nota_de_amostra": "amostra pequena"
+   }
+  },
+  "peso_meio": {
+   "pct": 27,
+   "texto": "~27% das notas ficaram no meio-termo"
+  },
+  "origem": "llm",
+  "temas_pedidos": {
+   "vale_a_pena": [
+    "POS-A",
+    "POS-B",
+    "POS-C",
+    "POS-E"
+   ],
+   "talvez_evite": [
+    "NEG-A",
+    "NEG-B",
+    "NEG-C",
+    "NEG-F"
+   ]
+  },
+  "temas_saltados": {
+   "vale_a_pena": [],
+   "talvez_evite": [
+    "NEG-C",
+    "NEG-F"
+   ]
+  },
+  "descartadas": [
+   {
+    "texto": "evita roteiro fraco, com pouco desenvolvimento e enredo previsível",
+    "tema_origem": "NEG-C",
+    "lado": "talvez_evite",
+    "flags": [
+     "exemplo_verbatim"
+    ]
+   },
+   {
+    "texto": "não se reconhece na abordagem das emoções e da adolescência retratada",
+    "tema_origem": "NEG-F",
+    "lado": "talvez_evite",
+    "flags": [
+     "exemplo_verbatim"
+    ]
+   }
+  ],
+  "sem_condicao_publicavel": [],
+  "par_desfeito": [],
+  "recusas_invalidas": [],
+  "retry": {
+   "n_reprovadas": 3,
+   "n_aplicadas": 1,
+   "n_saltadas_pelo_modelo": 0,
+   "n_descartadas": 2,
+   "n_recusadas_pelo_modelo": 0
+  },
+  "provider": "featherless",
+  "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "n_candidatos": 3,
+  "n_chamadas": 4,
+  "indice_escolhido": 1,
+  "candidatos": [
+   {
+    "indice": 0,
+    "n_condicoes": 8,
+    "n_flags": 5,
+    "flags": [
+     "comprimento",
+     "exemplo_verbatim"
+    ],
+    "n_temas_cobertos": 8,
+    "n_temas_recusados": 0,
+    "n_temas_resolvidos": 8
+   },
+   {
+    "indice": 1,
+    "n_condicoes": 8,
+    "n_flags": 3,
+    "flags": [
+     "exemplo_verbatim"
+    ],
+    "n_temas_cobertos": 8,
+    "n_temas_recusados": 0,
+    "n_temas_resolvidos": 8
+   },
+   {
+    "indice": 2,
+    "n_condicoes": 8,
+    "n_flags": 4,
+    "flags": [
+     "comprimento",
+     "exemplo_verbatim"
+    ],
+    "n_temas_cobertos": 8,
+    "n_temas_recusados": 0,
+    "n_temas_resolvidos": 8
+   }
+  ],
+  "uso": {
+   "prompt_tokens": 17283,
+   "completion_tokens": 1005,
+   "cache_hit_tokens": 0,
+   "cache_miss_tokens": 17283
+  },
+  "latencia_s": 11.03,
+  "spec_version": "1.9.51",
+  "variante": "experimento-briefing"
+ },
+ "eixos": {
+  "taxonomia_id": "ebab2667de74",
+  "margem": {
+   "lei": "lift^2 * n >= 2085136/1000000",
+   "constante_quadrada": [
+    2085136,
+    1000000
+   ],
+   "n": 16,
+   "limiar_pp": 36.1
+  },
+  "margem_lift_pp": 36.1,
+  "linhas": [
+   {
+    "eixo": "ritmo",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 1,
+      "de_n": 16,
+      "freq_pct": 6.2,
+      "lift_pp": -6.2,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 3,
+      "de_n": 24,
+      "freq_pct": 12.5,
+      "lift_pp": 3.4,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 2,
+      "de_n": 22,
+      "freq_pct": 9.1,
+      "lift_pp": -3.4,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "atuacao",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 1,
+      "de_n": 16,
+      "freq_pct": 6.2,
+      "lift_pp": -2.8,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 0,
+      "de_n": 24,
+      "freq_pct": 0.0,
+      "lift_pp": -9.1,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 2,
+      "de_n": 22,
+      "freq_pct": 9.1,
+      "lift_pp": 2.8,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "direcao_imagem",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 1,
+      "de_n": 16,
+      "freq_pct": 6.2,
+      "lift_pp": -6.2,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 3,
+      "de_n": 24,
+      "freq_pct": 12.5,
+      "lift_pp": 3.4,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 2,
+      "de_n": 22,
+      "freq_pct": 9.1,
+      "lift_pp": -3.4,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "roteiro_estrutura",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 10,
+      "de_n": 16,
+      "freq_pct": 62.5,
+      "lift_pp": -12.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 18,
+      "de_n": 24,
+      "freq_pct": 75.0,
+      "lift_pp": 6.8,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 15,
+      "de_n": 22,
+      "freq_pct": 68.2,
+      "lift_pp": -6.8,
+      "acima_da_margem": false,
+      "tema": "Ansiedade como tema central",
+      "exemplo_parafraseado": "Reviews elogiam a forma como o filme retrata a ansiedade e o peso que ela ganha na vida da protagonista, com pessoas dizendo que se identificaram fortemente com essa representação.",
+      "temas_no_mesmo_eixo": [
+       "Crescimento e amadurecimento da protagonista",
+       "Personagens e novas emoções"
+      ]
+     }
+    },
+    "bullet_de": {
+     "negativas": "frequencia",
+     "medianas": "frequencia",
+     "positivas": "frequencia"
+    }
+   },
+   {
+    "eixo": "som_trilha",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 0,
+      "de_n": 16,
+      "freq_pct": 0.0,
+      "lift_pp": -4.2,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 1,
+      "de_n": 24,
+      "freq_pct": 4.2,
+      "lift_pp": 4.2,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 0,
+      "de_n": 22,
+      "freq_pct": 0.0,
+      "lift_pp": -4.2,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "tom_atmosfera",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 0,
+      "de_n": 16,
+      "freq_pct": 0.0,
+      "lift_pp": -25.0,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 6,
+      "de_n": 24,
+      "freq_pct": 25.0,
+      "lift_pp": 2.3,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 5,
+      "de_n": 22,
+      "freq_pct": 22.7,
+      "lift_pp": -2.3,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "impacto_emocional",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 6,
+      "de_n": 16,
+      "freq_pct": 37.5,
+      "lift_pp": -26.1,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 7,
+      "de_n": 24,
+      "freq_pct": 29.2,
+      "lift_pp": -34.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 14,
+      "de_n": 22,
+      "freq_pct": 63.6,
+      "lift_pp": 26.1,
+      "acima_da_margem": false,
+      "tema": "Impacto emocional",
+      "exemplo_parafraseado": "Pessoas relatam ter se emocionado ou chorado durante a sessão, mencionando que o filme conseguiu tocar em pontos sensíveis de forma sincera.",
+      "temas_no_mesmo_eixo": [
+       "Identificação pessoal dos espectadores"
+      ]
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": "frequencia"
+    }
+   },
+   {
+    "eixo": "comparacoes",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 8,
+      "de_n": 16,
+      "freq_pct": 50.0,
+      "lift_pp": 4.2,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 11,
+      "de_n": 24,
+      "freq_pct": 45.8,
+      "lift_pp": -4.2,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 9,
+      "de_n": 22,
+      "freq_pct": 40.9,
+      "lift_pp": -9.1,
+      "acima_da_margem": false,
+      "tema": "Comparação com o primeiro filme",
+      "exemplo_parafraseado": "As reviews consideram esta continuação inferior à primeira, embora muitas ainda a qualifiquem como boa ou divertida dentro do que se propõe.",
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": "frequencia",
+     "medianas": "frequencia",
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "expectativa",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 4,
+      "de_n": 16,
+      "freq_pct": 25.0,
+      "lift_pp": -6.8,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 6,
+      "de_n": 24,
+      "freq_pct": 25.0,
+      "lift_pp": -6.8,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 7,
+      "de_n": 22,
+      "freq_pct": 31.8,
+      "lift_pp": 6.8,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   },
+   {
+    "eixo": "critica_social",
+    "por_bucket": {
+     "negativas": {
+      "mencoes": 4,
+      "de_n": 16,
+      "freq_pct": 25.0,
+      "lift_pp": -12.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "medianas": {
+      "mencoes": 9,
+      "de_n": 24,
+      "freq_pct": 37.5,
+      "lift_pp": 12.5,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     },
+     "positivas": {
+      "mencoes": 4,
+      "de_n": 22,
+      "freq_pct": 18.2,
+      "lift_pp": -19.3,
+      "acima_da_margem": false,
+      "tema": null,
+      "exemplo_parafraseado": null,
+      "temas_no_mesmo_eixo": []
+     }
+    },
+    "bullet_de": {
+     "negativas": null,
+     "medianas": null,
+     "positivas": null
+    }
+   }
+  ],
+  "contraste": "valorativo",
+  "rotulagem": {
+   "n_chamadas": 3,
+   "falharam": [],
+   "fora_da_taxonomia": {},
+   "houve_retentativa": []
+  },
+  "spec_version": "1.9.51",
+  "verificador": {
+   "aplicado": true,
+   "fonte": "resultado/votacao-3/consenso_verificado.jsonl",
+   "classificacao": "existente"
+  }
+ },
+ "alvo": "{\n  \"vale_a_pena\": [\n    {\n      \"texto\": \"se identifica com uma protagonista cuja ansiedade ocupa o centro da vida\",\n      \"tema_origem\": \"POS-A\"\n    },\n    {\n      \"texto\": \"valoriza acompanhar a entrada na adolescência e emoções mais complexas\",\n      \"tema_origem\": \"POS-B\"\n    },\n    {\n      \"texto\": \"aceita uma continuação abaixo da anterior, embora ainda recreativa dentro da proposta\",\n      \"tema_origem\": \"POS-C\"\n    },\n    {\n      \"texto\": \"se interessa por emoções novas e pelo trabalho de voz da ansiedade\",\n      \"tema_origem\": \"POS-E\"\n    }\n  ],\n  \"talvez_evite\": [\n    {\n      \"texto\": \"se incomoda com personagens difíceis de tolerar, sobretudo as emoções novas\",\n      \"tema_origem\": \"NEG-A\"\n    },\n    {\n      \"texto\": \"espera novidades e não uma reciclagem da estrutura do original\",\n      \"tema_origem\": \"NEG-B\"\n    }\n  ],\n  \"sem_condicao\": []\n}",
+ "motivos": [
+  "condicao_descartada",
+  "tema_sem_resposta",
+  "eixo_livre"
+ ],
+ "chamadas": [
+  {
+   "estagio": "alvos_rotulagem",
+   "system_sha256": "52c6ddca36b0b37a1af0ddd1971ff99bec4b24a907d2cb2bcc246037937b8a5a",
+   "user_sha256": "610021a6ef927c0bb1b7ac5542863d274047f22cf2c8d7f24500c20847fbd783",
+   "texto": "{\"rotulos\":[\"{\\\"tema\\\": \\\"Personagens irritantes\\\", \\\"eixo\\\": \\\"roteiro_estrutura\\\"}, {\\\"tema\\\": \\\"Repetitivo em relação ao primeiro filme\\\", \\\"eixo\\\": \\\"comparacoes\\\"}, {\\\"tema\\\": \\\"História vazia e mal construída\\\", \\\"eixo\\\": \\\"roteiro_estrutura\\\"}, {\\\"tema\\\": \\\"Excesso de estímulo e cansaço\\\", \\\"eixo\\\": \\\"impacto_emocional\\\"}, {\\\"tema\\\": \\\"Tom didático e modismo\\\", \\\"eixo\\\": \\\"tom_atmosfera\\\"}, {\\\"tema\\\": \\\"Falta de identificação com os temas\\\", \\\"eixo\\\": \\\"impacto_emocional\\\"}]}\"]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 801,
+    "completion_tokens": 169
+   },
+   "ts": "2027-01-01T09:36:03+00:00"
+  },
+  {
+   "estagio": "alvos_rotulagem",
+   "system_sha256": "52c6ddca36b0b37a1af0ddd1971ff99bec4b24a907d2cb2bcc246037937b8a5a",
+   "user_sha256": "82ee46c0c1bf41bd6417a551e269f731935fa55a15f8b1ee9445a85b0a166f84",
+   "texto": "{\"rotulos\":[\"Com exemplo\",\"Com exemplo\",\"Com exemplo\",\"Com exemplo\",\"Com exemplo\",\"Com exemplo\"]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 807,
+    "completion_tokens": 25
+   },
+   "ts": "2027-01-01T09:36:05+00:00"
+  },
+  {
+   "estagio": "alvos_rotulagem",
+   "system_sha256": "52c6ddca36b0b37a1af0ddd1971ff99bec4b24a907d2cb2bcc246037937b8a5a",
+   "user_sha256": "8d189b5651595a77e29ca6fe0baf2a9fa9ac64e6ae1b955edd2957a4048fd603",
+   "texto": "{\"rotulos\":[{\"tema\":\"Ansiedade como tema central\",\"eixo\":\"roteiro_estrutura\"},{\"tema\":\"Crescimento e amadurecimento da protagonista\",\"eixo\":\"roteiro_estrutura\"},{\"tema\":\"Comparação com o primeiro filme\",\"eixo\":\"comparacoes\"},{\"tema\":\"Impacto emocional\",\"eixo\":\"impacto_emocional\"},{\"tema\":\"Personagens e novas emoções\",\"eixo\":\"roteiro_estrutura\"},{\"tema\":\"Identificação pessoal dos espectadores\",\"eixo\":\"impacto_emocional\"}]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 797,
+    "completion_tokens": 135
+   },
+   "ts": "2027-01-01T09:36:07+00:00"
+  },
+  {
+   "estagio": "alvos_condicoes",
+   "system_sha256": "5b26a80bde5092069efe16c8c4e2ba3a80ef9588bd6a157523be74e90b390d8c",
+   "user_sha256": "a1d4ed357961b83f36bb4e03bebcb2dbc761dfb7e73523fa7f5e73935e30715b",
+   "texto": "{\"vale_a_pena\":[{\"texto\":\"busca uma representação da ansiedade que reflita o peso dela na vida cotidiana\",\"tema_origem\":\"POS-A\"},{\"texto\":\"valoriza acompanhar a entrada na adolescência e emoções que se tornam mais complexas\",\"tema_origem\":\"POS-B\"},{\"texto\":\"aceita uma continuação inferior à primeira, embora ainda boa ou divertida no que se propõe\",\"tema_origem\":\"POS-C\"},{\"texto\":\"se interessa por novas emoções e pelo trabalho de voz que as interpreta\",\"tema_origem\":\"POS-E\"}],\"talvez_evite\":[{\"texto\":\"se incomoda com personagens difíceis de tolerar que tornam a experiência desagradável\",\"tema_origem\":\"NEG-A\"},{\"texto\":\"evita continuações que reciclam a estrutura do original sem novidades suficientes\",\"tema_origem\":\"NEG-B\"},{\"texto\":\"se frustra com roteiro fraco, pouco desenvolvimento e enredo previsível\",\"tema_origem\":\"NEG-C\"},{\"texto\":\"não se reconhece na abordagem das emoções e da adolescência retratada\",\"tema_origem\":\"NEG-F\"}],\"sem_condicao\":[]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4239,
+    "completion_tokens": 298
+   },
+   "ts": "2027-01-01T09:36:10+00:00"
+  },
+  {
+   "estagio": "alvos_condicoes",
+   "system_sha256": "5b26a80bde5092069efe16c8c4e2ba3a80ef9588bd6a157523be74e90b390d8c",
+   "user_sha256": "a1d4ed357961b83f36bb4e03bebcb2dbc761dfb7e73523fa7f5e73935e30715b",
+   "texto": "{\"vale_a_pena\":[{\"texto\":\"se identifica com uma protagonista cuja ansiedade ocupa o centro da vida\",\"tema_origem\":\"POS-A\"},{\"texto\":\"valoriza acompanhar a entrada na adolescência e emoções mais complexas\",\"tema_origem\":\"POS-B\"},{\"texto\":\"aceita uma continuação inferior à primeira, embora ainda boa e divertida\",\"tema_origem\":\"POS-C\"},{\"texto\":\"se interessa por emoções novas e pelo trabalho de voz da ansiedade\",\"tema_origem\":\"POS-E\"}],\"talvez_evite\":[{\"texto\":\"se incomoda com personagens difíceis de tolerar, sobretudo as emoções novas\",\"tema_origem\":\"NEG-A\"},{\"texto\":\"espera novidades e não uma reciclagem da estrutura do original\",\"tema_origem\":\"NEG-B\"},{\"texto\":\"evita roteiro fraco, com pouco desenvolvimento e enredo previsível\",\"tema_origem\":\"NEG-C\"},{\"texto\":\"não se reconhece na abordagem das emoções e da adolescência retratada\",\"tema_origem\":\"NEG-F\"}],\"sem_condicao\":[]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4239,
+    "completion_tokens": 281
+   },
+   "ts": "2027-01-01T09:36:12+00:00"
+  },
+  {
+   "estagio": "alvos_condicoes",
+   "system_sha256": "5b26a80bde5092069efe16c8c4e2ba3a80ef9588bd6a157523be74e90b390d8c",
+   "user_sha256": "a1d4ed357961b83f36bb4e03bebcb2dbc761dfb7e73523fa7f5e73935e30715b",
+   "texto": "{\"vale_a_pena\":[{\"texto\":\"se identifica com uma protagonista cuja ansiedade pesa no dia a dia\",\"tema_origem\":\"POS-A\"},{\"texto\":\"aprecia acompanhar uma protagonista na entrada da adolescência e emoções mais complexas\",\"tema_origem\":\"POS-B\"},{\"texto\":\"aceita uma continuação inferior à primeira, embora ainda boa e divertida no que se propõe\",\"tema_origem\":\"POS-C\"},{\"texto\":\"se interessa por emoções novas e pelo trabalho de voz que interpreta a ansiedade\",\"tema_origem\":\"POS-E\"}],\"talvez_evite\":[{\"texto\":\"se incomoda com personagens difíceis de tolerar, sobretudo as emoções novas\",\"tema_origem\":\"NEG-A\"},{\"texto\":\"evita continuações que reciclam a estrutura do original sem novidades suficientes\",\"tema_origem\":\"NEG-B\"},{\"texto\":\"se irrita com roteiro fraco, pouco desenvolvimento e enredo previsível\",\"tema_origem\":\"NEG-C\"},{\"texto\":\"não se reconhece na abordagem das emoções e da adolescência retratada\",\"tema_origem\":\"NEG-F\"}],\"sem_condicao\":[]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4239,
+    "completion_tokens": 297
+   },
+   "ts": "2027-01-01T09:36:15+00:00"
+  },
+  {
+   "estagio": "alvos_condicoes",
+   "system_sha256": "5b26a80bde5092069efe16c8c4e2ba3a80ef9588bd6a157523be74e90b390d8c",
+   "user_sha256": "b2f2b4a17a6e729080197c0a2c51e2547356f91667649b99131e4b551e65319f",
+   "texto": "{\"vale_a_pena\":[{\"texto\":\"aceita uma continuação abaixo da anterior, embora ainda recreativa dentro da proposta\",\"tema_origem\":\"POS-C\"}],\"talvez_evite\":[{\"texto\":\"evita tramas sem aprofundamento e com desfecho adivinhável do início ao fim\",\"tema_origem\":\"NEG-C\"},{\"texto\":\"não enxerga a própria vivência na forma como as emoções juvenis são apresentadas\",\"tema_origem\":\"NEG-F\"}],\"sem_condicao\":[]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4566,
+    "completion_tokens": 129
+   },
+   "ts": "2027-01-01T09:36:18+00:00"
+  }
+ ],
+ "n_chamadas": 7
+}
